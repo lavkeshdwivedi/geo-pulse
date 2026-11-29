@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** November 29, 2026 00:11 IST
+**Updated:** November 29, 2026 05:39 IST
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### [Contrer la menace du Jnim sur les centres urbains du Sahel](https://www.crisisgroup.org/fr/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands)
 *International Crisis Group* - Vendredi, novemb (iso: Vendredi, novembre 20, 2026 - 11:15)
-<!-- image: https://images.pexels.com/photos/28248452/pexels-photo-28248452.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+<!-- image: https://images.pexels.com/photos/41165037/pexels-photo-41165037.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Al-Qaeda in the Sahel has intensified attacks on urban centers. Military responses risk worsening the human toll. Negotiated solutions may offer a less damaging path forward for the region. Ces dernières années, la branche d’al-Qaeda au Sahel a multiplié les assauts contre les villes de la région. Chercher à vaincre les jihadistes par les armes ne ferait qu’alourdir un bilan humain déjà considérable.
 
@@ -28,17 +28,17 @@ UNHCR reports that deep funding cuts are weakening protection for refugees and s
 
 Crisis Group analysts discussed the deployment of Algerian troops in Niger. They examined how this military presence affects regional security balances. The conversation highlighted shifting dynamics in the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
 
+### [Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer](https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece)
+*The Hindu (International)* - Nov 29, 03:44 IST (iso: 2026-11-28T22:14:07+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/46g20m/article71755764.ece/alternates/LANDSCAPE_1200/Netanyahu-and-EGEHGR6I7O.3.jpg.jpg -->
+
+Gadi Eisenkot and Benjamin Netanyahu will hold coalition talks on November 29. This follows a rotating prime minister offer. Eisenkot currently has 36 lawmakers from the Democrats and Israel Beiteinu. That falls short of the 61 seats needed for a majority in the 120-seat parliament. Yashar has so far agreed coalition deals with the left-leaning Democrats and the right-wing Israel Beiteinu party.
+
 ### [Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis](https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown)
 *The Guardian* - Nov 28, 21:30 IST (iso: 2026-11-28T16:00:44+00:00)
 <!-- image: https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=140&quality=85&auto=format&fit=max&s=cdc42eb6d96ac3ca7855ceacd788690d -->
 
 Drought in eastern Guatemala has left maize crops stunted and rural livelihoods collapsing, pushing more Indigenous Maya Ch’orti’ residents toward migration. The US crackdown on deportations has eliminated the traditional safety net for these climate-displaced families. With local farmland bone dry and northern options closed, rural Guatemalans face a shrinking set of survival strategies. The combination of environmental failure and strict border enforcement traps communities in a cycle of poverty and displacement.
-
-### [Hamas says Israel tried to kill chief’s son in Gaza](https://www.thehindu.com/news/international/hamas-says-israel-tried-to-kill-chiefs-son-in-gaza/article71752540.ece)
-*The Hindu (International)* - Nov 28, 10:55 IST (iso: 2026-11-28T05:25:04+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/sn00n2/article71752542.ece/alternates/LANDSCAPE_1200/2026-11-27T160816Z_1800381719_RC2DWOAYEM3P_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-HAMAS.JPG -->
-
-Hamas stated Israel attempted to assassinate Izz al-Din al-Hayya, son of political bureau chief Khalil al-Hayya. A Gaza security source told AFP the target and his family survived the strike. ‘Izz al-Din al-Hayya, the youngest surviving son of Hamas political bureau chief Khalil al-Hayya, along with his family and the family of his late brother Azzam, survived an Israeli assassination attempt,’ a security source in Gaza told AFP.
 
 ### [Turkey’s African drone boom will reach Taiwan through the repair shop](https://asiatimes.com/2026/11/turkeys-african-drone-boom-will-reach-taiwan-through-the-repair-shop/)
 *Asia Times* - Nov 28, 03:08 IST (iso: 2026-11-27T21:38:18+00:00)
@@ -96,6 +96,56 @@ Crisis Group publishes a weekly bulletin tracking active conflicts and emerging 
 
 ---
 
+## Europe & Russia
+
+### [Hong Kong trades data center megawatts for AI capital power](https://asiatimes.com/2026/11/hong-kong-trades-data-center-megawatts-for-ai-capital-power/)
+*Asia Times* - Nov 29, 04:52 IST (iso: 2026-11-28T23:22:21+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/AI-Hong-Kong.jpg -->
+
+Hong Kong is trading data center capacity for AI capital power. This strategy contrasts with Southeast Asia, where server shipment halts and credit reviews have frozen multi-billion dollar infrastructure projects. The city is pivoting to secure funding despite losing ground in the regional AI infrastructure race. While Southeast Asia’s multi-billion-dollar data-center buildout freezes under the combined weight of US server-shipment halts and bank credit reviews, Hong Kong appears at first glance to have already lost the regional artificial intelligence infrastructure race.
+
+### [Pipe dream? Why China is in no rush to seal major gas pipeline deal with Russia](https://www.channelnewsasia.com/east-asia/china-russia-gas-pipeline-power-baikal-6574196)
+*Channel News Asia* - Nov 29, 03:40 IST (iso: 2026-11-28T22:10:12+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--amfGBQgO--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/23/sequence-01.00_20_33_16.still001.png?itok=RqEOj3lw -->
+
+China is not rushing to seal a major gas pipeline deal with Russia. The proposed Power of Baikal pipeline would carry gas via Mongolia. Years of talks have not produced an agreement. Businesses in border cities await clarity on potential new opportunities. Formerly known as Power of Siberia 2, the proposed Power of Baikal pipeline would carry Russian gas to China via Mongolia, but a deal remains elusive despite years of talks.
+
+### [Trump Urges Putin To 'Pull Back' Aggression In Europe As US Delays Troop Posture Review](https://www.rferl.org/a/trump-putin-europe-ukraine-russia-aggression/33906739.html)
+*Radio Free Europe / Liberty* - Nov 27, 06:24 IST (iso: 2026-11-27T00:54:58+00:00)
+<!-- image: https://gdb.rferl.org/182797d5-e823-42bc-a2fc-2133b7b5d7b5_cx6_cy15_cw89_w1200_h630.jpg -->
+
+Donald Trump asked Vladimir Putin to stop military aggression in Europe. This demand aims to facilitate a Ukraine peace agreement. Washington simultaneously delayed a review of its military footprint on the continent. The diplomatic push coincides with a strategic pause. US President Donald Trump has called on Russian President Vladimir Putin to halt all military aggression in Europe to pave the way for a Ukraine peace deal, even as Washington postpones a major overhaul of its military footprint on the Continent.
+
+### [Once Notorious Prisons, Now Luxury Hotels, Russia Redevelops Real Estate -- And Its History](https://www.rferl.org/a/russia-prison-development-history-politics/33905735.html)
+*Radio Free Europe / Liberty* - Nov 26, 21:01 IST (iso: 2026-11-26T15:31:34+00:00)
+<!-- image: https://gdb.rferl.org/39741e13-1ddc-42b6-2fbf-08df407f9921_w1200_h630.jpg -->
+
+A notorious prison in central St. Petersburg is being converted into a five-star hotel complex. This project marks the latest example of Russia repurposing historic detention sites. The development erases a significant piece of the country's institutional history. A notorious prison in the heart of St. Petersburg is being developed into five-star hotel complex. It’s the latest example of Russia’s prisons being repurposed, and with it, the loss of a key piece of Russian history.
+
+### [RFE/RL Reporter On Being Hunted By Russian Drones](https://www.rferl.org/a/ukrainian-reporter-on-being-hunted-by-russian-drones/33905817.html)
+*Radio Free Europe / Liberty* - Nov 25, 22:24 IST (iso: 2026-11-25T16:54:27+00:00)
+<!-- image: https://gdb.rferl.org/1912b6cb-8b80-4549-2b11-08df3ee80755_w1200_h630.jpg -->
+
+RFE/RL correspondent Maryan Kushnir detailed how Russian drone strikes have reshaped Ukraine's front line and increased threats to Kyiv. He described surviving a direct attack and the ongoing struggle of families searching for missing relatives. The reporting highlights the persistent danger facing civilians and journalists in the conflict zone. RFE/RL war correspondent Maryan Kushnir describes how drone warfare has transformed Ukraine’s front line, the growing danger of Russian attacks on Kyiv, his own experience of surviving an attack, and the families searching for missing loved ones.
+
+---
+
+## Americas
+
+### [Delcy Rodriguez, Jorge Rodriguez and Diosdado Cabello](https://www.thehindu.com/news/international/delcy-rodriguez-jorge-rodriguez-and-diosdado-cabello-venezuelas-capitulation-to-the-us/article71755556.ece)
+*The Hindu (International)* - Nov 29, 04:21 IST (iso: 2026-11-28T22:51:59+00:00)
+<!-- image: https://th-i.thgim.com/public/news/national/dxg3fa/article71755552.ece/alternates/LANDSCAPE_1200/Delcy%20Rodriguez_Artx.jpg -->
+
+The Trump administration has taken de facto control of Venezuela’s oil trade. This shift followed Nicolas Maduro’s abduction in January 2026. Acting President Delcy Rodriguez and allies, including Jorge Rodriguez and Diosdado Cabello, have offered little resistance to the reshaped foreign policy. Delcy Rodriguez, Jorge Rodriguez and Diosdado Cabello.
+
+### [Rivers overflow in Peru and Ecuador as powerful El Niño drenches region](https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region)
+*The Guardian* - Nov 29, 03:17 IST (iso: 2026-11-28T21:47:53+00:00)
+<!-- image: https://i.guim.co.uk/img/media/40a4ae9535efbf4e2e92828a92fd318c8de2bbaf/315_0_3177_2542/master/3177.jpg?width=140&quality=85&auto=format&fit=max&s=b94ff5c87091037211c992dee3e2af2f -->
+
+Rivers overflowed in northern Peru and coastal Ecuador on Saturday. Powerful El Niño storms caused water rescues, evacuations, and road closures. At least 34 people have died in Ecuador from weeks of downpours. Forecasters warn of continued heavy rain across the region. Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rainRivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region. The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colombia into northern.
+
+---
+
 ## Asia-Pacific
 
 ### [Airstrike on Myanmar wedding venue kills around 20, say witnesses](https://www.thehindu.com/news/international/airstrike-on-myanmar-wedding-venue-kills-around-20-say-witnesses/article71755393.ece)
@@ -115,44 +165,6 @@ Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum w
 <!-- image: https://i.guim.co.uk/img/media/46917c80b05c42e1fe661080ca09495a31ff79a7/387_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=fe609d22179f2bf0a6ec3accbe60b685 -->
 
 Taiwanese voters elect local officials on Saturday. The results will determine the ruling Democratic Progressive Party's political standing. Chinese authorities warn of potential interference in the process. The vote shapes the party's future global relationships. Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling partyTaiwanese voters go to the polls on Saturday in closely watched local elections that will shape the fortunes of the ruling Democratic Progressive party (DPP) as it navigates an increasingly precarious set of relationships on the global stage. Saturday’s vote will choose mayors, council me.
-
----
-
-## Americas
-
-### [Southeast Asia’s AI data center bets turning into stranded assets](https://asiatimes.com/2026/11/southeast-asias-ai-data-center-bets-turning-into-stranded-assets/)
-*Asia Times* - Nov 27, 07:24 IST (iso: 2026-11-27T01:54:54+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/Day-One-Data-Center-Malaysia.jpg -->
-
-Southeast Asian AI data center projects face becoming stranded assets after Nvidia halted chip shipments. The suspension disrupts the region's physical infrastructure buildout. Financial commitments now risk obsolescence. The boom's underlying architecture has effectively seized up. Wall Street spent this week celebrating Jensen Huang’s reinstatement at Nvidia as a triumph of corporate resilience and White House pragmatism. Yet while traders bid up the chipmaker’s stock in New York, the physical and financial architecture of Southeast Asia’s artificial intelligence boom has seized up.
-
-### [All hostages rescued after Colombian security forces storm supermarket, police say](https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket)
-*The Guardian* - Nov 26, 01:50 IST (iso: 2026-11-25T20:20:23+00:00)
-<!-- image: https://i.guim.co.uk/img/media/a3585592d60a650e6033ad7e718f5e89458d216d/440_75_2600_2080/master/2600.jpg?width=140&quality=85&auto=format&fit=max&s=33ea692d3cf725ee634c71826c01d100 -->
-
-Colombian President Abelardo de la Espriella confirmed all hostages were freed after police stormed a Cartagena supermarket. The daylong siege ended with one hostage-taker killed. Thirty people had been held inside the shopping centre. Operation in which one hostage-taker was killed ends daylong siege in Cartagena shopping centre, where 30 people were initially heldColombian police have stormed a supermarket in one of the country’s most popular tourist cities, ending a daylong siege in which all the hostages were freed and one hostage-taker was killed. Abelardo de la Espriella, the far-right president, travelled to the Caribbean.
-
----
-
-## Europe & Russia
-
-### [Trump Urges Putin To 'Pull Back' Aggression In Europe As US Delays Troop Posture Review](https://www.rferl.org/a/trump-putin-europe-ukraine-russia-aggression/33906739.html)
-*Radio Free Europe / Liberty* - Nov 27, 06:24 IST (iso: 2026-11-27T00:54:58+00:00)
-<!-- image: https://gdb.rferl.org/182797d5-e823-42bc-a2fc-2133b7b5d7b5_cx6_cy15_cw89_w1200_h630.jpg -->
-
-Donald Trump asked Vladimir Putin to stop military aggression in Europe. This demand aims to facilitate a Ukraine peace agreement. Washington simultaneously delayed a review of its military footprint on the continent. The diplomatic push coincides with a strategic pause. US President Donald Trump has called on Russian President Vladimir Putin to halt all military aggression in Europe to pave the way for a Ukraine peace deal, even as Washington postpones a major overhaul of its military footprint on the Continent.
-
-### [Once Notorious Prisons, Now Luxury Hotels, Russia Redevelops Real Estate -- And Its History](https://www.rferl.org/a/russia-prison-development-history-politics/33905735.html)
-*Radio Free Europe / Liberty* - Nov 26, 21:01 IST (iso: 2026-11-26T15:31:34+00:00)
-<!-- image: https://gdb.rferl.org/39741e13-1ddc-42b6-2fbf-08df407f9921_w1200_h630.jpg -->
-
-A notorious prison in central St. Petersburg is being converted into a five-star hotel complex. This project marks the latest example of Russia repurposing historic detention sites. The development erases a significant piece of the country's institutional history. A notorious prison in the heart of St. Petersburg is being developed into five-star hotel complex. It’s the latest example of Russia’s prisons being repurposed, and with it, the loss of a key piece of Russian history.
-
-### [RFE/RL Reporter On Being Hunted By Russian Drones](https://www.rferl.org/a/ukrainian-reporter-on-being-hunted-by-russian-drones/33905817.html)
-*Radio Free Europe / Liberty* - Nov 25, 22:24 IST (iso: 2026-11-25T16:54:27+00:00)
-<!-- image: https://gdb.rferl.org/1912b6cb-8b80-4549-2b11-08df3ee80755_w1200_h630.jpg -->
-
-RFE/RL correspondent Maryan Kushnir detailed how Russian drone strikes have reshaped Ukraine's front line and increased threats to Kyiv. He described surviving a direct attack and the ongoing struggle of families searching for missing relatives. The reporting highlights the persistent danger facing civilians and journalists in the conflict zone. RFE/RL war correspondent Maryan Kushnir describes how drone warfare has transformed Ukraine’s front line, the growing danger of Russian attacks on Kyiv, his own experience of surviving an attack, and the families searching for missing loved ones.
 
 ---
 

@@ -1,62 +1,76 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** November 29, 2026 00:11 IST
-
----
-
-## एशिया-प्रशांत
-
-### [अमरावती में सचिवालय की पांच इमारतों पर ₹15,317 करोड़ खर्च करने का प्रस्ताव; पूर्व सीएम जगन ने उठाए](https://www.amarujala.com/india-news/news-updates-of-29-nov-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-11-29)
-*Amar Ujala National* - Nov 29, 12:05 IST (iso: 2026-11-29T06:35:27+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/02/27/aaja-ka-bugdha-khabra_ea99a07f6c150245a9f14bf556d877c6.jpeg?w=1200&dpr=1.0 -->
-
-आंध्र प्रदेश में अमरावती सचिवालय के पांच भवनों के निर्माण पर 15,317 करोड़ रुपये खर्च करने का प्रस्ताव पेश किया गया है। पूर्व मुख्यमंत्री जगन मोहन रेड्डी ने इस भारी व्यय पर सवाल उठाए हैं। अमरावती में सचिवालय की पांच इमारतों पर ₹15,317 करोड़ खर्च करने का प्रस्ताव; पूर्व सीएम जगन ने उठाए।
-
-### ['बिल पर समर्थन का मतलब नहीं हम...', अमित शाह से मिलने के बाद बोलीं DMK सांसद कनिमोझी](https://www.abplive.com/news/india/supporting-delimitation-bill-dmk-mp-kanimozhi-after-meeting-amit-shah-3220724)
-*ABP Live (India)* - Nov 28, 22:44 IST (iso: 2026-11-28T17:14:45+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/28/4887c7a43a9802f829ea822d27e3ab971795888461008120_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-DMK सांसदों ने अमित शाह से मुलाकात के बाद कहा कि बिल समर्थन का मतलब यह नहीं कि वे सभी शर्तें स्वीकार कर चुकी हैं। संसद सत्र से पहले यह बैठक महत्वपूर्ण मानी गई। परिसीमन बिल को लेकर बुलाए गए संसद सत्र पर सभी दलों की तरफ से सियासी मंथन के साथ ही रणनीतियां बनाई जा रही है. इस बिल पर एनसीपी (शरद पवार) गुट के साथ ही डीएमके ने इसके समर्थन का ऐलान किया.
-
-### [PoK में चीख पड़ा गाजी शहजाद कौन है? पाकिस्तान के खिलाफ ऐलान-ए-जंग, जेलब्रेक से हुआ था बदनाम](https://hindi.news18.com/world/pakistan-pok-vs-pakistan-war-ghazi-shahzad-and-janbaz-force-threaten-armed-retaliation-against-pakistan-forces-11019498.html)
-*News18 Hindi (World)* - Nov 28, 21:26 IST (iso: 2026-11-28T15:56:54+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/Ghazi-Shahzad-and-Janbaz-Force-Threaten-Pakistan-2026-11-a137fcd41533d6532e2f2fc66ba561fc-1200x800.jpg -->
-
-पाकिस्तान के कब्जे वाले कश्मीर में गाजी शहजाद ने जानबाज फोर्स के नाम से बयान जारी किया। उन्होंने धमकी दी कि निहत्थे लोगों पर गोली चलने पर गन का जवाब गन से दिया जाएगा। किसी भी सैन्य ऑपरेशन को स्वीकार नहीं करने की चेतावनी दी गई। महंगाई और सख्ती से गुस्सा बढ़ा है। पाकिस्तान के कब्जे वाले कश्मीर में आंदोलन और सख्ती चल रही है.
-
-### ['1980 में नहीं थीं भारतीय नागरिक', सोनिया गांधी की नागरिकता विवाद पर दिल्ली पुलिस की रिपोर्ट दाखिल](https://www.abplive.com/news/india/delhi-police-files-atr-in-rouse-avenue-court-over-sonia-gandhi-name-included-in-1980-delhi-voter-list-3220663)
-*ABP Live (India)* - Nov 28, 19:36 IST (iso: 2026-11-28T14:06:33+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/28/9b8be75411d8692b1ab50e0e01d0ca5317958736184091126_original.png?impolicy=abp_cdn&imwidth=1200 -->
-
-दिल्ली पुलिस ने राउज एवेन्यू कोर्ट में सोनिया गांधी की नागरिकता विवाद पर एक्शन टेकन रिपोर्ट दाखिल की। शिकायत में आरोप है कि उन्हें 1983 में नागरिकता मिली थी, पर उनका नाम 1980 में ही वोटर लिस्ट में दर्ज था। अदालत में यह जानकारी सामने आई है। कांग्रेस की संसदीय दल की अध्यक्ष सोनिया गांधी का नाम भारतीय नागरिकता मिलने से तीन साल पहले ही वोटर लिस्ट में दर्ज होने के आरोपों को लेकर राउज एवेन्यू कोर्ट में अहम जानकारी सामने आई.
-
-### [‘पाकिस्तान के कब्जे से कश्मीर छुड़ा लिया जाएगा तब...’, परिसीमन बिल में है PoK का भी इंतजाम, आजादी](https://hindi.news18.com/news/nation/pok-provision-in-delimitation-bill-2026-ec-plan-after-pakistan-occupation-ends-parisiman-bill-850-lok-sabha-cap-women-quota-parliament-session-11019154.html)
-*News18 Hindi (World)* - Nov 28, 18:19 IST (iso: 2026-11-28T12:49:46+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/PoK-in-Delimitation-Bill-2026-11-a213c3b10004473b57aac9e4c965da2f-1200x800.jpg -->
-
-संसद के विशेष सत्र में परिसीमन बिल पेश किया गया है। इसमें पाकिस्तान के कब्जे वाले कश्मीर के लिए भी इंतजाम है, जहाँ कब्जा खत्म होने पर चुनाव आयोग सीटों का परिसीमन करेगा। 30 नवंबर से संसद का विशेष सत्र शुरू हो रहा है. इससे पहले नए परिसीमन बिल और 132वें संविधान संशोधन बिल को लेकर सियासी हलचल तेज हो गई है.
-
-### [बिखरे स्कूल बैग...अधजली किताबें, स्टूडेंट्स की लाशें उठाते लोग, दिल दहला देगा अफगानिस्तान ब्लास्ट](https://hindi.news18.com/world/south-asia-afghanistan-school-blast-aftermath-scattered-bags-burned-books-7-students-killed-100-injured-near-kunar-as-dynamite-explodes-11019125.html)
-*News18 Hindi (World)* - Nov 28, 17:05 IST (iso: 2026-11-28T11:35:51+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/Afghanistan-Blast-2026-11-aae0e725929af6a0170fe4ca04c8f13f-1200x800.jpg -->
-
-अफगानिस्तान के कुनार में एक मिडिल स्कूल के पास हुए धमाके में कम से कम सात छात्रों की मौत हो गई। करीब सौ लोग घायल हुए, जबकि धमाका खनन के लिए रखे डायनामाइट से हुआ। अफगानिस्तान के कुनार इलाके में एक मिडिल स्कूल के पास जोरदार धमाका हुआ है. इस हादसे में कम से कम 7 छात्रों की जान चली गई है, जबकि करीब 100 लोग घायल हुए हैं.
-
-### [अफगानिस्तान में स्कूल के पास भीषण धमाका, 7 लोगों की मौत, कैसे हुआ विस्फोट? अधिकारियों ने बताया](https://www.patrika.com/world-news/afghanistan-school-blast-7-students-killed-in-kunar-province-21099408)
-*Patrika (World)* - Nov 28, 16:33 IST (iso: 2026-11-28T11:03:51+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/11/Afghanistan-Blast.webp -->
-
-अफगानिस्तान के कुनार प्रांत में शनिवार सुबह स्कूल में विस्फोट हुआ। इसमें सात छात्रों की मौत हुई और 99 अन्य घायल हुए। पुलिस प्रवक्ता फरीद देहकान ने यह जानकारी अंदार सिर इलाके में घटना की पुष्टि की। काबुल। अफगानिस्तान के पूर्वी कुनार प्रांत में शनिवार को एक स्कूल में हुए विस्फोट से हड़कंप मच गया। इस हादसे में 7 छात्रों की मौत हो गई, जबकि 99 अन्य घायल हो गए।
+**अपडेट:** November 29, 2026 05:39 IST
 
 ---
 
 ## दुनिया
 
-### [सुबह होते ही आया भयानक भूकंप, एयरपोर्ट पर मची तबाही, कांट टूटे-टाली गई विमानों की लैंड़िंग](https://hindi.news18.com/world/america-5-magnitude-earthquake-rocks-southern-california-lax-windows-shatter-plane-aborts-landing-11019702.html)
-*News18 Hindi (World)* - Nov 29, 00:02 IST (iso: 2026-11-28T18:32:47+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2020/12/breaking-alert.jpeg -->
+### [70 करोड़ की ठगी में चौंकाने वाले खुलासे, जालसाजों ने बना रखी थी खुद की क्रिप्टोकरंसी; विदेशी मुद्रा](https://www.amarujala.com/jammu-and-kashmir/kathua/kathua-shocking-revelations-in-rs-70-crore-fraud-scammers-had-created-their-own-cryptocurrency-2026-11-29)
+*Amar Ujala Breaking* - Nov 29, 12:56 IST (iso: 2026-11-29T07:26:22+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/1_e29825abdd8b19e10c411fd62dace58e.jpeg?w=1200&dpr=1.0 -->
 
-सुबह के समय आए भयानक भूकंप ने एयरपोर्ट में तबाही मचा दी। टूटे-फूटे कांटों के कारण विमानों की लैंडिंग को टालना पड़ा। सुबह होते ही आया भयानक भूकंप, एयरपोर्ट पर मची तबाही, कांट टूटे-टाली गई विमानों की लैंड़िंग।
+प्रवर्तन निदेशालय ने जम्मू-कश्मीर और पंजाब में छापे मारे। जब्त दस्तावेजों में 70 करोड़ रुपये की ठगी का खुलासा हुआ। जालसाजों ने अपनी ही क्रिप्टोकरंसी बनाई थी। जम्मू-कश्मीर और पंजाब में आठ ठिकानों पर गत शुक्रवार को प्रवर्तन निदेशालय (ईडी) के छापों में जब्त दस्तावेजों की जांच में चौंकाने वाले खुलासे हुए हैं। 70 करोड़ की ठगी में चौंकाने वाले खुलासे, जालसाजों ने बना रखी थी खुद की क्रिप्टोकरंसी; विदेशी मुद्रा।
+
+### [गुकेश और सिंदारोव के बीच लगातार चौथा मुकाबला ड्रॉ, स्कोर 2-2 से बराबर](https://www.amarujala.com/sports/gukesh-and-sindarov-settle-for-fourth-consecutive-draw-in-world-chess-championship-2026-11-29)
+*Amar Ujala Breaking* - Nov 29, 12:26 IST (iso: 2026-11-29T06:56:56+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/27/d-gukesh-vs-javokhir-sindarov-game-3-fide-world-chess-championship-2026-results-gukesh-sindarov-ga_821905a5f992a625cde99be1110bf0ec.jpeg?w=1200&dpr=1.0 -->
+
+विश्व चैंपियनशिप में गुकेश और सिंदारोव के बीच चौथा मुकाबला ड्रॉ रहा। दोनों खिलाड़ियों का स्कोर अब 2-2 से बराबर है। विश्व चैंपियनशिप: गुकेश और सिंदारोव के बीच लगातार चौथा मुकाबला ड्रॉ, स्कोर 2-2 से बराबर।
+
+### [अमिय और उर्मिल सत्यभूषण की कविता- कस्तूरी गंध अपनी थी](https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-amiy-urmil-satya-bhushan-ki-kavita-kasturi-gandh-apni-thi-2026-11-28)
+*Amar Ujala Breaking* - Nov 29, 12:24 IST (iso: 2026-11-29T06:54:37+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/28/aaj-ka-shabd_9de1ef25f1fff186b96c311b462e9e10.jpeg?w=1200&dpr=1.0 -->
+
+अमिय और उर्मिल सत्यभूषण की कविता प्रकाशित हुई। इसका शीर्षक है 'कस्तूरी गंध अपनी थी'। यह आज के शब्द खंड में शामिल है। आज का शब्द: अमिय और उर्मिल सत्यभूषण की कविता- कस्तूरी गंध अपनी थी।
+
+### [मंत्रिमंडल के विस्तार पर होगी माथापच्ची: डीएमके, एनसीपी-एसपी को मिला है नए साल से पहले मंत्री पद का](https://www.amarujala.com/india-news/central-cabinet-expansion-to-be-discussed-dmk-ncp-and-sp-assured-of-ministerial-positions-before-new-year-2026-11-29)
+*Amar Ujala National* - Nov 29, 05:29 IST (iso: 2026-11-28T23:59:40+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/05/07/modi-cabinet-meet-sindoor_30ac19a672bca5e734f8d0c6ff9ee2e8.jpeg?w=1200&dpr=1.0 -->
+
+केंद्र सरकार मंत्रिमंडल विस्तार पर चर्चा करेगी। डीएमके, एनसीपी और सपा को नए साल से पहले मंत्री पद दिए जाने का भरोसा दिया गया है। इससे गठबंधन में स्थिरता आएगी। मंत्रिमंडल के विस्तार पर होगी माथापच्ची: डीएमके, एनसीपी-एसपी को मिला है नए साल से पहले मंत्री पद का।
+
+### [जीपीटी-5 की सुरक्षा जांच करने वाले वैज्ञानिक की चेतावनी, एआई से कोरोना से भी ज्यादा मौतों का खतरा](https://www.amarujala.com/world/scientist-issues-warning-on-openai-gpt-5-says-ai-could-cause-more-deaths-than-covid-19-pandemic-2026-11-29)
+*Amar Ujala World* - Nov 29, 05:27 IST (iso: 2026-11-28T23:57:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/ai_abab4f7b3b1d073f6131c90c0a24063c.jpeg?w=1200&dpr=1.0 -->
+
+ओपनएआई के एक वैज्ञानिक ने चेतावनी दी है कि जीपीटी-5 से होने वाले दुर्घटनाओं में मौतें कोविड-19 से भी अधिक हो सकती हैं। यह एआई सुरक्षा पर गंभीर सवाल खड़ा करता है। जीपीटी-5 की सुरक्षा जांच करने वाले वैज्ञानिक की चेतावनी, एआई से कोरोना से भी ज्यादा मौतों का खतरा।
+
+### [जब सब बिखर रहा हो, तो उम्मीद कैसे रखें: लगातार बुरी खबरें पढ़ने-देखने से बढ़ती है निराशा, कैसे पाएं](https://www.amarujala.com/columns/blog/how-to-stay-hopeful-when-everything-is-falling-apart-constantly-reading-watching-bad-news-increases-despair-2026-11-29)
+*Amar Ujala National* - Nov 29, 05:16 IST (iso: 2026-11-28T23:46:56+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/how-to-stay-hopeful-when-everything-is-falling-apart-constantly-reading-watching-bad-news-increases_78c2ca8d47d8582d9ff2317dd80adcdd.jpeg?w=1200&dpr=1.0 -->
+
+लगातार बुरी खबरें पढ़ने से निराशा बढ़ती है। उम्मीद बनाए रखने के लिए समाचारों से दूरी बनानी चाहिए। यह मानसिक स्वास्थ्य के लिए आवश्यक है। जब सब बिखर रहा हो, तो उम्मीद कैसे रखें: लगातार बुरी खबरें पढ़ने-देखने से बढ़ती है निराशा, कैसे पाएं।
+
+### [केट मिडलटन बनीं संघर्ष की मिसाल: कैंसर को हराकर एक दिन में फतह कीं तीन चोटियां, अब सिखा रहीं जीने](https://www.amarujala.com/world/after-overcoming-cancer-princess-of-wales-kate-middleton-conquered-three-peaks-in-a-single-day-2026-11-29)
+*Amar Ujala World* - Nov 29, 04:34 IST (iso: 2026-11-28T23:04:11+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/valsa-ka-rajakamara-kata-madaltana_3f50520cd67a87eadf822241848353db.jpeg?w=1200&dpr=1.0 -->
+
+प्रिंस ऑफ वेल्स केट मिडलटन ने कैंसर से उबरने के बाद एक ही दिन में तीन पहाड़ियों की चोटी छू ली। उन्होंने अपनी इस उपलब्धि से लोगों को जीवन जीने की प्रेरणा देने का संदेश दिया। केट मिडलटन बनीं संघर्ष की मिसाल: कैंसर को हराकर एक दिन में फतह कीं तीन चोटियां, अब सिखा रहीं जीने।
+
+### [ओजोन ग्रुप मनी लॉन्ड्रिंग मामले में ईडी का शिकंजा, आठ आरोपियों के खिलाफ दाखिल की चार्जशीट](https://www.amarujala.com/india-news/karnataka-ed-files-chargesheet-against-8-accused-in-ozone-group-money-laundering-case-2026-11-29)
+*Amar Ujala Breaking* - Nov 29, 04:03 IST (iso: 2026-11-28T22:33:43+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/09/19/ed-action_5257a82eda636b990c2ca68807b5a14f.jpeg?w=1200&dpr=1.0 -->
+
+कर्नाटक में ओजोन ग्रुप से जुड़े मनी लॉन्ड्रिंग मामले में ईडी ने आठ आरोपियों के खिलाफ चार्जशीट दाखिल की है। इस कदम से जांच प्रक्रिया में नया मोड़ आया है। ओजोन ग्रुप मनी लॉन्ड्रिंग मामले में ईडी का शिकंजा, आठ आरोपियों के खिलाफ दाखिल की चार्जशीट।
+
+### [आइजेनकोट पहले बनेंगे पीएम? नेतन्याहू को मिला 24 घंटे का समय; गठबंधन की सरकार बनाने की कोशिशें तेज](https://www.amarujala.com/world/if-likud-is-ready-for-genuine-unity-eisenkot-invites-netanyahu-for-accelerated-coalition-talks-2026-11-29)
+*Amar Ujala Breaking* - Nov 29, 03:52 IST (iso: 2026-11-28T22:22:12+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/22/gadi-eisenkot_04c9d0e6fb35de8249987f9c8fc32917.jpeg?w=1200&dpr=1.0 -->
+
+इज़राइल में गठबंधन सरकार बनाने की कोशिशों को तेज गति मिली है। नेतन्याहू को बातचीत के लिए 24 घंटे का समय दिया गया है। आइजेनकोट पहले प्रधानमंत्री बन सकते हैं। इस्राइल में एकता सरकार की कोशिश तेज: आइजेनकोट बनेंगे पहले पीएम? आइजेनकोट पहले बनेंगे पीएम? नेतन्याहू को मिला 24 घंटे का समय; गठबंधन की सरकार बनाने की कोशिशें तेज।
+
+### [बुजुर्गों की देखभाल में जेन जी भी आगे, महिलाओं के बराबर जिम्मेदारी उठा रहे किशोर; बिना वेतन कर रहे](https://www.amarujala.com/world/gen-z-steps-up-in-elder-care-teenagers-share-responsibilities-equally-with-women-providing-care-without-pay-2026-11-29)
+*Amar Ujala World* - Nov 29, 03:00 IST (iso: 2026-11-28T21:30:42+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/yavao-ma-bugdhha-raha-thakhabhal-ka-jamamathara_23763ad46f0f5be070dfe5e6bba2f5ee.jpeg?w=1200&dpr=1.0 -->
+
+जेन पीढ़ी के किशोर अब बुजुर्गों की देखभाल में महिलाओं के बराबर जिम्मेदारी उठा रहे हैं। वे यह सेवा बिना वेतन लेते हुए निभा रहे हैं। बुजुर्गों की देखभाल में जेन जी भी आगे, महिलाओं के बराबर जिम्मेदारी उठा रहे किशोर; बिना वेतन कर रहे।
+
+### [सुबह होते ही आया भयानक भूकंप, एयरपोर्ट पर मची तबाही, कांच टूटे-टाली गई विमानों की लैंड़िंग](https://hindi.news18.com/world/america-5-magnitude-earthquake-rocks-southern-california-lax-windows-shatter-plane-aborts-landing-11019702.html)
+*News18 Hindi (World)* - Nov 29, 02:31 IST (iso: 2026-11-28T21:01:08+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/Earthquake-2026-10-cc1c39c233abebe5aa0061aad784968d-1200x800.jpg -->
+
+सुबह के समय आए भयानक भूकंप ने एयरपोर्ट में तबाही मचा दी। टूटे-फूटे कांटों के कारण विमानों की लैंडिंग को टालना पड़ा। सुबह होते ही आया भयानक भूकंप, एयरपोर्ट पर मची तबाही, कांट टूटे-टाली गई विमानों की लैंड़िंग। दक्षिणी कैलिफोर्निया में शनिवार सुबह 5.0 तीव्रता का जोरदार भूकंप आया. तेज झटकों से लोगों में दहशत फैल गई. इसका सबसे ज्यादा असर मैनहट्टन बीच और पास के लॉस एंजिल्स इंटरनेशनल एयरपोर्ट (LAX) पर दिखा.
 
 ### [शिवसेना का सांसदों को व्हीप, लोकसभा में अलग बैठेगी DMK… परिसीमन पर जानें दिन भर क्या हुआ](https://www.abplive.com/news/india/shivsena-ubt-issued-whip-and-dmk-mps-sitting-arrangement-changes-in-lok-sabha-after-announce-support-for-delimitation-bill-3220736)
 *ABP Live (India)* - Nov 28, 23:30 IST (iso: 2026-11-28T18:00:23+00:00)
@@ -76,35 +90,77 @@ DMK सांसदों ने अमित शाह से मुलाक�
 
 तमिलगा वेत्री कझगम ने DMK प्रमुख एमके स्टालिन पर परिसीमन बिल समर्थन का आरोप लगाया। पार्टी ने स्टालिन की RSS ड्रेस में एडिटेड तस्वीर साझा कर उन्हें सावरकर 2.0 बताया। तमिलनाडु के मुख्यमंत्री सी. जोसेफ विजय की पार्टी तमिलगा वेत्री कझगम (TVK) ने केंद्र सरकार के संशोधित परिसीमन बिल का समर्थन करने के लिए DMK प्रमुख एमके स्टालिन पर निशाना साधा है.
 
-### [शरद पवार की पार्टी पर राहुल गांधी का बड़ा बयान, ‘इंडिया गठबंधन में उनकी भूमिका...'](https://www.abplive.com/news/india/rahul-gandhi-remarks-on-sharad-pawar-ncp-sp-role-in-india-bloc-if-they-support-govt-delimitation-bill-3220729)
-*ABP Live (India)* - Nov 28, 23:14 IST (iso: 2026-11-28T17:44:36+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/28/adae779104b71db6a03c823531f8ac8a17958856756881126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+---
 
-राहुल गांधी ने संसद में परिसीमन बिल की आलोचना की। उन्होंने कहा कि अंतिम मतदान से स्पष्ट होगा कि कौन लोकतंत्र की रक्षा कर रहा है। NCP-SP की भूमिका पर भी सवाल उठाए। लोकसभा में विपक्ष के नेता राहुल गांधी ने मोदी सरकार की तरफ से पेश किए जाने वाले परिसीमन बिल की आलोचना की है. इस दौरान राहुल गांधी ने संसद में प्रस्तावित विधेयक को गैर-NDA दलों के संभावित समर्थन पर भी बड़ा बयान दिया है.
+## यूरोप और रूस
 
-### ['OBC सब-कोटा और...', राहुल गांधी का निष्पक्ष परिसीमन बिल, 4 प्वाइंट्स में बताया](https://www.abplive.com/news/india/rahul-gandhi-impartial-delimitation-bill-obc-sub-quota-explained-in-four-points-3220732)
-*ABP Live (India)* - Nov 28, 23:12 IST (iso: 2026-11-28T17:42:35+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/28/6af27d3cdbcfb91ffb576d75314d479b1795886769072708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [रूस के हमलों में यूक्रेन के 10 नागरिकों की मौत, मॉस्को का दावा- एक रात में 1200+ यूक्रेनी ड्रोन किए](https://www.amarujala.com/world/russia-ukraine-war-at-least-10-reported-killed-across-ukraine-as-russia-downs-near-record-number-of-drones-2026-11-29)
+*Amar Ujala World* - Nov 29, 12:54 IST (iso: 2026-11-29T07:24:29+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/russia-ukraine-war-at-least-10-reported-killed-across-ukraine-as-russia-downs-near-record-number-of_814206143c20ac1c7f61af602cddce37.jpeg?w=1200&dpr=1.0 -->
 
-राहुल गांधी ने परिसीमन बिल को लोकसभा की सीटों को 850 करने का प्रयास बताया। उन्होंने आरोप लगाया कि यह निर्वाचन क्षेत्रों को मनमाने तरीके से बदलने की छूट देता है। संसद के विशेष सत्र से ठीक पहले लोकसभा में नेता प्रतिपक्ष राहुल गांधी ने शनिवार को प्रेस कॉन्फ्रेंस में केंद्र सरकार के प्रस्तावित परिसीमन बिल को लेकर हमला बोला है.
+रूसी हमलों में यूक्रेन के दस नागरिक मारे गए। मॉस्को का दावा है कि उसने एक रात में 1200 से अधिक ड्रोन गिराए। यह संख्या रिकॉर्ड के करीब है। रूस के हमलों में यूक्रेन के 10 नागरिकों की मौत, मॉस्को का दावा- एक रात में 1200+ यूक्रेनी ड्रोन किए।
 
-### [परिसीमन बिल पर नए समीकरण, स्टालिन के समर्थन के बाद अमित शाह के घर DMK सांसदों की बड़ी बैठक](https://www.abplive.com/news/india/dmk-mp-meeting-at-amit-shah-residence-delimitation-bill-2026-mk-stalin-support-3220704)
-*ABP Live (India)* - Nov 28, 21:20 IST (iso: 2026-11-28T15:50:49+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/28/71767374172bd679c8594b92c6fbb7991795879679014708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [रूस के समुद्री दैत्य ने बढ़ाई ट्रंप एंड गैंग की मुसीबत, दिखता भी नहीं, पुतिन का सिपाही देता है गहरा](https://hindi.news18.com/world/europe-russia-deploys-first-nuclear-powered-submarine-perm-in-pacific-ocean-2-ws-l-11019457.html)
+*News18 Hindi (World)* - Nov 29, 05:31 IST (iso: 2026-11-29T00:01:03+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/RUSSIA-PUTIN-2026-10-5015acd4304e0a5cdb170a1128f008c9-1200x800.jpg -->
 
-डीएमके प्रमुख एमके स्टालिन ने परिसीमन बिल का समर्थन किया है। इसके बाद पार्टी के वरिष्ठ सांसदों का दल अमित शाह से मुलाकात कर रहा है। बैठक में कनिमोझी, दयानिधि मारन और टी आर बालू शामिल हैं। यह बैठक केंद्रीय गृहमंत्री के आवास पर हो रही है। परिसीमन बिल पर डीएमके के रुख में आए बड़े बदलाव के बाद सियासी गलियारों में हलचल और तेज हो गई है.
+रूस ने अपनी पहली परमाणु ऊर्जा से चलने वाली पनडुब्बी समुद्र में उतारी है। यह नौका दुश्मनों के लिए चुपचाप खतरा बन सकती है। पुतिन का यह कदम रूस की समुद्री शक्ति को बढ़ाता है। Russia Biggest Threat for World: रूस की ओर से इस बार कुछ ऐसा इंतजाम किया गया है कि समंदर में उसकी बादशाहत के कोई आसपास भी न मंडरा पाए.
 
-### [तिरुप्परनकुंद्रम पहाड़ी पर एक तरफ दीपथून पर जला दीप, दूसरी तरफ दरगाह में पढ़ी गई नमाज](https://www.abplive.com/news/india/on-tirupparankundram-hill-lamp-lit-at-deepathoon-while-namaz-were-offered-at-the-dargah-also-3220661)
-*ABP Live (India)* - Nov 28, 19:35 IST (iso: 2026-11-28T14:05:23+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/28/4a8694afce7d8c7c1f731078291f7da817958731287431484_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [रोक दी गई हजारों लोगों की पेंशन, आनन-फानन में सरकार का बड़ा ऐलान, मंथ एंड में गवर्नमेंट सिस्टम पर](https://hindi.news18.com/world/britain-cyber-attack-hits-pensions-and-benefits-portals-as-uk-dwp-confirms-government-warning-issued-11019610.html)
+*News18 Hindi (World)* - Nov 28, 23:16 IST (iso: 2026-11-28T17:46:48+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/UK-Cyber-Attack-2026-11-8d07e90d2d68928b22c07756fb5e79fe-1200x800.jpg -->
 
-तिरुप्परनकुंद्रम पहाड़ी पर सुप्रीम कोर्ट के आदेश के दिन 100 से अधिक मुस्लिम श्रद्धालुओं ने नमाज अदा की। वे हजरत सुल्तान सिकंदर बादशाह औलिया दरगाह पर एकत्र हुए। उसी दिन कोर्ट ने दीपथून पर दीप प्रज्वलन का आदेश दिया था। तिरुप्परनकुंद्रम पहाड़ी स्थित दरगाह में मुस्लिम समुदाय के लोगों ने इबादत की है. यह इबादत उसी दिन हुई जिस दिन सुप्रीम कोर्ट ने कोर्ट की अवमानना के बाद फिरसे दीपथून पर दीप प्रज्ज्वलन का आदेश दिया था.
+ब्रिटेन के DWP पर साइबर हमले से स्टेट पेंशन और यूनिवर्सल क्रेडिट सेवाएं ठप हो गईं। लाखों लोगों को लॉगिन और भुगतान में दिक्कत हुई। सरकार ने नियमित भुगतान जारी रहने का आश्वासन दिया। ब्रिटेन के वर्क एंड पेंशन डिपार्टमेंट यानी DWP ने मान लिया है कि उसके सिस्टम पर साइबर हमला हुआ है. इससे स्टेट पेंशन, यूनिवर्सल क्रेडिट और पीआईपी जैसी ऑनलाइन सेवाएं ठप पड़ गईं.
 
-### ['2024 का चुनाव फेक तो राहुल दें इस्तीफा', BJP का पलटवार, बोली- वोट चोरी का नहीं दिया सबूत](https://www.abplive.com/news/india/bjp-ravi-shankar-prasad-reply-rahul-gandhi-resign-on-delimitation-bill-vote-chori-3220669)
-*ABP Live (India)* - Nov 28, 19:25 IST (iso: 2026-11-28T13:55:49+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/28/183b96ceb4fb129b7b3895ee1a97a78d1795873967609708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+---
 
-बीजेपी नेता रविशंकर प्रसाद ने राहुल गांधी के परिसीमन बिल पर बयान का पलटवार किया। उन्होंने कहा कि अगर 2024 का चुनाव फेक था तो राहुल गांधी इस्तीफा दें। प्रसाद ने कांग्रेस को महिला विरोधी और अराजकता फैलाने वाला बताया। परिसीमन बिल पर लोकसभा में नेता प्रतिपक्ष राहुल गांधी के बयान पर बीजेपी ने पलटवार किया है. बीजेपी नेता रविशंकर प्रसाद ने कहा कि राहुल गांधी का बयान अराजकता और हताशा से भरा हुआ है.
+## एशिया-प्रशांत
+
+### [भारत-कनाडा संबंधों को मिलेगी रफ्तार?: सीईपीए पर मंथन तेज, 2030 तक $70 अरब का लक्ष्य; क्या बोलीं](https://www.amarujala.com/world/india-canada-business-ties-will-gain-new-momentum-cepa-talks-intensify-with-a-70-billion-target-set-for-2030-2026-11-29)
+*Amar Ujala Breaking* - Nov 29, 12:23 IST (iso: 2026-11-29T06:53:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/04/india-canada-trade-talks_258bb5693687511c3e00e8563face374.jpeg?w=1200&dpr=1.0 -->
+
+भारत और कनाडा सीईपीए पर बातचीत तेज कर रहे हैं। दोनों देशों ने 2030 तक 70 अरब डॉलर के व्यापार का लक्ष्य रखा है। विदेश मंत्री ने इस पर टिप्पणी की। भारत-कनाडा संबंधों को मिलेगी रफ्तार?: सीईपीए पर मंथन तेज, 2030 तक $70 अरब का लक्ष्य; क्या बोलीं विदेश मंत्री?
+
+### [सीके नायडू ने बल्ले से लिखी नई इबारत, मुंबई में खेली थी यादगार पारी](https://www.amarujala.com/columns/opinion/indian-cricket-s-first-superstar-ck-naidu-wrote-a-new-chapter-with-bat-played-a-memorable-innings-in-mumbai-2026-11-29)
+*Amar Ujala National* - Nov 29, 05:23 IST (iso: 2026-11-28T23:53:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/indian-crickets-first-superstar-ck-naidu-wrote-a-new-chapter-with-bat-played-a-memorable-innings_c4ed6be60832728349b8f81ad6c60590.jpeg?w=1200&dpr=1.0 -->
+
+सीके नायडू ने मुंबई में एमसीसी के खिलाफ यादगार पारी खेली थी। उन्हें भारतीय क्रिकेट के पहले सुपरस्टार माना जाता है। उनकी यह पारी इतिहास में दर्ज है। सीके नायडू ने बल्ले से लिखी नई इबारत, मुंबई में खेली थी यादगार पारी।
+
+### [छह दिन तक 10 राज्यों में बारिश के आसार, बर्फबारी बढ़ाएगी ठिठुरन; दिल्ली में आज सुबह हल्का कोहरा](https://www.amarujala.com/delhi-ncr/weather-update-rain-expected-in-10-states-over-the-next-six-days-2026-11-29)
+*Amar Ujala Breaking* - Nov 29, 03:03 IST (iso: 2026-11-28T21:33:02+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/1_bee0050b207c3413764571e56f33cce9.jpeg?w=1200&dpr=1.0 -->
+
+मौसम विभाग ने अगले छह दिनों में 10 राज्यों में बारिश का अनुमान जताया है। बर्फबारी से ठिठुरन बढ़ेगी। दिल्ली में आज सुबह हल्का कोहरा छाया रहेगा। मौसम विभाग ने अगले छह दिनों के दौरान 10 राज्यों और केंद्रशासित प्रदेशों में बारिश का अनुमान लगाया है। छह दिन तक 10 राज्यों में बारिश के आसार, बर्फबारी बढ़ाएगी ठिठुरन; दिल्ली में आज सुबह हल्का कोहरा।
+
+### [दिल्ली विधानसभा में 70 से बढ़कर 105 हो सकती हैं सीटें, बदलेगा सियासी समीकरण, नई चुनौतियां भी](https://www.amarujala.com/delhi-ncr/after-delimitation-number-of-seats-in-delhi-legislative-assembly-could-increase-from-70-to-105-2026-11-29)
+*Amar Ujala Breaking* - Nov 29, 02:50 IST (iso: 2026-11-28T21:20:46+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/1_22c74cfc3d51b8ad65208fa2cb1328c9.jpeg?w=1200&dpr=1.0 -->
+
+परिसीमन के बाद दिल्ली विधानसभा की सीटें 70 से बढ़कर 105 हो सकती हैं। इससे राजनीतिक समीकरण बदलेंगे और नई चुनौतियां सामने आएंगी। परिसीमन के बाद दिल्ली विधानसभा की मौजूदा 70 सीटें बढ़कर 105 होने का अनुमान है। दिल्ली विधानसभा में 70 से बढ़कर 105 हो सकती हैं सीटें, बदलेगा सियासी समीकरण, नई चुनौतियां भी।
+
+### ['2047 तक विकसित और शक्तिशाली भारत का लक्ष्य': रक्षा मंत्री बोले- एनडीए के कैडेट देश की सुरक्षा का](https://www.amarujala.com/india-news/rajnath-singh-says-nda-cadets-security-shield-in-151st-course-passing-out-parade-khadakwasla-pune-2026-11-29)
+*Amar Ujala Breaking* - Nov 29, 01:03 IST (iso: 2026-11-28T19:33:58+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/rajanatha-saha-rakashha-matara_9975651e2d90e724e1ca10bdf563f64f.jpeg?w=1200&dpr=1.0 -->
+
+रक्षा मंत्री राजनाथ सिंह ने 151वीं कोर्स पासिंग आउट परेड में भाग लिया। उन्होंने 2047 तक विकसित और शक्तिशाली भारत बनाने का लक्ष्य दोहराया। '2047 तक विकसित और शक्तिशाली भारत का लक्ष्य': रक्षा मंत्री बोले- एनडीए के कैडेट देश की सुरक्षा का।
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [कैलिफोर्निया में आया भूकंप, कोई नुकसान नहीं; म्यांमार में स्कूल पर हवाई हमला, 30 लोगों की मौत](https://www.amarujala.com/world/world-updates-of-28-nov-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-11-29)
+*Amar Ujala World* - Nov 29, 03:23 IST (iso: 2026-11-28T21:53:11+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+
+कैलिफोर्निया में तीव्रता 5.0 का भूकंप आया, लेकिन कोई नुकसान नहीं हुआ। म्यांमार में स्कूल पर हुए हवाई हमले में 30 लोगों की मौत हो गई। कैलिफोर्निया में आया भूकंप, कोई नुकसान नहीं; म्यांमार में स्कूल पर हवाई हमला, 30 लोगों की मौत।
+
+### [नाइजीरिया में भारत को मिला 'स्पेस डिप्लोमेसी अवॉर्ड', चंद्रयान-3 की सफलता के लिए इसरो सम्मानित](https://www.amarujala.com/world/india-receives-space-diplomacy-award-in-nigeria-isro-honored-for-the-success-of-chandrayaan-3-2026-11-29)
+*Amar Ujala World* - Nov 29, 01:27 IST (iso: 2026-11-28T19:57:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/29/abja-ma-bharataya-ucacayaga_19e1f73fdb839115811a7cc5785d489e.jpeg?w=1200&dpr=1.0 -->
+
+नाइजीरिया में भारत को 'स्पेस डिप्लोमेसी अवॉर्ड' मिला है। इसरो को चंद्रयान-3 की सफलता के लिए यह सम्मान प्रदान किया गया। नाइजीरिया में भारत को मिला 'स्पेस डिप्लोमेसी अवॉर्ड', चंद्रयान-3 की सफलता के लिए इसरो सम्मानित।
 
 ---
 
@@ -115,62 +171,6 @@ DMK सांसदों ने अमित शाह से मुलाक�
 <!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/Monster-Typhoon-2026-11-9ee8373b61b94c0291b35c107c848191-1200x800.jpg -->
 
 अमेरिका के पूर्वी तट पर तेज तूफान ने न्यू जर्सी, न्यूयॉर्क और वर्जीनिया में आपातकालीन स्थिति घोषित करवाई। 1.60 लाख से अधिक घरों की बिजली गुल हो गई और सड़कों को नुकसान पहुंचा। अमेरिका में थैंक्सगिविंग के वक्त पूर्वी तट पर आए तेज तूफान ने भारी तबाही मचाई है. तेज हवाओं और बाढ़ से कई इलाकों का बुरा हाल है.
-
----
-
-## यूरोप और रूस
-
-### [रोक दी गई हजारों लोगों की पेंशन, आनन-फानन में सरकार का बड़ा ऐलान, मंथ एंड में गवर्नमेंट सिस्टम पर](https://hindi.news18.com/world/britain-cyber-attack-hits-pensions-and-benefits-portals-as-uk-dwp-confirms-government-warning-issued-11019610.html)
-*News18 Hindi (World)* - Nov 28, 23:16 IST (iso: 2026-11-28T17:46:48+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/UK-Cyber-Attack-2026-11-8d07e90d2d68928b22c07756fb5e79fe-1200x800.jpg -->
-
-ब्रिटेन के DWP पर साइबर हमले से स्टेट पेंशन और यूनिवर्सल क्रेडिट सेवाएं ठप हो गईं। लाखों लोगों को लॉगिन और भुगतान में दिक्कत हुई। सरकार ने नियमित भुगतान जारी रहने का आश्वासन दिया। ब्रिटेन के वर्क एंड पेंशन डिपार्टमेंट यानी DWP ने मान लिया है कि उसके सिस्टम पर साइबर हमला हुआ है. इससे स्टेट पेंशन, यूनिवर्सल क्रेडिट और पीआईपी जैसी ऑनलाइन सेवाएं ठप पड़ गईं.
-
-### [अभी-अभी आया 6.7 तीव्रता का भूकंप, घर-ऑफिस से निकलकर भागे लोग, रिंग ऑफ फायर में मची हलचल](https://hindi.news18.com/world/europe-earthquake-news-today-6-point-7-magnitude-earthquake-strikes-russia-kamchatka-near-yelizovo-tremors-hit-pacific-ring-of-fire-11019476.html)
-*News18 Hindi (World)* - Nov 28, 21:55 IST (iso: 2026-11-28T16:25:37+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/earthquake-india-3-2026-11-35f689d724905c5b5e337d987251b62d-1200x800.jpg -->
-
-रूस के कामचटका प्रायद्वीप के येलिजोवो के पास 28 नवंबर को 6.7 तीव्रता का भूकंप आया। झटका 188 से 205 किलोमीटर गहराई पर महसूस हुआ। डर के मारे लोग घरों और दफ्तरों से बाहर निकल आए। रिंग ऑफ फायर क्षेत्र में हलचल मच गई। 28 नवंबर की शाम को रूस के एकदम छोर वाले पूर्वी इलाके में भूकंप आया. ये झटका कामचटका प्रायद्वीप के येलिजोवो के पास महसूस किया गया.
-
-### [रात भर हर 15 मिनट में बजती हैं चर्च की 6 घंटियां, 84 साल पुरानी परंपरा, रोकने को वोटिंग हुई तो हार](https://hindi.news18.com/world/europe-france-town-church-bells-ring-every-15-minutes-each-night-11019444.html)
-*News18 Hindi (World)* - Nov 28, 20:43 IST (iso: 2026-11-28T15:13:30+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/France-Church-Bells-AI-2026-11-e007a05737ff1d5cadbddc695364efa7-1200x800.jpg -->
-
-फ्रांस के एक शहर में 1942 से हर 15 मिनट में चर्च की घंटियां बजती हैं। रात 10 से सुबह 7 बजे तक ये 726 बार गूंजती हैं। नए निवासियों ने शोर की शिकायत की थी। 5515 आबादी वाले शहर में वोटिंग में 749 लोगों ने हिस्सा लिया। तीन-चौथाई ने परंपरा जारी रखने का फैसला किया। फ्रांस के एक शहर में चर्च की घंटियों को लेकर अनोखा विवाद छिड़ गया है.
-
-### [ट्रंप के दामाद बन गए ‘शकुनी’, इस देश में प्रधानमंत्री के खिलाफ शुरू हो गई ‘महाभारत’](https://hindi.news18.com/world/europe-albania-protests-turn-violent-in-tirana-thousands-demand-pm-edi-rama-resign-amid-jared-kushner-resort-row-11019412.html)
-*News18 Hindi (World)* - Nov 28, 20:19 IST (iso: 2026-11-28T14:49:56+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/Albania-Protests-2026-11-1307b1c5a515b4b92c3dcfba749eef74-1200x800.jpg -->
-
-तिराना में अल्बानिया की 114वीं आजादी जयंती पर हजारों लोगों ने प्रधानमंत्री एडी रामा के इस्तीफे की मांग की। प्रदर्शनकारियों ने जेरेड कुशनर से जुड़े लक्जरी परियोजना के विरोध में 'फ्लेमिंगो मूवमेंट' शुरू की थी। इस दौरान पुलिस और प्रदर्शनकारियों के बीच झड़पें हुईं। अल्बानिया की राजधानी तिराना में आजादी की 114वीं सालगिरह पर बड़ा बवाल हुआ. सरकार के खिलाफ प्रदर्शन के दौरान जमकर हंगामा और झड़पें हुईं, हजारों लोग सड़कों पर उतरे और पीएम एडी रामा का इस्तीफा मांगने लगे.
-
-### [2000 साल पहले जहां काने राजा ने दबाया था खजाना वहां चल रही थी खुदाई, अचानक आने लगी ठक-ठक की आवाज](https://hindi.news18.com/news/ajab-gajab/viral-archaeologists-uncover-2000-year-old-gallic-coins-sacred-site-clues-and-skull-fragments-in-france-dig-khazana-found-11019317.html)
-*News18 Hindi (World)* - Nov 28, 19:48 IST (iso: 2026-11-28T14:18:02+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/Archaeologists-Uncover-2000-Year-Old-Gallic-Coins-2026-11-1092c467fe6c14f2bb96ff13f97574d8-1200x800.jpg -->
-
-फ्रांस के ब्यूर इलाके में सिगियो प्रोजेक्ट से जुड़ी खुदाई में 2000 साल पुराने लकड़ी के ढांचे के निशान मिले। साथ में 28 गॉलिक सिक्के, धातु का पहिया और खोपड़ी के टुकड़े बरामद हुए। इन सिक्कों की कला फिलिप द्वितीय के युग से जुड़ी मानी जा रही है। उत्तर-पूर्वी फ्रांस के ब्यूर इलाके में सिगियो प्रोजेक्ट से पहले खुदाई चल रही थी.
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [नेतन्याहू ने खुद आइजनकोट को थमा दी प्रधानमंत्री की कुर्सी, दरियादिली या सत्ता में रहने का नया](https://hindi.news18.com/world/middle-east-netanyahu-offers-to-be-alternate-pm-under-gadi-eisenkot-in-israel-unity-government-push-israel-politics-twist-11019552.html)
-*News18 Hindi (World)* - Nov 28, 22:41 IST (iso: 2026-11-28T17:11:06+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/Netanyahu-Offers-to-Be-Alternate-PM-Under-Gadi-Eisenkot-2026-11-e6337ca7764e2685f97f1715df5aa8cf-1200x800.jpg -->
-
-इजरायल में नेतन्याहू ने राष्ट्रीय एकता सरकार के लिए प्रस्ताव रखा है। इसमें यशर पार्टी के गादी आइजनकोट पहले प्रधानमंत्री बनेंगे। नेतन्याहू शुरुआत में वैकल्पिक प्रधानमंत्री की भूमिका संभालेंगे। वित्त मंत्री स्मोट्रिच ने इसे ईमानदार कदम बताया है। इजरायल की राजनीति में बड़ा उलटफेर हुआ है. पीएम बेंजामिन नेतन्याहू ने नया दांव चला है. उन्होंने राष्ट्रीय एकता सरकार के लिए बड़ी पेशकश की है.
-
-### [मिडिल-ईस्ट में फिर बढ़ा तनाव, ईरान ने इराक को दी ट्रंप से दूर रहने की चेतावनी, कहा- अमेरिका का](https://www.patrika.com/world-news/iran-warns-iraq-against-donald-trump-21100316)
-*Patrika (World)* - Nov 28, 18:36 IST (iso: 2026-11-28T13:06:48+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/11/Donald-Trump_0d3bb6.webp -->
-
-ईरान के सर्वोच्च नेता के सलाहकार मोहम्मद मुखबर ने इराक को अमेरिका के साथ नजदीकियों से दूर रहने की चेतावनी दी है। यह कदम दोनों देशों के बढ़ते संबंधों के बीच उठाया गया है। इराक और अमेरिका के बीच बढ़ी नजदीकियों से ईरान की बेचैनी बढ़ गई है। इस बीच, ईरान के सर्वोच्च नेता के सलाहकार मोहम्मद मुखबर ने इराक को अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के करीब जाने को लेकर आगाह किया है।
-
-### [यमन के दक्षिणी तट पर बड़ी वारदात: हथियारबंद हमलावरों ने कार्गो शिप किया हाईजैक](https://www.patrika.com/world-news/gulf-of-aden-cargo-ship-hijacked-yemen-ukmto-21100263)
-*Patrika (World)* - Nov 28, 18:24 IST (iso: 2026-11-28T12:54:12+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/11/Ship-Hijacking.webp -->
-
-यमन के दक्षिणी तट पर बलहाफ से दक्षिण-पश्चिम में हथियारबंद लोगों ने एक कार्गो जहाज का अपहरण किया। घटना अदन की खाड़ी में हुई, जहाँ जहाज पर अनधिकृत रूप से चढ़ाई की गई। Cargo Ship Hijacked: यूनाइटेड किंगडम मैरीटाइम ट्रेड ऑपरेशंस (UKMTO) के अनुसार, शनिवार को यमन के दक्षिणी तट के पास अदन की खाड़ी में हथियारबंद लोगों ने एक मालवाहक जहाज (कार्गो शिप) का अपहरण कर लिया।
 
 ---
 
