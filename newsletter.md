@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** November 29, 2026 05:39 IST
+**Updated:** November 29, 2026 13:33 IST
 
 ---
 
@@ -27,6 +27,18 @@ UNHCR reports that deep funding cuts are weakening protection for refugees and s
 <!-- image: https://images.pexels.com/photos/5428836/pexels-photo-5428836.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group analysts discussed the deployment of Algerian troops in Niger. They examined how this military presence affects regional security balances. The conversation highlighted shifting dynamics in the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
+
+### [UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry](https://www.thehindu.com/news/international/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-barred-her-entry/article71756850.ece)
+*The Hindu (International)* - Nov 29, 08:57 IST (iso: 2026-11-29T03:27:48+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/bdsf45/article71756854.ece/alternates/LANDSCAPE_1200/2026-11-28T171155Z_1809976189_RC25XOA5J4JG_RTRMADP_3_COSTA-RICA-UNITED-NATIONS-ALBANESE-MEXICO.JPG -->
+
+UN rapporteur Francesca Albanese arrived in Mexico after Costa Rica denied her entry. The Central American nation has shifted rightward and deepened ties with Washington, which sanctioned her in 2025 for criticizing U. S. and Israeli policies in Gaza. Costa Rica has joined several Latin American countries in a rightward ​political shift and deepening ties with Washington, which gives military aid to Israel and sanctioned Ms.
+
+### [Iran urges Iraq to reject U.S. interference in cross-border trade](https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece)
+*The Hindu (International)* - Nov 29, 08:15 IST (iso: 2026-11-29T02:45:42+00:00)
+<!-- image: https://th-i.thgim.com/public/news/national/7meypz/article71756788.ece/alternates/LANDSCAPE_1200/iStock-1199877248.jpg -->
+
+Iran urged Iraq to reject U. S. demands to close most border crossings with Tehran. Washington asked Baghdad to keep only two crossings open as part of a broader strategy to increase economic pressure on the Iranian government. The U. S. Treasury has asked Iraq to close ‌all border crossings with Iran ​except for two as part of Washington's policy ⁠of increasing economic pressure ⁠on Tehran, Iraqi Foreign Minister Fuad ‌Hussein said earlier this month.
 
 ### [Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer](https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece)
 *The Hindu (International)* - Nov 29, 03:44 IST (iso: 2026-11-28T22:14:07+00:00)
@@ -88,11 +100,33 @@ UN aid chief Tom Fletcher arrived in Yemen to warn that the war blocks access to
 
 Iraqi forces entered Jurf al-Sakhar on 20 November to displace Kata’ib Hizbollah. Prime Minister Ali al-Zaidi restored state authority in the area. Crisis Group expert Lahib Higel detailed the circumstances enabling this military operation. On 20 November, Iraqi government forces entered Jurf al-Sakhar, a stronghold of the Iran-backed group Kata’ib Hizbollah. In this Q&A, Crisis Group expert Lahib Higel explains the circumstances that allowed Prime Minister Ali al-Zaidi to restore state authority in this area.
 
-### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
-*International Crisis Group* - Nov 20, 05:30 IST (iso: 2026-11-20T00:00:00+00:00)
-<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+---
 
-Crisis Group publishes a weekly bulletin tracking active conflicts and emerging crises worldwide. The report highlights specific hotspots where field analysts are monitoring developments. It covers both under-reported trends and major headline events. The publication explains why each situation matters and outlines potential actions. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
+## Asia-Pacific
+
+### [Chips, China, espionage: Nvidia boss to face scrutiny from US Congress](https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496)
+*Channel News Asia* - Nov 29, 12:12 IST (iso: 2026-11-29T06:42:07+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--6RKLsb9P--/c_crop,h_450,w_800,x_0,y_42/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-26T033733Z_1_LYNXNPEMAP07Z_RTROPTP_3_NVIDIA-CEO-ALICE-CHIPS.JPG?itok=yl5GVxk_ -->
+
+Jensen Huang returned to Nvidia leadership eleven days after resigning over personal scandals, including a relationship with a suspected Chinese spy. The rapid reinstatement has triggered congressional demands for answers and stricter export controls on advanced AI chips. The reinstatement of Jensen Huang, just 11 days after he resigned over multiple affairs - including one with a suspected Chinese spy - has intensified demands for answers and tougher export controls on powerful AI chips.
+
+### [Meet the 5-year-old traditional martial art star who charmed Indonesia's President Prabowo](https://www.channelnewsasia.com/asia/ujang-zhafran-pencak-silat-prabowo-6589276)
+*Channel News Asia* - Nov 29, 07:30 IST (iso: 2026-11-29T02:00:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--GHkSsbW---/c_crop,h_810,w_1440,x_0,y_74/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/28/ujang_zhafran_2_0.png?itok=RaudgymL -->
+
+Five-year-old pencak silat practitioner Ujang Zhafran went viral after sitting with Indonesian President Prabowo Subianto at a National Teachers’ Day event. His father shared details about the boy’s martial arts talent and a medical condition affecting his physical growth. The father of young pencak silat star Ujang Zhafran shares the story of his son’s talent and the medical condition affecting his growth, after a video went viral of the little boy sitting with Indonesian President Prabowo Subianto at the National Teachers’ Day celebration.
+
+### [Bangladesh garment workers protest wages despite police crackdown](https://asiatimes.com/2026/11/bangladesh-garment-workers-protest-wages-despite-police-crackdown/)
+*Asia Times* - Nov 28, 04:36 IST (iso: 2026-11-27T23:06:38+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/202611asia_bangladesh_garment-protest-copy.jpg -->
+
+Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum wage increase as insufficient for rising living costs. Police used less-lethal weapons to disperse the protests. The demonstrations continued this week despite the crackdown. Bangladeshi garment workers continued protesting this week after rejecting a government-approved minimum-wage increase they contend is inadequate to meet the soaring cost of living, with police attacking demonstrators with “less lethal” weapons to disperse them.
+
+### [Threat from China looms large over Taiwan’s local elections](https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections)
+*The Guardian* - Nov 27, 06:30 IST (iso: 2026-11-27T01:00:49+00:00)
+<!-- image: https://i.guim.co.uk/img/media/46917c80b05c42e1fe661080ca09495a31ff79a7/387_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=fe609d22179f2bf0a6ec3accbe60b685 -->
+
+Taiwanese voters elect local officials on Saturday. The results will determine the ruling Democratic Progressive Party's political standing. Chinese authorities warn of potential interference in the process. The vote shapes the party's future global relationships. Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling partyTaiwanese voters go to the polls on Saturday in closely watched local elections that will shape the fortunes of the ruling Democratic Progressive party (DPP) as it navigates an increasingly precarious set of relationships on the global stage. Saturday’s vote will choose mayors, council me.
 
 ---
 
@@ -103,12 +137,6 @@ Crisis Group publishes a weekly bulletin tracking active conflicts and emerging 
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/11/AI-Hong-Kong.jpg -->
 
 Hong Kong is trading data center capacity for AI capital power. This strategy contrasts with Southeast Asia, where server shipment halts and credit reviews have frozen multi-billion dollar infrastructure projects. The city is pivoting to secure funding despite losing ground in the regional AI infrastructure race. While Southeast Asia’s multi-billion-dollar data-center buildout freezes under the combined weight of US server-shipment halts and bank credit reviews, Hong Kong appears at first glance to have already lost the regional artificial intelligence infrastructure race.
-
-### [Pipe dream? Why China is in no rush to seal major gas pipeline deal with Russia](https://www.channelnewsasia.com/east-asia/china-russia-gas-pipeline-power-baikal-6574196)
-*Channel News Asia* - Nov 29, 03:40 IST (iso: 2026-11-28T22:10:12+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--amfGBQgO--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/23/sequence-01.00_20_33_16.still001.png?itok=RqEOj3lw -->
-
-China is not rushing to seal a major gas pipeline deal with Russia. The proposed Power of Baikal pipeline would carry gas via Mongolia. Years of talks have not produced an agreement. Businesses in border cities await clarity on potential new opportunities. Formerly known as Power of Siberia 2, the proposed Power of Baikal pipeline would carry Russian gas to China via Mongolia, but a deal remains elusive despite years of talks.
 
 ### [Trump Urges Putin To 'Pull Back' Aggression In Europe As US Delays Troop Posture Review](https://www.rferl.org/a/trump-putin-europe-ukraine-russia-aggression/33906739.html)
 *Radio Free Europe / Liberty* - Nov 27, 06:24 IST (iso: 2026-11-27T00:54:58+00:00)
@@ -143,28 +171,6 @@ The Trump administration has taken de facto control of Venezuela’s oil trade. 
 <!-- image: https://i.guim.co.uk/img/media/40a4ae9535efbf4e2e92828a92fd318c8de2bbaf/315_0_3177_2542/master/3177.jpg?width=140&quality=85&auto=format&fit=max&s=b94ff5c87091037211c992dee3e2af2f -->
 
 Rivers overflowed in northern Peru and coastal Ecuador on Saturday. Powerful El Niño storms caused water rescues, evacuations, and road closures. At least 34 people have died in Ecuador from weeks of downpours. Forecasters warn of continued heavy rain across the region. Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rainRivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region. The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colombia into northern.
-
----
-
-## Asia-Pacific
-
-### [Airstrike on Myanmar wedding venue kills around 20, say witnesses](https://www.thehindu.com/news/international/airstrike-on-myanmar-wedding-venue-kills-around-20-say-witnesses/article71755393.ece)
-*The Hindu (International)* - Nov 28, 22:24 IST (iso: 2026-11-28T16:54:11+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/xtyx93/article71755454.ece/alternates/LANDSCAPE_1200/Myanmar-militarGJ5FLK9AG.3.jpg.jpg -->
-
-An airstrike hit a wedding venue in Myanmar, killing around 20 people according to witnesses. The attack occurred amid the ongoing civil war that began after the 2021 military coup. Monitoring group ACLED reports that more than 100,000 people have died on all sides since the conflict started. The strike highlights the continued danger to civilians in areas where fighting persists.
-
-### [Bangladesh garment workers protest wages despite police crackdown](https://asiatimes.com/2026/11/bangladesh-garment-workers-protest-wages-despite-police-crackdown/)
-*Asia Times* - Nov 28, 04:36 IST (iso: 2026-11-27T23:06:38+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/202611asia_bangladesh_garment-protest-copy.jpg -->
-
-Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum wage increase as insufficient for rising living costs. Police used less-lethal weapons to disperse the protests. The demonstrations continued this week despite the crackdown. Bangladeshi garment workers continued protesting this week after rejecting a government-approved minimum-wage increase they contend is inadequate to meet the soaring cost of living, with police attacking demonstrators with “less lethal” weapons to disperse them.
-
-### [Threat from China looms large over Taiwan’s local elections](https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections)
-*The Guardian* - Nov 27, 06:30 IST (iso: 2026-11-27T01:00:49+00:00)
-<!-- image: https://i.guim.co.uk/img/media/46917c80b05c42e1fe661080ca09495a31ff79a7/387_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=fe609d22179f2bf0a6ec3accbe60b685 -->
-
-Taiwanese voters elect local officials on Saturday. The results will determine the ruling Democratic Progressive Party's political standing. Chinese authorities warn of potential interference in the process. The vote shapes the party's future global relationships. Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling partyTaiwanese voters go to the polls on Saturday in closely watched local elections that will shape the fortunes of the ruling Democratic Progressive party (DPP) as it navigates an increasingly precarious set of relationships on the global stage. Saturday’s vote will choose mayors, council me.
 
 ---
 
