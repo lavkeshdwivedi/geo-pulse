@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** November 29, 2026 13:33 IST
+**Updated:** November 29, 2026 22:46 IST
 
 ---
 
@@ -28,23 +28,11 @@ UNHCR reports that deep funding cuts are weakening protection for refugees and s
 
 Crisis Group analysts discussed the deployment of Algerian troops in Niger. They examined how this military presence affects regional security balances. The conversation highlighted shifting dynamics in the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
 
-### [UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry](https://www.thehindu.com/news/international/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-barred-her-entry/article71756850.ece)
-*The Hindu (International)* - Nov 29, 08:57 IST (iso: 2026-11-29T03:27:48+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/bdsf45/article71756854.ece/alternates/LANDSCAPE_1200/2026-11-28T171155Z_1809976189_RC25XOA5J4JG_RTRMADP_3_COSTA-RICA-UNITED-NATIONS-ALBANESE-MEXICO.JPG -->
+### [Pakistan troops sent to Saudi Arabia to bolster defence ties](https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece)
+*The Hindu (International)* - Nov 29, 14:20 IST (iso: 2026-11-29T08:50:25+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/ftqnku/article71757200.ece/alternates/LANDSCAPE_1200/2026-11-28T164621Z_1968645128_RC24XOALSPT3_RTRMADP_3_SAUDI-DEFENCE-AGREEMENT.JPG -->
 
-UN rapporteur Francesca Albanese arrived in Mexico after Costa Rica denied her entry. The Central American nation has shifted rightward and deepened ties with Washington, which sanctioned her in 2025 for criticizing U. S. and Israeli policies in Gaza. Costa Rica has joined several Latin American countries in a rightward ​political shift and deepening ties with Washington, which gives military aid to Israel and sanctioned Ms.
-
-### [Iran urges Iraq to reject U.S. interference in cross-border trade](https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece)
-*The Hindu (International)* - Nov 29, 08:15 IST (iso: 2026-11-29T02:45:42+00:00)
-<!-- image: https://th-i.thgim.com/public/news/national/7meypz/article71756788.ece/alternates/LANDSCAPE_1200/iStock-1199877248.jpg -->
-
-Iran urged Iraq to reject U. S. demands to close most border crossings with Tehran. Washington asked Baghdad to keep only two crossings open as part of a broader strategy to increase economic pressure on the Iranian government. The U. S. Treasury has asked Iraq to close ‌all border crossings with Iran ​except for two as part of Washington's policy ⁠of increasing economic pressure ⁠on Tehran, Iraqi Foreign Minister Fuad ‌Hussein said earlier this month.
-
-### [Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer](https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece)
-*The Hindu (International)* - Nov 29, 03:44 IST (iso: 2026-11-28T22:14:07+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/46g20m/article71755764.ece/alternates/LANDSCAPE_1200/Netanyahu-and-EGEHGR6I7O.3.jpg.jpg -->
-
-Gadi Eisenkot and Benjamin Netanyahu will hold coalition talks on November 29. This follows a rotating prime minister offer. Eisenkot currently has 36 lawmakers from the Democrats and Israel Beiteinu. That falls short of the 61 seats needed for a majority in the 120-seat parliament. Yashar has so far agreed coalition deals with the left-leaning Democrats and the right-wing Israel Beiteinu party.
+Pakistan deployed troops to Saudi Arabia following the Makkah Defence Alliance meeting in Islamabad. The military confirmed the deployment on November 29. This move strengthens bilateral defense cooperation between the two nations. A send-off ceremony took place on November 29, a day after the Makkah Defence Alliance's top decision-making body met in Islamabad, according to a statement issued by the Inter-Services Public Relations (ISPR), the media wing of the military.
 
 ### [Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis](https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown)
 *The Guardian* - Nov 28, 21:30 IST (iso: 2026-11-28T16:00:44+00:00)
@@ -76,12 +64,6 @@ Lana Nusseibeh, the US and Russia-backed UN secretary general candidate, is tour
 
 Retired US Navy rear admiral Mark Montgomery described an axis of adversaries linking China, Russia, Iran, and North Korea. He argued these nations are coordinating their actions in the Ukraine and Iran conflicts. Montgomery sees their cooperation as a growing strategic challenge for Washington. Mark Montgomery, a retired US Navy rear admiral and a senior fellow at the Foundation for Defense of Democracies (FDD), spoke to RFE/RL about the conflicts in Ukraine and Iran, which he described as connected by an "axis of adversaries" comprising China, Russia, Iran, and North Korea.
 
-### [Girl's Death Reignites Scrutiny Of Femicide In Iran](https://www.rferl.org/a/my-father-will-kill-me-girl-s-death-reignites-scrutiny-of-femicide-in-iran/33905774.html)
-*Radio Free Europe / Liberty* - Nov 25, 21:16 IST (iso: 2026-11-25T15:46:18+00:00)
-<!-- image: https://gdb.rferl.org/7ad0bc6f-a83b-460d-187b-08df407f9918_w1200_h630.jpg -->
-
-Sogand Sayadi, a sixteen-year-old Iranian girl, died on November 14 after allegedly fearing her father would kill her over a romantic relationship. Her father has been arrested for the murder. The case has renewed criticism of Iran's lenient legal framework regarding femicide and the protection of women from domestic violence. Sogand Sayadi, a 16-year-old girl from Iran, allegedly told friends that she feared father would kill her after learned of her romantic relationship.
-
 ### [Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’](https://news.un.org/feed/view/en/story/2026/11/1168875)
 *UN News* - Nov 25, 17:30 IST (iso: 2026-11-25T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_2.jpg/image560x340cropped.jpg -->
@@ -100,37 +82,21 @@ UN aid chief Tom Fletcher arrived in Yemen to warn that the war blocks access to
 
 Iraqi forces entered Jurf al-Sakhar on 20 November to displace Kata’ib Hizbollah. Prime Minister Ali al-Zaidi restored state authority in the area. Crisis Group expert Lahib Higel detailed the circumstances enabling this military operation. On 20 November, Iraqi government forces entered Jurf al-Sakhar, a stronghold of the Iran-backed group Kata’ib Hizbollah. In this Q&A, Crisis Group expert Lahib Higel explains the circumstances that allowed Prime Minister Ali al-Zaidi to restore state authority in this area.
 
----
+### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
+*International Crisis Group* - Nov 20, 05:30 IST (iso: 2026-11-20T00:00:00+00:00)
+<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-## Asia-Pacific
-
-### [Chips, China, espionage: Nvidia boss to face scrutiny from US Congress](https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496)
-*Channel News Asia* - Nov 29, 12:12 IST (iso: 2026-11-29T06:42:07+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--6RKLsb9P--/c_crop,h_450,w_800,x_0,y_42/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-26T033733Z_1_LYNXNPEMAP07Z_RTROPTP_3_NVIDIA-CEO-ALICE-CHIPS.JPG?itok=yl5GVxk_ -->
-
-Jensen Huang returned to Nvidia leadership eleven days after resigning over personal scandals, including a relationship with a suspected Chinese spy. The rapid reinstatement has triggered congressional demands for answers and stricter export controls on advanced AI chips. The reinstatement of Jensen Huang, just 11 days after he resigned over multiple affairs - including one with a suspected Chinese spy - has intensified demands for answers and tougher export controls on powerful AI chips.
-
-### [Meet the 5-year-old traditional martial art star who charmed Indonesia's President Prabowo](https://www.channelnewsasia.com/asia/ujang-zhafran-pencak-silat-prabowo-6589276)
-*Channel News Asia* - Nov 29, 07:30 IST (iso: 2026-11-29T02:00:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--GHkSsbW---/c_crop,h_810,w_1440,x_0,y_74/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/28/ujang_zhafran_2_0.png?itok=RaudgymL -->
-
-Five-year-old pencak silat practitioner Ujang Zhafran went viral after sitting with Indonesian President Prabowo Subianto at a National Teachers’ Day event. His father shared details about the boy’s martial arts talent and a medical condition affecting his physical growth. The father of young pencak silat star Ujang Zhafran shares the story of his son’s talent and the medical condition affecting his growth, after a video went viral of the little boy sitting with Indonesian President Prabowo Subianto at the National Teachers’ Day celebration.
-
-### [Bangladesh garment workers protest wages despite police crackdown](https://asiatimes.com/2026/11/bangladesh-garment-workers-protest-wages-despite-police-crackdown/)
-*Asia Times* - Nov 28, 04:36 IST (iso: 2026-11-27T23:06:38+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/202611asia_bangladesh_garment-protest-copy.jpg -->
-
-Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum wage increase as insufficient for rising living costs. Police used less-lethal weapons to disperse the protests. The demonstrations continued this week despite the crackdown. Bangladeshi garment workers continued protesting this week after rejecting a government-approved minimum-wage increase they contend is inadequate to meet the soaring cost of living, with police attacking demonstrators with “less lethal” weapons to disperse them.
-
-### [Threat from China looms large over Taiwan’s local elections](https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections)
-*The Guardian* - Nov 27, 06:30 IST (iso: 2026-11-27T01:00:49+00:00)
-<!-- image: https://i.guim.co.uk/img/media/46917c80b05c42e1fe661080ca09495a31ff79a7/387_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=fe609d22179f2bf0a6ec3accbe60b685 -->
-
-Taiwanese voters elect local officials on Saturday. The results will determine the ruling Democratic Progressive Party's political standing. Chinese authorities warn of potential interference in the process. The vote shapes the party's future global relationships. Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling partyTaiwanese voters go to the polls on Saturday in closely watched local elections that will shape the fortunes of the ruling Democratic Progressive party (DPP) as it navigates an increasingly precarious set of relationships on the global stage. Saturday’s vote will choose mayors, council me.
+Crisis Group publishes a weekly scan of global conflicts and crises. Field experts highlight under-reported trends and major developments. The report explains why specific hotspots matter to international security. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching. Whether an under-reported trend or a headline-grabbing development, our field experts explain why it matters or what should be done.
 
 ---
 
 ## Europe & Russia
+
+### [As Russia Pounds Ukraine, The Lights Go Out In Kyiv Restaurants](https://www.rferl.org/a/russian-attacks-and-frequent-air-raid-alerts-are-disrupting-shopping-mall-operations-cutting-opening-hours-and-keeping-diners-away-/33905794.html)
+*Radio Free Europe / Liberty* - Nov 29, 13:54 IST (iso: 2026-11-29T08:24:10+00:00)
+<!-- image: https://gdb.rferl.org/d616275e-4a08-4716-beae-e2b6c8d7e6e7_cx0_cy6_cw0_w1200_h630.jpg -->
+
+Russian drone and missile strikes on Ukrainian cities have damaged the local economy. Hospitality venues report a twenty percent drop in customer visits over the past year. Kyiv restaurants face significant financial losses from the ongoing attacks. Russia’s intensified campaign of drone and missile strikes on Ukrainian cities is hitting the economy hard. One area that’s suffering badly is hospitality, with a 20 percent fall in visits to cafes and restaurants over the last year.
 
 ### [Hong Kong trades data center megawatts for AI capital power](https://asiatimes.com/2026/11/hong-kong-trades-data-center-megawatts-for-ai-capital-power/)
 *Asia Times* - Nov 29, 04:52 IST (iso: 2026-11-28T23:22:21+00:00)
@@ -150,21 +116,31 @@ Donald Trump asked Vladimir Putin to stop military aggression in Europe. This de
 
 A notorious prison in central St. Petersburg is being converted into a five-star hotel complex. This project marks the latest example of Russia repurposing historic detention sites. The development erases a significant piece of the country's institutional history. A notorious prison in the heart of St. Petersburg is being developed into five-star hotel complex. It’s the latest example of Russia’s prisons being repurposed, and with it, the loss of a key piece of Russian history.
 
-### [RFE/RL Reporter On Being Hunted By Russian Drones](https://www.rferl.org/a/ukrainian-reporter-on-being-hunted-by-russian-drones/33905817.html)
-*Radio Free Europe / Liberty* - Nov 25, 22:24 IST (iso: 2026-11-25T16:54:27+00:00)
-<!-- image: https://gdb.rferl.org/1912b6cb-8b80-4549-2b11-08df3ee80755_w1200_h630.jpg -->
+---
 
-RFE/RL correspondent Maryan Kushnir detailed how Russian drone strikes have reshaped Ukraine's front line and increased threats to Kyiv. He described surviving a direct attack and the ongoing struggle of families searching for missing relatives. The reporting highlights the persistent danger facing civilians and journalists in the conflict zone. RFE/RL war correspondent Maryan Kushnir describes how drone warfare has transformed Ukraine’s front line, the growing danger of Russian attacks on Kyiv, his own experience of surviving an attack, and the families searching for missing loved ones.
+## Asia-Pacific
+
+### [Afghan Male Students Find Their Clothes And Beards Under Scrutiny](https://www.rferl.org/a/afghanistan-taliban-dress-code-for-male-university-student--kabul-badakhshan/33904959.html)
+*Radio Free Europe / Liberty* - Nov 29, 13:54 IST (iso: 2026-11-29T08:24:01+00:00)
+<!-- image: https://gdb.rferl.org/ca268cea-322f-4c39-a727-bb069aef5a3a_cx0_cy10_cw0_w1200_h630.jpg -->
+
+Afghan men face strict Taliban regulations regarding beards, haircuts, and clothing. Restrictions now cover jeans and T-shirts. Some men refuse to comply with these appearance rules. They express frustration with the expanding scope of the mandates. From beards and haircuts to jeans and T-shirts, Afghan men are facing growing restrictions on what they wear and how they look. Some say they are “fed up” with the Taliban's rules and are refusing to comply.
+
+### [Bangladesh garment workers protest wages despite police crackdown](https://asiatimes.com/2026/11/bangladesh-garment-workers-protest-wages-despite-police-crackdown/)
+*Asia Times* - Nov 28, 04:36 IST (iso: 2026-11-27T23:06:38+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/202611asia_bangladesh_garment-protest-copy.jpg -->
+
+Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum wage increase as insufficient for rising living costs. Police used less-lethal weapons to disperse the protests. The demonstrations continued this week despite the crackdown. Bangladeshi garment workers continued protesting this week after rejecting a government-approved minimum-wage increase they contend is inadequate to meet the soaring cost of living, with police attacking demonstrators with “less lethal” weapons to disperse them.
+
+### [Threat from China looms large over Taiwan’s local elections](https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections)
+*The Guardian* - Nov 27, 06:30 IST (iso: 2026-11-27T01:00:49+00:00)
+<!-- image: https://i.guim.co.uk/img/media/46917c80b05c42e1fe661080ca09495a31ff79a7/387_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=fe609d22179f2bf0a6ec3accbe60b685 -->
+
+Taiwanese voters elect local officials on Saturday. The results will determine the ruling Democratic Progressive Party's political standing. Chinese authorities warn of potential interference in the process. The vote shapes the party's future global relationships. Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling partyTaiwanese voters go to the polls on Saturday in closely watched local elections that will shape the fortunes of the ruling Democratic Progressive party (DPP) as it navigates an increasingly precarious set of relationships on the global stage. Saturday’s vote will choose mayors, council me.
 
 ---
 
 ## Americas
-
-### [Delcy Rodriguez, Jorge Rodriguez and Diosdado Cabello](https://www.thehindu.com/news/international/delcy-rodriguez-jorge-rodriguez-and-diosdado-cabello-venezuelas-capitulation-to-the-us/article71755556.ece)
-*The Hindu (International)* - Nov 29, 04:21 IST (iso: 2026-11-28T22:51:59+00:00)
-<!-- image: https://th-i.thgim.com/public/news/national/dxg3fa/article71755552.ece/alternates/LANDSCAPE_1200/Delcy%20Rodriguez_Artx.jpg -->
-
-The Trump administration has taken de facto control of Venezuela’s oil trade. This shift followed Nicolas Maduro’s abduction in January 2026. Acting President Delcy Rodriguez and allies, including Jorge Rodriguez and Diosdado Cabello, have offered little resistance to the reshaped foreign policy. Delcy Rodriguez, Jorge Rodriguez and Diosdado Cabello.
 
 ### [Rivers overflow in Peru and Ecuador as powerful El Niño drenches region](https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region)
 *The Guardian* - Nov 29, 03:17 IST (iso: 2026-11-28T21:47:53+00:00)

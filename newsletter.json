@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T08:03:10.577075+00:00",
-  "article_count": 50,
-  "total_unique_count": 259,
+  "generated_at": "2026-11-29T17:16:06.422753+00:00",
+  "article_count": 46,
+  "total_unique_count": 264,
   "digest": {
-    "en": "Nvidia chief Jensen Huang appears before the US House Committee on Energy and Commerce as lawmakers probe chip export controls to China. At the same time Iran is pressing Iraq to block US involvement in their shared trade routes, a move that could reshape regional logistics.",
-    "hi": "ऑस्ट्रेलिया ने बोंडी बीच हमले में हिस्सा लेने वाले आतंकवादी को दबोचने वाले नागरिक को सर्वोच्च सम्मान दिया। इसी बीच रूस ने यूक्रेन के जहाज डुबाने के बदले समुद्री हमले की तैयारी शुरू कर दी है।"
+    "en": "Pakistan troops deploy to Saudi Arabia to bolster defense ties while Russian strikes knock out power in Kyiv restaurants. Meanwhile, El Niño floods rivers across Peru and Ecuador, forcing communities to contend with rising waters. These simultaneous crises strain regional stability and humanitarian resources.",
+    "hi": "हूतियों ने रास ईसा हमले के बाद सऊदी बंदरगाहों को अल्टीमेटम दिया है। पाकिस्तान ने इसी बीच सऊदी की मदद के लिए पहली सेना की टुकड़ी रवाना कर दी है।"
   },
   "articles": [
     {
@@ -32,49 +32,37 @@
       "translations": {}
     },
     {
-      "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
-      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
-      "source": "Channel News Asia",
-      "sources": [],
-      "published_at": "2026-11-29T06:42:07+00:00",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--6RKLsb9P--/c_crop,h_450,w_800,x_0,y_42/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-26T033733Z_1_LYNXNPEMAP07Z_RTROPTP_3_NVIDIA-CEO-ALICE-CHIPS.JPG?itok=yl5GVxk_",
-      "summary": "Jensen Huang returned to Nvidia leadership eleven days after resigning over personal scandals, including a relationship with a suspected Chinese spy. The rapid reinstatement has triggered congressional demands for answers and stricter export controls on advanced AI chips. The reinstatement of Jensen Huang, just 11 days after he resigned over multiple affairs - including one with a suspected Chinese spy - has intensified demands for answers and tougher export controls on powerful AI chips.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
-      "url": "https://www.thehindu.com/news/international/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-barred-her-entry/article71756850.ece",
+      "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+      "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
       "source": "The Hindu (International)",
       "sources": [],
-      "published_at": "2026-11-29T03:27:48+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/bdsf45/article71756854.ece/alternates/LANDSCAPE_1200/2026-11-28T171155Z_1809976189_RC25XOA5J4JG_RTRMADP_3_COSTA-RICA-UNITED-NATIONS-ALBANESE-MEXICO.JPG",
-      "summary": "UN rapporteur Francesca Albanese arrived in Mexico after Costa Rica denied her entry. The Central American nation has shifted rightward and deepened ties with Washington, which sanctioned her in 2025 for criticizing U. S. and Israeli policies in Gaza. Costa Rica has joined several Latin American countries in a rightward ​political shift and deepening ties with Washington, which gives military aid to Israel and sanctioned Ms.",
+      "published_at": "2026-11-29T08:50:25+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/ftqnku/article71757200.ece/alternates/LANDSCAPE_1200/2026-11-28T164621Z_1968645128_RC24XOALSPT3_RTRMADP_3_SAUDI-DEFENCE-AGREEMENT.JPG",
+      "summary": "Pakistan deployed troops to Saudi Arabia following the Makkah Defence Alliance meeting in Islamabad. The military confirmed the deployment on November 29. This move strengthens bilateral defense cooperation between the two nations. A send-off ceremony took place on November 29, a day after the Makkah Defence Alliance's top decision-making body met in Islamabad, according to a statement issued by the Inter-Services Public Relations (ISPR), the media wing of the military.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
     },
     {
-      "title": "Iran urges Iraq to reject U.S. interference in cross-border trade",
-      "url": "https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece",
-      "source": "The Hindu (International)",
+      "title": "As Russia Pounds Ukraine, The Lights Go Out In Kyiv Restaurants",
+      "url": "https://www.rferl.org/a/russian-attacks-and-frequent-air-raid-alerts-are-disrupting-shopping-mall-operations-cutting-opening-hours-and-keeping-diners-away-/33905794.html",
+      "source": "Radio Free Europe / Liberty",
       "sources": [],
-      "published_at": "2026-11-29T02:45:42+00:00",
-      "image_url": "https://th-i.thgim.com/public/news/national/7meypz/article71756788.ece/alternates/LANDSCAPE_1200/iStock-1199877248.jpg",
-      "summary": "Iran urged Iraq to reject U. S. demands to close most border crossings with Tehran. Washington asked Baghdad to keep only two crossings open as part of a broader strategy to increase economic pressure on the Iranian government. The U. S. Treasury has asked Iraq to close ‌all border crossings with Iran ​except for two as part of Washington's policy ⁠of increasing economic pressure ⁠on Tehran, Iraqi Foreign Minister Fuad ‌Hussein said earlier this month.",
-      "region": "Middle East & Africa",
+      "published_at": "2026-11-29T08:24:10+00:00",
+      "image_url": "https://gdb.rferl.org/d616275e-4a08-4716-beae-e2b6c8d7e6e7_cx0_cy6_cw0_w1200_h630.jpg",
+      "summary": "Russian drone and missile strikes on Ukrainian cities have damaged the local economy. Hospitality venues report a twenty percent drop in customer visits over the past year. Kyiv restaurants face significant financial losses from the ongoing attacks. Russia’s intensified campaign of drone and missile strikes on Ukrainian cities is hitting the economy hard. One area that’s suffering badly is hospitality, with a 20 percent fall in visits to cafes and restaurants over the last year.",
+      "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
     {
-      "title": "Meet the 5-year-old traditional martial art star who charmed Indonesia's President Prabowo",
-      "url": "https://www.channelnewsasia.com/asia/ujang-zhafran-pencak-silat-prabowo-6589276",
-      "source": "Channel News Asia",
+      "title": "Afghan Male Students Find Their Clothes And Beards Under Scrutiny",
+      "url": "https://www.rferl.org/a/afghanistan-taliban-dress-code-for-male-university-student--kabul-badakhshan/33904959.html",
+      "source": "Radio Free Europe / Liberty",
       "sources": [],
-      "published_at": "2026-11-29T02:00:00+00:00",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--GHkSsbW---/c_crop,h_810,w_1440,x_0,y_74/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/28/ujang_zhafran_2_0.png?itok=RaudgymL",
-      "summary": "Five-year-old pencak silat practitioner Ujang Zhafran went viral after sitting with Indonesian President Prabowo Subianto at a National Teachers’ Day event. His father shared details about the boy’s martial arts talent and a medical condition affecting his physical growth. The father of young pencak silat star Ujang Zhafran shares the story of his son’s talent and the medical condition affecting his growth, after a video went viral of the little boy sitting with Indonesian President Prabowo Subianto at the National Teachers’ Day celebration.",
+      "published_at": "2026-11-29T08:24:01+00:00",
+      "image_url": "https://gdb.rferl.org/ca268cea-322f-4c39-a727-bb069aef5a3a_cx0_cy10_cw0_w1200_h630.jpg",
+      "summary": "Afghan men face strict Taliban regulations regarding beards, haircuts, and clothing. Restrictions now cover jeans and T-shirts. Some men refuse to comply with these appearance rules. They express frustration with the expanding scope of the mandates. From beards and haircuts to jeans and T-shirts, Afghan men are facing growing restrictions on what they wear and how they look. Some say they are “fed up” with the Taliban's rules and are refusing to comply.",
       "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
@@ -88,30 +76,6 @@
       "image_url": "https://asiatimes.com/wp-content/uploads/2026/11/AI-Hong-Kong.jpg",
       "summary": "Hong Kong is trading data center capacity for AI capital power. This strategy contrasts with Southeast Asia, where server shipment halts and credit reviews have frozen multi-billion dollar infrastructure projects. The city is pivoting to secure funding despite losing ground in the regional AI infrastructure race. While Southeast Asia’s multi-billion-dollar data-center buildout freezes under the combined weight of US server-shipment halts and bank credit reviews, Hong Kong appears at first glance to have already lost the regional artificial intelligence infrastructure race.",
       "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Delcy Rodriguez, Jorge Rodriguez and Diosdado Cabello",
-      "url": "https://www.thehindu.com/news/international/delcy-rodriguez-jorge-rodriguez-and-diosdado-cabello-venezuelas-capitulation-to-the-us/article71755556.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-11-28T22:51:59+00:00",
-      "image_url": "https://th-i.thgim.com/public/news/national/dxg3fa/article71755552.ece/alternates/LANDSCAPE_1200/Delcy%20Rodriguez_Artx.jpg",
-      "summary": "The Trump administration has taken de facto control of Venezuela’s oil trade. This shift followed Nicolas Maduro’s abduction in January 2026. Acting President Delcy Rodriguez and allies, including Jorge Rodriguez and Diosdado Cabello, have offered little resistance to the reshaped foreign policy. Delcy Rodriguez, Jorge Rodriguez and Diosdado Cabello.",
-      "region": "Americas",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer",
-      "url": "https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-11-28T22:14:07+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/46g20m/article71755764.ece/alternates/LANDSCAPE_1200/Netanyahu-and-EGEHGR6I7O.3.jpg.jpg",
-      "summary": "Gadi Eisenkot and Benjamin Netanyahu will hold coalition talks on November 29. This follows a rotating prime minister offer. Eisenkot currently has 36 lawmakers from the Democrats and Israel Beiteinu. That falls short of the 61 seats needed for a majority in the 120-seat parliament. Yashar has so far agreed coalition deals with the left-leaning Democrats and the right-wing Israel Beiteinu party.",
-      "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
     },
@@ -248,30 +212,6 @@
       "translations": {}
     },
     {
-      "title": "RFE/RL Reporter On Being Hunted By Russian Drones",
-      "url": "https://www.rferl.org/a/ukrainian-reporter-on-being-hunted-by-russian-drones/33905817.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-11-25T16:54:27+00:00",
-      "image_url": "https://gdb.rferl.org/1912b6cb-8b80-4549-2b11-08df3ee80755_w1200_h630.jpg",
-      "summary": "RFE/RL correspondent Maryan Kushnir detailed how Russian drone strikes have reshaped Ukraine's front line and increased threats to Kyiv. He described surviving a direct attack and the ongoing struggle of families searching for missing relatives. The reporting highlights the persistent danger facing civilians and journalists in the conflict zone. RFE/RL war correspondent Maryan Kushnir describes how drone warfare has transformed Ukraine’s front line, the growing danger of Russian attacks on Kyiv, his own experience of surviving an attack, and the families searching for missing loved ones.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Girl's Death Reignites Scrutiny Of Femicide In Iran",
-      "url": "https://www.rferl.org/a/my-father-will-kill-me-girl-s-death-reignites-scrutiny-of-femicide-in-iran/33905774.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-11-25T15:46:18+00:00",
-      "image_url": "https://gdb.rferl.org/7ad0bc6f-a83b-460d-187b-08df407f9918_w1200_h630.jpg",
-      "summary": "Sogand Sayadi, a sixteen-year-old Iranian girl, died on November 14 after allegedly fearing her father would kill her over a romantic relationship. Her father has been arrested for the murder. The case has renewed criticism of Iran's lenient legal framework regarding femicide and the protection of women from domestic violence. Sogand Sayadi, a 16-year-old girl from Iran, allegedly told friends that she feared father would kill her after learned of her romantic relationship.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
       "source": "UN News",
@@ -306,6 +246,324 @@
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
+    },
+    {
+      "title": "On Our Radar",
+      "url": "https://www.crisisgroup.org/sco/global/our-radar",
+      "source": "International Crisis Group",
+      "sources": [],
+      "published_at": "2026-11-20T00:00:00+00:00",
+      "image_url": "https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "summary": "Crisis Group publishes a weekly scan of global conflicts and crises. Field experts highlight under-reported trends and major developments. The report explains why specific hotspots matter to international security. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching. Whether an under-reported trend or a headline-grabbing development, our field experts explain why it matters or what should be done.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "पाकिस्तान के सामने नरम पड़े बांग्लादेशी स्पीकर? अब अपने ही देश में घिरे, संसद में जवाब देने की मांग",
+      "url": "https://hindi.news18.com/world/south-asia-bangladesh-speaker-faces-criticism-at-home-over-remarks-in-pakistan-to-forgetting-the-1971-war-11021386.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T16:40:05+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/bangladesh-pakistan-2026-11-0e720ce84a9fea85eb3d0bf83bafb0cb-1200x800.jpg",
+      "summary": "बांग्लादेश के संसद स्पीकर हाफिज उद्दीन अहमद पर पाकिस्तान दौरे के दौरान दिए गए बयान के लिए देश में विरोध हुआ। कम्युनिस्ट पार्टी ने 1971 के इतिहास को भुलाने का आरोप लगाया। पार्टी ने स्पीकर से संसद में सफाई देने और बयान वापस लेने की मांग की है। पाकिस्तान दौरे पर बांग्लादेश की संसद के स्पीकर हाफिज उद्दीन अहमद के बयान पर उनके अपने देश में विरोध शुरू हो गया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पाकिस्तान के सामने नरम पड़े बांग्लादेशी स्पीकर? अब अपने ही देश में घिरे, संसद में जवाब देने की मांग",
+          "summary": "बांग्लादेश के संसद स्पीकर हाफिज उद्दीन अहमद पर पाकिस्तान दौरे के दौरान दिए गए बयान के लिए देश में विरोध हुआ। कम्युनिस्ट पार्टी ने 1971 के इतिहास को भुलाने का आरोप लगाया। पार्टी ने स्पीकर से संसद में सफाई देने और बयान वापस लेने की मांग की है। पाकिस्तान दौरे पर बांग्लादेश की संसद के स्पीकर हाफिज उद्दीन अहमद के बयान पर उनके अपने देश में विरोध शुरू हो गया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "जब आम लोगों को इंटरनेट तक नहीं, तो उत्तर कोरिया में कैसे तैयार होती है हैकरों की फौज?",
+      "url": "https://hindi.news18.com/world/rest-of-world-north-korea-hacking-army-kim-jong-un-cyber-attacks-crypto-theft-11021314.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T16:27:24+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/kim-jong-un-6-2026-11-2fcbe222eab67d46998d5e408cb4ec90-1200x800.jpg",
+      "summary": "उत्तर कोरिया आम लोगों के लिए इंटरनेट पर सख्त पाबंदियां लगाए हुए है। इसके बावजूद देश ने बचपन से प्रतिभाशाली छात्रों को चुनकर हैकिंग की ट्रेनिंग दी है। ये हैकर विदेशी बैंकों और क्रिप्टो एक्सचेंज पर हमले करके परमाणु कार्यक्रम के लिए धन जुटाते हैं। उत्तर कोरिया दुनिया से लगभग कटा हुआ देश है, जहां आम लोगों के लिए इंटरनेट और विदेशी कंटेंट पर सख्त पाबंदियां हैं.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जब आम लोगों को इंटरनेट तक नहीं, तो उत्तर कोरिया में कैसे तैयार होती है हैकरों की फौज?",
+          "summary": "उत्तर कोरिया आम लोगों के लिए इंटरनेट पर सख्त पाबंदियां लगाए हुए है। इसके बावजूद देश ने बचपन से प्रतिभाशाली छात्रों को चुनकर हैकिंग की ट्रेनिंग दी है। ये हैकर विदेशी बैंकों और क्रिप्टो एक्सचेंज पर हमले करके परमाणु कार्यक्रम के लिए धन जुटाते हैं। उत्तर कोरिया दुनिया से लगभग कटा हुआ देश है, जहां आम लोगों के लिए इंटरनेट और विदेशी कंटेंट पर सख्त पाबंदियां हैं.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "क्या ब्रिटेन में धर्म देखकर काम करेगी पुलिस? मुस्लिमों के लिए नए नियम से बवाल, क्यों भड़के लोग?",
+      "url": "https://hindi.news18.com/world/britain-uk-police-muslim-faith-guidelines-two-tier-policing-row-11021208.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T14:29:30+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/uk-police-2-2026-11-780a765110b7df92a8804b49c86f79cf-1200x800.jpg",
+      "summary": "ब्रिटेन में पुलिस अधिकारियों के लिए जारी नेशनल फेथ टूलकिट पर राजनीतिक विवाद शुरू हो गया है। इसमें धार्मिक संवेदनशीलताओं का ध्यान रखने की सलाह दी गई है। कई नेताओं ने आपत्ति जताई है। NPCC का कहना है कि धार्मिक परंपराएं कानून से ऊपर नहीं हैं। इसमें मस्जिद में जूते उतारने, नमाज के दौरान लोगों को परेशान न करने और महिला-पुरुष से जुड़ी धार्मिक संवेदनशीलताओं का ध्यान रखने की सलाह दी गई है.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "क्या ब्रिटेन में धर्म देखकर काम करेगी पुलिस? मुस्लिमों के लिए नए नियम से बवाल, क्यों भड़के लोग?",
+          "summary": "ब्रिटेन में पुलिस अधिकारियों के लिए जारी नेशनल फेथ टूलकिट पर राजनीतिक विवाद शुरू हो गया है। इसमें धार्मिक संवेदनशीलताओं का ध्यान रखने की सलाह दी गई है। कई नेताओं ने आपत्ति जताई है। NPCC का कहना है कि धार्मिक परंपराएं कानून से ऊपर नहीं हैं। इसमें मस्जिद में जूते उतारने, नमाज के दौरान लोगों को परेशान न करने और महिला-पुरुष से जुड़ी धार्मिक संवेदनशीलताओं का ध्यान रखने की सलाह दी गई है.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "कीड़े वाला खाना, गंदी कोठरी और चीखें, रूस की जेल नर्क से कम नहीं, यूक्रेनी सैनिक ने सुनाई आपबीती",
+      "url": "https://hindi.news18.com/world/europe-ukrainian-female-soldier-halyna-hrytseniak-russian-captivity-jail-torture-story-11021031.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T13:30:59+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/russian-jail-2026-11-c65d7580881f4e92c39844a8449a39c1-1200x800.jpg",
+      "summary": "यूक्रेन की 31 वर्षीय मेडिक हलीना ह्रित्सेनियाक ने रूस की कैद में बिताए 19 महीनों का विवरण दिया है। छह लोगों वाले कमरे में 30 लोगों को रखा गया था। खाने में कीड़े मिलते थे और यातना झेलनी पड़ी। रिहाई के बाद भी वह इलाज करा रही हैं। यूक्रेन की 31 वर्षीय कॉम्बैट मेडिक हलीना ह्रित्सेनियाक ने रूस की कैद में बिताए 19 महीनों की दर्दनाक कहानी बताई है.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "कीड़े वाला खाना, गंदी कोठरी और चीखें, रूस की जेल नर्क से कम नहीं, यूक्रेनी सैनिक ने सुनाई आपबीती",
+          "summary": "यूक्रेन की 31 वर्षीय मेडिक हलीना ह्रित्सेनियाक ने रूस की कैद में बिताए 19 महीनों का विवरण दिया है। छह लोगों वाले कमरे में 30 लोगों को रखा गया था। खाने में कीड़े मिलते थे और यातना झेलनी पड़ी। रिहाई के बाद भी वह इलाज करा रही हैं। यूक्रेन की 31 वर्षीय कॉम्बैट मेडिक हलीना ह्रित्सेनियाक ने रूस की कैद में बिताए 19 महीनों की दर्दनाक कहानी बताई है.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "रास ईसा हमले के बाद हूतियों का सऊदी बंदरगाहों को खुला अल्टीमेटम",
+      "url": "https://www.patrika.com/world-news/houthi-warn-attack-saudi-red-sea-ports-jeddah-ras-isa-21102891",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-11-29T12:50:05+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/11/Houthi-movement.webp",
+      "summary": "यमन के हुती मूवमेंट ने सऊदी अरब को चेतावनी दी है। रास ईसा बंदरगाह पर हुए हमले के जवाब में वे जेद्दा और लाल सागर तट पर स्थित अन्य सऊदी बंदरगाहों को निशाना बना सकते हैं। यह चेतावनी क्षेत्र में बढ़ती शत्रुता के बीच आई है। Saudi Arabia Warning: यमन के हुती मूवमेंट ने रविवार को चेतावनी दी कि सऊदी अरब द्वारा यमन के रास ईसा बंदरगाह पर किए गए हमले के जवाब में, उनके लड़ाके जेद्दा बंदरगाह और लाल सागर तट पर स्थित अन्य सऊदी बंदरगाहों को निशाना बना सकते हैं।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "रास ईसा हमले के बाद हूतियों का सऊदी बंदरगाहों को खुला अल्टीमेटम",
+          "summary": "यमन के हुती मूवमेंट ने सऊदी अरब को चेतावनी दी है। रास ईसा बंदरगाह पर हुए हमले के जवाब में वे जेद्दा और लाल सागर तट पर स्थित अन्य सऊदी बंदरगाहों को निशाना बना सकते हैं। यह चेतावनी क्षेत्र में बढ़ती शत्रुता के बीच आई है। Saudi Arabia Warning: यमन के हुती मूवमेंट ने रविवार को चेतावनी दी कि सऊदी अरब द्वारा यमन के रास ईसा बंदरगाह पर किए गए हमले के जवाब में, उनके लड़ाके जेद्दा बंदरगाह और लाल सागर तट पर स्थित अन्य सऊदी बंदरगाहों को निशाना बना सकते हैं।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "क्या 'मोहम्मद' नाम बना हमले की वजह? अमेरिका में उबर ड्राइवर की मौत, भारतीय मूल का युवक गिरफ्तार",
+      "url": "https://hindi.news18.com/world/america-us-uber-driver-mohamed-yusuf-killed-indian-passenger-in-murder-charges-allegedly-muhammad-name-11021000.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T11:41:43+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/somalia-2026-11-24d1c8ee7c4244a90a2cf22576b27a87-1200x800.jpg",
+      "summary": "मिनियापोलिस के पास सोमाली-अमेरिकी उबर ड्राइवर मोहम्मद यूसुफ की इलाज के दौरान मौत हो गई। 14 नवंबर को एक यात्री ने उन्हें सीटबेल्ट से दबाया और कार से कुचला। पांच सर्जरी के बाद भी उनकी जान नहीं बची। अधिकारियों ने नस्लीय हिंसा की पुष्टि नहीं की है। अमेरिका के मिनियापोलिस के पास 51 वर्षीय सोमाली-अमेरिकी उबर ड्राइवर मोहम्मद यूसुफ की इलाज के दौरान मौत हो गई.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "क्या 'मोहम्मद' नाम बना हमले की वजह? अमेरिका में उबर ड्राइवर की मौत, भारतीय मूल का युवक गिरफ्तार",
+          "summary": "मिनियापोलिस के पास सोमाली-अमेरिकी उबर ड्राइवर मोहम्मद यूसुफ की इलाज के दौरान मौत हो गई। 14 नवंबर को एक यात्री ने उन्हें सीटबेल्ट से दबाया और कार से कुचला। पांच सर्जरी के बाद भी उनकी जान नहीं बची। अधिकारियों ने नस्लीय हिंसा की पुष्टि नहीं की है। अमेरिका के मिनियापोलिस के पास 51 वर्षीय सोमाली-अमेरिकी उबर ड्राइवर मोहम्मद यूसुफ की इलाज के दौरान मौत हो गई.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "सोना समझकर सालों तक हथौड़े से तोड़ता रहा पत्थर, फिर माना बेकार, अंदर निकला उससे भी कीमती खजाना",
+      "url": "https://hindi.news18.com/world/rest-of-world-australia-man-finds-4-6-billion-year-old-meteorite-gold-hunt-treasure-found-11020870.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T11:18:50+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/meteorite-2026-11-790ed36f73a85cabf5b240ff2d3f0eb4-1200x800.jpg",
+      "summary": "ऑस्ट्रेलिया के डेविड होल को 2015 में 17 किलो का पत्थर मिला था। उन्होंने इसे सोना समझकर हथौड़े और ड्रिल से तोड़ने की कोशिश की। मेलबर्न म्यूजियम के वैज्ञानिकों ने इसे 4.6 अरब साल पुराना उल्कापिंड घोषित किया। यह खजाना अंतरिक्ष से आया था। ऑस्ट्रेलिया के डेविड होल सोने की तलाश में निकले थे, लेकिन उन्हें 4.6 अरब साल पुराना उल्कापिंड मिल गया.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "सोना समझकर सालों तक हथौड़े से तोड़ता रहा पत्थर, फिर माना बेकार, अंदर निकला उससे भी कीमती खजाना",
+          "summary": "ऑस्ट्रेलिया के डेविड होल को 2015 में 17 किलो का पत्थर मिला था। उन्होंने इसे सोना समझकर हथौड़े और ड्रिल से तोड़ने की कोशिश की। मेलबर्न म्यूजियम के वैज्ञानिकों ने इसे 4.6 अरब साल पुराना उल्कापिंड घोषित किया। यह खजाना अंतरिक्ष से आया था। ऑस्ट्रेलिया के डेविड होल सोने की तलाश में निकले थे, लेकिन उन्हें 4.6 अरब साल पुराना उल्कापिंड मिल गया.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "गोलियां नहीं, अब अर्थव्यवस्था है निशाना! पेजेशकियान ने कारोबारियों के लिए किया आपातकालीन उपायों का",
+      "url": "https://www.patrika.com/world-news/pezeshkian-iran-economic-war-regulatory-relief-businesses-21102209",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-11-29T10:30:43+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/10/Masoud-Pezeshkian.webp",
+      "summary": "ईरानी राष्ट्रपति मसूद पेजेशकियान ने देश को आर्थिक युद्ध का सामना करने की चेतावनी दी है। उन्होंने व्यापारिक समूहों के लिए मौजूदा नियमों से हटकर आपातकालीन उपायों की घोषणा की। इन कदमों का उद्देश्य घरेलू व्यवसायों की चुनौतियों को दूर करना है। Iran Economic War: ईरानी राष्ट्रपति मसूद पेजेशकियान ने रविवार को कहा कि ईरान एक ‘आर्थिक युद्ध’ का सामना कर रहा है।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "गोलियां नहीं, अब अर्थव्यवस्था है निशाना! पेजेशकियान ने कारोबारियों के लिए किया आपातकालीन उपायों का",
+          "summary": "ईरानी राष्ट्रपति मसूद पेजेशकियान ने देश को आर्थिक युद्ध का सामना करने की चेतावनी दी है। उन्होंने व्यापारिक समूहों के लिए मौजूदा नियमों से हटकर आपातकालीन उपायों की घोषणा की। इन कदमों का उद्देश्य घरेलू व्यवसायों की चुनौतियों को दूर करना है। Iran Economic War: ईरानी राष्ट्रपति मसूद पेजेशकियान ने रविवार को कहा कि ईरान एक ‘आर्थिक युद्ध’ का सामना कर रहा है।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "संयुक्त राष्ट्र की अदालत को म्यांमार ने दिखाया ठेंगा, फिर बरसाए बम, शादी और स्कूल पर हमला, 70 की मौत",
+      "url": "https://hindi.news18.com/world/south-asia-myanmar-military-airstrikes-70-killed-icj-rohingya-genocide-ruling-11020843.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T10:15:53+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/myanmar-4-2026-11-94b200f7a32964b16813a4c94373a8f3-1200x800.jpg",
+      "summary": "म्यांमार में सेना के हवाई हमलों में 70 से ज्यादा लोगों की मौत हो गई। 26 और 28 नवंबर को शान, रखाइन और मगवे में बच्चे और शिक्षक मारे गए। हमलों में शादी समारोह, स्कूल और मठों को निशाना बनाया गया। यह घटनाएं ICJ के फैसले के एक हफ्ते बाद हुईं। 26 और 28 नवंबर को शान, रखाइन और मगवे प्रांत में किए गए हमलों में बच्चे, शिक्षक और आम नागरिक भी मारे गए.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "संयुक्त राष्ट्र की अदालत को म्यांमार ने दिखाया ठेंगा, फिर बरसाए बम, शादी और स्कूल पर हमला, 70 की मौत",
+          "summary": "म्यांमार में सेना के हवाई हमलों में 70 से ज्यादा लोगों की मौत हो गई। 26 और 28 नवंबर को शान, रखाइन और मगवे में बच्चे और शिक्षक मारे गए। हमलों में शादी समारोह, स्कूल और मठों को निशाना बनाया गया। यह घटनाएं ICJ के फैसले के एक हफ्ते बाद हुईं। 26 और 28 नवंबर को शान, रखाइन और मगवे प्रांत में किए गए हमलों में बच्चे, शिक्षक और आम नागरिक भी मारे गए.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पाकिस्तान ने हिंदू संत के सम्मान में जारी किया 200 रुपये का सिक्का, एक तरफ मंदिर तो दूसरी तरफ",
+      "url": "https://hindi.news18.com/world/pakistan-pakistan-issues-rupee-200-commemorative-coin-hindu-spiritual-leader-mata-sahib-hasi-devi-11020702.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T09:36:32+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/pakistan-coin-2026-11-215b4bb3fde80eda97001b9219772074-1200x800.jpg",
+      "summary": "पाकिस्तान ने हिंदू संत माता साहिब हसी देवी की 200वीं जयंती पर 200 रुपये का सिक्का जारी किया। 1826 में जन्मीं हसी देवी शदानी दरबार की पांचवीं आध्यात्मिक प्रमुख थीं। सिक्के पर चांद-तारा और दरबार की तस्वीर बनी है। यह स्मारक सिक्का ऐतिहासिक सम्मान के रूप में जारी हुआ। Pakistan Hindu Coin: पाकिस्तान ने हिंदू महिला संत माता साहिब हसी देवी की 200वीं जयंती पर 200 रुपये का स्मारक सिक्का जारी किया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पाकिस्तान ने हिंदू संत के सम्मान में जारी किया 200 रुपये का सिक्का, एक तरफ मंदिर तो दूसरी तरफ",
+          "summary": "पाकिस्तान ने हिंदू संत माता साहिब हसी देवी की 200वीं जयंती पर 200 रुपये का सिक्का जारी किया। 1826 में जन्मीं हसी देवी शदानी दरबार की पांचवीं आध्यात्मिक प्रमुख थीं। सिक्के पर चांद-तारा और दरबार की तस्वीर बनी है। यह स्मारक सिक्का ऐतिहासिक सम्मान के रूप में जारी हुआ। Pakistan Hindu Coin: पाकिस्तान ने हिंदू महिला संत माता साहिब हसी देवी की 200वीं जयंती पर 200 रुपये का स्मारक सिक्का जारी किया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पड़ोसी के घर फैल रही महामारी, हजारों बच्चे आए चपेट में, WHO ने दी वॉर्निंग",
+      "url": "https://hindi.news18.com/world/pakistan-world-health-organization-warning-pakistan-measles-outbreak-ws-l-11020730.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T09:10:59+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/measles-news-2026-11-88af91b1017c0872fd3f67f399b47577-1200x800.jpg",
+      "summary": "पाकिस्तान में अस्वमा की वापसी से हज़ारों बच्चे प्रभावित हुए हैं। विश्व स्वास्थ्य संगठन ने इस बढ़ते प्रकोप के लिए चेतावनी जारी की है। बीमारी का फैलाव अब नियंत्रण से बाहर हो रहा है। Pakistan Measles Outbreak: जिस बीमारी को दुनिया से लगभग खत्म मान लिया है, वो एक बार फिर से पांव पसार रही है. पड़ोसी देश पाकिस्तान में इस बीमारी ने बच्चों को अपनी चपेट में लेना शुरू कर दिया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पड़ोसी के घर फैल रही महामारी, हजारों बच्चे आए चपेट में, WHO ने दी वॉर्निंग",
+          "summary": "पाकिस्तान में अस्वमा की वापसी से हज़ारों बच्चे प्रभावित हुए हैं। विश्व स्वास्थ्य संगठन ने इस बढ़ते प्रकोप के लिए चेतावनी जारी की है। बीमारी का फैलाव अब नियंत्रण से बाहर हो रहा है। Pakistan Measles Outbreak: जिस बीमारी को दुनिया से लगभग खत्म मान लिया है, वो एक बार फिर से पांव पसार रही है. पड़ोसी देश पाकिस्तान में इस बीमारी ने बच्चों को अपनी चपेट में लेना शुरू कर दिया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "हूतियों से नहीं लड़ पाया सऊदी अरब, बचाने पहुंची पाकिस्तानी सेना, मुनीर ने रवाना की पहली टुकड़ी",
+      "url": "https://hindi.news18.com/world/pakistan-sends-troops-to-saudi-arabia-makkah-defence-alliance-islamic-nato-11020573.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T08:47:06+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/pakistan-58-2026-11-4ef2b4010fd953965dc6ac645bfc5915-1200x800.jpg",
+      "summary": "सऊदी अरब पर हुती हमलों के बीच पाकिस्तान ने सैनिकों की पहली टुकड़ी रवाना की। इस्लामाबाद में मक्का रक्षा गठबंधन की बैठक के बाद यह फैसला लिया गया। सैनिकों की संख्या और जिम्मेदारियों का खुलासा नहीं किया गया। सऊदी अरब पर हूती विद्रोहियों के बढ़ते हमलों के बीच पाकिस्तान ने अपने सैनिक वहां भेजने शुरू कर दिए हैं. इस्लामाबाद में मक्का रक्षा गठबंधन की दूसरी बैठक के एक दिन बाद सैनिकों के लिए विदाई समारोह आयोजित किया गया.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "हूतियों से नहीं लड़ पाया सऊदी अरब, बचाने पहुंची पाकिस्तानी सेना, मुनीर ने रवाना की पहली टुकड़ी",
+          "summary": "सऊदी अरब पर हुती हमलों के बीच पाकिस्तान ने सैनिकों की पहली टुकड़ी रवाना की। इस्लामाबाद में मक्का रक्षा गठबंधन की बैठक के बाद यह फैसला लिया गया। सैनिकों की संख्या और जिम्मेदारियों का खुलासा नहीं किया गया। सऊदी अरब पर हूती विद्रोहियों के बढ़ते हमलों के बीच पाकिस्तान ने अपने सैनिक वहां भेजने शुरू कर दिए हैं. इस्लामाबाद में मक्का रक्षा गठबंधन की दूसरी बैठक के एक दिन बाद सैनिकों के लिए विदाई समारोह आयोजित किया गया.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "अगले 36 घंटे में आ रही है आफत, घरों में राशन-पानी लेकर रहो कैद, मौसम विभाग की वॉर्निंग- कुदरत करेगी",
+      "url": "https://hindi.news18.com/world/britain-weather-news-meteorological-office-issues-36-hour-warning-as-heavy-rains-harsh-winter-causing-power-cut-ws-l-11020657.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T08:28:51+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/weather-3-2026-11-5fd8a8fd7fc136d43e151e665d760327-1200x800.jpg",
+      "summary": "मौसम विभाग ने अगले 36 घंटों के लिए तेज हवाओं और बारिश की चेतावनी दी है। ठंड के साथ यह मौसमी बदलाव स्थानीय जीवन को प्रभावित करेगा। लोगों को आवश्यक सामान और पानी की व्यवस्था करने की सलाह दी गई है। 36 Hours Warning Weather Update: आसमान से ऐसी आफत आने वाली है कि लोगों की जिंदगी तहस-नहस हो गई है.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अगले 36 घंटे में आ रही है आफत, घरों में राशन-पानी लेकर रहो कैद, मौसम विभाग की वॉर्निंग- कुदरत करेगी",
+          "summary": "मौसम विभाग ने अगले 36 घंटों के लिए तेज हवाओं और बारिश की चेतावनी दी है। ठंड के साथ यह मौसमी बदलाव स्थानीय जीवन को प्रभावित करेगा। लोगों को आवश्यक सामान और पानी की व्यवस्था करने की सलाह दी गई है। 36 Hours Warning Weather Update: आसमान से ऐसी आफत आने वाली है कि लोगों की जिंदगी तहस-नहस हो गई है.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "बांग्लादेश में रातभर बमबाजी, सुबह खूनी संघर्ष, जज का घर और ग्रामीण बैंक निशाने पर, एक की मौत",
+      "url": "https://hindi.news18.com/world/south-asia-political-violence-escalates-in-bangladesh-as-an-awami-league-bnp-clash-kills-one-11020642.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-11-29T08:21:06+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/bangladesh-protest-3-2026-11-6120cc4e86106da23b800c103c48ecd5-1200x800.jpg",
+      "summary": "बांग्लादेश में राजनीतिक हिंसा बढ़ी है। पद्मा पुल के पास झड़प में एक व्यक्ति की मौत हुई। कुश्तिया में अज्ञात हमलावरों ने जज के आवास और बैंक पर कच्चे बम फेंके। नवंबर में भी कई जगहों पर हमले हुए। बांग्लादेश में राजनीतिक तनाव के बीच हिंसा की घटनाएं बढ़ रही हैं. रविवार सुबह पद्मा पुल के पास अवामी लीग और BNP समर्थकों के बीच झड़प में एक व्यक्ति की मौत हो गई, जबकि दो लोग गोली लगने से घायल हुए.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बांग्लादेश में रातभर बमबाजी, सुबह खूनी संघर्ष, जज का घर और ग्रामीण बैंक निशाने पर, एक की मौत",
+          "summary": "बांग्लादेश में राजनीतिक हिंसा बढ़ी है। पद्मा पुल के पास झड़प में एक व्यक्ति की मौत हुई। कुश्तिया में अज्ञात हमलावरों ने जज के आवास और बैंक पर कच्चे बम फेंके। नवंबर में भी कई जगहों पर हमले हुए। बांग्लादेश में राजनीतिक तनाव के बीच हिंसा की घटनाएं बढ़ रही हैं. रविवार सुबह पद्मा पुल के पास अवामी लीग और BNP समर्थकों के बीच झड़प में एक व्यक्ति की मौत हो गई, जबकि दो लोग गोली लगने से घायल हुए.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "TMC छोड़ने वाले 20 सांसद कर पाएंगे वोटिंग? अभिषेक बनर्जी की स्पीकर को चिट्ठी",
+      "url": "https://www.abplive.com/news/india/tmc-abhishek-banerjee-letter-om-birla-regarding-aitc-mp-voting-3220868",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-11-29T08:14:12+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/29/907f38fee8e6a8888fe2cd13b024510b17959379891421115_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "अभिषेक बनर्जी ने स्पीकर ओम बिरला को पत्र लिखा है। उन्होंने 20 सांसदों के वोटिंग अधिकार पर रोक लगाने की मांग की है। इन सांसदों के खिलाफ अयोग्यता याचिकाएं लंबित हैं। उन्होंने उनकी बैठने की व्यवस्था की समीक्षा भी मांगी है। उन्होंने लिखा कि AITC के जिन 20 सांसदों ने NCPI का रुख किया है, उन्हें संसद की आगामी बैठकों में वोट देने की अनुमति नहीं दी जानी चाहिए, क्योंकि उनके खिलाफ अयोग्यता की याचिकाएं अभी भी लंबित हैं.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "TMC छोड़ने वाले 20 सांसद कर पाएंगे वोटिंग? अभिषेक बनर्जी की स्पीकर को चिट्ठी",
+          "summary": "अभिषेक बनर्जी ने स्पीकर ओम बिरला को पत्र लिखा है। उन्होंने 20 सांसदों के वोटिंग अधिकार पर रोक लगाने की मांग की है। इन सांसदों के खिलाफ अयोग्यता याचिकाएं लंबित हैं। उन्होंने उनकी बैठने की व्यवस्था की समीक्षा भी मांगी है। उन्होंने लिखा कि AITC के जिन 20 सांसदों ने NCPI का रुख किया है, उन्हें संसद की आगामी बैठकों में वोट देने की अनुमति नहीं दी जानी चाहिए, क्योंकि उनके खिलाफ अयोग्यता की याचिकाएं अभी भी लंबित हैं.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "परिसीमन बिल फिर से फेल होता है तो क्या होगा? CJP की लीगल हेड रतना सिंह क्या बोलीं?",
+      "url": "https://www.abplive.com/news/india/delimitation-bill-cjp-ratna-singh-said-modi-govt-lose-3220871",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-11-29T08:10:39+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/29/910e88941d0f70c3ef423fff6a07237c17959384659901200_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "30 नवंबर से शुरू विशेष संसद सत्र में सरकार 131वां संशोधन विधेयक दोबारा पेश करेगी। इससे लोकसभा सीटों की संख्या बढ़ेगी और नए परिसीमन का रास्ता खुलेगा। सीजेपी की लीगल हेड रतना सिंह ने इस प्रक्रिया पर सवाल उठाए हैं। परिसीमन बिल (Delimitation Bill) को लेकर विपक्ष मोदी सरकार पर हमलावर है. 30 नवंबर से शुरू होने वाले विशेष संसद सत्र में सरकार 131वां संशोधन विधेयक दोबारा पेश करने जा रही है, जिसका मकसद लोकसभा सीटों की संख्या बढ़ाना है, जिससे नए परिसीमन का रास्ता खुलेगा.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "परिसीमन बिल फिर से फेल होता है तो क्या होगा? CJP की लीगल हेड रतना सिंह क्या बोलीं?",
+          "summary": "30 नवंबर से शुरू विशेष संसद सत्र में सरकार 131वां संशोधन विधेयक दोबारा पेश करेगी। इससे लोकसभा सीटों की संख्या बढ़ेगी और नए परिसीमन का रास्ता खुलेगा। सीजेपी की लीगल हेड रतना सिंह ने इस प्रक्रिया पर सवाल उठाए हैं। परिसीमन बिल (Delimitation Bill) को लेकर विपक्ष मोदी सरकार पर हमलावर है. 30 नवंबर से शुरू होने वाले विशेष संसद सत्र में सरकार 131वां संशोधन विधेयक दोबारा पेश करने जा रही है, जिसका मकसद लोकसभा सीटों की संख्या बढ़ाना है, जिससे नए परिसीमन का रास्ता खुलेगा.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "'3 शर्तें पूरी नहीं हुईं फिर समर्थन क्यों'? परिसीमन पर महुआ मोइत्रा का स्टालिन से सवाल",
+      "url": "https://www.abplive.com/news/india/mahua-moitra-questions-dmk-over-delimitation-bill-why-support-when-3-conditions-not-met-3220831",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-11-29T07:33:15+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/29/6a82756a6ae258a62b4a0d1e0be8193b1795931943693344_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "टीएमसी नेता महुआ मोइत्रा ने डीएमके पर सवाल उठाया है। उन्होंने कहा कि तमिलनाडु विधानसभा के 12 अगस्त 2026 के संकल्प में पाँच शर्तों में से तीन पूरी नहीं हुईं। फिर भी नए परिसीमन विधेयक के समर्थन में मतदान का कारण स्पष्ट नहीं है। ममता बनर्जी की पार्टी टीएमसी की नेता महुआ मोइत्रा ने परिसीमन के मामले पर निशाना साधा है.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'3 शर्तें पूरी नहीं हुईं फिर समर्थन क्यों'? परिसीमन पर महुआ मोइत्रा का स्टालिन से सवाल",
+          "summary": "टीएमसी नेता महुआ मोइत्रा ने डीएमके पर सवाल उठाया है। उन्होंने कहा कि तमिलनाडु विधानसभा के 12 अगस्त 2026 के संकल्प में पाँच शर्तों में से तीन पूरी नहीं हुईं। फिर भी नए परिसीमन विधेयक के समर्थन में मतदान का कारण स्पष्ट नहीं है। ममता बनर्जी की पार्टी टीएमसी की नेता महुआ मोइत्रा ने परिसीमन के मामले पर निशाना साधा है.",
+          "region": "दुनिया"
+        }
+      }
     },
     {
       "title": "आतंकवादी को दबोचने वाले 'हीरो' को ऑस्ट्रेलिया का सर्वोच्च नागरिक सम्मान, बोंडी बीच अटैक में दिखाई",
@@ -344,164 +602,56 @@
       }
     },
     {
-      "title": "रूस के हमलों में यूक्रेन के 10 नागरिकों की मौत, मॉस्को का दावा- एक रात में 1200+ यूक्रेनी ड्रोन किए",
-      "url": "https://www.amarujala.com/world/russia-ukraine-war-at-least-10-reported-killed-across-ukraine-as-russia-downs-near-record-number-of-drones-2026-11-29",
-      "source": "Amar Ujala World",
+      "title": "स्टालिन-पवार को मनाने कौन-कौन रवाना? खरगे-सोनिया, ममता अखिलेश समेत ये रही पूरी लिस्ट",
+      "url": "https://www.abplive.com/news/india/delimitation-bill-india-alliance-mallikarjun-kharge-sonia-gandhi-wil-meet-mk-stalin-sharad-pawar-in-chennai-3220843",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-11-29T07:24:29+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/russia-ukraine-war-at-least-10-reported-killed-across-ukraine-as-russia-downs-near-record-number-of_814206143c20ac1c7f61af602cddce37.jpeg?w=1200&dpr=1.0",
-      "summary": "रूसी हमलों में यूक्रेन के दस नागरिक मारे गए। मॉस्को का दावा है कि उसने एक रात में 1200 से अधिक ड्रोन गिराए। यह संख्या रिकॉर्ड के करीब है। रूस के हमलों में यूक्रेन के 10 नागरिकों की मौत, मॉस्को का दावा- एक रात में 1200+ यूक्रेनी ड्रोन किए।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "रूस के हमलों में यूक्रेन के 10 नागरिकों की मौत, मॉस्को का दावा- एक रात में 1200+ यूक्रेनी ड्रोन किए",
-          "summary": "रूसी हमलों में यूक्रेन के दस नागरिक मारे गए। मॉस्को का दावा है कि उसने एक रात में 1200 से अधिक ड्रोन गिराए। यह संख्या रिकॉर्ड के करीब है। रूस के हमलों में यूक्रेन के 10 नागरिकों की मौत, मॉस्को का दावा- एक रात में 1200+ यूक्रेनी ड्रोन किए।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "हॉग ने किया लियोन को ड्रॉप करने का समर्थन, बोले- नए खिलाड़ी तैयार करने का समय",
-      "url": "https://www.amarujala.com/cricket/cricket-news/australia-vs-new-zealand-former-spinner-bradd-hogg-supports-dropping-nathan-lyon-for-test-series-2026-11-29",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-11-29T07:16:28+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/09/11/nathan-lyon_f70e9ccfdb245feae1523f24c7ef9e16.jpeg?w=1200&dpr=1.0",
-      "summary": "ऑस्ट्रेलिया ने न्यूजीलैंड के विरुद्ध टेस्ट सीरीज के लिए टीम घोषित की। इसमें नाथन लियोन को जगह नहीं मिली। पूर्व स्पिनर ब्रैड हॉग ने इस फैसले का समर्थन किया। ऑस्ट्रेलिया और न्यूजीलैंड के बीच टेस्ट सीरीज होनी है। इसके लिए ऑस्ट्रेलिया ने टीम का एलान कर दिया है। ऑस्ट्रेलियाई टीम में नाथन लियोन को जगह नहीं मिली है। अब इस फैसले का पूर्व स्पिनर ब्रैड हॉग ने समर्थन किया है।",
+      "published_at": "2026-11-29T07:27:42+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/29/28c790a559b7c32cc0397731d603e30c17959335724721115_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "इंडिया गठबंधन ने एमके स्टालिन और शरद पवार को परिसीमन बिल से पलटने के लिए दबाव बनाया है। मल्लिकार्जुन खरगे, सोनिया गांधी, राहुल गांधी, अखिलेश यादव और ममता बनर्जी ने चेन्नई और मुंबई में बैठकें कीं। उद्देश्य विधेयक के समर्थन को रोकना था। परिसीमन बिल को रोकने के लिए इंडिया गठबंधन एड़ी-चोटी का जोर लगा रही है. MK स्टालिन और शरद पवार परिसीमन बिल को सपोर्ट कर रहे हैं.",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "हॉग ने किया लियोन को ड्रॉप करने का समर्थन, बोले- नए खिलाड़ी तैयार करने का समय",
-          "summary": "ऑस्ट्रेलिया ने न्यूजीलैंड के विरुद्ध टेस्ट सीरीज के लिए टीम घोषित की। इसमें नाथन लियोन को जगह नहीं मिली। पूर्व स्पिनर ब्रैड हॉग ने इस फैसले का समर्थन किया। ऑस्ट्रेलिया और न्यूजीलैंड के बीच टेस्ट सीरीज होनी है। इसके लिए ऑस्ट्रेलिया ने टीम का एलान कर दिया है। ऑस्ट्रेलियाई टीम में नाथन लियोन को जगह नहीं मिली है। अब इस फैसले का पूर्व स्पिनर ब्रैड हॉग ने समर्थन किया है।",
+          "title": "स्टालिन-पवार को मनाने कौन-कौन रवाना? खरगे-सोनिया, ममता अखिलेश समेत ये रही पूरी लिस्ट",
+          "summary": "इंडिया गठबंधन ने एमके स्टालिन और शरद पवार को परिसीमन बिल से पलटने के लिए दबाव बनाया है। मल्लिकार्जुन खरगे, सोनिया गांधी, राहुल गांधी, अखिलेश यादव और ममता बनर्जी ने चेन्नई और मुंबई में बैठकें कीं। उद्देश्य विधेयक के समर्थन को रोकना था। परिसीमन बिल को रोकने के लिए इंडिया गठबंधन एड़ी-चोटी का जोर लगा रही है. MK स्टालिन और शरद पवार परिसीमन बिल को सपोर्ट कर रहे हैं.",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "सर्दी आते ही अलमारी से निकाल लिए स्वेटर-कंबल? पहनने से पहले जरूर जान लें ये बातें, वरना हो सकती है",
-      "url": "https://www.amarujala.com/photo-gallery/lifestyle/winter-clothing-care-tips-how-to-clean-and-freshen-woolen-clothes-after-taking-them-out-of-storage-2026-11-29",
-      "source": "Amar Ujala National",
+      "title": "INDIA ब्लॉक के नेताओं की बात मानेंगे? राहुल के मैसेज पर स्टालिन ने दे दिया जवाब",
+      "url": "https://www.abplive.com/news/india/rahul-gandhi-asks-mk-stalin-to-rethink-delimitation-gets-a-reply-3220856",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-11-29T07:07:59+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/winter-clothing-care-tips_20f56621d54798d5eb6e57ea2938b6bc.jpeg?w=1200&dpr=1.0",
-      "summary": "सर्दियों में अलमारी से निकाले ऊनी कपड़ों में नमी और फफूंदी मिल सकती है। पहनने से पहले इनका ध्यान रखना जरूरी है। अन्यथा स्वास्थ्य समस्याएं हो सकती हैं। सर्दियों का मौसम शुरू होते ही लोग अलमारी और बक्सों में रखे ऊनी कपड़े बाहर निकालने लगते हैं। कई बार कपड़ों में नमी, धूल और फफूंदी के निशान भी दिखाई दे सकते हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सर्दी आते ही अलमारी से निकाल लिए स्वेटर-कंबल? पहनने से पहले जरूर जान लें ये बातें, वरना हो सकती है",
-          "summary": "सर्दियों में अलमारी से निकाले ऊनी कपड़ों में नमी और फफूंदी मिल सकती है। पहनने से पहले इनका ध्यान रखना जरूरी है। अन्यथा स्वास्थ्य समस्याएं हो सकती हैं। सर्दियों का मौसम शुरू होते ही लोग अलमारी और बक्सों में रखे ऊनी कपड़े बाहर निकालने लगते हैं। कई बार कपड़ों में नमी, धूल और फफूंदी के निशान भी दिखाई दे सकते हैं।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "'संचार साथी' से रुके ₹5,000 करोड़ के फ्रॉड: पीएम मोदी ने बताया कैसे काम करता है एप, खोए फोन को कैसे",
-      "url": "https://www.amarujala.com/technology/tech-diary/sanchar-saathi-app-lost-stolen-mobile-phone-block-imei-recover-mobile-cyber-fraud-report-pm-modi-mann-ki-baat-2026-11-29",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-11-29T07:03:41+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/sanchar-saathi-pm-modi_78ac65f67a18bbfa02403d4302244f07.jpeg",
-      "summary": "प्रधानमंत्री मोदी ने संचार साथी ऐप के माध्यम से चोरी हुए फोन को वापस पाने की प्रक्रिया बताई। इससे साइबर फ्रॉड की रिपोर्टिंग भी होती है। मोबाइल खो जाए या चोरी हो जाए तो उसे वापस पाने की उम्मीद कम हो जाती है, लेकिन भारत सरकार का संचार साथी प्लेटफॉर्म इसमें मदद कर सकता है। 'संचार साथी' से रुके ₹5,000 करोड़ के फ्रॉड: पीएम मोदी ने बताया कैसे काम करता है एप, खोए फोन को कैसे।",
+      "published_at": "2026-11-29T06:59:48+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/29/78aacc6c2521d09aeb90d125aacb19431795935884231425_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "राहुल गांधी ने एमके स्टालिन से परिसीमन मुद्दे पर फिर विचार करने की अपील की। उन्होंने कहा कि लोकसभा की सीटें 850 करने से लोकतंत्र खत्म हो जाएगा। स्टालिन ने जवाब में तमिलनाडु के हितों को अपनी प्राथमिकता बताया। परिसीमन विधेयक को लेकर विपक्षी एकजुटता की कोशिशों के बीच लोकसभा में नेता प्रतिपक्ष राहुल गांधी ने डीएमके प्रमुख और तमिलनाडु के मुख्यमंत्री एमके स्टालिन से इस मुद्दे पर फिर विचार करने की अपील की है.",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "'संचार साथी' से रुके ₹5,000 करोड़ के फ्रॉड: पीएम मोदी ने बताया कैसे काम करता है एप, खोए फोन को कैसे",
-          "summary": "प्रधानमंत्री मोदी ने संचार साथी ऐप के माध्यम से चोरी हुए फोन को वापस पाने की प्रक्रिया बताई। इससे साइबर फ्रॉड की रिपोर्टिंग भी होती है। मोबाइल खो जाए या चोरी हो जाए तो उसे वापस पाने की उम्मीद कम हो जाती है, लेकिन भारत सरकार का संचार साथी प्लेटफॉर्म इसमें मदद कर सकता है। 'संचार साथी' से रुके ₹5,000 करोड़ के फ्रॉड: पीएम मोदी ने बताया कैसे काम करता है एप, खोए फोन को कैसे।",
+          "title": "INDIA ब्लॉक के नेताओं की बात मानेंगे? राहुल के मैसेज पर स्टालिन ने दे दिया जवाब",
+          "summary": "राहुल गांधी ने एमके स्टालिन से परिसीमन मुद्दे पर फिर विचार करने की अपील की। उन्होंने कहा कि लोकसभा की सीटें 850 करने से लोकतंत्र खत्म हो जाएगा। स्टालिन ने जवाब में तमिलनाडु के हितों को अपनी प्राथमिकता बताया। परिसीमन विधेयक को लेकर विपक्षी एकजुटता की कोशिशों के बीच लोकसभा में नेता प्रतिपक्ष राहुल गांधी ने डीएमके प्रमुख और तमिलनाडु के मुख्यमंत्री एमके स्टालिन से इस मुद्दे पर फिर विचार करने की अपील की है.",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "254 शिक्षक पदों पर आवेदन का आज आखिरी मौका, रात 11:59 बजे तक भरें फॉर्म, जानें पूरी प्रक्रिया",
-      "url": "https://www.amarujala.com/jobs/aees-recruitment-2026-last-date-to-apply-for-254-teaching-vacancies-today-submit-form-by-11-59-pm-2026-11-29",
-      "source": "Amar Ujala National",
+      "title": "'शरद पवार की छवि खत्म', परिसीमन पर BJP संग NCP के जाने पर बोले माजिद मेमन",
+      "url": "https://www.abplive.com/news/india/ncp-sp-with-bjp-nda-majeed-memon-target-sharad-pawar-over-delimitation-bill-3220848",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-11-29T07:02:52+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/aees-recruitment-2026_6a5d8b7db79df444ace2d78f35ef67ac.jpeg?w=1200&dpr=1.0",
-      "summary": "परमाणु ऊर्जा शिक्षा सोसायटी में 254 शिक्षक पदों के लिए आवेदन का अंतिम दिन है। रात 11:59 बजे तक फॉर्म भरना होगा। इसमें प्रधानाचार्य, पीजीटी और टीजीटी पद शामिल हैं। परमाणु ऊर्जा शिक्षा सोसायटी में शिक्षक और अन्य पदों पर भर्ती के लिए आवेदन करने का आज आखिरी मौका है। इस भर्ती के तहत प्रधानाचार्य, पीजीटी, टीजीटी, प्राथमिक शिक्षक समेत कुल 254 पद भरे जाएंगे।",
+      "published_at": "2026-11-29T06:51:11+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/29/587121060de287703c339dca15ffa89e17959345385601200_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "एनसीपी (एसपी) ने परिसीमन बिल के समर्थन का ऐलान किया है। पूर्व राज्यसभा सांसद माजिद मेमन ने शरद पवार की छवि पर निशाना साधा। उन्होंने कहा कि सरकार में पद पाने के वादे ने उनकी राजनीतिक पहचान को समाप्त कर दिया है। परिसीमन बिल (Delimitation Bill) पास कराने के लिए प्रधानमंत्री नरेंद्र मोदी की अगुवाई वाली एनडीए सरकार ने संसद का विशेष सत्र बुलाया है.",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "254 शिक्षक पदों पर आवेदन का आज आखिरी मौका, रात 11:59 बजे तक भरें फॉर्म, जानें पूरी प्रक्रिया",
-          "summary": "परमाणु ऊर्जा शिक्षा सोसायटी में 254 शिक्षक पदों के लिए आवेदन का अंतिम दिन है। रात 11:59 बजे तक फॉर्म भरना होगा। इसमें प्रधानाचार्य, पीजीटी और टीजीटी पद शामिल हैं। परमाणु ऊर्जा शिक्षा सोसायटी में शिक्षक और अन्य पदों पर भर्ती के लिए आवेदन करने का आज आखिरी मौका है। इस भर्ती के तहत प्रधानाचार्य, पीजीटी, टीजीटी, प्राथमिक शिक्षक समेत कुल 254 पद भरे जाएंगे।",
+          "title": "'शरद पवार की छवि खत्म', परिसीमन पर BJP संग NCP के जाने पर बोले माजिद मेमन",
+          "summary": "एनसीपी (एसपी) ने परिसीमन बिल के समर्थन का ऐलान किया है। पूर्व राज्यसभा सांसद माजिद मेमन ने शरद पवार की छवि पर निशाना साधा। उन्होंने कहा कि सरकार में पद पाने के वादे ने उनकी राजनीतिक पहचान को समाप्त कर दिया है। परिसीमन बिल (Delimitation Bill) पास कराने के लिए प्रधानमंत्री नरेंद्र मोदी की अगुवाई वाली एनडीए सरकार ने संसद का विशेष सत्र बुलाया है.",
           "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "तिरुपरंकुंद्रम पहाड़ी पर 15 दिसंबर तक दीप जला सकेंगे, मंदिर पहुंचे श्रद्धालु; सुरक्षा के कड़े इंतजाम",
-      "url": "https://www.amarujala.com/india-news/karthigai-deepam-devotees-allowed-to-light-lamps-near-uchipillaiyar-temple-till-december-15-2026-11-29",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-11-29T07:02:02+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/karatagaii-thapama_cc9996b4c89db1c9973ad752b0345e0e.gif?w=1200&dpr=1.0",
-      "summary": "तिरुपरंकुंद्रम पहाड़ी पर 15 दिसंबर तक श्रद्धालु दीप जला सकेंगे। मंदिर परिसर में सुरक्षा के कड़े इंतजाम किए गए हैं। यह कार्तिक दीपम पर्व के अवसर पर किया गया है। तिरुपरंकुंद्रम पहाड़ी पर 15 दिसंबर तक दीप जला सकेंगे, मंदिर पहुंचे श्रद्धालु; सुरक्षा के कड़े इंतजाम।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "तिरुपरंकुंद्रम पहाड़ी पर 15 दिसंबर तक दीप जला सकेंगे, मंदिर पहुंचे श्रद्धालु; सुरक्षा के कड़े इंतजाम",
-          "summary": "तिरुपरंकुंद्रम पहाड़ी पर 15 दिसंबर तक श्रद्धालु दीप जला सकेंगे। मंदिर परिसर में सुरक्षा के कड़े इंतजाम किए गए हैं। यह कार्तिक दीपम पर्व के अवसर पर किया गया है। तिरुपरंकुंद्रम पहाड़ी पर 15 दिसंबर तक दीप जला सकेंगे, मंदिर पहुंचे श्रद्धालु; सुरक्षा के कड़े इंतजाम।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "महिला आरक्षण बिल पर अभिनेता ने रखी अपनी राय, मदुरै में हुए दीप प्रज्वलन को लेकर जाहिर की खुशी",
-      "url": "https://www.amarujala.com/entertainment/anupam-kher-opens-up-on-women-s-reservation-bill-actor-says-believe-this-bill-should-be-passed-2026-11-29",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-11-29T06:58:45+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/05/08/anapama-khara_199f9a9b7455a3df6cd733712cfd290a.jpeg?w=1200&dpr=1.0",
-      "summary": "अभिनेता अनुपम खेर ने महिला आरक्षण बिल पर अपनी राय रखी। उन्होंने मदुरै में हुए दीप प्रज्वलन को लेकर भी खुशी जताई। हाल ही में उनकी फिल्म 'ये प्रेम मोल लिया' रिलीज हुई थी। अभिनेता अनुपम खेर हाल ही में फिल्म 'ये प्रेम मोल लिया' में नजर आए। अब उनका सोशल मीडिया पर एक वीडियो सामने आया है। वीडियो में अभिनेता महिला आरक्षण बिल को लेकर मीडिया से बात करते नजर आए।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "महिला आरक्षण बिल पर अभिनेता ने रखी अपनी राय, मदुरै में हुए दीप प्रज्वलन को लेकर जाहिर की खुशी",
-          "summary": "अभिनेता अनुपम खेर ने महिला आरक्षण बिल पर अपनी राय रखी। उन्होंने मदुरै में हुए दीप प्रज्वलन को लेकर भी खुशी जताई। हाल ही में उनकी फिल्म 'ये प्रेम मोल लिया' रिलीज हुई थी। अभिनेता अनुपम खेर हाल ही में फिल्म 'ये प्रेम मोल लिया' में नजर आए। अब उनका सोशल मीडिया पर एक वीडियो सामने आया है। वीडियो में अभिनेता महिला आरक्षण बिल को लेकर मीडिया से बात करते नजर आए।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "कैसे समुद्र में चोरी से मछली पकड़ने वाले जहाजों पर नजर रखेंगे समुद्री पक्षी? वैज्ञानिकों ने खोज",
-      "url": "https://www.amarujala.com/photo-gallery/bizarre-news/the-birds-are-listening-seabirds-reveal-hidden-fishing-activity-at-sea-2026-11-28",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-11-29T06:53:14+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/28/the-birds-are-listening-seabirds-reveal-hidden-fishing-activity-at-sea_ac78be647e79f8ae66f26c12f2132a45.jpeg?w=1200&dpr=1.0",
-      "summary": "वैज्ञानिकों ने समुद्री पक्षियों का उपयोग करके अवैध मछली पकड़ने वाले जहाजों पर नजर रखने की तकनीक विकसित की है। यह जहाज अपनी पहचान छिपाकर काम करते हैं। इससे निगरानी की चुनौती कम होगी। समुद्र में अवैध तरीके से मछली पकड़ने वाले जहाजों का पता लगाना हमेशा से बड़ी चुनौती रहा है। कई जहाज अपनी पहचान और स्थान छिपाकर समुद्र में मछली पकड़ते हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कैसे समुद्र में चोरी से मछली पकड़ने वाले जहाजों पर नजर रखेंगे समुद्री पक्षी? वैज्ञानिकों ने खोज",
-          "summary": "वैज्ञानिकों ने समुद्री पक्षियों का उपयोग करके अवैध मछली पकड़ने वाले जहाजों पर नजर रखने की तकनीक विकसित की है। यह जहाज अपनी पहचान छिपाकर काम करते हैं। इससे निगरानी की चुनौती कम होगी। समुद्र में अवैध तरीके से मछली पकड़ने वाले जहाजों का पता लगाना हमेशा से बड़ी चुनौती रहा है। कई जहाज अपनी पहचान और स्थान छिपाकर समुद्र में मछली पकड़ते हैं।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "भारत-कनाडा संबंधों को मिलेगी रफ्तार?: सीईपीए पर मंथन तेज, 2030 तक $70 अरब का लक्ष्य; क्या बोलीं",
-      "url": "https://www.amarujala.com/world/india-canada-business-ties-will-gain-new-momentum-cepa-talks-intensify-with-a-70-billion-target-set-for-2030-2026-11-29",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-11-29T06:53:14+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/10/04/india-canada-trade-talks_258bb5693687511c3e00e8563face374.jpeg?w=1200&dpr=1.0",
-      "summary": "भारत और कनाडा सीईपीए पर बातचीत तेज कर रहे हैं। दोनों देशों ने 2030 तक 70 अरब डॉलर के व्यापार का लक्ष्य रखा है। विदेश मंत्री ने इस पर टिप्पणी की। भारत-कनाडा संबंधों को मिलेगी रफ्तार?: सीईपीए पर मंथन तेज, 2030 तक $70 अरब का लक्ष्य; क्या बोलीं विदेश मंत्री?",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भारत-कनाडा संबंधों को मिलेगी रफ्तार?: सीईपीए पर मंथन तेज, 2030 तक $70 अरब का लक्ष्य; क्या बोलीं",
-          "summary": "भारत और कनाडा सीईपीए पर बातचीत तेज कर रहे हैं। दोनों देशों ने 2030 तक 70 अरब डॉलर के व्यापार का लक्ष्य रखा है। विदेश मंत्री ने इस पर टिप्पणी की। भारत-कनाडा संबंधों को मिलेगी रफ्तार?: सीईपीए पर मंथन तेज, 2030 तक $70 अरब का लक्ष्य; क्या बोलीं विदेश मंत्री?",
-          "region": "एशिया-प्रशांत"
         }
       }
     },
@@ -524,236 +674,38 @@
       }
     },
     {
-      "title": "अभिनेत्री ने क्यों दिया नेहरू का उदाहरण? कहा- राजनीतिक नेताओं के प्रति 'भक्ति' कम हो जाती है",
-      "url": "https://www.amarujala.com/entertainment/bollywood/ratna-pathak-shah-cites-nehru-example-bhakti-for-political-leaders-fades-2026-11-29",
-      "source": "Amar Ujala National",
+      "title": "बांग्लादेश में भारी बवाल, हसीना के लौटने से पहले कई जगह ब्लास्ट, ढाका जाने वाली ट्रेनें रद्द",
+      "url": "https://www.abplive.com/news/world/bangladesh-unrest-over-sheikh-hasina-return-plan-bgb-in-dhaka-and-gopalganj-3220824",
+      "source": "ABP Live (World)",
       "sources": [],
-      "published_at": "2026-11-29T06:41:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/ratana-pathaka_862b620ea2cf836bede4260dad23d89a.jpeg?w=1200&dpr=1.0",
-      "summary": "रत्ना पाठक शाह ने नसीरुद्दीन शाह के ट्रोलिंग के सवाल पर कहा कि राजनीतिक नेताओं के प्रति भक्ति कम हो जाती है। उन्होंने बिना नाम लिए यह भी उल्लेख किया कि वर्तमान दौर बदल सकता है। रत्ना पाठक शाह ने नसीरुद्दीन शाह को ट्रोल किए जाने के सवालों का जवाब दिया है। उन्होंने बिना किसी का नाम लिए यह कहा है कि जो दौर चल रहा है वह बदल सकता है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "अभिनेत्री ने क्यों दिया नेहरू का उदाहरण? कहा- राजनीतिक नेताओं के प्रति 'भक्ति' कम हो जाती है",
-          "summary": "रत्ना पाठक शाह ने नसीरुद्दीन शाह के ट्रोलिंग के सवाल पर कहा कि राजनीतिक नेताओं के प्रति भक्ति कम हो जाती है। उन्होंने बिना नाम लिए यह भी उल्लेख किया कि वर्तमान दौर बदल सकता है। रत्ना पाठक शाह ने नसीरुद्दीन शाह को ट्रोल किए जाने के सवालों का जवाब दिया है। उन्होंने बिना किसी का नाम लिए यह कहा है कि जो दौर चल रहा है वह बदल सकता है।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "स्कूल में कक्षा आठ के छात्र के बैग से मिले तीन देसी बम, खुद बनाया था घर पर, बाल सुधार गृह भेजा",
-      "url": "https://www.amarujala.com/uttar-pradesh/pratapgarh/crime/three-crude-bombs-found-in-bag-of-an-eighth-grade-student-at-school-boy-sent-to-a-juvenile-correction-home-2026-11-29",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-11-29T06:37:43+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/kakashha-aatha-ka-chhatara-ka-bga-sa-mal-tana-thasa-bma_3ec5dd43a1aa4337fdbf2a8162473d62.jpeg?w=1200&dpr=1.0",
-      "summary": "मुट्ठीगंज के एक स्कूल में कक्षा आठ के छात्र के बैग से तीन देसी बम मिले। छात्र ने घर पर बनाए इन बमों से कक्षा के एक अन्य विद्यार्थी को डराने की कोशिश की थी। उसे बाल सुधार गृह भेजा गया। मुट्ठीगंज स्थित एक स्कूल में बृहस्पतिवार कक्षा आठ के एक छात्र के बैग से तीन देसी बम मिले। छात्र कक्षा के ही एक अन्य विद्यार्थी को डराने के लिए बम लेकर स्कूल पहुंचा था।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "स्कूल में कक्षा आठ के छात्र के बैग से मिले तीन देसी बम, खुद बनाया था घर पर, बाल सुधार गृह भेजा",
-          "summary": "मुट्ठीगंज के एक स्कूल में कक्षा आठ के छात्र के बैग से तीन देसी बम मिले। छात्र ने घर पर बनाए इन बमों से कक्षा के एक अन्य विद्यार्थी को डराने की कोशिश की थी। उसे बाल सुधार गृह भेजा गया। मुट्ठीगंज स्थित एक स्कूल में बृहस्पतिवार कक्षा आठ के एक छात्र के बैग से तीन देसी बम मिले। छात्र कक्षा के ही एक अन्य विद्यार्थी को डराने के लिए बम लेकर स्कूल पहुंचा था।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "राहुल गांधी ने द्रमुक से मांगा साथ, 850 सीटों को बताया लोकतंत्र के लिए खतरा; स्टालिन ने क्या कहा?",
-      "url": "https://www.amarujala.com/india-news/delimitation-rahul-gandhi-seeks-mk-stalins-support-opposes-850-lok-sabha-seats-2026-11-29",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-11-29T06:37:30+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/kagarasa-nata-rahal-gathha-oura-tharamaka-paramakha-emaka-satalna_3fff9ba09d39e5e16c8fd49f64b12808.jpeg?w=1200&dpr=1.0",
-      "summary": "राहुल गांधी ने द्रमुक से गठबंधन की मांग की है। उन्होंने परिसीमन के जरिए 850 सीटों को लोकतंत्र के लिए खतरा बताया। स्टालिन का इस पर क्या प्रतिक्रिया आया, यह देखना बाकी है। परिसीमन: राहुल गांधी ने द्रमुक से मांगा साथ, 850 सीटों को बताया लोकतंत्र के लिए खतरा; स्टालिन ने क्या कहा?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "राहुल गांधी ने द्रमुक से मांगा साथ, 850 सीटों को बताया लोकतंत्र के लिए खतरा; स्टालिन ने क्या कहा?",
-          "summary": "राहुल गांधी ने द्रमुक से गठबंधन की मांग की है। उन्होंने परिसीमन के जरिए 850 सीटों को लोकतंत्र के लिए खतरा बताया। स्टालिन का इस पर क्या प्रतिक्रिया आया, यह देखना बाकी है। परिसीमन: राहुल गांधी ने द्रमुक से मांगा साथ, 850 सीटों को बताया लोकतंत्र के लिए खतरा; स्टालिन ने क्या कहा?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "'पुष्पा' के निर्देशक हार गए शर्त: दुलकर सलमान की फिल्म देख कर नहीं रोक पाए आंसू, देने पड़े इतने लाख",
-      "url": "https://www.amarujala.com/entertainment/south-cinema/pushpa-director-sukumar-loses-rs-1-crore-challenge-to-allu-aravind-after-watching-dulquer-salmaan-film-2026-11-29",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-11-29T06:09:15+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/pashhapa-sakamara_57246e535a004a05be4670fd5fa1a6cb.jpeg?w=1200&dpr=1.0",
-      "summary": "'पुष्पा' के निर्देशक दुलकर सलमान ने इंस्टाग्राम पर एक शर्त हारने की बात कही। उन्होंने नई फिल्म 'आकासम लो ओका तारा' देखकर रोने पर मजबूर होने का खुलासा किया। इस शर्त के तहत उन्हें लाखों रुपये देने पड़े। 'पुष्पा' के निर्देशक ने इंस्टाग्राम पर एक शर्त हारने के बारे में बताया है। यह शर्त नई फिल्म 'आकासम लो ओका तारा' से जुड़ी है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'पुष्पा' के निर्देशक हार गए शर्त: दुलकर सलमान की फिल्म देख कर नहीं रोक पाए आंसू, देने पड़े इतने लाख",
-          "summary": "'पुष्पा' के निर्देशक दुलकर सलमान ने इंस्टाग्राम पर एक शर्त हारने की बात कही। उन्होंने नई फिल्म 'आकासम लो ओका तारा' देखकर रोने पर मजबूर होने का खुलासा किया। इस शर्त के तहत उन्हें लाखों रुपये देने पड़े। 'पुष्पा' के निर्देशक ने इंस्टाग्राम पर एक शर्त हारने के बारे में बताया है। यह शर्त नई फिल्म 'आकासम लो ओका तारा' से जुड़ी है।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "आप विधायक चरणजीत सिंह ने थामा शिअद का दामन, पार्टी ने काटी थी टिकट",
-      "url": "https://www.amarujala.com/punjab/chandigarh-punjab/aap-mla-from-chamkaur-sahib-joins-the-akali-dal-2026-11-29",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-11-29T06:09:15+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/aapa-vathhayaka-da-caranaejata-saha-shaatha-ma-hae-shamal_3896143fa57ee88d48ff24f37c32585c.jpeg?w=1200&dpr=1.0",
-      "summary": "पंजाब में 2027 विधानसभा चुनाव से पहले दल-बदल तेज हुआ है। चमकौर साहिब के विधायक डॉ. चरणजीत सिंह ने टिकट काटने के बाद शिरोमणी अकाली दल में शामिल हो गए। पंजाब में 2027 विधानसभा चुनाव से पहले दल-बदल की सियासत तेज होने लगी है। चरणजीत सिंह रविवार को शिरोमणी अकाली दल में शामिल हो गए। आप विधायक चरणजीत सिंह ने थामा शिअद का दामन, पार्टी ने काटी थी टिकट।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आप विधायक चरणजीत सिंह ने थामा शिअद का दामन, पार्टी ने काटी थी टिकट",
-          "summary": "पंजाब में 2027 विधानसभा चुनाव से पहले दल-बदल तेज हुआ है। चमकौर साहिब के विधायक डॉ. चरणजीत सिंह ने टिकट काटने के बाद शिरोमणी अकाली दल में शामिल हो गए। पंजाब में 2027 विधानसभा चुनाव से पहले दल-बदल की सियासत तेज होने लगी है। चरणजीत सिंह रविवार को शिरोमणी अकाली दल में शामिल हो गए। आप विधायक चरणजीत सिंह ने थामा शिअद का दामन, पार्टी ने काटी थी टिकट।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "'युवाओं के सपनों के सामने बड़ी चुनौती बनी ड्रग्स की लत', पीएम मोदी बोले- इच्छाशक्ति से जीतें जंग",
-      "url": "https://www.amarujala.com/india-news/pm-modi-to-address-mann-ki-baat-programme-will-share-his-thoughts-with-people-in-140th-episode-2026-11-29",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-11-29T06:01:29+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/mana-ka-bta-paema-matha-mann-ki-baat-pm-modi_15153d04c26d529f5dd85b5d55b669bf.jpeg?w=1200&dpr=1.0",
-      "summary": "पीएम मोदी ने 140वें मन की बात कार्यक्रम में युवाओं को ड्रग्स की लत पर विजय पाने की सलाह दी। उन्होंने इच्छाशक्ति को इस संघर्ष में जीत का मुख्य हथियार बताया। कार्यक्रम सुबह 11 बजे से प्रसारित हुआ। 'युवाओं के सपनों के सामने बड़ी चुनौती बनी ड्रग्स की लत', पीएम मोदी बोले- इच्छाशक्ति से जीतें जंग।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'युवाओं के सपनों के सामने बड़ी चुनौती बनी ड्रग्स की लत', पीएम मोदी बोले- इच्छाशक्ति से जीतें जंग",
-          "summary": "पीएम मोदी ने 140वें मन की बात कार्यक्रम में युवाओं को ड्रग्स की लत पर विजय पाने की सलाह दी। उन्होंने इच्छाशक्ति को इस संघर्ष में जीत का मुख्य हथियार बताया। कार्यक्रम सुबह 11 बजे से प्रसारित हुआ। 'युवाओं के सपनों के सामने बड़ी चुनौती बनी ड्रग्स की लत', पीएम मोदी बोले- इच्छाशक्ति से जीतें जंग।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "PM मोदी की यात्रा से पहले कनाडाई विदेश मंत्री को बड़ी उम्मीद, कहा- खुलेंगे कारोबार और निवेश के नए",
-      "url": "https://hindi.news18.com/world/rest-of-world-pm-modi-visit-canada-trade-investment-opportunities-anita-anand-11020212.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-11-29T05:29:38+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/anita-n-2026-11-a22bb7b619e0ac7d6655171a84ac20f3-1200x800.jpg",
-      "summary": "कनाडाई विदेश मंत्री अनिता आनंद ने पीएम मोदी की आगामी यात्रा से आर्थिक साझेदारी में वृद्धि की उम्मीद जताई। उन्होंने द्विपक्षीय व्यापार और निवेश के नए अवसरों पर जोर दिया। इससे दोनों देशों के संबंधों को नई गति मिलने की संभावना है। कनाडा की विदेश मंत्री अनिता आनंद ने भारत के साथ आर्थिक साझेदारी बढ़ाने की संभावनाएं जताईं. उन्होंने कहा कि PM मोदी की आगामी यात्रा से द्विपक्षीय संबंधों को नई गति मिल सकती है.",
+      "published_at": "2026-11-29T06:10:05+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/29/c03d29e4b2a236a5b66de9eefd7d0c6f17959311581131200_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "शेख हसीना की वापसी से पहले बांग्लादेश में कई जिलों में बम धमाके और आगजनी हुईं। ढाका जाने वाली ट्रेनें रद्द कर दी गईं। गोपालगंज में बाजार बंद और बस सेवाएं निलंबित कर दी गईं। 2024 में छात्र प्रदर्शनकारियों के खिलाफ कार्रवाई के मामले में उन्हें मौत की सजा सुनाई गई थी। शेख हसीना की प्रस्तावित वापसी को लेकर बांग्लादेश ने कई जिलों में सुरक्षा बढ़ा दी है.",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "PM मोदी की यात्रा से पहले कनाडाई विदेश मंत्री को बड़ी उम्मीद, कहा- खुलेंगे कारोबार और निवेश के नए",
-          "summary": "कनाडाई विदेश मंत्री अनिता आनंद ने पीएम मोदी की आगामी यात्रा से आर्थिक साझेदारी में वृद्धि की उम्मीद जताई। उन्होंने द्विपक्षीय व्यापार और निवेश के नए अवसरों पर जोर दिया। इससे दोनों देशों के संबंधों को नई गति मिलने की संभावना है। कनाडा की विदेश मंत्री अनिता आनंद ने भारत के साथ आर्थिक साझेदारी बढ़ाने की संभावनाएं जताईं. उन्होंने कहा कि PM मोदी की आगामी यात्रा से द्विपक्षीय संबंधों को नई गति मिल सकती है.",
+          "title": "बांग्लादेश में भारी बवाल, हसीना के लौटने से पहले कई जगह ब्लास्ट, ढाका जाने वाली ट्रेनें रद्द",
+          "summary": "शेख हसीना की वापसी से पहले बांग्लादेश में कई जिलों में बम धमाके और आगजनी हुईं। ढाका जाने वाली ट्रेनें रद्द कर दी गईं। गोपालगंज में बाजार बंद और बस सेवाएं निलंबित कर दी गईं। 2024 में छात्र प्रदर्शनकारियों के खिलाफ कार्रवाई के मामले में उन्हें मौत की सजा सुनाई गई थी। शेख हसीना की प्रस्तावित वापसी को लेकर बांग्लादेश ने कई जिलों में सुरक्षा बढ़ा दी है.",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "सऊदी-हूतियों के बीच बढ़ा संघर्ष, धड़ाधड़ हमले, फिर रियाद एयरपोर्ट पर अटैक, तेल के अड्डे बने निशाना",
-      "url": "https://hindi.news18.com/world/middle-east-saudi-arabia-houthi-tensions-escalate-riyad-airport-attack-in-fresh-strikes-ws-l-11020254.html",
-      "source": "News18 Hindi (World)",
+      "title": "'युवाओं के सपनों के लिए बड़ी चुनौती', 'मन की बात' में नशे के खिलाफ क्या बोले PM मोदी",
+      "url": "https://www.abplive.com/news/india/pm-modi-mann-ki-baat-fight-against-drug-major-challenge-to-dreams-of-youth-3220833",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-11-29T05:23:39+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/09/Saudi-Arabia-Warning-Sirens-2026-09-037ce90b762acba48d9a143da98efb48-1200x800.jpg",
-      "summary": "सऊदी अरब में हूतियों के हमले जारी हैं। रियाद एयरपोर्ट और तेल के अड्डे निशाने पर आए। तुर्की, पाकिस्तान और सऊदी की तिकड़ी इन हमलों को रोकने में असफल रही। क्षेत्रीय तनाव लगातार बढ़ रहा है। Saudi Arabia-Houthi Tensions: पश्चिमी एशिया में चल रहा तनाव लगातार बढ़ता ही जा रहा है. सऊदी अरब हूतियों के बढ़ते हमले की वजह से नुकसान झेल रहा है और विद्रोही संगठन किसी तरह की रियायत नहीं बरत रहा है.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सऊदी-हूतियों के बीच बढ़ा संघर्ष, धड़ाधड़ हमले, फिर रियाद एयरपोर्ट पर अटैक, तेल के अड्डे बने निशाना",
-          "summary": "सऊदी अरब में हूतियों के हमले जारी हैं। रियाद एयरपोर्ट और तेल के अड्डे निशाने पर आए। तुर्की, पाकिस्तान और सऊदी की तिकड़ी इन हमलों को रोकने में असफल रही। क्षेत्रीय तनाव लगातार बढ़ रहा है। Saudi Arabia-Houthi Tensions: पश्चिमी एशिया में चल रहा तनाव लगातार बढ़ता ही जा रहा है. सऊदी अरब हूतियों के बढ़ते हमले की वजह से नुकसान झेल रहा है और विद्रोही संगठन किसी तरह की रियायत नहीं बरत रहा है.",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "'प्रेम की तरफ से ढेर सारा प्यार', सलमान खान ने दी सूरज बड़जात्या को बधाई, लिखा ये खास मैसेज",
-      "url": "https://www.amarujala.com/entertainment/salman-khan-sent-wishes-to-sooraj-barjatya-for-yeh-prem-mol-liya-ayushmann-khurrana-movie-2026-11-29",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-11-29T05:11:39+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/ya-parama-mal-lya_e8bf1352ffb385354403e51b9a4cba40.jpeg?w=1200&dpr=1.0",
-      "summary": "सलमान खान ने सूरज बड़जात्या को फिल्म 'ये प्रेम मोल लिया' की रिलीज पर बधाई दी। उन्होंने अपने पोस्ट में प्रेम की भावना व्यक्त की। फिल्म 27 नवंबर को सिनेमाघरों में रिलीज हुई थी। 'ये प्रेम मोल लिया' 27 नवंबर को सिनेमाघरों में रिलीज हुई है। इस फिल्म में आयुष्मान खुराना और शरवरी लीड रोल में नजर आए हैं। अब अभिनेता सलमान खान ने भी एक पोस्ट शेयर करते हुए सूरज बड़जात्या को बधाई दी है।",
+      "published_at": "2026-11-29T06:03:40+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/26/6ddf57ba41fc0582e962f140ce3f34a11795660107943355_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "प्रधानमंत्री नरेंद्र मोदी ने 29 नवंबर को मन की बात में नशे को युवाओं के सपनों की सबसे बड़ी चुनौती बताया। उन्होंने संचार साथी ऐप का जिक्र किया। इस ऐप को अब तक तीन करोड़ बार से ज्यादा बार डाउनलोड किया जा चुका है। मोदी ने युवाओं को इस ऐप के जरिए मदद लेने की सलाह दी। प्रधानमंत्री नरेंद्र मोदी ने कहा कि नशे का सेवन देश के युवाओं के सपनों की सबसे बड़ी चुनौती है.",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "'प्रेम की तरफ से ढेर सारा प्यार', सलमान खान ने दी सूरज बड़जात्या को बधाई, लिखा ये खास मैसेज",
-          "summary": "सलमान खान ने सूरज बड़जात्या को फिल्म 'ये प्रेम मोल लिया' की रिलीज पर बधाई दी। उन्होंने अपने पोस्ट में प्रेम की भावना व्यक्त की। फिल्म 27 नवंबर को सिनेमाघरों में रिलीज हुई थी। 'ये प्रेम मोल लिया' 27 नवंबर को सिनेमाघरों में रिलीज हुई है। इस फिल्म में आयुष्मान खुराना और शरवरी लीड रोल में नजर आए हैं। अब अभिनेता सलमान खान ने भी एक पोस्ट शेयर करते हुए सूरज बड़जात्या को बधाई दी है।",
+          "title": "'युवाओं के सपनों के लिए बड़ी चुनौती', 'मन की बात' में नशे के खिलाफ क्या बोले PM मोदी",
+          "summary": "प्रधानमंत्री नरेंद्र मोदी ने 29 नवंबर को मन की बात में नशे को युवाओं के सपनों की सबसे बड़ी चुनौती बताया। उन्होंने संचार साथी ऐप का जिक्र किया। इस ऐप को अब तक तीन करोड़ बार से ज्यादा बार डाउनलोड किया जा चुका है। मोदी ने युवाओं को इस ऐप के जरिए मदद लेने की सलाह दी। प्रधानमंत्री नरेंद्र मोदी ने कहा कि नशे का सेवन देश के युवाओं के सपनों की सबसे बड़ी चुनौती है.",
           "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "IAS बनने निकली युवती ने पिता-ताऊ की हत्या का बदला लेने को मिलाया राठी गैंग से हाथ",
-      "url": "https://www.amarujala.com/photo-gallery/haryana/rohtak/rohtak-four-murder-case-ias-aspirant-allegedly-joined-rathi-gang-to-avenge-father-murder-2026-11-29",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-11-29T05:08:06+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/rohtak-four-murder_35ea79712bce4108a5246f52c9c0bfd6.jpeg?w=1200&dpr=1.0",
-      "summary": "रोहतक हत्याकांड की मुखबिर जाह्नवी मलिक दिल्ली आई थी। उसका लक्ष्य आईएस बनना था। उसने कोचिंग भी शुरू कर दी थी। बाद में उसने राठी गैंग से हाथ मिलाकर बदला लिया। रोहतक के मिलन ढाबे के चौहरे हत्याकांड की मुखबिर मानी जा रही शामली (यूपी) की जाह्नवी मलिक घर से आईएएस बनने के लिए दिल्ली आई थी। उसने कोचिंग शुरू भी कर दी थी।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "IAS बनने निकली युवती ने पिता-ताऊ की हत्या का बदला लेने को मिलाया राठी गैंग से हाथ",
-          "summary": "रोहतक हत्याकांड की मुखबिर जाह्नवी मलिक दिल्ली आई थी। उसका लक्ष्य आईएस बनना था। उसने कोचिंग भी शुरू कर दी थी। बाद में उसने राठी गैंग से हाथ मिलाकर बदला लिया। रोहतक के मिलन ढाबे के चौहरे हत्याकांड की मुखबिर मानी जा रही शामली (यूपी) की जाह्नवी मलिक घर से आईएएस बनने के लिए दिल्ली आई थी। उसने कोचिंग शुरू भी कर दी थी।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "ईरान ही नहीं, अमेरिकी सेना पर भी भड़के एलन मस्क! स्टारलिंक के इस्तेमाल पर विवाद",
-      "url": "https://www.patrika.com/world-news/elon-musk-angered-starlink-use-iran-us-military-starshield-21101194",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-11-29T04:47:41+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/11/Elon-Musk-Starlink.webp",
-      "summary": "ईरान ने अमेरिकी सेना के खिलाफ अभियानों में स्टारलिंक का उपयोग किया। अमेरिकी सेना के सैन्य संस्करण के तरीके ने एलन मस्क को नाराज किया। वॉशिंगटन पोस्ट ने यह विवाद उजागर किया। Starshield Drones: एलन मस्क की सैटेलाइट इंटरनेट सेवा ईरान युद्ध में दोनों पक्षों के इस्तेमाल को लेकर विवादों में है। ‘वॉशिंगटन पोस्ट’ के मुताबिक, ईरान ने अमेरिकी सेना के खिलाफ अभियानों में स्टारलिंक का सहारा लिया, जबकि अमेरिकी सेना द्वारा इसके सैन्य संस्करण के उपयोग के तरीके ने मस्क को नाराज कर दिया।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ईरान ही नहीं, अमेरिकी सेना पर भी भड़के एलन मस्क! स्टारलिंक के इस्तेमाल पर विवाद",
-          "summary": "ईरान ने अमेरिकी सेना के खिलाफ अभियानों में स्टारलिंक का उपयोग किया। अमेरिकी सेना के सैन्य संस्करण के तरीके ने एलन मस्क को नाराज किया। वॉशिंगटन पोस्ट ने यह विवाद उजागर किया। Starshield Drones: एलन मस्क की सैटेलाइट इंटरनेट सेवा ईरान युद्ध में दोनों पक्षों के इस्तेमाल को लेकर विवादों में है। ‘वॉशिंगटन पोस्ट’ के मुताबिक, ईरान ने अमेरिकी सेना के खिलाफ अभियानों में स्टारलिंक का सहारा लिया, जबकि अमेरिकी सेना द्वारा इसके सैन्य संस्करण के उपयोग के तरीके ने मस्क को नाराज कर दिया।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "जब पायलट ने ट्रंप को दिया दो-टूक जवाब: किस फाइटर जेट की तारीफ में पढ़े कसीदे? एफ-16 और एफ-35 की",
-      "url": "https://www.amarujala.com/world/us-pilot-prefers-f-16-over-f-22-and-f-35-during-conversation-with-donald-trump-2026-11-29",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-11-29T04:01:53+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/29/thanaya-ka-tana-thharathhara-jata-payalta-na-kasa-cana_cca4828d2b0984316a67e244a60de810.jpeg?w=1200&dpr=1.0",
-      "summary": "एक अमेरिकी पायलट ने डोनाल्ड ट्रंप के साथ बातचीत में एफ-16 की प्रशंसा की। उसने एफ-22 और एफ-35 की तुलना में एफ-16 को बेहतर माना। यह टिप्पणी दोनों जेटों के बीच चर्चा को बढ़ाती है। जब पायलट ने ट्रंप को दिया दो-टूक जवाब: किस फाइटर जेट की तारीफ में पढ़े कसीदे? एफ-16 और एफ-35 की।",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "जब पायलट ने ट्रंप को दिया दो-टूक जवाब: किस फाइटर जेट की तारीफ में पढ़े कसीदे? एफ-16 और एफ-35 की",
-          "summary": "एक अमेरिकी पायलट ने डोनाल्ड ट्रंप के साथ बातचीत में एफ-16 की प्रशंसा की। उसने एफ-22 और एफ-35 की तुलना में एफ-16 को बेहतर माना। यह टिप्पणी दोनों जेटों के बीच चर्चा को बढ़ाती है। जब पायलट ने ट्रंप को दिया दो-टूक जवाब: किस फाइटर जेट की तारीफ में पढ़े कसीदे? एफ-16 और एफ-35 की।",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "गद्दार निकला मस्क का स्टारलिंक, युद्ध में देने लगा ईरान का साथ, यूं ही भारत-चीन ने नहीं ठुकराया था",
-      "url": "https://hindi.news18.com/world/middle-east-elon-musk-starlink-allegedly-used-by-iran-for-operating-war-against-us-forces-ws-l-11020096.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-11-29T04:01:10+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/10/Elon_Musk_Starlink-2026-10-7482689e8ef22dd8b74f94268c3d0894-1200x800.jpg",
-      "summary": "स्टारलिंक अब आधुनिक युद्ध का प्रमुख उपकरण बन गया है। ईरान और रूस-यूक्रेन संघर्षों में इसका उपयोग हुआ। एलन मस्क ने पहले ही इसका रक्षा उपयोग न करने की चेतावनी दी थी। Elon musk Starlink use in War: एलन मस्क का स्टारलिंक सिर्फ इंटरनेट प्रोवाइडर नहीं है बल्कि मॉडर्न वॉरफेयर का बड़ा टूल बन चुका है. चाहे ईरान युद्ध हो या फिर रूस-यूक्रेन युद्ध, स्टारशील्ड ने जो कांड किए हैं, उसे लेकर खुद उसके मालिक यानि एलन ही माथा पीट रहे हैं.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "गद्दार निकला मस्क का स्टारलिंक, युद्ध में देने लगा ईरान का साथ, यूं ही भारत-चीन ने नहीं ठुकराया था",
-          "summary": "स्टारलिंक अब आधुनिक युद्ध का प्रमुख उपकरण बन गया है। ईरान और रूस-यूक्रेन संघर्षों में इसका उपयोग हुआ। एलन मस्क ने पहले ही इसका रक्षा उपयोग न करने की चेतावनी दी थी। Elon musk Starlink use in War: एलन मस्क का स्टारलिंक सिर्फ इंटरनेट प्रोवाइडर नहीं है बल्कि मॉडर्न वॉरफेयर का बड़ा टूल बन चुका है. चाहे ईरान युद्ध हो या फिर रूस-यूक्रेन युद्ध, स्टारशील्ड ने जो कांड किए हैं, उसे लेकर खुद उसके मालिक यानि एलन ही माथा पीट रहे हैं.",
-          "region": "मध्य पूर्व और अफ्रीका"
         }
       }
     }
