@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** November 29, 2026 22:46 IST
+**Updated:** November 30, 2026 04:56 IST
 
 ---
 
@@ -14,7 +14,7 @@ Al-Qaeda in the Sahel has intensified attacks on urban centers. Military respons
 
 ### [UNHCR warns over deep funding cuts to vital protection work](https://news.un.org/feed/view/en/story/2026/11/1168888)
 *UN News* - Nov 27, 17:30 IST (iso: 2026-11-27T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/24-11-2021_UN0126512_Nigeria.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/24-11-2021_UN0126512_Nigeria.jpg/image560x340cropped.jpg -->
 
 UNHCR reports that deep funding cuts are weakening protection for refugees and stateless women facing gender-based violence. The agency highlights the case of Mariam, a survivor of a decade of captivity and rape by Boko Haram. Reduced budgets directly limit the support available to these at-risk individuals. The cuts compromise the safety and recovery services provided to survivors of conflict and persecution.
 
@@ -27,6 +27,24 @@ UNHCR reports that deep funding cuts are weakening protection for refugees and s
 <!-- image: https://images.pexels.com/photos/5428836/pexels-photo-5428836.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group analysts discussed the deployment of Algerian troops in Niger. They examined how this military presence affects regional security balances. The conversation highlighted shifting dynamics in the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
+
+### [US-Iran war prompts Pakistanis to rethink Dubai property bets](https://www.channelnewsasia.com/asia/big-investors-are-afraid-us-iran-war-prompts-pakistanis-rethink-dubai-property-bets-6587231)
+*Channel News Asia* - Nov 30, 03:30 IST (iso: 2026-11-29T22:00:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--p2SmyD9i--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/27/ap26328545511551.jpg?itok=5m4YcxJZ -->
+
+The US-Iran conflict has shaken Dubai's reputation as a safe haven for Pakistani wealth. Investors are now reconsidering where to place new funds. Many are turning their attention to Karachi's rising property market instead of pulling out existing investments. The war has shaken Dubai's reputation as a safe haven for Pakistani wealth, drawing fresh interest to Karachi's rising property market.
+
+### [UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike](https://news.un.org/feed/view/en/story/2026/11/1168896)
+*UN News* - Nov 29, 17:30 IST (iso: 2026-11-29T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNNews-Gaza-sewage.jpg/image770x420cropped.jpg -->
+
+Two Médecins Sans Frontières staff members were killed in an Israeli strike on a Gaza City clinic. UN Secretary-General António Guterres expressed shock and sadness over the incident. The attack targeted a medical facility in the conflict zone. UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.
+
+### [How a young innovator is taking on the global water crisis](https://news.un.org/feed/view/en/story/2026/11/1168892)
+*UN News* - Nov 29, 17:30 IST (iso: 2026-11-29T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image770x420cropped.jpg -->
+
+Noemi Florea witnessed a clean water crisis in Baltimore while volunteering in 2020. Entire communities in the wealthy US city lacked access to safe water. She is now working to address this overlooked infrastructure gap. In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.
 
 ### [Pakistan troops sent to Saudi Arabia to bolster defence ties](https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece)
 *The Hindu (International)* - Nov 29, 14:20 IST (iso: 2026-11-29T08:50:25+00:00)
@@ -70,12 +88,6 @@ Retired US Navy rear admiral Mark Montgomery described an axis of adversaries li
 
 Widows in Gaza now manage household duties, shelter, and education from temporary tents after losing their husbands in the war. These women describe carrying double the burden while lacking legal protections. Their testimony highlights the severe economic and social challenges facing displaced families in the conflict zone. For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table.
 
-### [Emergency aid chief calls for access to war-hit communities](https://news.un.org/feed/view/en/story/2026/11/1168872)
-*UN News* - Nov 25, 17:30 IST (iso: 2026-11-25T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/09-10-2026-UNICEF-Yemen.jpg/image560x340cropped.jpg -->
-
-UN aid chief Tom Fletcher arrived in Yemen to warn that the war blocks access to food and medicine. He highlighted the crisis in Taiz City. Fletcher urged for immediate access to war-hit communities to prevent further suffering. The UN’s top aid official, Tom Fletcher, arrived in Yemen on Wednesday warning that the war there is preventing families from accessing the food and medicine they need to survive, particularly those in Taiz City.
-
 ### [High Stakes in Iraq’s Push to Reclaim Jurf al-Sakhar](https://www.crisisgroup.org/qna/middle-east-north-africa/iraq/high-stakes-iraqs-push-reclaim-jurf-al-sakhar)
 *International Crisis Group* - Nov 21, 02:10 IST (iso: 2026-11-20T20:40:00+00:00)
 <!-- image: https://images.pexels.com/photos/6664196/pexels-photo-6664196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
@@ -92,9 +104,15 @@ Crisis Group publishes a weekly scan of global conflicts and crises. Field exper
 
 ## Europe & Russia
 
+### [Europe loses its loudest left-wing leader as Pedro Sanchez defeated](https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece)
+*The Hindu (International)* - Nov 30, 04:31 IST (iso: 2026-11-29T23:01:16+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/irhqdg/article71758891.ece/alternates/LANDSCAPE_1200/2026-11-29T222935Z_812720146_RC2YXOA8J3P8_RTRMADP_3_SPAIN-ELECTION.JPG -->
+
+Pedro Sanchez lost the Spanish election to the People's Party. The right-wing bloc is expected to form a coalition with Vox. Only three centre-left EU heads of government remain. They are in Denmark, Lithuania, and Malta. Europe loses its loudest left-wing leader as Pedro Sanchez defeated.
+
 ### [As Russia Pounds Ukraine, The Lights Go Out In Kyiv Restaurants](https://www.rferl.org/a/russian-attacks-and-frequent-air-raid-alerts-are-disrupting-shopping-mall-operations-cutting-opening-hours-and-keeping-diners-away-/33905794.html)
 *Radio Free Europe / Liberty* - Nov 29, 13:54 IST (iso: 2026-11-29T08:24:10+00:00)
-<!-- image: https://gdb.rferl.org/d616275e-4a08-4716-beae-e2b6c8d7e6e7_cx0_cy6_cw0_w1200_h630.jpg -->
+<!-- image: https://gdb.rferl.org/ac8f110f-ffe4-4b3f-98d3-37310a386865_cx0_cy10_cw0_w1200_h630.jpg -->
 
 Russian drone and missile strikes on Ukrainian cities have damaged the local economy. Hospitality venues report a twenty percent drop in customer visits over the past year. Kyiv restaurants face significant financial losses from the ongoing attacks. Russia’s intensified campaign of drone and missile strikes on Ukrainian cities is hitting the economy hard. One area that’s suffering badly is hospitality, with a 20 percent fall in visits to cafes and restaurants over the last year.
 
