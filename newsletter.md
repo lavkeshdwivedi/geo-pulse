@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** November 30, 2026 04:56 IST
+**Updated:** November 30, 2026 10:13 IST
 
 ---
 
@@ -12,9 +12,15 @@
 
 Al-Qaeda in the Sahel has intensified attacks on urban centers. Military responses risk worsening the human toll. Negotiated solutions may offer a less damaging path forward for the region. Ces dernières années, la branche d’al-Qaeda au Sahel a multiplié les assauts contre les villes de la région. Chercher à vaincre les jihadistes par les armes ne ferait qu’alourdir un bilan humain déjà considérable.
 
+### [Straits Times editor Jaime Ho resigns, successor to be announced in 'due course'](https://www.channelnewsasia.com/singapore/straits-times-editor-jaime-ho-resign-sph-6591611)
+*Channel News Asia* - Nov 30, 07:05 IST (iso: 2026-11-30T01:35:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--N0_JOjmx--/c_crop,h_510,w_907,x_1,y_0/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/30/jaime-ho-and-karamjit-kaur-2.png?itok=wEZxGP8g -->
+
+Jaime Ho has resigned as editor of the Straits Times. Karamjit Kaur will oversee day-to-day newsroom management during the transition. SPH Media executive chairman Chan Yeng Kit announced the change. A successor will be named in due course. To ensure a seamless handover, Mr Ho will work closely with executive editor Karamjit Kaur, who will oversee day-to-day newsroom management supported by the wider Straits Times leadership team, says SPH Media executive chairman Chan Yeng Kit.
+
 ### [UNHCR warns over deep funding cuts to vital protection work](https://news.un.org/feed/view/en/story/2026/11/1168888)
 *UN News* - Nov 27, 17:30 IST (iso: 2026-11-27T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/24-11-2021_UN0126512_Nigeria.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/24-11-2021_UN0126512_Nigeria.jpg/image770x420cropped.jpg -->
 
 UNHCR reports that deep funding cuts are weakening protection for refugees and stateless women facing gender-based violence. The agency highlights the case of Mariam, a survivor of a decade of captivity and rape by Boko Haram. Reduced budgets directly limit the support available to these at-risk individuals. The cuts compromise the safety and recovery services provided to survivors of conflict and persecution.
 
@@ -28,11 +34,17 @@ UNHCR reports that deep funding cuts are weakening protection for refugees and s
 
 Crisis Group analysts discussed the deployment of Algerian troops in Niger. They examined how this military presence affects regional security balances. The conversation highlighted shifting dynamics in the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
 
-### [US-Iran war prompts Pakistanis to rethink Dubai property bets](https://www.channelnewsasia.com/asia/big-investors-are-afraid-us-iran-war-prompts-pakistanis-rethink-dubai-property-bets-6587231)
-*Channel News Asia* - Nov 30, 03:30 IST (iso: 2026-11-29T22:00:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--p2SmyD9i--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/27/ap26328545511551.jpg?itok=5m4YcxJZ -->
+### [How did the leftist government fall in Spain?](https://www.thehindu.com/news/international/how-did-the-leftist-government-fall-in-spain-explained/article71759625.ece)
+*The Hindu (International)* - Nov 30, 09:15 IST (iso: 2026-11-30T03:45:34+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/4ptwgt/article71759650.ece/alternates/LANDSCAPE_1200/2026-11-29T222847Z_738735099_RC2YXOAJ1GGC_RTRMADP_3_SPAIN-ELECTION.JPG -->
 
-The US-Iran conflict has shaken Dubai's reputation as a safe haven for Pakistani wealth. Investors are now reconsidering where to place new funds. Many are turning their attention to Karachi's rising property market instead of pulling out existing investments. The war has shaken Dubai's reputation as a safe haven for Pakistani wealth, drawing fresh interest to Karachi's rising property market.
+Pedro Sanchez's leftist government in Spain collapsed after economic struggles fueled massive protests. The housing crisis triggered widespread unrest in October. Progressive policies failed to offset the economic downturn. The political shift ended a period of significant social reform. While the Sanchez government made waves with its progressive policies, including a strong anti-imperialist stand amid U. S. President Donald Trump’s disruptive second term, the economy took a hit which translated into massive protests in October over a housing crisis.
+
+### [Saudi coalition, Houthis trade strikes after evacuation warnings](https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece)
+*The Hindu (International)* - Nov 30, 08:57 IST (iso: 2026-11-30T03:27:49+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/62dz07/article71759260.ece/alternates/LANDSCAPE_1200/2026-11-29T204104Z_1417420088_RC2WXOANSFCQ_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-PORT.JPG -->
+
+The Houthis attacked the port of Jeddah and military targets in Saudi Arabia. The Saudi-led coalition responded by striking the Houthi-held port of Ras Isa in Yemen. Both sides exchanged fire following evacuation warnings. The conflict expanded to include critical infrastructure. The Houthis said they had targeted the port in Jeddah as well as gas and military targets across the kingdom; Saudi-led coalition said they responded by striking the Houthi-held port of Ras Isa in Yemen.
 
 ### [UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike](https://news.un.org/feed/view/en/story/2026/11/1168896)
 *UN News* - Nov 29, 17:30 IST (iso: 2026-11-29T12:00:00+00:00)
@@ -45,12 +57,6 @@ Two Médecins Sans Frontières staff members were killed in an Israeli strike on
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-Cycleau-Tajikistan.jpg/image770x420cropped.jpg -->
 
 Noemi Florea witnessed a clean water crisis in Baltimore while volunteering in 2020. Entire communities in the wealthy US city lacked access to safe water. She is now working to address this overlooked infrastructure gap. In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.
-
-### [Pakistan troops sent to Saudi Arabia to bolster defence ties](https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece)
-*The Hindu (International)* - Nov 29, 14:20 IST (iso: 2026-11-29T08:50:25+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/ftqnku/article71757200.ece/alternates/LANDSCAPE_1200/2026-11-28T164621Z_1968645128_RC24XOALSPT3_RTRMADP_3_SAUDI-DEFENCE-AGREEMENT.JPG -->
-
-Pakistan deployed troops to Saudi Arabia following the Makkah Defence Alliance meeting in Islamabad. The military confirmed the deployment on November 29. This move strengthens bilateral defense cooperation between the two nations. A send-off ceremony took place on November 29, a day after the Makkah Defence Alliance's top decision-making body met in Islamabad, according to a statement issued by the Inter-Services Public Relations (ISPR), the media wing of the military.
 
 ### [Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis](https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown)
 *The Guardian* - Nov 28, 21:30 IST (iso: 2026-11-28T16:00:44+00:00)
@@ -76,39 +82,61 @@ A DIY dance movement in Nigeria grew from one artist's exclusion from a music vi
 
 Lana Nusseibeh, the US and Russia-backed UN secretary general candidate, is touring Britain to build support. She aims to distance herself from her past as a UAE diplomat. Her record includes denying Abu Dhabi's role in arming a militia accused of war crimes in Sudan. The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid? Lana Nusseibeh is in Britain this week, attempting to present herself as a potential future UN secretary general, and shift the focus from her past as a United Arab Emirates diplomat who denied the country’s role in arming a militia accused of war crimes and genocide in Suda.
 
-### [Former US Admiral Sees Washington's 'Adversaries Working Together'](https://www.rferl.org/a/united-states-military-iran-russia-china/33906062.html)
-*Radio Free Europe / Liberty* - Nov 26, 15:14 IST (iso: 2026-11-26T09:44:57+00:00)
-<!-- image: https://gdb.rferl.org/dd7d0afd-c1c0-4459-99c5-08df3eea91fd_tv_w1200_h630.jpg -->
-
-Retired US Navy rear admiral Mark Montgomery described an axis of adversaries linking China, Russia, Iran, and North Korea. He argued these nations are coordinating their actions in the Ukraine and Iran conflicts. Montgomery sees their cooperation as a growing strategic challenge for Washington. Mark Montgomery, a retired US Navy rear admiral and a senior fellow at the Foundation for Defense of Democracies (FDD), spoke to RFE/RL about the conflicts in Ukraine and Iran, which he described as connected by an "axis of adversaries" comprising China, Russia, Iran, and North Korea.
-
 ### [Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’](https://news.un.org/feed/view/en/story/2026/11/1168875)
 *UN News* - Nov 25, 17:30 IST (iso: 2026-11-25T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_2.jpg/image560x340cropped.jpg -->
 
 Widows in Gaza now manage household duties, shelter, and education from temporary tents after losing their husbands in the war. These women describe carrying double the burden while lacking legal protections. Their testimony highlights the severe economic and social challenges facing displaced families in the conflict zone. For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table.
 
-### [High Stakes in Iraq’s Push to Reclaim Jurf al-Sakhar](https://www.crisisgroup.org/qna/middle-east-north-africa/iraq/high-stakes-iraqs-push-reclaim-jurf-al-sakhar)
-*International Crisis Group* - Nov 21, 02:10 IST (iso: 2026-11-20T20:40:00+00:00)
-<!-- image: https://images.pexels.com/photos/6664196/pexels-photo-6664196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+---
 
-Iraqi forces entered Jurf al-Sakhar on 20 November to displace Kata’ib Hizbollah. Prime Minister Ali al-Zaidi restored state authority in the area. Crisis Group expert Lahib Higel detailed the circumstances enabling this military operation. On 20 November, Iraqi government forces entered Jurf al-Sakhar, a stronghold of the Iran-backed group Kata’ib Hizbollah. In this Q&A, Crisis Group expert Lahib Higel explains the circumstances that allowed Prime Minister Ali al-Zaidi to restore state authority in this area.
+## Asia-Pacific
 
-### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
-*International Crisis Group* - Nov 20, 05:30 IST (iso: 2026-11-20T00:00:00+00:00)
-<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+### [Copper thieves target Japan’s temples and shrines as metal prices surge](https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge)
+*The Guardian* - Nov 30, 09:41 IST (iso: 2026-11-30T04:11:36+00:00)
+<!-- image: https://i.guim.co.uk/img/media/60d3b54c0e4f4e857f7e7184ab54f3d47341222b/497_0_5006_4004/master/5006.jpg?width=140&quality=85&auto=format&fit=max&s=3285bbfc40dc27e9b1811cc141830b44 -->
 
-Crisis Group publishes a weekly scan of global conflicts and crises. Field experts highlight under-reported trends and major developments. The report explains why specific hotspots matter to international security. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching. Whether an under-reported trend or a headline-grabbing development, our field experts explain why it matters or what should be done.
+Copper thefts are rising across Japan as renewable energy demand drives prices up. Thieves are stripping roofing panels and wiring from Shinto shrines and Buddhist temples. Authorities have tightened laws to combat the growing problem. Sacred sites are now frequent targets for the commodity. Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehicle sectors. Thieves are targeting the commodity wherever they can find it, including on the roofs of Shinto shrines and Buddhist temples, ami.
+
+### [India’s economy is good; I'm a big Modi fan: Trump](https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece)
+*The Hindu (International)* - Nov 30, 05:00 IST (iso: 2026-11-29T23:30:30+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/as45hi/article71758899.ece/alternates/LANDSCAPE_1200/2026-11-17T113925Z_146504484_RC2NPOA6LQ3H_RTRMADP_3_ASEAN-SUMMIT-TRUMP.JPG -->
+
+Donald Trump praised India's economic performance and expressed support for Prime Minister Narendra Modi. These remarks precede Modi's likely visit to the United States for the G20 Summit. The leaders may meet to review bilateral ties and progress on a trade pact. His remarks come weeks ahead of PM Modi's likely visit to the U. S. for the G20 Summit, on the sidelines of which he and Mr.
+
+### [Afghan Male Students Find Their Clothes And Beards Under Scrutiny](https://www.rferl.org/a/afghanistan-taliban-dress-code-for-male-university-student--kabul-badakhshan/33904959.html)
+*Radio Free Europe / Liberty* - Nov 29, 13:54 IST (iso: 2026-11-29T08:24:01+00:00)
+<!-- image: https://gdb.rferl.org/ca268cea-322f-4c39-a727-bb069aef5a3a_cx0_cy10_cw0_w1200_h630.jpg -->
+
+Afghan men face strict Taliban regulations regarding beards, haircuts, and clothing. Restrictions now cover jeans and T-shirts. Some men refuse to comply with these appearance rules. They express frustration with the expanding scope of the mandates. From beards and haircuts to jeans and T-shirts, Afghan men are facing growing restrictions on what they wear and how they look. Some say they are “fed up” with the Taliban's rules and are refusing to comply.
+
+### [Bangladesh garment workers protest wages despite police crackdown](https://asiatimes.com/2026/11/bangladesh-garment-workers-protest-wages-despite-police-crackdown/)
+*Asia Times* - Nov 28, 04:36 IST (iso: 2026-11-27T23:06:38+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/202611asia_bangladesh_garment-protest-copy.jpg -->
+
+Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum wage increase as insufficient for rising living costs. Police used less-lethal weapons to disperse the protests. The demonstrations continued this week despite the crackdown. Bangladeshi garment workers continued protesting this week after rejecting a government-approved minimum-wage increase they contend is inadequate to meet the soaring cost of living, with police attacking demonstrators with “less lethal” weapons to disperse them.
 
 ---
 
 ## Europe & Russia
 
+### [‘At least give us some evidence’: family heartbroken as Macau jails one of its few major](https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china)
+*The Guardian* - Nov 30, 07:17 IST (iso: 2026-11-30T01:47:56+00:00)
+<!-- image: https://i.guim.co.uk/img/media/be04e11be763e83ef94a22ef63c7c46a3c6e5e56/1795_1150_3447_2759/master/3447.jpg?width=140&quality=85&auto=format&fit=max&s=1e4ecc31eb391be3d4b68678f36a93bc -->
+
+Macau jailed Au Kam San, the first person tried under national security laws. The EU condemned the imprisonment of the activist. His family expressed heartbreak over the lack of evidence presented. He was taken from his home last summer. EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative regionShortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to take her mother to a hospital appointment that week.
+
 ### [Europe loses its loudest left-wing leader as Pedro Sanchez defeated](https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece)
-*The Hindu (International)* - Nov 30, 04:31 IST (iso: 2026-11-29T23:01:16+00:00)
+*The Hindu (International)* - Nov 30, 06:56 IST (iso: 2026-11-30T01:26:24+00:00)
 <!-- image: https://th-i.thgim.com/public/incoming/irhqdg/article71758891.ece/alternates/LANDSCAPE_1200/2026-11-29T222935Z_812720146_RC2YXOA8J3P8_RTRMADP_3_SPAIN-ELECTION.JPG -->
 
 Pedro Sanchez lost the Spanish election to the People's Party. The right-wing bloc is expected to form a coalition with Vox. Only three centre-left EU heads of government remain. They are in Denmark, Lithuania, and Malta. Europe loses its loudest left-wing leader as Pedro Sanchez defeated.
+
+### [Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify](https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html)
+*Radio Free Europe / Liberty* - Nov 30, 05:57 IST (iso: 2026-11-30T00:27:17+00:00)
+<!-- image: https://gdb.rferl.org/897879b4-bd6e-4838-a6e9-92e37c69cfc9_w1200_h630.jpg -->
+
+Donald Trump labeled Volodymyr Zelenskyy's proposal to halt fighting along the current front line as progress. This comment suggests a potential point of alignment between Washington and Kyiv. Diplomatic efforts to end the war in Ukraine are currently gathering pace. US President Donald Trump has described Ukrainian President Volodymyr Zelenskyy's willingness to halt fighting along the current front line as "progress," suggesting a possible point of alignment between Washington and Kyiv as diplomatic efforts to end Russia's war against Ukraine gather pace.
 
 ### [As Russia Pounds Ukraine, The Lights Go Out In Kyiv Restaurants](https://www.rferl.org/a/russian-attacks-and-frequent-air-raid-alerts-are-disrupting-shopping-mall-operations-cutting-opening-hours-and-keeping-diners-away-/33905794.html)
 *Radio Free Europe / Liberty* - Nov 29, 13:54 IST (iso: 2026-11-29T08:24:10+00:00)
@@ -133,28 +161,6 @@ Donald Trump asked Vladimir Putin to stop military aggression in Europe. This de
 <!-- image: https://gdb.rferl.org/39741e13-1ddc-42b6-2fbf-08df407f9921_w1200_h630.jpg -->
 
 A notorious prison in central St. Petersburg is being converted into a five-star hotel complex. This project marks the latest example of Russia repurposing historic detention sites. The development erases a significant piece of the country's institutional history. A notorious prison in the heart of St. Petersburg is being developed into five-star hotel complex. It’s the latest example of Russia’s prisons being repurposed, and with it, the loss of a key piece of Russian history.
-
----
-
-## Asia-Pacific
-
-### [Afghan Male Students Find Their Clothes And Beards Under Scrutiny](https://www.rferl.org/a/afghanistan-taliban-dress-code-for-male-university-student--kabul-badakhshan/33904959.html)
-*Radio Free Europe / Liberty* - Nov 29, 13:54 IST (iso: 2026-11-29T08:24:01+00:00)
-<!-- image: https://gdb.rferl.org/ca268cea-322f-4c39-a727-bb069aef5a3a_cx0_cy10_cw0_w1200_h630.jpg -->
-
-Afghan men face strict Taliban regulations regarding beards, haircuts, and clothing. Restrictions now cover jeans and T-shirts. Some men refuse to comply with these appearance rules. They express frustration with the expanding scope of the mandates. From beards and haircuts to jeans and T-shirts, Afghan men are facing growing restrictions on what they wear and how they look. Some say they are “fed up” with the Taliban's rules and are refusing to comply.
-
-### [Bangladesh garment workers protest wages despite police crackdown](https://asiatimes.com/2026/11/bangladesh-garment-workers-protest-wages-despite-police-crackdown/)
-*Asia Times* - Nov 28, 04:36 IST (iso: 2026-11-27T23:06:38+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/202611asia_bangladesh_garment-protest-copy.jpg -->
-
-Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum wage increase as insufficient for rising living costs. Police used less-lethal weapons to disperse the protests. The demonstrations continued this week despite the crackdown. Bangladeshi garment workers continued protesting this week after rejecting a government-approved minimum-wage increase they contend is inadequate to meet the soaring cost of living, with police attacking demonstrators with “less lethal” weapons to disperse them.
-
-### [Threat from China looms large over Taiwan’s local elections](https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections)
-*The Guardian* - Nov 27, 06:30 IST (iso: 2026-11-27T01:00:49+00:00)
-<!-- image: https://i.guim.co.uk/img/media/46917c80b05c42e1fe661080ca09495a31ff79a7/387_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=fe609d22179f2bf0a6ec3accbe60b685 -->
-
-Taiwanese voters elect local officials on Saturday. The results will determine the ruling Democratic Progressive Party's political standing. Chinese authorities warn of potential interference in the process. The vote shapes the party's future global relationships. Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling partyTaiwanese voters go to the polls on Saturday in closely watched local elections that will shape the fortunes of the ruling Democratic Progressive party (DPP) as it navigates an increasingly precarious set of relationships on the global stage. Saturday’s vote will choose mayors, council me.
 
 ---
 
