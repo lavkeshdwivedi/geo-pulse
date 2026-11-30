@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** November 30, 2026 10:13 IST
+**Updated:** November 30, 2026 21:50 IST
 
 ---
 
@@ -12,15 +12,9 @@
 
 Al-Qaeda in the Sahel has intensified attacks on urban centers. Military responses risk worsening the human toll. Negotiated solutions may offer a less damaging path forward for the region. Ces dernières années, la branche d’al-Qaeda au Sahel a multiplié les assauts contre les villes de la région. Chercher à vaincre les jihadistes par les armes ne ferait qu’alourdir un bilan humain déjà considérable.
 
-### [Straits Times editor Jaime Ho resigns, successor to be announced in 'due course'](https://www.channelnewsasia.com/singapore/straits-times-editor-jaime-ho-resign-sph-6591611)
-*Channel News Asia* - Nov 30, 07:05 IST (iso: 2026-11-30T01:35:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--N0_JOjmx--/c_crop,h_510,w_907,x_1,y_0/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/30/jaime-ho-and-karamjit-kaur-2.png?itok=wEZxGP8g -->
-
-Jaime Ho has resigned as editor of the Straits Times. Karamjit Kaur will oversee day-to-day newsroom management during the transition. SPH Media executive chairman Chan Yeng Kit announced the change. A successor will be named in due course. To ensure a seamless handover, Mr Ho will work closely with executive editor Karamjit Kaur, who will oversee day-to-day newsroom management supported by the wider Straits Times leadership team, says SPH Media executive chairman Chan Yeng Kit.
-
 ### [UNHCR warns over deep funding cuts to vital protection work](https://news.un.org/feed/view/en/story/2026/11/1168888)
 *UN News* - Nov 27, 17:30 IST (iso: 2026-11-27T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/24-11-2021_UN0126512_Nigeria.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/24-11-2021_UN0126512_Nigeria.jpg/image560x340cropped.jpg -->
 
 UNHCR reports that deep funding cuts are weakening protection for refugees and stateless women facing gender-based violence. The agency highlights the case of Mariam, a survivor of a decade of captivity and rape by Boko Haram. Reduced budgets directly limit the support available to these at-risk individuals. The cuts compromise the safety and recovery services provided to survivors of conflict and persecution.
 
@@ -35,16 +29,16 @@ UNHCR reports that deep funding cuts are weakening protection for refugees and s
 Crisis Group analysts discussed the deployment of Algerian troops in Niger. They examined how this military presence affects regional security balances. The conversation highlighted shifting dynamics in the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
 
 ### [How did the leftist government fall in Spain?](https://www.thehindu.com/news/international/how-did-the-leftist-government-fall-in-spain-explained/article71759625.ece)
-*The Hindu (International)* - Nov 30, 09:15 IST (iso: 2026-11-30T03:45:34+00:00)
+*The Hindu (International)* - Nov 30, 11:07 IST (iso: 2026-11-30T05:37:22+00:00)
 <!-- image: https://th-i.thgim.com/public/incoming/4ptwgt/article71759650.ece/alternates/LANDSCAPE_1200/2026-11-29T222847Z_738735099_RC2YXOAJ1GGC_RTRMADP_3_SPAIN-ELECTION.JPG -->
 
 Pedro Sanchez's leftist government in Spain collapsed after economic struggles fueled massive protests. The housing crisis triggered widespread unrest in October. Progressive policies failed to offset the economic downturn. The political shift ended a period of significant social reform. While the Sanchez government made waves with its progressive policies, including a strong anti-imperialist stand amid U. S. President Donald Trump’s disruptive second term, the economy took a hit which translated into massive protests in October over a housing crisis.
 
-### [Saudi coalition, Houthis trade strikes after evacuation warnings](https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece)
-*The Hindu (International)* - Nov 30, 08:57 IST (iso: 2026-11-30T03:27:49+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/62dz07/article71759260.ece/alternates/LANDSCAPE_1200/2026-11-29T204104Z_1417420088_RC2WXOANSFCQ_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-PORT.JPG -->
+### [Civilians reportedly killed in wave of covert UAE-US strikes in Somalia](https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state)
+*The Guardian* - Nov 30, 10:30 IST (iso: 2026-11-30T05:00:30+00:00)
+<!-- image: https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=140&quality=85&auto=format&fit=max&s=9035ddb25ab6eaa2afc594a24c7271cc -->
 
-The Houthis attacked the port of Jeddah and military targets in Saudi Arabia. The Saudi-led coalition responded by striking the Houthi-held port of Ras Isa in Yemen. Both sides exchanged fire following evacuation warnings. The conflict expanded to include critical infrastructure. The Houthis said they had targeted the port in Jeddah as well as gas and military targets across the kingdom; Saudi-led coalition said they responded by striking the Houthi-held port of Ras Isa in Yemen.
+A Guardian investigation found that the United States and United Arab Emirates are conducting covert drone strikes in Somalia. The undeclared operations target Islamic State fighters from a shared airbase. The strikes have reportedly killed civilians without accountability or public declaration. Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent peopleThe US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “ghost strikes” in Africa that is killing civilians with impunity. US Africa command (Africom) is working alongside its Gulf ally t.
 
 ### [UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike](https://news.un.org/feed/view/en/story/2026/11/1168896)
 *UN News* - Nov 29, 17:30 IST (iso: 2026-11-29T12:00:00+00:00)
@@ -82,43 +76,37 @@ A DIY dance movement in Nigeria grew from one artist's exclusion from a music vi
 
 Lana Nusseibeh, the US and Russia-backed UN secretary general candidate, is touring Britain to build support. She aims to distance herself from her past as a UAE diplomat. Her record includes denying Abu Dhabi's role in arming a militia accused of war crimes in Sudan. The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid? Lana Nusseibeh is in Britain this week, attempting to present herself as a potential future UN secretary general, and shift the focus from her past as a United Arab Emirates diplomat who denied the country’s role in arming a militia accused of war crimes and genocide in Suda.
 
-### [Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’](https://news.un.org/feed/view/en/story/2026/11/1168875)
-*UN News* - Nov 25, 17:30 IST (iso: 2026-11-25T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_2.jpg/image560x340cropped.jpg -->
-
-Widows in Gaza now manage household duties, shelter, and education from temporary tents after losing their husbands in the war. These women describe carrying double the burden while lacking legal protections. Their testimony highlights the severe economic and social challenges facing displaced families in the conflict zone. For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table.
-
 ---
 
-## Asia-Pacific
+## World
 
-### [Copper thieves target Japan’s temples and shrines as metal prices surge](https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge)
-*The Guardian* - Nov 30, 09:41 IST (iso: 2026-11-30T04:11:36+00:00)
-<!-- image: https://i.guim.co.uk/img/media/60d3b54c0e4f4e857f7e7184ab54f3d47341222b/497_0_5006_4004/master/5006.jpg?width=140&quality=85&auto=format&fit=max&s=3285bbfc40dc27e9b1811cc141830b44 -->
+### [13 people with disabilities recognised at 2026 Goh Chok Tong Enable Awards](https://www.channelnewsasia.com/singapore/goh-chok-tong-enable-awards-2026-13-people-disabilities-6592606)
+*Channel News Asia* - Nov 30, 19:05 IST (iso: 2026-11-30T13:35:43+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--UXONFSiD--/c_crop,h_1123,w_1997,x_1,y_125/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:mediacorp,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/30/gctea2026_all_awardees.jpg?itok=U734yEMl -->
 
-Copper thefts are rising across Japan as renewable energy demand drives prices up. Thieves are stripping roofing panels and wiring from Shinto shrines and Buddhist temples. Authorities have tightened laws to combat the growing problem. Sacred sites are now frequent targets for the commodity. Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehicle sectors. Thieves are targeting the commodity wherever they can find it, including on the roofs of Shinto shrines and Buddhist temples, ami.
+Thirteen individuals with disabilities received the 2026 Goh Chok Tong Enable Awards. The honorees demonstrated talent in sports, education, arts, and community service. The evaluation panel chair noted their determination in breaking barriers and paving the way for others in Singapore. "Our awardees exemplify remarkable talent and determination across sports, education, the arts and community service. They pursued their dreams, broke barriers and paved the way for others," said the chairperson of the GCTEA evaluation panel.
 
-### [India’s economy is good; I'm a big Modi fan: Trump](https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece)
-*The Hindu (International)* - Nov 30, 05:00 IST (iso: 2026-11-29T23:30:30+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/as45hi/article71758899.ece/alternates/LANDSCAPE_1200/2026-11-17T113925Z_146504484_RC2NPOA6LQ3H_RTRMADP_3_ASEAN-SUMMIT-TRUMP.JPG -->
+### [Time to discuss South Asian regionalism](https://www.thehindu.com/news/international/time-to-discuss-south-asian-regionalism/article71757549.ece)
+*The Hindu (International)* - Nov 30, 17:34 IST (iso: 2026-11-30T12:04:49+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/mm0m6g/article71758411.ece/alternates/LANDSCAPE_1200/Del6372934.jpg -->
 
-Donald Trump praised India's economic performance and expressed support for Prime Minister Narendra Modi. These remarks precede Modi's likely visit to the United States for the G20 Summit. The leaders may meet to review bilateral ties and progress on a trade pact. His remarks come weeks ahead of PM Modi's likely visit to the U. S. for the G20 Summit, on the sidelines of which he and Mr.
-
-### [Afghan Male Students Find Their Clothes And Beards Under Scrutiny](https://www.rferl.org/a/afghanistan-taliban-dress-code-for-male-university-student--kabul-badakhshan/33904959.html)
-*Radio Free Europe / Liberty* - Nov 29, 13:54 IST (iso: 2026-11-29T08:24:01+00:00)
-<!-- image: https://gdb.rferl.org/ca268cea-322f-4c39-a727-bb069aef5a3a_cx0_cy10_cw0_w1200_h630.jpg -->
-
-Afghan men face strict Taliban regulations regarding beards, haircuts, and clothing. Restrictions now cover jeans and T-shirts. Some men refuse to comply with these appearance rules. They express frustration with the expanding scope of the mandates. From beards and haircuts to jeans and T-shirts, Afghan men are facing growing restrictions on what they wear and how they look. Some say they are “fed up” with the Taliban's rules and are refusing to comply.
-
-### [Bangladesh garment workers protest wages despite police crackdown](https://asiatimes.com/2026/11/bangladesh-garment-workers-protest-wages-despite-police-crackdown/)
-*Asia Times* - Nov 28, 04:36 IST (iso: 2026-11-27T23:06:38+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/202611asia_bangladesh_garment-protest-copy.jpg -->
-
-Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum wage increase as insufficient for rising living costs. Police used less-lethal weapons to disperse the protests. The demonstrations continued this week despite the crackdown. Bangladeshi garment workers continued protesting this week after rejecting a government-approved minimum-wage increase they contend is inadequate to meet the soaring cost of living, with police attacking demonstrators with “less lethal” weapons to disperse them.
+South Asian nations share linguistic and cultural ties but lack economic and political integration. Post-colonial anxieties and border disputes have hindered regional cooperation. The article argues that political will is missing to transform these shared bonds into a unified regional framework. The people of South Asia share linguistic, religious, and cultural connections; however, these shared bonds have not led to economic or political integration in the region; post-colonial political anxieties, ongoing border disputes, and a lack of political will have all hindered the prospects for regional integration in South Asia.
 
 ---
 
 ## Europe & Russia
+
+### [Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’](https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs)
+*The Guardian* - Nov 30, 17:33 IST (iso: 2026-11-30T12:03:53+00:00)
+<!-- image: https://i.guim.co.uk/img/media/79e0a52bb9047e0845a924f1e8acc48f1199cf73/1638_230_4457_3567/master/4457.jpg?width=140&quality=85&auto=format&fit=max&s=dc277d3eae84c811fac73e96c2dd41e7 -->
+
+Rodrigo Duterte, 81, became the first Asian leader to face trial at the International Criminal Court in The Hague. He pleaded not guilty to crimes against humanity charges related to his Philippine drug war. The former president now stands accused of overseeing a deadly campaign. Former president, 81, faces charges of crimes against humanity at international criminal court in The HagueRodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”. The 81-year-old, who oversaw a campaign of police and.
+
+### [Europe loses its loudest left-wing leader as Pedro Sanchez defeated](https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece)
+*The Hindu (International)* - Nov 30, 10:08 IST (iso: 2026-11-30T04:38:23+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/irhqdg/article71758891.ece/alternates/LANDSCAPE_1200/2026-11-29T222935Z_812720146_RC2YXOA8J3P8_RTRMADP_3_SPAIN-ELECTION.JPG -->
+
+Pedro Sanchez lost the Spanish election to the People's Party. The right-wing bloc is expected to form a coalition with Vox. Only three centre-left EU heads of government remain. They are in Denmark, Lithuania, and Malta. Europe loses its loudest left-wing leader as Pedro Sanchez defeated.
 
 ### [‘At least give us some evidence’: family heartbroken as Macau jails one of its few major](https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china)
 *The Guardian* - Nov 30, 07:17 IST (iso: 2026-11-30T01:47:56+00:00)
@@ -126,13 +114,7 @@ Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum w
 
 Macau jailed Au Kam San, the first person tried under national security laws. The EU condemned the imprisonment of the activist. His family expressed heartbreak over the lack of evidence presented. He was taken from his home last summer. EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative regionShortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to take her mother to a hospital appointment that week.
 
-### [Europe loses its loudest left-wing leader as Pedro Sanchez defeated](https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece)
-*The Hindu (International)* - Nov 30, 06:56 IST (iso: 2026-11-30T01:26:24+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/irhqdg/article71758891.ece/alternates/LANDSCAPE_1200/2026-11-29T222935Z_812720146_RC2YXOA8J3P8_RTRMADP_3_SPAIN-ELECTION.JPG -->
-
-Pedro Sanchez lost the Spanish election to the People's Party. The right-wing bloc is expected to form a coalition with Vox. Only three centre-left EU heads of government remain. They are in Denmark, Lithuania, and Malta. Europe loses its loudest left-wing leader as Pedro Sanchez defeated.
-
-### [Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify](https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html)
+### [Russia Hits Ukrainian Energy Sites After Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress'](https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html)
 *Radio Free Europe / Liberty* - Nov 30, 05:57 IST (iso: 2026-11-30T00:27:17+00:00)
 <!-- image: https://gdb.rferl.org/897879b4-bd6e-4838-a6e9-92e37c69cfc9_w1200_h630.jpg -->
 
@@ -161,6 +143,28 @@ Donald Trump asked Vladimir Putin to stop military aggression in Europe. This de
 <!-- image: https://gdb.rferl.org/39741e13-1ddc-42b6-2fbf-08df407f9921_w1200_h630.jpg -->
 
 A notorious prison in central St. Petersburg is being converted into a five-star hotel complex. This project marks the latest example of Russia repurposing historic detention sites. The development erases a significant piece of the country's institutional history. A notorious prison in the heart of St. Petersburg is being developed into five-star hotel complex. It’s the latest example of Russia’s prisons being repurposed, and with it, the loss of a key piece of Russian history.
+
+---
+
+## Asia-Pacific
+
+### [Copper thieves target Japan’s temples and shrines as metal prices surge](https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge)
+*The Guardian* - Nov 30, 09:41 IST (iso: 2026-11-30T04:11:36+00:00)
+<!-- image: https://i.guim.co.uk/img/media/60d3b54c0e4f4e857f7e7184ab54f3d47341222b/497_0_5006_4004/master/5006.jpg?width=140&quality=85&auto=format&fit=max&s=3285bbfc40dc27e9b1811cc141830b44 -->
+
+Copper thefts are rising across Japan as renewable energy demand drives prices up. Thieves are stripping roofing panels and wiring from Shinto shrines and Buddhist temples. Authorities have tightened laws to combat the growing problem. Sacred sites are now frequent targets for the commodity. Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehicle sectors. Thieves are targeting the commodity wherever they can find it, including on the roofs of Shinto shrines and Buddhist temples, ami.
+
+### [Afghan Male Students Find Their Clothes And Beards Under Scrutiny](https://www.rferl.org/a/afghanistan-taliban-dress-code-for-male-university-student--kabul-badakhshan/33904959.html)
+*Radio Free Europe / Liberty* - Nov 29, 13:54 IST (iso: 2026-11-29T08:24:01+00:00)
+<!-- image: https://gdb.rferl.org/ca268cea-322f-4c39-a727-bb069aef5a3a_cx0_cy10_cw0_w1200_h630.jpg -->
+
+Afghan men face strict Taliban regulations regarding beards, haircuts, and clothing. Restrictions now cover jeans and T-shirts. Some men refuse to comply with these appearance rules. They express frustration with the expanding scope of the mandates. From beards and haircuts to jeans and T-shirts, Afghan men are facing growing restrictions on what they wear and how they look. Some say they are “fed up” with the Taliban's rules and are refusing to comply.
+
+### [Bangladesh garment workers protest wages despite police crackdown](https://asiatimes.com/2026/11/bangladesh-garment-workers-protest-wages-despite-police-crackdown/)
+*Asia Times* - Nov 28, 04:36 IST (iso: 2026-11-27T23:06:38+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/11/202611asia_bangladesh_garment-protest-copy.jpg -->
+
+Garment workers in Gazipur, Bangladesh, rejected a government-approved minimum wage increase as insufficient for rising living costs. Police used less-lethal weapons to disperse the protests. The demonstrations continued this week despite the crackdown. Bangladeshi garment workers continued protesting this week after rejecting a government-approved minimum-wage increase they contend is inadequate to meet the soaring cost of living, with police attacking demonstrators with “less lethal” weapons to disperse them.
 
 ---
 

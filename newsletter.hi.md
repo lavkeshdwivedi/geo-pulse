@@ -1,176 +1,176 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** November 30, 2026 10:13 IST
+**अपडेट:** November 30, 2026 21:50 IST
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### ['अमेरिका के साथ बातचीत में कोई नई प्रगति नहीं': ईरान बोला- दो दिवसीय प्रस्ताव अब भी मेज पर; अब आगे](https://www.amarujala.com/world/no-new-developments-in-talks-with-us-araghchi-says-two-day-plan-still-on-table-to-end-conflict-2026-11-30)
-*Amar Ujala World* - Nov 30, 12:08 IST (iso: 2026-11-30T06:38:56+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/21/iirana-ka-vathasha-matara-abbsa-araghaca_cb27b614803fdcad5f7a18868a88c68b.jpeg?w=1200&dpr=1.0 -->
+### [चुनाव प्रचार के लिए लीबिया से फंड जुटाना पड़ा महंगा, फ्रांस के पूर्व राष्‍ट्रपति सरकोजी को नहीं](https://www.patrika.com/world-news/nicolas-sarkozy-libya-funding-case-conviction-upheld-21107333)
+*Patrika (World)* - Nov 30, 21:41 IST (iso: 2026-11-30T16:11:29+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/11/Nicolas-Sarkozy.webp -->
 
-ईरान के विदेश मंत्री अरागची ने कहा कि अमेरिका के साथ बातचीत में कोई नई प्रगति नहीं हुई। दो दिवसीय प्रस्ताव अभी भी मेज पर है। इससे संघर्ष समाप्त करने की उम्मीद बनी हुई है। 'अमेरिका के साथ बातचीत में कोई नई प्रगति नहीं': ईरान बोला- दो दिवसीय प्रस्ताव अब भी मेज पर, अब आगे क्या? 'अमेरिका के साथ बातचीत में कोई नई प्रगति नहीं': ईरान बोला- दो दिवसीय प्रस्ताव अब भी मेज पर; अब आगे।
+पेरिस की अपील अदालत ने निकोलस सरकोजी की दोषसिद्धि बरकरार रखी। अदालत ने कहा कि 2007 के चुनाव के लिए लीबिया से फंड जुटाने की साजिश में उनकी प्रमुख भूमिका थी। यह फैसला सोमवार को आया। Nicolas Sarkozy Libya Funding Case: फ्रांस के पूर्व राष्ट्रपति निकोलस सरकोजी को लीबिया के तत्कालीन शासक मुअम्मर गद्दाफी की सरकार से चुनावी चंदा लेने की साजिश के मामले में फिर से झटका लगा है।
 
-### [भारतीय मूल के समीत पटेल पर हत्या का आरोप, 'मोहम्मद' नाम को लेकर उबर ड्राइवर पर किया था हमला](https://www.amarujala.com/world/somali-american-uber-driver-dies-after-alleged-attack-by-indian-origin-man-over-mohamed-name-in-us-2026-11-30)
-*Amar Ujala World* - Nov 30, 09:45 IST (iso: 2026-11-30T04:15:56+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/08/09/rayasana-jal-ma-shaka-ka-calta-yavaka-ka-hataya_f00e1ec9c4ebed7fe61a6ff51015ac41.jpeg?w=1200&dpr=1.0 -->
+### [हूती विद्रोहियों और सऊदी अरब के बीच रुकेगी जंग? मिडिल ईस्ट का यह देश करा सकता है शांति, जानिए क्या](https://www.patrika.com/world-news/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudi-arabia-21106954)
+*Patrika (World)* - Nov 30, 18:19 IST (iso: 2026-11-30T12:49:39+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/11/saudi-houthis-flag.webp -->
 
-अमेरिका में भारतीय मूल के समीत पटेल पर हत्या का आरोप लगा है। उसने 'मोहम्मद' नाम को लेकर एक उबर ड्राइवर पर हमला किया था। ड्राइवर की मौत हो गई और समीत को गिरफ्तार कर लिया गया है। भारतीय मूल के समीत पटेल पर हत्या का आरोप, 'मोहम्मद' नाम को लेकर उबर ड्राइवर पर किया था हमला।
+यमन के हूती विद्रोहियों और सऊदी अरब के बीच लंबे समय से जारी हमलों के बाद शांति की संभावना बनी है। दोनों पक्षों के बीच हुए हमलों में काफी नुकसान हुआ है। अब युद्ध रुकने की संभावना से स्थिति में बदलाव आ रहा है। यमन (Yemen) के हूती विद्रोहियों (Houthis) और सऊदी अरब (Saudi Arabia) के बीच जंग अभी खत्म नहीं हुई है।
 
----
+### [होर्मुज में अमेरिका का ईरानी ड्रोन पर वार, तेहरान की खुली धमकी- अब हमला हुआ तो US की अर्थव्यवस्था](https://hindi.news18.com/world/middle-east-iran-us-tensions-strait-of-hormuz-sea-drone-attack-pakistan-talks-11022924.html)
+*News18 Hindi (World)* - Nov 30, 16:18 IST (iso: 2026-11-30T10:48:03+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/pakistan-iran-us-2026-11-d4485ccf71a7bdef150eb71c9f20c2e5-1200x800.jpg -->
 
-## दुनिया
-
-### ['यह उनकी अकेले की बारात नहीं', महुआ ने राहुल गांधी को लेकर विपक्षी दलों को घेरा; क्या बोलीं?](https://www.amarujala.com/india-news/tmc-mp-mahua-moitra-on-delimitation-bill-rahul-gandhi-opposition-unity-2026-11-30)
-*Amar Ujala National* - Nov 30, 10:07 IST (iso: 2026-11-30T04:37:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/03/28/mahua-moitra-bjp_6191751542a3c22af067f282bcd02fea.jpeg?w=1200&dpr=1.0 -->
-
-महुआ मोर्ताज़ा ने परिसीमन विधेयक पर राहुल गांधी और विपक्षी दलों को घेरा। उन्होंने कहा कि यह किसी एक की अकेले की बारात नहीं है। परिसीमन विधेयक: 'यह उनकी अकेले की बारात नहीं', महुआ ने राहुल गांधी को लेकर विपक्षी दलों को घेरा; क्या बोलीं?
-
-### [श्रद्धा कपूर ने ली अब तक की सबसे ज्यादा फीस, रणदीप हु्ड्डा ने कितने वसूले? नाना पाटेकर को मिले इतने](https://www.amarujala.com/photo-gallery/entertainment/bollywood/eetha-cast-fees-shraddha-kapoor-earn-15-crore-rupees-how-much-does-randeep-hooda-got-2026-11-30)
-*Amar Ujala Breaking* - Nov 30, 10:02 IST (iso: 2026-11-30T04:32:45+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/iitha_a990f0dbf4133c0293aec3847151e5de.jpeg?w=1200&dpr=1.0 -->
-
-श्रद्धा कपूर की फिल्म 'ईठा' का बजट 120 से 140 करोड़ रुपये के बीच बताया जा रहा है। यह रणदीप हुड्डा और नाना पाटेकर की फीस से जुड़ी चर्चा का हिस्सा है। बॉक्स ऑफिस पर श्रद्धा कपूर की फिल्म 'ईठा' का 'मातृभूमि' से टकराव होने वाला है। मीडिया रिपोर्ट्स के अनुसार इसका बजट 120 से 140 करोड़ रुपये के बीच है।
-
-### [शादी में परोसा ऐसा पनीर, चाकू से नहीं आरी से काटना पड़ा, वीडियो देख हंस पड़ेंगे आप](https://www.amarujala.com/bizarre-news/viral-video-shows-paneer-so-hard-that-it-had-to-be-cut-with-a-saw-2026-11-30)
-*Amar Ujala National* - Nov 30, 10:00 IST (iso: 2026-11-30T04:30:20+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/panara-ha-ya-patathara_33dc6795b4d678b2cb265f9f76a95e18.jpeg?w=1200&dpr=1.0 -->
-
-सोशल मीडिया पर एक शादी के वीडियो ने ध्यान खींचा। परोसे गए बेहद सख्त पनीर को चाकू से काटना असंभव था। हलवाई को आरी का सहारा लेना पड़ा। लोग इसकी तुलना ईंट से कर रहे हैं। शादी में परोसे गए बेहद सख्त पनीर का वीडियो सोशल मीडिया पर वायरल हो रहा है। वीडियो देखकर लोग इसकी तुलना ईंट-पत्थर से कर रहे हैं।
-
-### [वोटिंग से पहले सायोनी ने की ममता की तारीफ, NCPI को नहीं मिली मान्यता?](https://www.amarujala.com/video/india-news/sayoni-praises-mamata-ahead-of-voting-did-ncpi-fail-to-get-recognition-2026-11-30)
-*Amar Ujala National* - Nov 30, 09:40 IST (iso: 2026-11-30T04:10:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/vataga-sa-pahal-sayana-na-ka-mamata-ka-tarafa-ncpi-ka-naha-mal-manayata_c68ed04e8e3a20880e82e9d198575a92.jpeg?w=1200&dpr=1.0 -->
-
-संसद में परिसीमन और महिला आरक्षण विधेयक को लेकर सियासी बहस तेज हो गई है। वोटिंग से पहले सायोनी ने ममता बनर्जी की तारीफ की। NCPI को मान्यता न मिलने का सवाल उठाया गया। परिसीमन और महिला आरक्षण विधेयक को लेकर संसद में सियासी घमासान तेज हो गया है। वोटिंग से पहले सायोनी ने की ममता की तारीफ, NCPI को नहीं मिली मान्यता?
-
-### [आईपीओ, नेतृत्व और एसपी ग्रुप पर फैसला; कैसे बदलेगी 158 साल पुराने समूह की दिशा?](https://www.amarujala.com/business/bazaar/tata-row-tata-sons-board-meets-on-listing-roadmap-leadership-dispute-and-sp-group-liquidity-2026-11-30)
-*Amar Ujala National* - Nov 30, 09:36 IST (iso: 2026-11-30T04:06:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/05/25/tata-sons_2fd4aad3167a19bf98fb5f97f24b9539.png?w=1200&dpr=1.0 -->
-
-टाटा संस की बोर्ड बैठक में आईपीओ रोडमैप पर फैसला लिया जाएगा। एन. चंद्रशेखरन के कार्यकाल और नोएल टाटा के पुनर्गठन प्लान पर भी चर्चा होगी। एसपी ग्रुप के शेयर बायबैक से जुड़ा महत्वपूर्ण निर्णय संभव है। टाटा संस की बोर्ड बैठक में आज आईपीओ रोडमैप, एन. चंद्रशेखरन के कार्यकाल, नोएल टाटा के पुनर्गठन प्लान और एसपी ग्रुप के शेयर बायबैक पर बड़ा फैसला संभव।
-
-### [सर्दियों में गला बैठ जाए तो क्या करें? जानें आवाज वापस लाने के असरदार घरेलू उपाय](https://www.amarujala.com/photo-gallery/lifestyle/fitness/home-remedies-and-effective-tips-for-sore-throat-in-hindi-2026-11-30)
-*Amar Ujala National* - Nov 30, 09:30 IST (iso: 2026-11-30T04:00:22+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/gala-baith-jaye-to-kya-kare_38cfec321a345b086299c0a5ae58e296.jpeg?w=1200&dpr=1.0 -->
-
-सर्दियों में ठंड और संक्रमण के कारण आवाज बैठना आम समस्या है। सूखे गले और जुकाम से राहत पाने के लिए घरेलू उपाय अपनाए जा सकते हैं। इन उपायों से गले की खराबी में तेजी से सुधार होता है। Gala Baith Jaye To Kya Kare: सर्दियों में ठंड, सर्दी-जुकाम, सूखे गले और संक्रमण के कारण आवाज बैठना आम समस्या है।
-
-### [शेयर बाजार में हरियाली; सेंसेक्स 700 अंक चढ़ा, निफ्टी 25800 के पार पहुंचा](https://www.amarujala.com/business/bazaar/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-11-30)
-*Amar Ujala Breaking* - Nov 30, 09:20 IST (iso: 2026-11-30T03:50:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/09/25/sensex-opening-bell_925c65ded87bbcab4427438a03c15220.jpeg?w=1200&dpr=1.0 -->
-
-भारतीय शेयर बाजार में मजबूती का रुख बना रहा। सेंसेक्स 83,820.60 पर और निफ्टी 25,770.75 पर कारोबार कर रहा है। सेंसेक्स में 700 अंकों की बढ़त दर्ज की गई। निफ्टी 25,800 के स्तर के करीब पहुंच गया। शेयर बाजार के शुरुआती कारोबार में सेंसेक्स 83,820.60 और निफ्टी 25,770.75 पर मजबूत बढ़त के साथ कारोबार कर रहे हैं। शेयर बाजार में हरियाली; सेंसेक्स 700 अंक चढ़ा, निफ्टी 25800 के पार पहुंचा।
-
-### [उपासना सिंह ने अभिनेता संग मारपीट की खबरों का किया खंडन, लगाए गंभीर आरोप; दर्ज कराई FIR](https://www.amarujala.com/entertainment/television/upasana-singh-denies-assault-on-deepak-qazir-leveled-serious-allegations-and-fir-2026-11-30)
-*Amar Ujala Breaking* - Nov 30, 09:07 IST (iso: 2026-11-30T03:37:16+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/upasana-saha-thapaka-kajara_e461d9a64de3975aa46a05bfb8fb6316.jpeg?w=1200&dpr=1.0 -->
-
-CINTAA की अध्यक्ष उपासना सिंह ने दीपक काजिर केजरीवाल के साथ मारपीट की खबरों का खंडन किया। उन्होंने इन आरोपों को गंभीरता से लिया और पुलिस में FIR दर्ज कराई। यह कदम दोनों पक्षों के बीच विवाद को और गहरा करता है। हाल ही में खबरें आईं कि अभिनेता दीपक काजिर केजरीवाल के साथ मारपीट की गई है। CINTAA की अध्यक्ष उपासना सिंह ने इन खबरों का खंडन किया है।
-
-### [छत पर 20 लोग, अंदर 30 से ज्यादा यात्री... स्पीड ब्रेकर पर पलटी बस, 38 घायल](https://www.amarujala.com/bihar/patna/nalanda-bus-accident-38-injured-mini-bus-overturned-nursarai-2026-11-30)
-*Amar Ujala Breaking* - Nov 30, 08:45 IST (iso: 2026-11-30T03:15:24+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/asapatal-ma-ghayal-ka-hata-ilja_025c24f890a342fa87543d2736043930.jpeg?w=1200&dpr=1.0 -->
-
-बिहार के नालंदा जिले में एक मिनी बस स्पीड ब्रेकर पर पलट गई। बस में 50 से 60 यात्री सवार थे, जिनमें 20 छत पर बैठे थे। इस हादसे में 38 लोग घायल हो गए। बिहार के नालंदा जिले में नूरसराय थाना क्षेत्र के गोविंदपुर बेलदरिया गांव के पास श्रद्धालुओं से भरी मिनी बस स्पीड ब्रेकर पर अनियंत्रित होकर पलट गई।
-
-### ['हम सो गए थे...' जेन जी पर क्या बोलीं अभिनेत्री? आमिर खान का किया जिक्र; बताया लोकतंत्र का मतलब](https://www.amarujala.com/entertainment/bollywood/shabana-azmi-praise-young-protesters-says-we-had-fallen-asleep-gen-z-woke-us-up-gives-aamir-khan-example-2026-11-30)
-*Amar Ujala National* - Nov 30, 08:39 IST (iso: 2026-11-30T03:09:02+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/22/shabna-aajama_781947e87fd09aad5d1eef367803ebdc.jpeg?w=1200&dpr=1.0 -->
-
-शबाना आजमी ने जेन जी के बयानों पर प्रतिक्रिया दी। उन्होंने आमिर खान का उदाहरण देते हुए लोकतंत्र की अवधारणा पर बात की। अभिनेत्री ने इस मौके पर अपनी राय रखी। शबाना आजमी ने एक इवेंट में जेन जी को लेकर कई बातें कही हैं। उन्होंने हॉलीवुड अभिनेता का जिक्र करते हुए एक दलील दी है।
+अमेरिकी सेना ने होर्मुज में ईरानी ड्रोन को नष्ट करने का दावा किया। ईरान के सुरक्षा प्रमुख ने अमेरिकी सैन्य और आर्थिक ठिकानों पर हमले की चेतावनी दी। दोनों देशों के बीच तनाव बढ़ गया। अमेरिका और ईरान के बीच तनाव एक बार फिर बढ़ गया है. अमेरिकी सेना ने होर्मुज जलडमरूमध्य में समुद्री माइंस बिछाने की कोशिश कर रहे ईरानी ड्रोन को नष्ट करने का दावा किया है.
 
 ---
 
 ## एशिया-प्रशांत
 
-### [बांग्लादेश में उपद्रवियों का तांडव, स्टेशन पर खड़ी ट्रेन में फूंकी बोगी, 60 सीटें जलकर खाक](https://hindi.news18.com/world/south-asia-bangladesh-riots-train-coach-burnt-60-seats-in-tarakandi-railway-station-ws-l-11022030.html)
-*News18 Hindi (World)* - Nov 30, 10:07 IST (iso: 2026-11-30T04:37:30+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/fire-breaks-2026-11-00589f6a7ea784da863d7663f214b293-1200x800.jpg -->
+### [पाकिस्तान में भारत को कोसा, ढाका लौटते ही बदले सुर, बांग्लादेशी स्पीकर अब शहबाज से कह रहे- माफी](https://hindi.news18.com/world/south-asia-bangladesh-speaker-hafiz-uddin-ahmad-u-turn-pakistan-visit-india-1971-remarks-11023614.html)
+*News18 Hindi (World)* - Nov 30, 20:53 IST (iso: 2026-11-30T15:23:16+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/bangladesh-pakistan-2026-11-193140f39baf1f6cfd74ce8c8e2df74f-1200x800.jpg -->
 
-बांग्लादेश में जारी हिंसा के दौरान एक स्टेशन पर खड़ी ट्रेन की बोगी में आग लगा दी गई। इसमें 60 सीटें जलकर खाक हो गईं। Bangladesh Unrest: बांग्लादेश में इस वक्त सड़कों पर बवाल मचा हुआ है. हालांकि ये हंगामा अभी कुछ शहरों तक ही सीमित है लेकिन पुलिस और प्रशासन के लिए ये बड़ी चुनौती बना हुआ है. एक तरफ तो शेख हसीना की वापसी को लेकर सरकार का रुख तीखा है, वहीं दूसरी ओर हिंसा की घटनाएं बढ़ रही हैं.
+बांग्लादेश के संसद स्पीकर हाफिज उद्दीन अहमद ने पाकिस्तान से 1971 के नरसंहार के लिए माफी मांगने की अपील की। उन्होंने भारत की मदद के लिए भी आभार जताया। यह बयान ढाका लौटने के बाद आया। Bangladesh-Pakistan Relations: बांग्लादेश की संसद के स्पीकर हाफिज उद्दीन अहमद पाकिस्तान दौरे के दौरान 1971 के मुक्ति संग्राम में भारत की भूमिका पर सवाल उठाकर विवादों में आ गए थे.
 
-### ['विकसित भारत के निर्माण में नारीशक्ति की भागीदारी जरूरी'; पीएम मोदी ने की सभी सांसदों से अपील](https://www.amarujala.com/live/india-news/parliament-lok-sabha-live-delimitation-constitution-amendment-women-quota-bill-bjp-nda-india-bloc-om-birla-2026-11-30)
-*Amar Ujala National* - Nov 30, 10:01 IST (iso: 2026-11-30T04:31:36+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/sasatha-satara-live_beace1fb2309abd254853bbee53cc441.gif?w=1200&dpr=1.0 -->
+### [पहलगाम हमले से 6 दिन पहले चीन के सैटेलाइट ने बदली चाल, ऑपरेशन सिंदूर पर भी रखी नजर, बीजिंग ने आरोप](https://hindi.news18.com/world/china-rejects-claims-satellites-monitored-india-during-pahalgam-attack-and-operation-sindoor-calling-baseless-11023429.html)
+*News18 Hindi (World)* - Nov 30, 19:04 IST (iso: 2026-11-30T13:34:10+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/xi-jinping-9-2026-11-a609ee4ffc9094383f1f09fec3e8a7a2-1200x800.jpg -->
 
-पीएम मोदी ने लोकसभा में सभी सांसदों से विकसित भारत के निर्माण में नारीशक्ति की भागीदारी सुनिश्चित करने की अपील की। 'विकसित भारत के निर्माण में नारीशक्ति की भागीदारी जरूरी'; पीएम मोदी ने की सभी सांसदों से अपील।
+भारतीय कंपनी डिगंतारा का दावा है कि चीन ने अप्रैल 2025 में कश्मीर और गुजरात पर सैटेलाइट गतिविधियां बढ़ाईं। चीन ने इन आरोपों को बेबुनियाद करार देते हुए खारिज कर दिया। यह विवाद ऑपरेशन सिंदूर के दौरान उभरा। पहलगाम आतंकी हमले और ऑपरेशन सिंदूर के दौरान चीनी सैटेलाइट की गतिविधियों को लेकर विवाद बढ़ गया है. भारतीय कंपनी डिगंतारा की स्टडी में दावा किया गया कि अप्रैल 2025 में चीन के कुछ सैटेलाइट ने जम्मू-कश्मीर और गुजरात के ऊपर अपनी गतिविधियां बढ़ाई थीं.
 
-### [भारतीय वायुसेना में नौकरी का मौका: अप्रेंटिस के 446 पदों पर भर्ती, आज आवेदन का आखिरी दिन; जानें](https://www.amarujala.com/jobs/indian-air-force-apprenticeship-recruitment-2026-446-vacancies-application-deadline-today-2026-11-30)
-*Amar Ujala National* - Nov 30, 09:59 IST (iso: 2026-11-30T04:29:49+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/indian-air-force-apprenticeship_87c7d3d987ef005823984a3d72ffa619.jpeg?w=1200&dpr=1.0 -->
+### ['जो डर गया, वो मर गया', परिसीमन बिल पर राहुल गांधी का बड़ा बयान](https://www.abplive.com/news/india/lok-sabha-lop-rahul-gandhi-big-statement-on-delimitation-bill-lok-sabha-3221392)
+*ABP Live (India)* - Nov 30, 18:14 IST (iso: 2026-11-30T12:44:52+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/4697b422ed98d3e923d16be1c4160ba817960387846631368_original.png?impolicy=abp_cdn&imwidth=1200 -->
 
-भारतीय वायुसेना ने चंडीगढ़ स्थित बेस रिपेयर डिपो में अप्रेंटिस के 446 पदों पर भर्ती निकाली है। आवेदन प्रक्रिया 11 नवंबर 2026 से शुरू हुई थी। 30 नवंबर को आवेदन की अंतिम तिथि है। आवेदन की प्रक्रिया 11 नवंबर 2026 से शुरू हुई थी और आज 30 नवंबर आवेदन की आखिरी तारीख है। भारतीय वायुसेना में नौकरी का मौका: अप्रेंटिस के 446 पदों पर भर्ती, आज आवेदन का आखिरी दिन; जानें।
+परिसीमन बिल पर राहुल गांधी ने विपक्ष के उन दलों पर निशाना साधा जो विधेयक का समर्थन कर रहे हैं। संसद के बाहर पत्रकारों से बातचीत में उन्होंने कहा कि जो डर गया समझो मर गया। उन्होंने कायरों और हिंदुस्तान के बब्बर शेरों के बीच अंतरा की बात कही। परिसीमन बिल पर सरकार का समर्थन करने वाले सांसदों को पर राहुल गांधी ने करारा निशाना साधा है.
 
-### [भारत एक विकेट पर 70 रन के पार, यशस्वी 22 बनाकर आउट; न्यूजीलैंड ने 418 रन का लक्ष्य दिया](https://www.amarujala.com/live/cricket/ind-vs-nz-2nd-test-live-score-day-4-india-vs-new-zealand-christchurch-test-match-scorecard-updates-2026-11-30)
-*Amar Ujala Breaking* - Nov 30, 09:44 IST (iso: 2026-11-30T04:14:16+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/21/new-zealand-vs-india-ind-vs-nz-1st-test-india-tour-of-new-zealand-2026-ind-vs-nz-live-score-in_c4f6d926eb924daf019273edd6dd0779.jpeg?w=1200&dpr=1.0 -->
+### [उत्तर भारत के मुकाबले दक्षिण का 1 वोट 14.3% ज्यादा कीमती! वोट के मूल्य के गणित का खेल समझें](https://www.abplive.com/news/india/delimitation-bill-north-vs-south-india-value-of-single-vote-based-on-eci-2024-data-women-reservation-explained-3221379)
+*ABP Live (India)* - Nov 30, 17:16 IST (iso: 2026-11-30T11:46:21+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/eec802dbb1909c5fbcda8ecc9c6eb3d717960391676611317_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
-न्यूजीलैंड ने भारत पर 300 रन की बढ़त बनाई। रचिन रवानी ने मिचेल स्टार्क के साथ 100 रन की साझेदारी की। वह शतक के करीब था। नमस्कार! अमर उजाला के लाइव ब्लॉग में आपका स्वागत है। न्यूजीलैंड की भारत पर बढ़त 300 के पार, रचिन शतक के करीब, मिचेल के साथ 100 रन की साझेदारी। भारत एक विकेट पर 70 रन के पार, यशस्वी 22 बनाकर आउट; न्यूजीलैंड ने 418 रन का लक्ष्य दिया।
+भारत में वोटों की कीमत असमान है। दक्षिण भारत में एक वोट की मूल्यवृद्धि उत्तर भारत से 14.3 प्रतिशत अधिक है। कुछ सीटों पर प्रतिनिधित्व 37 लाख तक जाता है, जबकि अन्य पर सिर्फ 57 हजार। लोकतंत्र का सबसे बुनियादी वादा है- 'एक इंसान, एक वोट और एक बराबर कीमत.' हालांकि, भारत के चुनावी नक्शे पर यह वादा जस का तस लागू नहीं है.
 
-### [वंदे भारत के नाश्ते में निकला लोहे का बड़ा बोल्ट, वड़ा खाते ही यात्री के उड़े होश; रेलवे ने मांगी](https://www.amarujala.com/bizarre-news/vande-bharat-shocker-passenger-finds-metal-bolt-inside-vada-irctc-responds-2026-11-30)
-*Amar Ujala National* - Nov 30, 09:32 IST (iso: 2026-11-30T04:02:37+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/vaugdha-ka-athara-mal-bugdha-sa-matal-blta_eacffb5cbd07be291021e15957293afd.jpeg?w=1200&dpr=1.0 -->
+### ['मुझे पूरा भरोसा है कि...', परिसीमन बिल पर जारी बहस को लेकर बोले शशि थरूर](https://www.abplive.com/news/india/shashi-tharoor-reaction-on-ongoing-debate-on-delimitation-bill-lok-sabha-3221386)
+*ABP Live (India)* - Nov 30, 16:57 IST (iso: 2026-11-30T11:27:49+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/33a9c81b889128943c60ab236dd0fbbc17960379034691368_original.png?impolicy=abp_cdn&imwidth=1200 -->
 
-वंदे भारत ट्रेन के नाश्ते में यात्री को लोहे का बड़ा बोल्ट मिला। यात्री ने इसका वीडियो सोशल मीडिया पर शेयर किया। मामला वायरल होने के बाद रेलवे ने जांच के आदेश दिए हैं। वंदे भारत ट्रेन में सफर कर रहे एक यात्री को नाश्ते में दिए गए वड़े के अंदर लोहे का बड़ा बोल्ट मिला। वंदे भारत के नाश्ते में निकला लोहे का बड़ा बोल्ट, वड़ा खाते ही यात्री के उड़े होश; रेलवे ने मांगी।
+कांग्रेस सांसद शशि थरूर ने परिसीमन बिल पर विपक्ष की बहस की सराहना की। उन्होंने गौरव गोगोई के भाषण को दमदार बताया। थरूर ने कहा कि वोटों की गिनती का परिणाम अगले दिन पता चलेगा। लोकसभा में परिसीमन बिल पर जारी बहस को लेकर कांग्रेस सांसद शशि थरूर ने कहा, 'यह एक अच्छी शुरुआत रही है. हमने विपक्ष की ओर से, खासकर गौरव गोगोई का एक दमदार भाषण सुना.
 
-### [कौन हैं टेसी थॉमस? पिता की बीमारी के बावजूद नहीं छोड़ी पढ़ाई, ऐसे बनीं भारत की मिसाइल वुमन](https://www.amarujala.com/education/missile-woman-tessy-thomas-from-family-struggles-to-leading-agni-4-and-agni-5-missile-projects-2026-11-30)
-*Amar Ujala National* - Nov 30, 09:04 IST (iso: 2026-11-30T03:34:23+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/da-epaja-abthal_506cbb75fb48992e6ba8166be807421b.jpeg?w=1200&dpr=1.0 -->
+### [‘ब्राइट स्पॉट बना भारत’, 7.9% GDP के दमदार आंकड़ों की PM मोदी ने बताई ये वजह](https://www.abplive.com/news/india/india-gdp-growth-7-9-percent-pm-modi-reaction-3221376)
+*ABP Live (India)* - Nov 30, 16:47 IST (iso: 2026-11-30T11:17:48+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/165109dac6e5045353f142dea3b7a8da1796037459331708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
-डॉ. टेसी थॉमस ने पारिवारिक मुश्किलों के बावजूद पढ़ाई जारी रखी। उन्होंने डीआरडीओ में अग्नि-4 और अग्नि-5 मिसाइल परियोजनाओं का नेतृत्व किया। उनके प्रयासों से वे भारत की प्रमुख मिसाइल वैज्ञानिक बन गईं। उन्होंने डीआरडीओ में काम करते हुए अग्नि-4 और अग्नि-5 मिसाइल परियोजनाओं का नेतृत्व किया। कौन हैं टेसी थॉमस? पिता की बीमारी के बावजूद नहीं छोड़ी पढ़ाई, ऐसे बनीं भारत की मिसाइल वुमन।
+वित्त वर्ष 2026-27 की दूसरी तिमाही में भारत की जीडीपी वृद्धि दर 7.9% रही। प्रधानमंत्री नरेंद्र मोदी ने इसे वैश्विक स्तर पर सकारात्मक संकेत बताया। उन्होंने देश के विकास को मजबूत होने का दावा किया। भारत की जीडीपी ग्रोथ वित्त वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) में 7.9% रही, जो उम्मीद से बेहतर प्रदर्शन है. इस पर प्रतिक्रिया देते हुए प्रधानमंत्री नरेंद्र मोदी ने कहा कि यह प्रदर्शन एक स्पष्ट संदेश देता है कि भारत दुनिया के लिए एक 'ग्लोबल ब्राइट स्पॉट' बना हुआ है.
 
-### [आसिम मुनीर का विरोध पड़ा भारी, मौलाना फजलुर रहमान नजरबंद, पुलिस ने पकड़ा पर कर रही इनकार](https://hindi.news18.com/world/pakistan-pakistan-political-unrest-maulana-fazal-ur-rehman-house-arrest-after-speaking-against-pakistan-army-ws-l-11021732.html)
-*News18 Hindi (World)* - Nov 30, 09:01 IST (iso: 2026-11-30T03:31:21+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/07/Maulana-Fazlur-Rehman-2026-07-ab6e238997b554eebff7c001e83a545b-1200x800.jpg -->
+### [9 और 19 नवंबर को भेजे गए अनुरोधों पर बांग्लादेश हाई कमीशन ने नहीं दिया जवाब, शेख हसीना के प्रवक्ता](https://hindi.news18.com/world/south-asia-sheikh-hasina-november-requests-bangladesh-high-commission-no-response-11022546.html)
+*News18 Hindi (World)* - Nov 30, 16:17 IST (iso: 2026-11-30T10:47:06+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/Untitled-Design-2026-11-ba96d7b42b09c1fe5568ecee399d13ab-1200x800.jpg -->
 
-पाकिस्तान में मौलाना फजलुर रहमान को नजरबंद कर दिया गया। पुलिस ने उन्हें गिरफ्तार किया, लेकिन बाद में इनकार किया। यह कदम सेना के प्रांतीय विभाजन योजना के खिलाफ विरोध के बीच लिया गया। खासतौर पर पाकिस्तानी प्रांतों के टुकड़े-टुकड़े प्लान को लेकर सेना का विरोध हो रहा है. हालांकि जो भी इसके खिलाफ बातें कर रहे है, उसे पुलिस पकड़ भी लेती है और इनकार भी कर रही है.
+शेख हसीना 16 दिसंबर को विजय दिवस पर बांग्लादेश लौटने के फैसले पर कायम हैं। उनके प्रवक्ता ने निष्पक्ष सुनवाई की उम्मीद जताई। हाई कमीशन ने 9 और 19 नवंबर के अनुरोधों का जवाब नहीं दिया। मौत की सजा और गिरफ्तारी के खतरे के बावजूद शेख हसीना 16 दिसंबर को विजय दिवस के मौके पर स्वेच्छा से बांग्लादेश लौटने के अपने फैसले पर कायम हैं.
 
-### [उत्तर कोरिया से चीन जाएंगे किम: राष्ट्रपति जिनपिंग के बुलावे पर करेंगे दौरा, 2011 के बाद जोंग की](https://www.amarujala.com/world/kim-jong-un-to-visit-china-at-xi-jinping-invitation-seventh-trip-since-2011-2026-11-30)
-*Amar Ujala Breaking* - Nov 30, 08:44 IST (iso: 2026-11-30T03:14:28+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/15/kama-jaga-una_d50b98a1edecf5f20f518cdc8cb2dbdc.jpeg?w=1200&dpr=1.0 -->
+### [बांग्लादेश की हिंसा देख मलेशियाई PM ने टाला दौरा, शेख हसीना ने BNP पर फोड़ा ठीकरा](https://hindi.news18.com/world/south-asia-bangladesh-violence-live-updates-sheikh-hasina-malaysia-pm-anwar-ibrahim-cancel-visit-train-burn-11022865.html)
+*News18 Hindi (World)* - Nov 30, 15:20 IST (iso: 2026-11-30T09:50:49+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/bangladesh-violence-2026-11-c0a3f141844c76b5ade9bbd92721bee2-1200x800.jpg -->
 
-किम जोंग उन शी जिनपिंग के निमंत्रण पर चीन का दौरा करेंगे। यह 2011 के बाद उनका सातवां बीजिंग यात्रा है। दोनों देशों के बीच द्विपक्षीय संबंधों पर चर्चा होगी। उत्तर कोरिया से चीन जाएंगे किम: राष्ट्रपति जिनपिंग के बुलावे पर करेंगे दौरा, 2011 के बाद जोंग की।
+मलेशिया के प्रधानमंत्री अनवर इब्राहिम ने हिंसा के कारण 7-8 दिसंबर का ढाका दौरा स्थगित किया। पूर्व पीएम शेख हसीना ने पद्मा ब्रिज के पास दो कार्यकर्ताओं की हत्या के लिए सत्ताधारी बीएनपी को जिम्मेदार ठहराया। जमालपुर में जमुना एक्सप्रेस पर भी अराजकता का असर दिख रहा है। Bangladesh Violence Live: बांग्लादेश में लगातार बढ़ रही हिंसा का असर अब अंतरराष्ट्रीय रिश्तों पर भी दिखने लगा है.
+
+### [भारत क्यों आया अमेरिकी नेवी का जहाज? ट्रंप को किस बात पर है भरोसा, 4 साल में चौथा शिप भेजा](https://hindi.news18.com/world/america-usns-wally-schirra-arrives-at-tamil-nadu-kattupalli-shipyard-for-repairs-us-trust-in-india-ship-repair-capabilities-11022770.html)
+*News18 Hindi (World)* - Nov 30, 14:51 IST (iso: 2026-11-30T09:21:43+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/us-navy-8-2026-11-307b7befed76c4134b73940bddeb658e-1200x800.jpg -->
+
+अमेरिकी नौसेना का जहाज USNS वैली शिरा मरम्मत के लिए तमिलनाडु के कट्टुपल्ली शिपयार्ड पहुंचा। पिछले चार वर्षों में यह चौथी बार है जब अमेरिका ने भारत में जहाज की मरम्मत कराई। यह काम लार्सन एंड टुब्रो में मास्टर शिप रिपेयर एग्रीमेंट के तहत हो रहा है। अमेरिकी नौसेना का जहाज USNS वैली शिरा मरम्मत और रखरखाव के लिए तमिलनाडु के कट्टुपल्ली शिपयार्ड पहुंचा है.
+
+### [बढ़ गए पाकिस्तानी गधों के भाव, 1-1 लाख में बटोरकर ले जा रहा है चीन, जानें आखिर करता क्या है इनका?](https://hindi.news18.com/world/pakistan-why-pakistan-donkey-trade-shifting-to-china-leaving-rural-people-empty-handed-ws-l-11022808.html)
+*News18 Hindi (World)* - Nov 30, 14:39 IST (iso: 2026-11-30T09:09:33+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/donkey-2026-09-22a15dd02819a90c9067ca6be70835c3-1200x800.jpg -->
+
+चीन की बढ़ती मांग के कारण पाकिस्तान में गधों के भाव 100,000 रुपये तक पहुंच गए हैं। गरीब किसानों की मुख्य आय का स्रोत अब खतरे में है। चीन इन गधों को खरीदकर अपने देश में ले जा रहा है, जिससे स्थानीय अर्थव्यवस्था पर गहरा असर पड़ रहा है। यहां के गांवों में लोग गाय-भैंसों की तरह ही गधे पालते हैं और उससे आमदनी करते हैं.
 
 ---
 
 ## अमेरिका
 
-### [अमेरिका में बैन हो सकते हैं गैलेक्सी एस25 सीरीज फोन: पेटेंट उल्लंघन विवाद में घिरी सैमसंग, क्या है](https://www.amarujala.com/technology/tech-diary/samsung-galaxy-s25-s25-plus-s25-ultra-us-ban-patent-infringement-maxell-itc-2026-11-30)
-*Amar Ujala National* - Nov 30, 10:02 IST (iso: 2026-11-30T04:32:12+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/galaxy-s25-series-ban-us_2745a95538097250bcf9e7109d80fc06.jpeg -->
+### [अभी-अभी आया जोरदार भूकंप, मैक्सिको में 6.7 की तीव्रता से कांपी धरती, लोगों में दहशत](https://hindi.news18.com/world/rest-of-world-earthquake-today-mexico-6-8-magnitude-chiapas-guatemala-abhi-aaya-bhukamp-11023570.html)
+*News18 Hindi (World)* - Nov 30, 20:38 IST (iso: 2026-11-30T15:08:14+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/mexico-8-2026-11-34582241021c6836a4a440851a793501-1200x800.jpg -->
 
-अमेरिका में सैमसंग के गैलेक्सी S25 सीरीज फोन पर इंपोर्ट बैन लग सकता है। यह पेटेंट उल्लंघन के विवाद के कारण है। गैलेक्सी S25, S25+ और S25 Ultra समेत कुछ टैबलेट पर प्रतिबंध का खतरा है। अमेरिका में बैन हो सकते हैं गैलेक्सी एस25 सीरीज फोन: पेटेंट उल्लंघन विवाद में घिरी सैमसंग, क्या है।
+दक्षिणी चियापास में 6.8 तीव्रता का भूकंप आया। केंद्र जूलियन ग्रालेस से 8 किलोमीटर दूर था। झटके मेक्सिको सिटी और ग्वाटेमाला तक महसूस किए गए। गहराई 112 किलोमीटर थी। मेक्सिको में सोमवार सुबह 6.8 तीव्रता का जोरदार भूकंप आया. इसका केंद्र दक्षिणी चियापास राज्य में जूलियन ग्रालेस शहर से करीब 8 किलोमीटर दक्षिण-पश्चिम में था. भूकंप जमीन के अंदर 112 किलोमीटर की गहराई पर आया.
 
-### [अलास्का के पास 7.5 तीव्रता का शक्तिशाली भूकंप; तटीय इलाकों में सुनामी की चेतावनी](https://www.amarujala.com/world/us-alaska-earthquake-tsunami-warning-aleutian-islands-2026-11-30)
-*Amar Ujala World* - Nov 30, 09:49 IST (iso: 2026-11-30T04:19:55+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/02/13/rajasathana-ma-bhakapa-ka-jhataka_e12e099dfa00612db5c79cb52e880f31.jpeg?w=1200&dpr=1.0 -->
+### [खाना-पानी बांधकर रख लीजिए, कल बरसेगी आफत, एक दिन में होगी महीनेभर की बारिश](https://hindi.news18.com/world/america-powerful-storm-threatens-southern-california-with-torrential-rain-flash-floods-and-landslides-11023475.html)
+*News18 Hindi (World)* - Nov 30, 20:10 IST (iso: 2026-11-30T14:40:34+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/rain-2026-11-9780aa45405e8f748d85eafd2c40e77b-1200x800.jpg -->
 
-अलास्का के पास 7.5 तीव्रता का भूकंप आया है। तटीय इलाकों में सुनामी की चेतावनी जारी की गई है। स्थानीय अधिकारियों ने लोगों को सुरक्षित स्थानों पर जाने की सलाह दी है। अमेरिका: अलास्का के पास 7.5 तीव्रता का शक्तिशाली भूकंप; तटीय इलाकों में सुनामी की चेतावनी।
+दक्षिणी कैलिफोर्निया में भारी बारिश और बाढ़ का अलर्ट जारी किया गया। सांता बारबरा, वेंचुरा और लॉस एंजिल्स प्रभावित होंगे। एक घंटे में 3.81 सेंटीमीटर बारिश का अनुमान है। हवा 97 किलोमीटर प्रति घंटे तक चल सकती है। US Weather News: अमेरिका के दक्षिणी कैलिफोर्निया में शक्तिशाली तूफान के कारण भारी बारिश, बाढ़ और भूस्खलन का खतरा बढ़ गया है.
 
-### [ट्रंप ने एनवीडिया की दो नई चिप का दिया संकेत, हुआंग का बचाव कर क्या बोले?](https://www.amarujala.com/technology/tech-diary/blackwell-will-be-obsolete-trump-teases-2-new-nvidia-chips-backs-jensen-huang-2026-11-30)
-*Amar Ujala Breaking* - Nov 30, 09:25 IST (iso: 2026-11-30T03:55:50+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/03/02/donald-trump_0586004bdcb3278b18caa4288d29966b.jpeg -->
+### [खेत में खुदाई कर रही थी महिला, फावड़ा टकराते ही आई खटखट की आवाज, निकला 420 करोड़ का खजाना](https://hindi.news18.com/world/america-rare-67-million-year-old-nanotyrannus-skeleton-named-jodi-fossil-treasure-found-11023354.html)
+*News18 Hindi (World)* - Nov 30, 18:36 IST (iso: 2026-11-30T13:06:37+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/skeleton-jodi-2026-11-da2566792add7d0d7bcc095cc8d9183e-1200x800.jpg -->
 
-ट्रंप ने एनवीडिया की दो नई चिपों के जल्द लॉन्च का संकेत दिया। उन्होंने ब्लैकवेल चिप को जल्द पुराना बताते हुए जेन्स ह्वानग का बचाव किया। यह टिप्पणी अमेरिका के चिप नियमों के संदर्भ में महत्वपूर्ण मानी जा रही है। 'ब्लैकवेल जल्द पुरानी पड़ जाएगी': ट्रंप ने एनवीडिया की दो नई चिप का दिया संकेत, हुआंग का बचाव कर क्या बोले?
+अमेरिका के मोंटाना में मिला 6.7 करोड़ साल पुराना नैनोटाइरैनस डायनासोर कंकाल 47.3 मिलियन डॉलर में नीलाम हुआ। 'जोड़ी' नाम के इस जीवाश्म की शुरुआती कीमत 6 से 9 मिलियन डॉलर थी। यह अब सबसे महंगे डायनासोर कंकालों में दूसरे स्थान पर है। अमेरिका के मोंटाना में साल 2019 में मिला करीब 6.7 करोड़ साल पुराना डायनासोर का कंकाल 47.3 मिलियन डॉलर में नीलाम हुआ है.
 
-### [थैंक्सगिविंग की छुट्टियों के बाद हवाई यात्रा पर असर; 5400 से ज्यादा उड़ानों में देरी, 124 रद्द](https://www.amarujala.com/world/flights-delayed-across-u-s-amid-thanksgiving-travel-rush-2026-11-30)
-*Amar Ujala Breaking* - Nov 30, 08:27 IST (iso: 2026-11-30T02:57:55+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/amaraka-ma-uugdhana-ma-thara_f0c09201fa2c941916d56e29e37fe477.jpeg?w=1200&dpr=1.0 -->
+---
 
-अमेरिका में थैंक्सगिविंग के बाद हवाई यातायात प्रभावित हुआ। 5400 से अधिक उड़ानों में देरी हुई और 124 उड़ानें रद्द कर दी गईं। यात्रियों को कठिनाइयों का सामना करना पड़ा। अमेरिका: थैंक्सगिविंग की छुट्टियों के बाद हवाई यात्रा पर असर; 5400 से ज्यादा उड़ानों में देरी, 124 रद्द।
+## दुनिया
+
+### ['दुनिया से जाने के बाद भी नहीं मिलेगी शांति', संसद में कांग्रेस पर बरसे किरेन रिजिजू](https://www.abplive.com/news/india/parliament-session-delimitation-bill-kiren-rijiju-slams-congress-no-peace-rahul-gandhi-3221448)
+*ABP Live (India)* - Nov 30, 19:03 IST (iso: 2026-11-30T13:33:38+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/da72367b7084c3f8b8155380fb0ae9b81796045327616708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+लोकसभा में परिसीमन बिल पर विपक्ष के आरोपों का जवाब देते हुए संसदीय कार्यमंत्री किरेन रिजिजू ने कांग्रेस नेताओं से विधेयक का समर्थन करने की अपील की। उन्होंने कहा कि सरकार ने सारे हिसाब किताब तय करके क्रम में काम किया है। चर्चा रात 12 बजे तक चलेगी। लोकसभा में परिसीमन बिल पेश होने के बाद संसदीय कार्यमंत्री किरेन रिजिजू ने विपक्ष के आरोपों पर जवाब दिया.
+
+### [CEC ज्ञानेश कुमार के नेतृत्व में EC 10 दिसंबर को करेगा मणिपुर दौरा, चुनाव तैयारियों को लेगा जायजा](https://www.abplive.com/news/india/cec-gyanesh-kumar-will-visit-manipur-on-december-10-take-stock-of-election-preparations-3221416)
+*ABP Live (India)* - Nov 30, 18:34 IST (iso: 2026-11-30T13:04:19+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/7edb2950db09140e227f16a9dc47381217960414221281484_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+मुख्य चुनाव आयुक्त ज्ञानेश कुमार के नेतृत्व में निर्वाचन आयोग 10 और 11 दिसंबर को मणिपुर का दौरा करेगा। आयोग पांच राज्यों में होने वाले विधानसभा चुनाव की तैयारियों का जायजा लेने की शुरुआत मणिपुर से करेगा। वरिष्ठ अधिकारियों के साथ चुनावी तैयारियों की समीक्षा होगी। निर्वाचन आयोग पांच राज्यों में होने वाले विधानसभा चुनाव की तैयारियों का जायजा लेने की शुरुआत मणिपुर से करने वाला है.
+
+### ['मैं भी मानता हूं ज्ञानेश कुमार बहुत गलत आदमी है', निशिकांत दुबे ने सुनाई कहानी](https://www.abplive.com/news/india/bjp-mp-nishikant-dubey-reaction-on-cec-gyanesh-kumar-during-debate-on-delimitation-bill-loksabha-3221414)
+*ABP Live (India)* - Nov 30, 17:46 IST (iso: 2026-11-30T12:16:24+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/3ee7babed1f99504f5cc3218a721578217960407889071368_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+बीजेपी सांसद निशिकांत दुबे ने लोकसभा में ज्ञानेश कुमार पर विपक्ष के हमलों का जवाब दिया। उन्होंने कहा कि कुमार गलत आदमी हैं। इसके बाद उन्होंने कांग्रेस कार्यकाल में नियुक्त मुख्य चुनाव आयुक्तों का उल्लेख कर विपक्षी दलों को आड़े हाथ लिया। विपक्ष के मुख्य चुनाव आयुक्त ज्ञानेश कुमार पर निशाना साधने पर बीजेपी सांसद निशिकांत दुबे ने पलटवार किया.
+
+### [परिसीमन बिल पर चर्चा के लिए खास अंदाज में संसद पहुंचे नेता, जानिए किसने क्या कहा- Pics](https://www.abplive.com/photo-gallery/news/india-mps-of-all-parties-arrived-at-parliament-ruling-side-welcomed-the-delimitation-opposition-appeared-displeased-3221390)
+*ABP Live (India)* - Nov 30, 17:22 IST (iso: 2026-11-30T11:52:20+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/e38b3fe921331c897e837dc97bd96ff417960391387261484_original.jpeg?impolicy=abp_cdn&imwidth=1200 -->
+
+संसद में परिसीमन बिल पर चर्चा के लिए विभिन्न दलों के नेता पहुंचे। सत्र के दौरान कई सांसदों ने अपनी बात रखी। मीडिया ने नेताओं के अंदाज और बयानों की तस्वीरें साझा कीं। परिसीमन बिल पर चर्चा के लिए खास अंदाज में संसद पहुंचे नेता, जानिए किसने क्या कहा- Pics।
+
+### ['BJP से गठबंधन का कोई सवाल नहीं', परिसीमन पर नवीन पटनायक ने साफ किया BJD का रुख](https://www.abplive.com/content-hub/news/india/naveen-patnaik-rules-out-bjp-alliance-delimitation-odisha-seats-3221355)
+*ABP Live (India)* - Nov 30, 16:54 IST (iso: 2026-11-30T11:24:21+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/316d9ee124a6223417eabc7cdd10d6db17960349914301115_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+नवीन पटनायक ने बीजेपी से गठबंधन की संभावना खारिज कर दी। उन्होंने ओडिशा की लोकसभा सीटों में कमी न होने की मांग की। बीजेपी पर राज्य के हितों के खिलाफ काम करने का आरोप लगाया। बीजेडी अध्यक्ष नवीन पटनायक ने सोमवार (30 नवंबर 2026) को बीजेपी के साथ गठबंधन की किसी भी संभावना को खारिज कर दिया. उन्होंने जोर देकर कहा कि प्रस्तावित परिसीमन प्रक्रिया के तहत ओडिशा के लोकसभा सीटों के हिस्से में कोई कमी नहीं होनी चाहिए.
 
 ---
 
 ## यूरोप और रूस
 
-### [इन सीटों पर गठबंधन में दावेदारी की जंग, यहां भाजपा ने ठोका दावा; गढ़ बचा पाएगी अकाली दल?](https://www.amarujala.com/punjab/patiala/punjab-alliance-bjp-and-akali-dal-eye-four-assembly-seats-in-patiala-triggering-seat-sharing-battle-2026-11-30)
-*Amar Ujala Breaking* - Nov 30, 09:38 IST (iso: 2026-11-30T04:08:20+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/punjab_090bb954f287c64b0056d035642c7d0a.jpeg?w=1200&dpr=1.0 -->
+### [पुतिन को मनाने रूस गए शहबाज शरीफ, चाहते हैं भारत जैसा सस्ता तेल, लेकिन सामने हैं चुनौतियां](https://hindi.news18.com/world/pakistan-pakistan-shehbaz-sharif-visits-russia-seeking-cheaper-oil-and-gas-like-india-big-problem-11023080.html)
+*News18 Hindi (World)* - Nov 30, 17:47 IST (iso: 2026-11-30T12:17:31+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/putin-shehbaz-reuters-2026-11-a32a2bdf4f2fb4f62b187af7910df81b-1200x800.jpg -->
 
-पंजाब में भाजपा और शिरोमणि अकाली दल के बीच छह साल बाद गठबंधन की वापसी हुई है। इस नए समीकरण ने प्रदेश की राजनीति में बदलाव लाया है। सीटों पर दावेदारी को लेकर दोनों दलों के बीच तनातनी देखी जा रही है। पंजाब में भाजपा और शिरोमणि अकाली दल के बीच छह साल बाद गठबंधन की वापसी ने प्रदेश की राजनीति में नए समीकरण पैदा कर दिए हैं।
+पाकिस्तान के प्रधानमंत्री शहबाज शरीफ ने रूस के चार दिवसीय दौरे पर व्लादिमीर पुतिन से मुलाकात की। उनका लक्ष्य लंबे समय के लिए सस्ता कच्चा तेल और गैस खरीदने का समझौता करना है। भारत पहले से इस लाभ का उपयोग कर रहा है। Shehbaz Sharif Russia Visit: पाकिस्तान के प्रधानमंत्री शहबाज शरीफ रूस के चार दिवसीय दौरे पर हैं. उनकी मुलाकात राष्ट्रपति व्लादिमीर पुतिन से होगी.
+
+### [परिसीमन पर वोटिंग से दूर रहेंगे शत्रुघ्न सिन्हा, क्या करेंगे कीर्ति आजाद? खुद बताया](https://www.abplive.com/content-hub/news/india/delimitation-bill-kirti-azad-supports-mamata-banerjee-shatrughan-sinha-will-not-participate-in-voting-3221378)
+*ABP Live (India)* - Nov 30, 16:57 IST (iso: 2026-11-30T11:27:44+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/11/30/c2d0354f2775db665d9efbff80f0cfbf17960369467431115_original.jpeg?impolicy=abp_cdn&imwidth=1200 -->
+
+TMC के सांसद शत्रुघ्न सिन्हा स्वास्थ्य कारणों से परिसीमन विधेयकों पर मतदान नहीं करेंगे। कीर्ति आजाद ने ममता बनर्जी के साथ खड़े रहने का संकेत दिया। दोनों ने अलग-अलग बयान जारी किए। परिसीमन बिल को लेकर लोकसभा सांसद ममता बनर्जी गुट के कीर्ति आजाद ने बयान दिया है. उन्होंने एक्स पर वीडियो पोस्ट कर कहा कि मेरे मन में दीदी यानी ममता बनर्जी के लिए हमेशा बहुत सम्मान रहेगा चाहे कुछ भी हो जाए, मैं हमेशा उनके साथ खड़ी रहूंगा.
+
+### [भारत से कितना अलग है नीदरलैंड्स का एजुकेशन सिस्टम? फीस-होमवर्क का झंझट ही नहीं](https://hindi.news18.com/news/career/education-india-vs-netherlands-school-education-system-no-homework-low-fees-guide-11022688.html)
+*News18 Hindi (World)* - Nov 30, 14:37 IST (iso: 2026-11-30T09:07:19+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/India-vs-Netherlands-School-Education-System-2026-11-eb1700ec4d400d62f7e4c4b17aeabc8e-1200x800.jpg -->
+
+नीदरलैंड्स में सरकारी स्कूलों में ट्यूशन फीस नहीं लगती और बच्चों पर होमवर्क का दबाव कम होता है। यह मॉडल भारी बैग और रोजाना के कार्य के झंझट से दूर है। वहां शिक्षा प्रणाली में तनाव कम और संतुलन अधिक है, जो भारतीय मॉडल से अलग है। नीदरलैंड्स की स्कूल शिक्षा भारत से काफी अलग है. वहां सरकारी स्कूलों में ट्यूशन फीस नहीं लगती और बच्चों पर प्रेशर भी कम रखा जाता है.
+
+### [किम जोंग उन इतनी जल्दी-जल्दी क्यों जा रहे चीन? द. कोरिया की खुफिया एजेंसी अलर्ट, जिनपिंग से क्या](https://hindi.news18.com/world/china-kim-jong-un-china-visit-xi-jinping-south-korea-monitoring-why-this-is-important-11022663.html)
+*News18 Hindi (World)* - Nov 30, 14:19 IST (iso: 2026-11-30T08:49:52+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/kim-jing-un-2026-11-e08d3da3a94747d99a3d64ff920795b6-1200x800.jpg -->
+
+उत्तर कोरिया के नेता किम जोंग उन 2026 में चीन का दूसरा दौरा करने जा रहे हैं। दक्षिण कोरिया की खुफिया एजेंसी इस घटनाक्रम पर नजर रख रही है। चीन उत्तर कोरिया का सबसे बड़ा व्यापारिक साझेदार है। यह दौरा रूसी सैन्य सहयोग और अमेरिकी बातचीत के रुकने के बीच महत्वपूर्ण है। उत्तर कोरिया के सुप्रीम लीडर जोंग उन के चीन दौरे की घोषणा के बाद दक्षिण कोरिया की खुफिया एजेंसी पूरे घटनाक्रम पर नजर रख रही है.
 
 ---
 
