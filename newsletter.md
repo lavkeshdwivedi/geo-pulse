@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 04, 2026 11:58 IST
+**Updated:** December 04, 2026 20:58 IST
 
 ---
 
@@ -26,69 +26,19 @@ The UN Office for the Coordination of Humanitarian Affairs launched a new initia
 
 ---
 
-## Middle East & Africa
-
-### [Questions sur un retour en force](https://www.crisisgroup.org/fr/pod/africa/sahel/algerie-sahel-questions-sur-un-retour-en-force)
-*International Crisis Group* - Vendredi, novemb (iso: Vendredi, novembre 20, 2026 - 10:20)
-<!-- image: https://images.pexels.com/photos/5428836/pexels-photo-5428836.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Crisis Group analysts discussed the deployment of Algerian troops in Niger. They examined how this military presence shifts regional security balances. The conversation focused on the broader Sahel context. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
-
-### [Trump Justice Department uses privilege to conceal Qatar jet memo](https://asiatimes.com/2026/12/trump-justice-department-uses-privilege-to-conceal-qatar-jet-memo/)
-*Asia Times* - Dec 03, 19:59 IST (iso: 2026-12-03T14:29:27+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/146f613cd0a82e8045f4f94eaa45a7f2-1-copy.jpg -->
-
-The US Justice Department invoked presidential communications privilege to withhold a legal memo regarding a $400 million jet from Qatar. CBS News reported the move as Democrats prepare to pursue corruption accountability in Congress. The administration faces scrutiny over the transaction. As US President Donald Trump and his associates prepare for a Democrat-controlled Congress whose leaders have promised “accountability” for corruption, CBS News reported Wednesday that the Department of Justice is using presidential communications privilege to withhold a legal memorandum about the administration’s acceptance of a $400 million jet from Qatar.
-
-### [UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’](https://news.un.org/feed/view/en/story/2026/12/1168929)
-*UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image770x420cropped.jpg -->
-
-The UAE Ambassador urged nations attending the UN Water Conference in Abu Dhabi to arrive prepared to make commitments. He emphasized that the host nation will be judged by actions taken after the event concludes. Diplomats are expected to leave with concrete plans for implementation. Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.
-
-### [Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process](https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles)
-*The Guardian* - Dec 03, 10:30 IST (iso: 2026-12-03T05:00:42+00:00)
-<!-- image: https://i.guim.co.uk/img/media/2927bda3936aef3cb13feb7f94e4beae2022d4e5/726_0_2774_2219/master/2774.jpg?width=140&quality=85&auto=format&fit=max&s=5b793c73b26162838344a374437108bc -->
-
-Gambia voters use glass marbles dropped into metal drums to cast ballots in presidential elections. The system dates to 1960 and persists due to its simplicity and transparency. This unique method has been used in every election since independence in 1965. System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparencyIn the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums.
-
-### [UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate](https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general)
-*The Guardian* - Dec 02, 22:26 IST (iso: 2026-12-02T16:56:00+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01 -->
-
-The United Arab Emirates withdrew from a diplomatic alliance to demonstrate commitment to a Sudan ceasefire. This move also aims to pressure the United Kingdom to lift its veto on a former UAE diplomat’s UN Secretary-General candidacy. Abu Dhabi seeks to prove its support for civilian rule in the region. Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in SudanThe United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan.
-
-### [Yemen’s renewed war drives record hunger and mass displacement](https://news.un.org/feed/view/en/story/2026/12/1168917)
-*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image770x420cropped.jpg -->
-
-Yemen’s 2022 truce has collapsed, triggering renewed fighting and economic decline. Aid budgets are shrinking while humanitarian needs rise sharply. The Security Council is currently discussing the faltering peace effort. Agencies warn the crisis is worsening weekly. The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher.
-
-### ['Famine is never inevitable,' Guterres warns, calling for swift action](https://news.un.org/feed/view/en/story/2026/12/1168919)
-*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image770x420cropped.jpg -->
-
-UN Secretary-General António Guterres warned that famine signs are flashing red in Somalia, South Sudan, and Sudan. He urged immediate global action to prevent mass casualties. Guterres stated that waiting until children die in thousands is unacceptable and called for urgent humanitarian intervention in the region. The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.
-
-### [More food than ever but hunger persists, Gaza floods, displacement in Mozambique](https://news.un.org/feed/view/en/story/2026/12/1168920)
-*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026_FAO_Diet_Healthy.jpg/image770x420cropped.jpg -->
-
-The FAO reported that hundreds of millions remain hungry despite record global food production. Farm output and trade have grown significantly over the past 25 years. The annual report highlights a persistent gap between supply and access. Displacement in Mozambique and Gaza complicates local food security. Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.
-
----
-
-## Americas
-
-### [Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure](https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics)
-*The Guardian* - Dec 04, 10:54 IST (iso: 2026-12-04T05:24:32+00:00)
-<!-- image: https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&quality=85&auto=format&fit=max&s=6a367353f78b6f4d6d6f1c95863c4e81 -->
-
-Mark Carney declared Canada will miss its 2030 emissions target. He replaced regulatory mandates with infrastructure investment incentives. The House passed a bill to fast-track these projects. Carney stated previous climate certainties are gone. Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulationsMark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after h.
-
----
-
 ## Europe & Russia
+
+### [Putin not expected to attend G20 talks in Florida: Trump](https://www.channelnewsasia.com/world/putin-trump-g20-talks-florida-6605391)
+*Channel News Asia* - Dec 04, 19:59 IST (iso: 2026-12-04T14:29:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--2GV0PF2I--/c_crop,h_449,w_799,x_1,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-27T083204Z_2_LYNXNPEMAQ0IN_RTROPTP_3_UKRAINE-CRISIS-TRUMP.JPG?itok=M0A9gLCq -->
+
+Donald Trump stated that Vladimir Putin will not attend the upcoming G20 summit in Miami. The meeting is scheduled to begin in about ten days. Trump had previously extended an invitation to the Russian president. Leaders from the Group of 20 major economies are set to gather in Miami in about 10 days, and US President Donald Trump had earlier extended an invitation to Russian President Vladimir Putin as well.
+
+### [Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown](https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela)
+*The Guardian* - Dec 04, 19:44 IST (iso: 2026-12-04T14:14:50+00:00)
+<!-- image: https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78 -->
+
+Edmundo González returned to Venezuela after two years in Spanish exile. The seventy-seven-year-old former diplomat fled in September 2024 to avoid arrest. He is widely recognized as the winner of the disputed 2024 presidential election against Nicolás Maduro. The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrestEdmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. The 77-year-old former diplomat fled to Europe in September that year as Maduro lau.
 
 ### [Russia’s Perm nuke sub steams toward a fraught Pacific equation](https://asiatimes.com/2026/12/russias-perm-nuke-sub-steams-toward-a-fraught-pacific-equation/)
 *Asia Times* - Dec 04, 09:53 IST (iso: 2026-12-04T04:23:52+00:00)
@@ -126,27 +76,67 @@ New EU sanctions on Russian arctic gas exports take effect at the end of the mon
 
 Two new biopics about Josef Stalin are airing on Russian television. The productions coincide with rising public approval of the Soviet leader. Critics argue the films normalize state repression. They frame sacrifice as necessary for national unity under strong leadership. Two new television productions about Josef Stalin are bringing the Soviet dictator back to Russian audiences amid growing public approval of his rule.
 
-### [Official Says US Discussing Polish Proposal To Shoot Down Russian Missiles Over Ukraine](https://www.rferl.org/a/us-official-washington-poland-proposal-down-russian-missiles-ukraine/33909353.html)
-*Radio Free Europe / Liberty* - Dec 01, 22:39 IST (iso: 2026-12-01T17:09:58+00:00)
-<!-- image: https://gdb.rferl.org/A102E5C0-2C25-4DC4-A9E0-85B9B63B1619.jpg -->
+---
 
-The United States is discussing a Polish proposal to shoot down Russian missiles over Ukraine. A senior State Department official confirmed the talks on December 1. Any final decision requires the agreement of all thirty-two NATO member states before implementation. The United States is discussing with Poland its proposal to shoot down Russian missiles over Ukrainian territory before they reach NATO airspace, a senior State Department official said on December 1, adding that any decision would require agreement among all 32 NATO members.
+## Middle East & Africa
 
-### ['People Aren't Living Here, They're Surviving': Inside The Frontline City Of Kramatorsk](https://www.rferl.org/a/inside-the-frontline-city-of-kramatorsk/33909257.html)
-*Radio Free Europe / Liberty* - Dec 01, 19:05 IST (iso: 2026-12-01T13:35:28+00:00)
-<!-- image: https://gdb.rferl.org/59f49ab1-5de6-4613-872d-08df3ee82709_w1200_h630.jpg -->
+### [‘We see you, we feel you’: Barbados honours enslaved men, women and children](https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation)
+*The Guardian* - Dec 04, 19:30 IST (iso: 2026-12-04T14:00:55+00:00)
+<!-- image: https://i.guim.co.uk/img/media/d27da763e5e7de8ea3cfccb99464cadda0ac1a89/1110_0_10240_8192/master/10240.jpg?width=140&quality=85&auto=format&fit=max&s=24e743c53a1422a84b30eb0afed0ac2c -->
 
-Kramatorsk, Ukraine, has lost most of its pre-war population of 150,000. Only 15,000 residents remain in the eastern city. Russian attacks have intensified, causing freezing temperatures and water shortages. Daily survival is complicated by the constant threat of drone strikes. Once home to 150,000 people, the eastern Ukrainian city of Kramatorsk now has just 15,000 residents. With Russian attacks intensifying, many face freezing apartments, water shortages, and the growing threat of drones as they struggle to survive each day.
+Barbados opened an ancestral memorial in Newton to honor enslaved men, women, and children. Rihanna and the Ghanaian president attended the ceremony. The prime minister described the event as part of the country's process of self-repair. Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten. But this was no ordinary funeral.
 
-### [Russian Daytime Aerial Assault On Kyiv Kills Residents, Wounds Dozens](https://www.rferl.org/a/russian-daytime-aerial-assault-on-kyiv-kills-residents-wounds-dozens/33909154.html)
-*Radio Free Europe / Liberty* - Dec 01, 17:48 IST (iso: 2026-12-01T12:18:18+00:00)
-<!-- image: https://gdb.rferl.org/5cc20204-81f0-404a-2c2c-08df3ee80755_w1200_h630.jpg -->
+### [Born amid the floods of Gaza: UN calls for removal of aid barriers](https://news.un.org/feed/view/en/story/2026/12/1168930)
+*UN News* - Dec 04, 17:30 IST (iso: 2026-12-04T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image770x420cropped.jpg -->
 
-Russian missile and drone strikes killed at least five people in Kyiv on December 1. More than 30 others were wounded as residential buildings, a hospital, and a school sustained damage. A separate attack in Zaporizhzhya killed at least one person during the same wave of daytime aerial assaults. Russian missile and drone strikes killed at least five people and wounded more than 30 in the Ukrainian capital, Kyiv, on December 1, damaging residential buildings, a hospital, and an educational facility.
+The United Nations called for the removal of aid barriers in Gaza. Nour Khalifa gave birth in a flooded displacement camp west of Gaza City. Rainwater surrounded her tent where she and her children were staying. In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.
+
+### [Trump Justice Department uses privilege to conceal Qatar jet memo](https://asiatimes.com/2026/12/trump-justice-department-uses-privilege-to-conceal-qatar-jet-memo/)
+*Asia Times* - Dec 03, 19:59 IST (iso: 2026-12-03T14:29:27+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/146f613cd0a82e8045f4f94eaa45a7f2-1-copy.jpg -->
+
+The US Justice Department invoked presidential communications privilege to withhold a legal memo regarding a $400 million jet from Qatar. CBS News reported the move as Democrats prepare to pursue corruption accountability in Congress. The administration faces scrutiny over the transaction. As US President Donald Trump and his associates prepare for a Democrat-controlled Congress whose leaders have promised “accountability” for corruption, CBS News reported Wednesday that the Department of Justice is using presidential communications privilege to withhold a legal memorandum about the administration’s acceptance of a $400 million jet from Qatar.
+
+### [UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’](https://news.un.org/feed/view/en/story/2026/12/1168929)
+*UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image770x420cropped.jpg -->
+
+The UAE Ambassador urged nations attending the UN Water Conference in Abu Dhabi to arrive prepared to make commitments. He emphasized that the host nation will be judged by actions taken after the event concludes. Diplomats are expected to leave with concrete plans for implementation. Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.
+
+### [Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process](https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles)
+*The Guardian* - Dec 03, 10:30 IST (iso: 2026-12-03T05:00:42+00:00)
+<!-- image: https://i.guim.co.uk/img/media/2927bda3936aef3cb13feb7f94e4beae2022d4e5/726_0_2774_2219/master/2774.jpg?width=140&quality=85&auto=format&fit=max&s=5b793c73b26162838344a374437108bc -->
+
+Gambia voters use glass marbles dropped into metal drums to cast ballots in presidential elections. The system dates to 1960 and persists due to its simplicity and transparency. This unique method has been used in every election since independence in 1965. System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparencyIn the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums.
+
+### [UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate](https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general)
+*The Guardian* - Dec 02, 22:26 IST (iso: 2026-12-02T16:56:00+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01 -->
+
+The United Arab Emirates withdrew from a diplomatic alliance to demonstrate commitment to a Sudan ceasefire. This move also aims to pressure the United Kingdom to lift its veto on a former UAE diplomat’s UN Secretary-General candidacy. Abu Dhabi seeks to prove its support for civilian rule in the region. Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in SudanThe United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan.
+
+### [Yemen’s renewed war drives record hunger and mass displacement](https://news.un.org/feed/view/en/story/2026/12/1168917)
+*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image560x340cropped.jpg -->
+
+Yemen’s 2022 truce has collapsed, triggering renewed fighting and economic decline. Aid budgets are shrinking while humanitarian needs rise sharply. The Security Council is currently discussing the faltering peace effort. Agencies warn the crisis is worsening weekly. The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher.
+
+### ['Famine is never inevitable,' Guterres warns, calling for swift action](https://news.un.org/feed/view/en/story/2026/12/1168919)
+*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image770x420cropped.jpg -->
+
+UN Secretary-General António Guterres warned that famine signs are flashing red in Somalia, South Sudan, and Sudan. He urged immediate global action to prevent mass casualties. Guterres stated that waiting until children die in thousands is unacceptable and called for urgent humanitarian intervention in the region. The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.
 
 ---
 
 ## Asia-Pacific
+
+### [Indonesian riots linked to Papua independence kill 64, displace thousands](https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece)
+*The Hindu (International)* - Dec 04, 17:17 IST (iso: 2026-12-04T11:47:46+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/9052b3/article71776855.ece/alternates/LANDSCAPE_1200/2026-12-02T160252Z_1133536707_RC2RZOAW1V30_RTRMADP_3_INDONESIA-CONFLICT-PAPUA.JPG -->
+
+Riots linked to Papua independence killed sixty-four people and displaced thousands in Indonesia. Violence erupted on December 1 and 3. The unrest followed an attack on a university residence in Kendari that killed one student. Violence exploded in Papua and elsewhere in the country on December 1 and Wednesday following an attack on a university residence for Papuan students in Kendari on Sulawesi Island that killed one student and injured several.
 
 ### [China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)
 *The Guardian* - Dec 03, 21:07 IST (iso: 2026-12-03T15:37:09+00:00)
@@ -171,6 +161,16 @@ President Lee Jae-myung reshuffled his foreign policy team on November 23, 2026.
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-04-2025-UNICEF-Myanmar_EQ.JPG/image560x340cropped.jpg -->
 
 UNICEF reported that over a dozen children died in recent Myanmar airstrikes. The agency urged stronger protection for minors as violence escalates. The conflict continues to intensify across the country. No specific locations were named in the report. More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues across the country.
+
+---
+
+## Americas
+
+### [Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure](https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics)
+*The Guardian* - Dec 04, 10:54 IST (iso: 2026-12-04T05:24:32+00:00)
+<!-- image: https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&quality=85&auto=format&fit=max&s=6a367353f78b6f4d6d6f1c95863c4e81 -->
+
+Mark Carney declared Canada will miss its 2030 emissions target. He replaced regulatory mandates with infrastructure investment incentives. The House passed a bill to fast-track these projects. Carney stated previous climate certainties are gone. Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulationsMark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after h.
 
 ---
 
