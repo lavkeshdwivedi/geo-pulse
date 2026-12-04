@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 04, 2026 20:58 IST
+**Updated:** December 05, 2026 04:20 IST
 
 ---
 
@@ -20,19 +20,89 @@ Senator hearings with Jensen Huang focused on Asian AI infrastructure financing.
 
 ### [New plan centres persons with disabilities at heart of aid response](https://news.un.org/feed/view/en/story/2026/12/1168921)
 *UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image560x340cropped.jpg -->
 
 The UN Office for the Coordination of Humanitarian Affairs launched a new initiative to center persons with disabilities in aid responses. OCHA stated that inclusion must be a core component of humanitarian action. The program launches despite ongoing funding cuts that threaten support for vulnerable populations. Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.
 
 ---
 
+## Middle East & Africa
+
+### [Questions sur un retour en force](https://www.crisisgroup.org/fr/pod/africa/sahel/algerie-sahel-questions-sur-un-retour-en-force)
+*International Crisis Group* - Vendredi, novemb (iso: Vendredi, novembre 20, 2026 - 10:20)
+<!-- image: https://images.pexels.com/photos/5428836/pexels-photo-5428836.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Crisis Group analysts discussed the deployment of Algerian troops in Niger on the Afrique 360° podcast. They examined how this military presence alters regional security balances. The conversation focused on the strategic implications for the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
+
+### [US general admits Trump Gaza deployment plan ‘incredibly risky’](https://asiatimes.com/2026/12/us-general-admits-trump-gaza-deployment-plan-incredibly-risky/)
+*Asia Times* - Dec 04, 23:41 IST (iso: 2026-12-04T18:11:31+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/gen-jasper-jeffers-takes-questions-on-the-international-stabilization-force-for-gaza-copy.jpg -->
+
+Major General Jasper Jeffers warned that deploying troops to Gaza is incredibly risky. He oversees the International Stabilization Force for the territory. Preparations are underway to send 500 personnel within two months. Israel’s assault continues during this period. The US Army general overseeing President Donald Trump’s so-called International Stabilization Force for Gaza said Thursday that sending troops to the devastated Palestinian territory would be a perilous mission, a warning that came amid preparations for an initial deployment of 500 personnel within the next two months as Israel’s assault continues.
+
+### [Trump pay-to-play raising costs for working families, report says](https://asiatimes.com/2026/12/trump-pay-to-play-raising-costs-for-working-families-report-says/)
+*Asia Times* - Dec 04, 21:45 IST (iso: 2026-12-04T16:15:07+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/00biz-tech-trump-1-vpqj-googleFourByThree-copy.jpg -->
+
+A new report links the White House pay-to-play environment to rising costs for American families. Groundwork Collaborative released the findings as Democrats prepare to investigate Trump’s self-enrichment. The analysis connects corporate access to the current affordability crisis. With Democrats preparing to investigate President Donald Trump’s self-enrichment after taking control of Congress in January, a new report argues that the “pay-to-play” environment created by the White House is inextricably linked to the affordability crisis facing Americans.
+
+### [‘We see you, we feel you’: Barbados honours enslaved men, women and children](https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation)
+*The Guardian* - Dec 04, 19:30 IST (iso: 2026-12-04T14:00:55+00:00)
+<!-- image: https://i.guim.co.uk/img/media/d27da763e5e7de8ea3cfccb99464cadda0ac1a89/1110_0_10240_8192/master/10240.jpg?width=140&quality=85&auto=format&fit=max&s=24e743c53a1422a84b30eb0afed0ac2c -->
+
+Barbados opened an ancestral memorial in Newton to honor enslaved men, women, and children. Rihanna and the Ghanaian president attended the ceremony. The prime minister described the event as part of the country's process of self-repair. Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten. But this was no ordinary funeral.
+
+### [Born amid the floods of Gaza: UN calls for removal of aid barriers](https://news.un.org/feed/view/en/story/2026/12/1168930)
+*UN News* - Dec 04, 17:30 IST (iso: 2026-12-04T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image770x420cropped.jpg -->
+
+The United Nations called for the removal of aid barriers in Gaza. Nour Khalifa gave birth in a flooded displacement camp west of Gaza City. Rainwater surrounded her tent where she and her children were staying. In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.
+
+### [Trump Justice Department uses privilege to conceal Qatar jet memo](https://asiatimes.com/2026/12/trump-justice-department-uses-privilege-to-conceal-qatar-jet-memo/)
+*Asia Times* - Dec 03, 19:59 IST (iso: 2026-12-03T14:29:27+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/146f613cd0a82e8045f4f94eaa45a7f2-1-copy.jpg -->
+
+The US Justice Department invoked presidential communications privilege to withhold a legal memo regarding a $400 million jet from Qatar. CBS News reported the move as Democrats prepare to pursue corruption accountability in Congress. The administration faces scrutiny over the transaction. As US President Donald Trump and his associates prepare for a Democrat-controlled Congress whose leaders have promised “accountability” for corruption, CBS News reported Wednesday that the Department of Justice is using presidential communications privilege to withhold a legal memorandum about the administration’s acceptance of a $400 million jet from Qatar.
+
+### [UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’](https://news.un.org/feed/view/en/story/2026/12/1168929)
+*UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image770x420cropped.jpg -->
+
+The UAE Ambassador urged nations attending the UN Water Conference in Abu Dhabi to arrive prepared to make commitments. He emphasized that the host nation will be judged by actions taken after the event concludes. Diplomats are expected to leave with concrete plans for implementation. Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.
+
+### [Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process](https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles)
+*The Guardian* - Dec 03, 10:30 IST (iso: 2026-12-03T05:00:42+00:00)
+<!-- image: https://i.guim.co.uk/img/media/2927bda3936aef3cb13feb7f94e4beae2022d4e5/726_0_2774_2219/master/2774.jpg?width=140&quality=85&auto=format&fit=max&s=5b793c73b26162838344a374437108bc -->
+
+Gambia voters use glass marbles dropped into metal drums to cast ballots in presidential elections. The system dates to 1960 and persists due to its simplicity and transparency. This unique method has been used in every election since independence in 1965. System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparencyIn the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums.
+
+### [UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate](https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general)
+*The Guardian* - Dec 02, 22:26 IST (iso: 2026-12-02T16:56:00+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01 -->
+
+The United Arab Emirates withdrew from a diplomatic alliance to demonstrate commitment to a Sudan ceasefire. This move also aims to pressure the United Kingdom to lift its veto on a former UAE diplomat’s UN Secretary-General candidacy. Abu Dhabi seeks to prove its support for civilian rule in the region. Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in SudanThe United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan.
+
+### [More food than ever but hunger persists, Gaza floods, displacement in Mozambique](https://news.un.org/feed/view/en/story/2026/12/1168920)
+*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026_FAO_Diet_Healthy.jpg/image560x340cropped.jpg -->
+
+The UN Food and Agriculture Organization reported that hundreds of millions remain hungry despite increased farm production. The annual report highlights persistent food insecurity globally. It also notes ongoing displacement in Mozambique and flooding in Gaza. Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.
+
+### ['Famine is never inevitable,' Guterres warns, calling for swift action](https://news.un.org/feed/view/en/story/2026/12/1168919)
+*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg -->
+
+UN Secretary-General António Guterres warned that famine signs are flashing red in Somalia, South Sudan, and Sudan. He urged immediate global action to prevent mass casualties. Guterres stated that waiting until children die in thousands is unacceptable and called for urgent humanitarian intervention in the region. The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.
+
+### [Yemen’s renewed war drives record hunger and mass displacement](https://news.un.org/feed/view/en/story/2026/12/1168917)
+*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image560x340cropped.jpg -->
+
+Yemen’s 2022 truce has collapsed, triggering renewed fighting and economic decline. Aid budgets are shrinking while humanitarian needs rise sharply. The Security Council is currently discussing the faltering peace effort. Agencies warn the crisis is worsening weekly. The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher.
+
+---
+
 ## Europe & Russia
-
-### [Putin not expected to attend G20 talks in Florida: Trump](https://www.channelnewsasia.com/world/putin-trump-g20-talks-florida-6605391)
-*Channel News Asia* - Dec 04, 19:59 IST (iso: 2026-12-04T14:29:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--2GV0PF2I--/c_crop,h_449,w_799,x_1,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-27T083204Z_2_LYNXNPEMAQ0IN_RTROPTP_3_UKRAINE-CRISIS-TRUMP.JPG?itok=M0A9gLCq -->
-
-Donald Trump stated that Vladimir Putin will not attend the upcoming G20 summit in Miami. The meeting is scheduled to begin in about ten days. Trump had previously extended an invitation to the Russian president. Leaders from the Group of 20 major economies are set to gather in Miami in about 10 days, and US President Donald Trump had earlier extended an invitation to Russian President Vladimir Putin as well.
 
 ### [Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown](https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela)
 *The Guardian* - Dec 04, 19:44 IST (iso: 2026-12-04T14:14:50+00:00)
@@ -78,58 +148,6 @@ Two new biopics about Josef Stalin are airing on Russian television. The product
 
 ---
 
-## Middle East & Africa
-
-### [‘We see you, we feel you’: Barbados honours enslaved men, women and children](https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation)
-*The Guardian* - Dec 04, 19:30 IST (iso: 2026-12-04T14:00:55+00:00)
-<!-- image: https://i.guim.co.uk/img/media/d27da763e5e7de8ea3cfccb99464cadda0ac1a89/1110_0_10240_8192/master/10240.jpg?width=140&quality=85&auto=format&fit=max&s=24e743c53a1422a84b30eb0afed0ac2c -->
-
-Barbados opened an ancestral memorial in Newton to honor enslaved men, women, and children. Rihanna and the Ghanaian president attended the ceremony. The prime minister described the event as part of the country's process of self-repair. Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten. But this was no ordinary funeral.
-
-### [Born amid the floods of Gaza: UN calls for removal of aid barriers](https://news.un.org/feed/view/en/story/2026/12/1168930)
-*UN News* - Dec 04, 17:30 IST (iso: 2026-12-04T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image770x420cropped.jpg -->
-
-The United Nations called for the removal of aid barriers in Gaza. Nour Khalifa gave birth in a flooded displacement camp west of Gaza City. Rainwater surrounded her tent where she and her children were staying. In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.
-
-### [Trump Justice Department uses privilege to conceal Qatar jet memo](https://asiatimes.com/2026/12/trump-justice-department-uses-privilege-to-conceal-qatar-jet-memo/)
-*Asia Times* - Dec 03, 19:59 IST (iso: 2026-12-03T14:29:27+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/146f613cd0a82e8045f4f94eaa45a7f2-1-copy.jpg -->
-
-The US Justice Department invoked presidential communications privilege to withhold a legal memo regarding a $400 million jet from Qatar. CBS News reported the move as Democrats prepare to pursue corruption accountability in Congress. The administration faces scrutiny over the transaction. As US President Donald Trump and his associates prepare for a Democrat-controlled Congress whose leaders have promised “accountability” for corruption, CBS News reported Wednesday that the Department of Justice is using presidential communications privilege to withhold a legal memorandum about the administration’s acceptance of a $400 million jet from Qatar.
-
-### [UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’](https://news.un.org/feed/view/en/story/2026/12/1168929)
-*UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image770x420cropped.jpg -->
-
-The UAE Ambassador urged nations attending the UN Water Conference in Abu Dhabi to arrive prepared to make commitments. He emphasized that the host nation will be judged by actions taken after the event concludes. Diplomats are expected to leave with concrete plans for implementation. Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.
-
-### [Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process](https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles)
-*The Guardian* - Dec 03, 10:30 IST (iso: 2026-12-03T05:00:42+00:00)
-<!-- image: https://i.guim.co.uk/img/media/2927bda3936aef3cb13feb7f94e4beae2022d4e5/726_0_2774_2219/master/2774.jpg?width=140&quality=85&auto=format&fit=max&s=5b793c73b26162838344a374437108bc -->
-
-Gambia voters use glass marbles dropped into metal drums to cast ballots in presidential elections. The system dates to 1960 and persists due to its simplicity and transparency. This unique method has been used in every election since independence in 1965. System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparencyIn the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums.
-
-### [UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate](https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general)
-*The Guardian* - Dec 02, 22:26 IST (iso: 2026-12-02T16:56:00+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01 -->
-
-The United Arab Emirates withdrew from a diplomatic alliance to demonstrate commitment to a Sudan ceasefire. This move also aims to pressure the United Kingdom to lift its veto on a former UAE diplomat’s UN Secretary-General candidacy. Abu Dhabi seeks to prove its support for civilian rule in the region. Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in SudanThe United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan.
-
-### [Yemen’s renewed war drives record hunger and mass displacement](https://news.un.org/feed/view/en/story/2026/12/1168917)
-*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image560x340cropped.jpg -->
-
-Yemen’s 2022 truce has collapsed, triggering renewed fighting and economic decline. Aid budgets are shrinking while humanitarian needs rise sharply. The Security Council is currently discussing the faltering peace effort. Agencies warn the crisis is worsening weekly. The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher.
-
-### ['Famine is never inevitable,' Guterres warns, calling for swift action](https://news.un.org/feed/view/en/story/2026/12/1168919)
-*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image770x420cropped.jpg -->
-
-UN Secretary-General António Guterres warned that famine signs are flashing red in Somalia, South Sudan, and Sudan. He urged immediate global action to prevent mass casualties. Guterres stated that waiting until children die in thousands is unacceptable and called for urgent humanitarian intervention in the region. The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.
-
----
-
 ## Asia-Pacific
 
 ### [Indonesian riots linked to Papua independence kill 64, displace thousands](https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece)
@@ -143,24 +161,6 @@ Riots linked to Papua independence killed sixty-four people and displaced thousa
 <!-- image: https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481 -->
 
 China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.
-
-### [Myanmar’s junta is winning diplomatic engagement, not legitimacy](https://asiatimes.com/2026/12/myanmars-junta-is-winning-diplomatic-engagement-not-legitimacy/)
-*Asia Times* - Dec 03, 12:21 IST (iso: 2026-12-03T06:51:07+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Myanmar-Min-Aung-Hlaing-ASEAN2.jpg -->
-
-Myanmar’s military junta is gaining diplomatic engagement without achieving international legitimacy. A UN human rights expert reiterated calls for nations not to recognize the regime. The National Unity Government in exile continues to advocate for non-recognition of the military leadership. In 2021, when Myanmar’s military commander staged a coup, many of the country’s democratically elected leaders fled. Forming a civilian government in exile called the National Unity Government, they called on the international community not to recognize the military regime.
-
-### [South Korea’s foreign policy reshuffle puts US alliance first](https://asiatimes.com/2026/12/south-koreas-foreign-policy-reshuffle-puts-us-alliance-first/)
-*Asia Times* - Dec 03, 11:07 IST (iso: 2026-12-03T05:37:10+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/South-Korea-Lim-Woong-soon-Foreign-Minister.jpg -->
-
-President Lee Jae-myung reshuffled his foreign policy team on November 23, 2026. He replaced the foreign minister, unification minister, and NIS director. The move prioritizes the alliance with the United States. Amid growing strains in South Korea–US relations, President Lee Jae-myung announced a sweeping reshuffle of his foreign and security policy team on November 23, 2026, replacing his foreign minister, unification minister and director of the National Intelligence Service (NIS).
-
-### [UNICEF urges greater protection for children as violence ramps up](https://news.un.org/feed/view/en/story/2026/12/1168915)
-*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-04-2025-UNICEF-Myanmar_EQ.JPG/image560x340cropped.jpg -->
-
-UNICEF reported that over a dozen children died in recent Myanmar airstrikes. The agency urged stronger protection for minors as violence escalates. The conflict continues to intensify across the country. No specific locations were named in the report. More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues across the country.
 
 ---
 
