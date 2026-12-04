@@ -1,172 +1,176 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 03, 2026 11:15 IST
+**अपडेट:** December 04, 2026 11:58 IST
 
 ---
 
-## दुनिया
+## यूरोप और रूस
 
-### [रोहित भगत होंगे नए सीईओ, कल्याण कृष्णमूर्ति का 10 साल का सफर खत्म; जानिए किसे मिली अंतरिम कमान](https://www.amarujala.com/business/business-diary/major-leadership-transition-at-flipkart-rohit-bhagat-appointed-executive-chair-and-group-ceo-2026-12-03)
-*Amar Ujala National* - Dec 03, 11:08 IST (iso: 2026-12-03T05:38:28+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/rohit-bahal_8e0d1530f21c3b7817dca2d8fbc98a2c.jpeg?w=1200&dpr=1.0 -->
+### [रूस के हमलों से दहली यूक्रेन की राजधानी: कीव में ड्रोन से शॉपिंग सेंटर को किया तबाह, पांच लोगों की](https://www.amarujala.com/world/russia-drone-strikes-kyiv-shopping-centre-five-killed-ukraine-2026-12-04)
+*Amar Ujala World* - Dec 04, 12:02 IST (iso: 2026-12-04T06:32:08+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/russia-ukraine-war_e2d561b235aaadfc353ec449316b2f74.jpeg?w=1200&dpr=1.0 -->
 
-फ्लिपकार्ट समूह ने रोहित भगत को नया एग्जीक्यूटिव चेयर और सीईओ नियुक्त किया है। कल्याण कृष्णमूर्ति 4 दिसंबर 2026 को पद छोड़ेंगे। यह बदलाव कंपनी की अगली कमान के लिए तय किया गया है। ई-कॉमर्स दिग्गज फ्लिपकार्ट समूह में बड़ा फेरबदल हुआ है। रोहित भगत होंगे नए सीईओ, कल्याण कृष्णमूर्ति का 10 साल का सफर खत्म; जानिए किसे मिली अंतरिम कमान।
+रूसी ड्रोन ने कीव में एक शॉपिंग सेंटर को लक्ष्य बनाया। इस हमले में पांच लोगों की मौत हो गई। शहर में अन्य बुनियादी ढांचे को भी नुकसान पहुंचा। रूस के हमलों से दहली यूक्रेन की राजधानी: कीव में ड्रोन से शॉपिंग सेंटर को किया तबाह, पांच लोगों की।
 
-### [सर्दियों में पसीना न आने से लिवर-किडनी पर पड़ता है असर? जानें पूरी सच्चाई](https://www.amarujala.com/photo-gallery/lifestyle/fitness/does-less-sweating-in-winter-cause-toxins-to-build-up-in-the-body-experts-explain-2026-12-03)
-*Amar Ujala National* - Dec 03, 11:02 IST (iso: 2026-12-03T05:32:23+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/does-sweating-remove-toxins_1ad96dbd0265478db961dd740642c37e.jpeg?w=1200&dpr=1.0 -->
+### [एलपीजी सिलिंडर की डिलीवरी लेते समय कौन सी 4 बातें ध्यान रखें? छोटी सी लापवाही पड़ सकती है भारी](https://www.amarujala.com/photo-gallery/utility/lpg-cylinder-delivery-4-important-things-you-must-check-before-accepting-your-gas-cylinder-2026-12-04)
+*Amar Ujala National* - Dec 04, 11:23 IST (iso: 2026-12-04T05:53:21+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/lpg-saldara-ka-dalvara-lta-samaya-kana-bta-ka-thhayana-rakha_7074a0c759f65e7dbfe427142e516f35.jpeg?w=1200&dpr=1.0 -->
 
-सर्दियों में पसीना कम आना शरीर का प्राकृतिक प्रतिक्रिया है। यह लिवर या किडनी पर सीधा असर नहीं डालता। ठंड में शरीर ऊष्मा बनाए रखने के लिए पसीना कम करता है। जानें कि ठंड के मौसम में पसीना कम आने की वजह क्या है, इसका सेहत पर क्या असर पड़ता है और शरीर को स्वस्थ रखने के लिए किन बातों का ध्यान रखना चाहिए।
+एलपीजी सिलिंडर लेते समय सील, वजन और लीकेज की जांच करें। बिल और संख्या देखना पर्याप्त नहीं है। छोटी लापवाही भारी साबित हो सकती है। एलपीजी सिलिंडर की डिलीवरी लेते समय सिर्फ बिल और सिलिंडर की संख्या देखना काफी नहीं है। सील, वजन, लीकेज और सिलिंडर की कंडीशन आपको चेक करनी चाहिए। एलपीजी सिलिंडर की डिलीवरी लेते समय कौन सी 4 बातें ध्यान रखें?
 
-### [Matcha से Boba Tea तक, इन 5 ड्रिंक्स के दीवाने हुए Gen Z, जानें घर पर बनाने का तरीका](https://www.amarujala.com/photo-gallery/lifestyle/healthy-food/year-ender-2026-top-5-trending-drinks-among-gen-z-from-matcha-to-boba-tea-2026-12-03)
-*Amar Ujala National* - Dec 03, 10:51 IST (iso: 2026-12-03T05:21:38+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/year-ender-2026-trending-drinks_f8dcca8ff3fb379a91751fd7db0f1876.jpeg?w=1200&dpr=1.0 -->
+### [साल का आखिरी सूर्य गोचर इन राशि वालों के लिए रहेगा शुभ, करियर में मिलेंगे तरक्की के बड़े अवसर](https://www.amarujala.com/photo-gallery/astrology/predictions/surya-dhanu-rashi-gochar-date-2026-and-positive-impact-on-zodiac-sign-2026-12-03)
+*Amar Ujala National* - Dec 04, 11:14 IST (iso: 2026-12-04T05:44:39+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/04/10/surya-gochar-2026_bf2b99af52f91793ea37a70ab1f48098.jpeg?w=1200&dpr=1.0 -->
 
-2026 में Gen Z ने मैचा, बोबा टी और यूबे लैटे जैसे पेय को स्टाइल का हिस्सा बनाया है। ये ड्रिंक्स अब सिर्फ प्यास बुझाने का जरिया नहीं बनीं। युवा इनसे अपनी पसंद जाहिर कर रहे हैं। साल 2026 ने साबित कर दिया कि युवाओं के लिए अब ड्रिंक सिर्फ प्यास बुझाने का जरिया नहीं, बल्कि स्वाद, स्टाइल और अपनी पसंद जाहिर करने का एक नया तरीका बन चुकी है।
+सूर्य देव जल्द ही धनु राशि में प्रवेश करेंगे। इस परिवर्तन के साथ खरमास की शुरुआत होगी। यह समय कुछ राशियों के लिए करियर में तरक्की का अवसर प्रदान करेगा। Surya Dhanu Rashi Gochar Date 2026: सूर्य देव जल्द ही गुरु की राशि धनु में प्रवेश करने वाले हैं। उनके इस राशि परिवर्तन के साथ खरमास शुरू हो जाएगा।
 
-### [कौन लोग और कैसे बनवा सकते हैं आयुष्मान कार्ड? यहां जानें सबकुछ](https://www.amarujala.com/photo-gallery/utility/ayushman-card-eligibility-who-is-eligible-for-ayushman-card-how-to-apply-for-this-card-2026-12-03)
-*Amar Ujala National* - Dec 03, 10:49 IST (iso: 2026-12-03T05:19:43+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/08/20/ayushman-card-new_84c1c4f4c717f10cb571752636ab4ed7.jpeg?w=1200&dpr=1.0 -->
+### [इटली के राजदूत हुए प्रधानमंत्री के मुरीद, सरकार की किन योजनाओं को बताया खास?](https://www.amarujala.com/india-news/italian-ambassador-praises-pm-modi-says-he-has-given-india-direction-global-recognition-2026-12-04)
+*Amar Ujala Breaking* - Dec 04, 10:38 IST (iso: 2026-12-04T05:08:42+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/15/paema-matha_ca27996e117135c6bbad2ffb4454164a.jpeg?w=1200&dpr=1.0 -->
 
-आयुष्मान कार्ड के जरिए सालाना पांच लाख रुपये तक का मुफ्त इलाज मिलता है। आवेदन ऑनलाइन और ऑफलाइन दोनों तरीकों से किया जा सकता है। यह योजना गरीब परिवारों के लिए स्वास्थ्य सुरक्षा का एक महत्वपूर्ण साधन है। आयुष्मान कार्ड बनवाकर आप सालाना 5 लाख रुपये तक का मुफ्त इलाज करवा सकते हैं आयुष्मान कार्ड के लिए ऑनलाइन और ऑफलाइन दोनों तरीकों से आवेदन किया जा सकता है।
-
-### [अब महाराष्ट्र साइबर ने कॉमेडियन के खिलाफ दर्ज किया केस, जांच के घेरे में वीडियो शेयर करने वाले](https://www.amarujala.com/entertainment/bhuvan-bam-in-trouble-booked-by-maharashtra-cyber-over-alleged-obscene-remarks-2026-12-03)
-*Amar Ujala Breaking* - Dec 03, 10:38 IST (iso: 2026-12-03T05:08:13+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/bhavana-bma_4da153e221273f9c47af39102fabeed8.jpeg?w=1200&dpr=1.0 -->
-
-महाराष्ट्र साइबर ने कॉमेडियन भुवन बाम के खिलाफ केस दर्ज किया है। जांच एजेंसी विवादित वीडियो के अपलोडर की पहचान करने की कोशिश में है। वीडियो शेयर करने वालों को भी जांच के घेरे में लिया गया है। भुवन बाम के मामले में महाराष्ट्र साइबर भी हरकत में आई है। जांच एजेंसी अब इस बात की भी जांच करेगी कि विवादित वीडियो किसने अपलोड किया।
-
-### [यूपी पीजीटी भर्ती 2026 की सिटी स्लिप जारी: 2607 पदों के लिए 15 दिसंबर से परीक्षा; ऐसे करें डाउनलोड](https://www.amarujala.com/jobs/government-jobs/upessc-up-pgt-exam-city-slip-2026-released-check-exam-city-for-december-15-16-exam-2026-12-03)
-*Amar Ujala National* - Dec 03, 10:27 IST (iso: 2026-12-03T04:57:23+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/09/03/city-slip-exam-city-slip_dad2f7331528a5966a8291b1e149c03a.jpeg?w=1200&dpr=1.0 -->
-
-उत्तर प्रदेश में पीजीटी भर्ती परीक्षा 15 और 16 दिसंबर को होगी। आयोग ने 2607 पदों के लिए परीक्षा शहर की सूचना पर्ची जारी कर दी है। अभ्यर्थी अब अपनी सिटी स्लिप डाउनलोड कर सकते हैं। उत्तर प्रदेश में पीजीटी भर्ती परीक्षा की तैयारी कर रहे अभ्यर्थियों के लिए अहम खबर है। आयोग ने परीक्षा शहर की सूचना पर्ची जारी कर दी है।
-
-### [क्या 8 घंटे सोने के बाद भी शरीर को नहीं मिल रहा पूरा आराम? ऐसे पहचानें](https://www.amarujala.com/photo-gallery/lifestyle/fitness/why-do-you-still-feel-tired-after-8-hours-of-sleep-signs-your-body-isn-t-getting-enough-rest-2026-12-03)
-*Amar Ujala National* - Dec 03, 10:19 IST (iso: 2026-12-03T04:49:26+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/causes-of-morning-fatigue_da4752f6703a7a9ea1fbdb29e3a8cfcf.jpeg?w=1200&dpr=1.0 -->
-
-आठ घंटे की नींद के बाद भी सुबह थकान और कमजोरी महसूस हो सकती है। यह संकेत है कि शरीर को पर्याप्त आराम नहीं मिल रहा। ऐसे लक्षणों को पहचानकर नींद की गुणवत्ता पर ध्यान देना ज़रूरी है। Signs Your Body Isn't Getting Enough Rest: इस लेख में जानें कि 8 घंटे की नींद लेने के बाद भी सुबह थकान, सुस्ती और कमजोरी क्यों महसूस होती है।
-
-### [7500 पदों की लिखित परीक्षा का प्रवेश पत्र जारी, नौ दिसंबर से एग्जाम](https://www.amarujala.com/jobs/government-jobs/mp-police-constable-admit-card-2026-released-for-7-500-posts-exam-begins-december-9-2026-12-03)
-*Amar Ujala National* - Dec 03, 10:17 IST (iso: 2026-12-03T04:47:04+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/09/04/admit-card_286fe5c6b59afddac143d76fc18c42d7.jpeg?w=1200&dpr=1.0 -->
-
-मध्य प्रदेश पुलिस में कांस्टेबल के 7500 पदों पर भर्ती की लिखित परीक्षा 9 दिसंबर से शुरू होगी। आयोग ने अभ्यर्थियों के लिए प्रवेश पत्र जारी कर दिए हैं। आवेदन संख्या और जन्मतिथि से प्रवेश पत्र डाउनलोड किया जा सकता है। मध्य प्रदेश पुलिस में कांस्टेबल के 7,500 पदों पर भर्ती के लिए प्रवेश पत्र जारी कर दिए गए हैं।
-
-### [सलमान की फिल्म में पीएम का रोल निभाने पर क्या बोले राजेंद्र गुप्ता? इस तरह करते हैं अभिनय की तैयारी](https://www.amarujala.com/entertainment/bollywood/rajendra-gupta-play-pm-role-in-salman-khan-maatrubhumi-explain-how-he-prepare-for-his-role-2026-12-03)
-*Amar Ujala National* - Dec 03, 10:11 IST (iso: 2026-12-03T04:41:24+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/rajathara-gapata-matabhama_34c68b666e4906eb5360f1facfec51db.jpeg?w=1200&dpr=1.0 -->
-
-सलमान खान की फिल्म मातृभूमि की रिलीज के दिन राजेंद्र गुप्ता ने अपने किरदार पर बात की। उन्होंने पीएम के रोल के लिए अभिनय की तैयारी के बारे में जानकारी दी। सलमान खान की अपकमिंग फिल्म 'मातृभूमि' कल रिलीज होने वाली है। इससे पहले अपने रोल के बारे में राजेंद्र गुप्ता ने एक अहम बात बताई है। सलमान की फिल्म में पीएम का रोल निभाने पर क्या बोले राजेंद्र गुप्ता?
-
-### [योग की शुरुआत करने वालों के लिए बेस्ट हैं ये 7 आसन, रोजाना 15 मिनट में बनाएं फिटनेस रूटीन](https://www.amarujala.com/photo-gallery/lifestyle/yoga-and-health/beginner-friendly-yoga-7-simple-asanas-you-can-do-at-home-2026-12-02)
-*Amar Ujala National* - Dec 03, 10:05 IST (iso: 2026-12-03T04:35:08+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/yoga-for-beginners_025f8cc714af3181e06f970b4bc43c59.jpeg?w=1200&dpr=1.0 -->
-
-योग की शुरुआत करने वालों के लिए सात आसान आसन चुने गए हैं। रोजाना 15 मिनट का अभ्यास घर पर ही फिटनेस रूटीन बनाने में मदद करेगा। Yoga Tips: आप घर पर ही रोजाना कुछ मिनट निकालकर योग की शुरुआत कर सकते हैं। अगर आपने पहले कभी योग नहीं किया है और अब अपनी फिटनेस को लेकर जागरूक हो रहे हैं, तो कुछ आसान योगासन आपके लिए मददगार साबित हो सकते हैं।
-
-### [शेयर बाजार में उतार-चढ़ाव, जानिए सेंसेक्स और निफ्टी किस स्तर पर कर रहे कारोबार](https://www.amarujala.com/business/bazaar/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-12-03)
-*Amar Ujala Breaking* - Dec 03, 09:36 IST (iso: 2026-12-03T04:06:27+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/09/25/sensex-opening-bell_925c65ded87bbcab4427438a03c15220.jpeg?w=1200&dpr=1.0 -->
-
-शेयर बाजार में उतार-चढ़ाव जारी है। सेंसेक्स 433.32 अंक ऊपर कारोबार कर रहा था। निफ्टी 25,781.45 अंक के स्तर पर था। सेंसेक्स 433.32 अंक ऊपर था निफ्टी 25,781.45 अंक पर था। शेयर बाजार में उतार-चढ़ाव, जानिए सेंसेक्स और निफ्टी किस स्तर पर कर रहे कारोबार।
-
-### [आवेदन में सुधार का आज आखिरी मौका, जानें कब जारी होगा प्रवेश पत्र और कब होगी परीक्षा](https://www.amarujala.com/education/iit-jam-2027-application-correction-window-closes-today-admit-card-expected-in-january-2026-12-03)
-*Amar Ujala Breaking* - Dec 03, 09:28 IST (iso: 2026-12-03T03:58:53+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/08/18/iit-jam-2027_9134af0328a9034eaf7e3e2bac28f386.jpeg?w=1200&dpr=1.0 -->
-
-आईआईटी जैम 2027 के आवेदन में सुधार की अंतिम तिथि 3 दिसंबर है। परीक्षा 14 फरवरी को आयोजित होगी। अभ्यर्थियों को इससे पहले फॉर्म की जांच कर लेना चाहिए। आईआईटी जैम 2027 के लिए आवेदन करने वाले अभ्यर्थियों के पास फॉर्म में सुधार का आज आखिरी मौका है। सुधार की सुविधा 3 दिसंबर को बंद हो जाएगी। परीक्षा 14 फरवरी को होगी।
-
-### [शादी समारोह में आरटीआई कार्यकर्ता की गोली मारकर हत्या, भाजपा विधायक का बेटा गिरफ्तार](https://www.amarujala.com/india-news/karnataka-bidar-rti-activist-deepak-patil-murder-bjp-mla-prabhu-chauhan-son-prateek-arrested-news-and-updates-2026-12-03)
-*Amar Ujala Breaking* - Dec 03, 09:22 IST (iso: 2026-12-03T03:52:18+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/02/bhajapa-vathhayaka-ka-bta-para-hataya-ka-aarapa_ec904e7fb7df424a3fb648abc919a7e7.jpeg?w=1200&dpr=1.0 -->
-
-कर्नाटक के बीदर में शादी समारोह के दौरान गोलीबारी हुई। आरटीआई कार्यकर्ता दीपक पाटिल की मौत हो गई। भाजपा विधायक प्रभु चौहान के बेटे प्रतीक चौहान को पुलिस ने गिरफ्तार कर लिया है। कर्नाटक के बीदर में शादी समारोह के बीच हुई गोलीबारी में आरटीआई कार्यकर्ता और पूर्व ग्राम पंचायत अध्यक्ष दीपक पाटिल की जान चली गई। पुलिस अधीक्षक ने भाजपा विधायक प्रभु चौहान के बेटे प्रतीक चौहान पर हत्या का आरोप लगने की पुष्टि की है।
-
-### [विधायक जगरूप गिल का पीछा, सुरक्षा पर सवाल, एक माह से नजर रखने का आरोप; कल ही आप छोड़ भाजपा से जुड़े](https://www.amarujala.com/punjab/chandigarh-punjab/aap-mla-jagrup-singh-gill-alleges-surveillance-claims-suspicious-car-followed-him-for-a-month-2026-12-03)
-*Amar Ujala Breaking* - Dec 03, 09:01 IST (iso: 2026-12-03T03:31:43+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/mla-jagrup-singh-gill_a6a85c90906da924be2d35e225e20f6b.jpeg?w=1200&dpr=1.0 -->
-
-बठिंडा के आम आदमी पार्टी विधायक जगरूप सिंह गिल ने सुरक्षा की चिंता जताई है। उनका आरोप है कि पिछले एक महीने से अज्ञात लोग उनका पीछा कर रहे हैं। बठिंडा शहर से आम आदमी पार्टी के विधायक जगरूप सिंह गिल ने अपनी सुरक्षा को लेकर चिंता जताई है। उनका आरोप है कि पिछले करीब एक महीने से अज्ञात लोग उनकी गतिविधियों पर नजर रख रहे हैं और उनका पीछा कर रहे हैं।
-
----
-
-## एशिया-प्रशांत
-
-### ['हिंदू को बीफ खिलाया, धर्म बदलने का दबाव बनाया', जमात सांसद के बयान से तारिक रहमान सरकार घिरी](https://hindi.news18.com/world/south-asia-bangladesh-jamaat-mp-amir-hamza-beef-hindu-conversion-pressure-controversy-11029335.html)
-*News18 Hindi (World)* - Dec 03, 10:58 IST (iso: 2026-12-03T05:28:54+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-mp-2026-12-7ac363479c680285192b9fb7cd71fd9f-1200x800.jpg -->
-
-बांग्लादेश के जमात सांसद आमिर हमजा ने हिंदू को धर्म बदलने के दबाव का आरोप स्वीकार किया। उन्होंने बाद में माफी मांगी और कहा कि बात बढ़ा-चढ़ाकर पेश की गई। सरकार अब इस मामले में घिरी हुई है। बांग्लादेश में हिंदू अल्पसंख्यकों के खिलाफ अत्याचार कोई नई बात नहीं है. अब बांग्लादेश के एक सांसद ने यह कबूल कर लिया है.
-
-### [भारत में 28% नौकरियों में बड़े फेरबदल की आशंका; डेटा एंट्री और प्रशासनिक कार्यों पर अधिक खतरा](https://www.amarujala.com/business/business-diary/ai-disruption-ahead-data-entry-clerks-and-admin-assistants-face-steepest-cuts-2026-12-03)
-*Amar Ujala National* - Dec 03, 10:57 IST (iso: 2026-12-03T05:27:11+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/ai-impact-on-job-market_61682dc88cc33f6abacf30cbdb629ca4.jpeg?w=1200&dpr=1.0 -->
-
-वर्ल्ड इकोनॉमिक फोरम की रिपोर्ट के अनुसार भारत में अगले पांच वर्षों में 28% नौकरियां बदलेंगी। डेटा एंट्री और प्रशासनिक कार्यों पर सबसे अधिक असर पड़ेगा। यह बदलाव तकनीकी प्रगति के कारण हो रहा है। वर्ल्ड इकोनॉमिक फोरम (WEF) की नई रिपोर्ट के अनुसार, भारत में अगले पांच वर्षों में 28% नौकरियां बदलने जा रही हैं। भारत में 28% नौकरियों में बड़े फेरबदल की आशंका; डेटा एंट्री और प्रशासनिक कार्यों पर अधिक खतरा।
-
-### [हुआंग ने अमेरिकी सांसदों से बोला झूठ?: एलिस से रिश्ते पर सीईओ से उलट एनवीडिया के वकील के बयान](https://www.amarujala.com/world/nvidia-top-lawyer-contradicts-ceo-jensen-huang-testimony-in-alice-huang-china-connection-case-2026-12-03)
-*Amar Ujala World* - Dec 03, 10:39 IST (iso: 2026-12-03T05:09:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/06/02/enavadaya-ka-saiio-janasana-haaaga_fcfd76fcabfe1e4f5625c28a83d5f124.jpeg?w=1200&dpr=1.0 -->
-
-जेनसन हुआंग पर अमेरिकी सांसदों को गुमराह करने का आरोप लगा है। एलिस से उनके संबंधों के सवाल पर वकील का बयान सीईओ के विपरीत निकला। चीन कनेक्शन के मुद्दे पर संसद की जांच सख्त होती जा रही है। जेनसन हुआंग की बढ़ीं मुश्किलें: एलिस से संबंधों पर सांसदों को गुमराह किया? चीन कनेक्शन पर यूएस संसद सख्त। हुआंग ने अमेरिकी सांसदों से बोला झूठ?: एलिस से रिश्ते पर सीईओ से उलट एनवीडिया के वकील के बयान।
-
-### [जिस इमरान को जेल में डाला, अब उसी के आगे झुकेंगे मुनीर? पाकिस्तान में पर्दे के पीछे नया खेल](https://hindi.news18.com/world/pakistan-imran-khan-asim-munir-secret-talks-pakistan-political-deal-province-division-11029270.html)
-*News18 Hindi (World)* - Dec 03, 10:31 IST (iso: 2026-12-03T05:01:48+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/imran-khan-pakistan-asim-munir-2026-12-ab6ddc8db9f399c2948140bd7fc76ab8-1200x800.jpg -->
-
-पाकिस्तान में सेना प्रमुख असीम मुनीर और पीटीआई के बीच गुप्त बातचीत चल रही है। सेना को प्रांतों को छोटे हिस्सों में बांटने की योजना के लिए पार्टी का समर्थन चाहिए। बदले में इमरान खान की रिहाई और खैबर पख्तूनख्वा में सरकार की बहाली मांगी जा रही है। पाकिस्तान में सेना प्रमुख असीम मुनीर और इमरान खान की पार्टी PTI के बीच पर्दे के पीछे बातचीत चलने की खबर है.
-
-### [10 साल के बच्चे के पेट से निकला कंकाल, डॉक्टर भी रह गए हैरान, खुला हैरान करने वाला राज](https://www.amarujala.com/bizarre-news/10-year-old-boys-stomach-surgery-reveals-rare-condition-news-goes-viral-2026-12-03)
-*Amar Ujala National* - Dec 03, 10:21 IST (iso: 2026-12-03T04:51:53+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/bcaca-ka-pata-ma-mal-hadadaya-bl-oura-nakhana_c1814dc840d18ab35e4dbc23905c6317.jpeg?w=1200&dpr=1.0 -->
-
-पाकिस्तान में 10 साल के बच्चे के पेट से सर्जरी के दौरान 14 सेंटीमीटर लंबा अधूरा कंकाल निकला। डॉक्टरों ने इस दुर्लभ स्थिति को फीटस इन फीटू नाम दिया। बच्चे की जांच में यह असामान्य स्थिति सामने आई। पाकिस्तान में 10 साल के बच्चे के पेट से सर्जरी के दौरान 14 सेंटीमीटर लंबा अधूरा कंकाल निकाला गया। जांच में फीटस इन फीटू नाम की दुर्लभ स्थिति का पता चला।
-
-### [चीन हमारे पसीने छुड़ा देगा, सैन्य बजट पास करो, संसद में हार के बाद डोनाल्ड ट्रंप की बेबसी आई सामने](https://hindi.news18.com/world/america-donald-trump-1-5-trillion-dollar-military-budget-china-threat-11028779.html)
-*News18 Hindi (World)* - Dec 03, 10:13 IST (iso: 2026-12-03T04:43:13+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/donald-trumpnews-2026-12-ac86b38874a452998a70bd9cfc2cb27d-1200x800.jpg -->
-
-डोनाल्ड ट्रंप ने संसद से 1.5 ट्रिलियन डॉलर के रक्षा बजट को मंजूरी देने की अपील की है। मध्यावधि चुनाव में हार के बाद उनका रुख बदला है। उन्होंने चेतावनी दी कि कटौती से अमेरिकी सैन्य ताकत कमजोर होगी। Donald Trump News: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने संसद से 1.5 ट्रिलियन डॉलर का रक्षा बजट पास करने की अपील की है.
-
-### [गंभीर की 'NRI' टिप्पणी पर बढ़ा विवाद: विश्वकप विजेता दिग्गज ने क्यों बताया इसे शर्मनाक? भारतीय कोच](https://www.amarujala.com/cricket/syed-kirmani-slams-gautam-gambhir-s-nri-remark-calls-it-insulting-and-humiliating-2026-12-03)
-*Amar Ujala Breaking* - Dec 03, 09:11 IST (iso: 2026-12-03T03:41:42+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/gautam-gambhir-syed-kirmani-nri-remark-sunil-gavaskar-ravi-shastri-harsha-bhogle-mohammed-si_83bab73d38203e9e666c881449b30bad.jpeg?w=1200&dpr=1.0 -->
-
-गौतम गंभीर की 'एनआरआई' टिप्पणी पर विवाद बढ़ रहा है। पूर्व भारतीय क्रिकेटर सैयद किरमानी ने इस बयान को अपमानजनक करार दिया है। न्यूजीलैंड के खिलाफ टेस्ट सीरीज के बाद गौतम गंभीर की 'NRI' टिप्पणी पर विवाद बढ़ता जा रहा है। अब पूर्व भारतीय क्रिकेटर सैयद किरमानी ने उनके बयान को अपमानजनक बताया है। गंभीर की 'NRI' टिप्पणी पर बढ़ा विवाद: विश्वकप विजेता दिग्गज ने क्यों बताया इसे शर्मनाक?
+इटली के राजदूत ने नरेंद्र मोदी को दूरदर्शी नेता बताया। उन्होंने भारतीय सरकार की कुछ योजनाओं को विशेष रूप से प्रशंसित किया। यह टिप्पणी दोनों देशों के बीच बढ़ते राजनयिक संबंधों के संदर्भ में आई। 'पीएम मोदी दूरदर्शी नेता हैं': इटली के राजदूत हुए प्रधानमंत्री के मुरीद, सरकार की किन योजनाओं को बताया खास।
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### [ताल ठोकने तक सीमित मक्का समझौता?: सऊदी पर हमले जारी, तीन महीने बाद भी हूतियों को धमकी ही दे पा रहा](https://www.amarujala.com/world/is-the-mecca-agreement-just-a-show-pakistan-still-threatens-houthis-as-saudi-arabia-faces-attacks-2026-12-03)
-*Amar Ujala Breaking* - Dec 03, 10:38 IST (iso: 2026-12-03T05:08:25+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/pakasatana-ka-rakashha-matara-khavaja-aasafa_d8a26035369ba8695417b9eede2c1edb.jpeg?w=1200&dpr=1.0 -->
+### [ईरान को खत्म करने में ट्रंप नाकाम? तेल कारोबार ठप के बाद तेहरान ने पड़ोसियों से बढ़ाया व्यापार](https://www.amarujala.com/world/did-trump-fail-to-destroy-iran-after-oil-trade-ground-to-a-halt-tehran-expanded-commerce-with-its-neighbors-2026-12-04)
+*Amar Ujala World* - Dec 04, 11:56 IST (iso: 2026-12-04T06:26:09+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/amaraka-nakabtha-ka-bca-iirana-ka-naii-pahal_6bd49652636c37c1b5d773f01914652c.jpeg?w=1200&dpr=1.0 -->
 
-मक्का समझौते के तीन महीने बाद भी सऊदी अरब पर हूती हमले जारी हैं। पाकिस्तान अब केवल धमकियां दे पा रहा है। समझौता अब ताल ठोकने तक सीमित रह गया है और स्थिति स्थिर नहीं हुई। ताल ठोकने तक सीमित मक्का समझौता?: तीन महीने बाद भी हूतियों को धमकी ही दे पा रहा पाकिस्तान, सऊदी पर हमले जारी। ताल ठोकने तक सीमित मक्का समझौता?: सऊदी पर हमले जारी, तीन महीने बाद भी हूतियों को धमकी ही दे पा रहा।
+ईरान ने पश्चिमी प्रतिबंधों के बावजूद पड़ोसी देशों के साथ व्यापार बढ़ाया। तेल निर्यात ठप होने के बाद तेहरान ने वैकल्पिक बाजारों पर ध्यान केंद्रित किया। पश्चिम एशिया: ईरान को खत्म करने में ट्रंप नाकाम? तेल कारोबार ठप के बाद तेहरान ने पड़ोसियों से बढ़ाया व्यापार।
 
-### [श्रीलंकाई नौसेना ने 17 भारतीय मछुआरों को गिरफ्तार किया, परिजनों ने केंद्र सरकार से लगाई गुहार](https://www.amarujala.com/world/world-news-updates-hindi-bangladesh-gaza-war-israel-pakistan-us-syria-afghanistan-ttp-2026-12-03)
-*Amar Ujala World* - Dec 03, 10:14 IST (iso: 2026-12-03T04:44:32+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/13/world-news_a9a44b7feb6dfb83fa28301771838949.jpeg?w=1200&dpr=1.0 -->
+### [अमेरिका में तीन पालतू जर्मन शेफर्ड कुत्तों ने महिला को नोचकर मार डाला, मौत से पहले 911 पर किया था](https://www.patrika.com/world-news/louisiana-woman-killed-by-three-pet-german-shepherds-kenner-21123799)
+*Patrika (World)* - Dec 04, 11:55 IST (iso: 2026-12-04T06:25:58+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Louisiana-woman-killed-by-three-German-Shepherds.webp -->
 
-श्रीलंकाई नौसेना ने 17 भारतीय मछुआरों को गिरफ्तार कर लिया है। परिजनों ने केंद्र सरकार से मदद की गुहार लगाई है। इस घटना के बाद भारतीय मछुआरों की सुरक्षा को लेकर चिंता बढ़ गई है। श्रीलंकाई नौसेना ने 17 भारतीय मछुआरों को गिरफ्तार किया, परिजनों ने केंद्र सरकार से लगाई गुहार।
+लुइसियाना में तीन जर्मन शेफर्ड कुत्तों ने अपनी मालिक पर हमला किया। 42 वर्षीय महिला ने 911 पर कॉल किया, लेकिन पुलिस के पहुंचने से पहले उसकी मौत हो गई। Louisiana Woman Killed By Three German Shepherds: अमेरिका के लुइसियाना से एक बेहद हैरान करने वाली घटना सामने आई है, जहां तीन पालतू जर्मन शेफर्ड कुत्तों ने अपनी ही मालिक पर हमला कर मौत के घाट उतार दिया।
 
-### [काफिर टैटू वाले रक्षामंत्री को हटाना चाहते हैं ट्रंप, पीट हेगसेथ पर नहीं रहा भरोसा? 4 नाम चर्चा में](https://hindi.news18.com/world/america-trump-considering-replacing-defense-secretary-pete-hegseth-who-can-replace-him-11029116.html)
-*News18 Hindi (World)* - Dec 03, 09:55 IST (iso: 2026-12-03T04:25:12+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pete-hegseth-2-2026-12-b60dd6392bf8ca6b2672b580c088baf4-1200x800.jpg -->
+### [लीबिया ने बांग्लादेशी नागरिकों पर लगाया बैन, मुस्लिम देश में नहीं मिलेगी एंट्री, किस बात की मिली](https://hindi.news18.com/world/rest-of-world-why-libya-ban-entry-of-bangladesh-citizen-over-migrant-crisis-europe-11031732.html)
+*News18 Hindi (World)* - Dec 04, 10:14 IST (iso: 2026-12-04T04:44:27+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-24-2026-12-d29c2227a98a1b0abf3a037fa802937b-1200x800.jpg -->
 
-ट्रंप रक्षा मंत्री पीट हेगसेथ की जगह नए व्यक्ति को लाने पर विचार कर रहे हैं। जॉन रैटक्लिफ, रॉन डेसेंटिस, डैन सुलिवन और स्टीव फीनबर्ग के नाम चर्चा में हैं। ईरान युद्ध में असफलता हेगसेथ की आलोचना का कारण बनी है। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप रक्षा मंत्री पीट हेगसेथ की जगह किसी दूसरे व्यक्ति को लाने के विकल्पों पर विचार कर रहे हैं.
+लीबिया की बेनगाजी सरकार ने बांग्लादेशी नागरिकों के प्रवेश पर रोक लगाई है। यह प्रतिबंध जमीन, समुद्र और हवाई मार्गों पर लागू होगा। राजनयिकों और मंजूरी प्राप्त मेडिकल कर्मचारियों को इससे छूट दी गई है। लीबिया की बेनगाजी स्थित सरकार ने बांग्लादेशी नागरिकों के देश में प्रवेश पर रोक लगा दी है. यह प्रतिबंध जमीन, समुद्र और हवाई रास्ते से आने वालों पर लागू होगा.
 
 ---
 
-## वैश्विक / बहुपक्षीय
+## दुनिया
 
-### [हिंदू के धर्म परिवर्तन पर बवाल, जमात नेता को क्यों मांगनी पड़ी माफी?](https://www.amarujala.com/world/bangladesh-jamat-mp-pressurises-hindu-man-to-convert-to-islam-video-viral-apologises-after-outrage-2026-12-03)
-*Amar Ujala World* - Dec 03, 09:23 IST (iso: 2026-12-03T03:53:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/03/bangladesh_748e9d46e6c77b20504d1edd6640901b.jpeg?w=1200&dpr=1.0 -->
+### [जनवरी में एआई टीवी, स्मार्टफोन और स्मार्ट होम डिवाइस से पर्दा उठाएगा सैमसंग, नोट कर लें तारीख](https://www.amarujala.com/technology/tech-diary/samsung-the-first-look-2027-event-new-ai-tvs-smartphones-home-appliances-ces-2027-date-2026-12-04)
+*Amar Ujala National* - Dec 04, 11:36 IST (iso: 2026-12-04T06:06:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/samsung-january-2027-event_43824cbf7c5325b336b174f25bf9281e.jpeg -->
 
-जमात नेता ने हिंदू धर्म परिवर्तन पर बयान देकर विवाद खड़ा किया। प्रतिबंधित मांस खिलाने की धमकी देने के आरोप में उन्हें माफी मांगनी पड़ी। प्रतिबंधित मांस खिलाने की धमकी: हिंदू के धर्म परिवर्तन पर बवाल, जमात नेता को क्यों मांगनी पड़ी माफी?
+सैमसंग 12 जनवरी 2027 को अपने नए एआई टीवी और स्मार्टफोन लॉन्च करेगी। यह घोषणा कंपनी के 'द फर्स्ट लुक' इवेंट के दौरान होगी। जनवरी में एआई टीवी, स्मार्टफोन और स्मार्ट होम डिवाइस से पर्दा उठाएगा सैमसंग, नोट कर लें तारीख।
+
+### [कहीं श्रद्धा कपूर की तारीफ तो कहीं फिल्म को मिले जीरो स्टार, जानें कैसी है दर्शकों की राय](https://www.amarujala.com/entertainment/eetha-x-review-shraddha-kapoor-randeep-hooda-movie-release-in-theaters-netizens-reacts-2026-12-04)
+*Amar Ujala National* - Dec 04, 11:36 IST (iso: 2026-12-04T06:06:19+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/30/iitha_88c32a7d6a5f214300fa8b547e08e618.jpeg?w=1200&dpr=1.0 -->
+
+श्रद्धा कपूर की फिल्म 'ईठा' ने पहली शो के बाद मिश्रित प्रतिक्रियाएं प्राप्त कीं। कुछ दर्शकों ने अभिनय की तारीफ की, जबकि अन्य ने फिल्म को जीरो रेटिंग दी। श्रद्धा कपूर की फिल्म 'ईठा' शुक्रवार को सिनेमाघरों में आ गई है। इस फिल्म के साथ अभिनेत्री 9 साल बाद किसी सोलो मूवी में नजर आई हैं। अब फर्स्ट डे फर्स्ट शो देखने के बाद दर्शकों ने अपना रिव्यू देना भी शुरू कर दिया है।
+
+### ['मेरी बात सुने बिना दोषियों को जमानत दी': बिलकिस बानो फिर पहुंचीं सुप्रीम कोर्ट, फैसले पर क्यों](https://www.amarujala.com/india-news/bilkis-bano-file-appeal-in-supreme-court-said-convicts-given-bail-without-hearing-her-2026-12-04)
+*Amar Ujala Breaking* - Dec 04, 11:32 IST (iso: 2026-12-04T06:02:51+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/12/17/blkasa-bna-mamal_1e18034e59f88287d1cc1bc76d78212d.jpeg?w=1200&dpr=1.0 -->
+
+बिलकिस बानो ने सुप्रीम कोर्ट में याचिका दायर की। उनका तर्क है कि बिना सुनवाई के दोषियों को जमानत दी गई। अदालत अब इस फैसले पर विचार करेगी। 'मेरी बात सुने बिना दोषियों को जमानत दी गई': बिलकिस बानो ने फिर खटखटाया सुप्रीम कोर्ट का दरवाजा, फैसले पर क्यों उठाए सवाल? 'मेरी बात सुने बिना दोषियों को जमानत दी': बिलकिस बानो फिर पहुंचीं सुप्रीम कोर्ट, फैसले पर क्यों।
+
+### [Utpanna Ekadashi 2026 Vart Niyam: व्रत में भूलकर भी न करें ये गलतियां, इन नियमों का करें पालन](https://www.amarujala.com/photo-gallery/spirituality/festivals/utpanna-ekadashi-vrat-niyam-2026-ekadashi-fasting-rules-in-hindi-2026-12-04)
+*Amar Ujala National* - Dec 04, 11:26 IST (iso: 2026-12-04T05:56:51+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/utapanana-ekathasha-2026_84bfeceb63461fea4e724fd6c83f72f8.jpeg?w=1200&dpr=1.0 -->
+
+उत्पन्ना एकादशी 2026 के व्रत नियमों का पालन करना ज़रूरी है। स्रोत में विशिष्ट तारीख या विस्तृत नियमों का उल्लेख नहीं है। अतः केवल व्रत का उल्लेख किया जा सकता है। उत्पन्ना एकादशी व्रत नियम। Utpanna Ekadashi 2026 Vart Niyam: व्रत में भूलकर भी न करें ये गलतियां, इन नियमों का करें पालन।
+
+### [कड़ाके की ठंड भी नहीं रोक पाई मतदाताओं का जोश, 1.82 लाख मतदाता करेंगे 266 उम्मीदवारों की किस्मत का](https://www.amarujala.com/jammu-and-kashmir/srinagar/polling-underway-in-sub-zero-temperatures-for-eight-council-elections-in-ladakh-2026-12-04)
+*Amar Ujala Breaking* - Dec 04, 11:16 IST (iso: 2026-12-04T05:46:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/lthathakha-ma-matathana-jara_0b4773311177a0a10c4483267cc8a8d8.jpeg?w=1200&dpr=1.0 -->
+
+लद्दाख में कड़ाके की ठंड के बीच पहली बार सभी आठ हिल डेवलपमेंट काउंसिलों के चुनाव हो रहे हैं। 1.82 लाख मतदाता 95 क्षेत्रों में 266 उम्मीदवारों के लिए मतदान करेंगे। लद्दाख में कड़ाके की ठंड के बीच पहली बार सभी आठ हिल डेवलपमेंट काउंसिलों के लिए एक साथ मतदान हो रहा है। 1.82 लाख से अधिक मतदाता 95 निर्वाचन क्षेत्रों में 266 उम्मीदवारों की किस्मत का फैसला करेंगे।
+
+### [केतु के नक्षत्र में मंगल का गोचर इन राशि वालों की बढ़ाएगा मुश्किलें, 19 दिसंबर तक रहना होगा सतर्क](https://www.amarujala.com/photo-gallery/astrology/predictions/mangal-in-magha-nakshatra-these-three-zodiac-will-face-problems-till-22-december-2026-2026-12-03)
+*Amar Ujala National* - Dec 04, 11:14 IST (iso: 2026-12-04T05:44:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/01/28/mangal-gochar-2026_882fb9fb259c44502b57a7ab6b18383f.jpeg?w=1200&dpr=1.0 -->
+
+मंगल ग्रह 19 दिसंबर तक मघा नक्षत्र में स्थिर रहेगा। इसके बाद वह पूर्वाफाल्गुनी नक्षत्र में प्रवेश करेगा। यह गोचर कुछ राशियों के लिए चुनौतियां ला सकता है। Mangal In Magha Nakshatra 2026: मंगल इस समय मघा नक्षत्र में गोचर कर रहे हैं और 19 दिसंबर तक यहीं रहेंगे। इसके बाद वह पूर्वाफाल्गुनी नक्षत्र में प्रवेश करेंगे। केतु के नक्षत्र में मंगल का गोचर इन राशि वालों की बढ़ाएगा मुश्किलें, 19 दिसंबर तक रहना होगा सतर्क।
+
+### [शुगर के मरीज सर्दियों में किन चीजों से बनाएं दूरी? जानें क्या खाना है फायदेमंद](https://www.amarujala.com/photo-gallery/lifestyle/fitness/winter-diet-tips-for-diabetics-what-to-eat-and-avoid-to-control-blood-sugar-2026-12-04)
+*Amar Ujala National* - Dec 04, 11:01 IST (iso: 2026-12-04T05:31:26+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/winter-diet-tips-for-diabetics_e97771d60e79a0ce713f427dc0f8bcc1.jpeg?w=1200&dpr=1.0 -->
+
+सर्दियों में मधुमेह रोगियों को खान-पान पर विशेष ध्यान देना चाहिए। मौसमी सब्जियों और फलों का सेवन फायदेमंद है। चीनी और प्रोसेस्ड फूड से दूरी बनाकर ब्लड शुगर नियंत्रित रखी जा सकती है। Winter Diet Tips for Diabetics: इस लेख में जानें ठंड के मौसम में ब्लड शुगर कंट्रोल रखने के लिए क्या खाएं, किन चीजों से परहेज करें, कौन-सी मौसमी सब्जियां और फल डाइट में शामिल करें।
+
+### [आईफोन डुओ vs गैलेक्सी जेड फोल्ड8: एपल ने सैमसंग को दी कड़ी टक्कर, बिक्री में 37% की बढ़त](https://www.amarujala.com/technology/tech-diary/apple-iphone-duo-samsung-galaxy-z-fold8-foldable-smartphone-sales-competition-2026-12-04)
+*Amar Ujala National* - Dec 04, 10:58 IST (iso: 2026-12-04T05:28:30+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/iphone-duo-vs-samsung_63119ab86ea55f4413fb2841020951c8.jpeg -->
+
+एपल के आईफोन डुओ ने सैमसंग गैलेक्सी जेड फोल्ड8 को कड़ी टक्कर दी है। फोल्डेबल स्मार्टफोन बाजार में आईफोन डुओ की बिक्री में 37 प्रतिशत की बढ़ोतरी दर्ज की गई है। आईफोन डुओ vs गैलेक्सी जेड फोल्ड8: एपल ने सैमसंग को दी कड़ी टक्कर, बिक्री में 37% की बढ़त।
+
+### [भव्य सेट और शानदार संगीत के बीच फीकी पड़ी श्रद्धा कपूर की अदाकारी, धीमी कहानी ने किया निराश](https://www.amarujala.com/entertainment/movie-review/eetha-movie-review-and-rating-in-hindi-starring-shraddha-kapoor-as-vithabai-narayangaonkar-with-randeep-hooda-2026-12-04)
+*Amar Ujala Breaking* - Dec 04, 10:01 IST (iso: 2026-12-04T04:31:20+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/falma-iitha-ravaya_514dcbf5dc58e43d6950667d7b9ec5a1.jpeg?w=1200&dpr=1.0 -->
+
+फिल्म 'ईठा' रिलीज हुई है। श्रद्धा कपूर और रणदीप हुड्डा मुख्य भूमिकाओं में हैं। भव्य सेट और अच्छा संगीत है, लेकिन अदाकारी फीकी रही। धीमी कहानी दर्शकों को निराश कर रही है। फिल्म 'ईठा' आज सिनेमाघरों में रिलीज हो चुकी है। फिल्म दिखने में भव्य है और इसका संगीत भी अच्छा है, लेकिन जिस तमाशा और लावणी की दुनिया को दिखाने का मौका था, ।
+
+### [आज इन छह भर्तियों के फॉर्म भरने की आखिरी तारीख, रेलवे से लेकर यूपीएससी तक में मौका](https://www.amarujala.com/photo-gallery/jobs/government-jobs/government-jobs-last-date-today-apply-for-6-recruitments-before-december-4-2026-2026-12-04)
+*Amar Ujala Breaking* - Dec 04, 09:55 IST (iso: 2026-12-04T04:25:22+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/08/12/last-date-aakhara-maka-atama-tatha_4ebdecef0f79bbc1b09b829022af9124.jpeg?w=1200&dpr=1.0 -->
+
+आज छह भर्तियों के फॉर्म भरने की अंतिम तिथि है। JKSSB, NSPCL, UPSC, MBSPSU, रेलवे और UPPSC शामिल हैं। कुछ पदों के लिए शुल्क और दस्तावेज जमा करने की अलग समय-सीमा है। उम्मीदवारों को तुरंत आवेदन करना चाहिए। कुछ भर्तियों में शुल्क भुगतान और दस्तावेज जमा करने की अलग समय-सीमा भी है। अपनी पसंद की नौकरी का फॉर्म तुरंत भर दें।
+
+### [पिता की हत्या के बाद रोहतक आकर छुप गई थी जाह्नवी, तीन बार किया ये काम](https://www.amarujala.com/haryana/rohtak/rohtak-murder-case-jahnavi-had-come-to-rohtak-and-gone-into-hiding-after-her-father-s-murder-2026-12-04)
+*Amar Ujala Breaking* - Dec 04, 09:39 IST (iso: 2026-12-04T04:09:10+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/rahataka-hatayakada_b188b8779021314d3e9962a895787cf6.jpeg?w=1200&dpr=1.0 -->
+
+जाह्नवी पिता की हत्या के बाद रोहतक आकर छुप गई। वह इसी साल 29 मार्च को शामली में विकास मलिक की हत्या के बाद जुलाई में यहाँ आई। उसने तीन बार यहाँ काम किया। मिलन ढाबा हत्याकांड में वांछित यूपी के शामली की जाह्नवी इसी साल 29 मार्च को यूपी में पिता विकास उर्फ विक्की मलिक की हत्या के बाद जुलाई में रोहतक आकर रहने लगी थी।
+
+### [शूटर मंदीप को एनकाउंटर में लगी गोली: हांसी-बरवाला रोड पर सीआईए और बदमाश के बीच मुठभेड़, मांगे थे दो](https://www.amarujala.com/haryana/chandigarh-haryana/encounter-between-cia-and-a-criminal-on-hansi-barwala-road-2026-12-04)
+*Amar Ujala Breaking* - Dec 04, 09:37 IST (iso: 2026-12-04T04:07:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/palsa-mathabhaugdha-ma-bthamasha-ghayal_2ca65f9a250ac544b5d140bd6e7b67a3.jpeg?w=1200&dpr=1.0 -->
+
+हरियाणा के नारनौंद में पुलिस ने बड़ी कामयाबी हासिल की। प्रॉपर्टी कारोबारी धर्मपाल के घर पर फायरिंग हुई थी। दो करोड़ रुपये की फिरौती मांगी गई थी। सीआईए और बदमाशों के बीच मुठभेड़ हुई। हरियाणा के नारनौंद क्षेत्र के गांव पेटवाड़ में प्रॉपर्टी और आढ़त कारोबारी धर्मपाल के घर पर हुई फायरिंग और 2 करोड़ रुपये की फिरौती मांगने के मामले में पुलिस को बड़ी कामयाबी हाथ लगी है।
+
+---
+
+## एशिया-प्रशांत
+
+### [इंसानों की तरह दौड़ेगा, कुत्तों से कराएगा हमला, चीन की नई रोबोट सेना तैयार, भारत रहे अलर्ट](https://hindi.news18.com/world/china-human-like-robot-soldier-robotic-wolves-army-india-taiwan-11031930.html)
+*News18 Hindi (World)* - Dec 04, 11:32 IST (iso: 2026-12-04T06:02:47+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/china-16-2026-12-fc5688297731beafe352b2b0c516a4ae-1200x800.jpg -->
+
+चीन ने नया रोबोटिक सैनिक पेश किया। यह 5G नेटवर्क के जरिए रोबोटिक कुत्तों को नियंत्रित करता है। यह 65 किलो वजनी है और भविष्य के युद्धों के लिए तैयार है। चीन ने इंसान जैसा नया रोबोट सैनिक पेश किया है, जो बाधाओं को पार करने, जमीन पर रेंगने और रोबोटिक डॉग्स को निर्देश देने में सक्षम है. करीब 5 फीट 6 इंच लंबे और 65 किलो वजनी इस रोबोट को इंसान अपने शरीर से कंट्रोल कर सकता है.
+
+### ['हम भारत के लोग' से लेकर विकसित भारत तक... लोकमंथन में पीएम मोदी ने रखे चार बड़े विचार](https://www.amarujala.com/rajasthan/jaipur/pm-modi-lokmanthan-programme-jaipur-rajasthan-address-on-women-reservation-and-empowerment-2026-12-04)
+*Amar Ujala Breaking* - Dec 04, 10:43 IST (iso: 2026-12-04T05:13:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/parathhanamatara-narathara-matha_f2eb16e385ef66b68cf89d629753655d.jpeg?w=1200&dpr=1.0 -->
+
+नरेंद्र मोदी ने जयपुर में लोकमंथन कार्यक्रम के लिए संदेश जारी किया। उन्होंने राजस्थान की वीरता और सांस्कृतिक विरासत की सराहना की। मोदी ने विकसित भारत के निर्माण के अपने चार प्रमुख विचार भी रखे। प्रधानमंत्री नरेंद्र मोदी ने जयपुर में आयोजित लोकमंथन कार्यक्रम के लिए अपने संदेश में राजस्थान की वीरता, बलिदान और सांस्कृतिक विरासत की सराहना की।
+
+### [अमेरिका में चीनी कारों पर लग सकती है रोक: चार सांसदों ने 2027 के नए बिल पर जताई सहमति, क्या है नया](https://www.amarujala.com/automobiles/us-moves-block-chinese-cars-under-new-2027-security-bill-2026-12-04)
+*Amar Ujala Breaking* - Dec 04, 10:27 IST (iso: 2026-12-04T04:57:53+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/cana-kara-para-amaraka-shakaja_2bdb343be370fa6843c7731d886d1ff7.jpeg?w=1200&dpr=1.0 -->
+
+चार अमेरिकी सांसदों ने चीनी वाहनों पर प्रतिबंध के बिल पर सहमति जताई। 2027 से सॉफ्टवेयर और 2030 से कनेक्टेड-व्हीकल हार्डवेयर पर रोक लगने का प्रस्ताव है। यह कदम सुरक्षा चिंताओं को देखते हुए उठाया गया है। अमेरिका में चीनी कारों पर प्रतिबंध की तैयारी है। चार सांसदों ने बिल पर सहमति जताई गई है। 2027 से सॉफ्टवेयर पर रोक का प्रस्ताव रखा गया है।
+
+### [काला सागर संघर्षों में अबतक 20 भारतीय नाविकों की मौत, समुद्री सुरक्षा के लिए भारत ने उठाई आवाज](https://www.amarujala.com/world/west-asia-20-indian-sailors-have-died-so-far-black-sea-conflicts-india-raises-voice-for-maritime-security-2026-12-04)
+*Amar Ujala World* - Dec 04, 10:16 IST (iso: 2026-12-04T04:46:34+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/04/pa-harasha-sayakata-rashhatara-ma-bharata-ka-sathaya-paratanathha_8bf98e037d27544507767565f720b69b.jpeg?w=1200&dpr=1.0 -->
+
+काला सागर क्षेत्र के संघर्षों में अब तक 20 भारतीय नाविकों की मौत हुई है। भारत ने समुद्री सुरक्षा को लेकर अपनी चिंता व्यक्त की है। यह क्षेत्र जहाजों के लिए खतरनाक बन गया है। पश्चिम एशिया: काला सागर संघर्षों में अबतक 20 भारतीय नाविकों की मौत, समुद्री सुरक्षा के लिए भारत ने उठाई आवाज।
+
+### [भारत बॉर्डर के पास बांग्लादेश आर्मी पर हमला, सेना का 1 जवान मारा गया, 6 लोग लापता](https://hindi.news18.com/world/south-asia-attack-on-bangladesh-army-near-india-myanmar-border-one-soldier-killed-6-missing-kuki-chin-national-front-11031618.html)
+*News18 Hindi (World)* - Dec 04, 09:39 IST (iso: 2026-12-04T04:09:25+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-army-1-2026-12-18b9123973af4e75933aab7723715d8c-1200x800.jpg -->
+
+बांग्लादेश के दक्षिण-पूर्वी पहाड़ी इलाके में सुरक्षा बलों पर हमला हुआ। सेना के एक जवान की मौत हुई। छह लोग लापता हैं। बांग्लादेशी सेना ने तलाश अभियान शुरू किया है। KNF और UPDF को जिम्मेदार बताया गया। बांग्लादेश के दक्षिण-पूर्वी पहाड़ी इलाके में सुरक्षा बलों पर घात लगाकर किए गए हमले में सेना के एक जवान की मौत हो गई.
+
+---
+
+## अमेरिका
+
+### [वेनेजुएला के विपक्षी नेता गोंजालेज निर्वासन से लौटे, राष्ट्रपति चुनाव के विजेता माने गए थे](https://www.amarujala.com/world/world-news-hindi-asia-pakistan-china-europe-us-uk-west-asia-politics-and-global-events-news-updates-in-hindi-2026-12-04)
+*Amar Ujala World* - Dec 04, 11:06 IST (iso: 2026-12-04T05:36:34+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+
+वेनेजुएला के विपक्षी नेता एडुआर्डो गोंजालेज निर्वासन से लौट आए हैं। उन्हें पिछले राष्ट्रपति चुनाव के विजेता माना जाता था। उनकी वापसी देश की राजनीतिक स्थिति को प्रभावित करेगी। विश्व अपडेट: नासा के पूर्व ठेकेदार ने चुराया रोवर का पहिया, 2000 डॉलर में बेचने के लिए सोशल मीडिया पोस्ट डाला। वेनेजुएला के विपक्षी नेता गोंजालेज निर्वासन से लौटे, राष्ट्रपति चुनाव के विजेता माने गए थे।
 
 ---
 

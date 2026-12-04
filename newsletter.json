@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T05:45:56.302534+00:00",
+  "generated_at": "2026-12-04T06:28:40.559369+00:00",
   "article_count": 50,
-  "total_unique_count": 260,
+  "total_unique_count": 271,
   "digest": {
-    "en": "Rubio warns NATO that Ukraine’s winter strikes risk spillover as Poland demands missile shootdowns. Meanwhile, South Korea reshuffles its foreign policy to prioritize the US alliance. Yemen’s renewed war drives record hunger, complicating Guterres’s famine appeals.",
-    "hi": "मुंबई में रोहित भगत को नया सीईओ नियुक्त किया गया, कल्याण कृष्णमूर्ति के दस साल के कार्यकाल का अंत हुआ। सर्दियों में पसीना न आने से लिवर‑किडनी पर असर पड़ता है, नई रिपोर्ट ने इस जोखिम को उजागर किया।"
+    "en": "Russia’s Perm submarine steams toward the Pacific while Kyiv absorbs its third day of strikes. In Washington, Carney abandons Canada’s 2030 emissions target to fast-track infrastructure. Huang’s hearing rattles Asia’s AI buildout, shifting focus from chips to capital.",
+    "hi": "कीव में रूसी ड्रोन ने शॉपिंग सेंटर को मार गिराया, पाँच लोगों की मौत और कई घायल हुए। इसी बीच, ईरान ने तेल प्रतिबंध के बाद पड़ोसी देशों के साथ व्यापार बढ़ाया, ट्रम्प की नीति को चुनौती दी।"
   },
   "articles": [
     {
@@ -13,7 +13,7 @@
       "source": "International Crisis Group",
       "sources": [],
       "published_at": "Vendredi, novembre 20, 2026 - 11:15",
-      "image_url": "https://images.pexels.com/photos/28248452/pexels-photo-28248452.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "image_url": "https://images.pexels.com/photos/41165037/pexels-photo-41165037.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "summary": "Al-Qaeda in the Sahel has intensified attacks on urban centers. Military responses risk worsening the human toll. Negotiated solutions may offer a less damaging path forward for the region. Ces dernières années, la branche d’al-Qaeda au Sahel a multiplié les assauts contre les villes de la région. Chercher à vaincre les jihadistes par les armes ne ferait qu’alourdir un bilan humain déjà considérable.",
       "region": "Global / Multilateral",
       "language": "en",
@@ -32,6 +32,114 @@
       "translations": {}
     },
     {
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-04T05:24:32+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&quality=85&auto=format&fit=max&s=6a367353f78b6f4d6d6f1c95863c4e81",
+      "summary": "Mark Carney declared Canada will miss its 2030 emissions target. He replaced regulatory mandates with infrastructure investment incentives. The House passed a bill to fast-track these projects. Carney stated previous climate certainties are gone. Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulationsMark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after h.",
+      "region": "Americas",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Russia’s Perm nuke sub steams toward a fraught Pacific equation",
+      "url": "https://asiatimes.com/2026/12/russias-perm-nuke-sub-steams-toward-a-fraught-pacific-equation/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-04T04:23:52+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Russia-Submarines-Putin.jpeg",
+      "summary": "Russia commissioned the Yasen-M class nuclear submarine Perm. It carries Zircon missiles for long-range Pacific strikes. This move aims to project power alongside China. However, drone costs and shipyard limits constrain its undersea leverage. Russia’s commissioning of the Zircon-armed nuclear submarine Perm highlights its drive to project long-range Pacific strike power alongside China, even as cheap drones, strained shipyards and clashing calculations over Taiwan limit its undersea leverage.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Huang hearing sends financial shivers through Asia’s AI buildout",
+      "url": "https://asiatimes.com/2026/12/huang-hearing-sends-financial-shivers-through-asias-ai-buildout/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-04T03:35:12+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Jensen-Huang-Nvidia.jpg",
+      "summary": "Senator hearings with Jensen Huang focused on Asian AI infrastructure financing. Lawmakers questioned who bankrolled the rapid buildout. Asian banks now face counterparty and project finance risks. The scrutiny highlights vulnerabilities in the region’s AI expansion. Capitol Hill came to Thursday’s Senate Banking hearing hunting for smuggled Nvidia chips. Asian banks left it staring at a sudden counterparty and project-finance reckoning.",
+      "region": "Global / Multilateral",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Russia Pounds Kyiv For Third Straight Day, Killing At Least 5 In Shopping Mall Strike",
+      "url": "https://www.rferl.org/a/ukraine-russia-war-deadly-attack-kyiv/33912852.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-03T20:56:47+00:00",
+      "image_url": "https://gdb.rferl.org/4e4138ef-a793-4093-1a5a-08df407f9918_cx0_cy10_cw0_w1200_h630.jpg",
+      "summary": "Russia struck a Kyiv shopping mall on December 3. At least five people died and dozens were injured. This was the third consecutive day of attacks on the capital. Moscow continues its sustained bombardment of Ukrainian cities. KYIV -- A devastating Russian attack on a shopping mall in Kyiv on December 3 has left at least five people dead and dozens more injured, as Moscow continues to pound the Ukrainian capital for the third straight day.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-03T15:37:09+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481",
+      "summary": "China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Trump Justice Department uses privilege to conceal Qatar jet memo",
+      "url": "https://asiatimes.com/2026/12/trump-justice-department-uses-privilege-to-conceal-qatar-jet-memo/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-03T14:29:27+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/146f613cd0a82e8045f4f94eaa45a7f2-1-copy.jpg",
+      "summary": "The US Justice Department invoked presidential communications privilege to withhold a legal memo regarding a $400 million jet from Qatar. CBS News reported the move as Democrats prepare to pursue corruption accountability in Congress. The administration faces scrutiny over the transaction. As US President Donald Trump and his associates prepare for a Democrat-controlled Congress whose leaders have promised “accountability” for corruption, CBS News reported Wednesday that the Department of Justice is using presidential communications privilege to withhold a legal memorandum about the administration’s acceptance of a $400 million jet from Qatar.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "New plan centres persons with disabilities at heart of aid response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image770x420cropped.jpg",
+      "summary": "The UN Office for the Coordination of Humanitarian Affairs launched a new initiative to center persons with disabilities in aid responses. OCHA stated that inclusion must be a core component of humanitarian action. The program launches despite ongoing funding cuts that threaten support for vulnerable populations. Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.",
+      "region": "Global / Multilateral",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image770x420cropped.jpg",
+      "summary": "The UAE Ambassador urged nations attending the UN Water Conference in Abu Dhabi to arrive prepared to make commitments. He emphasized that the host nation will be judged by actions taken after the event concludes. Diplomats are expected to leave with concrete plans for implementation. Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Myanmar’s junta is winning diplomatic engagement, not legitimacy",
+      "url": "https://asiatimes.com/2026/12/myanmars-junta-is-winning-diplomatic-engagement-not-legitimacy/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-03T06:51:07+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Myanmar-Min-Aung-Hlaing-ASEAN2.jpg",
+      "summary": "Myanmar’s military junta is gaining diplomatic engagement without achieving international legitimacy. A UN human rights expert reiterated calls for nations not to recognize the regime. The National Unity Government in exile continues to advocate for non-recognition of the military leadership. In 2021, when Myanmar’s military commander staged a coup, many of the country’s democratically elected leaders fled. Forming a civilian government in exile called the National Unity Government, they called on the international community not to recognize the military regime.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
       "title": "South Korea’s foreign policy reshuffle puts US alliance first",
       "url": "https://asiatimes.com/2026/12/south-koreas-foreign-policy-reshuffle-puts-us-alliance-first/",
       "source": "Asia Times",
@@ -44,38 +152,14 @@
       "translations": {}
     },
     {
-      "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
       "source": "The Guardian",
       "sources": [],
-      "published_at": "2026-12-03T02:48:06+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/5b83cf26366c503661556da4aa6a4182258c3fe8/281_0_2810_2248/master/2810.jpg?width=140&quality=85&auto=format&fit=max&s=bb7b4078892d28682b2a3b6d71a9abfe",
-      "summary": "At least 17 people died in Indonesia’s Papua region on Wednesday. Mobs burned homes, shops, and vehicles during the unrest. The violence followed protests marking the 1961 independence declaration. Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independenceViolence swept across Indonesia’s Papua region on Wednesday, with angry mobs burning homes, shops and vehicles and killing at least 17 people amid heightened tensions surrounding the anniversary of Papua’s independence declaration, police said. Unidentified attackers set fire to buildings and vehic.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-      "url": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-03T00:37:39+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/h3iuux/article71771699.ece/alternates/LANDSCAPE_1200/Israel_Politics__2162.jpg",
-      "summary": "Naftali Bennett rejected joining a minority government relying on the Joint List. This decision narrows Gadi Eisenkot’s path to ousting Netanyahu. The Together party holds 12 seats in the coalition. A day after striking a coalition deal, Naftali Bennett, a right-wing ‌ex-prime minister, announced he would not agree to be part of a minority government that relies ‌on ⁠the Joint List to take and keep power; the Together party has 12 seats, representing one-quarter of Gadi Eisenkot’s coalition.",
-      "region": "World",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Rubio warns against widening Ukraine war as Poland seeks missile shootdowns at NATO",
-      "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-02T23:03:34+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/494gpd/article71768602.ece/alternates/LANDSCAPE_1200/Belgium_NATO_Foreign_Ministers_227_4.jpg",
-      "summary": "Secretary of State Rubio warned against widening the Ukraine war. Poland seeks NATO support for missile shootdowns. The alliance lacks consensus for collective action, leaving responses to individual nations. The lack of consensus means the organisation will take no collective action, although NATO commanders are weighing what more might be sent to help Poland beyond a surveillance plane already deployed in the wake of the missile incident.",
-      "region": "Europe & Russia",
+      "published_at": "2026-12-03T05:00:42+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/2927bda3936aef3cb13feb7f94e4beae2022d4e5/726_0_2774_2219/master/2774.jpg?width=140&quality=85&auto=format&fit=max&s=5b793c73b26162838344a374437108bc",
+      "summary": "Gambia voters use glass marbles dropped into metal drums to cast ballots in presidential elections. The system dates to 1960 and persists due to its simplicity and transparency. This unique method has been used in every election since independence in 1965. System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparencyIn the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums.",
+      "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
     },
@@ -85,7 +169,7 @@
       "source": "Radio Free Europe / Liberty",
       "sources": [],
       "published_at": "2026-12-02T18:26:49+00:00",
-      "image_url": "https://gdb.rferl.org/10bfe5d7-328a-42a2-2ca5-08df3ee80755_cx0_cy10_cw0_w1200_h630.jpg",
+      "image_url": "https://gdb.rferl.org/51e43c46-4159-4dd1-3197-08df407f9921_cx0_cy3_cw0_w1200_h630.jpg",
       "summary": "Russian air strikes killed at least 24 people and injured nearly 100 across Ukraine on December 2. Interior Minister Ivan Vyhivskiy confirmed the toll as the country enters its fifth winter since the full-scale invasion began. The attacks hit multiple regions during the cold season. Russian air strikes across Ukraine killed at least 24 people and injured close to a hundred on December 2, the country's Interior Minister Ivan Vyhivskiy said as the country enters its fifth winter since Russia launched its full-scale invasion.",
       "region": "Europe & Russia",
       "language": "en",
@@ -104,7 +188,7 @@
       "translations": {}
     },
     {
-      "title": "At NATO, Rubio Warns Russia's War Against Ukraine Risks Spillover As Allies Grapple With Moscow's",
+      "title": "At NATO, No Consensus Over Response To Russia's Threats As Allies Face Risk Of Ukraine War Spillover",
       "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
       "source": "Radio Free Europe / Liberty",
       "sources": [],
@@ -128,14 +212,14 @@
       "translations": {}
     },
     {
-      "title": "‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-      "source": "UN News",
+      "title": "New Stalin Biopics Hitting Russian TV Amid Growing Nostalgia For Soviet Leader",
+      "url": "https://www.rferl.org/a/two-new-television-productions-about-stalin-bring-soviet-dictator-back-to-russian-audiences/33912011.html",
+      "source": "Radio Free Europe / Liberty",
       "sources": [],
-      "published_at": "2026-12-02T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image770x420cropped.jpg",
-      "summary": "UN Secretary-General António Guterres warned that famine signs are flashing red in Somalia, South Sudan, and Sudan. He urged immediate global action to prevent mass casualties. Guterres stated that waiting until children die in thousands is unacceptable and called for urgent humanitarian intervention in the region. The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.",
-      "region": "Middle East & Africa",
+      "published_at": "2026-12-02T15:21:34+00:00",
+      "image_url": "https://gdb.rferl.org/BFE1E3AE-68AE-4A3D-B034-56A7D1FC79EA.jpg",
+      "summary": "Two new biopics about Josef Stalin are airing on Russian television. The productions coincide with rising public approval of the Soviet leader. Critics argue the films normalize state repression. They frame sacrifice as necessary for national unity under strong leadership. Two new television productions about Josef Stalin are bringing the Soviet dictator back to Russian audiences amid growing public approval of his rule.",
+      "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
@@ -152,12 +236,24 @@
       "translations": {}
     },
     {
+      "title": "'Famine is never inevitable,' Guterres warns, calling for swift action",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-02T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image770x420cropped.jpg",
+      "summary": "UN Secretary-General António Guterres warned that famine signs are flashing red in Somalia, South Sudan, and Sudan. He urged immediate global action to prevent mass casualties. Guterres stated that waiting until children die in thousands is unacceptable and called for urgent humanitarian intervention in the region. The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
       "title": "UNICEF urges greater protection for children as violence ramps up",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
       "source": "UN News",
       "sources": [],
       "published_at": "2026-12-02T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-04-2025-UNICEF-Myanmar_EQ.JPG/image770x420cropped.jpg",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-04-2025-UNICEF-Myanmar_EQ.JPG/image560x340cropped.jpg",
       "summary": "UNICEF reported that over a dozen children died in recent Myanmar airstrikes. The agency urged stronger protection for minors as violence escalates. The conflict continues to intensify across the country. No specific locations were named in the report. More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues across the country.",
       "region": "Asia-Pacific",
       "language": "en",
@@ -176,42 +272,6 @@
       "translations": {}
     },
     {
-      "title": "Jensen Huang’s smuggling admission widens US chip policy rift",
-      "url": "https://asiatimes.com/2026/12/jensen-huangs-smuggling-admission-widens-us-chip-policy-rift/",
-      "source": "Asia Times",
-      "sources": [],
-      "published_at": "2026-12-02T10:11:48+00:00",
-      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Jensen-Huang-Nvidia-Hearing-December-1-2026.jpg",
-      "summary": "Nvidia CEO Jensen Huang admitted under oath that his chips are smuggled into China. This reverses his previous claim that no evidence existed. The statement followed an 11-hour closed-door deposition. Lawmakers confirmed the admission, widening the US chip policy rift. Nvidia’s chief executive, Jensen Huang, has permanently redrawn the compliance landscape for Asia’s technology supply chain by abandoning under oath his long-held insistence that there is “no evidence” his company’s advanced processors are being smuggled into China.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-02T06:28:52+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/8465a2ec6ae84d38b1c83ac83f7dc60a38e55bdd/393_0_3100_2479/master/3100.jpg?width=140&quality=85&auto=format&fit=max&s=6241beece602da2f8f3202ea18aaeca8",
-      "summary": "Kim Jong-un arrived in Beijing for a warm reception from Xi Jinping. The meeting positions China as a potential mediator between North Korea and the United States. Xi aims to facilitate a summit between Kim and Donald Trump. The diplomatic alliance between the two communist leaders remains central to the visit. Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leaderWalking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader. The two men, three decades apart in age but joined by communist ideologies and a diplomatic alliance, greeted each other warmly as a military band prov.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
-      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-02T04:11:43+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/1ae2a0aab6989f977aa4df091815908e72c31e67/317_0_2766_2212/master/2766.jpg?width=140&quality=85&auto=format&fit=max&s=fae709922797c44e5a291af318a34c2a",
-      "summary": "Papua New Guinea’s parliament rejected Bougainville’s independence bid. The vote defeated the motion to ratify the 2019 referendum by eighty-one votes to twenty-five. This decision ends a decades-long push by the island’s distinct population to secede from the nation. Motion to ratify a 2019 referendum defeated by 81 votes to 25, ending a decades-long pursuit by Bougainville to secedePapua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the outlying islands overwhelmingly voted to secede. Bougainville, home to about 300,000 people who are culturally and ethnically distinct from t.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Official Says US Discussing Polish Proposal To Shoot Down Russian Missiles Over Ukraine",
       "url": "https://www.rferl.org/a/us-official-washington-poland-proposal-down-russian-missiles-ukraine/33909353.html",
       "source": "Radio Free Europe / Liberty",
@@ -219,6 +279,18 @@
       "published_at": "2026-12-01T17:09:58+00:00",
       "image_url": "https://gdb.rferl.org/A102E5C0-2C25-4DC4-A9E0-85B9B63B1619.jpg",
       "summary": "The United States is discussing a Polish proposal to shoot down Russian missiles over Ukraine. A senior State Department official confirmed the talks on December 1. Any final decision requires the agreement of all thirty-two NATO member states before implementation. The United States is discussing with Poland its proposal to shoot down Russian missiles over Ukrainian territory before they reach NATO airspace, a senior State Department official said on December 1, adding that any decision would require agreement among all 32 NATO members.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "'People Aren't Living Here, They're Surviving': Inside The Frontline City Of Kramatorsk",
+      "url": "https://www.rferl.org/a/inside-the-frontline-city-of-kramatorsk/33909257.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-01T13:35:28+00:00",
+      "image_url": "https://gdb.rferl.org/59f49ab1-5de6-4613-872d-08df3ee82709_w1200_h630.jpg",
+      "summary": "Kramatorsk, Ukraine, has lost most of its pre-war population of 150,000. Only 15,000 residents remain in the eastern city. Russian attacks have intensified, causing freezing temperatures and water shortages. Daily survival is complicated by the constant threat of drone strikes. Once home to 150,000 people, the eastern Ukrainian city of Kramatorsk now has just 15,000 residents. With Russian attacks intensifying, many face freezing apartments, water shortages, and the growing threat of drones as they struggle to survive each day.",
       "region": "Europe & Russia",
       "language": "en",
       "translations": {}
@@ -236,523 +308,451 @@
       "translations": {}
     },
     {
-      "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-      "source": "UN News",
+      "title": "रूस के हमलों से दहली यूक्रेन की राजधानी: कीव में ड्रोन से शॉपिंग सेंटर को किया तबाह, पांच लोगों की",
+      "url": "https://www.amarujala.com/world/russia-drone-strikes-kyiv-shopping-centre-five-killed-ukraine-2026-12-04",
+      "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-01T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-12-2024_IOM_Haiti-03.jpg/image560x340cropped.jpg",
-      "summary": "Haiti has recorded its highest number of internally displaced people, reaching 1.5 million according to the IOM. More than 283,000 citizens were forcibly returned from neighboring countries this year. The migration agency reports that the crisis continues to worsen across the island nation. Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.",
+      "published_at": "2026-12-04T06:32:08+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/russia-ukraine-war_e2d561b235aaadfc353ec449316b2f74.jpeg?w=1200&dpr=1.0",
+      "summary": "रूसी ड्रोन ने कीव में एक शॉपिंग सेंटर को लक्ष्य बनाया। इस हमले में पांच लोगों की मौत हो गई। शहर में अन्य बुनियादी ढांचे को भी नुकसान पहुंचा। रूस के हमलों से दहली यूक्रेन की राजधानी: कीव में ड्रोन से शॉपिंग सेंटर को किया तबाह, पांच लोगों की।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "रूस के हमलों से दहली यूक्रेन की राजधानी: कीव में ड्रोन से शॉपिंग सेंटर को किया तबाह, पांच लोगों की",
+          "summary": "रूसी ड्रोन ने कीव में एक शॉपिंग सेंटर को लक्ष्य बनाया। इस हमले में पांच लोगों की मौत हो गई। शहर में अन्य बुनियादी ढांचे को भी नुकसान पहुंचा। रूस के हमलों से दहली यूक्रेन की राजधानी: कीव में ड्रोन से शॉपिंग सेंटर को किया तबाह, पांच लोगों की।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "ईरान को खत्म करने में ट्रंप नाकाम? तेल कारोबार ठप के बाद तेहरान ने पड़ोसियों से बढ़ाया व्यापार",
+      "url": "https://www.amarujala.com/world/did-trump-fail-to-destroy-iran-after-oil-trade-ground-to-a-halt-tehran-expanded-commerce-with-its-neighbors-2026-12-04",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-04T06:26:09+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/amaraka-nakabtha-ka-bca-iirana-ka-naii-pahal_6bd49652636c37c1b5d773f01914652c.jpeg?w=1200&dpr=1.0",
+      "summary": "ईरान ने पश्चिमी प्रतिबंधों के बावजूद पड़ोसी देशों के साथ व्यापार बढ़ाया। तेल निर्यात ठप होने के बाद तेहरान ने वैकल्पिक बाजारों पर ध्यान केंद्रित किया। पश्चिम एशिया: ईरान को खत्म करने में ट्रंप नाकाम? तेल कारोबार ठप के बाद तेहरान ने पड़ोसियों से बढ़ाया व्यापार।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ईरान को खत्म करने में ट्रंप नाकाम? तेल कारोबार ठप के बाद तेहरान ने पड़ोसियों से बढ़ाया व्यापार",
+          "summary": "ईरान ने पश्चिमी प्रतिबंधों के बावजूद पड़ोसी देशों के साथ व्यापार बढ़ाया। तेल निर्यात ठप होने के बाद तेहरान ने वैकल्पिक बाजारों पर ध्यान केंद्रित किया। पश्चिम एशिया: ईरान को खत्म करने में ट्रंप नाकाम? तेल कारोबार ठप के बाद तेहरान ने पड़ोसियों से बढ़ाया व्यापार।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "अमेरिका में तीन पालतू जर्मन शेफर्ड कुत्तों ने महिला को नोचकर मार डाला, मौत से पहले 911 पर किया था",
+      "url": "https://www.patrika.com/world-news/louisiana-woman-killed-by-three-pet-german-shepherds-kenner-21123799",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-04T06:25:58+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Louisiana-woman-killed-by-three-German-Shepherds.webp",
+      "summary": "लुइसियाना में तीन जर्मन शेफर्ड कुत्तों ने अपनी मालिक पर हमला किया। 42 वर्षीय महिला ने 911 पर कॉल किया, लेकिन पुलिस के पहुंचने से पहले उसकी मौत हो गई। Louisiana Woman Killed By Three German Shepherds: अमेरिका के लुइसियाना से एक बेहद हैरान करने वाली घटना सामने आई है, जहां तीन पालतू जर्मन शेफर्ड कुत्तों ने अपनी ही मालिक पर हमला कर मौत के घाट उतार दिया।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अमेरिका में तीन पालतू जर्मन शेफर्ड कुत्तों ने महिला को नोचकर मार डाला, मौत से पहले 911 पर किया था",
+          "summary": "लुइसियाना में तीन जर्मन शेफर्ड कुत्तों ने अपनी मालिक पर हमला किया। 42 वर्षीय महिला ने 911 पर कॉल किया, लेकिन पुलिस के पहुंचने से पहले उसकी मौत हो गई। Louisiana Woman Killed By Three German Shepherds: अमेरिका के लुइसियाना से एक बेहद हैरान करने वाली घटना सामने आई है, जहां तीन पालतू जर्मन शेफर्ड कुत्तों ने अपनी ही मालिक पर हमला कर मौत के घाट उतार दिया।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "जनवरी में एआई टीवी, स्मार्टफोन और स्मार्ट होम डिवाइस से पर्दा उठाएगा सैमसंग, नोट कर लें तारीख",
+      "url": "https://www.amarujala.com/technology/tech-diary/samsung-the-first-look-2027-event-new-ai-tvs-smartphones-home-appliances-ces-2027-date-2026-12-04",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-04T06:06:32+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/samsung-january-2027-event_43824cbf7c5325b336b174f25bf9281e.jpeg",
+      "summary": "सैमसंग 12 जनवरी 2027 को अपने नए एआई टीवी और स्मार्टफोन लॉन्च करेगी। यह घोषणा कंपनी के 'द फर्स्ट लुक' इवेंट के दौरान होगी। जनवरी में एआई टीवी, स्मार्टफोन और स्मार्ट होम डिवाइस से पर्दा उठाएगा सैमसंग, नोट कर लें तारीख।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जनवरी में एआई टीवी, स्मार्टफोन और स्मार्ट होम डिवाइस से पर्दा उठाएगा सैमसंग, नोट कर लें तारीख",
+          "summary": "सैमसंग 12 जनवरी 2027 को अपने नए एआई टीवी और स्मार्टफोन लॉन्च करेगी। यह घोषणा कंपनी के 'द फर्स्ट लुक' इवेंट के दौरान होगी। जनवरी में एआई टीवी, स्मार्टफोन और स्मार्ट होम डिवाइस से पर्दा उठाएगा सैमसंग, नोट कर लें तारीख।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "कहीं श्रद्धा कपूर की तारीफ तो कहीं फिल्म को मिले जीरो स्टार, जानें कैसी है दर्शकों की राय",
+      "url": "https://www.amarujala.com/entertainment/eetha-x-review-shraddha-kapoor-randeep-hooda-movie-release-in-theaters-netizens-reacts-2026-12-04",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-04T06:06:19+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/30/iitha_88c32a7d6a5f214300fa8b547e08e618.jpeg?w=1200&dpr=1.0",
+      "summary": "श्रद्धा कपूर की फिल्म 'ईठा' ने पहली शो के बाद मिश्रित प्रतिक्रियाएं प्राप्त कीं। कुछ दर्शकों ने अभिनय की तारीफ की, जबकि अन्य ने फिल्म को जीरो रेटिंग दी। श्रद्धा कपूर की फिल्म 'ईठा' शुक्रवार को सिनेमाघरों में आ गई है। इस फिल्म के साथ अभिनेत्री 9 साल बाद किसी सोलो मूवी में नजर आई हैं। अब फर्स्ट डे फर्स्ट शो देखने के बाद दर्शकों ने अपना रिव्यू देना भी शुरू कर दिया है।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "कहीं श्रद्धा कपूर की तारीफ तो कहीं फिल्म को मिले जीरो स्टार, जानें कैसी है दर्शकों की राय",
+          "summary": "श्रद्धा कपूर की फिल्म 'ईठा' ने पहली शो के बाद मिश्रित प्रतिक्रियाएं प्राप्त कीं। कुछ दर्शकों ने अभिनय की तारीफ की, जबकि अन्य ने फिल्म को जीरो रेटिंग दी। श्रद्धा कपूर की फिल्म 'ईठा' शुक्रवार को सिनेमाघरों में आ गई है। इस फिल्म के साथ अभिनेत्री 9 साल बाद किसी सोलो मूवी में नजर आई हैं। अब फर्स्ट डे फर्स्ट शो देखने के बाद दर्शकों ने अपना रिव्यू देना भी शुरू कर दिया है।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "'मेरी बात सुने बिना दोषियों को जमानत दी': बिलकिस बानो फिर पहुंचीं सुप्रीम कोर्ट, फैसले पर क्यों",
+      "url": "https://www.amarujala.com/india-news/bilkis-bano-file-appeal-in-supreme-court-said-convicts-given-bail-without-hearing-her-2026-12-04",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-04T06:02:51+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/12/17/blkasa-bna-mamal_1e18034e59f88287d1cc1bc76d78212d.jpeg?w=1200&dpr=1.0",
+      "summary": "बिलकिस बानो ने सुप्रीम कोर्ट में याचिका दायर की। उनका तर्क है कि बिना सुनवाई के दोषियों को जमानत दी गई। अदालत अब इस फैसले पर विचार करेगी। 'मेरी बात सुने बिना दोषियों को जमानत दी गई': बिलकिस बानो ने फिर खटखटाया सुप्रीम कोर्ट का दरवाजा, फैसले पर क्यों उठाए सवाल? 'मेरी बात सुने बिना दोषियों को जमानत दी': बिलकिस बानो फिर पहुंचीं सुप्रीम कोर्ट, फैसले पर क्यों।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'मेरी बात सुने बिना दोषियों को जमानत दी': बिलकिस बानो फिर पहुंचीं सुप्रीम कोर्ट, फैसले पर क्यों",
+          "summary": "बिलकिस बानो ने सुप्रीम कोर्ट में याचिका दायर की। उनका तर्क है कि बिना सुनवाई के दोषियों को जमानत दी गई। अदालत अब इस फैसले पर विचार करेगी। 'मेरी बात सुने बिना दोषियों को जमानत दी गई': बिलकिस बानो ने फिर खटखटाया सुप्रीम कोर्ट का दरवाजा, फैसले पर क्यों उठाए सवाल? 'मेरी बात सुने बिना दोषियों को जमानत दी': बिलकिस बानो फिर पहुंचीं सुप्रीम कोर्ट, फैसले पर क्यों।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "इंसानों की तरह दौड़ेगा, कुत्तों से कराएगा हमला, चीन की नई रोबोट सेना तैयार, भारत रहे अलर्ट",
+      "url": "https://hindi.news18.com/world/china-human-like-robot-soldier-robotic-wolves-army-india-taiwan-11031930.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-04T06:02:47+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/china-16-2026-12-fc5688297731beafe352b2b0c516a4ae-1200x800.jpg",
+      "summary": "चीन ने नया रोबोटिक सैनिक पेश किया। यह 5G नेटवर्क के जरिए रोबोटिक कुत्तों को नियंत्रित करता है। यह 65 किलो वजनी है और भविष्य के युद्धों के लिए तैयार है। चीन ने इंसान जैसा नया रोबोट सैनिक पेश किया है, जो बाधाओं को पार करने, जमीन पर रेंगने और रोबोटिक डॉग्स को निर्देश देने में सक्षम है. करीब 5 फीट 6 इंच लंबे और 65 किलो वजनी इस रोबोट को इंसान अपने शरीर से कंट्रोल कर सकता है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "इंसानों की तरह दौड़ेगा, कुत्तों से कराएगा हमला, चीन की नई रोबोट सेना तैयार, भारत रहे अलर्ट",
+          "summary": "चीन ने नया रोबोटिक सैनिक पेश किया। यह 5G नेटवर्क के जरिए रोबोटिक कुत्तों को नियंत्रित करता है। यह 65 किलो वजनी है और भविष्य के युद्धों के लिए तैयार है। चीन ने इंसान जैसा नया रोबोट सैनिक पेश किया है, जो बाधाओं को पार करने, जमीन पर रेंगने और रोबोटिक डॉग्स को निर्देश देने में सक्षम है. करीब 5 फीट 6 इंच लंबे और 65 किलो वजनी इस रोबोट को इंसान अपने शरीर से कंट्रोल कर सकता है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "Utpanna Ekadashi 2026 Vart Niyam: व्रत में भूलकर भी न करें ये गलतियां, इन नियमों का करें पालन",
+      "url": "https://www.amarujala.com/photo-gallery/spirituality/festivals/utpanna-ekadashi-vrat-niyam-2026-ekadashi-fasting-rules-in-hindi-2026-12-04",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-04T05:56:51+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/utapanana-ekathasha-2026_84bfeceb63461fea4e724fd6c83f72f8.jpeg?w=1200&dpr=1.0",
+      "summary": "उत्पन्ना एकादशी 2026 के व्रत नियमों का पालन करना ज़रूरी है। स्रोत में विशिष्ट तारीख या विस्तृत नियमों का उल्लेख नहीं है। अतः केवल व्रत का उल्लेख किया जा सकता है। उत्पन्ना एकादशी व्रत नियम। Utpanna Ekadashi 2026 Vart Niyam: व्रत में भूलकर भी न करें ये गलतियां, इन नियमों का करें पालन।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "Utpanna Ekadashi 2026 Vart Niyam: व्रत में भूलकर भी न करें ये गलतियां, इन नियमों का करें पालन",
+          "summary": "उत्पन्ना एकादशी 2026 के व्रत नियमों का पालन करना ज़रूरी है। स्रोत में विशिष्ट तारीख या विस्तृत नियमों का उल्लेख नहीं है। अतः केवल व्रत का उल्लेख किया जा सकता है। उत्पन्ना एकादशी व्रत नियम। Utpanna Ekadashi 2026 Vart Niyam: व्रत में भूलकर भी न करें ये गलतियां, इन नियमों का करें पालन।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "एलपीजी सिलिंडर की डिलीवरी लेते समय कौन सी 4 बातें ध्यान रखें? छोटी सी लापवाही पड़ सकती है भारी",
+      "url": "https://www.amarujala.com/photo-gallery/utility/lpg-cylinder-delivery-4-important-things-you-must-check-before-accepting-your-gas-cylinder-2026-12-04",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-04T05:53:21+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/lpg-saldara-ka-dalvara-lta-samaya-kana-bta-ka-thhayana-rakha_7074a0c759f65e7dbfe427142e516f35.jpeg?w=1200&dpr=1.0",
+      "summary": "एलपीजी सिलिंडर लेते समय सील, वजन और लीकेज की जांच करें। बिल और संख्या देखना पर्याप्त नहीं है। छोटी लापवाही भारी साबित हो सकती है। एलपीजी सिलिंडर की डिलीवरी लेते समय सिर्फ बिल और सिलिंडर की संख्या देखना काफी नहीं है। सील, वजन, लीकेज और सिलिंडर की कंडीशन आपको चेक करनी चाहिए। एलपीजी सिलिंडर की डिलीवरी लेते समय कौन सी 4 बातें ध्यान रखें?",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "एलपीजी सिलिंडर की डिलीवरी लेते समय कौन सी 4 बातें ध्यान रखें? छोटी सी लापवाही पड़ सकती है भारी",
+          "summary": "एलपीजी सिलिंडर लेते समय सील, वजन और लीकेज की जांच करें। बिल और संख्या देखना पर्याप्त नहीं है। छोटी लापवाही भारी साबित हो सकती है। एलपीजी सिलिंडर की डिलीवरी लेते समय सिर्फ बिल और सिलिंडर की संख्या देखना काफी नहीं है। सील, वजन, लीकेज और सिलिंडर की कंडीशन आपको चेक करनी चाहिए। एलपीजी सिलिंडर की डिलीवरी लेते समय कौन सी 4 बातें ध्यान रखें?",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "कड़ाके की ठंड भी नहीं रोक पाई मतदाताओं का जोश, 1.82 लाख मतदाता करेंगे 266 उम्मीदवारों की किस्मत का",
+      "url": "https://www.amarujala.com/jammu-and-kashmir/srinagar/polling-underway-in-sub-zero-temperatures-for-eight-council-elections-in-ladakh-2026-12-04",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-04T05:46:32+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/lthathakha-ma-matathana-jara_0b4773311177a0a10c4483267cc8a8d8.jpeg?w=1200&dpr=1.0",
+      "summary": "लद्दाख में कड़ाके की ठंड के बीच पहली बार सभी आठ हिल डेवलपमेंट काउंसिलों के चुनाव हो रहे हैं। 1.82 लाख मतदाता 95 क्षेत्रों में 266 उम्मीदवारों के लिए मतदान करेंगे। लद्दाख में कड़ाके की ठंड के बीच पहली बार सभी आठ हिल डेवलपमेंट काउंसिलों के लिए एक साथ मतदान हो रहा है। 1.82 लाख से अधिक मतदाता 95 निर्वाचन क्षेत्रों में 266 उम्मीदवारों की किस्मत का फैसला करेंगे।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "कड़ाके की ठंड भी नहीं रोक पाई मतदाताओं का जोश, 1.82 लाख मतदाता करेंगे 266 उम्मीदवारों की किस्मत का",
+          "summary": "लद्दाख में कड़ाके की ठंड के बीच पहली बार सभी आठ हिल डेवलपमेंट काउंसिलों के चुनाव हो रहे हैं। 1.82 लाख मतदाता 95 क्षेत्रों में 266 उम्मीदवारों के लिए मतदान करेंगे। लद्दाख में कड़ाके की ठंड के बीच पहली बार सभी आठ हिल डेवलपमेंट काउंसिलों के लिए एक साथ मतदान हो रहा है। 1.82 लाख से अधिक मतदाता 95 निर्वाचन क्षेत्रों में 266 उम्मीदवारों की किस्मत का फैसला करेंगे।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "केतु के नक्षत्र में मंगल का गोचर इन राशि वालों की बढ़ाएगा मुश्किलें, 19 दिसंबर तक रहना होगा सतर्क",
+      "url": "https://www.amarujala.com/photo-gallery/astrology/predictions/mangal-in-magha-nakshatra-these-three-zodiac-will-face-problems-till-22-december-2026-2026-12-03",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-04T05:44:44+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/01/28/mangal-gochar-2026_882fb9fb259c44502b57a7ab6b18383f.jpeg?w=1200&dpr=1.0",
+      "summary": "मंगल ग्रह 19 दिसंबर तक मघा नक्षत्र में स्थिर रहेगा। इसके बाद वह पूर्वाफाल्गुनी नक्षत्र में प्रवेश करेगा। यह गोचर कुछ राशियों के लिए चुनौतियां ला सकता है। Mangal In Magha Nakshatra 2026: मंगल इस समय मघा नक्षत्र में गोचर कर रहे हैं और 19 दिसंबर तक यहीं रहेंगे। इसके बाद वह पूर्वाफाल्गुनी नक्षत्र में प्रवेश करेंगे। केतु के नक्षत्र में मंगल का गोचर इन राशि वालों की बढ़ाएगा मुश्किलें, 19 दिसंबर तक रहना होगा सतर्क।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "केतु के नक्षत्र में मंगल का गोचर इन राशि वालों की बढ़ाएगा मुश्किलें, 19 दिसंबर तक रहना होगा सतर्क",
+          "summary": "मंगल ग्रह 19 दिसंबर तक मघा नक्षत्र में स्थिर रहेगा। इसके बाद वह पूर्वाफाल्गुनी नक्षत्र में प्रवेश करेगा। यह गोचर कुछ राशियों के लिए चुनौतियां ला सकता है। Mangal In Magha Nakshatra 2026: मंगल इस समय मघा नक्षत्र में गोचर कर रहे हैं और 19 दिसंबर तक यहीं रहेंगे। इसके बाद वह पूर्वाफाल्गुनी नक्षत्र में प्रवेश करेंगे। केतु के नक्षत्र में मंगल का गोचर इन राशि वालों की बढ़ाएगा मुश्किलें, 19 दिसंबर तक रहना होगा सतर्क।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "साल का आखिरी सूर्य गोचर इन राशि वालों के लिए रहेगा शुभ, करियर में मिलेंगे तरक्की के बड़े अवसर",
+      "url": "https://www.amarujala.com/photo-gallery/astrology/predictions/surya-dhanu-rashi-gochar-date-2026-and-positive-impact-on-zodiac-sign-2026-12-03",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-04T05:44:39+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/04/10/surya-gochar-2026_bf2b99af52f91793ea37a70ab1f48098.jpeg?w=1200&dpr=1.0",
+      "summary": "सूर्य देव जल्द ही धनु राशि में प्रवेश करेंगे। इस परिवर्तन के साथ खरमास की शुरुआत होगी। यह समय कुछ राशियों के लिए करियर में तरक्की का अवसर प्रदान करेगा। Surya Dhanu Rashi Gochar Date 2026: सूर्य देव जल्द ही गुरु की राशि धनु में प्रवेश करने वाले हैं। उनके इस राशि परिवर्तन के साथ खरमास शुरू हो जाएगा।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "साल का आखिरी सूर्य गोचर इन राशि वालों के लिए रहेगा शुभ, करियर में मिलेंगे तरक्की के बड़े अवसर",
+          "summary": "सूर्य देव जल्द ही धनु राशि में प्रवेश करेंगे। इस परिवर्तन के साथ खरमास की शुरुआत होगी। यह समय कुछ राशियों के लिए करियर में तरक्की का अवसर प्रदान करेगा। Surya Dhanu Rashi Gochar Date 2026: सूर्य देव जल्द ही गुरु की राशि धनु में प्रवेश करने वाले हैं। उनके इस राशि परिवर्तन के साथ खरमास शुरू हो जाएगा।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "वेनेजुएला के विपक्षी नेता गोंजालेज निर्वासन से लौटे, राष्ट्रपति चुनाव के विजेता माने गए थे",
+      "url": "https://www.amarujala.com/world/world-news-hindi-asia-pakistan-china-europe-us-uk-west-asia-politics-and-global-events-news-updates-in-hindi-2026-12-04",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-04T05:36:34+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0",
+      "summary": "वेनेजुएला के विपक्षी नेता एडुआर्डो गोंजालेज निर्वासन से लौट आए हैं। उन्हें पिछले राष्ट्रपति चुनाव के विजेता माना जाता था। उनकी वापसी देश की राजनीतिक स्थिति को प्रभावित करेगी। विश्व अपडेट: नासा के पूर्व ठेकेदार ने चुराया रोवर का पहिया, 2000 डॉलर में बेचने के लिए सोशल मीडिया पोस्ट डाला। वेनेजुएला के विपक्षी नेता गोंजालेज निर्वासन से लौटे, राष्ट्रपति चुनाव के विजेता माने गए थे।",
       "region": "Americas",
-      "language": "en",
-      "translations": {}
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "वेनेजुएला के विपक्षी नेता गोंजालेज निर्वासन से लौटे, राष्ट्रपति चुनाव के विजेता माने गए थे",
+          "summary": "वेनेजुएला के विपक्षी नेता एडुआर्डो गोंजालेज निर्वासन से लौट आए हैं। उन्हें पिछले राष्ट्रपति चुनाव के विजेता माना जाता था। उनकी वापसी देश की राजनीतिक स्थिति को प्रभावित करेगी। विश्व अपडेट: नासा के पूर्व ठेकेदार ने चुराया रोवर का पहिया, 2000 डॉलर में बेचने के लिए सोशल मीडिया पोस्ट डाला। वेनेजुएला के विपक्षी नेता गोंजालेज निर्वासन से लौटे, राष्ट्रपति चुनाव के विजेता माने गए थे।",
+          "region": "अमेरिका"
+        }
+      }
     },
     {
-      "title": "UN's Türk urges accountability for Israel ‘crimes against humanity’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-01T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/10-06-2026-UNICEF-Lebanon-01.jpg/image560x340cropped.jpg",
-      "summary": "UN human rights chief Volker Türk urged Israel to allow displaced Lebanese to return to their homes in the south. He alleged that forced displacement and other grave abuses likely constitute crimes against humanity. The call for accountability followed reports of widespread destruction in the region. UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-01T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/19-05-2025-UNOCHA-Yemen.jpg/image770x420cropped.jpg",
-      "summary": "UN Secretary-General António Guterres condemned arson attacks by Israeli settlers on two churches in the West Bank. The incidents targeted a church in Taybeh and another near Aboud. The attacks represent a significant escalation in violence against religious sites in the occupied territory. UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "At Least 5 Dead As Russian Ballistic Missiles, Drones Target Kyiv, Other Cities",
-      "url": "https://www.rferl.org/a/russia-launches-ballistic-missile-and-drone-attack-on-ukraine/33909093.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-12-01T11:19:42+00:00",
-      "image_url": "https://gdb.rferl.org/b5c55787-39e0-4029-9ad3-08df3eea91fd_cx2_cy11_cw97_w1200_h630.jpg",
-      "summary": "Russian ballistic missiles and drones struck Kyiv and other Ukrainian cities on December 1. At least five people died in the attack. The barrage occurred hours after President Volodymyr Zelenskyy warned of a possible major offensive. At least five people have been killed in a deadly barrage of Russian drones and ballistic missiles targeting Kyiv and other Ukrainian cities on December 1, hours after President Volodymyr Zelenskyy warned of a possible major attack.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Trump Deepens US Ties With Azerbaijan, Raising Regional Stakes",
-      "url": "https://www.rferl.org/a/trump-deepens-us-ties-with-azerbaijan-raising-regional-stakes/33908948.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-12-01T10:08:44+00:00",
-      "image_url": "https://gdb.rferl.org/3773d9dd-06c4-48d2-a457-9494debd39b2_cx5_cy1_cw94_w1200_h630.jpg",
-      "summary": "Donald Trump plans to upgrade US relations with Azerbaijan. The move ends annual waivers on decades-old restrictions for US assistance to Baku. This paves the way for long-term defense and strategic cooperation between the two nations. US President Donald Trump is preparing to substantially upgrade relations with Azerbaijan, ending the need for annual waivers of a decades-old restriction on US assistance to Baku and paving the way for long-term defense and strategic cooperation, the White House says.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Estonia Closes Russian Border Amid Allegations Of Sabotage Plot",
-      "url": "https://www.rferl.org/a/estonia-russia-border-closure-security/33908698.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-11-30T22:48:30+00:00",
-      "image_url": "https://gdb.rferl.org/a256b5ba-dab9-43d5-198f-08df407f9918_w1200_h630.jpg",
-      "summary": "Estonia closed its border with Russia for at least six months. Officials cited a foiled arson attack on a drone factory near Tallinn. Authorities accused Russian security services of ordering the plot. Moscow denied the allegations. The closure marks a significant escalation in regional security measures. Estonia is closing its border with Russia for at least six months following what officials said was a foiled arson attack on a drone factory near Tallinn.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "रोहित भगत होंगे नए सीईओ, कल्याण कृष्णमूर्ति का 10 साल का सफर खत्म; जानिए किसे मिली अंतरिम कमान",
-      "url": "https://www.amarujala.com/business/business-diary/major-leadership-transition-at-flipkart-rohit-bhagat-appointed-executive-chair-and-group-ceo-2026-12-03",
+      "title": "शुगर के मरीज सर्दियों में किन चीजों से बनाएं दूरी? जानें क्या खाना है फायदेमंद",
+      "url": "https://www.amarujala.com/photo-gallery/lifestyle/fitness/winter-diet-tips-for-diabetics-what-to-eat-and-avoid-to-control-blood-sugar-2026-12-04",
       "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-03T05:38:28+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/rohit-bahal_8e0d1530f21c3b7817dca2d8fbc98a2c.jpeg?w=1200&dpr=1.0",
-      "summary": "फ्लिपकार्ट समूह ने रोहित भगत को नया एग्जीक्यूटिव चेयर और सीईओ नियुक्त किया है। कल्याण कृष्णमूर्ति 4 दिसंबर 2026 को पद छोड़ेंगे। यह बदलाव कंपनी की अगली कमान के लिए तय किया गया है। ई-कॉमर्स दिग्गज फ्लिपकार्ट समूह में बड़ा फेरबदल हुआ है। रोहित भगत होंगे नए सीईओ, कल्याण कृष्णमूर्ति का 10 साल का सफर खत्म; जानिए किसे मिली अंतरिम कमान।",
+      "published_at": "2026-12-04T05:31:26+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/winter-diet-tips-for-diabetics_e97771d60e79a0ce713f427dc0f8bcc1.jpeg?w=1200&dpr=1.0",
+      "summary": "सर्दियों में मधुमेह रोगियों को खान-पान पर विशेष ध्यान देना चाहिए। मौसमी सब्जियों और फलों का सेवन फायदेमंद है। चीनी और प्रोसेस्ड फूड से दूरी बनाकर ब्लड शुगर नियंत्रित रखी जा सकती है। Winter Diet Tips for Diabetics: इस लेख में जानें ठंड के मौसम में ब्लड शुगर कंट्रोल रखने के लिए क्या खाएं, किन चीजों से परहेज करें, कौन-सी मौसमी सब्जियां और फल डाइट में शामिल करें।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "रोहित भगत होंगे नए सीईओ, कल्याण कृष्णमूर्ति का 10 साल का सफर खत्म; जानिए किसे मिली अंतरिम कमान",
-          "summary": "फ्लिपकार्ट समूह ने रोहित भगत को नया एग्जीक्यूटिव चेयर और सीईओ नियुक्त किया है। कल्याण कृष्णमूर्ति 4 दिसंबर 2026 को पद छोड़ेंगे। यह बदलाव कंपनी की अगली कमान के लिए तय किया गया है। ई-कॉमर्स दिग्गज फ्लिपकार्ट समूह में बड़ा फेरबदल हुआ है। रोहित भगत होंगे नए सीईओ, कल्याण कृष्णमूर्ति का 10 साल का सफर खत्म; जानिए किसे मिली अंतरिम कमान।",
+          "title": "शुगर के मरीज सर्दियों में किन चीजों से बनाएं दूरी? जानें क्या खाना है फायदेमंद",
+          "summary": "सर्दियों में मधुमेह रोगियों को खान-पान पर विशेष ध्यान देना चाहिए। मौसमी सब्जियों और फलों का सेवन फायदेमंद है। चीनी और प्रोसेस्ड फूड से दूरी बनाकर ब्लड शुगर नियंत्रित रखी जा सकती है। Winter Diet Tips for Diabetics: इस लेख में जानें ठंड के मौसम में ब्लड शुगर कंट्रोल रखने के लिए क्या खाएं, किन चीजों से परहेज करें, कौन-सी मौसमी सब्जियां और फल डाइट में शामिल करें।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "सर्दियों में पसीना न आने से लिवर-किडनी पर पड़ता है असर? जानें पूरी सच्चाई",
-      "url": "https://www.amarujala.com/photo-gallery/lifestyle/fitness/does-less-sweating-in-winter-cause-toxins-to-build-up-in-the-body-experts-explain-2026-12-03",
+      "title": "आईफोन डुओ vs गैलेक्सी जेड फोल्ड8: एपल ने सैमसंग को दी कड़ी टक्कर, बिक्री में 37% की बढ़त",
+      "url": "https://www.amarujala.com/technology/tech-diary/apple-iphone-duo-samsung-galaxy-z-fold8-foldable-smartphone-sales-competition-2026-12-04",
       "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-03T05:32:23+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/does-sweating-remove-toxins_1ad96dbd0265478db961dd740642c37e.jpeg?w=1200&dpr=1.0",
-      "summary": "सर्दियों में पसीना कम आना शरीर का प्राकृतिक प्रतिक्रिया है। यह लिवर या किडनी पर सीधा असर नहीं डालता। ठंड में शरीर ऊष्मा बनाए रखने के लिए पसीना कम करता है। जानें कि ठंड के मौसम में पसीना कम आने की वजह क्या है, इसका सेहत पर क्या असर पड़ता है और शरीर को स्वस्थ रखने के लिए किन बातों का ध्यान रखना चाहिए।",
+      "published_at": "2026-12-04T05:28:30+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/iphone-duo-vs-samsung_63119ab86ea55f4413fb2841020951c8.jpeg",
+      "summary": "एपल के आईफोन डुओ ने सैमसंग गैलेक्सी जेड फोल्ड8 को कड़ी टक्कर दी है। फोल्डेबल स्मार्टफोन बाजार में आईफोन डुओ की बिक्री में 37 प्रतिशत की बढ़ोतरी दर्ज की गई है। आईफोन डुओ vs गैलेक्सी जेड फोल्ड8: एपल ने सैमसंग को दी कड़ी टक्कर, बिक्री में 37% की बढ़त।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "सर्दियों में पसीना न आने से लिवर-किडनी पर पड़ता है असर? जानें पूरी सच्चाई",
-          "summary": "सर्दियों में पसीना कम आना शरीर का प्राकृतिक प्रतिक्रिया है। यह लिवर या किडनी पर सीधा असर नहीं डालता। ठंड में शरीर ऊष्मा बनाए रखने के लिए पसीना कम करता है। जानें कि ठंड के मौसम में पसीना कम आने की वजह क्या है, इसका सेहत पर क्या असर पड़ता है और शरीर को स्वस्थ रखने के लिए किन बातों का ध्यान रखना चाहिए।",
+          "title": "आईफोन डुओ vs गैलेक्सी जेड फोल्ड8: एपल ने सैमसंग को दी कड़ी टक्कर, बिक्री में 37% की बढ़त",
+          "summary": "एपल के आईफोन डुओ ने सैमसंग गैलेक्सी जेड फोल्ड8 को कड़ी टक्कर दी है। फोल्डेबल स्मार्टफोन बाजार में आईफोन डुओ की बिक्री में 37 प्रतिशत की बढ़ोतरी दर्ज की गई है। आईफोन डुओ vs गैलेक्सी जेड फोल्ड8: एपल ने सैमसंग को दी कड़ी टक्कर, बिक्री में 37% की बढ़त।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "'हिंदू को बीफ खिलाया, धर्म बदलने का दबाव बनाया', जमात सांसद के बयान से तारिक रहमान सरकार घिरी",
-      "url": "https://hindi.news18.com/world/south-asia-bangladesh-jamaat-mp-amir-hamza-beef-hindu-conversion-pressure-controversy-11029335.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-03T05:28:54+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-mp-2026-12-7ac363479c680285192b9fb7cd71fd9f-1200x800.jpg",
-      "summary": "बांग्लादेश के जमात सांसद आमिर हमजा ने हिंदू को धर्म बदलने के दबाव का आरोप स्वीकार किया। उन्होंने बाद में माफी मांगी और कहा कि बात बढ़ा-चढ़ाकर पेश की गई। सरकार अब इस मामले में घिरी हुई है। बांग्लादेश में हिंदू अल्पसंख्यकों के खिलाफ अत्याचार कोई नई बात नहीं है. अब बांग्लादेश के एक सांसद ने यह कबूल कर लिया है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'हिंदू को बीफ खिलाया, धर्म बदलने का दबाव बनाया', जमात सांसद के बयान से तारिक रहमान सरकार घिरी",
-          "summary": "बांग्लादेश के जमात सांसद आमिर हमजा ने हिंदू को धर्म बदलने के दबाव का आरोप स्वीकार किया। उन्होंने बाद में माफी मांगी और कहा कि बात बढ़ा-चढ़ाकर पेश की गई। सरकार अब इस मामले में घिरी हुई है। बांग्लादेश में हिंदू अल्पसंख्यकों के खिलाफ अत्याचार कोई नई बात नहीं है. अब बांग्लादेश के एक सांसद ने यह कबूल कर लिया है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "भारत में 28% नौकरियों में बड़े फेरबदल की आशंका; डेटा एंट्री और प्रशासनिक कार्यों पर अधिक खतरा",
-      "url": "https://www.amarujala.com/business/business-diary/ai-disruption-ahead-data-entry-clerks-and-admin-assistants-face-steepest-cuts-2026-12-03",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-03T05:27:11+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/ai-impact-on-job-market_61682dc88cc33f6abacf30cbdb629ca4.jpeg?w=1200&dpr=1.0",
-      "summary": "वर्ल्ड इकोनॉमिक फोरम की रिपोर्ट के अनुसार भारत में अगले पांच वर्षों में 28% नौकरियां बदलेंगी। डेटा एंट्री और प्रशासनिक कार्यों पर सबसे अधिक असर पड़ेगा। यह बदलाव तकनीकी प्रगति के कारण हो रहा है। वर्ल्ड इकोनॉमिक फोरम (WEF) की नई रिपोर्ट के अनुसार, भारत में अगले पांच वर्षों में 28% नौकरियां बदलने जा रही हैं। भारत में 28% नौकरियों में बड़े फेरबदल की आशंका; डेटा एंट्री और प्रशासनिक कार्यों पर अधिक खतरा।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भारत में 28% नौकरियों में बड़े फेरबदल की आशंका; डेटा एंट्री और प्रशासनिक कार्यों पर अधिक खतरा",
-          "summary": "वर्ल्ड इकोनॉमिक फोरम की रिपोर्ट के अनुसार भारत में अगले पांच वर्षों में 28% नौकरियां बदलेंगी। डेटा एंट्री और प्रशासनिक कार्यों पर सबसे अधिक असर पड़ेगा। यह बदलाव तकनीकी प्रगति के कारण हो रहा है। वर्ल्ड इकोनॉमिक फोरम (WEF) की नई रिपोर्ट के अनुसार, भारत में अगले पांच वर्षों में 28% नौकरियां बदलने जा रही हैं। भारत में 28% नौकरियों में बड़े फेरबदल की आशंका; डेटा एंट्री और प्रशासनिक कार्यों पर अधिक खतरा।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "Matcha से Boba Tea तक, इन 5 ड्रिंक्स के दीवाने हुए Gen Z, जानें घर पर बनाने का तरीका",
-      "url": "https://www.amarujala.com/photo-gallery/lifestyle/healthy-food/year-ender-2026-top-5-trending-drinks-among-gen-z-from-matcha-to-boba-tea-2026-12-03",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-03T05:21:38+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/year-ender-2026-trending-drinks_f8dcca8ff3fb379a91751fd7db0f1876.jpeg?w=1200&dpr=1.0",
-      "summary": "2026 में Gen Z ने मैचा, बोबा टी और यूबे लैटे जैसे पेय को स्टाइल का हिस्सा बनाया है। ये ड्रिंक्स अब सिर्फ प्यास बुझाने का जरिया नहीं बनीं। युवा इनसे अपनी पसंद जाहिर कर रहे हैं। साल 2026 ने साबित कर दिया कि युवाओं के लिए अब ड्रिंक सिर्फ प्यास बुझाने का जरिया नहीं, बल्कि स्वाद, स्टाइल और अपनी पसंद जाहिर करने का एक नया तरीका बन चुकी है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "Matcha से Boba Tea तक, इन 5 ड्रिंक्स के दीवाने हुए Gen Z, जानें घर पर बनाने का तरीका",
-          "summary": "2026 में Gen Z ने मैचा, बोबा टी और यूबे लैटे जैसे पेय को स्टाइल का हिस्सा बनाया है। ये ड्रिंक्स अब सिर्फ प्यास बुझाने का जरिया नहीं बनीं। युवा इनसे अपनी पसंद जाहिर कर रहे हैं। साल 2026 ने साबित कर दिया कि युवाओं के लिए अब ड्रिंक सिर्फ प्यास बुझाने का जरिया नहीं, बल्कि स्वाद, स्टाइल और अपनी पसंद जाहिर करने का एक नया तरीका बन चुकी है।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "कौन लोग और कैसे बनवा सकते हैं आयुष्मान कार्ड? यहां जानें सबकुछ",
-      "url": "https://www.amarujala.com/photo-gallery/utility/ayushman-card-eligibility-who-is-eligible-for-ayushman-card-how-to-apply-for-this-card-2026-12-03",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-03T05:19:43+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/08/20/ayushman-card-new_84c1c4f4c717f10cb571752636ab4ed7.jpeg?w=1200&dpr=1.0",
-      "summary": "आयुष्मान कार्ड के जरिए सालाना पांच लाख रुपये तक का मुफ्त इलाज मिलता है। आवेदन ऑनलाइन और ऑफलाइन दोनों तरीकों से किया जा सकता है। यह योजना गरीब परिवारों के लिए स्वास्थ्य सुरक्षा का एक महत्वपूर्ण साधन है। आयुष्मान कार्ड बनवाकर आप सालाना 5 लाख रुपये तक का मुफ्त इलाज करवा सकते हैं आयुष्मान कार्ड के लिए ऑनलाइन और ऑफलाइन दोनों तरीकों से आवेदन किया जा सकता है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कौन लोग और कैसे बनवा सकते हैं आयुष्मान कार्ड? यहां जानें सबकुछ",
-          "summary": "आयुष्मान कार्ड के जरिए सालाना पांच लाख रुपये तक का मुफ्त इलाज मिलता है। आवेदन ऑनलाइन और ऑफलाइन दोनों तरीकों से किया जा सकता है। यह योजना गरीब परिवारों के लिए स्वास्थ्य सुरक्षा का एक महत्वपूर्ण साधन है। आयुष्मान कार्ड बनवाकर आप सालाना 5 लाख रुपये तक का मुफ्त इलाज करवा सकते हैं आयुष्मान कार्ड के लिए ऑनलाइन और ऑफलाइन दोनों तरीकों से आवेदन किया जा सकता है।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "हुआंग ने अमेरिकी सांसदों से बोला झूठ?: एलिस से रिश्ते पर सीईओ से उलट एनवीडिया के वकील के बयान",
-      "url": "https://www.amarujala.com/world/nvidia-top-lawyer-contradicts-ceo-jensen-huang-testimony-in-alice-huang-china-connection-case-2026-12-03",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-03T05:09:41+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/06/02/enavadaya-ka-saiio-janasana-haaaga_fcfd76fcabfe1e4f5625c28a83d5f124.jpeg?w=1200&dpr=1.0",
-      "summary": "जेनसन हुआंग पर अमेरिकी सांसदों को गुमराह करने का आरोप लगा है। एलिस से उनके संबंधों के सवाल पर वकील का बयान सीईओ के विपरीत निकला। चीन कनेक्शन के मुद्दे पर संसद की जांच सख्त होती जा रही है। जेनसन हुआंग की बढ़ीं मुश्किलें: एलिस से संबंधों पर सांसदों को गुमराह किया? चीन कनेक्शन पर यूएस संसद सख्त। हुआंग ने अमेरिकी सांसदों से बोला झूठ?: एलिस से रिश्ते पर सीईओ से उलट एनवीडिया के वकील के बयान।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "हुआंग ने अमेरिकी सांसदों से बोला झूठ?: एलिस से रिश्ते पर सीईओ से उलट एनवीडिया के वकील के बयान",
-          "summary": "जेनसन हुआंग पर अमेरिकी सांसदों को गुमराह करने का आरोप लगा है। एलिस से उनके संबंधों के सवाल पर वकील का बयान सीईओ के विपरीत निकला। चीन कनेक्शन के मुद्दे पर संसद की जांच सख्त होती जा रही है। जेनसन हुआंग की बढ़ीं मुश्किलें: एलिस से संबंधों पर सांसदों को गुमराह किया? चीन कनेक्शन पर यूएस संसद सख्त। हुआंग ने अमेरिकी सांसदों से बोला झूठ?: एलिस से रिश्ते पर सीईओ से उलट एनवीडिया के वकील के बयान।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "ताल ठोकने तक सीमित मक्का समझौता?: सऊदी पर हमले जारी, तीन महीने बाद भी हूतियों को धमकी ही दे पा रहा",
-      "url": "https://www.amarujala.com/world/is-the-mecca-agreement-just-a-show-pakistan-still-threatens-houthis-as-saudi-arabia-faces-attacks-2026-12-03",
+      "title": "'हम भारत के लोग' से लेकर विकसित भारत तक... लोकमंथन में पीएम मोदी ने रखे चार बड़े विचार",
+      "url": "https://www.amarujala.com/rajasthan/jaipur/pm-modi-lokmanthan-programme-jaipur-rajasthan-address-on-women-reservation-and-empowerment-2026-12-04",
       "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-03T05:08:25+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/pakasatana-ka-rakashha-matara-khavaja-aasafa_d8a26035369ba8695417b9eede2c1edb.jpeg?w=1200&dpr=1.0",
-      "summary": "मक्का समझौते के तीन महीने बाद भी सऊदी अरब पर हूती हमले जारी हैं। पाकिस्तान अब केवल धमकियां दे पा रहा है। समझौता अब ताल ठोकने तक सीमित रह गया है और स्थिति स्थिर नहीं हुई। ताल ठोकने तक सीमित मक्का समझौता?: तीन महीने बाद भी हूतियों को धमकी ही दे पा रहा पाकिस्तान, सऊदी पर हमले जारी। ताल ठोकने तक सीमित मक्का समझौता?: सऊदी पर हमले जारी, तीन महीने बाद भी हूतियों को धमकी ही दे पा रहा।",
+      "published_at": "2026-12-04T05:13:33+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/parathhanamatara-narathara-matha_f2eb16e385ef66b68cf89d629753655d.jpeg?w=1200&dpr=1.0",
+      "summary": "नरेंद्र मोदी ने जयपुर में लोकमंथन कार्यक्रम के लिए संदेश जारी किया। उन्होंने राजस्थान की वीरता और सांस्कृतिक विरासत की सराहना की। मोदी ने विकसित भारत के निर्माण के अपने चार प्रमुख विचार भी रखे। प्रधानमंत्री नरेंद्र मोदी ने जयपुर में आयोजित लोकमंथन कार्यक्रम के लिए अपने संदेश में राजस्थान की वीरता, बलिदान और सांस्कृतिक विरासत की सराहना की।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'हम भारत के लोग' से लेकर विकसित भारत तक... लोकमंथन में पीएम मोदी ने रखे चार बड़े विचार",
+          "summary": "नरेंद्र मोदी ने जयपुर में लोकमंथन कार्यक्रम के लिए संदेश जारी किया। उन्होंने राजस्थान की वीरता और सांस्कृतिक विरासत की सराहना की। मोदी ने विकसित भारत के निर्माण के अपने चार प्रमुख विचार भी रखे। प्रधानमंत्री नरेंद्र मोदी ने जयपुर में आयोजित लोकमंथन कार्यक्रम के लिए अपने संदेश में राजस्थान की वीरता, बलिदान और सांस्कृतिक विरासत की सराहना की।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "इटली के राजदूत हुए प्रधानमंत्री के मुरीद, सरकार की किन योजनाओं को बताया खास?",
+      "url": "https://www.amarujala.com/india-news/italian-ambassador-praises-pm-modi-says-he-has-given-india-direction-global-recognition-2026-12-04",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-04T05:08:42+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/10/15/paema-matha_ca27996e117135c6bbad2ffb4454164a.jpeg?w=1200&dpr=1.0",
+      "summary": "इटली के राजदूत ने नरेंद्र मोदी को दूरदर्शी नेता बताया। उन्होंने भारतीय सरकार की कुछ योजनाओं को विशेष रूप से प्रशंसित किया। यह टिप्पणी दोनों देशों के बीच बढ़ते राजनयिक संबंधों के संदर्भ में आई। 'पीएम मोदी दूरदर्शी नेता हैं': इटली के राजदूत हुए प्रधानमंत्री के मुरीद, सरकार की किन योजनाओं को बताया खास।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "इटली के राजदूत हुए प्रधानमंत्री के मुरीद, सरकार की किन योजनाओं को बताया खास?",
+          "summary": "इटली के राजदूत ने नरेंद्र मोदी को दूरदर्शी नेता बताया। उन्होंने भारतीय सरकार की कुछ योजनाओं को विशेष रूप से प्रशंसित किया। यह टिप्पणी दोनों देशों के बीच बढ़ते राजनयिक संबंधों के संदर्भ में आई। 'पीएम मोदी दूरदर्शी नेता हैं': इटली के राजदूत हुए प्रधानमंत्री के मुरीद, सरकार की किन योजनाओं को बताया खास।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "अमेरिका में चीनी कारों पर लग सकती है रोक: चार सांसदों ने 2027 के नए बिल पर जताई सहमति, क्या है नया",
+      "url": "https://www.amarujala.com/automobiles/us-moves-block-chinese-cars-under-new-2027-security-bill-2026-12-04",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-04T04:57:53+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/cana-kara-para-amaraka-shakaja_2bdb343be370fa6843c7731d886d1ff7.jpeg?w=1200&dpr=1.0",
+      "summary": "चार अमेरिकी सांसदों ने चीनी वाहनों पर प्रतिबंध के बिल पर सहमति जताई। 2027 से सॉफ्टवेयर और 2030 से कनेक्टेड-व्हीकल हार्डवेयर पर रोक लगने का प्रस्ताव है। यह कदम सुरक्षा चिंताओं को देखते हुए उठाया गया है। अमेरिका में चीनी कारों पर प्रतिबंध की तैयारी है। चार सांसदों ने बिल पर सहमति जताई गई है। 2027 से सॉफ्टवेयर पर रोक का प्रस्ताव रखा गया है।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अमेरिका में चीनी कारों पर लग सकती है रोक: चार सांसदों ने 2027 के नए बिल पर जताई सहमति, क्या है नया",
+          "summary": "चार अमेरिकी सांसदों ने चीनी वाहनों पर प्रतिबंध के बिल पर सहमति जताई। 2027 से सॉफ्टवेयर और 2030 से कनेक्टेड-व्हीकल हार्डवेयर पर रोक लगने का प्रस्ताव है। यह कदम सुरक्षा चिंताओं को देखते हुए उठाया गया है। अमेरिका में चीनी कारों पर प्रतिबंध की तैयारी है। चार सांसदों ने बिल पर सहमति जताई गई है। 2027 से सॉफ्टवेयर पर रोक का प्रस्ताव रखा गया है।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "काला सागर संघर्षों में अबतक 20 भारतीय नाविकों की मौत, समुद्री सुरक्षा के लिए भारत ने उठाई आवाज",
+      "url": "https://www.amarujala.com/world/west-asia-20-indian-sailors-have-died-so-far-black-sea-conflicts-india-raises-voice-for-maritime-security-2026-12-04",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-04T04:46:34+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/pa-harasha-sayakata-rashhatara-ma-bharata-ka-sathaya-paratanathha_8bf98e037d27544507767565f720b69b.jpeg?w=1200&dpr=1.0",
+      "summary": "काला सागर क्षेत्र के संघर्षों में अब तक 20 भारतीय नाविकों की मौत हुई है। भारत ने समुद्री सुरक्षा को लेकर अपनी चिंता व्यक्त की है। यह क्षेत्र जहाजों के लिए खतरनाक बन गया है। पश्चिम एशिया: काला सागर संघर्षों में अबतक 20 भारतीय नाविकों की मौत, समुद्री सुरक्षा के लिए भारत ने उठाई आवाज।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "काला सागर संघर्षों में अबतक 20 भारतीय नाविकों की मौत, समुद्री सुरक्षा के लिए भारत ने उठाई आवाज",
+          "summary": "काला सागर क्षेत्र के संघर्षों में अब तक 20 भारतीय नाविकों की मौत हुई है। भारत ने समुद्री सुरक्षा को लेकर अपनी चिंता व्यक्त की है। यह क्षेत्र जहाजों के लिए खतरनाक बन गया है। पश्चिम एशिया: काला सागर संघर्षों में अबतक 20 भारतीय नाविकों की मौत, समुद्री सुरक्षा के लिए भारत ने उठाई आवाज।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "लीबिया ने बांग्लादेशी नागरिकों पर लगाया बैन, मुस्लिम देश में नहीं मिलेगी एंट्री, किस बात की मिली",
+      "url": "https://hindi.news18.com/world/rest-of-world-why-libya-ban-entry-of-bangladesh-citizen-over-migrant-crisis-europe-11031732.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-04T04:44:27+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-24-2026-12-d29c2227a98a1b0abf3a037fa802937b-1200x800.jpg",
+      "summary": "लीबिया की बेनगाजी सरकार ने बांग्लादेशी नागरिकों के प्रवेश पर रोक लगाई है। यह प्रतिबंध जमीन, समुद्र और हवाई मार्गों पर लागू होगा। राजनयिकों और मंजूरी प्राप्त मेडिकल कर्मचारियों को इससे छूट दी गई है। लीबिया की बेनगाजी स्थित सरकार ने बांग्लादेशी नागरिकों के देश में प्रवेश पर रोक लगा दी है. यह प्रतिबंध जमीन, समुद्र और हवाई रास्ते से आने वालों पर लागू होगा.",
       "region": "Middle East & Africa",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "ताल ठोकने तक सीमित मक्का समझौता?: सऊदी पर हमले जारी, तीन महीने बाद भी हूतियों को धमकी ही दे पा रहा",
-          "summary": "मक्का समझौते के तीन महीने बाद भी सऊदी अरब पर हूती हमले जारी हैं। पाकिस्तान अब केवल धमकियां दे पा रहा है। समझौता अब ताल ठोकने तक सीमित रह गया है और स्थिति स्थिर नहीं हुई। ताल ठोकने तक सीमित मक्का समझौता?: तीन महीने बाद भी हूतियों को धमकी ही दे पा रहा पाकिस्तान, सऊदी पर हमले जारी। ताल ठोकने तक सीमित मक्का समझौता?: सऊदी पर हमले जारी, तीन महीने बाद भी हूतियों को धमकी ही दे पा रहा।",
+          "title": "लीबिया ने बांग्लादेशी नागरिकों पर लगाया बैन, मुस्लिम देश में नहीं मिलेगी एंट्री, किस बात की मिली",
+          "summary": "लीबिया की बेनगाजी सरकार ने बांग्लादेशी नागरिकों के प्रवेश पर रोक लगाई है। यह प्रतिबंध जमीन, समुद्र और हवाई मार्गों पर लागू होगा। राजनयिकों और मंजूरी प्राप्त मेडिकल कर्मचारियों को इससे छूट दी गई है। लीबिया की बेनगाजी स्थित सरकार ने बांग्लादेशी नागरिकों के देश में प्रवेश पर रोक लगा दी है. यह प्रतिबंध जमीन, समुद्र और हवाई रास्ते से आने वालों पर लागू होगा.",
           "region": "मध्य पूर्व और अफ्रीका"
         }
       }
     },
     {
-      "title": "अब महाराष्ट्र साइबर ने कॉमेडियन के खिलाफ दर्ज किया केस, जांच के घेरे में वीडियो शेयर करने वाले",
-      "url": "https://www.amarujala.com/entertainment/bhuvan-bam-in-trouble-booked-by-maharashtra-cyber-over-alleged-obscene-remarks-2026-12-03",
+      "title": "भव्य सेट और शानदार संगीत के बीच फीकी पड़ी श्रद्धा कपूर की अदाकारी, धीमी कहानी ने किया निराश",
+      "url": "https://www.amarujala.com/entertainment/movie-review/eetha-movie-review-and-rating-in-hindi-starring-shraddha-kapoor-as-vithabai-narayangaonkar-with-randeep-hooda-2026-12-04",
       "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-03T05:08:13+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/bhavana-bma_4da153e221273f9c47af39102fabeed8.jpeg?w=1200&dpr=1.0",
-      "summary": "महाराष्ट्र साइबर ने कॉमेडियन भुवन बाम के खिलाफ केस दर्ज किया है। जांच एजेंसी विवादित वीडियो के अपलोडर की पहचान करने की कोशिश में है। वीडियो शेयर करने वालों को भी जांच के घेरे में लिया गया है। भुवन बाम के मामले में महाराष्ट्र साइबर भी हरकत में आई है। जांच एजेंसी अब इस बात की भी जांच करेगी कि विवादित वीडियो किसने अपलोड किया।",
+      "published_at": "2026-12-04T04:31:20+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/falma-iitha-ravaya_514dcbf5dc58e43d6950667d7b9ec5a1.jpeg?w=1200&dpr=1.0",
+      "summary": "फिल्म 'ईठा' रिलीज हुई है। श्रद्धा कपूर और रणदीप हुड्डा मुख्य भूमिकाओं में हैं। भव्य सेट और अच्छा संगीत है, लेकिन अदाकारी फीकी रही। धीमी कहानी दर्शकों को निराश कर रही है। फिल्म 'ईठा' आज सिनेमाघरों में रिलीज हो चुकी है। फिल्म दिखने में भव्य है और इसका संगीत भी अच्छा है, लेकिन जिस तमाशा और लावणी की दुनिया को दिखाने का मौका था, ।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "अब महाराष्ट्र साइबर ने कॉमेडियन के खिलाफ दर्ज किया केस, जांच के घेरे में वीडियो शेयर करने वाले",
-          "summary": "महाराष्ट्र साइबर ने कॉमेडियन भुवन बाम के खिलाफ केस दर्ज किया है। जांच एजेंसी विवादित वीडियो के अपलोडर की पहचान करने की कोशिश में है। वीडियो शेयर करने वालों को भी जांच के घेरे में लिया गया है। भुवन बाम के मामले में महाराष्ट्र साइबर भी हरकत में आई है। जांच एजेंसी अब इस बात की भी जांच करेगी कि विवादित वीडियो किसने अपलोड किया।",
+          "title": "भव्य सेट और शानदार संगीत के बीच फीकी पड़ी श्रद्धा कपूर की अदाकारी, धीमी कहानी ने किया निराश",
+          "summary": "फिल्म 'ईठा' रिलीज हुई है। श्रद्धा कपूर और रणदीप हुड्डा मुख्य भूमिकाओं में हैं। भव्य सेट और अच्छा संगीत है, लेकिन अदाकारी फीकी रही। धीमी कहानी दर्शकों को निराश कर रही है। फिल्म 'ईठा' आज सिनेमाघरों में रिलीज हो चुकी है। फिल्म दिखने में भव्य है और इसका संगीत भी अच्छा है, लेकिन जिस तमाशा और लावणी की दुनिया को दिखाने का मौका था, ।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "जिस इमरान को जेल में डाला, अब उसी के आगे झुकेंगे मुनीर? पाकिस्तान में पर्दे के पीछे नया खेल",
-      "url": "https://hindi.news18.com/world/pakistan-imran-khan-asim-munir-secret-talks-pakistan-political-deal-province-division-11029270.html",
+      "title": "आज इन छह भर्तियों के फॉर्म भरने की आखिरी तारीख, रेलवे से लेकर यूपीएससी तक में मौका",
+      "url": "https://www.amarujala.com/photo-gallery/jobs/government-jobs/government-jobs-last-date-today-apply-for-6-recruitments-before-december-4-2026-2026-12-04",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-04T04:25:22+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/08/12/last-date-aakhara-maka-atama-tatha_4ebdecef0f79bbc1b09b829022af9124.jpeg?w=1200&dpr=1.0",
+      "summary": "आज छह भर्तियों के फॉर्म भरने की अंतिम तिथि है। JKSSB, NSPCL, UPSC, MBSPSU, रेलवे और UPPSC शामिल हैं। कुछ पदों के लिए शुल्क और दस्तावेज जमा करने की अलग समय-सीमा है। उम्मीदवारों को तुरंत आवेदन करना चाहिए। कुछ भर्तियों में शुल्क भुगतान और दस्तावेज जमा करने की अलग समय-सीमा भी है। अपनी पसंद की नौकरी का फॉर्म तुरंत भर दें।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "आज इन छह भर्तियों के फॉर्म भरने की आखिरी तारीख, रेलवे से लेकर यूपीएससी तक में मौका",
+          "summary": "आज छह भर्तियों के फॉर्म भरने की अंतिम तिथि है। JKSSB, NSPCL, UPSC, MBSPSU, रेलवे और UPPSC शामिल हैं। कुछ पदों के लिए शुल्क और दस्तावेज जमा करने की अलग समय-सीमा है। उम्मीदवारों को तुरंत आवेदन करना चाहिए। कुछ भर्तियों में शुल्क भुगतान और दस्तावेज जमा करने की अलग समय-सीमा भी है। अपनी पसंद की नौकरी का फॉर्म तुरंत भर दें।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "भारत बॉर्डर के पास बांग्लादेश आर्मी पर हमला, सेना का 1 जवान मारा गया, 6 लोग लापता",
+      "url": "https://hindi.news18.com/world/south-asia-attack-on-bangladesh-army-near-india-myanmar-border-one-soldier-killed-6-missing-kuki-chin-national-front-11031618.html",
       "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-03T05:01:48+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/imran-khan-pakistan-asim-munir-2026-12-ab6ddc8db9f399c2948140bd7fc76ab8-1200x800.jpg",
-      "summary": "पाकिस्तान में सेना प्रमुख असीम मुनीर और पीटीआई के बीच गुप्त बातचीत चल रही है। सेना को प्रांतों को छोटे हिस्सों में बांटने की योजना के लिए पार्टी का समर्थन चाहिए। बदले में इमरान खान की रिहाई और खैबर पख्तूनख्वा में सरकार की बहाली मांगी जा रही है। पाकिस्तान में सेना प्रमुख असीम मुनीर और इमरान खान की पार्टी PTI के बीच पर्दे के पीछे बातचीत चलने की खबर है.",
+      "published_at": "2026-12-04T04:09:25+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-army-1-2026-12-18b9123973af4e75933aab7723715d8c-1200x800.jpg",
+      "summary": "बांग्लादेश के दक्षिण-पूर्वी पहाड़ी इलाके में सुरक्षा बलों पर हमला हुआ। सेना के एक जवान की मौत हुई। छह लोग लापता हैं। बांग्लादेशी सेना ने तलाश अभियान शुरू किया है। KNF और UPDF को जिम्मेदार बताया गया। बांग्लादेश के दक्षिण-पूर्वी पहाड़ी इलाके में सुरक्षा बलों पर घात लगाकर किए गए हमले में सेना के एक जवान की मौत हो गई.",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "जिस इमरान को जेल में डाला, अब उसी के आगे झुकेंगे मुनीर? पाकिस्तान में पर्दे के पीछे नया खेल",
-          "summary": "पाकिस्तान में सेना प्रमुख असीम मुनीर और पीटीआई के बीच गुप्त बातचीत चल रही है। सेना को प्रांतों को छोटे हिस्सों में बांटने की योजना के लिए पार्टी का समर्थन चाहिए। बदले में इमरान खान की रिहाई और खैबर पख्तूनख्वा में सरकार की बहाली मांगी जा रही है। पाकिस्तान में सेना प्रमुख असीम मुनीर और इमरान खान की पार्टी PTI के बीच पर्दे के पीछे बातचीत चलने की खबर है.",
+          "title": "भारत बॉर्डर के पास बांग्लादेश आर्मी पर हमला, सेना का 1 जवान मारा गया, 6 लोग लापता",
+          "summary": "बांग्लादेश के दक्षिण-पूर्वी पहाड़ी इलाके में सुरक्षा बलों पर हमला हुआ। सेना के एक जवान की मौत हुई। छह लोग लापता हैं। बांग्लादेशी सेना ने तलाश अभियान शुरू किया है। KNF और UPDF को जिम्मेदार बताया गया। बांग्लादेश के दक्षिण-पूर्वी पहाड़ी इलाके में सुरक्षा बलों पर घात लगाकर किए गए हमले में सेना के एक जवान की मौत हो गई.",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "यूपी पीजीटी भर्ती 2026 की सिटी स्लिप जारी: 2607 पदों के लिए 15 दिसंबर से परीक्षा; ऐसे करें डाउनलोड",
-      "url": "https://www.amarujala.com/jobs/government-jobs/upessc-up-pgt-exam-city-slip-2026-released-check-exam-city-for-december-15-16-exam-2026-12-03",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-03T04:57:23+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2025/09/03/city-slip-exam-city-slip_dad2f7331528a5966a8291b1e149c03a.jpeg?w=1200&dpr=1.0",
-      "summary": "उत्तर प्रदेश में पीजीटी भर्ती परीक्षा 15 और 16 दिसंबर को होगी। आयोग ने 2607 पदों के लिए परीक्षा शहर की सूचना पर्ची जारी कर दी है। अभ्यर्थी अब अपनी सिटी स्लिप डाउनलोड कर सकते हैं। उत्तर प्रदेश में पीजीटी भर्ती परीक्षा की तैयारी कर रहे अभ्यर्थियों के लिए अहम खबर है। आयोग ने परीक्षा शहर की सूचना पर्ची जारी कर दी है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "यूपी पीजीटी भर्ती 2026 की सिटी स्लिप जारी: 2607 पदों के लिए 15 दिसंबर से परीक्षा; ऐसे करें डाउनलोड",
-          "summary": "उत्तर प्रदेश में पीजीटी भर्ती परीक्षा 15 और 16 दिसंबर को होगी। आयोग ने 2607 पदों के लिए परीक्षा शहर की सूचना पर्ची जारी कर दी है। अभ्यर्थी अब अपनी सिटी स्लिप डाउनलोड कर सकते हैं। उत्तर प्रदेश में पीजीटी भर्ती परीक्षा की तैयारी कर रहे अभ्यर्थियों के लिए अहम खबर है। आयोग ने परीक्षा शहर की सूचना पर्ची जारी कर दी है।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "10 साल के बच्चे के पेट से निकला कंकाल, डॉक्टर भी रह गए हैरान, खुला हैरान करने वाला राज",
-      "url": "https://www.amarujala.com/bizarre-news/10-year-old-boys-stomach-surgery-reveals-rare-condition-news-goes-viral-2026-12-03",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-03T04:51:53+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/bcaca-ka-pata-ma-mal-hadadaya-bl-oura-nakhana_c1814dc840d18ab35e4dbc23905c6317.jpeg?w=1200&dpr=1.0",
-      "summary": "पाकिस्तान में 10 साल के बच्चे के पेट से सर्जरी के दौरान 14 सेंटीमीटर लंबा अधूरा कंकाल निकला। डॉक्टरों ने इस दुर्लभ स्थिति को फीटस इन फीटू नाम दिया। बच्चे की जांच में यह असामान्य स्थिति सामने आई। पाकिस्तान में 10 साल के बच्चे के पेट से सर्जरी के दौरान 14 सेंटीमीटर लंबा अधूरा कंकाल निकाला गया। जांच में फीटस इन फीटू नाम की दुर्लभ स्थिति का पता चला।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "10 साल के बच्चे के पेट से निकला कंकाल, डॉक्टर भी रह गए हैरान, खुला हैरान करने वाला राज",
-          "summary": "पाकिस्तान में 10 साल के बच्चे के पेट से सर्जरी के दौरान 14 सेंटीमीटर लंबा अधूरा कंकाल निकला। डॉक्टरों ने इस दुर्लभ स्थिति को फीटस इन फीटू नाम दिया। बच्चे की जांच में यह असामान्य स्थिति सामने आई। पाकिस्तान में 10 साल के बच्चे के पेट से सर्जरी के दौरान 14 सेंटीमीटर लंबा अधूरा कंकाल निकाला गया। जांच में फीटस इन फीटू नाम की दुर्लभ स्थिति का पता चला।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "क्या 8 घंटे सोने के बाद भी शरीर को नहीं मिल रहा पूरा आराम? ऐसे पहचानें",
-      "url": "https://www.amarujala.com/photo-gallery/lifestyle/fitness/why-do-you-still-feel-tired-after-8-hours-of-sleep-signs-your-body-isn-t-getting-enough-rest-2026-12-03",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-03T04:49:26+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/causes-of-morning-fatigue_da4752f6703a7a9ea1fbdb29e3a8cfcf.jpeg?w=1200&dpr=1.0",
-      "summary": "आठ घंटे की नींद के बाद भी सुबह थकान और कमजोरी महसूस हो सकती है। यह संकेत है कि शरीर को पर्याप्त आराम नहीं मिल रहा। ऐसे लक्षणों को पहचानकर नींद की गुणवत्ता पर ध्यान देना ज़रूरी है। Signs Your Body Isn't Getting Enough Rest: इस लेख में जानें कि 8 घंटे की नींद लेने के बाद भी सुबह थकान, सुस्ती और कमजोरी क्यों महसूस होती है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "क्या 8 घंटे सोने के बाद भी शरीर को नहीं मिल रहा पूरा आराम? ऐसे पहचानें",
-          "summary": "आठ घंटे की नींद के बाद भी सुबह थकान और कमजोरी महसूस हो सकती है। यह संकेत है कि शरीर को पर्याप्त आराम नहीं मिल रहा। ऐसे लक्षणों को पहचानकर नींद की गुणवत्ता पर ध्यान देना ज़रूरी है। Signs Your Body Isn't Getting Enough Rest: इस लेख में जानें कि 8 घंटे की नींद लेने के बाद भी सुबह थकान, सुस्ती और कमजोरी क्यों महसूस होती है।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "7500 पदों की लिखित परीक्षा का प्रवेश पत्र जारी, नौ दिसंबर से एग्जाम",
-      "url": "https://www.amarujala.com/jobs/government-jobs/mp-police-constable-admit-card-2026-released-for-7-500-posts-exam-begins-december-9-2026-12-03",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-03T04:47:04+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2025/09/04/admit-card_286fe5c6b59afddac143d76fc18c42d7.jpeg?w=1200&dpr=1.0",
-      "summary": "मध्य प्रदेश पुलिस में कांस्टेबल के 7500 पदों पर भर्ती की लिखित परीक्षा 9 दिसंबर से शुरू होगी। आयोग ने अभ्यर्थियों के लिए प्रवेश पत्र जारी कर दिए हैं। आवेदन संख्या और जन्मतिथि से प्रवेश पत्र डाउनलोड किया जा सकता है। मध्य प्रदेश पुलिस में कांस्टेबल के 7,500 पदों पर भर्ती के लिए प्रवेश पत्र जारी कर दिए गए हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "7500 पदों की लिखित परीक्षा का प्रवेश पत्र जारी, नौ दिसंबर से एग्जाम",
-          "summary": "मध्य प्रदेश पुलिस में कांस्टेबल के 7500 पदों पर भर्ती की लिखित परीक्षा 9 दिसंबर से शुरू होगी। आयोग ने अभ्यर्थियों के लिए प्रवेश पत्र जारी कर दिए हैं। आवेदन संख्या और जन्मतिथि से प्रवेश पत्र डाउनलोड किया जा सकता है। मध्य प्रदेश पुलिस में कांस्टेबल के 7,500 पदों पर भर्ती के लिए प्रवेश पत्र जारी कर दिए गए हैं।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "श्रीलंकाई नौसेना ने 17 भारतीय मछुआरों को गिरफ्तार किया, परिजनों ने केंद्र सरकार से लगाई गुहार",
-      "url": "https://www.amarujala.com/world/world-news-updates-hindi-bangladesh-gaza-war-israel-pakistan-us-syria-afghanistan-ttp-2026-12-03",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-03T04:44:32+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2025/03/13/world-news_a9a44b7feb6dfb83fa28301771838949.jpeg?w=1200&dpr=1.0",
-      "summary": "श्रीलंकाई नौसेना ने 17 भारतीय मछुआरों को गिरफ्तार कर लिया है। परिजनों ने केंद्र सरकार से मदद की गुहार लगाई है। इस घटना के बाद भारतीय मछुआरों की सुरक्षा को लेकर चिंता बढ़ गई है। श्रीलंकाई नौसेना ने 17 भारतीय मछुआरों को गिरफ्तार किया, परिजनों ने केंद्र सरकार से लगाई गुहार।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "श्रीलंकाई नौसेना ने 17 भारतीय मछुआरों को गिरफ्तार किया, परिजनों ने केंद्र सरकार से लगाई गुहार",
-          "summary": "श्रीलंकाई नौसेना ने 17 भारतीय मछुआरों को गिरफ्तार कर लिया है। परिजनों ने केंद्र सरकार से मदद की गुहार लगाई है। इस घटना के बाद भारतीय मछुआरों की सुरक्षा को लेकर चिंता बढ़ गई है। श्रीलंकाई नौसेना ने 17 भारतीय मछुआरों को गिरफ्तार किया, परिजनों ने केंद्र सरकार से लगाई गुहार।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "चीन हमारे पसीने छुड़ा देगा, सैन्य बजट पास करो, संसद में हार के बाद डोनाल्ड ट्रंप की बेबसी आई सामने",
-      "url": "https://hindi.news18.com/world/america-donald-trump-1-5-trillion-dollar-military-budget-china-threat-11028779.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-03T04:43:13+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/donald-trumpnews-2026-12-ac86b38874a452998a70bd9cfc2cb27d-1200x800.jpg",
-      "summary": "डोनाल्ड ट्रंप ने संसद से 1.5 ट्रिलियन डॉलर के रक्षा बजट को मंजूरी देने की अपील की है। मध्यावधि चुनाव में हार के बाद उनका रुख बदला है। उन्होंने चेतावनी दी कि कटौती से अमेरिकी सैन्य ताकत कमजोर होगी। Donald Trump News: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने संसद से 1.5 ट्रिलियन डॉलर का रक्षा बजट पास करने की अपील की है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "चीन हमारे पसीने छुड़ा देगा, सैन्य बजट पास करो, संसद में हार के बाद डोनाल्ड ट्रंप की बेबसी आई सामने",
-          "summary": "डोनाल्ड ट्रंप ने संसद से 1.5 ट्रिलियन डॉलर के रक्षा बजट को मंजूरी देने की अपील की है। मध्यावधि चुनाव में हार के बाद उनका रुख बदला है। उन्होंने चेतावनी दी कि कटौती से अमेरिकी सैन्य ताकत कमजोर होगी। Donald Trump News: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने संसद से 1.5 ट्रिलियन डॉलर का रक्षा बजट पास करने की अपील की है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "सलमान की फिल्म में पीएम का रोल निभाने पर क्या बोले राजेंद्र गुप्ता? इस तरह करते हैं अभिनय की तैयारी",
-      "url": "https://www.amarujala.com/entertainment/bollywood/rajendra-gupta-play-pm-role-in-salman-khan-maatrubhumi-explain-how-he-prepare-for-his-role-2026-12-03",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-03T04:41:24+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/rajathara-gapata-matabhama_34c68b666e4906eb5360f1facfec51db.jpeg?w=1200&dpr=1.0",
-      "summary": "सलमान खान की फिल्म मातृभूमि की रिलीज के दिन राजेंद्र गुप्ता ने अपने किरदार पर बात की। उन्होंने पीएम के रोल के लिए अभिनय की तैयारी के बारे में जानकारी दी। सलमान खान की अपकमिंग फिल्म 'मातृभूमि' कल रिलीज होने वाली है। इससे पहले अपने रोल के बारे में राजेंद्र गुप्ता ने एक अहम बात बताई है। सलमान की फिल्म में पीएम का रोल निभाने पर क्या बोले राजेंद्र गुप्ता?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सलमान की फिल्म में पीएम का रोल निभाने पर क्या बोले राजेंद्र गुप्ता? इस तरह करते हैं अभिनय की तैयारी",
-          "summary": "सलमान खान की फिल्म मातृभूमि की रिलीज के दिन राजेंद्र गुप्ता ने अपने किरदार पर बात की। उन्होंने पीएम के रोल के लिए अभिनय की तैयारी के बारे में जानकारी दी। सलमान खान की अपकमिंग फिल्म 'मातृभूमि' कल रिलीज होने वाली है। इससे पहले अपने रोल के बारे में राजेंद्र गुप्ता ने एक अहम बात बताई है। सलमान की फिल्म में पीएम का रोल निभाने पर क्या बोले राजेंद्र गुप्ता?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "योग की शुरुआत करने वालों के लिए बेस्ट हैं ये 7 आसन, रोजाना 15 मिनट में बनाएं फिटनेस रूटीन",
-      "url": "https://www.amarujala.com/photo-gallery/lifestyle/yoga-and-health/beginner-friendly-yoga-7-simple-asanas-you-can-do-at-home-2026-12-02",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-03T04:35:08+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/yoga-for-beginners_025f8cc714af3181e06f970b4bc43c59.jpeg?w=1200&dpr=1.0",
-      "summary": "योग की शुरुआत करने वालों के लिए सात आसान आसन चुने गए हैं। रोजाना 15 मिनट का अभ्यास घर पर ही फिटनेस रूटीन बनाने में मदद करेगा। Yoga Tips: आप घर पर ही रोजाना कुछ मिनट निकालकर योग की शुरुआत कर सकते हैं। अगर आपने पहले कभी योग नहीं किया है और अब अपनी फिटनेस को लेकर जागरूक हो रहे हैं, तो कुछ आसान योगासन आपके लिए मददगार साबित हो सकते हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "योग की शुरुआत करने वालों के लिए बेस्ट हैं ये 7 आसन, रोजाना 15 मिनट में बनाएं फिटनेस रूटीन",
-          "summary": "योग की शुरुआत करने वालों के लिए सात आसान आसन चुने गए हैं। रोजाना 15 मिनट का अभ्यास घर पर ही फिटनेस रूटीन बनाने में मदद करेगा। Yoga Tips: आप घर पर ही रोजाना कुछ मिनट निकालकर योग की शुरुआत कर सकते हैं। अगर आपने पहले कभी योग नहीं किया है और अब अपनी फिटनेस को लेकर जागरूक हो रहे हैं, तो कुछ आसान योगासन आपके लिए मददगार साबित हो सकते हैं।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "काफिर टैटू वाले रक्षामंत्री को हटाना चाहते हैं ट्रंप, पीट हेगसेथ पर नहीं रहा भरोसा? 4 नाम चर्चा में",
-      "url": "https://hindi.news18.com/world/america-trump-considering-replacing-defense-secretary-pete-hegseth-who-can-replace-him-11029116.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-03T04:25:12+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pete-hegseth-2-2026-12-b60dd6392bf8ca6b2672b580c088baf4-1200x800.jpg",
-      "summary": "ट्रंप रक्षा मंत्री पीट हेगसेथ की जगह नए व्यक्ति को लाने पर विचार कर रहे हैं। जॉन रैटक्लिफ, रॉन डेसेंटिस, डैन सुलिवन और स्टीव फीनबर्ग के नाम चर्चा में हैं। ईरान युद्ध में असफलता हेगसेथ की आलोचना का कारण बनी है। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप रक्षा मंत्री पीट हेगसेथ की जगह किसी दूसरे व्यक्ति को लाने के विकल्पों पर विचार कर रहे हैं.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "काफिर टैटू वाले रक्षामंत्री को हटाना चाहते हैं ट्रंप, पीट हेगसेथ पर नहीं रहा भरोसा? 4 नाम चर्चा में",
-          "summary": "ट्रंप रक्षा मंत्री पीट हेगसेथ की जगह नए व्यक्ति को लाने पर विचार कर रहे हैं। जॉन रैटक्लिफ, रॉन डेसेंटिस, डैन सुलिवन और स्टीव फीनबर्ग के नाम चर्चा में हैं। ईरान युद्ध में असफलता हेगसेथ की आलोचना का कारण बनी है। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप रक्षा मंत्री पीट हेगसेथ की जगह किसी दूसरे व्यक्ति को लाने के विकल्पों पर विचार कर रहे हैं.",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "शेयर बाजार में उतार-चढ़ाव, जानिए सेंसेक्स और निफ्टी किस स्तर पर कर रहे कारोबार",
-      "url": "https://www.amarujala.com/business/bazaar/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-12-03",
+      "title": "पिता की हत्या के बाद रोहतक आकर छुप गई थी जाह्नवी, तीन बार किया ये काम",
+      "url": "https://www.amarujala.com/haryana/rohtak/rohtak-murder-case-jahnavi-had-come-to-rohtak-and-gone-into-hiding-after-her-father-s-murder-2026-12-04",
       "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-03T04:06:27+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/09/25/sensex-opening-bell_925c65ded87bbcab4427438a03c15220.jpeg?w=1200&dpr=1.0",
-      "summary": "शेयर बाजार में उतार-चढ़ाव जारी है। सेंसेक्स 433.32 अंक ऊपर कारोबार कर रहा था। निफ्टी 25,781.45 अंक के स्तर पर था। सेंसेक्स 433.32 अंक ऊपर था निफ्टी 25,781.45 अंक पर था। शेयर बाजार में उतार-चढ़ाव, जानिए सेंसेक्स और निफ्टी किस स्तर पर कर रहे कारोबार।",
+      "published_at": "2026-12-04T04:09:10+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/rahataka-hatayakada_b188b8779021314d3e9962a895787cf6.jpeg?w=1200&dpr=1.0",
+      "summary": "जाह्नवी पिता की हत्या के बाद रोहतक आकर छुप गई। वह इसी साल 29 मार्च को शामली में विकास मलिक की हत्या के बाद जुलाई में यहाँ आई। उसने तीन बार यहाँ काम किया। मिलन ढाबा हत्याकांड में वांछित यूपी के शामली की जाह्नवी इसी साल 29 मार्च को यूपी में पिता विकास उर्फ विक्की मलिक की हत्या के बाद जुलाई में रोहतक आकर रहने लगी थी।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "शेयर बाजार में उतार-चढ़ाव, जानिए सेंसेक्स और निफ्टी किस स्तर पर कर रहे कारोबार",
-          "summary": "शेयर बाजार में उतार-चढ़ाव जारी है। सेंसेक्स 433.32 अंक ऊपर कारोबार कर रहा था। निफ्टी 25,781.45 अंक के स्तर पर था। सेंसेक्स 433.32 अंक ऊपर था निफ्टी 25,781.45 अंक पर था। शेयर बाजार में उतार-चढ़ाव, जानिए सेंसेक्स और निफ्टी किस स्तर पर कर रहे कारोबार।",
+          "title": "पिता की हत्या के बाद रोहतक आकर छुप गई थी जाह्नवी, तीन बार किया ये काम",
+          "summary": "जाह्नवी पिता की हत्या के बाद रोहतक आकर छुप गई। वह इसी साल 29 मार्च को शामली में विकास मलिक की हत्या के बाद जुलाई में यहाँ आई। उसने तीन बार यहाँ काम किया। मिलन ढाबा हत्याकांड में वांछित यूपी के शामली की जाह्नवी इसी साल 29 मार्च को यूपी में पिता विकास उर्फ विक्की मलिक की हत्या के बाद जुलाई में रोहतक आकर रहने लगी थी।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "आवेदन में सुधार का आज आखिरी मौका, जानें कब जारी होगा प्रवेश पत्र और कब होगी परीक्षा",
-      "url": "https://www.amarujala.com/education/iit-jam-2027-application-correction-window-closes-today-admit-card-expected-in-january-2026-12-03",
+      "title": "शूटर मंदीप को एनकाउंटर में लगी गोली: हांसी-बरवाला रोड पर सीआईए और बदमाश के बीच मुठभेड़, मांगे थे दो",
+      "url": "https://www.amarujala.com/haryana/chandigarh-haryana/encounter-between-cia-and-a-criminal-on-hansi-barwala-road-2026-12-04",
       "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-03T03:58:53+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/08/18/iit-jam-2027_9134af0328a9034eaf7e3e2bac28f386.jpeg?w=1200&dpr=1.0",
-      "summary": "आईआईटी जैम 2027 के आवेदन में सुधार की अंतिम तिथि 3 दिसंबर है। परीक्षा 14 फरवरी को आयोजित होगी। अभ्यर्थियों को इससे पहले फॉर्म की जांच कर लेना चाहिए। आईआईटी जैम 2027 के लिए आवेदन करने वाले अभ्यर्थियों के पास फॉर्म में सुधार का आज आखिरी मौका है। सुधार की सुविधा 3 दिसंबर को बंद हो जाएगी। परीक्षा 14 फरवरी को होगी।",
+      "published_at": "2026-12-04T04:07:33+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/04/palsa-mathabhaugdha-ma-bthamasha-ghayal_2ca65f9a250ac544b5d140bd6e7b67a3.jpeg?w=1200&dpr=1.0",
+      "summary": "हरियाणा के नारनौंद में पुलिस ने बड़ी कामयाबी हासिल की। प्रॉपर्टी कारोबारी धर्मपाल के घर पर फायरिंग हुई थी। दो करोड़ रुपये की फिरौती मांगी गई थी। सीआईए और बदमाशों के बीच मुठभेड़ हुई। हरियाणा के नारनौंद क्षेत्र के गांव पेटवाड़ में प्रॉपर्टी और आढ़त कारोबारी धर्मपाल के घर पर हुई फायरिंग और 2 करोड़ रुपये की फिरौती मांगने के मामले में पुलिस को बड़ी कामयाबी हाथ लगी है।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "आवेदन में सुधार का आज आखिरी मौका, जानें कब जारी होगा प्रवेश पत्र और कब होगी परीक्षा",
-          "summary": "आईआईटी जैम 2027 के आवेदन में सुधार की अंतिम तिथि 3 दिसंबर है। परीक्षा 14 फरवरी को आयोजित होगी। अभ्यर्थियों को इससे पहले फॉर्म की जांच कर लेना चाहिए। आईआईटी जैम 2027 के लिए आवेदन करने वाले अभ्यर्थियों के पास फॉर्म में सुधार का आज आखिरी मौका है। सुधार की सुविधा 3 दिसंबर को बंद हो जाएगी। परीक्षा 14 फरवरी को होगी।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "हिंदू के धर्म परिवर्तन पर बवाल, जमात नेता को क्यों मांगनी पड़ी माफी?",
-      "url": "https://www.amarujala.com/world/bangladesh-jamat-mp-pressurises-hindu-man-to-convert-to-islam-video-viral-apologises-after-outrage-2026-12-03",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-03T03:53:44+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/bangladesh_748e9d46e6c77b20504d1edd6640901b.jpeg?w=1200&dpr=1.0",
-      "summary": "जमात नेता ने हिंदू धर्म परिवर्तन पर बयान देकर विवाद खड़ा किया। प्रतिबंधित मांस खिलाने की धमकी देने के आरोप में उन्हें माफी मांगनी पड़ी। प्रतिबंधित मांस खिलाने की धमकी: हिंदू के धर्म परिवर्तन पर बवाल, जमात नेता को क्यों मांगनी पड़ी माफी?",
-      "region": "Global / Multilateral",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "हिंदू के धर्म परिवर्तन पर बवाल, जमात नेता को क्यों मांगनी पड़ी माफी?",
-          "summary": "जमात नेता ने हिंदू धर्म परिवर्तन पर बयान देकर विवाद खड़ा किया। प्रतिबंधित मांस खिलाने की धमकी देने के आरोप में उन्हें माफी मांगनी पड़ी। प्रतिबंधित मांस खिलाने की धमकी: हिंदू के धर्म परिवर्तन पर बवाल, जमात नेता को क्यों मांगनी पड़ी माफी?",
-          "region": "वैश्विक / बहुपक्षीय"
-        }
-      }
-    },
-    {
-      "title": "शादी समारोह में आरटीआई कार्यकर्ता की गोली मारकर हत्या, भाजपा विधायक का बेटा गिरफ्तार",
-      "url": "https://www.amarujala.com/india-news/karnataka-bidar-rti-activist-deepak-patil-murder-bjp-mla-prabhu-chauhan-son-prateek-arrested-news-and-updates-2026-12-03",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-03T03:52:18+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/02/bhajapa-vathhayaka-ka-bta-para-hataya-ka-aarapa_ec904e7fb7df424a3fb648abc919a7e7.jpeg?w=1200&dpr=1.0",
-      "summary": "कर्नाटक के बीदर में शादी समारोह के दौरान गोलीबारी हुई। आरटीआई कार्यकर्ता दीपक पाटिल की मौत हो गई। भाजपा विधायक प्रभु चौहान के बेटे प्रतीक चौहान को पुलिस ने गिरफ्तार कर लिया है। कर्नाटक के बीदर में शादी समारोह के बीच हुई गोलीबारी में आरटीआई कार्यकर्ता और पूर्व ग्राम पंचायत अध्यक्ष दीपक पाटिल की जान चली गई। पुलिस अधीक्षक ने भाजपा विधायक प्रभु चौहान के बेटे प्रतीक चौहान पर हत्या का आरोप लगने की पुष्टि की है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शादी समारोह में आरटीआई कार्यकर्ता की गोली मारकर हत्या, भाजपा विधायक का बेटा गिरफ्तार",
-          "summary": "कर्नाटक के बीदर में शादी समारोह के दौरान गोलीबारी हुई। आरटीआई कार्यकर्ता दीपक पाटिल की मौत हो गई। भाजपा विधायक प्रभु चौहान के बेटे प्रतीक चौहान को पुलिस ने गिरफ्तार कर लिया है। कर्नाटक के बीदर में शादी समारोह के बीच हुई गोलीबारी में आरटीआई कार्यकर्ता और पूर्व ग्राम पंचायत अध्यक्ष दीपक पाटिल की जान चली गई। पुलिस अधीक्षक ने भाजपा विधायक प्रभु चौहान के बेटे प्रतीक चौहान पर हत्या का आरोप लगने की पुष्टि की है।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "गंभीर की 'NRI' टिप्पणी पर बढ़ा विवाद: विश्वकप विजेता दिग्गज ने क्यों बताया इसे शर्मनाक? भारतीय कोच",
-      "url": "https://www.amarujala.com/cricket/syed-kirmani-slams-gautam-gambhir-s-nri-remark-calls-it-insulting-and-humiliating-2026-12-03",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-03T03:41:42+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/gautam-gambhir-syed-kirmani-nri-remark-sunil-gavaskar-ravi-shastri-harsha-bhogle-mohammed-si_83bab73d38203e9e666c881449b30bad.jpeg?w=1200&dpr=1.0",
-      "summary": "गौतम गंभीर की 'एनआरआई' टिप्पणी पर विवाद बढ़ रहा है। पूर्व भारतीय क्रिकेटर सैयद किरमानी ने इस बयान को अपमानजनक करार दिया है। न्यूजीलैंड के खिलाफ टेस्ट सीरीज के बाद गौतम गंभीर की 'NRI' टिप्पणी पर विवाद बढ़ता जा रहा है। अब पूर्व भारतीय क्रिकेटर सैयद किरमानी ने उनके बयान को अपमानजनक बताया है। गंभीर की 'NRI' टिप्पणी पर बढ़ा विवाद: विश्वकप विजेता दिग्गज ने क्यों बताया इसे शर्मनाक?",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "गंभीर की 'NRI' टिप्पणी पर बढ़ा विवाद: विश्वकप विजेता दिग्गज ने क्यों बताया इसे शर्मनाक? भारतीय कोच",
-          "summary": "गौतम गंभीर की 'एनआरआई' टिप्पणी पर विवाद बढ़ रहा है। पूर्व भारतीय क्रिकेटर सैयद किरमानी ने इस बयान को अपमानजनक करार दिया है। न्यूजीलैंड के खिलाफ टेस्ट सीरीज के बाद गौतम गंभीर की 'NRI' टिप्पणी पर विवाद बढ़ता जा रहा है। अब पूर्व भारतीय क्रिकेटर सैयद किरमानी ने उनके बयान को अपमानजनक बताया है। गंभीर की 'NRI' टिप्पणी पर बढ़ा विवाद: विश्वकप विजेता दिग्गज ने क्यों बताया इसे शर्मनाक?",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "विधायक जगरूप गिल का पीछा, सुरक्षा पर सवाल, एक माह से नजर रखने का आरोप; कल ही आप छोड़ भाजपा से जुड़े",
-      "url": "https://www.amarujala.com/punjab/chandigarh-punjab/aap-mla-jagrup-singh-gill-alleges-surveillance-claims-suspicious-car-followed-him-for-a-month-2026-12-03",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-03T03:31:43+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/03/mla-jagrup-singh-gill_a6a85c90906da924be2d35e225e20f6b.jpeg?w=1200&dpr=1.0",
-      "summary": "बठिंडा के आम आदमी पार्टी विधायक जगरूप सिंह गिल ने सुरक्षा की चिंता जताई है। उनका आरोप है कि पिछले एक महीने से अज्ञात लोग उनका पीछा कर रहे हैं। बठिंडा शहर से आम आदमी पार्टी के विधायक जगरूप सिंह गिल ने अपनी सुरक्षा को लेकर चिंता जताई है। उनका आरोप है कि पिछले करीब एक महीने से अज्ञात लोग उनकी गतिविधियों पर नजर रख रहे हैं और उनका पीछा कर रहे हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "विधायक जगरूप गिल का पीछा, सुरक्षा पर सवाल, एक माह से नजर रखने का आरोप; कल ही आप छोड़ भाजपा से जुड़े",
-          "summary": "बठिंडा के आम आदमी पार्टी विधायक जगरूप सिंह गिल ने सुरक्षा की चिंता जताई है। उनका आरोप है कि पिछले एक महीने से अज्ञात लोग उनका पीछा कर रहे हैं। बठिंडा शहर से आम आदमी पार्टी के विधायक जगरूप सिंह गिल ने अपनी सुरक्षा को लेकर चिंता जताई है। उनका आरोप है कि पिछले करीब एक महीने से अज्ञात लोग उनकी गतिविधियों पर नजर रख रहे हैं और उनका पीछा कर रहे हैं।",
+          "title": "शूटर मंदीप को एनकाउंटर में लगी गोली: हांसी-बरवाला रोड पर सीआईए और बदमाश के बीच मुठभेड़, मांगे थे दो",
+          "summary": "हरियाणा के नारनौंद में पुलिस ने बड़ी कामयाबी हासिल की। प्रॉपर्टी कारोबारी धर्मपाल के घर पर फायरिंग हुई थी। दो करोड़ रुपये की फिरौती मांगी गई थी। सीआईए और बदमाशों के बीच मुठभेड़ हुई। हरियाणा के नारनौंद क्षेत्र के गांव पेटवाड़ में प्रॉपर्टी और आढ़त कारोबारी धर्मपाल के घर पर हुई फायरिंग और 2 करोड़ रुपये की फिरौती मांगने के मामले में पुलिस को बड़ी कामयाबी हाथ लगी है।",
           "region": "दुनिया"
         }
       }
