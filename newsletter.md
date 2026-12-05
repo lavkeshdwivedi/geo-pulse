@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 05, 2026 09:26 IST
+**Updated:** December 05, 2026 18:16 IST
 
 ---
 
@@ -20,7 +20,7 @@ Senator hearings with Jensen Huang focused on Asian AI infrastructure financing.
 
 ### [New plan centres persons with disabilities at heart of aid response](https://news.un.org/feed/view/en/story/2026/12/1168921)
 *UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image560x340cropped.jpg -->
 
 The UN Office for the Coordination of Humanitarian Affairs launched a new initiative to center persons with disabilities in aid responses. OCHA stated that inclusion must be a core component of humanitarian action. The program launches despite ongoing funding cuts that threaten support for vulnerable populations. Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.
 
@@ -52,15 +52,21 @@ A new report links the White House pay-to-play environment to rising costs for A
 
 Barbados opened an ancestral memorial in Newton to honor enslaved men, women, and children. Rihanna and the Ghanaian president attended the ceremony. The prime minister described the event as part of the country's process of self-repair. Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten. But this was no ordinary funeral.
 
+### [UN food agency seeks nearly $3 billion to help 80 million people produce their own food](https://news.un.org/feed/view/en/story/2026/12/1168936)
+*UN News* - Dec 04, 17:30 IST (iso: 2026-12-04T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_FAO_DRC.jpg/image770x420cropped.jpg -->
+
+The UN food agency requested nearly three billion dollars to support eighty million people in producing their own food. The funding aims to help farmers like Azimah Sadiq in Yemen. She reports increased production and income from seasonal planting. The program targets sustainable agricultural recovery. Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.
+
 ### [Born amid the floods of Gaza: UN calls for removal of aid barriers](https://news.un.org/feed/view/en/story/2026/12/1168930)
 *UN News* - Dec 04, 17:30 IST (iso: 2026-12-04T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg -->
 
 The United Nations called for the removal of aid barriers in Gaza. Nour Khalifa gave birth in a flooded displacement camp west of Gaza City. Rainwater surrounded her tent where she and her children were staying. In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.
 
 ### [UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’](https://news.un.org/feed/view/en/story/2026/12/1168929)
 *UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image560x340cropped.jpg -->
 
 The UAE Ambassador urged nations attending the UN Water Conference in Abu Dhabi to arrive prepared to make commitments. He emphasized that the host nation will be judged by actions taken after the event concludes. Diplomats are expected to leave with concrete plans for implementation. Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.
 
@@ -100,12 +106,18 @@ Yemen’s 2022 truce has collapsed, triggering renewed fighting and economic dec
 
 Iraqi government forces entered Jurf al-Sakhar on 20 November to displace the Iran-backed Kata’ib Hizbollah. Prime Minister Ali al-Zaidi moved to restore state authority in this specific stronghold. The operation marks a direct challenge to the influence of foreign-backed militias within Iraqi territory. Crisis Group expert Lahib Higel analyzed the circumstances that enabled this shift in control. The move signals a tightening of Baghdad’s grip on areas previously held by non-state actors.
 
+### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
+*International Crisis Group* - Nov 20, 05:30 IST (iso: 2026-11-20T00:00:00+00:00)
+<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Crisis Group publishes a weekly report scanning global conflicts and crises. Field experts analyze under-reported trends and major developments. The brief explains why specific hotspots matter. It also outlines recommended actions for policymakers to address emerging threats. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
+
 ---
 
 ## Asia-Pacific
 
 ### [Growing erasure of Afghan women’s identity and autonomy under Taliban](https://www.thehindu.com/news/international/growing-erasure-of-afghan-womens-identity-and-autonomy-under-taliban/article71777356.ece)
-*The Hindu (International)* - Dec 05, 01:53 IST (iso: 2026-12-04T20:23:41+00:00)
+*The Hindu (International)* - Dec 05, 12:54 IST (iso: 2026-12-05T07:24:10+00:00)
 <!-- image: https://th-i.thgim.com/public/todays-paper/tp-opinion/bbdm94/article38001088.ece/alternates/LANDSCAPE_1200/21THMain2GAP9AGQK9AFIH23jpgjpg -->
 
 In Balkh province, hospital records now list female patients as Bibi instead of their given names. The local public health authority denied issuing any directive mandating this change. The practice strips women of their legal identity within medical documentation. It replaces individual names with a generic honorific. This shift risks institutionalizing a tradition that erases personal autonomy. Women can no longer be identified by their own names in official health records.
@@ -115,6 +127,16 @@ In Balkh province, hospital records now list female patients as Bibi instead of 
 <!-- image: https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481 -->
 
 China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.
+
+---
+
+## Americas
+
+### [Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana](https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot)
+*The Guardian* - Dec 05, 12:03 IST (iso: 2026-12-05T06:33:58+00:00)
+<!-- image: https://i.guim.co.uk/img/media/ffc7008d27ff90b12c66076f041a6ae1dc7cb443/64_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=a10eb51b470be4e974e79d990807f730 -->
+
+Steven Mylrea flew an ultralight seaplane over Havana on Friday, dropping leaflets demanding the end of Cuba's communist rule. He also scattered beef jerky strips. President Miguel Diaz Canel condemned the act as a clear coup attempt. The pilot returned to Florida. Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airportA Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and dropping strips of beef jerky. The action angered the Cuban government, with President Miguel Diaz Canel calling it “a clear cou.
 
 ---
 
@@ -149,28 +171,6 @@ Russian air strikes killed at least 24 people and injured nearly 100 across Ukra
 <!-- image: https://gdb.rferl.org/9eca5cb6-27be-44ab-aa9e-a98c899a0822_w1200_h630.jpg -->
 
 US Secretary of State Marco Rubio warned that Russia’s war risks spilling over into a wider conflict. NATO foreign ministers debated whether to shoot down Russian missiles in Ukrainian airspace. The alliance faces a dilemma over how to respond to Moscow’s ongoing aggression without escalating tensions further. US Secretary of State Marco Rubio has warned that Moscow's all-out war against Ukraine risked drawing other countries into a wider conflict, as NATO foreign ministers faced a dilemma over whether to shoot down Russian missiles heading toward the alliance in Ukrainian airspace.
-
-### [A Threat Looms For Russia's Arctic Gas Exports. Attacks In The Mediterranean May Make It Worse.](https://www.rferl.org/a/russia-arctic-gas-exports-sanctions-ukraine-mediterranean/33911967.html)
-*Radio Free Europe / Liberty* - Dec 02, 21:26 IST (iso: 2026-12-02T15:56:05+00:00)
-<!-- image: https://gdb.rferl.org/961F0803-CF2B-4583-8BF6-C7191571E3CD.jpg -->
-
-New EU sanctions on Russian arctic gas exports take effect at the end of the month. Ukrainian attacks are already damaging Russian shipping in the Mediterranean. These combined pressures threaten to disrupt Russia’s energy exports and intensify the economic impact of the ongoing conflict in Europe. Europe’s biggest armed conflict since 1945 is being felt well beyond Ukraine, with new EU sanctions on Russia’s arctic gas exports taking effect at the end of this month and Ukrainian attacks already taking a toll on Russian shipping in the Mediterranean.
-
-### [New Stalin Biopics Hitting Russian TV Amid Growing Nostalgia For Soviet Leader](https://www.rferl.org/a/two-new-television-productions-about-stalin-bring-soviet-dictator-back-to-russian-audiences/33912011.html)
-*Radio Free Europe / Liberty* - Dec 02, 20:51 IST (iso: 2026-12-02T15:21:34+00:00)
-<!-- image: https://gdb.rferl.org/BFE1E3AE-68AE-4A3D-B034-56A7D1FC79EA.jpg -->
-
-Two new biopics about Josef Stalin are airing on Russian television. The productions coincide with rising public approval of the Soviet leader. Critics argue the films normalize state repression. They frame sacrifice as necessary for national unity under strong leadership. Two new television productions about Josef Stalin are bringing the Soviet dictator back to Russian audiences amid growing public approval of his rule.
-
----
-
-## Americas
-
-### [Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure](https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics)
-*The Guardian* - Dec 04, 10:54 IST (iso: 2026-12-04T05:24:32+00:00)
-<!-- image: https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&quality=85&auto=format&fit=max&s=6a367353f78b6f4d6d6f1c95863c4e81 -->
-
-Mark Carney declared Canada will miss its 2030 emissions target. He replaced regulatory mandates with infrastructure investment incentives. The House passed a bill to fast-track these projects. Carney stated previous climate certainties are gone. Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulationsMark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after h.
 
 ---
 
