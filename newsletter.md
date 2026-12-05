@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 05, 2026 18:16 IST
+**Updated:** December 06, 2026 02:29 IST
 
 ---
 
@@ -34,6 +34,18 @@ The UN Office for the Coordination of Humanitarian Affairs launched a new initia
 
 Crisis Group analysts discussed the deployment of Algerian troops in Niger on the Afrique 360° podcast. They examined how this military presence alters regional security balances. The conversation focused on the strategic implications for the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
 
+### [Pakistan says all attackers are dead in mining camp attack; eight hostages killed](https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece)
+*The Hindu (International)* - Dec 06, 00:07 IST (iso: 2026-12-05T18:37:50+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/o7s32w/article71781938.ece/alternates/LANDSCAPE_1200/2026-12-05T110406Z_933968642_RC2M1PA81SUZ_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG -->
+
+Pakistan’s Foreign Ministry confirmed that all attackers were killed during the assault on a mining camp in Balochistan. Eight hostages died in the incident, including one Australian, two South Africans, and five Pakistanis. The Balochistan Liberation Front claimed responsibility for the operation. Security forces engaged the militants, resulting in the elimination of the group. Pakistan’s Foreign Ministry said in a statement that the attack resulted “in the tragic loss of lives of one Australian, two South African and five Pakistani nationals”; the Balochistan Liberation Front (BLF) claimed responsibility for the attack.
+
+### [Hezbollah leader vows more protests against Lebanese government](https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece)
+*The Hindu (International)* - Dec 05, 22:34 IST (iso: 2026-12-05T17:04:58+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/st6i7j/article71781849.ece/alternates/LANDSCAPE_1200/Hezbollah-rejecG38FP3DUL.4.jpg.jpg -->
+
+Hezbollah leader Naim Qassem vowed continued street protests against the Lebanese government. The demonstrations followed the state's decision to refer the explosives case to the judiciary. Hundreds of supporters have clashed with security forces in recent days. The group views the legal referral as a betrayal of its political interests. Qassem framed the unrest as a necessary response to perceived governmental overreach.
+
 ### [US general admits Trump Gaza deployment plan ‘incredibly risky’](https://asiatimes.com/2026/12/us-general-admits-trump-gaza-deployment-plan-incredibly-risky/)
 *Asia Times* - Dec 04, 23:41 IST (iso: 2026-12-04T18:11:31+00:00)
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/gen-jasper-jeffers-takes-questions-on-the-international-stabilization-force-for-gaza-copy.jpg -->
@@ -60,13 +72,13 @@ The UN food agency requested nearly three billion dollars to support eighty mill
 
 ### [Born amid the floods of Gaza: UN calls for removal of aid barriers](https://news.un.org/feed/view/en/story/2026/12/1168930)
 *UN News* - Dec 04, 17:30 IST (iso: 2026-12-04T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image770x420cropped.jpg -->
 
 The United Nations called for the removal of aid barriers in Gaza. Nour Khalifa gave birth in a flooded displacement camp west of Gaza City. Rainwater surrounded her tent where she and her children were staying. In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.
 
 ### [UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’](https://news.un.org/feed/view/en/story/2026/12/1168929)
 *UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image770x420cropped.jpg -->
 
 The UAE Ambassador urged nations attending the UN Water Conference in Abu Dhabi to arrive prepared to make commitments. He emphasized that the host nation will be judged by actions taken after the event concludes. Diplomats are expected to leave with concrete plans for implementation. Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.
 
@@ -114,22 +126,6 @@ Crisis Group publishes a weekly report scanning global conflicts and crises. Fie
 
 ---
 
-## Asia-Pacific
-
-### [Growing erasure of Afghan women’s identity and autonomy under Taliban](https://www.thehindu.com/news/international/growing-erasure-of-afghan-womens-identity-and-autonomy-under-taliban/article71777356.ece)
-*The Hindu (International)* - Dec 05, 12:54 IST (iso: 2026-12-05T07:24:10+00:00)
-<!-- image: https://th-i.thgim.com/public/todays-paper/tp-opinion/bbdm94/article38001088.ece/alternates/LANDSCAPE_1200/21THMain2GAP9AGQK9AFIH23jpgjpg -->
-
-In Balkh province, hospital records now list female patients as Bibi instead of their given names. The local public health authority denied issuing any directive mandating this change. The practice strips women of their legal identity within medical documentation. It replaces individual names with a generic honorific. This shift risks institutionalizing a tradition that erases personal autonomy. Women can no longer be identified by their own names in official health records.
-
-### [China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)
-*The Guardian* - Dec 03, 21:07 IST (iso: 2026-12-03T15:37:09+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481 -->
-
-China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.
-
----
-
 ## Americas
 
 ### [Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana](https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot)
@@ -160,17 +156,15 @@ Russia commissioned the Yasen-M class nuclear submarine Perm. It carries Zircon 
 
 Russia struck a Kyiv shopping mall on December 3. At least five people died and dozens were injured. This was the third consecutive day of attacks on the capital. Moscow continues its sustained bombardment of Ukrainian cities. KYIV -- A devastating Russian attack on a shopping mall in Kyiv on December 3 has left at least five people dead and dozens more injured, as Moscow continues to pound the Ukrainian capital for the third straight day.
 
-### [Russian Strikes Kill At Least 24 In Ukraine As Winter Sets In](https://www.rferl.org/a/ukraine-russia-strikes-war-kyiv/33912138.html)
-*Radio Free Europe / Liberty* - Dec 02, 23:56 IST (iso: 2026-12-02T18:26:49+00:00)
-<!-- image: https://gdb.rferl.org/51e43c46-4159-4dd1-3197-08df407f9921_cx0_cy3_cw0_w1200_h630.jpg -->
+---
 
-Russian air strikes killed at least 24 people and injured nearly 100 across Ukraine on December 2. Interior Minister Ivan Vyhivskiy confirmed the toll as the country enters its fifth winter since the full-scale invasion began. The attacks hit multiple regions during the cold season. Russian air strikes across Ukraine killed at least 24 people and injured close to a hundred on December 2, the country's Interior Minister Ivan Vyhivskiy said as the country enters its fifth winter since Russia launched its full-scale invasion.
+## Asia-Pacific
 
-### [At NATO, No Consensus Over Response To Russia's Threats As Allies Face Risk Of Ukraine War Spillover](https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html)
-*Radio Free Europe / Liberty* - Dec 02, 21:54 IST (iso: 2026-12-02T16:24:19+00:00)
-<!-- image: https://gdb.rferl.org/9eca5cb6-27be-44ab-aa9e-a98c899a0822_w1200_h630.jpg -->
+### [China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)
+*The Guardian* - Dec 03, 21:07 IST (iso: 2026-12-03T15:37:09+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481 -->
 
-US Secretary of State Marco Rubio warned that Russia’s war risks spilling over into a wider conflict. NATO foreign ministers debated whether to shoot down Russian missiles in Ukrainian airspace. The alliance faces a dilemma over how to respond to Moscow’s ongoing aggression without escalating tensions further. US Secretary of State Marco Rubio has warned that Moscow's all-out war against Ukraine risked drawing other countries into a wider conflict, as NATO foreign ministers faced a dilemma over whether to shoot down Russian missiles heading toward the alliance in Ukrainian airspace.
+China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.
 
 ---
 
