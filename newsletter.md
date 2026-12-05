@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 05, 2026 04:20 IST
+**Updated:** December 05, 2026 09:26 IST
 
 ---
 
@@ -20,7 +20,7 @@ Senator hearings with Jensen Huang focused on Asian AI infrastructure financing.
 
 ### [New plan centres persons with disabilities at heart of aid response](https://news.un.org/feed/view/en/story/2026/12/1168921)
 *UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image770x420cropped.jpg -->
 
 The UN Office for the Coordination of Humanitarian Affairs launched a new initiative to center persons with disabilities in aid responses. OCHA stated that inclusion must be a core component of humanitarian action. The program launches despite ongoing funding cuts that threaten support for vulnerable populations. Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.
 
@@ -58,12 +58,6 @@ Barbados opened an ancestral memorial in Newton to honor enslaved men, women, an
 
 The United Nations called for the removal of aid barriers in Gaza. Nour Khalifa gave birth in a flooded displacement camp west of Gaza City. Rainwater surrounded her tent where she and her children were staying. In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.
 
-### [Trump Justice Department uses privilege to conceal Qatar jet memo](https://asiatimes.com/2026/12/trump-justice-department-uses-privilege-to-conceal-qatar-jet-memo/)
-*Asia Times* - Dec 03, 19:59 IST (iso: 2026-12-03T14:29:27+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/146f613cd0a82e8045f4f94eaa45a7f2-1-copy.jpg -->
-
-The US Justice Department invoked presidential communications privilege to withhold a legal memo regarding a $400 million jet from Qatar. CBS News reported the move as Democrats prepare to pursue corruption accountability in Congress. The administration faces scrutiny over the transaction. As US President Donald Trump and his associates prepare for a Democrat-controlled Congress whose leaders have promised “accountability” for corruption, CBS News reported Wednesday that the Department of Justice is using presidential communications privilege to withhold a legal memorandum about the administration’s acceptance of a $400 million jet from Qatar.
-
 ### [UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’](https://news.un.org/feed/view/en/story/2026/12/1168929)
 *UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image770x420cropped.jpg -->
@@ -99,6 +93,28 @@ UN Secretary-General António Guterres warned that famine signs are flashing red
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image560x340cropped.jpg -->
 
 Yemen’s 2022 truce has collapsed, triggering renewed fighting and economic decline. Aid budgets are shrinking while humanitarian needs rise sharply. The Security Council is currently discussing the faltering peace effort. Agencies warn the crisis is worsening weekly. The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher.
+
+### [High Stakes in Iraq’s Push to Reclaim Jurf al-Sakhar](https://www.crisisgroup.org/qna/middle-east-north-africa/iraq/high-stakes-iraqs-push-reclaim-jurf-al-sakhar)
+*International Crisis Group* - Nov 21, 02:10 IST (iso: 2026-11-20T20:40:00+00:00)
+<!-- image: https://images.pexels.com/photos/6664196/pexels-photo-6664196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Iraqi government forces entered Jurf al-Sakhar on 20 November to displace the Iran-backed Kata’ib Hizbollah. Prime Minister Ali al-Zaidi moved to restore state authority in this specific stronghold. The operation marks a direct challenge to the influence of foreign-backed militias within Iraqi territory. Crisis Group expert Lahib Higel analyzed the circumstances that enabled this shift in control. The move signals a tightening of Baghdad’s grip on areas previously held by non-state actors.
+
+---
+
+## Asia-Pacific
+
+### [Growing erasure of Afghan women’s identity and autonomy under Taliban](https://www.thehindu.com/news/international/growing-erasure-of-afghan-womens-identity-and-autonomy-under-taliban/article71777356.ece)
+*The Hindu (International)* - Dec 05, 01:53 IST (iso: 2026-12-04T20:23:41+00:00)
+<!-- image: https://th-i.thgim.com/public/todays-paper/tp-opinion/bbdm94/article38001088.ece/alternates/LANDSCAPE_1200/21THMain2GAP9AGQK9AFIH23jpgjpg -->
+
+In Balkh province, hospital records now list female patients as Bibi instead of their given names. The local public health authority denied issuing any directive mandating this change. The practice strips women of their legal identity within medical documentation. It replaces individual names with a generic honorific. This shift risks institutionalizing a tradition that erases personal autonomy. Women can no longer be identified by their own names in official health records.
+
+### [China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)
+*The Guardian* - Dec 03, 21:07 IST (iso: 2026-12-03T15:37:09+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481 -->
+
+China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.
 
 ---
 
@@ -145,22 +161,6 @@ New EU sanctions on Russian arctic gas exports take effect at the end of the mon
 <!-- image: https://gdb.rferl.org/BFE1E3AE-68AE-4A3D-B034-56A7D1FC79EA.jpg -->
 
 Two new biopics about Josef Stalin are airing on Russian television. The productions coincide with rising public approval of the Soviet leader. Critics argue the films normalize state repression. They frame sacrifice as necessary for national unity under strong leadership. Two new television productions about Josef Stalin are bringing the Soviet dictator back to Russian audiences amid growing public approval of his rule.
-
----
-
-## Asia-Pacific
-
-### [Indonesian riots linked to Papua independence kill 64, displace thousands](https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece)
-*The Hindu (International)* - Dec 04, 17:17 IST (iso: 2026-12-04T11:47:46+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/9052b3/article71776855.ece/alternates/LANDSCAPE_1200/2026-12-02T160252Z_1133536707_RC2RZOAW1V30_RTRMADP_3_INDONESIA-CONFLICT-PAPUA.JPG -->
-
-Riots linked to Papua independence killed sixty-four people and displaced thousands in Indonesia. Violence erupted on December 1 and 3. The unrest followed an attack on a university residence in Kendari that killed one student. Violence exploded in Papua and elsewhere in the country on December 1 and Wednesday following an attack on a university residence for Papuan students in Kendari on Sulawesi Island that killed one student and injured several.
-
-### [China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)
-*The Guardian* - Dec 03, 21:07 IST (iso: 2026-12-03T15:37:09+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481 -->
-
-China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.
 
 ---
 
