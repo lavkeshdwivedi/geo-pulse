@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 06, 2026 07:32 IST
+**Updated:** December 06, 2026 16:32 IST
 
 ---
 
@@ -28,17 +28,23 @@ The UN Office for the Coordination of Humanitarian Affairs launched a new initia
 
 Crisis Group analysts discussed the deployment of Algerian troops in Niger on the Afrique 360° podcast. They examined how this military presence alters regional security balances. The conversation focused on the strategic implications for the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
 
+### [CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran](https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece)
+*The Hindu (International)* - Dec 06, 11:15 IST (iso: 2026-12-06T05:45:21+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/xskix2/article71783036.ece/alternates/LANDSCAPE_1200/2026-12-05T231153Z_1629699642_RC2Z1PA7ANXU_RTRMADP_3_USA-DEFENSE.JPG -->
+
+CIA Director William Burns stated Russia will not end the Ukraine war this winter. He praised President Trump's strategic patience regarding Iran. Burns also revealed he personally warned Cuban leaders of potential military action. He expressed distrust toward the words of top adversaries. The American spy chief said he personally delivered a warning of military action from Mr. Trump to Cuba's leaders, noted that U. S.
+
+### [Malaysia, Qatar seeking to expand defence cooperation](https://www.channelnewsasia.com/asia/malaysia-qatar-seeking-expand-defence-cooperation-6607461)
+*Channel News Asia* - Dec 06, 09:20 IST (iso: 2026-12-06T03:50:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--PQJ9h0b6--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/01/17/fdz_3115.jpg?itok=cjSiCmGV -->
+
+Malaysia and Qatar aim to expand their defence cooperation. Deputy Prime Minister Ahmad Zahid Hamidi outlined plans for technology, training, and manufacturing partnerships. The two nations proposed holding the first Joint Defence Cooperation Committee meeting in Kuala Lumpur next year. Malaysia's Deputy Prime Minister Ahmad Zahid Hamidi said areas of cooperation would include technology, training and manufacturing and a proposal to hold the inaugural meeting of the Joint Defence Cooperation Committee in Kuala Lumpur next year.
+
 ### [Pakistan says all attackers are dead in mining camp attack; eight hostages killed](https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece)
-*The Hindu (International)* - Dec 06, 05:17 IST (iso: 2026-12-05T23:47:40+00:00)
+*The Hindu (International)* - Dec 06, 07:19 IST (iso: 2026-12-06T01:49:17+00:00)
 <!-- image: https://th-i.thgim.com/public/incoming/9j8ihu/article71782515.ece/alternates/LANDSCAPE_1200/2026-12-05T200217Z_1869130646_RC2W1PAV1G25_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG -->
 
 Pakistan’s Foreign Ministry confirmed that all attackers were killed during the assault on a mining camp in Balochistan. Eight hostages died in the incident, including one Australian, two South Africans, and five Pakistanis. The Balochistan Liberation Front claimed responsibility for the operation. Security forces engaged the militants, resulting in the elimination of the group. Pakistan’s Foreign Ministry said in a statement that the attack resulted “in the tragic loss of lives of one Australian, two South African and five Pakistani nationals”; the Balochistan Liberation Front (BLF) claimed responsibility for the attack.
-
-### [Hezbollah leader vows more protests against Lebanese government](https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece)
-*The Hindu (International)* - Dec 05, 22:34 IST (iso: 2026-12-05T17:04:58+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/st6i7j/article71781849.ece/alternates/LANDSCAPE_1200/Hezbollah-rejecG38FP3DUL.4.jpg.jpg -->
-
-Hezbollah leader Naim Qassem vowed continued street protests against the Lebanese government. The demonstrations followed the state's decision to refer the explosives case to the judiciary. Hundreds of supporters have clashed with security forces in recent days. The group views the legal referral as a betrayal of its political interests. Qassem framed the unrest as a necessary response to perceived governmental overreach.
 
 ### [US general admits Trump Gaza deployment plan ‘incredibly risky’](https://asiatimes.com/2026/12/us-general-admits-trump-gaza-deployment-plan-incredibly-risky/)
 *Asia Times* - Dec 04, 23:41 IST (iso: 2026-12-04T18:11:31+00:00)
@@ -106,17 +112,27 @@ UN Secretary-General António Guterres warned that famine signs are flashing red
 
 Yemen’s 2022 truce has collapsed, triggering renewed fighting and economic decline. Aid budgets are shrinking while humanitarian needs rise sharply. The Security Council is currently discussing the faltering peace effort. Agencies warn the crisis is worsening weekly. The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher.
 
-### [High Stakes in Iraq’s Push to Reclaim Jurf al-Sakhar](https://www.crisisgroup.org/qna/middle-east-north-africa/iraq/high-stakes-iraqs-push-reclaim-jurf-al-sakhar)
-*International Crisis Group* - Nov 21, 02:10 IST (iso: 2026-11-20T20:40:00+00:00)
-<!-- image: https://images.pexels.com/photos/6664196/pexels-photo-6664196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+---
 
-Iraqi government forces entered Jurf al-Sakhar on 20 November to displace the Iran-backed Kata’ib Hizbollah. Prime Minister Ali al-Zaidi moved to restore state authority in this specific stronghold. The operation marks a direct challenge to the influence of foreign-backed militias within Iraqi territory. Crisis Group expert Lahib Higel analyzed the circumstances that enabled this shift in control. The move signals a tightening of Baghdad’s grip on areas previously held by non-state actors.
+## Asia-Pacific
 
-### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
-*International Crisis Group* - Nov 20, 05:30 IST (iso: 2026-11-20T00:00:00+00:00)
-<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+### [What are the debates surrounding Nidal Hasan’s execution?](https://www.thehindu.com/news/international/what-are-the-debates-surrounding-nidal-hasans-execution-explained/article71577926.ece)
+*The Hindu (International)* - Dec 06, 12:45 IST (iso: 2026-12-06T07:15:35+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/sf7cb4/article71577953.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Death_Penalty.JPEG-0730f.jpg -->
 
-Crisis Group publishes a weekly report scanning global conflicts and crises. Field experts analyze under-reported trends and major developments. The brief explains why specific hotspots matter. It also outlines recommended actions for policymakers to address emerging threats. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
+The United States plans to livestream Nidal Hasan's execution by firing squad. Activists, lawmakers, and international bodies have condemned the move. Critics describe the broadcast as barbaric. They link the practice to autocratic symbolism and anarchy. The move to make livestream the execution by firing squad has drawn criticism from activists, lawmakers across party lines, other nations, and international organisations alike for its “barbaric” nature and symbolism linked to autocracy and anarchy.
+
+### [India has nothing to gain from Hasina’s return to Bangladesh](https://asiatimes.com/2026/12/india-has-nothing-to-gain-from-hasinas-return-to-bangladesh/)
+*Asia Times* - Dec 06, 11:26 IST (iso: 2026-12-06T05:56:18+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2025/11/Modi-Hasina-Bangladesh-India.jpg -->
+
+Speculation about Sheikh Hasina's return to Bangladesh has become political folklore. Loyalists await her arrival while periodic announcements circulate. India gains nothing from her potential reinstatement. The repeated prophecies lack any concrete evidence of an imminent march. The repeated declarations about ousted Prime Minister Sheikh Hasina’s prospective return to Bangladesh have acquired a political folklore, much like the perpetually looming threat of the Night King in Game of Thrones.
+
+### [China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)
+*The Guardian* - Dec 03, 21:07 IST (iso: 2026-12-03T15:37:09+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481 -->
+
+China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.
 
 ---
 
@@ -159,16 +175,6 @@ Russia commissioned the Yasen-M class nuclear submarine Perm. It carries Zircon 
 <!-- image: https://gdb.rferl.org/4e4138ef-a793-4093-1a5a-08df407f9918_cx0_cy10_cw0_w1200_h630.jpg -->
 
 Russia struck a Kyiv shopping mall on December 3. At least five people died and dozens were injured. This was the third consecutive day of attacks on the capital. Moscow continues its sustained bombardment of Ukrainian cities. KYIV -- A devastating Russian attack on a shopping mall in Kyiv on December 3 has left at least five people dead and dozens more injured, as Moscow continues to pound the Ukrainian capital for the third straight day.
-
----
-
-## Asia-Pacific
-
-### [China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)
-*The Guardian* - Dec 03, 21:07 IST (iso: 2026-12-03T15:37:09+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481 -->
-
-China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.
 
 ---
 
