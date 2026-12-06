@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 06, 2026 02:29 IST
+**Updated:** December 06, 2026 07:32 IST
 
 ---
 
@@ -11,12 +11,6 @@
 <!-- image: https://images.pexels.com/photos/41165037/pexels-photo-41165037.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Al-Qaeda in the Sahel has intensified attacks on urban centers. Military responses risk worsening the human toll. Negotiated solutions may offer a less damaging path forward for the region. Ces dernières années, la branche d’al-Qaeda au Sahel a multiplié les assauts contre les villes de la région. Chercher à vaincre les jihadistes par les armes ne ferait qu’alourdir un bilan humain déjà considérable.
-
-### [Huang hearing sends financial shivers through Asia’s AI buildout](https://asiatimes.com/2026/12/huang-hearing-sends-financial-shivers-through-asias-ai-buildout/)
-*Asia Times* - Dec 04, 09:05 IST (iso: 2026-12-04T03:35:12+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Jensen-Huang-Nvidia.jpg -->
-
-Senator hearings with Jensen Huang focused on Asian AI infrastructure financing. Lawmakers questioned who bankrolled the rapid buildout. Asian banks now face counterparty and project finance risks. The scrutiny highlights vulnerabilities in the region’s AI expansion. Capitol Hill came to Thursday’s Senate Banking hearing hunting for smuggled Nvidia chips. Asian banks left it staring at a sudden counterparty and project-finance reckoning.
 
 ### [New plan centres persons with disabilities at heart of aid response](https://news.un.org/feed/view/en/story/2026/12/1168921)
 *UN News* - Dec 03, 17:30 IST (iso: 2026-12-03T12:00:00+00:00)
@@ -35,8 +29,8 @@ The UN Office for the Coordination of Humanitarian Affairs launched a new initia
 Crisis Group analysts discussed the deployment of Algerian troops in Niger on the Afrique 360° podcast. They examined how this military presence alters regional security balances. The conversation focused on the strategic implications for the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
 
 ### [Pakistan says all attackers are dead in mining camp attack; eight hostages killed](https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece)
-*The Hindu (International)* - Dec 06, 00:07 IST (iso: 2026-12-05T18:37:50+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/o7s32w/article71781938.ece/alternates/LANDSCAPE_1200/2026-12-05T110406Z_933968642_RC2M1PA81SUZ_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG -->
+*The Hindu (International)* - Dec 06, 05:17 IST (iso: 2026-12-05T23:47:40+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/9j8ihu/article71782515.ece/alternates/LANDSCAPE_1200/2026-12-05T200217Z_1869130646_RC2W1PAV1G25_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG -->
 
 Pakistan’s Foreign Ministry confirmed that all attackers were killed during the assault on a mining camp in Balochistan. Eight hostages died in the incident, including one Australian, two South Africans, and five Pakistanis. The Balochistan Liberation Front claimed responsibility for the operation. Security forces engaged the militants, resulting in the elimination of the group. Pakistan’s Foreign Ministry said in a statement that the attack resulted “in the tragic loss of lives of one Australian, two South African and five Pakistani nationals”; the Balochistan Liberation Front (BLF) claimed responsibility for the attack.
 
@@ -123,6 +117,16 @@ Iraqi government forces entered Jurf al-Sakhar on 20 November to displace the Ir
 <!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group publishes a weekly report scanning global conflicts and crises. Field experts analyze under-reported trends and major developments. The brief explains why specific hotspots matter. It also outlines recommended actions for policymakers to address emerging threats. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
+
+---
+
+## World
+
+### [What do hotel star ratings really mean? Is a 5-star hotel always better than a 3-star one?](https://www.channelnewsasia.com/lifestyle/travel/hotel-star-ratings-explained-five-star-three-star-differences-6584406)
+*Channel News Asia* - Dec 06, 04:28 IST (iso: 2026-12-05T22:58:28+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--cJi8PZlK--/c_crop,h_1125,w_2000,x_0,y_174/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/02/hotel-ratings-five-star-diamond-forbes-michelin-guides_16.jpg?itok=9WxZP5NP -->
+
+Hotel star ratings measure physical amenities, not service quality. A five-star property guarantees marble lobbies and room service, but a well-run three-star hotel often delivers better guest experiences. The system originated in France and now varies by country, with no global standard enforcing consistency. Travelers should read recent reviews rather than relying on star counts to predict comfort. From basic one-star accommodation to extravagant seven-star claims, hotel ratings can be confusing.
 
 ---
 
