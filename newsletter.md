@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 06, 2026 16:32 IST
+**Updated:** December 07, 2026 01:04 IST
 
 ---
 
@@ -28,23 +28,17 @@ The UN Office for the Coordination of Humanitarian Affairs launched a new initia
 
 Crisis Group analysts discussed the deployment of Algerian troops in Niger on the Afrique 360° podcast. They examined how this military presence alters regional security balances. The conversation focused on the strategic implications for the Sahel. Dans cet épisode d’Afrique 360°, Enrica Picco et Rinaldo Depagne reçoivent Ibrahim Yahaya Ibrahim, Directeur Adjoint du Projet Sahel, Ibrahim Maïga, Conseiller Spécial pour le Sahel et Michaël Ayari, Analyste Senior pour la Tunisie et l’Algérie à Crisis Group, pour parler du déploiement de troupes algériennes au Niger et des répercussions de cette présence militaire sur les équilibres sécuritaires.
 
-### [CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran](https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece)
-*The Hindu (International)* - Dec 06, 11:15 IST (iso: 2026-12-06T05:45:21+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/xskix2/article71783036.ece/alternates/LANDSCAPE_1200/2026-12-05T231153Z_1629699642_RC2Z1PA7ANXU_RTRMADP_3_USA-DEFENSE.JPG -->
+### [Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert](https://news.un.org/feed/view/en/story/2026/12/1168938)
+*UN News* - Dec 05, 17:30 IST (iso: 2026-12-05T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_UNICEF_Burundi_Refugees_Busuma_Children.jpg/image770x420cropped.jpg -->
 
-CIA Director William Burns stated Russia will not end the Ukraine war this winter. He praised President Trump's strategic patience regarding Iran. Burns also revealed he personally warned Cuban leaders of potential military action. He expressed distrust toward the words of top adversaries. The American spy chief said he personally delivered a warning of military action from Mr. Trump to Cuba's leaders, noted that U. S.
+UNICEF warned that escalating violence returned to eastern Democratic Republic of Congo. This development occurred one year after a previous wave of fighting forced citizens to flee to Burundi. The agency called for a renewed surge in international support to address the crisis. Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.
 
-### [Malaysia, Qatar seeking to expand defence cooperation](https://www.channelnewsasia.com/asia/malaysia-qatar-seeking-expand-defence-cooperation-6607461)
-*Channel News Asia* - Dec 06, 09:20 IST (iso: 2026-12-06T03:50:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--PQJ9h0b6--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/01/17/fdz_3115.jpg?itok=cjSiCmGV -->
+### [‘Paralysed’ Security Council stalls UN chief election](https://news.un.org/feed/view/en/story/2026/12/1168937)
+*UN News* - Dec 05, 17:30 IST (iso: 2026-12-05T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image770x420cropped.jpg -->
 
-Malaysia and Qatar aim to expand their defence cooperation. Deputy Prime Minister Ahmad Zahid Hamidi outlined plans for technology, training, and manufacturing partnerships. The two nations proposed holding the first Joint Defence Cooperation Committee meeting in Kuala Lumpur next year. Malaysia's Deputy Prime Minister Ahmad Zahid Hamidi said areas of cooperation would include technology, training and manufacturing and a proposal to hold the inaugural meeting of the Joint Defence Cooperation Committee in Kuala Lumpur next year.
-
-### [Pakistan says all attackers are dead in mining camp attack; eight hostages killed](https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece)
-*The Hindu (International)* - Dec 06, 07:19 IST (iso: 2026-12-06T01:49:17+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/9j8ihu/article71782515.ece/alternates/LANDSCAPE_1200/2026-12-05T200217Z_1869130646_RC2W1PAV1G25_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG -->
-
-Pakistan’s Foreign Ministry confirmed that all attackers were killed during the assault on a mining camp in Balochistan. Eight hostages died in the incident, including one Australian, two South Africans, and five Pakistanis. The Balochistan Liberation Front claimed responsibility for the operation. Security forces engaged the militants, resulting in the elimination of the group. Pakistan’s Foreign Ministry said in a statement that the attack resulted “in the tragic loss of lives of one Australian, two South African and five Pakistani nationals”; the Balochistan Liberation Front (BLF) claimed responsibility for the attack.
+UN Secretary-General António Guterres stated deep divisions among powerful nations stalled the Security Council. The body failed to elect a new Secretary-General before his term ends on 31 December. Guterres made these remarks in Qatar while addressing the ongoing institutional deadlock. Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.
 
 ### [US general admits Trump Gaza deployment plan ‘incredibly risky’](https://asiatimes.com/2026/12/us-general-admits-trump-gaza-deployment-plan-incredibly-risky/)
 *Asia Times* - Dec 04, 23:41 IST (iso: 2026-12-04T18:11:31+00:00)
@@ -94,27 +88,27 @@ Gambia voters use glass marbles dropped into metal drums to cast ballots in pres
 
 The United Arab Emirates withdrew from a diplomatic alliance to demonstrate commitment to a Sudan ceasefire. This move also aims to pressure the United Kingdom to lift its veto on a former UAE diplomat’s UN Secretary-General candidacy. Abu Dhabi seeks to prove its support for civilian rule in the region. Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in SudanThe United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan.
 
-### [More food than ever but hunger persists, Gaza floods, displacement in Mozambique](https://news.un.org/feed/view/en/story/2026/12/1168920)
-*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026_FAO_Diet_Healthy.jpg/image560x340cropped.jpg -->
+### [High Stakes in Iraq’s Push to Reclaim Jurf al-Sakhar](https://www.crisisgroup.org/qna/middle-east-north-africa/iraq/high-stakes-iraqs-push-reclaim-jurf-al-sakhar)
+*International Crisis Group* - Nov 21, 02:10 IST (iso: 2026-11-20T20:40:00+00:00)
+<!-- image: https://images.pexels.com/photos/6664196/pexels-photo-6664196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-The UN Food and Agriculture Organization reported that hundreds of millions remain hungry despite increased farm production. The annual report highlights persistent food insecurity globally. It also notes ongoing displacement in Mozambique and flooding in Gaza. Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.
+Iraqi government forces entered Jurf al-Sakhar on 20 November to reclaim the area from Kata’ib Hizbollah. Prime Minister Ali al-Zaidi restored state authority in this Iran-backed stronghold. Crisis Group expert Lahib Higel explained the specific circumstances that enabled this military operation. On 20 November, Iraqi government forces entered Jurf al-Sakhar, a stronghold of the Iran-backed group Kata’ib Hizbollah. In this Q&A, Crisis Group expert Lahib Higel explains the circumstances that allowed Prime Minister Ali al-Zaidi to restore state authority in this area.
 
-### ['Famine is never inevitable,' Guterres warns, calling for swift action](https://news.un.org/feed/view/en/story/2026/12/1168919)
-*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/25-11-2026-WFP-Somalia.jpg/image560x340cropped.jpg -->
+### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
+*International Crisis Group* - Nov 20, 05:30 IST (iso: 2026-11-20T00:00:00+00:00)
+<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-UN Secretary-General António Guterres warned that famine signs are flashing red in Somalia, South Sudan, and Sudan. He urged immediate global action to prevent mass casualties. Guterres stated that waiting until children die in thousands is unacceptable and called for urgent humanitarian intervention in the region. The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.
-
-### [Yemen’s renewed war drives record hunger and mass displacement](https://news.un.org/feed/view/en/story/2026/12/1168917)
-*UN News* - Dec 02, 17:30 IST (iso: 2026-12-02T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image560x340cropped.jpg -->
-
-Yemen’s 2022 truce has collapsed, triggering renewed fighting and economic decline. Aid budgets are shrinking while humanitarian needs rise sharply. The Security Council is currently discussing the faltering peace effort. Agencies warn the crisis is worsening weekly. The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher.
+Crisis Group publishes a weekly bulletin tracking active conflicts and emerging crises worldwide. The report highlights specific hotspots that their field analysts are currently monitoring. Each entry explains why a particular situation matters or outlines recommended actions. The publication serves as a regular update on under-reported trends and major developments. It provides context for readers following global security issues. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
 
 ---
 
 ## Asia-Pacific
+
+### [Australia lags behind Asian trading partners in electrification, report finds](https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification)
+*The Guardian* - Dec 06, 19:31 IST (iso: 2026-12-06T14:01:00+00:00)
+<!-- image: https://i.guim.co.uk/img/media/4645269811c681e45d130f23d9572155963cd085/317_0_2218_1774/master/2218.jpg?width=140&quality=85&auto=format&fit=max&s=6ddd010fd78e4a26d71e15095e323baf -->
+
+A WWF-Australia report states major Asian economies are electrifying faster than Australia. This structural shift leaves the Australian economy exposed to volatile fossil fuel markets. Domestic energy reliance in Asia outpaces Australian progress, creating long-term economic vulnerability for households and industry. WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposedSign up for climate and environment editor Adam Morton’s free Clear Air newsletter hereMajor Asian economies that rely on fossil fuel imports are electrifying at a faster rate than Australia, leaving Australian households and the national economy vulnerable as markets.
 
 ### [What are the debates surrounding Nidal Hasan’s execution?](https://www.thehindu.com/news/international/what-are-the-debates-surrounding-nidal-hasans-execution-explained/article71577926.ece)
 *The Hindu (International)* - Dec 06, 12:45 IST (iso: 2026-12-06T07:15:35+00:00)
@@ -128,21 +122,11 @@ The United States plans to livestream Nidal Hasan's execution by firing squad. A
 
 Speculation about Sheikh Hasina's return to Bangladesh has become political folklore. Loyalists await her arrival while periodic announcements circulate. India gains nothing from her potential reinstatement. The repeated prophecies lack any concrete evidence of an imminent march. The repeated declarations about ousted Prime Minister Sheikh Hasina’s prospective return to Bangladesh have acquired a political folklore, much like the perpetually looming threat of the Night King in Game of Thrones.
 
-### [China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)
-*The Guardian* - Dec 03, 21:07 IST (iso: 2026-12-03T15:37:09+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481 -->
+### [HIV treatment coverage jumps by nearly 50%](https://news.un.org/feed/view/en/story/2026/12/1168940)
+*UN News* - Dec 05, 17:30 IST (iso: 2026-12-05T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-indonesia-HIV.png/image770x420cropped.jpg -->
 
-China proposed ethical standards for humanoid robots. The rules include an emotional mode kill switch. This aims to prevent user emotional dependence. The government is setting boundaries for human-computer interactions in companion devices. Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the.
-
----
-
-## World
-
-### [What do hotel star ratings really mean? Is a 5-star hotel always better than a 3-star one?](https://www.channelnewsasia.com/lifestyle/travel/hotel-star-ratings-explained-five-star-three-star-differences-6584406)
-*Channel News Asia* - Dec 06, 04:28 IST (iso: 2026-12-05T22:58:28+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--cJi8PZlK--/c_crop,h_1125,w_2000,x_0,y_174/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/02/hotel-ratings-five-star-diamond-forbes-michelin-guides_16.jpg?itok=9WxZP5NP -->
-
-Hotel star ratings measure physical amenities, not service quality. A five-star property guarantees marble lobbies and room service, but a well-run three-star hotel often delivers better guest experiences. The system originated in France and now varies by country, with no global standard enforcing consistency. Travelers should read recent reviews rather than relying on star counts to predict comfort. From basic one-star accommodation to extravagant seven-star claims, hotel ratings can be confusing.
+Indonesia raised HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026. Ministry of Health data confirms tens of thousands more people now access antiretroviral therapy. This significant increase marks a major improvement in national public health outcomes. Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.
 
 ---
 
@@ -163,12 +147,6 @@ Steven Mylrea flew an ultralight seaplane over Havana on Friday, dropping leafle
 <!-- image: https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78 -->
 
 Edmundo González returned to Venezuela after two years in Spanish exile. The seventy-seven-year-old former diplomat fled in September 2024 to avoid arrest. He is widely recognized as the winner of the disputed 2024 presidential election against Nicolás Maduro. The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrestEdmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. The 77-year-old former diplomat fled to Europe in September that year as Maduro lau.
-
-### [Russia’s Perm nuke sub steams toward a fraught Pacific equation](https://asiatimes.com/2026/12/russias-perm-nuke-sub-steams-toward-a-fraught-pacific-equation/)
-*Asia Times* - Dec 04, 09:53 IST (iso: 2026-12-04T04:23:52+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Russia-Submarines-Putin.jpeg -->
-
-Russia commissioned the Yasen-M class nuclear submarine Perm. It carries Zircon missiles for long-range Pacific strikes. This move aims to project power alongside China. However, drone costs and shipyard limits constrain its undersea leverage. Russia’s commissioning of the Zircon-armed nuclear submarine Perm highlights its drive to project long-range Pacific strike power alongside China, even as cheap drones, strained shipyards and clashing calculations over Taiwan limit its undersea leverage.
 
 ### [Russia Pounds Kyiv For Third Straight Day, Killing At Least 5 In Shopping Mall Strike](https://www.rferl.org/a/ukraine-russia-war-deadly-attack-kyiv/33912852.html)
 *Radio Free Europe / Liberty* - Dec 04, 02:26 IST (iso: 2026-12-03T20:56:47+00:00)
