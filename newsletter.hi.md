@@ -1,172 +1,176 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 07, 2026 07:03 IST
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [सऊदी अरब में गगनचुंबी इमारत पर हमला: ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी, क्या बढ़ेगा](https://www.amarujala.com/world/skyscraper-in-saudi-arabia-s-capital-is-hit-in-attack-claimed-by-iran-backed-houthis-2026-12-07)
-*Amar Ujala World* - Dec 07, 12:11 IST (iso: 2026-12-07T06:41:33+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/08/09/houthis-attack-on-saudi_11b85416655d0bd6c943e57216e8bd78.jpeg?w=1200&dpr=1.0 -->
-
-ईरान समर्थित हूती विद्रोहियों ने सऊदी अरब की एक ऊंची इमारत पर हमले की जिम्मेदारी ली। इस घटना से क्षेत्रीय तनाव बढ़ने का खतरा है। सऊदी अरब ने सुरक्षा बढ़ाई है। सऊदी अरब में गगनचुंबी इमारत पर हमला: ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी, क्या बढ़ेगा तनाव?
-
-### [इजरायल में नेतन्याहू की विदाई की तैयारी? गादी आइसेनकोट ने किया नई आपातकालीन सरकार बनाने का ऐलान](https://www.patrika.com/world-news/gadi-eisenkot-announces-israel-government-formation-to-end-benjamin-netanyahu-tenure-21148547)
-*Patrika (World)* - Dec 07, 06:57 IST (iso: 2026-12-07T01:27:38+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/11/Gadi-Eisenkot-Benjamin-Neta.webp -->
-
-गादी आइसेनकोट ने इजराइल की 38वीं आपातकालीन सरकार बनाने की घोषणा की। उन्होंने नेसेट के सामने प्रस्ताव पेश करने का ऐलान किया। इससे बेंजामिन नेतन्याहू के नेतृत्व वाली मौजूदा सरकार का कार्यकाल समाप्त होगा। Israel Government Formation: इजरायल की यशार पार्टी के नेता गादी आइसेनकोट ने घोषणा की है कि वह अपनी प्रस्तावित 38वीं सरकार को मंजूरी के लिए इजराइली संसद (नेसेट) के सामने पेश करेंगे।
-
-### [रियाद के कॉमर्शियल इलाके तक पहुंचा हूतियों का ड्रोन, अल फैसलिया नहीं सऊदी के दिल पर सीधा वार](https://hindi.news18.com/world/middle-east-houthis-hit-commercial-skyscraper-in-riyad-symbol-of-saudi-economical-power-retaliation-for-attack-on-sanaa-ws-l-11037741.html)
-*News18 Hindi (World)* - Dec 07, 06:55 IST (iso: 2026-12-07T01:25:29+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/saudi-news-2026-12-8f84fa84f0b6f61b37ae00fa679b753c-1200x800.jpg -->
-
-हूती विद्रोहियों ने सऊदी अरब की राजधानी रियाद के कॉमर्शियल इलाके पर हमला किया। मिसाइल अल फैसलिया टावर पर गिरी, जो देश की आर्थिक ताकत का प्रतीक है। यह पहली बार है जब हूतियों ने सऊदी के मुख्य व्यापारिक क्षेत्र को निशाना बनाया। Houthis Hit Riyad Commercial Building: सऊदी अरब की राजधानी रियाद तक हूती विद्रोहियों की मिसाइलें पहुंच गईं.
-
-### [इजरायल में आए आइजेनकोट, गए नेतन्याहू, 40 दिन की उठापटक के बाद बनी इमरजेंसी सरकार](https://hindi.news18.com/world/middle-east-gadi-eisenkot-secures-emergency-government-in-israel-netanyahu-era-ends-11037794.html)
-*News18 Hindi (World)* - Dec 07, 06:39 IST (iso: 2026-12-07T01:09:04+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/Israel-2026-11-0d6616f9027c6ea785e20f8a8b585752-1200x800.jpg -->
-
-इजराइल में 40 दिन की राजनीतिक उठापटक के बाद गादी आइजेनकोट ने आपातकालीन सरकार बनाई। सबसे बड़ी पार्टी के नेता होने के बावजूद बेंजामिन नेतन्याहू को सरकार बनाने में असफलता का सामना करना पड़ा। नई सरकार नेसेट में पेश की गई है। एकता सरकार से लेकर आपात कालीन सरकार बनाने तक की कोशिशें हुईं, लंबे सियासी ड्रामे के बाद अब इजरायल में गादी आइजेनकोट ने अपनी सरकार का इंतजाम कर लिया है और सबसे बड़ी पार्टी होकर भी नेतन्याहू के हाथ खाली रह गए हैं.
-
-### [ईरान से युद्ध के बीच अमेरिकी सेना की बड़ी चूक: अपने ही एफ-16 विमान को मार गिराया, पायलट ने कैसे](https://www.amarujala.com/world/f-16-crashed-in-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says-2026-12-07)
-*Amar Ujala World* - Dec 07, 05:02 IST (iso: 2026-12-06T23:32:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/amaraka-sana-na-galta-sa-apana-ha-lugdhaka-vamana-ka-bnaya-tha-nashana_f01abadeda03b836d587c46f516d8293.jpeg?w=1200&dpr=1.0 -->
-
-ईरान से युद्ध के दौरान अमेरिकी सेना ने अपने ही एफ-16 विमान को मार गिराया। पायलट ने कूदकर अपनी जान बचाई। यह घटना एक बड़ी चूक थी। ईरान से युद्ध के बीच अमेरिकी सेना की बड़ी चूक: अपने ही एफ-16 विमान को मार गिराया, पायलट ने कैसे बचाई थी जान?
-
-### ['अपने अधिकारों से ज्यादा कुछ नहीं मांग रहे': यूरेनियम संवर्धन पर बोले ईरानी राष्ट्रपति; अमेरिका पर](https://www.amarujala.com/world/iran-seeks-nothing-beyond-its-rights-pezeshkian-responds-to-guterres-remarks-on-uranium-enrichment-2026-12-07)
-*Amar Ujala Breaking* - Dec 07, 04:43 IST (iso: 2026-12-06T23:13:52+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/iirana-ka-rashhatarapata-masatha-pajashakayana_dc9a148da4af93fd75e8d4392f2466c6.jpeg?w=1200&dpr=1.0 -->
-
-ईरानी राष्ट्रपति ने यूरेनियम संवर्धन को अपना अधिकार बताया। उन्होंने अमेरिका पर निशाना साधा। उन्होंने कहा कि वे अपने अधिकारों से ज्यादा कुछ नहीं मांग रहे। 'अपने अधिकारों से ज्यादा कुछ नहीं मांग रहे': यूरेनियम संवर्धन पर बोले ईरानी राष्ट्रपति; अमेरिका पर साधा निशाना।
-
-### [अमेरिकी सेना की बड़ी कार्रवाई, नाकेबंदी तोड़ने की कोशिश पर अंगोला के झंडे वाले टैंकर पर हमला](https://www.amarujala.com/world/us-disables-angola-flagged-tanker-in-gulf-of-oman-over-iran-blockade-breach-166-vessels-redirected-centcom-2026-12-07)
-*Amar Ujala World* - Dec 07, 03:52 IST (iso: 2026-12-06T22:22:34+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/us-disables-angola-flagged-tanker-in-gulf-of-oman-over-iran-blockade-breach-166-vessels-redirected_a6a7aa6cec15ec7f19c2821103b76d34.jpeg?w=1200&dpr=1.0 -->
-
-अमेरिकी सेना ने ओमान की खाड़ी में अंगोला के झंडे वाले टैंकर को निष्क्रिय कर दिया। यह कार्रवाई ईरान के नाकेबंदी तोड़ने की कोशिश पर की गई। कुल 166 जहाजों को रास्ता बदलना पड़ा। अमेरिकी सेना की बड़ी कार्रवाई, नाकेबंदी तोड़ने की कोशिश पर अंगोला के झंडे वाले टैंकर पर हमला।
-
-### [इक्वाडोर में भारी बारिश से भूस्खलन और बाढ़; किरेन रिजिजू ने जॉर्डन के माउंट नीबो का किया दौरा](https://www.amarujala.com/world/world-updates-of-07-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-07)
-*Amar Ujala World* - Dec 07, 01:45 IST (iso: 2026-12-06T20:15:39+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
-
-इक्वाडोर में भारी बारिश से भूस्खलन और बाढ़ का प्रकोप हुआ। इससे स्थानीय क्षेत्रों में नुकसान हुआ। स्रोत में और विवरण उपलब्ध नहीं हैं। इक्वाडोर में भारी बारिश से भूस्खलन और बाढ़; किरेन रिजिजू ने जॉर्डन के माउंट नीबो का किया दौरा।
-
----
-
-## यूरोप और रूस
-
-### [परमाणु टकराव के मुहाने पर रूस-यूरोप, युद्ध के और भड़कने का खतरा](https://www.patrika.com/world-news/kaliningrad-blockade-russia-nuclear-warning-europe-tension-21148553)
-*Patrika (World)* - Dec 07, 06:56 IST (iso: 2026-12-07T01:26:33+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Untitled-Design-9-4.webp -->
-
-रूस ने फ्रांस और ब्रिटेन के राजनयिकों को विदेश मंत्रालय में तलब किया। यह कदम कलिनिनग्राद क्षेत्र की समुद्री नाकेबंदी की योजना के विरोध में उठा गया। पांच साल पुराने युद्ध के बीच पश्चिम के साथ तनाव और बढ़ गया है। रूस और पश्चिमी देशों के बीच तनाव एक बार फिर बढ़ता नजर आ रहा है। रूस-यूक्रेन के बीच जंग शुरू हुए पांच साल होने को हैं।
-
-### [जापान ने 9 मिनट में डुबोया था अमेरिकी युद्धपोत, आज भी निकल रहा तेल, 500 साल तक 'रोता' रहेगा USS](https://hindi.news18.com/world/america-pearl-harbor-attack-uss-arizona-black-tears-oil-leak-story-history-of-today-11037422.html)
-*News18 Hindi (World)* - Dec 07, 05:01 IST (iso: 2026-12-06T23:31:03+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/perl-harbour-2026-12-a532290b4c6c7652fd66ae9487c378db-1200x800.jpg -->
-
-USS एरिज़ोना 7 दिसंबर 1941 को पर्ल हार्बर हमले में नौ मिनट में डूब गया। इसमें 1,177 सैनिक मारे गए। जहाज से आज भी तेल रिसता है, जिसे काले आंसू कहा जाता है। 7 दिसंबर 1941 को जापान ने अमेरिका के पर्ल हार्बर नौसैनिक अड्डे पर हमला किया था. इस हमले में USS एरिजोना युद्धपोत सिर्फ 9 मिनट में समुद्र में डूब गया और 1,177 सैनिक मारे गए.
-
----
-
-## दुनिया
-
-### [किडनी दान पर ट्रोलिंग से भड़कीं रोहिणी आचार्य, बोलीं- नाम-पते के साथ सामने आएं 'महान दानवीर'](https://www.amarujala.com/national/bihar-rohini-acharya-enraged-by-trolling-over-kidney-donation-lalu-prasad-yadav-rjd-leader-bihar-news-2026-12-07)
-*Amar Ujala Breaking* - Dec 07, 06:48 IST (iso: 2026-12-07T01:18:20+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/bihar-rohini-acharya-enraged-by-trolling-over-kidney-donation-lalu-prasad-yadav-rjd-leader-bihar_be1e39c444c6a1f1f00de911c34ac8ac.jpeg?w=1200&dpr=1.0 -->
-
-बिहार की राजनेता रोहिणी आचार्य ने किडनी दान पर ट्रोलिंग का जवाब दिया। उन्होंने 'महान दानवीर' को नाम और पते के साथ सामने आने की चुनौती दी। लालू प्रसाद यादव से जुड़ी इस घटना ने राजनीतिक बहस को भड़का दिया। किडनी दान पर ट्रोलिंग से भड़कीं रोहिणी आचार्य, बोलीं- नाम-पते के साथ सामने आएं 'महान दानवीर'।
-
-### [Weather Forecast 07 December 2026: देखिए क्या है आपके यहां मौसम का हाल](https://www.amarujala.com/video/india-news/weather-forecast-07-december-2026-see-what-the-weather-is-like-in-your-area-weather-report-today-2026-12-07)
-*Amar Ujala National* - Dec 07, 06:30 IST (iso: 2026-12-07T01:00:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/weather-forecast_b3a5a2a18890c1d9641ca0213d1557b9.jpeg?w=1200&dpr=1.0 -->
-
-07 दिसंबर 2026 को देशभर में मौसम का हाल जानने के लिए नवीनतम पूर्वानुमान जारी किया गया है। यह रिपोर्ट विभिन्न क्षेत्रों के लिए तापमान और वृष्टि की संभावनाओं पर आधारित है।
-
-### [सेस्तुको आज भी नहीं भूलीं वो मंजर: हिरोशिमा की तबाही देखी, 81 साल बाद भी लड़ रहीं परमाणु मुक्त](https://www.amarujala.com/world/hiroshima-survivor-setsuko-thurlow-is-still-fighting-for-a-nuclear-free-world-2026-12-07)
-*Amar Ujala World* - Dec 07, 06:08 IST (iso: 2026-12-07T00:38:59+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/setsuko-thurlow_ba414f8e191206f2211d4c3e32ef0d49.jpeg?w=1200&dpr=1.0 -->
-
-हिरोशिमा में परमाणु बम गिरने के 81 साल बाद भी सेस्तुको ने तबाही का दृश्य याद किया। वे आज भी परमाणु हथियारों से मुक्त दुनिया के लिए संघर्ष कर रही हैं। सेस्तुको आज भी नहीं भूलीं वो मंजर: हिरोशिमा की तबाही देखी, 81 साल बाद भी लड़ रहीं परमाणु मुक्त दुनिया की जंग।
-
-### [पुराना किला में पीएम मोदी का कार्यक्रम; इन्वेस्ट तेलंगाना ग्लोबल समिट में शामिल होंगे टेक दिग्गज](https://www.amarujala.com/india-news/07-december-2026-major-events-2026-12-06)
-*Amar Ujala Breaking* - Dec 07, 06:05 IST (iso: 2026-12-07T00:35:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/06/aaja-ka-thana_ceb58d0ad8adf0dd9f42b79cc946687b.gif?w=1200&dpr=1.0 -->
-
-प्रधानमंत्री मोदी पुराने किले में आयोजित कार्यक्रम में शामिल होंगे। इन्वेस्ट तेलंगाना ग्लोबल समिट में कई प्रमुख टेक दिग्गजों की भागीदारी की उम्मीद है। 07 december 2026 Major events- आज के दिन: पुराना किला में पीएम मोदी का कार्यक्रम; इन्वेस्ट तेलंगाना ग्लोबल समिट में शामिल होंगे टेक दिग्गज।
-
-### [आने वाला है एफडी का मौसम: रेपो रेट में हुई बढ़ोतरी, क्या निवेशकों को डिपॉजिट लॉक करना चाहिए या](https://www.amarujala.com/business/business-diary/fixed-deposit-season-is-here-rbi-hiked-repo-rate-should-investors-lock-deposits-or-wait-2026-12-07)
-*Amar Ujala National* - Dec 07, 05:52 IST (iso: 2026-12-07T00:22:29+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/1_f2be967cd31b1ac4373dabe070ab6b6d.jpeg?w=1200&dpr=1.0 -->
-
-आरबीआई ने रेपो रेट में बढ़ोतरी की है। इससे निवेशकों के लिए एफडी का मौसम शुरू हो गया है। अब निवेशकों को तय करना है कि वे डिपॉजिट लॉक करें या इंतजार करें। - आने वाला है एफडी का मौसम: रेपो रेट में हुई बढ़ोतरी, क्या निवेशकों को डिपॉजिट लॉक करना चाहिए या इंतजार करें?
-
-### [नेशनल पेंशन सिस्टम में बढ़े फंड मैनेजरों के विकल्प, अपने लिए सही कैसे चुनें?](https://www.amarujala.com/business/business-diary/nps-more-flexible-than-ever-fund-manager-options-in-nps-increase-how-to-choose-the-right-one-for-you-2026-12-07)
-*Amar Ujala National* - Dec 07, 05:44 IST (iso: 2026-12-07T00:14:59+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/04/30/nps-accumulation-will-secure-future-of-millions-of-workers-unorganized-sector-workers-will-be-cover_1ef4db9a571bf47ececf9ccab19ad281.jpeg?w=1200&dpr=1.0 -->
-
-नेशनल पेंशन सिस्टम में फंड मैनेजरों की संख्या बढ़ गई है। निवेशकों के पास अब अधिक विकल्प उपलब्ध हैं। इससे पसंद करने की प्रक्रिया जटिल हो गई है। - एनपीएस पहले से ज्यादा लचीली: नेशनल पेंशन सिस्टम में बढ़े फंड मैनेजरों के विकल्प, अपने लिए सही कैसे चुनें?
-
-### [एक आवाज पर गोलियां दाग निदाल को मौत के घाट उतारा; क्या थी पूरी प्रक्रिया?](https://www.amarujala.com/world/13-shooters-four-live-bullets-one-command-and-a-volley-of-gunfire-killed-nidal-2026-12-07)
-*Amar Ujala Breaking* - Dec 07, 05:34 IST (iso: 2026-12-07T00:04:32+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/farata-hada-ma-na-manata-ka-bhatara-saja-para-kaya-tha-fayaraga-sakavayada-ka-tayara_1d0ed2573c616b18b172bb14bd85d3a3.jpeg?w=1200&dpr=1.0 -->
-
-निदाल की मौत एक आवाज पर गोलियां चलाकर हुई। प्रक्रिया में 13 निशानेबाज शामिल थे। चार असली कारतूस का उपयोग किया गया। 13 निशानेबाज, चार असली कारतूस: एक आवाज पर गोलियां दाग निदाल को मौत के घाट उतारा; क्या थी पूरी प्रक्रिया?
-
-### [विधानसभा में आज 132वें संविधान संशोधन पर प्रस्ताव होगा पेश, सीएम फडणवीस की विपक्ष से क्या अपील?](https://www.amarujala.com/india-news/resolution-to-ratify-constitution-132nd-amendment-bill-to-be-tabled-in-maharashtra-legislature-on-dec-7-2026-12-07)
-*Amar Ujala Breaking* - Dec 07, 02:16 IST (iso: 2026-12-06T20:46:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/resolution-to-ratify-constitution-132nd-amendment-bill-to-be-tabled-in-maharashtra-legislature-on_3f6534a86bdd33b54605500ad4ee72b7.jpeg?w=1200&dpr=1.0 -->
-
-महाराष्ट्र विधानसभा में 7 दिसंबर को 132वें संविधान संशोधन पर प्रस्ताव पेश होगा। मुख्यमंत्री फडणवीस विपक्ष से सहयोग की अपील करेंगे। यह बिल राज्य में लागू करने के लिए आवश्यक है। विधानसभा में आज 132वें संविधान संशोधन पर प्रस्ताव होगा पेश, सीएम फडणवीस की विपक्ष से क्या अपील?
-
-### [पारद और सुमित्रानंदन पंत की कविता 'पर्वत प्रदेश में पावस'](https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-parad-sumitranandan-pant-hindi-kavita-parvat-pradesh-mein-paavas-2026-12-06)
-*Amar Ujala Breaking* - Dec 07, 01:53 IST (iso: 2026-12-06T20:23:01+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/06/aaj-ka-shabd_41a456550d0868946a85c46791505179.jpeg?w=1200&dpr=1.0 -->
-
-सुमित्रानंदन पंत की कविता 'पर्वत प्रदेश में पावस' पारद द्वारा साझा की गई। यह रचना हिंदी साहित्य का हिस्सा है। स्रोत में अन्य विवरण उपलब्ध नहीं हैं। पारद और सुमित्रानंदन पंत की कविता 'पर्वत प्रदेश में पावस'।
-
-### [विपक्षी नेता गादी आइजेनकोट का नई सरकार बनाने का दावा; संसद से मंजूरी की तैयारी, अब आगे क्या होगा?](https://www.amarujala.com/world/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-new-govt-for-parliament-approval-2026-12-07)
-*Amar Ujala Breaking* - Dec 07, 01:35 IST (iso: 2026-12-06T20:05:45+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/gatha-aaijanakata_039570bef24f3c6315f99651584d048b.jpeg?w=1200&dpr=1.0 -->
-
-इज़राइल के विपक्षी नेता गादी आइजेनकोट ने नई सरकार बनाने का दावा किया। वे संसद से मंजूरी के लिए तैयारी कर रहे हैं। आगे की प्रक्रिया अज्ञात है। इस्राइल: विपक्षी नेता गादी आइजेनकोट का नई सरकार बनाने का दावा; संसद से मंजूरी की तैयारी, अब आगे क्या होगा?
+**अपडेट:** December 07, 2026 16:08 IST
 
 ---
 
 ## एशिया-प्रशांत
 
-### [कई राज्यों में मौसम का अलर्ट; दिल्ली-NCR की हवा बेहद खराब; इस्राइल में नई सरकार बनाने का दावा पेश](https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-7-december-2026-updates-on-amar-ujala-2026-12-07)
-*Amar Ujala Breaking* - Dec 07, 06:24 IST (iso: 2026-12-07T00:54:24+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/06/aaja-ka-bugdha-khabra-top-big-news_ffe1c625ef0e1151fc161fefe68385e0.jpeg?w=1200&dpr=1.0 -->
+### [खाने के लाले, फिर भी जंग की तैयारी, जंगी जहाज बनाने के लिए किम जोंग मांग रहे चंदा](https://hindi.news18.com/world/rest-of-world-north-korea-donation-app-baekok-warships-nuclear-submarine-kim-jong-un-11038992.html)
+*News18 Hindi (World)* - Dec 07, 15:09 IST (iso: 2026-12-07T09:39:04+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/north-korea-ship-2026-12-f82adfad6f9264307969399a16518262-1200x800.jpg -->
 
-कई राज्यों में मौसम संबंधी अलर्ट जारी किए गए हैं। दिल्ली-एनसीआर में वायु गुणवत्ता बेहद खराब दर्ज की गई है। इस्राइल में नई सरकार बनाने का दावा भी पेश किया गया है। सुर्खियां: कई राज्यों में मौसम का अलर्ट; दिल्ली-NCR की हवा बेहद खराब; इस्राइल में नई सरकार बनाने का दावा पेश।
+उत्तर कोरिया ने नौसेना मजबूती के लिए बैकोक ऐप लॉन्च किया। इससे युद्धपोत निर्माण के लिए जनता से दान जुटाया जाएगा। देश ने 1974 में टैक्स खत्म किया था। अब भूख के बीच इस व्यवस्था पर सवाल उठ रहे हैं। उत्तर कोरिया ने अपनी नौसेना को मजबूत करने के लिए जनता से पैसे जुटाने का नया तरीका अपनाया है. सरकार ने बैकोक नाम का डोनेशन ऐप पेश किया है, जिसके जरिए लोग युद्धपोत निर्माण और राष्ट्रीय रक्षा समेत कई योजनाओं के लिए पैसा दे सकते हैं.
 
-### [आर्थिक चुनौती से जूझ रही स्पाइसजेट, भारतीय विमानन उद्योग की कमजोरियां भी उजागर](https://www.amarujala.com/columns/opinion/spicejet-grapples-with-financial-challenges-exposing-the-weaknesses-of-the-indian-aviation-industry-2026-12-07)
-*Amar Ujala National* - Dec 07, 05:38 IST (iso: 2026-12-07T00:08:36+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/05/28/spicejet_dd659d7b20590b4084a61f5a9e90c1f0.jpeg?w=1200&dpr=1.0 -->
+### [समंदर में डूबे अमेरिकी जहाज से आज भी निकल रहा तेल, 85 साल पहले जापान ने डुबोया, 500 साल तक 'रोता'](https://hindi.news18.com/world/america-pearl-harbor-attack-uss-arizona-black-tears-oil-leak-story-history-of-today-11037422.html)
+*News18 Hindi (World)* - Dec 07, 15:00 IST (iso: 2026-12-07T09:30:06+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/uss-arizona-1-2026-12-8636ee4f5df9dd779ba4837d5a29a9ae-1200x800.jpg -->
 
-स्पाइसजेट गंभीर आर्थिक संकट का सामना कर रही है। यह स्थिति भारतीय विमानन उद्योग की मौजूदा कमजोरियों को उजागर करती है। आर्थिक चुनौती से जूझ रही स्पाइसजेट, भारतीय विमानन उद्योग की कमजोरियां भी उजागर।
+USS एरिज़ोना 7 दिसंबर 1941 को पर्ल हार्बर हमले में नौ मिनट में डूब गया। इसमें 1,177 सैनिक मारे गए। जहाज से आज भी तेल रिसता है, जिसे काले आंसू कहा जाता है। 7 दिसंबर 1941 को जापान ने अमेरिका के पर्ल हार्बर नौसैनिक अड्डे पर हमला किया था. इस हमले में USS एरिजोना युद्धपोत सिर्फ 9 मिनट में समुद्र में डूब गया और 1,177 सैनिक मारे गए.
 
-### [देश में हर साल 76 हजार बच्चों-किशोरों को कैंसर, लेकिन 41 हजार मामले ही हो रहे दर्ज; दिल्ली ने डराया](https://www.amarujala.com/india-news/icmr-76000-children-in-country-develop-cancer-each-year-only-41000-cases-are-registered-delhi-raises-alarm-2026-12-07)
-*Amar Ujala Breaking* - Dec 07, 05:30 IST (iso: 2026-12-07T00:00:39+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/09/21/childhood-cancer-awareness-month_775f96b7cdae81a79263da8a74db6905.jpeg?w=1200&dpr=1.0 -->
+### [गंगाजल नहीं मिला तो तड़प उठा बांग्लादेश, चिकन नेक दबाने की दी धमकी, नाहिद ने पार की रेड लाइन](https://hindi.news18.com/world/south-asia-bangladesh-nahid-islam-india-ganga-water-treaty-chicken-neck-warning-11038868.html)
+*News18 Hindi (World)* - Dec 07, 14:17 IST (iso: 2026-12-07T08:47:39+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/nahid-islam-2026-12-4caafd3173b9ea407e5d284a7d31e90c-1200x800.jpg -->
 
-आईसीएमआर के अनुसार देश में हर साल 76 हजार बच्चों को कैंसर होता है। केवल 41 हजार मामले दर्ज होते हैं। दिल्ली ने इस कमी पर चिंता जताई है। देश में हर साल 76 हजार बच्चों-किशोरों को कैंसर, लेकिन 41 हजार मामले ही हो रहे दर्ज; दिल्ली ने डराया।
+बांग्लादेश के नेता नाहिद इस्लाम ने भारत को गंगा जल संधि पर चेतावनी दी। उन्होंने भारतीय सामान की एंट्री रोकने की धमकी दी। 1996 की संधि की अवधि दिसंबर 2026 में समाप्त हो रही है। बांग्लादेश की नेशनल सिटिजन पार्टी (NCP) के नेता नाहिद इस्लाम ने गंगा जल संधि पर भारत को चेतावनी दी है. उन्होंने कहा कि पानी के बंटवारे पर प्रगति नहीं हुई तो भारतीय सामान की एंट्री रोकी जा सकती है और भारत को ट्रांजिट सुविधा भी नहीं मिलेगी.
 
-### [मायावती की मांग पर अखिलेश का तंज: बोले- उत्तर प्रदेश के बजाय करें दिल्ली का बंटवारा, जानें क्या है](https://www.amarujala.com/delhi/akhilesh-takes-a-dig-at-mayawati-demand-suggests-partitioning-delhi-instead-of-uttar-pradesh-2026-12-07)
-*Amar Ujala Breaking* - Dec 07, 02:05 IST (iso: 2026-12-06T20:35:52+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/akhalsha-yathava-sapa-athhayakashha_bbe4ed7aed6fc19d9c1dc40bbd689963.jpeg?w=1200&dpr=1.0 -->
+### ['अफगानिस्तान सुरक्षित, आप आइए कारोबार के लिए', तालिबान सरकार का भारत को न्यौता, News18 से की](https://hindi.news18.com/world/south-asia-afghanistan-taliban-government-invites-indian-businessmen-for-investment-news18-exclusive-interview-ws-l-11038862.html)
+*News18 Hindi (World)* - Dec 07, 13:47 IST (iso: 2026-12-07T08:17:20+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/taliban-news-2026-12-5e9d5eadfb6a07b65c2181ee18a3d17f-1200x800.jpg -->
 
-अखिलेश यादव ने दिल्ली के बंटवारे का सुझाव दिया। उन्होंने कहा कि आधा हिस्सा उत्तर प्रदेश को दें। बाकी हिस्सा हरियाणा और पंजाब के बीच बांटें। यह मायावती की मांग पर तंज था। अखिलेश यादव ने दिल्ली को उत्तर प्रदेश, हरियाणा और पंजाब के बीच बांटने की बात कही। उनके सुझाव में दिल्ली का आधा हिस्सा उत्तर प्रदेश को देने और बाकी हिस्से हरियाणा, पंजाब बांटने की बात थी।
+अफगानिस्तान के विदेश मंत्री मुत्तकी ने भारत को व्यापार के लिए आमंत्रित किया। उन्होंने सुरक्षित वातावरण का दावा किया। तालिबान सरकार आर्थिक संबंधों को मजबूत करने में रुचि दिखा रही है। Afghanistan-India Friendly Relation: पाकिस्तान के अपने पड़ोसी अफगानिस्तान के साथ रिश्ते भले ही खराब कर रखे हों लेकिन भारत के साथ तालिबान सरकार अपने आर्थिक और कारोबारी रिश्ते नई ऊंचाइयों तक ले जाना चाहती है.
 
-### ['अपनी नाकामी छुपाने का खेल बंद करे पाकिस्तान', बलूचिस्तान खदान हमले पर भारत का इस्लामाबाद को करारा](https://hindi.news18.com/news/nation/pakistan-stop-hiding-game-india-sharp-retort-to-islamabad-over-balochistan-gold-mine-attack-11037574.html)
-*News18 Hindi (World)* - Dec 06, 23:25 IST (iso: 2026-12-06T17:55:26+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Randhir-Jaiswal-2026-12-5be77e1e57e2f1a4d60c73a85d54a2b0-1200x800.jpg -->
+### [शंघाई में भीषण गर्मी, बीजिंग में बर्फबारी, अल नीनो ने चीन में दिखाए दो मौसम, भारत के लिए भी अलर्ट](https://hindi.news18.com/world/china-weather-shanghai-26-degree-heat-beijing-snow-super-el-nino-india-winter-11038764.html)
+*News18 Hindi (World)* - Dec 07, 13:38 IST (iso: 2026-12-07T08:08:02+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/beijing-china-1-2026-12-e1c1b548ba4af9869159a21499c6e242-1200x800.jpg -->
 
-भारत ने पाकिस्तान के बलूचिस्तान खदान हमले के आरोपों को खारिज कर दिया। नई दिल्ली ने इस्लामाबाद को अपनी आंतरिक विफलताओं के लिए दोष देना बंद करने को कहा। यह प्रतिक्रिया विदेश मंत्रालय से आई। अशांत बलूचिस्तान प्रांत की एक प्रमुख खनन परियोजना पर हुए घातक हमले का ठीकरा भारत पर फोड़ने की पाकिस्तानी कोशिशों को नई दिल्ली ने बेहद सख्त लहजे में खारिज कर दिया है.
+चीन में शंघाई में 26.2 डिग्री का तापमान दर्ज हुआ। वहीं बीजिंग में भारी बर्फबारी हुई। सुपर एल नीनो के कारण यह विरोधाभासी मौसम देखा गया। भारत में भी गर्म रातों का अनुमान है। चीन में मौसम का अनोखा बदलाव देखने को मिला. शंघाई में दिसंबर के दौरान तापमान 26.2 डिग्री सेल्सियस पहुंच गया और पार्कों में चेरी ब्लॉसम जैसे फूल खिल उठे.
+
+### [ट्रंप का टैरिफ वापस करा चुके नील कत्याल लड़ेंगे जेंसन हुआंग का केस, भारत से नाता, वकालत की दुनिया](https://hindi.news18.com/world/america-neal-katyal-set-to-take-jenson-huang-case-said-no-to-trump-fought-against-global-tariffs-ws-l-11038770.html)
+*News18 Hindi (World)* - Dec 07, 13:11 IST (iso: 2026-12-07T07:41:21+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/neal-katyal-2026-12-ef26834f89d9fb5497d4f57543316774-1200x800.jpg -->
+
+नील कत्याल ने नवीडिया सीईओ जेंसन हुआंग के केस की वकालत स्वीकार कर ली है। कत्याल ने पहले ट्रंप प्रशासन के खिलाफ टैरिफ केस लड़ा था। यह वकालत उनके करियर का नया मोड़ है। Neal Katyal Takes Jenson Huang Case: दुनिया में अपने अफेयर और जासूसी से सुर्खियां बटोर चुके जेंसन हुआंग को अब साथ मिला है ऐसे शख्स का, जो कभी ट्रंप के खिलाफ डटकर खड़ा हो गया था.
+
+### [पर्ल हार्बर हमले के 85 साल: वह टेलीग्राम जिसने अमेरिका को दी थी हमले की पहली खबर, अब आम लोग देख](https://www.patrika.com/world-news/pearl-harbor-telegram-national-archives-display-85th-anniversary-21150644)
+*Patrika (World)* - Dec 07, 12:44 IST (iso: 2026-12-07T07:14:38+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Pearl-Harbor-85th-anniversa.webp -->
+
+पर्ल हार्बर हमले की 85वीं बरसी पर नेशनल आर्काइव्स में ऐतिहासिक टेलीग्राम प्रदर्शित किया गया। यह संदेश 1941 में अमेरिकी युद्ध विभाग को जापानी हमले की पहली खबर देता था। Pearl Harbor 85th Anniversary: अमेरिका सोमवार को पर्ल हार्बर हमले की 85वीं बरसी मना रहा है। इस मौके पर हाल ही में मिला एक ऐतिहासिक टेलीग्राम वाशिंगटन डीसी के नेशनल आर्काइव्स में प्रदर्शित किया गया है।
+
+### [विदेशी एजेंट पंजीकरण व्यवस्था लाने की तैयारी में ताइवान सरकार, क्या बोले मंत्री?](https://www.amarujala.com/world/taiwan-cannot-legitimise-chinese-agents-amid-cross-strait-tensions-says-minister-chiu-chui-cheng-2026-12-07)
+*Amar Ujala World* - Dec 07, 09:49 IST (iso: 2026-12-07T04:19:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/taiwan-president-lai-ching-te_301a65ee19c47390b30cd85b6ddc8700.jpeg?w=1200&dpr=1.0 -->
+
+ताइवान सरकार विदेशी एजेंट पंजीकरण व्यवस्था लागू करने की तैयारी में है। मंत्री च्यू च्वी-चेंग ने कहा कि चीनी एजेंटों को वैधता नहीं दी जाएगी। यह कदम सीमा पार तनाव के बीच उठाया गया है। चीनी एजेंटों पर कसेगा शिकंजा: विदेशी एजेंट पंजीकरण व्यवस्था लाने की तैयारी में ताइवान सरकार, क्या बोले मंत्री?
+
+---
+
+## अमेरिका
+
+### [क्यूबा में आसमान से बरसने लगे उबले आलू, पर्चों पर लिखा था मैसेज, दूसरे देश से ट्रीट देने आया था](https://hindi.news18.com/world/rest-of-world-mashed-potatoes-and-leaflets-dropped-from-sky-over-cuba-demanding-independence-ws-l-11039005.html)
+*News18 Hindi (World)* - Dec 07, 14:36 IST (iso: 2026-12-07T09:06:33+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/mashed-potato-2026-12-6ed2aa163ea37841b9b87f7aa7122355-1200x800.jpg -->
+
+क्यूबा में आसमान से उबले आलू और पर्चियां गिराई गईं। इन पर विशेष संदेश लिखा गया था। यह घटना स्थानीय लोगों के लिए अचानक हुई। स्रोत में यह स्पष्ट नहीं कि किस देश ने यह कदम उठाया। Why Mashed Potatoes and Leaflets Dropping: जरा सोचिए, आप अपने घर से बाहर निकलें और आसमान से आप पर उबले हुए आलू गिरने लगें, तो कैसा महसूस होगा?
+
+### [11 साल बाद कनाडा में पीएम मोदी, टोरंटो रैली में साथ रहेंगे मार्क कार्नी, खालिस्तान समर्थकों के](https://hindi.news18.com/world/rest-of-world-pm-modi-canada-visit-after-11-year-mark-carney-likely-to-join-toronto-rally-11038072.html)
+*News18 Hindi (World)* - Dec 07, 09:28 IST (iso: 2026-12-07T03:58:19+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/modi-canada-2026-10-ca1ca3133c5d25fec1bd93e180fe02ef-1200x800.jpg -->
+
+प्रधानमंत्री नरेंद्र मोदी 2015 के बाद पहली बार कनाडा के दौरे पर जाएंगे। टोरंटो में होने वाली रैली में कनाडाई पीएम मार्क कार्नी भी शामिल होंगे। यह दौरा खालिस्तान समर्थकों के मुद्दे के बीच महत्वपूर्ण है। PM Modi Canada Visit: प्रधानमंत्री नरेंद्र मोदी साल 2015 के बाद पहली बार कनाडा के दौरे पर जाने वाले हैं. उनका ये दौरा बेहद महत्वपूर्ण है, खासतौर पर ये अहम इसलिए बन जाता है क्योंकि खबरें हैं कि कनाडाई पीएम मार्क कार्नी उनके साथ टोरंटो रैली में हिस्सा लेने वाले हैं.
+
+### ['मेयर ममदानी फोन करें, तुरंत होगी कार्रवाई': शेफ जैकी लियांग की मौत के बाद बोले ट्रंप; दिया किसका](https://www.amarujala.com/world/donald-trump-offers-immediate-help-to-tackle-crime-in-new-york-after-jacky-liang-subway-killing-2026-12-07)
+*Amar Ujala World* - Dec 07, 07:33 IST (iso: 2026-12-07T02:03:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/jacky-liang_91285d7a8af4727c0ca16fee6ee44db0.jpeg?w=1200&dpr=1.0 -->
+
+ट्रंप ने न्यूयॉर्क के मेयर ममदानी से फोन करने की अपील की है। उन्होंने शेफ जैकी लियांग की मेट्रो स्टेशन पर हत्या के बाद तुरंत कार्रवाई का वादा किया। ट्रंप ने इस घटना को नगरपालिका के अपराध प्रबंधन की विफलता का उदाहरण बताया। 'मेयर ममदानी फोन करें, तुरंत होगी कार्रवाई': शेफ जैकी लियांग की मौत के बाद बोले ट्रंप; दिया किसका उदाहरण?
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [थाईलैंड के पीएम के खिलाफ संसद में अविश्वास प्रस्ताव; पर्ल हार्बर हमले की 85वीं बरसी](https://www.amarujala.com/world/world-updates-of-07-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-07)
+*Amar Ujala World* - Dec 07, 12:32 IST (iso: 2026-12-07T07:02:56+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+
+इक्वाडोर में भारी बारिश से भूस्खलन और बाढ़ का प्रकोप हुआ। इससे स्थानीय क्षेत्रों में नुकसान हुआ। स्रोत में और विवरण उपलब्ध नहीं हैं। इक्वाडोर में भारी बारिश से भूस्खलन और बाढ़; किरेन रिजिजू ने जॉर्डन के माउंट नीबो का किया दौरा। थाईलैंड के पीएम के खिलाफ संसद में अविश्वास प्रस्ताव; पर्ल हार्बर हमले की 85वीं बरसी।
+
+### [सऊदी अरब में गगनचुंबी इमारत पर हमला: ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी, क्या बढ़ेगा](https://www.amarujala.com/world/skyscraper-in-saudi-arabia-s-capital-is-hit-in-attack-claimed-by-iran-backed-houthis-2026-12-07)
+*Amar Ujala World* - Dec 07, 12:11 IST (iso: 2026-12-07T06:41:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/sauutha-arab-ma-hamal_4eaf1f8ab1e5a5160ca82fa24ba19a73.jpeg?w=1200&dpr=1.0 -->
+
+ईरान समर्थित हूती विद्रोहियों ने सऊदी अरब की एक ऊंची इमारत पर हमले की जिम्मेदारी ली। इस घटना से क्षेत्रीय तनाव बढ़ने का खतरा है। सऊदी अरब ने सुरक्षा बढ़ाई है। सऊदी अरब में गगनचुंबी इमारत पर हमला: ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी, क्या बढ़ेगा तनाव?
+
+### [फेल हुआ बस का ब्रेक, लड़खड़ाती हुई ढलान से गिरी नीचे, फिर भगवान ने किया चमत्कार, देखें Video](https://hindi.news18.com/world/rest-of-world-bus-accident-video-vehicle-break-fail-dips-on-road-turkey-news-11038255.html)
+*News18 Hindi (World)* - Dec 07, 10:36 IST (iso: 2026-12-07T05:06:53+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bus-video-2026-12-8e2b8abedc9f426ba8530c474221ac81-1200x800.jpg -->
+
+तुर्की के इजमीर शहर में एक तेजी से चलती बस की ब्रेक फेल हो गई। बस ढलान से लड़खड़ाते हुए नीचे गिरने लगी। वीडियो में दिखता है कि बस किसी तरह संतुलन बनाकर रुक गई। Bus Accident Video: कई बार ऐसा कुछ होता है, जिसकी हमें कल्पना नहीं होती है. हम इसे देखकर हैरान रह जाते हैं कि आखिर ये हुआ कैसे?
+
+### [आइजेनकोट ने किया सरकार बनाने का दावा, आसान नहीं सत्ता परिवर्तन की राह; बहुमत जुटाने की चुनौती बरकरार](https://www.amarujala.com/world/israel-gadi-eisenkot-new-minority-government-next-steps-knesset-confidence-vote-netanyahu-know-formula-2026-12-07)
+*Amar Ujala World* - Dec 07, 10:17 IST (iso: 2026-12-07T04:47:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/israel-new-government_660d08dbc3e44f87894ad5e26967cc6c.jpeg?w=1200&dpr=1.0 -->
+
+इज़राइल में गैडी आइजेनकोट ने नई सरकार बनाने का दावा किया है। हालांकि, कनेसेट में बहुमत जुटाने की चुनौती अभी भी बनी हुई है। सत्ता परिवर्तन की राह आसान नहीं है। आइजेनकोट ने किया सरकार बनाने का दावा, आसान नहीं सत्ता परिवर्तन की राह; बहुमत जुटाने की चुनौती बरकरार।
+
+### [बांग्लादेश के कपड़ा उद्योग पर संकट: अब सौर ऊर्जा से कारखाने चलाने की तैयारी, ईरान युद्ध ने कैसे](https://www.amarujala.com/world/iran-war-fuel-crisis-bangladesh-garment-industry-pushes-for-solar-energy-2026-12-07)
+*Amar Ujala World* - Dec 07, 09:00 IST (iso: 2026-12-07T03:30:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/bangladesh-garment-industry_b8966c600671a04c3c031a4e1a1c295b.jpeg?w=1200&dpr=1.0 -->
+
+ईरान युद्ध से बढ़ती ईंधन की कमी ने बांग्लादेश के कपड़ा उद्योग को सौर ऊर्जा पर निर्भर करने के लिए मजबूर किया है। स्थानीय कारखाने अब अपनी शक्ति स्रोत बदलने की तैयारी में हैं। बांग्लादेश के कपड़ा उद्योग पर संकट: अब सौर ऊर्जा से कारखाने चलाने की तैयारी, ईरान युद्ध ने कैसे बढ़ाई चिंता?
+
+### [रियाद के कॉमर्शियल इलाके तक पहुंचा हूतियों का ड्रोन, अल फैसलियाह नहीं सऊदी के दिल पर सीधा वार](https://hindi.news18.com/world/middle-east-houthis-hit-commercial-skyscraper-in-riyad-symbol-of-saudi-economical-power-retaliation-for-attack-on-sanaa-ws-l-11037741.html)
+*News18 Hindi (World)* - Dec 07, 08:53 IST (iso: 2026-12-07T03:23:26+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/saudi-news-2026-12-8f84fa84f0b6f61b37ae00fa679b753c-1200x800.jpg -->
+
+हूती विद्रोहियों ने सऊदी अरब की राजधानी रियाद के कॉमर्शियल इलाके पर हमला किया। मिसाइल अल फैसलिया टावर पर गिरी, जो देश की आर्थिक ताकत का प्रतीक है। यह पहली बार है जब हूतियों ने सऊदी के मुख्य व्यापारिक क्षेत्र को निशाना बनाया। Houthis Hit Riyad Commercial Building: सऊदी अरब की राजधानी रियाद तक हूती विद्रोहियों की मिसाइलें पहुंच गईं.
+
+### [मोरक्को में पलटी यात्रियों से भरी बस, 10 लोगों की मौत और 45 घायल](https://www.patrika.com/world-news/bus-overturns-in-morocco-10-people-killed-and-45-others-injured-21148918)
+*Patrika (World)* - Dec 07, 08:27 IST (iso: 2026-12-07T02:57:24+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/accident-.webp -->
+
+मोरक्को के सिदी इफनी में रविवार को यात्रियों से भरी एक बस पलट गई। इस हादसे में दस लोगों की मौत हो गई और पचास से अधिक लोग घायल हुए। दुनियाभर में रोड एक्सीडेंट्स (Road Accidents) के बढ़ते मामले बढ़ते ही जा रहे हैं। कहीं न कहीं आए दिन ही रोड एक्सीडेंट्स के मामले देखने को मिलते हैं। हर साल सड़क हादसों में कई लोगों की मौत हो जाती है, लेकिन फिर भी स्थिति में सुधार नहीं हो रहा है।
+
+### [अमेरिका ने खुद ही गिरा लिया F-16? ईरान की समुद्री सुरंगों की चपेट में तेल टैंकर, मौत की घाटी बना](https://hindi.news18.com/world/middle-east-iran-us-war-update-centcom-claims-f-16-down-in-friendly-fire-oil-tankers-explosion-in-strait-of-hormuz-ws-l-11037924.html)
+*News18 Hindi (World)* - Dec 07, 08:09 IST (iso: 2026-12-07T02:39:15+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/IRAN-US-2026-12-c716e95520e7e879a263f820094e8001-1200x800.jpg -->
+
+अमेरिका ने ईरान के समुद्री सुरंगों पर नियंत्रण की कोशिश में F-16 विमान गिराया। होर्मुज जलडमरूमध्य में बारूदी सुरंगों से तेल टैंकरों को नुकसान पहुंचाया जा रहा है। Iran-US War Update: ईरान-अमेरिका के बीच जारी तनाव कम होने के नाम नहीं ले रहा है. दोनों पक्षों की ओर से एक बार फिर से हमलों का सिलसिला जारी हो गया है.
+
+---
+
+## दुनिया
+
+### [मातृभूमि के गाने पर रोक बरकरार: सुप्रीम कोर्ट ने कहा- याचिका पर सुनवाई के इच्छुक नहीं, सलमान ने](https://www.amarujala.com/entertainment/bollywood/supreme-court-refuses-to-hear-plea-by-salman-khan-films-against-hc-order-barring-maatrubhumi-madirapan-song-2026-12-07)
+*Amar Ujala Breaking* - Dec 07, 12:18 IST (iso: 2026-12-07T06:48:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/matabhama_d6072fb41db6e2ba69eae7a3a80603c1.jpeg?w=1200&dpr=1.0 -->
+
+सुप्रीम कोर्ट ने सलमान खान की फिल्म 'मातृभूमि' के गाने 'मदिरापान' पर लगी रोक को बनाए रखा। कोर्ट ने याचिका पर सुनवाई के इच्छुक न होने का ऐलान किया। पंजाब और हरियाणा हाईकोर्ट की रोक बरकरार है। सलमान खान की फिल्म 'मातृभूमि' के गाने 'मदिरापान' पर विवाद हो रहा है। पंजाब और हरियाणा हाईकोर्ट ने इस गाने को सभी प्लेटफॉर्म पर दिखाने पर रोक लगा दी थी।
+
+### [मामूली सी मेज पर खाना खा रहा था शख्स, नक्काशी देख ठनक गया माथा, खुला रहस्य तो खुशी से बौराया](https://hindi.news18.com/world/china-man-discovers-family-dining-table-is-actually-382-year-old-ancestor-academic-record-11038453.html)
+*News18 Hindi (World)* - Dec 07, 11:34 IST (iso: 2026-12-07T06:04:08+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/old-table-2026-12-628398b980d2489fb7d2bbec64da3090-1200x800.jpg -->
+
+एक व्यक्ति ने अपने घर की मेज पर नक्काशी देखकर उसकी असली पहचान जानी। पता चला कि वह सामान्य नहीं बल्कि कीमती थी। इस खोज से उसे खुशी हुई। Man Discovers His Dining Table is Precious: सोचिए आप जिस चीज को रोज-रोज देख रहे हों, अचानक एक दिन पता चले कि ये उतनी मामूली नहीं है, जितना उसे आपने समझा है.
+
+### [मंदिर परिसर में चल रही थी खुदाई, 4 फीट के बाद अचानक से आई ठन-ठन की आवाज, फिर मिला 1300 साल पुराना](https://hindi.news18.com/world/south-asia-people-digging-drainage-ditch-inside-temple-complex-sudden-weird-sound-shocked-them-1300-year-old-gold-treasure-found-11038279.html)
+*News18 Hindi (World)* - Dec 07, 11:14 IST (iso: 2026-12-07T05:44:10+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/gold-ornament-2026-12-a79394500759e87a37b5babbea56c1f8-1200x800.jpg -->
+
+मंदिर परिसर में नाले की खुदाई के दौरान चार फीट गहराई पर ठन-ठन की आवाज आई। वहां से लगभग 1300 साल पुराना सोने का खजाना बरामद हुआ। यह खोज स्थानीय इतिहास के लिए महत्वपूर्ण साबित हुई। 1300 Year Old Gold Treasure: कई बार ऐसा होता है कि आप करने कुछ और जाते हैं और हो कुछ और जाता है. कई बार यह सकारात्‍मक होता है तो कभी नकारात्‍मक.
+
+---
+
+## यूरोप और रूस
+
+### [शिरोमणि अकाली दल के दफ्तर पर ताबड़तोड़ फायरिंग, शटर के पास मिले 11 खोल; वारदात के समय पर संशय](https://www.amarujala.com/punjab/ludhiana/ludhiana-rapid-fire-shooting-at-shiromani-akali-dal-office-investigation-underway-2026-12-07)
+*Amar Ujala Breaking* - Dec 07, 12:02 IST (iso: 2026-12-07T06:32:24+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/punjab_d119e90ce01db037cee47bf18f275ee2.jpeg?w=1200&dpr=1.0 -->
+
+लुधियाना के भारत नगर चौक पर शिरोमणि अकाली दल कार्यालय पर अज्ञात हथियारबंदों ने ताबड़तोड़ फायरिंग की। घटनास्थल से शटर के पास 11 खोल बरामद हुए। पुलिस ने जांच शुरू कर दी है। लुधियाना के भारत नगर चौक के पास स्थित शिरोमणि अकाली दल के कार्यालय पर अज्ञात हथियारबंद हमलावरों ने अंधाधुंध गोलियां बरसाईं। शिरोमणि अकाली दल के दफ्तर पर ताबड़तोड़ फायरिंग, शटर के पास मिले 11 खोल; वारदात के समय पर संशय।
+
+### [प्रधानमंत्री नरेंद्र मोदी करेंगे कनाडा में रैली, कनाडाई पीएम मार्क कार्नी भी हो सकते हैं शामिल](https://www.patrika.com/world-news/prime-minister-narendra-modi-to-hold-rally-in-toronto-canada-canadian-pm-mark-carney-likely-to-join-it-21148688)
+*Patrika (World)* - Dec 07, 08:04 IST (iso: 2026-12-07T02:34:39+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/pm-modi-with-carney.webp -->
+
+प्रधानमंत्री नरेंद्र मोदी दिसंबर के दौरे के दौरान कनाडा के टोरंटो में एक रैली करेंगे। इस कार्यक्रम में कनाडा के प्रधानमंत्री मार्क कार्नी भी शामिल हो सकते हैं। प्रधानमंत्री नरेंद्र मोदी (Prime Minister Narendra Modi) 10-18 दिसंबर के दौरान चार देशों के दौरे पर रहेंगे। पीएम मोदी के इस दौरे को काफी अहम बताया जा रहा है। इस दौरान कनाडा के टोरंटो में पीएम मोदी एक रैली (Toronto Rally) भी करेंगे।
+
+### ['खोखले वादे विकास को नुकसान पहुंचाएंगे': पुतिन ने अपनी पार्टी को क्यों दी नसीहत? बोले- ऐसे वादों से](https://www.amarujala.com/world/russian-president-vladimir-putin-urges-ruling-united-russia-to-pursue-pragmatic-course-in-party-development-2026-12-07)
+*Amar Ujala World* - Dec 07, 08:04 IST (iso: 2026-12-07T02:34:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/valthamara-patananprsa-ka-rashhatarapata-valthamara-patana_7e2a60e00c8b2a7cbc4115bfa00caec7.jpeg?w=1200&dpr=1.0 -->
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने यूनाइटेड रूस पार्टी से वास्तववादी दृष्टिकोण अपनाने की सलाह दी। उन्होंने खोखले वादों से दूरी बनाने की अपील की, जो विकास को नुकसान पहुंचाते हैं। 'खोखले वादे विकास को नुकसान पहुंचाएंगे': पुतिन ने अपनी पार्टी को क्यों दी नसीहत? बोले- ऐसे वादों से।
 
 ---
 
