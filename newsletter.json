@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T10:38:37.382243+00:00",
+  "generated_at": "2026-12-08T00:07:40.635812+00:00",
   "article_count": 50,
-  "total_unique_count": 281,
+  "total_unique_count": 257,
   "digest": {
-    "en": "Zelenskyy is in London seeking firm commitments after publicly challenging Trump on Putin. Meanwhile, a US F-16 crashed in West Asia after friendly fire from another American aircraft. The data center boom in Asia is also starting to bleed cash.",
-    "hi": "Kim Jong Un is demanding funds for warships while the USS Indianapolis continues leaking oil eighty-five years after Japan sank it. The Houthi attack on a Saudi skyscraper adds a new front to the Middle East conflict."
+    "en": "Brazil moves to tax big tech while the Kremlin questions CIA intelligence on Ukraine. Afghan girls bid farewell to school under the Taliban ban. Humanitarians seek $37 billion for 2027 aid operations.",
+    "hi": "ताइवान की चिप निर्यात पर नई पाबंदियों की तैयारी और अमेरिकी राजदूत का भारत-अमेरिका साझेदारी पर बड़ा बयान आज की प्रमुख खबरें हैं। इनके बीच बिहार में राजद का कांग्रेस से 30 वर्ष पुराना साथ तोड़ना राजनीतिक समीकरण बदल रहा है।"
   },
   "articles": [
     {
@@ -13,7 +13,7 @@
       "source": "International Crisis Group",
       "sources": [],
       "published_at": "Vendredi, novembre 20, 2026 - 11:15",
-      "image_url": "https://images.pexels.com/photos/41165037/pexels-photo-41165037.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "image_url": "https://images.pexels.com/photos/28248452/pexels-photo-28248452.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "summary": "Al-Qaeda in the Sahel has intensified attacks on urban centers. Military responses risk worsening the human toll. Negotiated solutions may offer a less damaging path forward for the region. Ces dernières années, la branche d’al-Qaeda au Sahel a multiplié les assauts contre les villes de la région. Chercher à vaincre les jihadistes par les armes ne ferait qu’alourdir un bilan humain déjà considérable.",
       "region": "Global / Multilateral",
       "language": "en",
@@ -32,26 +32,110 @@
       "translations": {}
     },
     {
-      "title": "FBI investigating Alice Huang for foreign agent violations: Report",
-      "url": "https://www.thehindu.com/news/international/fbi-investigating-alice-huang-for-foreign-agent-violations-report/article71785709.ece",
+      "title": "\"We Will Never Forget\": Trump Marks 85 Years Of Pearl Harbor Attack",
+      "url": "https://www.ndtv.com/world-news/donald-trump-marks-85-years-of-pearl-harbor-attack-12431769#publisher=newsstand",
+      "source": "NDTV World",
+      "sources": [],
+      "published_at": "2026-12-07T22:26:47+00:00",
+      "image_url": "https://c.ndtvimg.com/2026-12/99jbxzdrj_donald-trump_625x300_08_December_26.jpeg",
+      "summary": "Trump marked the 85th anniversary of the Pearl Harbor attack in a White House statement. He described the Imperial Japanese surprise assault on the Pacific Fleet. The attack shattered a peaceful Sunday morning on Oahu. In a White House statement, Trump recalled that \"a peaceful Sunday morning on the Hawaiian island of Oahu was shattered when Imperial Japanese air and naval forces launched an unprovoked surprise attack on the United States Pacific Fleet at Pearl Harbor.\".",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Brazil proposes tax on big tech companies",
+      "url": "https://www.thehindu.com/news/international/brazil-proposes-tax-on-big-tech-companies/article71789045.ece",
       "source": "The Hindu (International)",
       "sources": [],
-      "published_at": "2026-12-07T07:48:00+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/9sdg57/article71785938.ece/alternates/LANDSCAPE_1200/2026-11-14T002150Z_2015428653_RC2BKOAX5XWN_RTRMADP_3_NVIDIA-CEO-RELATIONSHIPS.JPG",
-      "summary": "The FBI opened a probe into Alice Huang for potential foreign agent violations. This investigation is separate from Commerce and Justice inquiries into Megaspeed. The cloud firm, where Huang formerly served as CEO, faces scrutiny over export control breaches in its dealings with Nvidia. The probe ‌is separate from an ongoing investigation by the Commerce and Justice departments into whether Megaspeed, a Singapore-based cloud-computing company of ‌which she was formerly CEO, and other companies had violated export ‌control laws ⁠in dealings with Nvidia.",
+      "published_at": "2026-12-07T21:54:56+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/dn52b7/article71789046.ece/alternates/LANDSCAPE_1200/2026-12-07T204130Z_1358928060_RC273PAF56YQ_RTRMADP_3_BRAZIL-ECONOMY.JPG",
+      "summary": "Brazil proposed a new tax on major technology companies. The government aims to adapt its tax system to the digital economy. Officials seek to secure revenue from economic activities within the domestic market. A government statement said the proposed tax was \"part of the government's effort to adapt the tax system to the digital economy and to secure Brazil's right to collect revenue from economic activities conducted within its market.\".",
+      "region": "Americas",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Afghan Girls Bid Tearful Farewell To School Amid Taliban Education Ban",
+      "url": "https://www.rferl.org/a/afghan-girls-farewell-school-taliban-education-ban/33915017.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-07T16:02:39+00:00",
+      "image_url": "https://gdb.rferl.org/e2c9e5e5-2522-4355-9c31-08df3eea91fd_w1200_h630.jpg",
+      "summary": "Afghan girls finished sixth grade in tears. They face a Taliban ban on secondary education. Emotional videos show students expressing anguish over their halted schooling. The restriction remains in place across the country. Emotional videos shared on social media show Afghan girls in tears as they finish sixth grade, knowing they will not be allowed to continue their education. The students express their anguish over a Taliban ban on secondary education for girls after grade six that remains in place.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-08-2025-UNRWA-Gaza-05.jpg/image770x420cropped.jpg",
+      "summary": "The UN General Assembly adopted a resolution supporting UNRWA. It demanded Israel lift operational restrictions. Member States were urged to address the agency's critical funding crisis. The vote reaffirmed support for the refugee agency. The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Two years after conflict, return is not recovery for displaced families",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/12-10-2026_RCO_UNIC_Chaqra.jpg/image770x420cropped.jpg",
+      "summary": "Schoolchildren in Zawtar al-Gharbiyeh, southern Lebanon, returned to class. They aim to catch up on lessons missed during the conflict. The village remains surrounded by war destruction. Return to school does not equal full recovery. Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "UN Commission calls for urgent action to protect civilians amid renewed violence",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/28-01-2026_WFP_DRC.jpg/image770x420cropped.jpg",
+      "summary": "UN investigators urged warring parties in the eastern Democratic Republic of the Congo to protect civilians immediately. Renewed fighting in North and South Kivu has escalated. The Human Rights Council mandated the team to monitor the situation. Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Humanitarians seek $37 billion for aid operations in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/29-09-2026-UNOCHA-Ukraine.jpg/image770x420cropped.jpg",
+      "summary": "The United Nations launched a $37 billion appeal for 2027 aid operations. The funding targets 148 million people across 41 countries. Conflicts, disasters, and disease outbreaks continue to drive up humanitarian needs globally. The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries next year as conflicts, disasters and disease outbreaks continue to drive up needs.",
+      "region": "Global / Multilateral",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Kremlin queries quality of CIA intelligence on Ukraine after Ratcliffe questions data Putin gets",
+      "url": "https://www.thehindu.com/news/international/kremlin-queries-quality-of-ciaintelligence-on-ukraine-after-ratcliffe-questions-data-putin-gets/article71786796.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-07T11:49:17+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/vtipzq/article71786812.ece/alternates/LANDSCAPE_1200/Russia_Gas_Summit_92637.jpg",
+      "summary": "The Kremlin questioned the quality of CIA intelligence on Ukraine. This followed comments by John Ratcliffe regarding data provided to Vladimir Putin. Both Russia and Ukraine seek U. S. recognition of their battlefield progress to influence negotiations. Even though there appears to be no immediate prospect of the war ending anytime soon, Russia and ‌Ukraine are keen that the U. S. recognises their respective battlefield progress, something that ‌both ⁠sides feel could influence their position in negotiations.",
       "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
     {
-      "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
-      "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
-      "source": "The Hindu (International)",
+      "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+      "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+      "source": "The Guardian",
       "sources": [],
-      "published_at": "2026-12-07T07:35:14+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/ublrj8/article71784865.ece/alternates/LANDSCAPE_1200/2026-12-06T191728Z_1340275215_RC2ZBOATD7AV_RTRMADP_3_ISRAEL-POLITICS.JPG",
-      "summary": "Israeli politician Gideon Eisenkot told President Isaac Herzog he would form a minority government to replace Benjamin Netanyahu. He made the declaration three hours before his mandate expired. Eisenkot plans to bring the new cabinet before parliament for approval this week. Three hours before his mandate was set to expire, Mr. Eisenkot informed President Isaac Herzog that he would bring a government before parliament this week for approval to replace Mr.",
-      "region": "Middle East & Africa",
+      "published_at": "2026-12-07T11:00:24+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/5aba4d8e7606d18d8d06519ce540afb50895ad28/720_0_4419_3536/master/4419.jpg?width=140&quality=85&auto=format&fit=max&s=e7b327f0a92f917c8e6b7f919654f314",
+      "summary": "A new online map project reveals racial segregation in Brazil. White residents have better access to jobs and infrastructure. In a Rio de Janeiro building, only two of twenty families are Black. Online platform lays out in detail how white people tend to have better access to jobs and infrastructureThe bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas. They are one of only two Black families in the 20-flat building.",
+      "region": "Americas",
       "language": "en",
       "translations": {}
     },
@@ -68,18 +152,6 @@
       "translations": {}
     },
     {
-      "title": "F-16 crashed in West Asia after ‘incorrect targeting’ by another U.S. aircraft, military says",
-      "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-07T03:24:52+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/8v8iqz/article71785001.ece/alternates/LANDSCAPE_1200/Pentagon_69980.jpg",
-      "summary": "A United States F-16 crashed in West Asia after being hit by another friendly aircraft. Pentagon spokesman Sean Parnell confirmed the incident involved incorrect targeting. The Department of Defense will stop using the term friendly fire for such engagements. Chief Pentagon spokesman Sean Parnell said on social media that the Pentagon was no longer going to use the term “friendly fire.”; “Going forward, the Department will use ‘Incorrect Targeting’ to describe the engagement of U. S.",
-      "region": "Americas",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Asia’s data center boom starting to bleed cash",
       "url": "https://asiatimes.com/2026/12/ai-crunch-spread-asias-data-center-boom-starting-to-bleed-cash/",
       "source": "Asia Times",
@@ -92,12 +164,12 @@
       "translations": {}
     },
     {
-      "title": "Zelenskyy In UK To Bolster Support After Calling Out Trump On Putin",
+      "title": "Zelenskyy Says Ukraine Is Holding Back Russian Aggression, Moscow Cannot Win",
       "url": "https://www.rferl.org/a/zelenskyy-crimea-summit-burnham-britain-trump-putin-boss/33914407.html",
       "source": "Radio Free Europe / Liberty",
       "sources": [],
       "published_at": "2026-12-06T23:02:11+00:00",
-      "image_url": "https://gdb.rferl.org/5ddf86ac-e871-40ad-b6a0-2e926310c2ad_cx0_cy5_cw0_w1200_h630.jpg",
+      "image_url": "https://gdb.rferl.org/bf4a4ccc-7fd4-4502-bd5f-fa290ef269c8_cx0_cy1_cw0_w1200_h630.jpg",
       "summary": "Ukrainian President Volodymyr Zelenskyy arrived in Britain to meet Prime Minister Andy Burnham. He will attend a summit focused on Crimea. The meeting aims to bolster Western support after Zelenskyy publicly criticized Donald Trump regarding Vladimir Putin. Ukrainian President Volodymyr Zelenskyy has arrived in Britain to meet with ⁠Prime Minister Andy ‌Burnham and to participate in a summit on Crimea, the Ukrainian peninsula that was illegally annexed by the Kremlin and which Kyiv has nearly cut off from Russia in recent weeks.",
       "region": "Europe & Russia",
       "language": "en",
@@ -121,7 +193,7 @@
       "source": "UN News",
       "sources": [],
       "published_at": "2026-12-06T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026-UNHCR-India-Ricky-Kej.jpg/image770x420cropped.jpg",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026-UNHCR-India-Ricky-Kej.jpg/image560x340cropped.jpg",
       "summary": "Grammy winner Ricky Kej, Saudi star Aseel Omran, and refugee youth from Afghanistan and Myanmar recorded a song in Delhi. The collaboration took place in a dimly lit studio. The project aimed to celebrate hope, solidarity, and shared humanity through music. In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
       "region": "Middle East & Africa",
       "language": "en",
@@ -133,7 +205,7 @@
       "source": "UN News",
       "sources": [],
       "published_at": "2026-12-06T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/10-09-2026-WFP_DRC_Ebola_Truck_Support.jpg/image770x420cropped.jpg",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/10-09-2026-WFP_DRC_Ebola_Truck_Support.jpg/image560x340cropped.jpg",
       "summary": "Two aid drivers were killed by armed groups in overnight attacks in eastern Democratic Republic of the Congo, halting the World Health Organization's response to the Ebola Bundibugyo outbreak Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health Organization (WHO) said on Sunday.",
       "region": "Middle East & Africa",
       "language": "en",
@@ -152,36 +224,24 @@
       "translations": {}
     },
     {
-      "title": "HIV treatment coverage jumps by nearly 50%",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-05T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-indonesia-HIV.png/image770x420cropped.jpg",
-      "summary": "Indonesia raised HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026. Ministry of Health data confirms tens of thousands more people now access antiretroviral therapy. This significant increase marks a major improvement in national public health outcomes. Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
       "source": "UN News",
       "sources": [],
       "published_at": "2026-12-05T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_UNICEF_Burundi_Refugees_Busuma_Children.jpg/image770x420cropped.jpg",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_UNICEF_Burundi_Refugees_Busuma_Children.jpg/image560x340cropped.jpg",
       "summary": "UNICEF warned that escalating violence returned to eastern Democratic Republic of Congo. This development occurred one year after a previous wave of fighting forced citizens to flee to Burundi. The agency called for a renewed surge in international support to address the crisis. Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
     },
     {
-      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "title": "‘Paralysed’ Security Council stalls UN chief selection",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
       "source": "UN News",
       "sources": [],
       "published_at": "2026-12-05T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image770x420cropped.jpg",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image560x340cropped.jpg",
       "summary": "UN Secretary-General António Guterres stated deep divisions among powerful nations stalled the Security Council. The body failed to elect a new Secretary-General before his term ends on 31 December. Guterres made these remarks in Qatar while addressing the ongoing institutional deadlock. Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
       "region": "Middle East & Africa",
       "language": "en",
@@ -212,49 +272,13 @@
       "translations": {}
     },
     {
-      "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
-      "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-04T14:00:55+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/d27da763e5e7de8ea3cfccb99464cadda0ac1a89/1110_0_10240_8192/master/10240.jpg?width=140&quality=85&auto=format&fit=max&s=24e743c53a1422a84b30eb0afed0ac2c",
-      "summary": "Barbados opened an ancestral memorial in Newton to honor enslaved men, women, and children. Rihanna and the Ghanaian president attended the ceremony. The prime minister described the event as part of the country's process of self-repair. Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten. But this was no ordinary funeral.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
       "source": "UN News",
       "sources": [],
       "published_at": "2026-12-04T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_FAO_DRC.jpg/image770x420cropped.jpg",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_FAO_DRC.jpg/image560x340cropped.jpg",
       "summary": "The UN food agency requested nearly three billion dollars to support eighty million people in producing their own food. The funding aims to help farmers like Azimah Sadiq in Yemen. She reports increased production and income from seasonal planting. The program targets sustainable agricultural recovery. Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-04T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_03.jpg/image560x340cropped.jpg",
-      "summary": "The United Nations called for the removal of aid barriers in Gaza. Nour Khalifa gave birth in a flooded displacement camp west of Gaza City. Rainwater surrounded her tent where she and her children were staying. In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UN-News_UAE-01.jpg/image560x340cropped.jpg",
-      "summary": "The UAE Ambassador urged nations attending the UN Water Conference in Abu Dhabi to arrive prepared to make commitments. He emphasized that the host nation will be judged by actions taken after the event concludes. Diplomats are expected to leave with concrete plans for implementation. Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -284,476 +308,452 @@
       "translations": {}
     },
     {
-      "title": "High Stakes in Iraq’s Push to Reclaim Jurf al-Sakhar",
-      "url": "https://www.crisisgroup.org/qna/middle-east-north-africa/iraq/high-stakes-iraqs-push-reclaim-jurf-al-sakhar",
-      "source": "International Crisis Group",
-      "sources": [],
-      "published_at": "2026-11-20T20:40:00+00:00",
-      "image_url": "https://images.pexels.com/photos/6664196/pexels-photo-6664196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-      "summary": "Iraqi government forces entered Jurf al-Sakhar on 20 November to reclaim the area from Kata’ib Hizbollah. Prime Minister Ali al-Zaidi restored state authority in this Iran-backed stronghold. Crisis Group expert Lahib Higel explained the specific circumstances that enabled this military operation. On 20 November, Iraqi government forces entered Jurf al-Sakhar, a stronghold of the Iran-backed group Kata’ib Hizbollah. In this Q&A, Crisis Group expert Lahib Higel explains the circumstances that allowed Prime Minister Ali al-Zaidi to restore state authority in this area.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "On Our Radar",
-      "url": "https://www.crisisgroup.org/sco/global/our-radar",
-      "source": "International Crisis Group",
-      "sources": [],
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "image_url": "https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-      "summary": "Crisis Group's On Our Radar scans global conflicts and crises weekly. Field experts highlight under-reported trends and headline-grabbing developments. The publication explains why specific hotspots matter and outlines what should be done to address them. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching. Whether an under-reported trend or a headline-grabbing development, our field experts explain why it matters or what should be done.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "खाने के लाले, फिर भी जंग की तैयारी, जंगी जहाज बनाने के लिए किम जोंग मांग रहे चंदा",
-      "url": "https://hindi.news18.com/world/rest-of-world-north-korea-donation-app-baekok-warships-nuclear-submarine-kim-jong-un-11038992.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-07T09:39:04+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/north-korea-ship-2026-12-f82adfad6f9264307969399a16518262-1200x800.jpg",
-      "summary": "उत्तर कोरिया ने नौसेना मजबूती के लिए बैकोक ऐप लॉन्च किया। इससे युद्धपोत निर्माण के लिए जनता से दान जुटाया जाएगा। देश ने 1974 में टैक्स खत्म किया था। अब भूख के बीच इस व्यवस्था पर सवाल उठ रहे हैं। उत्तर कोरिया ने अपनी नौसेना को मजबूत करने के लिए जनता से पैसे जुटाने का नया तरीका अपनाया है. सरकार ने बैकोक नाम का डोनेशन ऐप पेश किया है, जिसके जरिए लोग युद्धपोत निर्माण और राष्ट्रीय रक्षा समेत कई योजनाओं के लिए पैसा दे सकते हैं.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "खाने के लाले, फिर भी जंग की तैयारी, जंगी जहाज बनाने के लिए किम जोंग मांग रहे चंदा",
-          "summary": "उत्तर कोरिया ने नौसेना मजबूती के लिए बैकोक ऐप लॉन्च किया। इससे युद्धपोत निर्माण के लिए जनता से दान जुटाया जाएगा। देश ने 1974 में टैक्स खत्म किया था। अब भूख के बीच इस व्यवस्था पर सवाल उठ रहे हैं। उत्तर कोरिया ने अपनी नौसेना को मजबूत करने के लिए जनता से पैसे जुटाने का नया तरीका अपनाया है. सरकार ने बैकोक नाम का डोनेशन ऐप पेश किया है, जिसके जरिए लोग युद्धपोत निर्माण और राष्ट्रीय रक्षा समेत कई योजनाओं के लिए पैसा दे सकते हैं.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "समंदर में डूबे अमेरिकी जहाज से आज भी निकल रहा तेल, 85 साल पहले जापान ने डुबोया, 500 साल तक 'रोता'",
-      "url": "https://hindi.news18.com/world/america-pearl-harbor-attack-uss-arizona-black-tears-oil-leak-story-history-of-today-11037422.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-07T09:30:06+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/uss-arizona-1-2026-12-8636ee4f5df9dd779ba4837d5a29a9ae-1200x800.jpg",
-      "summary": "USS एरिज़ोना 7 दिसंबर 1941 को पर्ल हार्बर हमले में नौ मिनट में डूब गया। इसमें 1,177 सैनिक मारे गए। जहाज से आज भी तेल रिसता है, जिसे काले आंसू कहा जाता है। 7 दिसंबर 1941 को जापान ने अमेरिका के पर्ल हार्बर नौसैनिक अड्डे पर हमला किया था. इस हमले में USS एरिजोना युद्धपोत सिर्फ 9 मिनट में समुद्र में डूब गया और 1,177 सैनिक मारे गए.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "समंदर में डूबे अमेरिकी जहाज से आज भी निकल रहा तेल, 85 साल पहले जापान ने डुबोया, 500 साल तक 'रोता'",
-          "summary": "USS एरिज़ोना 7 दिसंबर 1941 को पर्ल हार्बर हमले में नौ मिनट में डूब गया। इसमें 1,177 सैनिक मारे गए। जहाज से आज भी तेल रिसता है, जिसे काले आंसू कहा जाता है। 7 दिसंबर 1941 को जापान ने अमेरिका के पर्ल हार्बर नौसैनिक अड्डे पर हमला किया था. इस हमले में USS एरिजोना युद्धपोत सिर्फ 9 मिनट में समुद्र में डूब गया और 1,177 सैनिक मारे गए.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "क्यूबा में आसमान से बरसने लगे उबले आलू, पर्चों पर लिखा था मैसेज, दूसरे देश से ट्रीट देने आया था",
-      "url": "https://hindi.news18.com/world/rest-of-world-mashed-potatoes-and-leaflets-dropped-from-sky-over-cuba-demanding-independence-ws-l-11039005.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-07T09:06:33+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/mashed-potato-2026-12-6ed2aa163ea37841b9b87f7aa7122355-1200x800.jpg",
-      "summary": "क्यूबा में आसमान से उबले आलू और पर्चियां गिराई गईं। इन पर विशेष संदेश लिखा गया था। यह घटना स्थानीय लोगों के लिए अचानक हुई। स्रोत में यह स्पष्ट नहीं कि किस देश ने यह कदम उठाया। Why Mashed Potatoes and Leaflets Dropping: जरा सोचिए, आप अपने घर से बाहर निकलें और आसमान से आप पर उबले हुए आलू गिरने लगें, तो कैसा महसूस होगा?",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "क्यूबा में आसमान से बरसने लगे उबले आलू, पर्चों पर लिखा था मैसेज, दूसरे देश से ट्रीट देने आया था",
-          "summary": "क्यूबा में आसमान से उबले आलू और पर्चियां गिराई गईं। इन पर विशेष संदेश लिखा गया था। यह घटना स्थानीय लोगों के लिए अचानक हुई। स्रोत में यह स्पष्ट नहीं कि किस देश ने यह कदम उठाया। Why Mashed Potatoes and Leaflets Dropping: जरा सोचिए, आप अपने घर से बाहर निकलें और आसमान से आप पर उबले हुए आलू गिरने लगें, तो कैसा महसूस होगा?",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "गंगाजल नहीं मिला तो तड़प उठा बांग्लादेश, चिकन नेक दबाने की दी धमकी, नाहिद ने पार की रेड लाइन",
-      "url": "https://hindi.news18.com/world/south-asia-bangladesh-nahid-islam-india-ganga-water-treaty-chicken-neck-warning-11038868.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-07T08:47:39+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/nahid-islam-2026-12-4caafd3173b9ea407e5d284a7d31e90c-1200x800.jpg",
-      "summary": "बांग्लादेश के नेता नाहिद इस्लाम ने भारत को गंगा जल संधि पर चेतावनी दी। उन्होंने भारतीय सामान की एंट्री रोकने की धमकी दी। 1996 की संधि की अवधि दिसंबर 2026 में समाप्त हो रही है। बांग्लादेश की नेशनल सिटिजन पार्टी (NCP) के नेता नाहिद इस्लाम ने गंगा जल संधि पर भारत को चेतावनी दी है. उन्होंने कहा कि पानी के बंटवारे पर प्रगति नहीं हुई तो भारतीय सामान की एंट्री रोकी जा सकती है और भारत को ट्रांजिट सुविधा भी नहीं मिलेगी.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "गंगाजल नहीं मिला तो तड़प उठा बांग्लादेश, चिकन नेक दबाने की दी धमकी, नाहिद ने पार की रेड लाइन",
-          "summary": "बांग्लादेश के नेता नाहिद इस्लाम ने भारत को गंगा जल संधि पर चेतावनी दी। उन्होंने भारतीय सामान की एंट्री रोकने की धमकी दी। 1996 की संधि की अवधि दिसंबर 2026 में समाप्त हो रही है। बांग्लादेश की नेशनल सिटिजन पार्टी (NCP) के नेता नाहिद इस्लाम ने गंगा जल संधि पर भारत को चेतावनी दी है. उन्होंने कहा कि पानी के बंटवारे पर प्रगति नहीं हुई तो भारतीय सामान की एंट्री रोकी जा सकती है और भारत को ट्रांजिट सुविधा भी नहीं मिलेगी.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "'अफगानिस्तान सुरक्षित, आप आइए कारोबार के लिए', तालिबान सरकार का भारत को न्यौता, News18 से की",
-      "url": "https://hindi.news18.com/world/south-asia-afghanistan-taliban-government-invites-indian-businessmen-for-investment-news18-exclusive-interview-ws-l-11038862.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-07T08:17:20+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/taliban-news-2026-12-5e9d5eadfb6a07b65c2181ee18a3d17f-1200x800.jpg",
-      "summary": "अफगानिस्तान के विदेश मंत्री मुत्तकी ने भारत को व्यापार के लिए आमंत्रित किया। उन्होंने सुरक्षित वातावरण का दावा किया। तालिबान सरकार आर्थिक संबंधों को मजबूत करने में रुचि दिखा रही है। Afghanistan-India Friendly Relation: पाकिस्तान के अपने पड़ोसी अफगानिस्तान के साथ रिश्ते भले ही खराब कर रखे हों लेकिन भारत के साथ तालिबान सरकार अपने आर्थिक और कारोबारी रिश्ते नई ऊंचाइयों तक ले जाना चाहती है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'अफगानिस्तान सुरक्षित, आप आइए कारोबार के लिए', तालिबान सरकार का भारत को न्यौता, News18 से की",
-          "summary": "अफगानिस्तान के विदेश मंत्री मुत्तकी ने भारत को व्यापार के लिए आमंत्रित किया। उन्होंने सुरक्षित वातावरण का दावा किया। तालिबान सरकार आर्थिक संबंधों को मजबूत करने में रुचि दिखा रही है। Afghanistan-India Friendly Relation: पाकिस्तान के अपने पड़ोसी अफगानिस्तान के साथ रिश्ते भले ही खराब कर रखे हों लेकिन भारत के साथ तालिबान सरकार अपने आर्थिक और कारोबारी रिश्ते नई ऊंचाइयों तक ले जाना चाहती है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "शंघाई में भीषण गर्मी, बीजिंग में बर्फबारी, अल नीनो ने चीन में दिखाए दो मौसम, भारत के लिए भी अलर्ट",
-      "url": "https://hindi.news18.com/world/china-weather-shanghai-26-degree-heat-beijing-snow-super-el-nino-india-winter-11038764.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-07T08:08:02+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/beijing-china-1-2026-12-e1c1b548ba4af9869159a21499c6e242-1200x800.jpg",
-      "summary": "चीन में शंघाई में 26.2 डिग्री का तापमान दर्ज हुआ। वहीं बीजिंग में भारी बर्फबारी हुई। सुपर एल नीनो के कारण यह विरोधाभासी मौसम देखा गया। भारत में भी गर्म रातों का अनुमान है। चीन में मौसम का अनोखा बदलाव देखने को मिला. शंघाई में दिसंबर के दौरान तापमान 26.2 डिग्री सेल्सियस पहुंच गया और पार्कों में चेरी ब्लॉसम जैसे फूल खिल उठे.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शंघाई में भीषण गर्मी, बीजिंग में बर्फबारी, अल नीनो ने चीन में दिखाए दो मौसम, भारत के लिए भी अलर्ट",
-          "summary": "चीन में शंघाई में 26.2 डिग्री का तापमान दर्ज हुआ। वहीं बीजिंग में भारी बर्फबारी हुई। सुपर एल नीनो के कारण यह विरोधाभासी मौसम देखा गया। भारत में भी गर्म रातों का अनुमान है। चीन में मौसम का अनोखा बदलाव देखने को मिला. शंघाई में दिसंबर के दौरान तापमान 26.2 डिग्री सेल्सियस पहुंच गया और पार्कों में चेरी ब्लॉसम जैसे फूल खिल उठे.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "ट्रंप का टैरिफ वापस करा चुके नील कत्याल लड़ेंगे जेंसन हुआंग का केस, भारत से नाता, वकालत की दुनिया",
-      "url": "https://hindi.news18.com/world/america-neal-katyal-set-to-take-jenson-huang-case-said-no-to-trump-fought-against-global-tariffs-ws-l-11038770.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-07T07:41:21+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/neal-katyal-2026-12-ef26834f89d9fb5497d4f57543316774-1200x800.jpg",
-      "summary": "नील कत्याल ने नवीडिया सीईओ जेंसन हुआंग के केस की वकालत स्वीकार कर ली है। कत्याल ने पहले ट्रंप प्रशासन के खिलाफ टैरिफ केस लड़ा था। यह वकालत उनके करियर का नया मोड़ है। Neal Katyal Takes Jenson Huang Case: दुनिया में अपने अफेयर और जासूसी से सुर्खियां बटोर चुके जेंसन हुआंग को अब साथ मिला है ऐसे शख्स का, जो कभी ट्रंप के खिलाफ डटकर खड़ा हो गया था.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ट्रंप का टैरिफ वापस करा चुके नील कत्याल लड़ेंगे जेंसन हुआंग का केस, भारत से नाता, वकालत की दुनिया",
-          "summary": "नील कत्याल ने नवीडिया सीईओ जेंसन हुआंग के केस की वकालत स्वीकार कर ली है। कत्याल ने पहले ट्रंप प्रशासन के खिलाफ टैरिफ केस लड़ा था। यह वकालत उनके करियर का नया मोड़ है। Neal Katyal Takes Jenson Huang Case: दुनिया में अपने अफेयर और जासूसी से सुर्खियां बटोर चुके जेंसन हुआंग को अब साथ मिला है ऐसे शख्स का, जो कभी ट्रंप के खिलाफ डटकर खड़ा हो गया था.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "पर्ल हार्बर हमले के 85 साल: वह टेलीग्राम जिसने अमेरिका को दी थी हमले की पहली खबर, अब आम लोग देख",
-      "url": "https://www.patrika.com/world-news/pearl-harbor-telegram-national-archives-display-85th-anniversary-21150644",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-07T07:14:38+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Pearl-Harbor-85th-anniversa.webp",
-      "summary": "पर्ल हार्बर हमले की 85वीं बरसी पर नेशनल आर्काइव्स में ऐतिहासिक टेलीग्राम प्रदर्शित किया गया। यह संदेश 1941 में अमेरिकी युद्ध विभाग को जापानी हमले की पहली खबर देता था। Pearl Harbor 85th Anniversary: अमेरिका सोमवार को पर्ल हार्बर हमले की 85वीं बरसी मना रहा है। इस मौके पर हाल ही में मिला एक ऐतिहासिक टेलीग्राम वाशिंगटन डीसी के नेशनल आर्काइव्स में प्रदर्शित किया गया है।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पर्ल हार्बर हमले के 85 साल: वह टेलीग्राम जिसने अमेरिका को दी थी हमले की पहली खबर, अब आम लोग देख",
-          "summary": "पर्ल हार्बर हमले की 85वीं बरसी पर नेशनल आर्काइव्स में ऐतिहासिक टेलीग्राम प्रदर्शित किया गया। यह संदेश 1941 में अमेरिकी युद्ध विभाग को जापानी हमले की पहली खबर देता था। Pearl Harbor 85th Anniversary: अमेरिका सोमवार को पर्ल हार्बर हमले की 85वीं बरसी मना रहा है। इस मौके पर हाल ही में मिला एक ऐतिहासिक टेलीग्राम वाशिंगटन डीसी के नेशनल आर्काइव्स में प्रदर्शित किया गया है।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "थाईलैंड के पीएम के खिलाफ संसद में अविश्वास प्रस्ताव; पर्ल हार्बर हमले की 85वीं बरसी",
-      "url": "https://www.amarujala.com/world/world-updates-of-07-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-07",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-07T07:02:56+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0",
-      "summary": "इक्वाडोर में भारी बारिश से भूस्खलन और बाढ़ का प्रकोप हुआ। इससे स्थानीय क्षेत्रों में नुकसान हुआ। स्रोत में और विवरण उपलब्ध नहीं हैं। इक्वाडोर में भारी बारिश से भूस्खलन और बाढ़; किरेन रिजिजू ने जॉर्डन के माउंट नीबो का किया दौरा। थाईलैंड के पीएम के खिलाफ संसद में अविश्वास प्रस्ताव; पर्ल हार्बर हमले की 85वीं बरसी।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "थाईलैंड के पीएम के खिलाफ संसद में अविश्वास प्रस्ताव; पर्ल हार्बर हमले की 85वीं बरसी",
-          "summary": "इक्वाडोर में भारी बारिश से भूस्खलन और बाढ़ का प्रकोप हुआ। इससे स्थानीय क्षेत्रों में नुकसान हुआ। स्रोत में और विवरण उपलब्ध नहीं हैं। इक्वाडोर में भारी बारिश से भूस्खलन और बाढ़; किरेन रिजिजू ने जॉर्डन के माउंट नीबो का किया दौरा। थाईलैंड के पीएम के खिलाफ संसद में अविश्वास प्रस्ताव; पर्ल हार्बर हमले की 85वीं बरसी।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "मातृभूमि के गाने पर रोक बरकरार: सुप्रीम कोर्ट ने कहा- याचिका पर सुनवाई के इच्छुक नहीं, सलमान ने",
-      "url": "https://www.amarujala.com/entertainment/bollywood/supreme-court-refuses-to-hear-plea-by-salman-khan-films-against-hc-order-barring-maatrubhumi-madirapan-song-2026-12-07",
+      "title": "लोगों को पड़ चुकी है मुफ्त सुविधाओं की आदत, नई घोषणाओं में बरतेंगे सावधानी",
+      "url": "https://www.amarujala.com/punjab/jalandhar/p-chidambaram-in-jalandhar-people-have-become-accustomed-to-freebies-we-will-exercise-caution-regarding-new-2026-12-08",
       "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-07T06:48:14+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/07/matabhama_d6072fb41db6e2ba69eae7a3a80603c1.jpeg?w=1200&dpr=1.0",
-      "summary": "सुप्रीम कोर्ट ने सलमान खान की फिल्म 'मातृभूमि' के गाने 'मदिरापान' पर लगी रोक को बनाए रखा। कोर्ट ने याचिका पर सुनवाई के इच्छुक न होने का ऐलान किया। पंजाब और हरियाणा हाईकोर्ट की रोक बरकरार है। सलमान खान की फिल्म 'मातृभूमि' के गाने 'मदिरापान' पर विवाद हो रहा है। पंजाब और हरियाणा हाईकोर्ट ने इस गाने को सभी प्लेटफॉर्म पर दिखाने पर रोक लगा दी थी।",
+      "published_at": "2026-12-08T07:23:53+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/08/parava-katharaya-matara-pa-cathabrama_38e2edc416b80212db1a6f9ea6b909b3.jpeg?w=1200&dpr=1.0",
+      "summary": "चिदंबरम ने कहा कि पंजाब में कांग्रेस सत्ता में आने पर मौजूदा कल्याणकारी योजनाएँ नहीं बंद होंगी। उन्होंने नई मुफ्त सुविधाओं की घोषणा करते समय सावधानी बरतने पर जोर दिया। चिदंबरम ने जोर दिया कि नई मुफ्त सुविधाओं की घोषणा करते समय सावधानी बरतना आवश्यक है। उन्होंने कहा कि यदि पंजाब में कांग्रेस सत्ता में आती है, तो पहले से घोषित कल्याणकारी योजनाओं को बंद नहीं किया जाएगा।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "मातृभूमि के गाने पर रोक बरकरार: सुप्रीम कोर्ट ने कहा- याचिका पर सुनवाई के इच्छुक नहीं, सलमान ने",
-          "summary": "सुप्रीम कोर्ट ने सलमान खान की फिल्म 'मातृभूमि' के गाने 'मदिरापान' पर लगी रोक को बनाए रखा। कोर्ट ने याचिका पर सुनवाई के इच्छुक न होने का ऐलान किया। पंजाब और हरियाणा हाईकोर्ट की रोक बरकरार है। सलमान खान की फिल्म 'मातृभूमि' के गाने 'मदिरापान' पर विवाद हो रहा है। पंजाब और हरियाणा हाईकोर्ट ने इस गाने को सभी प्लेटफॉर्म पर दिखाने पर रोक लगा दी थी।",
+          "title": "लोगों को पड़ चुकी है मुफ्त सुविधाओं की आदत, नई घोषणाओं में बरतेंगे सावधानी",
+          "summary": "चिदंबरम ने कहा कि पंजाब में कांग्रेस सत्ता में आने पर मौजूदा कल्याणकारी योजनाएँ नहीं बंद होंगी। उन्होंने नई मुफ्त सुविधाओं की घोषणा करते समय सावधानी बरतने पर जोर दिया। चिदंबरम ने जोर दिया कि नई मुफ्त सुविधाओं की घोषणा करते समय सावधानी बरतना आवश्यक है। उन्होंने कहा कि यदि पंजाब में कांग्रेस सत्ता में आती है, तो पहले से घोषित कल्याणकारी योजनाओं को बंद नहीं किया जाएगा।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "सऊदी अरब में गगनचुंबी इमारत पर हमला: ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी, क्या बढ़ेगा",
-      "url": "https://www.amarujala.com/world/skyscraper-in-saudi-arabia-s-capital-is-hit-in-attack-claimed-by-iran-backed-houthis-2026-12-07",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-07T06:41:33+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/07/sauutha-arab-ma-hamal_4eaf1f8ab1e5a5160ca82fa24ba19a73.jpeg?w=1200&dpr=1.0",
-      "summary": "ईरान समर्थित हूती विद्रोहियों ने सऊदी अरब की एक ऊंची इमारत पर हमले की जिम्मेदारी ली। इस घटना से क्षेत्रीय तनाव बढ़ने का खतरा है। सऊदी अरब ने सुरक्षा बढ़ाई है। सऊदी अरब में गगनचुंबी इमारत पर हमला: ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी, क्या बढ़ेगा तनाव?",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सऊदी अरब में गगनचुंबी इमारत पर हमला: ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी, क्या बढ़ेगा",
-          "summary": "ईरान समर्थित हूती विद्रोहियों ने सऊदी अरब की एक ऊंची इमारत पर हमले की जिम्मेदारी ली। इस घटना से क्षेत्रीय तनाव बढ़ने का खतरा है। सऊदी अरब ने सुरक्षा बढ़ाई है। सऊदी अरब में गगनचुंबी इमारत पर हमला: ईरान समर्थित हूती विद्रोहियों ने ली जिम्मेदारी, क्या बढ़ेगा तनाव?",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "शिरोमणि अकाली दल के दफ्तर पर ताबड़तोड़ फायरिंग, शटर के पास मिले 11 खोल; वारदात के समय पर संशय",
-      "url": "https://www.amarujala.com/punjab/ludhiana/ludhiana-rapid-fire-shooting-at-shiromani-akali-dal-office-investigation-underway-2026-12-07",
+      "title": "धर्मांतरण विरोधी कानून रद्द करने की तैयारी? आर्कबिशप की मांग के बाद विहिप ने सरकार से की अपील",
+      "url": "https://www.amarujala.com/india-news/vhp-urges-karnataka-government-not-to-repeal-anti-conversion-law-after-archbishop-demand-2026-12-08",
       "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-07T06:32:24+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/07/punjab_d119e90ce01db037cee47bf18f275ee2.jpeg?w=1200&dpr=1.0",
-      "summary": "लुधियाना के भारत नगर चौक पर शिरोमणि अकाली दल कार्यालय पर अज्ञात हथियारबंदों ने ताबड़तोड़ फायरिंग की। घटनास्थल से शटर के पास 11 खोल बरामद हुए। पुलिस ने जांच शुरू कर दी है। लुधियाना के भारत नगर चौक के पास स्थित शिरोमणि अकाली दल के कार्यालय पर अज्ञात हथियारबंद हमलावरों ने अंधाधुंध गोलियां बरसाईं। शिरोमणि अकाली दल के दफ्तर पर ताबड़तोड़ फायरिंग, शटर के पास मिले 11 खोल; वारदात के समय पर संशय।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शिरोमणि अकाली दल के दफ्तर पर ताबड़तोड़ फायरिंग, शटर के पास मिले 11 खोल; वारदात के समय पर संशय",
-          "summary": "लुधियाना के भारत नगर चौक पर शिरोमणि अकाली दल कार्यालय पर अज्ञात हथियारबंदों ने ताबड़तोड़ फायरिंग की। घटनास्थल से शटर के पास 11 खोल बरामद हुए। पुलिस ने जांच शुरू कर दी है। लुधियाना के भारत नगर चौक के पास स्थित शिरोमणि अकाली दल के कार्यालय पर अज्ञात हथियारबंद हमलावरों ने अंधाधुंध गोलियां बरसाईं। शिरोमणि अकाली दल के दफ्तर पर ताबड़तोड़ फायरिंग, शटर के पास मिले 11 खोल; वारदात के समय पर संशय।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "मामूली सी मेज पर खाना खा रहा था शख्स, नक्काशी देख ठनक गया माथा, खुला रहस्य तो खुशी से बौराया",
-      "url": "https://hindi.news18.com/world/china-man-discovers-family-dining-table-is-actually-382-year-old-ancestor-academic-record-11038453.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-07T06:04:08+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/old-table-2026-12-628398b980d2489fb7d2bbec64da3090-1200x800.jpg",
-      "summary": "एक व्यक्ति ने अपने घर की मेज पर नक्काशी देखकर उसकी असली पहचान जानी। पता चला कि वह सामान्य नहीं बल्कि कीमती थी। इस खोज से उसे खुशी हुई। Man Discovers His Dining Table is Precious: सोचिए आप जिस चीज को रोज-रोज देख रहे हों, अचानक एक दिन पता चले कि ये उतनी मामूली नहीं है, जितना उसे आपने समझा है.",
+      "published_at": "2026-12-08T07:18:16+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/02/10/daka-shavakamara-upamakhayamatara-karanataka_3f5a16c62b34c859cda6786ba4917ba4.jpeg?w=1200&dpr=1.0",
+      "summary": "कर्नाटक में आर्कबिशप की मांग के बाद विहिप ने सरकार से धर्मांतरण विरोधी कानून रद्द करने की अपील की है। यह कदम राज्य में धार्मिक स्वतंत्रता से जुड़े विवाद को और तीव्र करता है। कर्नाटक: धर्मांतरण विरोधी कानून रद्द करने की तैयारी? आर्कबिशप की मांग के बाद विहिप ने सरकार से की अपील।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "मामूली सी मेज पर खाना खा रहा था शख्स, नक्काशी देख ठनक गया माथा, खुला रहस्य तो खुशी से बौराया",
-          "summary": "एक व्यक्ति ने अपने घर की मेज पर नक्काशी देखकर उसकी असली पहचान जानी। पता चला कि वह सामान्य नहीं बल्कि कीमती थी। इस खोज से उसे खुशी हुई। Man Discovers His Dining Table is Precious: सोचिए आप जिस चीज को रोज-रोज देख रहे हों, अचानक एक दिन पता चले कि ये उतनी मामूली नहीं है, जितना उसे आपने समझा है.",
+          "title": "धर्मांतरण विरोधी कानून रद्द करने की तैयारी? आर्कबिशप की मांग के बाद विहिप ने सरकार से की अपील",
+          "summary": "कर्नाटक में आर्कबिशप की मांग के बाद विहिप ने सरकार से धर्मांतरण विरोधी कानून रद्द करने की अपील की है। यह कदम राज्य में धार्मिक स्वतंत्रता से जुड़े विवाद को और तीव्र करता है। कर्नाटक: धर्मांतरण विरोधी कानून रद्द करने की तैयारी? आर्कबिशप की मांग के बाद विहिप ने सरकार से की अपील।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "मंदिर परिसर में चल रही थी खुदाई, 4 फीट के बाद अचानक से आई ठन-ठन की आवाज, फिर मिला 1300 साल पुराना",
-      "url": "https://hindi.news18.com/world/south-asia-people-digging-drainage-ditch-inside-temple-complex-sudden-weird-sound-shocked-them-1300-year-old-gold-treasure-found-11038279.html",
-      "source": "News18 Hindi (World)",
+      "title": "'21वीं सदी की दिशा तय करेगी भारत-अमेरिका की साझेदारी': अमेरिकी राजदूत का बड़ा बयान; बताया कैसे",
+      "url": "https://www.amarujala.com/india-news/us-india-partnership-will-define-21st-century-envoy-sergio-gor-2026-12-08",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-07T05:44:10+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/gold-ornament-2026-12-a79394500759e87a37b5babbea56c1f8-1200x800.jpg",
-      "summary": "मंदिर परिसर में नाले की खुदाई के दौरान चार फीट गहराई पर ठन-ठन की आवाज आई। वहां से लगभग 1300 साल पुराना सोने का खजाना बरामद हुआ। यह खोज स्थानीय इतिहास के लिए महत्वपूर्ण साबित हुई। 1300 Year Old Gold Treasure: कई बार ऐसा होता है कि आप करने कुछ और जाते हैं और हो कुछ और जाता है. कई बार यह सकारात्‍मक होता है तो कभी नकारात्‍मक.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "मंदिर परिसर में चल रही थी खुदाई, 4 फीट के बाद अचानक से आई ठन-ठन की आवाज, फिर मिला 1300 साल पुराना",
-          "summary": "मंदिर परिसर में नाले की खुदाई के दौरान चार फीट गहराई पर ठन-ठन की आवाज आई। वहां से लगभग 1300 साल पुराना सोने का खजाना बरामद हुआ। यह खोज स्थानीय इतिहास के लिए महत्वपूर्ण साबित हुई। 1300 Year Old Gold Treasure: कई बार ऐसा होता है कि आप करने कुछ और जाते हैं और हो कुछ और जाता है. कई बार यह सकारात्‍मक होता है तो कभी नकारात्‍मक.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "फेल हुआ बस का ब्रेक, लड़खड़ाती हुई ढलान से गिरी नीचे, फिर भगवान ने किया चमत्कार, देखें Video",
-      "url": "https://hindi.news18.com/world/rest-of-world-bus-accident-video-vehicle-break-fail-dips-on-road-turkey-news-11038255.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-07T05:06:53+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bus-video-2026-12-8e2b8abedc9f426ba8530c474221ac81-1200x800.jpg",
-      "summary": "तुर्की के इजमीर शहर में एक तेजी से चलती बस की ब्रेक फेल हो गई। बस ढलान से लड़खड़ाते हुए नीचे गिरने लगी। वीडियो में दिखता है कि बस किसी तरह संतुलन बनाकर रुक गई। Bus Accident Video: कई बार ऐसा कुछ होता है, जिसकी हमें कल्पना नहीं होती है. हम इसे देखकर हैरान रह जाते हैं कि आखिर ये हुआ कैसे?",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "फेल हुआ बस का ब्रेक, लड़खड़ाती हुई ढलान से गिरी नीचे, फिर भगवान ने किया चमत्कार, देखें Video",
-          "summary": "तुर्की के इजमीर शहर में एक तेजी से चलती बस की ब्रेक फेल हो गई। बस ढलान से लड़खड़ाते हुए नीचे गिरने लगी। वीडियो में दिखता है कि बस किसी तरह संतुलन बनाकर रुक गई। Bus Accident Video: कई बार ऐसा कुछ होता है, जिसकी हमें कल्पना नहीं होती है. हम इसे देखकर हैरान रह जाते हैं कि आखिर ये हुआ कैसे?",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "आइजेनकोट ने किया सरकार बनाने का दावा, आसान नहीं सत्ता परिवर्तन की राह; बहुमत जुटाने की चुनौती बरकरार",
-      "url": "https://www.amarujala.com/world/israel-gadi-eisenkot-new-minority-government-next-steps-knesset-confidence-vote-netanyahu-know-formula-2026-12-07",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-07T04:47:33+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/07/israel-new-government_660d08dbc3e44f87894ad5e26967cc6c.jpeg?w=1200&dpr=1.0",
-      "summary": "इज़राइल में गैडी आइजेनकोट ने नई सरकार बनाने का दावा किया है। हालांकि, कनेसेट में बहुमत जुटाने की चुनौती अभी भी बनी हुई है। सत्ता परिवर्तन की राह आसान नहीं है। आइजेनकोट ने किया सरकार बनाने का दावा, आसान नहीं सत्ता परिवर्तन की राह; बहुमत जुटाने की चुनौती बरकरार।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आइजेनकोट ने किया सरकार बनाने का दावा, आसान नहीं सत्ता परिवर्तन की राह; बहुमत जुटाने की चुनौती बरकरार",
-          "summary": "इज़राइल में गैडी आइजेनकोट ने नई सरकार बनाने का दावा किया है। हालांकि, कनेसेट में बहुमत जुटाने की चुनौती अभी भी बनी हुई है। सत्ता परिवर्तन की राह आसान नहीं है। आइजेनकोट ने किया सरकार बनाने का दावा, आसान नहीं सत्ता परिवर्तन की राह; बहुमत जुटाने की चुनौती बरकरार।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "विदेशी एजेंट पंजीकरण व्यवस्था लाने की तैयारी में ताइवान सरकार, क्या बोले मंत्री?",
-      "url": "https://www.amarujala.com/world/taiwan-cannot-legitimise-chinese-agents-amid-cross-strait-tensions-says-minister-chiu-chui-cheng-2026-12-07",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-07T04:19:04+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/07/taiwan-president-lai-ching-te_301a65ee19c47390b30cd85b6ddc8700.jpeg?w=1200&dpr=1.0",
-      "summary": "ताइवान सरकार विदेशी एजेंट पंजीकरण व्यवस्था लागू करने की तैयारी में है। मंत्री च्यू च्वी-चेंग ने कहा कि चीनी एजेंटों को वैधता नहीं दी जाएगी। यह कदम सीमा पार तनाव के बीच उठाया गया है। चीनी एजेंटों पर कसेगा शिकंजा: विदेशी एजेंट पंजीकरण व्यवस्था लाने की तैयारी में ताइवान सरकार, क्या बोले मंत्री?",
+      "published_at": "2026-12-08T06:59:18+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/08/sarajaya-gara_55d9c643e0a124f5a46903560f079814.jpeg?w=1200&dpr=1.0",
+      "summary": "अमेरिकी राजदूत ने कहा कि भारत-अमेरिका साझेदारी 21वीं सदी की दिशा तय करेगी। उन्होंने दोनों देशों के बीच व्यापारिक संबंधों को और मजबूत करने की संभावनाओं पर भी प्रकाश डाला। '21वीं सदी की दिशा तय करेगी भारत-अमेरिका की साझेदारी': अमेरिकी राजदूत का बड़ा बयान; बताया कैसे बढ़ेगा कारोबार।",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "विदेशी एजेंट पंजीकरण व्यवस्था लाने की तैयारी में ताइवान सरकार, क्या बोले मंत्री?",
-          "summary": "ताइवान सरकार विदेशी एजेंट पंजीकरण व्यवस्था लागू करने की तैयारी में है। मंत्री च्यू च्वी-चेंग ने कहा कि चीनी एजेंटों को वैधता नहीं दी जाएगी। यह कदम सीमा पार तनाव के बीच उठाया गया है। चीनी एजेंटों पर कसेगा शिकंजा: विदेशी एजेंट पंजीकरण व्यवस्था लाने की तैयारी में ताइवान सरकार, क्या बोले मंत्री?",
+          "title": "'21वीं सदी की दिशा तय करेगी भारत-अमेरिका की साझेदारी': अमेरिकी राजदूत का बड़ा बयान; बताया कैसे",
+          "summary": "अमेरिकी राजदूत ने कहा कि भारत-अमेरिका साझेदारी 21वीं सदी की दिशा तय करेगी। उन्होंने दोनों देशों के बीच व्यापारिक संबंधों को और मजबूत करने की संभावनाओं पर भी प्रकाश डाला। '21वीं सदी की दिशा तय करेगी भारत-अमेरिका की साझेदारी': अमेरिकी राजदूत का बड़ा बयान; बताया कैसे बढ़ेगा कारोबार।",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "11 साल बाद कनाडा में पीएम मोदी, टोरंटो रैली में साथ रहेंगे मार्क कार्नी, खालिस्तान समर्थकों के",
-      "url": "https://hindi.news18.com/world/rest-of-world-pm-modi-canada-visit-after-11-year-mark-carney-likely-to-join-toronto-rally-11038072.html",
-      "source": "News18 Hindi (World)",
+      "title": "11 दिसंबर तक ईडी की हिरासत में भेजे गए टीएमसी सांसद नदीमुल हक, क्या है ये पूरा मामला?",
+      "url": "https://www.amarujala.com/india-news/west-bengal-arrested-tmc-mp-nadimul-haque-remanded-to-ed-custody-till-dec-11-2026-12-08",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-07T03:58:19+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/10/modi-canada-2026-10-ca1ca3133c5d25fec1bd93e180fe02ef-1200x800.jpg",
-      "summary": "प्रधानमंत्री नरेंद्र मोदी 2015 के बाद पहली बार कनाडा के दौरे पर जाएंगे। टोरंटो में होने वाली रैली में कनाडाई पीएम मार्क कार्नी भी शामिल होंगे। यह दौरा खालिस्तान समर्थकों के मुद्दे के बीच महत्वपूर्ण है। PM Modi Canada Visit: प्रधानमंत्री नरेंद्र मोदी साल 2015 के बाद पहली बार कनाडा के दौरे पर जाने वाले हैं. उनका ये दौरा बेहद महत्वपूर्ण है, खासतौर पर ये अहम इसलिए बन जाता है क्योंकि खबरें हैं कि कनाडाई पीएम मार्क कार्नी उनके साथ टोरंटो रैली में हिस्सा लेने वाले हैं.",
+      "published_at": "2026-12-08T06:36:26+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/09/07/tanaemal-kagarasa-ka-rajayasabha-sasatha-nathamal-haka_61f1b9777318e66340520ea59301bf6c.jpeg?w=1200&dpr=1.0",
+      "summary": "पश्चिम बंगाल के टीएमसी सांसद नदीमुल हक को 11 दिसंबर तक ईडी की हिरासत में भेजा गया है। यह कार्रवाई उनके खिलाफ चल रहे वित्तीय मामले के संदर्भ में की गई है। पश्चिम बंगाल: क्या है टीएमसी सांसद नदीमुल हक के खिलाफ ईडी का मामला, 11 दिसंबर तक हिरासत में भेजे गए। 11 दिसंबर तक ईडी की हिरासत में भेजे गए टीएमसी सांसद नदीमुल हक, क्या है ये पूरा मामला?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "11 दिसंबर तक ईडी की हिरासत में भेजे गए टीएमसी सांसद नदीमुल हक, क्या है ये पूरा मामला?",
+          "summary": "पश्चिम बंगाल के टीएमसी सांसद नदीमुल हक को 11 दिसंबर तक ईडी की हिरासत में भेजा गया है। यह कार्रवाई उनके खिलाफ चल रहे वित्तीय मामले के संदर्भ में की गई है। पश्चिम बंगाल: क्या है टीएमसी सांसद नदीमुल हक के खिलाफ ईडी का मामला, 11 दिसंबर तक हिरासत में भेजे गए। 11 दिसंबर तक ईडी की हिरासत में भेजे गए टीएमसी सांसद नदीमुल हक, क्या है ये पूरा मामला?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "तीन वोटों पर हाथ से छूट गई लालटेन: बिहार में कांग्रेस एकला चलो की राह पर, राजद का 30 वर्ष का साथ",
+      "url": "https://www.amarujala.com/india-news/congress-in-bihar-ending-many-years-alliance-with-rjd-over-delimitation-bill-voting-2026-12-08",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-07T23:59:53+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2025/10/19/rahul-tejashwi-rahal-gathha-oura-tajasava_8d3ff2776c3172053b4472085ea4fff0.jpeg?w=1200&dpr=1.0",
+      "summary": "बिहार में कांग्रेस ने राजद के 30 वर्षीय गठबंधन को छोड़कर एकल प्रचार शुरू किया है। पिछली बार तीन वोटों के अंतर से हार के बाद पार्टी अब अकेले चुनाव लड़ने का फैसला लिया है। तीन वोटों पर हाथ से छूट गई लालटेन: बिहार में कांग्रेस एकला चलो की राह पर, राजद का 30 वर्ष का साथ छोड़ा।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "तीन वोटों पर हाथ से छूट गई लालटेन: बिहार में कांग्रेस एकला चलो की राह पर, राजद का 30 वर्ष का साथ",
+          "summary": "बिहार में कांग्रेस ने राजद के 30 वर्षीय गठबंधन को छोड़कर एकल प्रचार शुरू किया है। पिछली बार तीन वोटों के अंतर से हार के बाद पार्टी अब अकेले चुनाव लड़ने का फैसला लिया है। तीन वोटों पर हाथ से छूट गई लालटेन: बिहार में कांग्रेस एकला चलो की राह पर, राजद का 30 वर्ष का साथ छोड़ा।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "पहाड़ों पर बर्फबारी, सोनमर्ग में पारा शून्य से 10.6 डिग्री नीचे, मैदानी इलाकों में भी बढ़ेगी ठिठुरन?",
+      "url": "https://www.amarujala.com/india-news/weather-updates-imd-forecast-snowfall-temperature-cold-wave-rain-2026-12-08",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-07T23:59:04+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/07/sanamaraga-ma-brafabra-savatha_0cda86bc1fa0c9f1dcfc928207364959.jpeg?w=1200&dpr=1.0",
+      "summary": "सोनमर्ग में तापमान शून्य से 10.6 डिग्री नीचे गिर गया। पहाड़ी इलाकों में भारी बर्फबारी हुई। मैदानी क्षेत्रों में भी ठंड बढ़ने की संभावना है। मौसम विभाग ने सर्दियों की लहर जारी रहने की चेतावनी दी है। मौसम: पहाड़ों पर बर्फबारी, सोनमर्ग में पारा शून्य से 10.6 डिग्री नीचे, मैदानी इलाकों में भी बढ़ेगी ठिठुरन?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पहाड़ों पर बर्फबारी, सोनमर्ग में पारा शून्य से 10.6 डिग्री नीचे, मैदानी इलाकों में भी बढ़ेगी ठिठुरन?",
+          "summary": "सोनमर्ग में तापमान शून्य से 10.6 डिग्री नीचे गिर गया। पहाड़ी इलाकों में भारी बर्फबारी हुई। मैदानी क्षेत्रों में भी ठंड बढ़ने की संभावना है। मौसम विभाग ने सर्दियों की लहर जारी रहने की चेतावनी दी है। मौसम: पहाड़ों पर बर्फबारी, सोनमर्ग में पारा शून्य से 10.6 डिग्री नीचे, मैदानी इलाकों में भी बढ़ेगी ठिठुरन?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "22 बैंकों ने एक भी शिक्षा ऋण नहीं दिया, 7,669 करोड़ स्वीकृत, बांटे सिर्फ 1387 करोड़",
+      "url": "https://www.amarujala.com/india-news/pm-vidya-lakshmi-scheme-22-banks-under-the-central-scheme-did-not-issue-a-single-education-loan-2026-12-08",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-07T23:35:00+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/08/pm-vidya-lakshmi-scheme_29780b46cce2bb64d69daf05e0a7fc04.jpeg?w=1200&dpr=1.0",
+      "summary": "पीएम विद्यालक्ष्मी योजना में 22 बैंकों ने एक भी शिक्षा ऋण नहीं दिया। कुल 7,669 करोड़ रुपये के आवेदन स्वीकृत हुए। इनमें से सिर्फ 1,387 करोड़ रुपये बांटे जा सके। ऋण वितरण में गंभीर देरी दर्ज की गई है। पीएम विद्यालक्ष्मी योजना: केंद्र की योजना में 22 बैंकों ने एक भी शिक्षा ऋण नहीं दिया, 7,669 करोड़ स्वीकृत, बांटे सिर्फ 1,387 करोड़।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "22 बैंकों ने एक भी शिक्षा ऋण नहीं दिया, 7,669 करोड़ स्वीकृत, बांटे सिर्फ 1387 करोड़",
+          "summary": "पीएम विद्यालक्ष्मी योजना में 22 बैंकों ने एक भी शिक्षा ऋण नहीं दिया। कुल 7,669 करोड़ रुपये के आवेदन स्वीकृत हुए। इनमें से सिर्फ 1,387 करोड़ रुपये बांटे जा सके। ऋण वितरण में गंभीर देरी दर्ज की गई है। पीएम विद्यालक्ष्मी योजना: केंद्र की योजना में 22 बैंकों ने एक भी शिक्षा ऋण नहीं दिया, 7,669 करोड़ स्वीकृत, बांटे सिर्फ 1,387 करोड़।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "अच्छे इरादे भी बन जाते हैं दबाव की वजह: अभिभावक बदलें अपनी छह आदतें; स्कूली तनाव से कैसे बचेंगे",
+      "url": "https://www.amarujala.com/world/good-intentions-become-a-source-of-pressure-parents-change-six-habits-to-protect-children-from-school-stress-2026-12-08",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-07T22:57:11+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/08/parataga_c549eabb718293b8512455722884847f.jpeg?w=1200&dpr=1.0",
+      "summary": "अभिभावकों की छह आदतें स्कूली बच्चों में तनाव बढ़ा रही हैं। अच्छे इरादे दबाव में बदल जाते हैं। बच्चों के मानसिक स्वास्थ्य को बचाने के लिए अभिभावकों को अपनी रणनीति बदलनी होगी। स्कूल से जुड़े तनाव को कम करने के लिए सलाह दी गई है। अच्छे इरादे भी बन जाते हैं दबाव की वजह: अभिभावक बदलें अपनी छह आदतें; स्कूली तनाव से कैसे बचेंगे बच्चे?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अच्छे इरादे भी बन जाते हैं दबाव की वजह: अभिभावक बदलें अपनी छह आदतें; स्कूली तनाव से कैसे बचेंगे",
+          "summary": "अभिभावकों की छह आदतें स्कूली बच्चों में तनाव बढ़ा रही हैं। अच्छे इरादे दबाव में बदल जाते हैं। बच्चों के मानसिक स्वास्थ्य को बचाने के लिए अभिभावकों को अपनी रणनीति बदलनी होगी। स्कूल से जुड़े तनाव को कम करने के लिए सलाह दी गई है। अच्छे इरादे भी बन जाते हैं दबाव की वजह: अभिभावक बदलें अपनी छह आदतें; स्कूली तनाव से कैसे बचेंगे बच्चे?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "चीन तक अवैध रूप से चिप्स की सप्लाई रोकने की तैयारी, ताइवान लगाएगा सख्त पाबंदियां",
+      "url": "https://www.amarujala.com/world/taiwan-tighten-export-control-rules-to-stop-illigal-supply-of-ai-chips-to-china-2026-12-08",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-07T22:16:23+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/08/china-taiwan-ai-chips_41526e5a6522679515948055d9d41f0e.jpeg?w=1200&dpr=1.0",
+      "summary": "ताइवान चीन तक अवैध चिप सप्लाई रोकने के लिए सख्त पाबंदियां लगाएगा। एआई चिप्स के कठोर नियंत्रण का प्रस्ताव रखा गया है। इससे ग्लोबल सप्लाई चेन पर असर पड़ सकता है। ताइवान ने सुरक्षा कारणों से यह कदम उठाया है। एआई: चीन तक अवैध रूप से चिप्स की सप्लाई रोकने की तैयारी, ताइवान लगाएगा सख्त पाबंदियां।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "चीन तक अवैध रूप से चिप्स की सप्लाई रोकने की तैयारी, ताइवान लगाएगा सख्त पाबंदियां",
+          "summary": "ताइवान चीन तक अवैध चिप सप्लाई रोकने के लिए सख्त पाबंदियां लगाएगा। एआई चिप्स के कठोर नियंत्रण का प्रस्ताव रखा गया है। इससे ग्लोबल सप्लाई चेन पर असर पड़ सकता है। ताइवान ने सुरक्षा कारणों से यह कदम उठाया है। एआई: चीन तक अवैध रूप से चिप्स की सप्लाई रोकने की तैयारी, ताइवान लगाएगा सख्त पाबंदियां।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "अमेरिकी कांग्रेस में फिर होगी पूछताछ, राष्ट्रीय सुरक्षा को लेकर उठ रहे सवाल",
+      "url": "https://www.amarujala.com/world/nvidia-ceo-jensen-huang-to-face-another-congressional-panel-as-lawmakers-press-security-concerns-2026-12-08",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-07T21:38:33+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/08/jensen-huang-nvidia_0b90da43ea123398543ca1f54a16ce49.jpeg?w=1200&dpr=1.0",
+      "summary": "अमेरिकी कांग्रेस में जेनसन हुआंग से फिर पूछताछ होगी। राष्ट्रीय सुरक्षा को लेकर उठ रहे सवालों का जवाब मांगा जाएगा। एआई चिप्स की बिक्री पर नियमों का पालन सुनिश्चित करना होगा। हुआंग की मुश्किलें बढ़ने का संकेत मिल रहा है। जेनसन हुआंग की मुश्किलें बढ़ीं: अमेरिकी कांग्रेस में फिर होगी पूछताछ, राष्ट्रीय सुरक्षा को लेकर उठ रहे सवाल।",
       "region": "Americas",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "11 साल बाद कनाडा में पीएम मोदी, टोरंटो रैली में साथ रहेंगे मार्क कार्नी, खालिस्तान समर्थकों के",
-          "summary": "प्रधानमंत्री नरेंद्र मोदी 2015 के बाद पहली बार कनाडा के दौरे पर जाएंगे। टोरंटो में होने वाली रैली में कनाडाई पीएम मार्क कार्नी भी शामिल होंगे। यह दौरा खालिस्तान समर्थकों के मुद्दे के बीच महत्वपूर्ण है। PM Modi Canada Visit: प्रधानमंत्री नरेंद्र मोदी साल 2015 के बाद पहली बार कनाडा के दौरे पर जाने वाले हैं. उनका ये दौरा बेहद महत्वपूर्ण है, खासतौर पर ये अहम इसलिए बन जाता है क्योंकि खबरें हैं कि कनाडाई पीएम मार्क कार्नी उनके साथ टोरंटो रैली में हिस्सा लेने वाले हैं.",
+          "title": "अमेरिकी कांग्रेस में फिर होगी पूछताछ, राष्ट्रीय सुरक्षा को लेकर उठ रहे सवाल",
+          "summary": "अमेरिकी कांग्रेस में जेनसन हुआंग से फिर पूछताछ होगी। राष्ट्रीय सुरक्षा को लेकर उठ रहे सवालों का जवाब मांगा जाएगा। एआई चिप्स की बिक्री पर नियमों का पालन सुनिश्चित करना होगा। हुआंग की मुश्किलें बढ़ने का संकेत मिल रहा है। जेनसन हुआंग की मुश्किलें बढ़ीं: अमेरिकी कांग्रेस में फिर होगी पूछताछ, राष्ट्रीय सुरक्षा को लेकर उठ रहे सवाल।",
           "region": "अमेरिका"
         }
       }
     },
     {
-      "title": "बांग्लादेश के कपड़ा उद्योग पर संकट: अब सौर ऊर्जा से कारखाने चलाने की तैयारी, ईरान युद्ध ने कैसे",
-      "url": "https://www.amarujala.com/world/iran-war-fuel-crisis-bangladesh-garment-industry-pushes-for-solar-energy-2026-12-07",
-      "source": "Amar Ujala World",
+      "title": "सड़क हादसे में दो लोगों की मौत: ग्रेटर नोएडा में तेज रफ्तार कार ने रेहड़ी-बाइक को मारी जोरदार",
+      "url": "https://www.amarujala.com/delhi-ncr/noida/two-killed-in-road-accident-speeding-car-rams-into-a-pushcart-and-a-motorcycle-in-greater-noida-one-person-2026-12-08",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-07T03:30:32+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/07/bangladesh-garment-industry_b8966c600671a04c3c031a4e1a1c295b.jpeg?w=1200&dpr=1.0",
-      "summary": "ईरान युद्ध से बढ़ती ईंधन की कमी ने बांग्लादेश के कपड़ा उद्योग को सौर ऊर्जा पर निर्भर करने के लिए मजबूर किया है। स्थानीय कारखाने अब अपनी शक्ति स्रोत बदलने की तैयारी में हैं। बांग्लादेश के कपड़ा उद्योग पर संकट: अब सौर ऊर्जा से कारखाने चलाने की तैयारी, ईरान युद्ध ने कैसे बढ़ाई चिंता?",
-      "region": "Middle East & Africa",
+      "published_at": "2026-12-07T20:11:30+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/08/vahana-ka-uugdha-parakhacaca_99b037a83a4a0214f11631e180d35fa1.jpeg?w=1200&dpr=1.0",
+      "summary": "ग्रेटर नोएडा के लाल कुआं से दिल्ली की ओर जा रही तेज रफ्तार कार ने रेहड़ी-बाइक को पीछे से टक्कर मारी। इस हादसे में दो लोगों की मौत हो गई और एक व्यक्ति गंभीर रूप से घायल हो गया। लाल कुआं से दिल्ली की ओर जा रही कार ने आगे चल रहे रेहड़ी चालक और बाइक में पीछे से जोरदार टक्कर मार दी।",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "बांग्लादेश के कपड़ा उद्योग पर संकट: अब सौर ऊर्जा से कारखाने चलाने की तैयारी, ईरान युद्ध ने कैसे",
-          "summary": "ईरान युद्ध से बढ़ती ईंधन की कमी ने बांग्लादेश के कपड़ा उद्योग को सौर ऊर्जा पर निर्भर करने के लिए मजबूर किया है। स्थानीय कारखाने अब अपनी शक्ति स्रोत बदलने की तैयारी में हैं। बांग्लादेश के कपड़ा उद्योग पर संकट: अब सौर ऊर्जा से कारखाने चलाने की तैयारी, ईरान युद्ध ने कैसे बढ़ाई चिंता?",
-          "region": "मध्य पूर्व और अफ्रीका"
+          "title": "सड़क हादसे में दो लोगों की मौत: ग्रेटर नोएडा में तेज रफ्तार कार ने रेहड़ी-बाइक को मारी जोरदार",
+          "summary": "ग्रेटर नोएडा के लाल कुआं से दिल्ली की ओर जा रही तेज रफ्तार कार ने रेहड़ी-बाइक को पीछे से टक्कर मारी। इस हादसे में दो लोगों की मौत हो गई और एक व्यक्ति गंभीर रूप से घायल हो गया। लाल कुआं से दिल्ली की ओर जा रही कार ने आगे चल रहे रेहड़ी चालक और बाइक में पीछे से जोरदार टक्कर मार दी।",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "रियाद के कॉमर्शियल इलाके तक पहुंचा हूतियों का ड्रोन, अल फैसलियाह नहीं सऊदी के दिल पर सीधा वार",
-      "url": "https://hindi.news18.com/world/middle-east-houthis-hit-commercial-skyscraper-in-riyad-symbol-of-saudi-economical-power-retaliation-for-attack-on-sanaa-ws-l-11037741.html",
+      "title": "जेल में बंद फिल्म निर्माता की मौत: डायलिसिस के अगले दिन विशाल की बिगड़ी तबीयत, इस मामले में हुए थे",
+      "url": "https://www.amarujala.com/lucknow/death-of-imprisoned-filmmaker-vishal-health-deteriorated-day-after-his-dialysis-had-been-arrested-in-connectio-2026-12-08",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-07T19:54:37+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/08/vashal-saha-ka-kajaemaya-ma-mata_13cd881cae6893afc2cf51f0ab6e2acc.jpeg?w=1200&dpr=1.0",
+      "summary": "जेल में बंद फिल्म निर्माता विशाल की सोमवार सुबह तबीयत बिगड़ गई। उन्हें केजीएमयू के ट्रॉमा सेंटर ले जाया गया, जहां उनकी मौत हो गई। रविवार को उनका डायलिसिस हुआ था। इसके बाद उन्हें तुरंत केजीएमयू के ट्रॉमा सेंटर ले जाया गया, जहां बाद में उनकी मौत हो गई। जेल में बंद फिल्म निर्माता की मौत: डायलिसिस के अगले दिन विशाल की बिगड़ी तबीयत, इस मामले में हुए थे।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जेल में बंद फिल्म निर्माता की मौत: डायलिसिस के अगले दिन विशाल की बिगड़ी तबीयत, इस मामले में हुए थे",
+          "summary": "जेल में बंद फिल्म निर्माता विशाल की सोमवार सुबह तबीयत बिगड़ गई। उन्हें केजीएमयू के ट्रॉमा सेंटर ले जाया गया, जहां उनकी मौत हो गई। रविवार को उनका डायलिसिस हुआ था। इसके बाद उन्हें तुरंत केजीएमयू के ट्रॉमा सेंटर ले जाया गया, जहां बाद में उनकी मौत हो गई। जेल में बंद फिल्म निर्माता की मौत: डायलिसिस के अगले दिन विशाल की बिगड़ी तबीयत, इस मामले में हुए थे।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "केरलम में रैगिंग करने वालों की बढ़ेगी मुश्किल: सख्त सजा वाला विधेयक विधानसभा में पारित; कब लागू",
+      "url": "https://www.amarujala.com/india-news/keralam-assembly-passes-anti-ragging-bill-named-after-siddharthan-2026-12-08",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-07T19:38:20+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/08/keralam-assembly_eb98e117a7f8f91523a32546d67a0024.jpeg?w=1200&dpr=1.0",
+      "summary": "केरल विधानसभा ने रैगिंग पर सख्त सजा देने वाला विधेयक पारित कर दिया। इससे रैगिंग करने वालों के लिए कानूनी मुश्किलें बढ़ेंगी। नियमों की लागू होने की तिथि अभी तय नहीं हुई है। केरलम में रैगिंग करने वालों की बढ़ेगी मुश्किल: सख्त सजा वाला विधेयक विधानसभा में पारित; कब लागू होंगे नियम?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "केरलम में रैगिंग करने वालों की बढ़ेगी मुश्किल: सख्त सजा वाला विधेयक विधानसभा में पारित; कब लागू",
+          "summary": "केरल विधानसभा ने रैगिंग पर सख्त सजा देने वाला विधेयक पारित कर दिया। इससे रैगिंग करने वालों के लिए कानूनी मुश्किलें बढ़ेंगी। नियमों की लागू होने की तिथि अभी तय नहीं हुई है। केरलम में रैगिंग करने वालों की बढ़ेगी मुश्किल: सख्त सजा वाला विधेयक विधानसभा में पारित; कब लागू होंगे नियम?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "अलकायदा से जुड़े ऑनलाइन कट्टरपंथी नेटवर्क पर NIA ने कसा शिकंजा, 4 आरोपियों के खिलाफ चार्जशीट दाखिल",
+      "url": "https://www.abplive.com/news/india/nia-files-chargesheet-against-4-accused-in-aqis-related-online-hardliner-network-ann-3224456",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-07T18:05:20+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/07/3b7652b66d2c5bec2f9f8d11ae7e184b17966661248901126_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "राष्ट्रीय जांच एजेंसी ने मध्य प्रदेश में अलकायदा से जुड़े ऑनलाइन नेटवर्क के चार आरोपियों के खिलाफ चार्जशीट दाखिल की। भोपाल की विशेष अदालत में यह कार्रवाई हुई। आरोपियों का पाकिस्तान में बैठे हैंडलर से संपर्क था। मध्य प्रदेश में अलकायदा से जुड़े संगठन AQIS (अल-कायदा इन इंडियन सबकॉन्टिनेंट) के ऑनलाइन कट्टरपंथी नेटवर्क के खिलाफ राष्ट्रीय जांच एजेंसी (NIA) ने बड़ी कार्रवाई की है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अलकायदा से जुड़े ऑनलाइन कट्टरपंथी नेटवर्क पर NIA ने कसा शिकंजा, 4 आरोपियों के खिलाफ चार्जशीट दाखिल",
+          "summary": "राष्ट्रीय जांच एजेंसी ने मध्य प्रदेश में अलकायदा से जुड़े ऑनलाइन नेटवर्क के चार आरोपियों के खिलाफ चार्जशीट दाखिल की। भोपाल की विशेष अदालत में यह कार्रवाई हुई। आरोपियों का पाकिस्तान में बैठे हैंडलर से संपर्क था। मध्य प्रदेश में अलकायदा से जुड़े संगठन AQIS (अल-कायदा इन इंडियन सबकॉन्टिनेंट) के ऑनलाइन कट्टरपंथी नेटवर्क के खिलाफ राष्ट्रीय जांच एजेंसी (NIA) ने बड़ी कार्रवाई की है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "NDA शासित बिहार से लेकर MP तक महिला आरक्षण को मंजूरी, जानें क्या बोले नितिन नवीन",
+      "url": "https://www.abplive.com/news/india/nitin-nabin-on-women-reservation-bill-andhra-pradesh-assam-madhya-pradesh-manipur-govt-step-3224453",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-07T17:58:07+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/07/0b8c2f45bba2601e5e2698938a31170d17966644568201200_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "बीजेपी अध्यक्ष नितिन गडकरी ने आंध्र प्रदेश, असम, मध्य प्रदेश और मणिपुर में 33 प्रतिशत महिला आरक्षण को मंजूरी देना महत्वपूर्ण कदम बताया। उन्होंने इसे लोकतंत्र में महिलाओं की भागीदारी बढ़ाने की दिशा में सकारात्मक माना। परिसीमन और महिला आरक्षण से जुड़े विधेयकों को बीजेपी शासित राज्यों से मंजूरी मिलने पर बीजेपी अध्यक्ष नितिन नवीन का बयान आया है. उन्होंने सोमवार (7 दिसंबर) को एक्स पर पोस्ट कर कहा कि आंध्र प्रदेश, असम, मध्य प्रदेश और मणिपुर की राज्य विधानसभाओं द्वारा 33% महिला आरक्षण को मंजूरी देना लोकतंत्र में महिलाओं की अधिक भागीदारी सुनिश्चित करने की दिशा में एक महत्वपूर्ण कदम है.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "NDA शासित बिहार से लेकर MP तक महिला आरक्षण को मंजूरी, जानें क्या बोले नितिन नवीन",
+          "summary": "बीजेपी अध्यक्ष नितिन गडकरी ने आंध्र प्रदेश, असम, मध्य प्रदेश और मणिपुर में 33 प्रतिशत महिला आरक्षण को मंजूरी देना महत्वपूर्ण कदम बताया। उन्होंने इसे लोकतंत्र में महिलाओं की भागीदारी बढ़ाने की दिशा में सकारात्मक माना। परिसीमन और महिला आरक्षण से जुड़े विधेयकों को बीजेपी शासित राज्यों से मंजूरी मिलने पर बीजेपी अध्यक्ष नितिन नवीन का बयान आया है. उन्होंने सोमवार (7 दिसंबर) को एक्स पर पोस्ट कर कहा कि आंध्र प्रदेश, असम, मध्य प्रदेश और मणिपुर की राज्य विधानसभाओं द्वारा 33% महिला आरक्षण को मंजूरी देना लोकतंत्र में महिलाओं की अधिक भागीदारी सुनिश्चित करने की दिशा में एक महत्वपूर्ण कदम है.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "500 मीटर पीछे खिसका समुद्र और सूख गए किनारे, 2.8 लाख की आबादी वाले इस शहर में बूंद-बूंद को तरसेंगे",
+      "url": "https://hindi.news18.com/world/middle-east-caspian-sea-water-level-drops-2-meters-aktau-kazakhstan-crisis-11040170.html",
       "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-07T03:23:26+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/saudi-news-2026-12-8f84fa84f0b6f61b37ae00fa679b753c-1200x800.jpg",
-      "summary": "हूती विद्रोहियों ने सऊदी अरब की राजधानी रियाद के कॉमर्शियल इलाके पर हमला किया। मिसाइल अल फैसलिया टावर पर गिरी, जो देश की आर्थिक ताकत का प्रतीक है। यह पहली बार है जब हूतियों ने सऊदी के मुख्य व्यापारिक क्षेत्र को निशाना बनाया। Houthis Hit Riyad Commercial Building: सऊदी अरब की राजधानी रियाद तक हूती विद्रोहियों की मिसाइलें पहुंच गईं.",
-      "region": "Middle East & Africa",
+      "published_at": "2026-12-07T17:24:42+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Caspian-Sea-Sinking2-2026-12-24531adff4ef3e5fea19a2c76721403f-1200x800.jpg",
+      "summary": "कजाकिस्तान के अक्ताऊ शहर में कैस्पियन सागर का जलस्तर 2006 के बाद से दो मीटर से अधिक घट गया है। इससे 2.8 लाख आबादी वाले शहर में पीने के पानी और बिजली उत्पादन पर गंभीर प्रभाव पड़ा है। प्रशासन अब नहरों और बंदरगाह को गहरा करने के लिए खुदाई कर रहा है। Caspian Sea Sinking: सिकुड़ते कैस्पियन सागर की वजह से पश्चिमी कजाकिस्तान के तटीय शहर अक्ताऊ पर बड़ा खतरा मंडरा रहा है.",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "रियाद के कॉमर्शियल इलाके तक पहुंचा हूतियों का ड्रोन, अल फैसलियाह नहीं सऊदी के दिल पर सीधा वार",
-          "summary": "हूती विद्रोहियों ने सऊदी अरब की राजधानी रियाद के कॉमर्शियल इलाके पर हमला किया। मिसाइल अल फैसलिया टावर पर गिरी, जो देश की आर्थिक ताकत का प्रतीक है। यह पहली बार है जब हूतियों ने सऊदी के मुख्य व्यापारिक क्षेत्र को निशाना बनाया। Houthis Hit Riyad Commercial Building: सऊदी अरब की राजधानी रियाद तक हूती विद्रोहियों की मिसाइलें पहुंच गईं.",
-          "region": "मध्य पूर्व और अफ्रीका"
+          "title": "500 मीटर पीछे खिसका समुद्र और सूख गए किनारे, 2.8 लाख की आबादी वाले इस शहर में बूंद-बूंद को तरसेंगे",
+          "summary": "कजाकिस्तान के अक्ताऊ शहर में कैस्पियन सागर का जलस्तर 2006 के बाद से दो मीटर से अधिक घट गया है। इससे 2.8 लाख आबादी वाले शहर में पीने के पानी और बिजली उत्पादन पर गंभीर प्रभाव पड़ा है। प्रशासन अब नहरों और बंदरगाह को गहरा करने के लिए खुदाई कर रहा है। Caspian Sea Sinking: सिकुड़ते कैस्पियन सागर की वजह से पश्चिमी कजाकिस्तान के तटीय शहर अक्ताऊ पर बड़ा खतरा मंडरा रहा है.",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "मोरक्को में पलटी यात्रियों से भरी बस, 10 लोगों की मौत और 45 घायल",
-      "url": "https://www.patrika.com/world-news/bus-overturns-in-morocco-10-people-killed-and-45-others-injured-21148918",
-      "source": "Patrika (World)",
+      "title": "तेलंगाना में निपाह वायरस से 2 की मौत पर हड़कंप, संपर्क में आए लोगों को किया गया क्वारंटीन",
+      "url": "https://www.abplive.com/news/india/2-died-in-jagtial-district-in-telangana-health-ministry-continue-to-track-primary-contacts-of-more-people-3224443",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-07T02:57:24+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/accident-.webp",
-      "summary": "मोरक्को के सिदी इफनी में रविवार को यात्रियों से भरी एक बस पलट गई। इस हादसे में दस लोगों की मौत हो गई और पचास से अधिक लोग घायल हुए। दुनियाभर में रोड एक्सीडेंट्स (Road Accidents) के बढ़ते मामले बढ़ते ही जा रहे हैं। कहीं न कहीं आए दिन ही रोड एक्सीडेंट्स के मामले देखने को मिलते हैं। हर साल सड़क हादसों में कई लोगों की मौत हो जाती है, लेकिन फिर भी स्थिति में सुधार नहीं हो रहा है।",
-      "region": "Middle East & Africa",
+      "published_at": "2026-12-07T17:17:12+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/07/5ccfba8a980ee647fe68f53134d3e09b17966627443161126_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "तेलंगाना के जगतियाल जिले में निपाह वायरस से दो लोगों की मौत हो गई। दो अन्य मरीजों में संक्रमण की आशंका जताई गई है। दूषित ताड़ी का सेवन संक्रमण का कारण बताया गया है। अधिकारियों ने 50 लोगों की संपर्क ट्रेसिंग पूरी कर ली है। तेलंगाना के जगतियाल जिले में सोमवार (7 दिसंबर, 2026) को निपाह वायरस के संक्रमण से दो लोगों की मौत हो गई.",
+      "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "मोरक्को में पलटी यात्रियों से भरी बस, 10 लोगों की मौत और 45 घायल",
-          "summary": "मोरक्को के सिदी इफनी में रविवार को यात्रियों से भरी एक बस पलट गई। इस हादसे में दस लोगों की मौत हो गई और पचास से अधिक लोग घायल हुए। दुनियाभर में रोड एक्सीडेंट्स (Road Accidents) के बढ़ते मामले बढ़ते ही जा रहे हैं। कहीं न कहीं आए दिन ही रोड एक्सीडेंट्स के मामले देखने को मिलते हैं। हर साल सड़क हादसों में कई लोगों की मौत हो जाती है, लेकिन फिर भी स्थिति में सुधार नहीं हो रहा है।",
-          "region": "मध्य पूर्व और अफ्रीका"
+          "title": "तेलंगाना में निपाह वायरस से 2 की मौत पर हड़कंप, संपर्क में आए लोगों को किया गया क्वारंटीन",
+          "summary": "तेलंगाना के जगतियाल जिले में निपाह वायरस से दो लोगों की मौत हो गई। दो अन्य मरीजों में संक्रमण की आशंका जताई गई है। दूषित ताड़ी का सेवन संक्रमण का कारण बताया गया है। अधिकारियों ने 50 लोगों की संपर्क ट्रेसिंग पूरी कर ली है। तेलंगाना के जगतियाल जिले में सोमवार (7 दिसंबर, 2026) को निपाह वायरस के संक्रमण से दो लोगों की मौत हो गई.",
+          "region": "दुनिया"
         }
       }
     },
     {
-      "title": "अमेरिका ने खुद ही गिरा लिया F-16? ईरान की समुद्री सुरंगों की चपेट में तेल टैंकर, मौत की घाटी बना",
-      "url": "https://hindi.news18.com/world/middle-east-iran-us-war-update-centcom-claims-f-16-down-in-friendly-fire-oil-tankers-explosion-in-strait-of-hormuz-ws-l-11037924.html",
+      "title": "‘आप चट्टान की तरह डटे रहे’, परिसीमन बिल के खिलाफ वोट करने वाले सांसदों को राहुल गांधी का लेटर",
+      "url": "https://www.abplive.com/news/india/rahul-gandhi-writes-letter-to-mps-who-opposed-delimitation-bill-3224442",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-07T16:46:45+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/07/57a349de64af78cd0ebfde6af254d4b41796661914488120_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "राहुल गांधी ने परिसीमन विधेयक के खिलाफ मतदान करने वाले 166 सांसदों की तारीफ की। उन्होंने कहा कि यह वोट विपक्ष की विजय का मार्ग प्रशस्त करेगा। गांधी ने भाजपा को विश्वसनीयता खो चुका डूबता हुआ जहाज कहा। कांग्रेस के पूर्व अध्यक्ष राहुल गांधी ने लोकसभा में परिसीमन संबंधी संविधान संशोधन विधेयक के खिलाफ मतदान करने वाले सभी 166 सांसदों की तारीफ करते हुए कहा कि उनका वोट आखिरकार कांग्रेस और विपक्ष की विजय का मार्ग प्रशस्त करेगा.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "‘आप चट्टान की तरह डटे रहे’, परिसीमन बिल के खिलाफ वोट करने वाले सांसदों को राहुल गांधी का लेटर",
+          "summary": "राहुल गांधी ने परिसीमन विधेयक के खिलाफ मतदान करने वाले 166 सांसदों की तारीफ की। उन्होंने कहा कि यह वोट विपक्ष की विजय का मार्ग प्रशस्त करेगा। गांधी ने भाजपा को विश्वसनीयता खो चुका डूबता हुआ जहाज कहा। कांग्रेस के पूर्व अध्यक्ष राहुल गांधी ने लोकसभा में परिसीमन संबंधी संविधान संशोधन विधेयक के खिलाफ मतदान करने वाले सभी 166 सांसदों की तारीफ करते हुए कहा कि उनका वोट आखिरकार कांग्रेस और विपक्ष की विजय का मार्ग प्रशस्त करेगा.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "भारत फोर्ज बनाएगी पहला स्‍टील्‍थ फाइटर जेट, कब होगी पहली उड़ान, कितना आएगा खर्च",
+      "url": "https://www.abplive.com/news/india/india-indigenous-fifth-generation-fighter-jet-bharat-forge-consortium-beml-will-develop-3224431",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-07T16:26:33+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/07/27bd497b9d47e35a66e710c4fd666fee17966604982381200_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "भारत फोर्ज, बीईएमएल और डेटा पैटर्न्स के कंसोर्टियम को देश का पहला स्टील्थ फाइटर जेट बनाने का जिम्मा सौंपा गया है। यह एडवांस्ड मीडियम कॉम्बैट एयरक्राफ्ट परियोजना है। रक्षा अधिकारियों ने इसकी पुष्टि की है। भारत का पहला स्‍टील्‍थ फाइटर जेट एडवांस्ड मीडियम कॉम्बैट एयरक्राफ्ट (AMCA) बनाने का जिम्मा दिग्गज इंजीनियरिंग कंपनी भारत फोर्ज (Bharat Forge) की अगुवाई वाले कंसोर्टियम को सौंपा गया है, जिसमें सरकारी कंपनी BEML और डिफेंस टेक्नोलॉजी फर्म डेटा पैटर्न्स (Data Patterns) भी साझेदार के रूप में होंगी.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "भारत फोर्ज बनाएगी पहला स्‍टील्‍थ फाइटर जेट, कब होगी पहली उड़ान, कितना आएगा खर्च",
+          "summary": "भारत फोर्ज, बीईएमएल और डेटा पैटर्न्स के कंसोर्टियम को देश का पहला स्टील्थ फाइटर जेट बनाने का जिम्मा सौंपा गया है। यह एडवांस्ड मीडियम कॉम्बैट एयरक्राफ्ट परियोजना है। रक्षा अधिकारियों ने इसकी पुष्टि की है। भारत का पहला स्‍टील्‍थ फाइटर जेट एडवांस्ड मीडियम कॉम्बैट एयरक्राफ्ट (AMCA) बनाने का जिम्मा दिग्गज इंजीनियरिंग कंपनी भारत फोर्ज (Bharat Forge) की अगुवाई वाले कंसोर्टियम को सौंपा गया है, जिसमें सरकारी कंपनी BEML और डिफेंस टेक्नोलॉजी फर्म डेटा पैटर्न्स (Data Patterns) भी साझेदार के रूप में होंगी.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "भारतीय वायुसेना का ऐतिहासिक कदम, विंग कमांडर खुशबू गुप्ता बनीं पहली ऑपरेशनल फ्लाइंग यूनिट कमांडर",
+      "url": "https://www.abplive.com/news/india/indian-air-force-wing-commander-khushboo-gupta-becomes-first-operational-flying-unit-commander-3224427",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-07T15:51:21+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/07/c129d1a49ff0da7366b94e2d686cdd071796658547806708_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "विंग कमांडर खुशबू गुप्ता भारतीय वायुसेना की पहली महिला अधिकारी बनीं जिन्होंने अग्रिम हेलीकॉप्टर यूनिट की कमान संभाली। यह एक ऐतिहासिक कदम है। उन्होंने आधिकारिक तौर पर पदभार ग्रहण किया है। भारतीय वायुसेना ने आज महिला सशक्तिकरण और परिचालन उत्कृष्टता की दिशा में अपनी यात्रा में एक ऐतिहासिक उपलब्धि हासिल की. विंग कमांडर खुशबू गुप्ता ने आधिकारिक तौर पर वायुसेना की एक अग्रिम हेलीकॉप्टर यूनिट की कमान संभाल ली है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "भारतीय वायुसेना का ऐतिहासिक कदम, विंग कमांडर खुशबू गुप्ता बनीं पहली ऑपरेशनल फ्लाइंग यूनिट कमांडर",
+          "summary": "विंग कमांडर खुशबू गुप्ता भारतीय वायुसेना की पहली महिला अधिकारी बनीं जिन्होंने अग्रिम हेलीकॉप्टर यूनिट की कमान संभाली। यह एक ऐतिहासिक कदम है। उन्होंने आधिकारिक तौर पर पदभार ग्रहण किया है। भारतीय वायुसेना ने आज महिला सशक्तिकरण और परिचालन उत्कृष्टता की दिशा में अपनी यात्रा में एक ऐतिहासिक उपलब्धि हासिल की. विंग कमांडर खुशबू गुप्ता ने आधिकारिक तौर पर वायुसेना की एक अग्रिम हेलीकॉप्टर यूनिट की कमान संभाल ली है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "चीन ने एयरशो में दिखाई जंगी ताकत, आसमान में स्टील्थ फाइटर जेट, जमीन पर रोबोटिक सैनिक, मिसाइलों की",
+      "url": "https://hindi.news18.com/world/china-zhuhai-airshow-airshow-2026-stealth-drone-robotic-wolf-j20-fighter-jet-photogallery-11039990.html",
       "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-07T02:39:15+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/IRAN-US-2026-12-c716e95520e7e879a263f820094e8001-1200x800.jpg",
-      "summary": "अमेरिका ने ईरान के समुद्री सुरंगों पर नियंत्रण की कोशिश में F-16 विमान गिराया। होर्मुज जलडमरूमध्य में बारूदी सुरंगों से तेल टैंकरों को नुकसान पहुंचाया जा रहा है। Iran-US War Update: ईरान-अमेरिका के बीच जारी तनाव कम होने के नाम नहीं ले रहा है. दोनों पक्षों की ओर से एक बार फिर से हमलों का सिलसिला जारी हो गया है.",
-      "region": "Middle East & Africa",
+      "published_at": "2026-12-07T15:38:49+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/china-airshow-2026-12-6f110e5d2869561c704078ff5ac00dee-1200x800.jpg",
+      "summary": "जुहाई एयरशो में चीन ने J-20 स्टील्थ फाइटर, CH-7 ड्रोन और Y-20 परिवहन विमान प्रदर्शित किए। जमीनी स्तर पर रोबोटिक सैनिक, आधुनिक टैंक और Z-20 हेलिकॉप्टर भी दिखाए गए। यह प्रदर्शनी 7 दिसंबर से शुरू हुई। चीन के जुहाई में 7 दिसंबर से शुरू हुए एयरशो में आधुनिक सैन्य हथियारों और तकनीक की झलक दिखाई गई. प्रदर्शनी में J-20 स्टेल्थ लड़ाकू विमान, CH-7 ड्रोन, Y-20 सैन्य परिवहन विमान, मिसाइल सिस्टम और रोबोटिक वुल्फ आकर्षण का केंद्र रहे.",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "अमेरिका ने खुद ही गिरा लिया F-16? ईरान की समुद्री सुरंगों की चपेट में तेल टैंकर, मौत की घाटी बना",
-          "summary": "अमेरिका ने ईरान के समुद्री सुरंगों पर नियंत्रण की कोशिश में F-16 विमान गिराया। होर्मुज जलडमरूमध्य में बारूदी सुरंगों से तेल टैंकरों को नुकसान पहुंचाया जा रहा है। Iran-US War Update: ईरान-अमेरिका के बीच जारी तनाव कम होने के नाम नहीं ले रहा है. दोनों पक्षों की ओर से एक बार फिर से हमलों का सिलसिला जारी हो गया है.",
-          "region": "मध्य पूर्व और अफ्रीका"
+          "title": "चीन ने एयरशो में दिखाई जंगी ताकत, आसमान में स्टील्थ फाइटर जेट, जमीन पर रोबोटिक सैनिक, मिसाइलों की",
+          "summary": "जुहाई एयरशो में चीन ने J-20 स्टील्थ फाइटर, CH-7 ड्रोन और Y-20 परिवहन विमान प्रदर्शित किए। जमीनी स्तर पर रोबोटिक सैनिक, आधुनिक टैंक और Z-20 हेलिकॉप्टर भी दिखाए गए। यह प्रदर्शनी 7 दिसंबर से शुरू हुई। चीन के जुहाई में 7 दिसंबर से शुरू हुए एयरशो में आधुनिक सैन्य हथियारों और तकनीक की झलक दिखाई गई. प्रदर्शनी में J-20 स्टेल्थ लड़ाकू विमान, CH-7 ड्रोन, Y-20 सैन्य परिवहन विमान, मिसाइल सिस्टम और रोबोटिक वुल्फ आकर्षण का केंद्र रहे.",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "प्रधानमंत्री नरेंद्र मोदी करेंगे कनाडा में रैली, कनाडाई पीएम मार्क कार्नी भी हो सकते हैं शामिल",
-      "url": "https://www.patrika.com/world-news/prime-minister-narendra-modi-to-hold-rally-in-toronto-canada-canadian-pm-mark-carney-likely-to-join-it-21148688",
-      "source": "Patrika (World)",
+      "title": "महिला आरक्षण से जुडे़ परिसीमन बिल पर बिहार-आंध्र समेत 6 राज्यों की मुहर, क्या कह रही कांग्रेस?",
+      "url": "https://www.abplive.com/news/india/delimitation-women-reservation-bill-passed-from-mp-bihar-andhra-pradesh-assam-and-manipur-3224381",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-07T02:34:39+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/pm-modi-with-carney.webp",
-      "summary": "प्रधानमंत्री नरेंद्र मोदी दिसंबर के दौरे के दौरान कनाडा के टोरंटो में एक रैली करेंगे। इस कार्यक्रम में कनाडा के प्रधानमंत्री मार्क कार्नी भी शामिल हो सकते हैं। प्रधानमंत्री नरेंद्र मोदी (Prime Minister Narendra Modi) 10-18 दिसंबर के दौरान चार देशों के दौरे पर रहेंगे। पीएम मोदी के इस दौरे को काफी अहम बताया जा रहा है। इस दौरान कनाडा के टोरंटो में पीएम मोदी एक रैली (Toronto Rally) भी करेंगे।",
-      "region": "Europe & Russia",
+      "published_at": "2026-12-07T15:30:29+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/07/13340fde4bb0b016f9b549a8fdbefdf21796657259451708_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "असम, आंध्र प्रदेश, बिहार, मध्य प्रदेश और मणिपुर समेत छह राज्यों ने महिला आरक्षण और परिसीमन विधेयकों को मंजूरी दी। महाराष्ट्र विधानसभा में भी 7 दिसंबर को प्रस्ताव पेश हुआ। संसद ने पहले ही दो-तिहाई बहुमत से बिल पारित किया था। परिसीमन और महिला आरक्षण से जुड़े तीनों विधेयकों को असम, आंध्र प्रदेश, बिहार, मध्य प्रदेश, बिहार और मणिपुर की विधानसभा से मंजूरी मिल गई.",
+      "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "प्रधानमंत्री नरेंद्र मोदी करेंगे कनाडा में रैली, कनाडाई पीएम मार्क कार्नी भी हो सकते हैं शामिल",
-          "summary": "प्रधानमंत्री नरेंद्र मोदी दिसंबर के दौरे के दौरान कनाडा के टोरंटो में एक रैली करेंगे। इस कार्यक्रम में कनाडा के प्रधानमंत्री मार्क कार्नी भी शामिल हो सकते हैं। प्रधानमंत्री नरेंद्र मोदी (Prime Minister Narendra Modi) 10-18 दिसंबर के दौरान चार देशों के दौरे पर रहेंगे। पीएम मोदी के इस दौरे को काफी अहम बताया जा रहा है। इस दौरान कनाडा के टोरंटो में पीएम मोदी एक रैली (Toronto Rally) भी करेंगे।",
-          "region": "यूरोप और रूस"
+          "title": "महिला आरक्षण से जुडे़ परिसीमन बिल पर बिहार-आंध्र समेत 6 राज्यों की मुहर, क्या कह रही कांग्रेस?",
+          "summary": "असम, आंध्र प्रदेश, बिहार, मध्य प्रदेश और मणिपुर समेत छह राज्यों ने महिला आरक्षण और परिसीमन विधेयकों को मंजूरी दी। महाराष्ट्र विधानसभा में भी 7 दिसंबर को प्रस्ताव पेश हुआ। संसद ने पहले ही दो-तिहाई बहुमत से बिल पारित किया था। परिसीमन और महिला आरक्षण से जुड़े तीनों विधेयकों को असम, आंध्र प्रदेश, बिहार, मध्य प्रदेश, बिहार और मणिपुर की विधानसभा से मंजूरी मिल गई.",
+          "region": "दुनिया"
         }
       }
     },
     {
-      "title": "'खोखले वादे विकास को नुकसान पहुंचाएंगे': पुतिन ने अपनी पार्टी को क्यों दी नसीहत? बोले- ऐसे वादों से",
-      "url": "https://www.amarujala.com/world/russian-president-vladimir-putin-urges-ruling-united-russia-to-pursue-pragmatic-course-in-party-development-2026-12-07",
-      "source": "Amar Ujala World",
+      "title": "अब जेल में बंद कैदियों को भी मिलेगी हायर एजुकेशन, कर्नाटक सरकार की बड़ी पहल",
+      "url": "https://www.abplive.com/news/india/ksou-mysuru-prison-department-karnataka-government-signed-mou-to-higher-education-3224403",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-07T02:34:25+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/07/valthamara-patananprsa-ka-rashhatarapata-valthamara-patana_7e2a60e00c8b2a7cbc4115bfa00caec7.jpeg?w=1200&dpr=1.0",
-      "summary": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने यूनाइटेड रूस पार्टी से वास्तववादी दृष्टिकोण अपनाने की सलाह दी। उन्होंने खोखले वादों से दूरी बनाने की अपील की, जो विकास को नुकसान पहुंचाते हैं। 'खोखले वादे विकास को नुकसान पहुंचाएंगे': पुतिन ने अपनी पार्टी को क्यों दी नसीहत? बोले- ऐसे वादों से।",
-      "region": "Europe & Russia",
+      "published_at": "2026-12-07T15:19:16+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/07/13619555c274fd6041ac6fec6fcc467817966590534751200_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "कर्नाटक सरकार ने जेल में बंद कैदियों को हायर एजुकेशन देने के लिए KSOU मैसूर के साथ समझौता किया। 7 दिसंबर को बेंगलुरु में राज्यपाल सुधा यादव की उपस्थिति में MoU पर हस्ताक्षर हुए। यह पहल जेलों को शिक्षा केंद्र बनाने की दिशा में कदम है। जेल सुधार और सामाजिक परिवर्तन की दिशा में बड़ी पहल के तहत कर्नाटक राज्य मुक्त विश्वविद्यालय (KSOU) मैसूर और कर्नाटक सरकार के जेल एवं सुधार सेवा विभाग ने आपस में एक समझौता किया है.",
+      "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "'खोखले वादे विकास को नुकसान पहुंचाएंगे': पुतिन ने अपनी पार्टी को क्यों दी नसीहत? बोले- ऐसे वादों से",
-          "summary": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने यूनाइटेड रूस पार्टी से वास्तववादी दृष्टिकोण अपनाने की सलाह दी। उन्होंने खोखले वादों से दूरी बनाने की अपील की, जो विकास को नुकसान पहुंचाते हैं। 'खोखले वादे विकास को नुकसान पहुंचाएंगे': पुतिन ने अपनी पार्टी को क्यों दी नसीहत? बोले- ऐसे वादों से।",
-          "region": "यूरोप और रूस"
+          "title": "अब जेल में बंद कैदियों को भी मिलेगी हायर एजुकेशन, कर्नाटक सरकार की बड़ी पहल",
+          "summary": "कर्नाटक सरकार ने जेल में बंद कैदियों को हायर एजुकेशन देने के लिए KSOU मैसूर के साथ समझौता किया। 7 दिसंबर को बेंगलुरु में राज्यपाल सुधा यादव की उपस्थिति में MoU पर हस्ताक्षर हुए। यह पहल जेलों को शिक्षा केंद्र बनाने की दिशा में कदम है। जेल सुधार और सामाजिक परिवर्तन की दिशा में बड़ी पहल के तहत कर्नाटक राज्य मुक्त विश्वविद्यालय (KSOU) मैसूर और कर्नाटक सरकार के जेल एवं सुधार सेवा विभाग ने आपस में एक समझौता किया है.",
+          "region": "दुनिया"
         }
       }
     },
     {
-      "title": "'मेयर ममदानी फोन करें, तुरंत होगी कार्रवाई': शेफ जैकी लियांग की मौत के बाद बोले ट्रंप; दिया किसका",
-      "url": "https://www.amarujala.com/world/donald-trump-offers-immediate-help-to-tackle-crime-in-new-york-after-jacky-liang-subway-killing-2026-12-07",
-      "source": "Amar Ujala World",
+      "title": "TMC सांसद नदीमुल हक गिरफ्तार, भड़के डेरेक ओ’ब्रायन- बिल के खिलाफ वोट कर...",
+      "url": "https://www.abplive.com/news/india/trinamool-congress-mp-nadimul-haque-arrested-by-ed-3224405",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-07T02:03:14+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/07/jacky-liang_91285d7a8af4727c0ca16fee6ee44db0.jpeg?w=1200&dpr=1.0",
-      "summary": "ट्रंप ने न्यूयॉर्क के मेयर ममदानी से फोन करने की अपील की है। उन्होंने शेफ जैकी लियांग की मेट्रो स्टेशन पर हत्या के बाद तुरंत कार्रवाई का वादा किया। ट्रंप ने इस घटना को नगरपालिका के अपराध प्रबंधन की विफलता का उदाहरण बताया। 'मेयर ममदानी फोन करें, तुरंत होगी कार्रवाई': शेफ जैकी लियांग की मौत के बाद बोले ट्रंप; दिया किसका उदाहरण?",
-      "region": "Americas",
+      "published_at": "2026-12-07T15:03:15+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/07/6c29f1ac263d5e0ef00c1755d4d34c8517966576995461126_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "ED ने तृणमूल कांग्रेस सांसद नदीमुल हक को 60 करोड़ रुपये के हवाला केस में गिरफ्तार किया। कोलकाता के सीजीओ कॉम्प्लेक्स में पूछताछ के बाद उन्हें हिरासत में लिया गया। जांच में सहयोग न करने का कारण दिया गया। तृणमूल कांग्रेस के राज्यसभा सांसद नदीमुल हक को प्रवर्तन निदेशालय (ED) ने सोमवार (7 दिसंबर) को शाम गिरफ्तार कर लिया. उन पर 60 करोड़ रुपये के हवाला (अवैध धन हस्तांतरण) का आरोप है.",
+      "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "'मेयर ममदानी फोन करें, तुरंत होगी कार्रवाई': शेफ जैकी लियांग की मौत के बाद बोले ट्रंप; दिया किसका",
-          "summary": "ट्रंप ने न्यूयॉर्क के मेयर ममदानी से फोन करने की अपील की है। उन्होंने शेफ जैकी लियांग की मेट्रो स्टेशन पर हत्या के बाद तुरंत कार्रवाई का वादा किया। ट्रंप ने इस घटना को नगरपालिका के अपराध प्रबंधन की विफलता का उदाहरण बताया। 'मेयर ममदानी फोन करें, तुरंत होगी कार्रवाई': शेफ जैकी लियांग की मौत के बाद बोले ट्रंप; दिया किसका उदाहरण?",
-          "region": "अमेरिका"
+          "title": "TMC सांसद नदीमुल हक गिरफ्तार, भड़के डेरेक ओ’ब्रायन- बिल के खिलाफ वोट कर...",
+          "summary": "ED ने तृणमूल कांग्रेस सांसद नदीमुल हक को 60 करोड़ रुपये के हवाला केस में गिरफ्तार किया। कोलकाता के सीजीओ कॉम्प्लेक्स में पूछताछ के बाद उन्हें हिरासत में लिया गया। जांच में सहयोग न करने का कारण दिया गया। तृणमूल कांग्रेस के राज्यसभा सांसद नदीमुल हक को प्रवर्तन निदेशालय (ED) ने सोमवार (7 दिसंबर) को शाम गिरफ्तार कर लिया. उन पर 60 करोड़ रुपये के हवाला (अवैध धन हस्तांतरण) का आरोप है.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "PM मोदी जाएंगे कनाडा, उससे ठीक पहले अमेरिका-पाकिस्तान की मीटिंग, क्या है इस टाइमिंग का राज?",
+      "url": "https://hindi.news18.com/world/pakistan-india-pakistan-us-canada-diplomacy-trump-minerals-reko-diq-uranium-analysis-geopolitics-11039920.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-07T14:51:10+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pm-modi-canada-visit-2026-12-fec89b7089f3ba373f983bca49040302-1200x800.jpg",
+      "summary": "PM मोदी की कनाडा यात्रा से ठीक पहले अमेरिका और पाकिस्तान की इस्लामाबाद में बातचीत होगी। पाकिस्तान रेको डिक खदानों पर अमेरिकी निवेश चाहता है। भारत कनाडा से यूरेनियम और क्रिटिकल मिनरल्स के व्यापार को बढ़ाने की तैयारी में है। प्रधानमंत्री नरेंद्र मोदी की कनाडा यात्रा से ठीक पहले अमेरिका और पाकिस्तान के बीच इस्लामाबाद में अहम बातचीत होने जा रही है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "PM मोदी जाएंगे कनाडा, उससे ठीक पहले अमेरिका-पाकिस्तान की मीटिंग, क्या है इस टाइमिंग का राज?",
+          "summary": "PM मोदी की कनाडा यात्रा से ठीक पहले अमेरिका और पाकिस्तान की इस्लामाबाद में बातचीत होगी। पाकिस्तान रेको डिक खदानों पर अमेरिकी निवेश चाहता है। भारत कनाडा से यूरेनियम और क्रिटिकल मिनरल्स के व्यापार को बढ़ाने की तैयारी में है। प्रधानमंत्री नरेंद्र मोदी की कनाडा यात्रा से ठीक पहले अमेरिका और पाकिस्तान के बीच इस्लामाबाद में अहम बातचीत होने जा रही है.",
+          "region": "एशिया-प्रशांत"
         }
       }
     }
