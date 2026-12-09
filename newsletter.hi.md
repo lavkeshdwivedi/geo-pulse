@@ -1,176 +1,176 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 09, 2026 12:46 IST
-
----
-
-## दुनिया
-
-### [मेरा वजन बहुत बढ़ गया है, कोई उपाय बताइए, जवाब सुनकर छूट जाएगी हंसी](https://www.amarujala.com/photo-gallery/humour/doctor-patient-funny-and-comedy-hilarious-jokes-goes-viral-on-internet-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:46 IST (iso: 2026-12-09T07:16:37+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/05/01/majathara-fana-jakasa_1c1b08dc931727f96a4418336dabe010.jpeg?w=1200&dpr=1.0 -->
-
-वजन बढ़ने की शिकायत पर एक अनोखा और हंसा देने वाला जवाब सामने आया है। यह प्रतिक्रिया लोगों को हंसाती है और तनाव कम करने का एक सरल तरीका प्रस्तुत करती है। खुश रहना सिर्फ अच्छे मूड के लिए ही जरूरी नहीं है, बल्कि इससे तनाव कम करने, सोच को सकारात्मक बनाए रखने और रिश्तों में मिठास लाने में भी मदद मिलती है।
-
-### [‘22 साल बाद परवाह नहीं..’ निर्देशक ने लिखा क्यूट पोस्ट, किस बात के लिए कहा धन्यवाद?](https://www.amarujala.com/entertainment/bollywood/farah-khan-marked-her-22nd-wedding-anniversary-with-shirish-kunder-with-a-heartfelt-instagram-post-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:46 IST (iso: 2026-12-09T07:16:08+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/faraha-khana-sharashha-kathara_6319e6e4fbaa5d5b04cae5f41b76503b.jpeg?w=1200&dpr=1.0 -->
-
-फराह खान ने शिरीष कुंदर को शादी की सालगिरह पर एक प्यारा सा संदेश भेजा। उन्होंने बताया कि उनके रिश्ते को किसी दिखावे की जरूरत नहीं है और प्यार ही सबसे बड़ा सच है। फराह खान और शिरीष कुंदर को शादी के बंधन में बंधे 20 साल से ज्यादा हो चुके हैं। शादी की सालगिरह पर फराह ने शिरीष को पोस्ट लिख कर विश किया।
-
-### [केरलम हाउसिंग बोर्ड आर्थिक संकट के कगार पर; नगालैंड में अंतरराज्यीय वाहन चोरी गिरोह का भंडाफोड़](https://www.amarujala.com/india-news/today-news-updates-tamil-nadu-punjab-politics-crime-social-media-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:43 IST (iso: 2026-12-09T07:13:22+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/news-updates_ca1de28b7fdaaf42869b1b4c85518d48.jpeg?w=1200&dpr=1.0 -->
-
-केरलम हाउसिंग बोर्ड आर्थिक संकट में है और नगालैंड में वाहन चोरी गिरोह का भंडाफोड़ हुआ। साथ ही चिड़ियाघर से भागे बाघ के कारण स्कूल बंद कर दिए गए हैं। न्यूज अपडेट: चिड़ियाघर से भागा बाघ हाईवे पर दिखा, स्कूल-कॉलेज बंद; प्रशासन अलर्ट। केरलम हाउसिंग बोर्ड आर्थिक संकट के कगार पर; नगालैंड में अंतरराज्यीय वाहन चोरी गिरोह का भंडाफोड़।
-
-### [सालगिरह पर विक्की कौशल ने कटरीना कैफ पर लुटाया प्यार: शेयर की प्यारी तस्वीर, कैप्शन ने खींचा फैंस](https://www.amarujala.com/entertainment/bollywood/vicky-kaushal-shares-photo-with-katrina-kaif-on-their-marriage-anniversary-write-lovely-post-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:38 IST (iso: 2026-12-09T07:08:29+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/vakaka-katarana_0e871d573b87c9b49257724fdf8209ae.jpeg?w=1200&dpr=1.0 -->
-
-विक्की कौशल ने कटरीना कैफ के साथ शादी की छठी वर्षगांठ मनाई। उन्होंने सोशल मीडिया पर एक तस्वीर साझा की। इसमें दोनों की प्यारी झलक देखने को मिली। कैप्शन ने फैंस का दिल जीत लिया। विक्की कौशल और कटरीना कैफ आज अपनी शादी की छठी सालगिरह मना रहे हैं। इस खास मौके पर विक्की कौशल ने कटरीना के लिए एक प्यारा संदेश लिखा है।
-
-### [गाजर, चुकंदर या मूली? सर्दियों में कौन-सी सब्जी है सबसे ज्यादा फायदेमंद](https://www.amarujala.com/photo-gallery/lifestyle/fitness/carrot-vs-beetroot-vs-radish-which-winter-vegetable-is-healthiest-and-most-nutritious-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:30 IST (iso: 2026-12-09T07:00:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/gajara-cakathara-oura-mal-ma-kana-ha-jayatha-fayathamatha_72d65b8471bf2cd9592a799341071110.jpeg?w=1200&dpr=1.0 -->
-
-सर्दियों में गाजर, चुकंदर और मूली सेहत के लिए फायदेमंद हैं। इनमें विभिन्न पोषक तत्व मौजूद होते हैं। इनसे शरीर को कई स्वास्थ्य लाभ मिलते हैं। Carrot vs Beetroot vs Radish: इस लेख में जानें कि सर्दियों में गाजर, चुकंदर और मूली में से कौन-सी सब्जी सेहत के लिए ज्यादा फायदेमंद है। साथ ही जानें इन तीनों सब्जियों के पोषक तत्व, स्वास्थ्य लाभ और इन्हें डाइट में शामिल करने का सही तरीका।
-
-### [क्या सिकंदर दरगाह में उर्स और झंडा फहराने की मिलेगी अनुमति? तिरुपरंकुंद्रम विवाद पर आदेश कल](https://www.amarujala.com/india-news/supreme-court-updates-ramlila-maidan-remove-from-protest-site-case-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:26 IST (iso: 2026-12-09T06:56:49+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/thiruparankundram_3539eaebbf4c6e35216beef7d960ad6d.jpeg?w=1200&dpr=1.0 -->
-
-सुप्रीम कोर्ट ने तिरुपरंकुंद्रम मंदिर में झंडा फहराने के विवाद पर आदेश देने की तैयारी की है। अदालत ने कांग्रेस और आम आदमी पार्टी से जवाब मांगा। फैसला कल आने की उम्मीद है। सुप्रीम कोर्ट: रामलीला मैदान को प्रदर्शन स्थल की सूची से हटाने की मांग, सर्वोच्च न्यायालय ने कांग्रेस व आप से मांगा जवाब। क्या सिकंदर दरगाह में उर्स और झंडा फहराने की मिलेगी अनुमति?
-
-### [जहर बन गया खराब शीतल पेय या मौत की साजिश के लिए विष का इंजेक्शन? पीने वाली बच्ची की मौत](https://www.amarujala.com/bihar/muzaffarpur/child-dies-after-consuming-discarded-maaza-four-other-children-fall-ill-motihari-bihar-news-muzaffarpur-news-c-1-1-noi1371-5015649-2026-12-09)
-*Amar Ujala Breaking* - Dec 09, 12:21 IST (iso: 2026-12-09T06:51:30+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/22/crime-demo_38d2c50c6a549bb32e9e437c2140cfaa.jpeg?w=1200&dpr=1.0 -->
-
-बिहार में एक बच्ची की मौत खराब शीतल पेय से हुई। चार अन्य लोग बीमार हैं। पैकिंग पर सही तारीख छपी है। इससे जहर इंजेक्ट करने या तारीख बदलने के संदेह उभरे हैं। बिहार न्यूज: फेंके हुए शीतल पेय के टेट्रा पैक का सेवन करने से एक बच्ची की मौत हो गई। चार बीमार हैं। शीतल पेय पर पैकिंग का डेट सही छपा है।
-
-### [पति ने चाकू से किए 20 से अधिक वार, संपत्ति विवाद बना वजह; फिर फंदे पर झूल दी जान](https://www.amarujala.com/india-news/gujarat-rajkot-property-dispute-man-kills-wife-dies-by-suicide-2026-12-09)
-*Amar Ujala Breaking* - Dec 09, 11:55 IST (iso: 2026-12-09T06:25:53+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/gujarat-crime_85ee6926bca9a70d2ccaab8bd09b8e38.jpeg?w=1200&dpr=1.0 -->
-
-गुजरात के राजकोट में पति ने पत्नी को चाकू से 20 बार भोंका। संपत्ति विवाद मुख्य कारण था। हत्या के बाद आरोपी ने फंदे पर झूलकर आत्महत्या कर ली। पुलिस ने मामला दर्ज कर जांच शुरू की है। पति ने चाकू से किए 20 से अधिक वार, संपत्ति विवाद बना वजह; फिर फंदे पर झूल दी जान।
-
-### [जाट-किसान समीकरण साधने की तैयारी में रालोद, चौ. चरण सिंह के गांव जा सकते हैं मोदी-योगी](https://www.amarujala.com/lucknow/up-elections-2027-modi-and-yogi-may-visit-chaudhary-charan-singh-s-village-2026-12-09)
-*Amar Ujala Breaking* - Dec 09, 11:26 IST (iso: 2026-12-09T05:56:45+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/jayant-chaudhary_1dd82d2267aaadef10a56389151b945c.jpeg?w=1200&dpr=1.0 -->
-
-राष्ट्रीय लोकदल पश्चिमी उत्तर प्रदेश में जाट और किसानों को जोड़ने की तैयारी कर रहा है। चौधरी चरण सिंह जयंती पर बड़ा शक्ति प्रदर्शन होगा। मोदी और योगी भी चरण सिंह के गांव जा सकते हैं। पश्चिमी उत्तर प्रदेश में जाट और किसान राजनीति को नई धार देने की तैयारी में जुटा राष्ट्रीय लोकदल (रालोद) चौधरी चरण सिंह जयंती पर बड़ा सियासी शक्ति प्रदर्शन करने जा रहा है।
-
-### [आदमखोर बाघ की तलाश 5वें दिन भी जारी, एनएसजी कमांडो-कुमकी हाथी तैनात; पकड़ने के लिए अपनाए क्या तरीके?](https://www.amarujala.com/india-news/vandalur-zoo-escaped-maneater-tiger-search-fifth-day-nsg-commandos-kumki-elephants-2026-12-09)
-*Amar Ujala Breaking* - Dec 09, 11:16 IST (iso: 2026-12-09T05:46:28+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/06/vana-vabhaga-ka-tama-ka-nagarana-ma-parasara-ma-ghamata-thakha-bgha_90eb677c6914fd5a6c0123831a488d49.gif?w=1200&dpr=1.0 -->
-
-चेन्नई के वंडलूर जू से भागे आदमखोर बाघ की तलाश पांचवें दिन भी जारी है। एनएसजी कमांडो और कुमकी हाथी तैनात किए गए हैं। अधिकारियों ने बाघ को पकड़ने के लिए नए तरीके अपनाने का फैसला किया है। चेन्नई: आदमखोर बाघ की तलाश 5वें दिन भी जारी, एनएसजी कमांडो-कुमकी हाथी तैनात; पकड़ने के लिए अपनाए क्या तरीके?
-
----
-
-## यूरोप और रूस
-
-### [मोटोरोला सिग्नेचर 27 भारत में हुआ लॉन्च: 200MP पेरिस्कोप कैमरा, 8K वीडियो होगी रिकॉर्ड; जानें कीमत](https://www.amarujala.com/photo-gallery/technology/tech-diary/motorola-signature-27-launched-india-200mp-camera-7000mah-battery-price-features-sale-start-date-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:39 IST (iso: 2026-12-09T07:09:56+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/motorola-signature-27_3fa874ce46a255949077e1ab2324023e.jpeg -->
-
-मोटोरोला ने भारत में सिग्नेचर 27 लॉन्च किया है। इसमें 200MP कैमरा, 8K वीडियो रिकॉर्डिंग और 7000mAh की बड़ी बैटरी शामिल है। मोटोरोला सिग्नेचर 27 भारत में हुआ लॉन्च: 200MP पेरिस्कोप कैमरा, 8K वीडियो होगी रिकॉर्ड; जानें कीमत।
-
----
-
-## एशिया-प्रशांत
-
-### [विलंब शुल्क के साथ आवेदन का आज आखिरी मौका, क्यूआर कोड स्कैन कर भरें फॉर्म](https://www.amarujala.com/education/aissee-2027-registration-last-date-to-apply-with-late-fee-today-check-application-steps-and-details-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:38 IST (iso: 2026-12-09T07:08:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/sanaka-sakal-paravasha-parakashha-2027_27bc9a40f4818bf8636ba93d722432bc.jpeg?w=1200&dpr=1.0 -->
-
-सैनिक स्कूल प्रवेश परीक्षा 2027 के लिए विलंब शुल्क के साथ आवेदन का आज आखिरी दिन है। अभिभावकों को क्यूआर कोड स्कैन करके फॉर्म जमा करना होगा। सैनिक स्कूल में दाखिले की तैयारी कर रहे छात्रों और अभिभावकों के लिए जरूरी खबर है। अखिल भारतीय सैनिक स्कूल प्रवेश परीक्षा 2027 के लिए विलंब शुल्क के साथ आवेदन करने का आज आखिरी दिन है।
-
-### [क्या जल्द होगा व्यापक आर्थिक साझेदारी समझौता, वैश्विक व्यवस्था पर दोनों देशों का कितना असर?](https://www.amarujala.com/business/business-diary/india-canada-ties-high-commissioner-dinesh-k-patnaik-comprehensive-economic-partnership-global-order-impact-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:36 IST (iso: 2026-12-09T07:06:34+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/11/25/kanada-ma-bharataya-haii-kamashanara-thanasha-patanayaka_bb8d6b5e636faa1d7192bf629749761e.jpeg?w=1200&dpr=1.0 -->
-
-भारत और कनाडा के बीच व्यापक आर्थिक साझेदारी समझौते की संभावनाएं बढ़ी हैं। दोनों देश वैश्विक व्यवस्था पर अपना प्रभाव बढ़ाना चाहते हैं। यह समझौता द्विपक्षीय संबंधों को नई दिशा देगा। भारत-कनाडा संबंध: क्या जल्द होगा व्यापक आर्थिक साझेदारी समझौता, वैश्विक व्यवस्था पर दोनों देशों का कितना असर?
-
-### [जब बॉलीवुड सितारों के घर हुई चोरियां, मिनटों में करोड़ों की जूलरी-कैश ले उड़े चोर](https://www.amarujala.com/entertainment/before-janhvi-kapoor-thieves-targeted-amitabh-bachchan-shilpa-shetty-sonam-celebs-house-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:35 IST (iso: 2026-12-09T07:05:36+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/07/09/janahava-kapara_fb021c2dad2a9159201813311aefb1c1.jpeg?w=1200&dpr=1.0 -->
-
-अभिनेत्री जान्हवी कपूर के मुंबई स्थित घर में चोरी हुई। चोरों ने पचास हजार रुपये के कपड़े चुराकर ले गए। यह बॉलीवुड में चोरी का नया मामला नहीं है। अभिनेत्री जान्हवी कपूर के मुंबई स्थित घर में चोरी हो गई है। चोर 50 हजार रुपये के कपड़े चुराकर ले उड़ा। हालांकि, जान्हवी ऐसी पहली अभिनेत्री नहीं हैं, इससे पहले भी कई बॉलीवुड सितारों के घर चोरी का मामला सामने आ चुका है।
-
-### [सिर्फ एक दिन की छुट्टी में घूम आएं भारत की ये 10 खूबसूरत जगहें, बार-बार जाने का करेगा मन!](https://www.amarujala.com/photo-gallery/lifestyle/travel/10-best-one-day-trip-destinations-in-india-quick-getaway-places-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:34 IST (iso: 2026-12-09T07:04:42+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/one-day-trip-destinations-in-india_89c852d3bba1224b234421af7ec5c8c6.jpeg?w=1200&dpr=1.0 -->
-
-दिल्ली, मुंबई और बेंगलुरु के पास कई खूबसूरत जगहें हैं। वहां एक दिन की छुट्टी में घूमकर वापस आया जा सकता है। ये स्थान पर्यटकों के बीच लोकप्रिय हैं। best one day trips in india: भारत की 10 खूबसूरत जगहें जहां आप सिर्फ एक दिन की छुट्टी में घूमकर वापस आ सकते हैं। जानें दिल्ली, मुंबई, बेंगलुरु और अन्य शहरों के पास बेस्ट वन-डे ट्रिप डेस्टिनेशन।
-
-### [50 साल तक देता रहा छांव, सूखने पर पेड़ को मिली ऐसी विदाई कि भावुक हो गए लोग](https://www.amarujala.com/bizarre-news/a-50-year-old-tree-gets-an-emotional-farewell-in-china-goes-viral-on-internet-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:21 IST (iso: 2026-12-09T06:51:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/cana-ka-paraka-ma-paugdha-ka-mata-para-lga-shaka-sathasha_2f79512c4b1965d2a533cc03a27aec07.jpeg?w=1200&dpr=1.0 -->
-
-शंघाई में पचास साल पुराना देवदार का पेड़ सूख गया। प्रशासन ने इसे हटाया और एक भावुक शोक संदेश लगाया। संदेश में पेड़ के साथ बिताए पलों को याद किया गया। चीन के शंघाई में 50 साल पुराना देवदार का पेड़ सूख गया। पार्क प्रशासन ने उसे हटाने के बाद एक भावुक शोक संदेश लगाया, जिसमें पेड़ के साथ बिताए पुराने पलों और उसके आखिरी दिनों को याद किया गया।
-
-### [चीन के तियानवेन-2 मिशन ने एस्टेरॉयड का लिया नमूना, 2027 में धरती पर लौटेगा, जापान-अमेरिका भी कर](https://hindi.news18.com/world/china-tianwen-2-mission-kamo-oalewa-asteroid-sample-collection-return-mission-11043730.html)
-*News18 Hindi (World)* - Dec 09, 12:18 IST (iso: 2026-12-09T06:48:01+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/china-news-11-2026-12-b08a600d9f35a32b20e98afb1f668508-1200x800.jpg -->
-
-चीन के तियानवेन-2 यान ने कामोओआलेवा क्षुद्रग्रह से नमूना लिया। यह पत्थर चांद का टुकड़ा माना जाता है। नमूना 2027 में धरती लौटेगा। चीन अब ऐसा करने वाला तीसरा देश बन गया है। चीन के तियानवेन-2 अंतरिक्ष यान ने कामोओआलेवा नाम के क्षुद्रग्रह की सतह से चट्टान का नमूना इकट्ठा किया है. वैज्ञानिकों का मानना है कि यह पत्थर कभी चांद का हिस्सा रहा होगा और किसी टक्कर के बाद अंतरिक्ष में पहुंच गया.
-
-### [भारत में आंतकवाद के आरोपी को यूके देगा शरण, मिलिट्री बेस के फोटो खींचने वाले को बचाने के जज ने दिए](https://hindi.news18.com/world/europe-uk-court-judge-orders-to-give-asylum-to-indian-terror-accused-who-helped-photograph-military-base-in-india-and-explosive-supply-ws-l-11043836.html)
-*News18 Hindi (World)* - Dec 09, 11:55 IST (iso: 2026-12-09T06:25:54+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/court-2-1-2026-12-379c7d09986ee43fe67a830efca57b23-1200x800.jpg -->
-
-यूके के अपर ट्रिब्यूनल ने भारतीय आतंकवाद आरोपी को शरण दी। जज ने वापसी पर यातना के खतरे की पुष्टि की। आरोप में मिलिट्री बेस की तस्वीरें और विस्फोटक भेजना शामिल है। अब उसे भारत नहीं भेजा जाएगा। भारत में आतंकवाद के आरोपी एक भारतीय को यूके के अपर ट्र‍िब्‍यूनल के जज ने शरण देने का आदेश दिया है. यूके के जज ने माना कि उसे वापस भेजने पर यातना का खतरा है.
-
-### [हिरोशिमा के डेंटल क्लीनिक में गोलीबारी, दो लोगों की मौत; पुलिस जांच में जुटी](https://www.amarujala.com/world/world-news-updates-pakistan-army-claim-killed-many-terrorist-2026-12-09)
-*Amar Ujala World* - Dec 09, 11:25 IST (iso: 2026-12-09T05:55:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
-
-पाकिस्तानी सेना का दावा है कि टीटीपी के 11 आतंकवादियों को मारा गया है। इसी दौरान अजरबैजान के एक विपक्षी नेता को 17 साल की सजा सुनाई गई। दोनों घटनाओं ने क्षेत्रीय सुरक्षा और राजनीतिक स्थिति पर प्रभाव डाला है। वर्ल्ड अपडेट्स: पाकिस्तान सेना का दावा- टीटीपी के 11 आतंकवादी मारे गए। पाकिस्तान में टीटीपी के 11 आतंकवादी मारे गए; अजरबैजान के विपक्षी नेता को 17 साल की जेल।
-
-### [नौ राज्यों में अब तक 150 लोगों की मौत, भारत के शराबबंदी वाले किन राज्यों में गहराया संकट?](https://www.amarujala.com/india-news/scourge-toxic-liquor-in-india-150-deaths-across-nine-states-toll-continues-to-rise-in-states-with-alcohol-bans-2026-12-09)
-*Amar Ujala Breaking* - Dec 09, 11:22 IST (iso: 2026-12-09T05:52:12+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/sakataka-tasavara_94855b787b4f582e3c8974d396e83785.jpeg?w=1200&dpr=1.0 -->
-
-भारत के नौ राज्यों में जहरीली शराब से अब तक 150 लोगों की मौत हो चुकी है। शराबबंदी वाले राज्यों में इस संकट ने गहराई पकड़ ली है। प्रशासन ने नकली शराब की बिक्री पर रोक लगाने के लिए विशेष अभियान चलाया है। नौ राज्यों में अब तक 150 लोगों की मौत, भारत के शराबबंदी वाले किन राज्यों में गहराया संकट?
-
-### [पहले बोले RAW ने कराया हमला, अब कह रहे भारत शामिल नहीं था, रेको डिक पर पाकिस्तान का U-टर्न](https://hindi.news18.com/world/pakistan-pm-aide-rana-sanaullah-denies-india-direct-role-in-the-reko-diq-attack-contradicting-mohsin-naqvi-11043633.html)
-*News18 Hindi (World)* - Dec 09, 11:21 IST (iso: 2026-12-09T05:51:46+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-reko-diq-2026-12-904a7a78019528b87d16acc7e5739048-1200x800.jpg -->
-
-पाकिस्तान ने रेको डिक हमले में भारत की सीधी भूमिका से इनकार कर दिया। प्रधानमंत्री के सलाहकार राणा सनाउल्लाह ने कहा कि भारत शामिल नहीं था। यह बयान गृह मंत्री मोहसिन नकवी के पहले दावे के विपरीत है। पाकिस्तान के बलूचिस्तान में रेको डिक खनन परियोजना पर हुए हमले को लेकर भारत पर लगाए गए आरोपों में विरोधाभास सामने आया है.
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [जेट एयरवेज से गो फर्स्ट तक, कैसे बंद हुईं देश की बड़ी एयरलाइंस, अब स्पाइसजेट संकट की वजह क्या?](https://www.amarujala.com/india-news/india-aviation-sector-crisis-why-many-indian-airlines-shut-down-spicejet-crisis-again-raises-concern-explainer-2026-12-08)
-*Amar Ujala National* - Dec 09, 12:28 IST (iso: 2026-12-09T06:58:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/08/10-sal-ma-btha-haii-11-vamanana-kapanaya_387d43d951f6f18e30b3d0113c20a3c3.jpeg?w=1200&dpr=1.0 -->
-
-भारत में जेट एयरवेज और गो फर्स्ट के बाद अब स्पाइसजेट भी संकट में है। उच्च लागत और कम मांग ने कई एयरलाइंस को बंद कर दिया। नई कंपनी भी इसी चक्र में फंस रही है। जेट एयरवेज से गो फर्स्ट तक, कैसे बंद हुईं देश की बड़ी एयरलाइंस, अब स्पाइसजेट संकट की वजह क्या?
-
-### [भारत आएंगी मशहूर ईरानी फिल्म निर्माता: केरल फिल्म महोत्सव में लेंगी हिस्सा; दो फिल्मों की होगी](https://www.amarujala.com/entertainment/hollywood/iranian-filmmaker-mahnaz-mohammadi-to-attend-international-film-festival-of-kerala-two-films-to-be-screened-2026-12-09)
-*Amar Ujala Breaking* - Dec 09, 11:59 IST (iso: 2026-12-09T06:29:43+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/mahanaja-mahamamatha_2cd435d470bebe0312fa7e4691755e8a.jpeg?w=1200&dpr=1.0 -->
-
-ईरानी निर्माता मेहनाज मोहम्मदी केरल फिल्म महोत्सव में शामिल होंगी। उन्होंने ईरान में महिलाओं पर पाबंदियों के खिलाफ विरोध किया था। उनके साथ दो फिल्मों का प्रदर्शन होगा। यह भारत में उनकी पहली बड़ी उपस्थिति है। ईरानी फिल्म निर्माता मेहनाज मोहम्मदी भारत के फिल्म महोत्सव में शामिल होंगी। उन्होंने ईरान में महिलाओं पर लगी पाबंदियों के खिलाफ विरोध प्रदर्शन किया था।
+**अपडेट:** December 10, 2026 04:21 IST
 
 ---
 
 ## अमेरिका
 
-### [ईडब्ल्यूएस आरक्षण पर सुप्रीम कोर्ट का फैसला: 10% कोटे को लेकर बताई अहम बात; जानें किसे नहीं मिलेगा](https://www.amarujala.com/india-news/supreme-court-verdict-on-ews-reservation-clarified-regarding10-quota-who-not-eligible-for-double-benefits-2026-12-09)
-*Amar Ujala National* - Dec 09, 12:24 IST (iso: 2026-12-09T06:54:42+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/saparama-karata_401308b413578fb77bc02d8ee4485e87.jpeg?w=1200&dpr=1.0 -->
+### [पराग्वे में भीषण तूफान में अब तक आठ की मौत: 80% राजधानी अंधेरे में डूबी, 100 किमी/घंटे की रफ्तार से](https://www.amarujala.com/world/storms-tear-through-paraguay-s-capital-killing-varias-personas-and-cutting-power-to-most-of-city-2026-12-10)
+*Amar Ujala World* - Dec 10, 12:36 IST (iso: 2026-12-10T07:06:06+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/paragava-ma-tafana-ka-kahara_0af02e62033272d56d8ac103c37a5049.jpeg?w=1200&dpr=1.0 -->
 
-सुप्रीम कोर्ट ने ईडब्ल्यूएस आरक्षण के दस प्रतिशत कोटे पर स्पष्टता लाई। अदालत ने दोहरे लाभ की अनुमति नहीं दी। अन्य आरक्षण श्रेणी के सदस्य इस कोटे का उपयोग नहीं कर सकते। ईडब्ल्यूएस आरक्षण पर सुप्रीम कोर्ट का फैसला: 10% कोटे को लेकर बताई अहम बात; जानें किसे नहीं मिलेगा।
+पराग्वे की राजधानी असुन्सियोन में तेज हवाओं और बारिश से आठ लोगों की मौत हुई। शहर के 80 प्रतिशत हिस्से में बिजली गुल रही। हवाओं की रफ्तार 100 किमी प्रति घंटा तक पहुंची। पराग्वे में भीषण तूफान में अब तक आठ की मौत: 80% राजधानी अंधेरे में डूबी, 100 किमी/घंटे की रफ्तार से।
 
-### [अमेरिका में स्कूल के बाहर गोलीबारी, दो लड़कियों की मौत](https://www.patrika.com/world-news/shooting-outside-elemantary-school-in-ohio-us-2-girls-killed-21166969)
-*Patrika (World)* - Dec 09, 11:23 IST (iso: 2026-12-09T05:53:22+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/ohio-shooting.webp -->
+### [घरों पर बरस रहीं गोलियां, कैरेफोर इलाके में हिंसा तेज; डर से सैकड़ों लोगों ने छोड़ा घर](https://www.amarujala.com/world/hundreds-flee-critical-crossroads-in-haiti-as-forces-intensify-attack-on-gangs-2026-12-10)
+*Amar Ujala World* - Dec 10, 04:05 IST (iso: 2026-12-09T22:35:17+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/hata-sakata-ka-bca-saugdhaka-para-gashata-karata-sarakashhabl_c4b6af1bc7c67c1525ec337584cf24b4.jpeg?w=1200&dpr=1.0 -->
 
-ओहायो के कोलम्बस में स्कूल के बाहर हुई गोलीबारी में दो लड़कियों की मौत हो गई। घटना स्थल पर सुरक्षा बलों ने तुरंत कार्रवाई शुरू की। यह अमेरिका में बंदूक हिंसा के लगातार बढ़ते मामलों की ओर इशारा करता है। अमेरिका (United States of America) में गन वॉयलेंस (बंदूक की वजह से हिंसा) नाम की बीमारी जारी है। गन वॉयलेंस अमेरिका में लंबे समय से चली आ रही एक परेशानी है, जो खत्म होने का नाम नहीं ले रही है।
+हैती के कैरेफोर इलाके में गैंग्स की हिंसा तेज हो गई है। सैकड़ों लोग डर के मारे अपने घरों को छोड़कर भाग रहे हैं। स्थानीय बलों ने गैंग्स पर हमला बढ़ाया है। घरों पर बरस रहीं गोलियां, कैरेफोर इलाके में हिंसा तेज; डर से सैकड़ों लोगों ने छोड़ा घर।
+
+### [फेडरल रिजर्व ने बढ़ाई ब्याज दरें: अमेरिकी शेयर बाजार में गिरावट, क्या बैंक की प्राथमिकता और ट्रंप](https://www.amarujala.com/business/business-diary/us-stocks-fall-after-federal-reserve-hikes-interest-rates-indicates-more-to-come-news-in-hindi-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 03:45 IST (iso: 2026-12-09T22:15:50+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/us-stocks-fall-after-federal-reserve-hikes-interest-rates-indicates-more-to-come-news-in-hindi_f27a411aede257df1119f6ffec78e126.jpeg?w=1200&dpr=1.0 -->
+
+अमेरिकी फेडरल रिजर्व ने ब्याज दरें बढ़ा दी हैं। इससे अमेरिकी शेयर बाजार में गिरावट आई है। रिजर्व ने संकेत दिया है कि आगे और कदम उठाए जा सकते हैं। फेडरल रिजर्व ने बढ़ाई ब्याज दरें: अमेरिकी शेयर बाजार में गिरावट, क्या बैंक की प्राथमिकता और ट्रंप।
+
+---
+
+## दुनिया
+
+### [हजारीबाग में भीषण सड़क हादसा, चार लोगों की मौत; दनुआ घाटी दुर्घटना में बढ़ सकता है मृतकों का आंकड़ा](https://www.amarujala.com/national/3-dead-several-injured-in-multi-vehicle-collision-in-jharkhand-s-hazaribag-news-in-hindi-2026-12-10)
+*Amar Ujala National* - Dec 10, 12:22 IST (iso: 2026-12-10T06:52:51+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/09/25/tharaghatana-sakataka-tasavara_1a6eda6275ed747a502e94bbeeff23e8.jpeg?w=1200&dpr=1.0 -->
+
+झारखंड के हजारीबाग में दनुआ घाटी के पास एक बड़ी सड़क दुर्घटना हुई। इसमें तीन लोगों की मौत हो गई और कई घायल हुए। मृतकों की संख्या और बढ़ने की संभावना बनी हुई है। हजारीबाग में भीषण सड़क हादसा, चार लोगों की मौत; दनुआ घाटी दुर्घटना में बढ़ सकता है मृतकों का आंकड़ा।
+
+### [तेलंगाना में निपाह वायरस से पांच की मौत: जगतियाल-करीमनगर में प्रकोप; एक संक्रमित का इलाज जारी, 398](https://www.amarujala.com/india-news/nipah-five-dead-in-telangana-cm-reddy-orders-strict-containment-measures-jagtial-and-karimnagar-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 12:03 IST (iso: 2026-12-10T06:33:41+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/nipah-five-dead-in-telangana-cm-reddy-orders-strict-containment-measures-jagtial-and-karimnagar_9dec2732197490267ad53a2c5222e5b4.gif?w=1200&dpr=1.0 -->
+
+तेलंगाना के जगतियाल और करीमनगर में निपाह वायरस से पांच लोगों की मौत हुई। मुख्यमंत्री रेड्डी ने सख्त नियंत्रण उपाय जारी किए। 398 लोगों को क्वारंटीन किया गया है। एक संक्रमित का इलाज जारी है। तेलंगाना में निपाह वायरस से पांच की मौत: जगतियाल-करीमनगर में प्रकोप; एक संक्रमित का इलाज जारी, 398।
+
+### [01 जनवरी से WhatsApp समेत इन मैसेजिंग ऐप्स के बदले नियम, तुरंत करें ये काम!](https://www.amarujala.com/video/technology/tip-of-the-day/rules-for-messaging-apps-including-whatsapp-have-changed-as-of-january-1st-take-action-now-2026-12-10)
+*Amar Ujala National* - Dec 10, 03:40 IST (iso: 2026-12-09T22:10:19+00:00)
+<!-- image: https://images.pexels.com/photos/20716657/pexels-photo-20716657.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+एक जनवरी से व्हाट्सएप समेत कई मैसेजिंग ऐप्स के नियम बदल रहे हैं। उपयोगकर्ताओं को तुरंत अपने सेटिंग्स में बदलाव करना होगा। नए नियमों का पालन अनिवार्य है। 01 जनवरी से WhatsApp समेत इन मैसेजिंग ऐप्स के बदले नियम, तुरंत करें ये काम!
+
+### [पांच दिन से वन विभाग को छका रहा बाघ, पिंजरे में जाने को तैयार नहीं; 300+ कर्मचारी तलाश में जुटे](https://www.amarujala.com/india-news/tamil-nadu-runaway-tiger-plays-hide-and-seek-refuses-to-pick-bait-vandalur-zoo-opposition-targeted-tvk-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 02:08 IST (iso: 2026-12-09T20:38:29+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/tamil-nadu-runaway-tiger-plays-hide-and-seek-refuses-to-pick-bait-vandalur-zoo-opposition-target_d37c3648b2b4dd50805dafa848c6f611.jpeg?w=1200&dpr=1.0 -->
+
+तमिलनाडु के वंडलूर जू से भागने वाले बाघ को पकड़ने के लिए वन विभाग ने 300 से अधिक कर्मचारियों की टीम तैनात की है। पांच दिनों से चले इस अभियान में बाघ ने अभी तक जाल या चारा नहीं खाया और पकड़े जाने से बच रहा है। पांच दिन से वन विभाग को छका रहा बाघ, पिंजरे में जाने को तैयार नहीं; 300+ कर्मचारी तलाश में जुटे।
+
+### [चार्ल्स के कबूलनामे वाले दिन पहनी थी 'रिवेंज ड्रेस', कीमत सुन रह जाएंगे दंग](https://www.amarujala.com/world/princess-diana-s-iconic-black-revenge-dress-sells-at-auction-for-usd-7-2-million-news-in-hindi-2026-12-10)
+*Amar Ujala World* - Dec 10, 01:25 IST (iso: 2026-12-09T19:55:15+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-usd-72-million_5712fd5d3afac4a7f387b6d863ab6d45.jpeg?w=1200&dpr=1.0 -->
+
+प्रिंसेस डायना की प्रसिद्ध काली 'रिवेंज ड्रेस' को नीलाम में 7.2 मिलियन डॉलर में बेचा गया। यह ड्रेस वह उस दिन पहनती थी जब राजा चार्ल्स ने अपनी अफेयर की बात कबूल की थी, जिसने इसे ऐतिहासिक महत्व प्रदान किया। चार्ल्स के कबूलनामे वाले दिन पहनी थी 'रिवेंज ड्रेस', कीमत सुन रह जाएंगे दंग।
+
+### [मंत्री बावनकुले के आश्वासन के बाद रोहित पवार का ट्रैक्टर मार्च खत्म, सोमवार को होगी अहम बैठक](https://www.amarujala.com/video/india-news/rohit-pawar-calls-off-tractor-march-following-assurance-from-minister-bawankule-crucial-meeting-to-be-held-on-2026-12-10)
+*Amar Ujala National* - Dec 10, 01:13 IST (iso: 2026-12-09T19:43:51+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/rohit-pawar-tractor-march-end_7b4ab42f221b32c51ec5f4778832bd30.jpeg?w=1200&dpr=1.0 -->
+
+मंत्री बावनकुले के आश्वासन के बाद रोहित पवार ने अपना ट्रैक्टर मार्च समाप्त कर दिया है। सोमवार को दोनों पक्षों के बीच एक महत्वपूर्ण बैठक निर्धारित है। यह बैठक विवाद के समाधान के लिए अहम मानी जा रही है। मंत्री बावनकुले के आश्वासन के बाद रोहित पवार का ट्रैक्टर मार्च खत्म, सोमवार को होगी अहम बैठक।
+
+---
+
+## एशिया-प्रशांत
+
+### [हमले में दोषी भाजपा विधायक को अयोग्य ठहराने की मांग; नांदेड़ में ट्रक ने स्कूल वैन को मारी टक्कर](https://www.amarujala.com/india-news/maharashtra-updates-of-10-dec-maharashtra-news-politics-crime-mumbai-thane-maharashtra-news-in-hindi-2026-12-10)
+*Amar Ujala National* - Dec 10, 04:19 IST (iso: 2026-12-09T22:49:08+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/10/29/maharashhatara-apadata-maharashtra-update_c05c4bc4926cdf82655e822da545b54b.jpeg?w=1200&dpr=1.0 -->
+
+महाराष्ट्र में नांदेड़ के पास एक ट्रक ने स्कूल वैन को टक्कर मारी। इस हादसे में कई बच्चे घायल हुए। साथ ही, हमले में दोषी भाजपा विधायक को अयोग्य ठहराने की मांग उठी है। हमले में दोषी भाजपा विधायक को अयोग्य ठहराने की मांग; नांदेड़ में ट्रक ने स्कूल वैन को मारी टक्कर।
+
+### [चीन को चिप्स भेजने के आरोपों पर मेगास्पीड की सफाई, चीनी कारोबारी से क्या है कनेक्शन?](https://www.amarujala.com/world/megaspeed-distances-itself-from-chinese-ceo-accused-in-scheme-to-divert-nvidia-chips-to-china-2026-12-10)
+*Amar Ujala World* - Dec 10, 03:04 IST (iso: 2026-12-09T21:34:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/enavadaya-vavatha_cbd4739f783a6868666a63c38b455f96.jpeg?w=1200&dpr=1.0 -->
+
+मेगास्पीड ने एनवीडिया चिप्स के चीन री-रूटिंग के मामले में अपने चीनी सीईओ से दूरी बना ली है। कंपनी का दावा है कि यह व्यक्तिगत कार्रवाई थी और कंपनी की नीति से जुड़ा नहीं था। एनवीडिया विवाद: चीन को चिप्स भेजने के आरोपों पर मेगास्पीड की सफाई, चीनी कारोबारी से क्या है कनेक्शन?
+
+### [PM मोदी की टोरंटो रैली से दूर रहेंगे मार्क कार्नी, 'सिख फॉर जस्टिस' की धमकी से बदला कनाडा पीएम का](https://hindi.news18.com/world/rest-of-world-canada-pm-mark-carney-not-attend-pm-modi-toronto-rally-after-sikhs-for-justice-threats-11045585.html)
+*News18 Hindi (World)* - Dec 10, 02:55 IST (iso: 2026-12-09T21:25:30+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Mark-Carney-2026-12-0adbefcc3bcd4c2ebf3c0b549fc7b52f-1200x800.jpg -->
+
+कनाडा के पीएम मार्क कार्नी ने टोरंटो में मोदी की रैली में शामिल होने से इनकार कर दिया। 'सिख फॉर जस्टिस' की धमकी और घरेलू राजनीतिक दबाव ने इस फैसले को प्रभावित किया। Mark Carney PM Modi Rally: कनाडा में उठ रहे सियासी विरोध के बाद पीएम मार्क कार्नी ने टोरंटो में होने वाली पीएम मोदी की मेगा रैली से दूरी बना ली है.
+
+### [खाली बोतल लौटाने पर मिलेंगे पैसे, लागू होगी नई स्कीम; कांच, टिन और एल्यूमिनियम पैकेजिंग भी दायरे में](https://www.amarujala.com/delhi-ncr/delhi-get-money-back-for-returning-empty-bottles-new-scheme-to-be-implemented-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 02:43 IST (iso: 2026-12-09T21:13:57+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/1_1d8c4d9958c7fa6e8835bfe79980dfd6.jpeg?w=1200&dpr=1.0 -->
+
+दिल्ली में खाली बोतलें और पैकेजिंग वापस करने पर अब पैसे मिलेंगे। यह योजना कांच, टिन और एल्यूमिनियम समेत सभी मुख्य पैकेजिंग सामग्री पर लागू होगी। दिल्ली में अब खाली बोतल और उत्पादों की पैकेजिंग को कूड़े में फेंकने के बजाय वापस लौटाने पर पैसे मिलेंगे। खाली बोतल लौटाने पर मिलेंगे पैसे, लागू होगी नई स्कीम; कांच, टिन और एल्यूमिनियम पैकेजिंग भी दायरे में।
+
+### [नगर निगम के इतिहास में अब तक का सबसे बड़ा बजट, राजधानी में स्वच्छता-स्वास्थ्य और विकास का नया रोडमैप](https://www.amarujala.com/delhi-ncr/delhi-largest-ever-budget-in-the-history-of-the-municipal-corporation-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 02:43 IST (iso: 2026-12-09T21:13:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/1_30e2e074ce6dec476adc72e1cecca09f.jpeg?w=1200&dpr=1.0 -->
+
+दिल्ली नगर निगम ने 2027-28 के लिए 19,020.16 करोड़ रुपये का बजट प्रस्ताव रखा है। यह नगर निगम के इतिहास में अब तक का सबसे बड़ा वार्षिक खर्च प्रस्ताव है। दिल्ली नगर निगम (एमसीडी) ने वित्तीय वर्ष 2027-28 के लिए 19,020.16 करोड़ रुपये के खर्च का प्रस्ताव रखा है। नगर निगम के इतिहास में अब तक का सबसे बड़ा बजट, राजधानी में स्वच्छता-स्वास्थ्य और विकास का नया रोडमैप।
+
+### [अभी कोई शेड्यूल नहीं... G20 समिट में भारत-अमेरिका ट्रेड डील के ऐलान पर लगा ब्रेक, मार्को रुबियो का](https://hindi.news18.com/world/america-india-us-trade-deal-at-miami-g20-summit-on-hold-what-marco-rubio-said-11045580.html)
+*News18 Hindi (World)* - Dec 10, 02:23 IST (iso: 2026-12-09T20:53:03+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Marco-Rubio-2026-12-ce8bb0b07f82541137a3d2b40c9b28bf-1200x800.jpg -->
+
+अमेरिकी विदेश मंत्री मार्को रुबियो ने मियामी में होने वाले जी20 शिखर सम्मेलन के दौरान भारत-अमेरिका व्यापार समझौते के ऐलान की संभावनाओं को खारिज कर दिया। उन्होंने स्पष्ट किया कि इस बैठक में किसी नए ट्रेड डील पर चर्चा या घोषणा का कोई शेड्यूल तय नहीं है। India US Trade Deal: मियामी में होने वाले जी20 शिखर सम्मेलन के दौरान भारत और अमेरिका के बीच बड़ी ट्रेड डील होने की उम्मीदों को झटका लगा है.
+
+### [शहर के 23 इलाकों में एक्यूआई 200 के पार, आज और कल भी प्रदूषण से राहत की उम्मीद नहीं](https://www.amarujala.com/delhi-ncr/delhi-s-air-quality-worsens-again-aqi-crosses-200-in-23-areas-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 01:14 IST (iso: 2026-12-09T19:44:26+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/05/delhi-ncr-air-pollution_26ed161ef97745372f6c4bda77d87f52.jpeg?w=1200&dpr=1.0 -->
+
+दिल्ली के 23 इलाकों में वायु गुणवत्ता सूचकांक 200 के पार चला गया है। प्रशासन ने आज और कल राहत की उम्मीद नहीं जताई। हवा की गुणवत्ता में सुधार के बाद प्रदूषण स्तर फिर से बढ़ने लगा है। राजधानी दिल्ली में हवा की गुणवत्ता में सुधार के बाद एक बार फिर प्रदूषण बढ़ने लगा है। शहर के 23 इलाकों में एक्यूआई 200 के पार, आज और कल भी प्रदूषण से राहत की उम्मीद नहीं।
+
+### [तातोपानी बॉर्डर खोलने को बेचैन हो रहा नेपाल, चीन ने क्यों लगा रखा है ताला? 3 महीनों में हो गया खेल](https://hindi.news18.com/world/china-nepal-desperate-to-reopen-tatopani-border-with-china-after-3-month-closure-tibetan-refugees-and-trade-in-focus-11045431.html)
+*News18 Hindi (World)* - Dec 09, 23:44 IST (iso: 2026-12-09T18:14:54+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Nepal-Desperate-to-Reopen-Tatopani-Border-With-China-2026-12-3bcfe8fcda04f2d9a1ee8d30811ca274-1200x800.jpg -->
+
+नेपाल चीन से तातोपानी सीमा चौकी खोलने की गुहार लगा रहा है। यह रास्ता करीब तीन महीने से बंद है। बाढ़ और भूस्खलन ने काठमांडू के व्यापार पर दबाव बढ़ा दिया है। चीन सड़क की स्थिति और सुरक्षा को लेकर सख्त रुख अपनाए हुए है। बाढ़, भूस्खलन और भूकंप की मार झेल रहा नेपाल, दक्षिणी तिब्बत से जुड़ी तातोपानी सीमा चौकी खोलने के लिए चीन से गुहार लगा रहा है.
+
+---
+
+## यूरोप और रूस
+
+### [रोम के दौरे पर पहुंचे मंत्री गजेंद्र सिंह शेखावत; हावड़ा स्टेशन पर ₹4.86 करोड़ की ड्रग्स जब्त](https://www.amarujala.com/india-news/news-updates-of-10-dec-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-12-10)
+*Amar Ujala National* - Dec 10, 04:14 IST (iso: 2026-12-09T22:44:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/02/27/aaja-ka-bugdha-khabra_f989854be53005d7e8cde31bdce9e126.jpeg?w=1200&dpr=1.0 -->
+
+केंद्रीय मंत्री गजेंद्र सिंह शेखावत रोम के दौरे पर पहुंच गए। इसी दौरान हावड़ा स्टेशन से 4.86 करोड़ रुपये की नशीली दवाइयां बरामद की गईं। दोनों घटनाएं 10 दिसंबर को सामने आईं। रोम के दौरे पर पहुंचे मंत्री गजेंद्र सिंह शेखावत; हावड़ा स्टेशन पर ₹4.86 करोड़ की ड्रग्स जब्त।
+
+### [रूस-यूक्रेन जंग अभी खत्म नहीं होने वाली, US की दुनिया को चेतावनी; जेलेंस्की को मार्को रुबियो ने](https://hindi.news18.com/world/america-russia-ukraine-war-not-ending-soon-us-warn-world-marco-rubio-calls-volodymyr-zelenskyy-ungrateful-11045595.html)
+*News18 Hindi (World)* - Dec 10, 03:24 IST (iso: 2026-12-09T21:54:03+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Marco-Rubio-Volodymyr-Zelenskyy-2026-12-72072a37e09e9337fc326598229bbc9c-1200x800.jpg -->
+
+अमेरिकी विदेश मंत्री मार्को रुबियो ने वोलोदिमीर जेलेंस्की के बयानों को एहसान फरामोशी कहा। रुबियो ने कहा कि युद्ध अभी खत्म नहीं हुआ है। अमेरिका ने यूक्रेन के रुख पर सख्त पलटवार किया है। Russia Ukraine War: यूक्रेनी राष्ट्रपति वोलोदिमीर जेलेंस्की के हालिया आरोपों पर अमेरिका ने बेहद कड़ा रुख अपनाते हुए पलटवार किया है. विदेश विभाग में हुई एक लंबी और खास प्रेस कॉन्फ्रेंस के दौरान अमेरिकी विदेश मंत्री मार्को रुबियो ने जेलेंस्की के रवैये को 'एहसान फरामोश' करार दिया.
+
+### [जेलेंस्की के बयान पर भड़के मार्को रूबियो: बोले- अमेरिका की मदद के लिए आभार जताए यूक्रेन, एहसान न](https://www.amarujala.com/world/rubio-calls-zelenskyy-s-g20-remarks-on-trump-ungrateful-says-ukraine-would-not-exist-without-us-support-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 03:00 IST (iso: 2026-12-09T21:30:47+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/amaraka-vathasha-matara-maraka-nprbya_6c2bcf9ea076674559e3097f5a9dc955.jpeg?w=1200&dpr=1.0 -->
+
+मार्को रूबियो ने जेलेंस्की के ट्रंप पर किए बयान को अकृतज्ञता बताया। अमेरिकी विदेश मंत्री ने कहा कि बिना अमेरिकी सहायता के यूक्रेन का अस्तित्व संभव नहीं था। जेलेंस्की के बयान पर भड़के मार्को रूबियो: बोले- अमेरिका की मदद के लिए आभार जताए यूक्रेन, एहसान न।
+
+### [महिला आरक्षण कानून पर बोले ओम बिरला: समावेशी लोकतंत्र की दिशा में अहम कदम, जानें क्यों रोमानिया का](https://www.amarujala.com/india-news/indias-landmark-women-reservation-legislation-reflects-commitment-to-inclusive-democracy-says-ls-speaker-birla-2026-12-10)
+*Amar Ujala National* - Dec 10, 01:41 IST (iso: 2026-12-09T20:11:11+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/lkasabha-athhayakashha-oma-bral-ramanayaii-sasatha-ka-paratanathhamadal-ka-satha_21a45fe352400f87c4e84fd6faba2546.jpeg?w=1200&dpr=1.0 -->
+
+लोकसभा अध्यक्ष ओम बिरला ने महिला आरक्षण कानून को समावेशी लोकतंत्र की ओर迈ने एक महत्वपूर्ण कदम बताया। उन्होंने इस ऐतिहासिक कानून के लिए रोमानिया की प्रशंसा की, जो इस कानून के प्रभाव को वैश्विक स्तर पर स्वीकार करने का संकेत है। महिला आरक्षण कानून पर बोले ओम बिरला: समावेशी लोकतंत्र की दिशा में अहम कदम, जानें क्यों रोमानिया का।
+
+### [जिनपिंग और पुतिन की जुगलबंदी से बढ़ी दुनिया की धड़कनें, चीन-रूस के प्लान से अमेरिका होगा चारों खाने](https://hindi.news18.com/world/china-global-security-equations-set-to-shift-china-and-russia-join-hands-against-us-11045563.html)
+*News18 Hindi (World)* - Dec 10, 01:15 IST (iso: 2026-12-09T19:45:41+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Xi-Jinping-Vladimir-Putin-2026-12-f00d4640d0ed2b4fafbda2506257145f-1200x800.jpg -->
+
+चीन और रूस ने सुरक्षा और कानून प्रवर्तन के क्षेत्र में अपनी साझेदारी को मजबूत करने के लिए एक नया समझौता किया है। पेइचिंग में हुई इस बैठक में चीनी अधिकारी छन वनछिंग और रूसी सुरक्षा सचिव सर्गेई शोइगु ने सहयोग के नए स्तर पर सहमति जताई। China Russia Partnership: वैश्विक मंच पर बदलते शक्ति संतुलन के बीच चीन और रूस ने सुरक्षा और कानून प्रवर्तन के मोर्चे पर अपनी साझेदारी को नई ऊंचाई देने के लिए बड़ा कदम उठाया है.
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [ड्रग्स सिंडिकेट का नेटवर्क नाइजीरिया से न्यूजीलैंड तक, चार देशों में जड़ें; पाकिस्तानी कनेक्शन की](https://www.amarujala.com/delhi-ncr/delhi-drug-syndicate-s-network-spanned-from-nigeria-to-new-zealand-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 03:17 IST (iso: 2026-12-09T21:47:13+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/1_07e0d9b3b2f66d36ca20ead88244b4ec.jpeg?w=1200&dpr=1.0 -->
+
+चंदर विहार में ड्रग्स लैब मिली है। यह सिंडिकेट नाइजीरिया से न्यूजीलैंड तक फैला है। पाकिस्तान से इसकी कनेक्शन की जांच चल रही है। चार देशों में इसकी जड़ें हैं। चंदर विहार में मादक पदार्थ बनाने वाली लैब स्थापित कर ड्रग्स सिंडिकेट चलाया जा रहा था। ड्रग्स सिंडिकेट का नेटवर्क नाइजीरिया से न्यूजीलैंड तक, चार देशों में जड़ें; पाकिस्तानी कनेक्शन की।
+
+### [इराक के फैसले से मिडिल-ईस्ट में मच गई खलबली, सुपरपावर अमेरिका भी देखता रह गया, ईरान से यूं निभाई](https://hindi.news18.com/world/middle-east-iraq-decision-middle-east-geopolitics-superpower-us-could-only-look-on-baghdad-open-border-with-iran-11045560.html)
+*News18 Hindi (World)* - Dec 10, 01:00 IST (iso: 2026-12-09T19:30:22+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Iran-Iraq-Border-Crossing-2026-12-3e9f7583927ac809ead87f8a941040ae-1200x800.jpg -->
+
+इराक ने पूर्वी दियाला प्रांत में ईरान से जुड़ी मंडली सीमा चौकी दोबारा खोल दी है। यह चौकी 13 नवंबर को रखरखाव के लिए बंद की गई थी। तकनीकी तैयारियों के पूरा होने के बाद यातायात फिर से शुरू हो गया है। Iraq Iran Border: मध्य पूर्व की भू-राजनीति और आर्थिक समीकरणों के बीच इराक ने एक बड़ा कदम उठाते हुए पूर्वी दियाला प्रांत में स्थित ईरान से जुड़ी मंडली बॉर्डर क्रॉसिंग को कई सप्ताह के अंतराल के बाद फिर से खोल दिया है.
+
+### [परमाणु बम पर लगा फतवा खत्म, ईरान ने दी अमेरिका को सरेंडर की चेतावनी](https://hindi.news18.com/world/middle-east-iran-nuclear-fatwa-ends-warns-us-surrender-11045477.html)
+*News18 Hindi (World)* - Dec 09, 23:28 IST (iso: 2026-12-09T17:58:15+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Iran-Warns-US-2026-12-a4073edeaf54f154f109ea692237e11e-1200x800.jpg -->
+
+ईरान ने परमाणु हथियारों के खिलाफ अपने पुराने फतवे को बेमानी बता दिया है। नए सुप्रीम लीडर मुस्तफा खामनेई ने परमाणु कार्यक्रम को राष्ट्रीय संपत्ति घोषित किया है। विदेश मंत्री अब्बास अराकची ने अमेरिका को सरेंडर की चेतावनी दी है। ईरान ने पूर्व सुप्रीम लीडर अली खामनेई की मौत के महीनों बाद परमाणु हथियारों के खिलाफ जारी फतवे को बेमानी बताते हुए अपना रुख बदलने के संकेत दिए हैं.
 
 ---
 
