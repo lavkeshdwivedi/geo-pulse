@@ -1,176 +1,176 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 10, 2026 04:21 IST
-
----
-
-## अमेरिका
-
-### [पराग्वे में भीषण तूफान में अब तक आठ की मौत: 80% राजधानी अंधेरे में डूबी, 100 किमी/घंटे की रफ्तार से](https://www.amarujala.com/world/storms-tear-through-paraguay-s-capital-killing-varias-personas-and-cutting-power-to-most-of-city-2026-12-10)
-*Amar Ujala World* - Dec 10, 12:36 IST (iso: 2026-12-10T07:06:06+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/paragava-ma-tafana-ka-kahara_0af02e62033272d56d8ac103c37a5049.jpeg?w=1200&dpr=1.0 -->
-
-पराग्वे की राजधानी असुन्सियोन में तेज हवाओं और बारिश से आठ लोगों की मौत हुई। शहर के 80 प्रतिशत हिस्से में बिजली गुल रही। हवाओं की रफ्तार 100 किमी प्रति घंटा तक पहुंची। पराग्वे में भीषण तूफान में अब तक आठ की मौत: 80% राजधानी अंधेरे में डूबी, 100 किमी/घंटे की रफ्तार से।
-
-### [घरों पर बरस रहीं गोलियां, कैरेफोर इलाके में हिंसा तेज; डर से सैकड़ों लोगों ने छोड़ा घर](https://www.amarujala.com/world/hundreds-flee-critical-crossroads-in-haiti-as-forces-intensify-attack-on-gangs-2026-12-10)
-*Amar Ujala World* - Dec 10, 04:05 IST (iso: 2026-12-09T22:35:17+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/hata-sakata-ka-bca-saugdhaka-para-gashata-karata-sarakashhabl_c4b6af1bc7c67c1525ec337584cf24b4.jpeg?w=1200&dpr=1.0 -->
-
-हैती के कैरेफोर इलाके में गैंग्स की हिंसा तेज हो गई है। सैकड़ों लोग डर के मारे अपने घरों को छोड़कर भाग रहे हैं। स्थानीय बलों ने गैंग्स पर हमला बढ़ाया है। घरों पर बरस रहीं गोलियां, कैरेफोर इलाके में हिंसा तेज; डर से सैकड़ों लोगों ने छोड़ा घर।
-
-### [फेडरल रिजर्व ने बढ़ाई ब्याज दरें: अमेरिकी शेयर बाजार में गिरावट, क्या बैंक की प्राथमिकता और ट्रंप](https://www.amarujala.com/business/business-diary/us-stocks-fall-after-federal-reserve-hikes-interest-rates-indicates-more-to-come-news-in-hindi-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 03:45 IST (iso: 2026-12-09T22:15:50+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/us-stocks-fall-after-federal-reserve-hikes-interest-rates-indicates-more-to-come-news-in-hindi_f27a411aede257df1119f6ffec78e126.jpeg?w=1200&dpr=1.0 -->
-
-अमेरिकी फेडरल रिजर्व ने ब्याज दरें बढ़ा दी हैं। इससे अमेरिकी शेयर बाजार में गिरावट आई है। रिजर्व ने संकेत दिया है कि आगे और कदम उठाए जा सकते हैं। फेडरल रिजर्व ने बढ़ाई ब्याज दरें: अमेरिकी शेयर बाजार में गिरावट, क्या बैंक की प्राथमिकता और ट्रंप।
-
----
-
-## दुनिया
-
-### [हजारीबाग में भीषण सड़क हादसा, चार लोगों की मौत; दनुआ घाटी दुर्घटना में बढ़ सकता है मृतकों का आंकड़ा](https://www.amarujala.com/national/3-dead-several-injured-in-multi-vehicle-collision-in-jharkhand-s-hazaribag-news-in-hindi-2026-12-10)
-*Amar Ujala National* - Dec 10, 12:22 IST (iso: 2026-12-10T06:52:51+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/09/25/tharaghatana-sakataka-tasavara_1a6eda6275ed747a502e94bbeeff23e8.jpeg?w=1200&dpr=1.0 -->
-
-झारखंड के हजारीबाग में दनुआ घाटी के पास एक बड़ी सड़क दुर्घटना हुई। इसमें तीन लोगों की मौत हो गई और कई घायल हुए। मृतकों की संख्या और बढ़ने की संभावना बनी हुई है। हजारीबाग में भीषण सड़क हादसा, चार लोगों की मौत; दनुआ घाटी दुर्घटना में बढ़ सकता है मृतकों का आंकड़ा।
-
-### [तेलंगाना में निपाह वायरस से पांच की मौत: जगतियाल-करीमनगर में प्रकोप; एक संक्रमित का इलाज जारी, 398](https://www.amarujala.com/india-news/nipah-five-dead-in-telangana-cm-reddy-orders-strict-containment-measures-jagtial-and-karimnagar-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 12:03 IST (iso: 2026-12-10T06:33:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/nipah-five-dead-in-telangana-cm-reddy-orders-strict-containment-measures-jagtial-and-karimnagar_9dec2732197490267ad53a2c5222e5b4.gif?w=1200&dpr=1.0 -->
-
-तेलंगाना के जगतियाल और करीमनगर में निपाह वायरस से पांच लोगों की मौत हुई। मुख्यमंत्री रेड्डी ने सख्त नियंत्रण उपाय जारी किए। 398 लोगों को क्वारंटीन किया गया है। एक संक्रमित का इलाज जारी है। तेलंगाना में निपाह वायरस से पांच की मौत: जगतियाल-करीमनगर में प्रकोप; एक संक्रमित का इलाज जारी, 398।
-
-### [01 जनवरी से WhatsApp समेत इन मैसेजिंग ऐप्स के बदले नियम, तुरंत करें ये काम!](https://www.amarujala.com/video/technology/tip-of-the-day/rules-for-messaging-apps-including-whatsapp-have-changed-as-of-january-1st-take-action-now-2026-12-10)
-*Amar Ujala National* - Dec 10, 03:40 IST (iso: 2026-12-09T22:10:19+00:00)
-<!-- image: https://images.pexels.com/photos/20716657/pexels-photo-20716657.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-एक जनवरी से व्हाट्सएप समेत कई मैसेजिंग ऐप्स के नियम बदल रहे हैं। उपयोगकर्ताओं को तुरंत अपने सेटिंग्स में बदलाव करना होगा। नए नियमों का पालन अनिवार्य है। 01 जनवरी से WhatsApp समेत इन मैसेजिंग ऐप्स के बदले नियम, तुरंत करें ये काम!
-
-### [पांच दिन से वन विभाग को छका रहा बाघ, पिंजरे में जाने को तैयार नहीं; 300+ कर्मचारी तलाश में जुटे](https://www.amarujala.com/india-news/tamil-nadu-runaway-tiger-plays-hide-and-seek-refuses-to-pick-bait-vandalur-zoo-opposition-targeted-tvk-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 02:08 IST (iso: 2026-12-09T20:38:29+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/tamil-nadu-runaway-tiger-plays-hide-and-seek-refuses-to-pick-bait-vandalur-zoo-opposition-target_d37c3648b2b4dd50805dafa848c6f611.jpeg?w=1200&dpr=1.0 -->
-
-तमिलनाडु के वंडलूर जू से भागने वाले बाघ को पकड़ने के लिए वन विभाग ने 300 से अधिक कर्मचारियों की टीम तैनात की है। पांच दिनों से चले इस अभियान में बाघ ने अभी तक जाल या चारा नहीं खाया और पकड़े जाने से बच रहा है। पांच दिन से वन विभाग को छका रहा बाघ, पिंजरे में जाने को तैयार नहीं; 300+ कर्मचारी तलाश में जुटे।
-
-### [चार्ल्स के कबूलनामे वाले दिन पहनी थी 'रिवेंज ड्रेस', कीमत सुन रह जाएंगे दंग](https://www.amarujala.com/world/princess-diana-s-iconic-black-revenge-dress-sells-at-auction-for-usd-7-2-million-news-in-hindi-2026-12-10)
-*Amar Ujala World* - Dec 10, 01:25 IST (iso: 2026-12-09T19:55:15+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-usd-72-million_5712fd5d3afac4a7f387b6d863ab6d45.jpeg?w=1200&dpr=1.0 -->
-
-प्रिंसेस डायना की प्रसिद्ध काली 'रिवेंज ड्रेस' को नीलाम में 7.2 मिलियन डॉलर में बेचा गया। यह ड्रेस वह उस दिन पहनती थी जब राजा चार्ल्स ने अपनी अफेयर की बात कबूल की थी, जिसने इसे ऐतिहासिक महत्व प्रदान किया। चार्ल्स के कबूलनामे वाले दिन पहनी थी 'रिवेंज ड्रेस', कीमत सुन रह जाएंगे दंग।
-
-### [मंत्री बावनकुले के आश्वासन के बाद रोहित पवार का ट्रैक्टर मार्च खत्म, सोमवार को होगी अहम बैठक](https://www.amarujala.com/video/india-news/rohit-pawar-calls-off-tractor-march-following-assurance-from-minister-bawankule-crucial-meeting-to-be-held-on-2026-12-10)
-*Amar Ujala National* - Dec 10, 01:13 IST (iso: 2026-12-09T19:43:51+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/rohit-pawar-tractor-march-end_7b4ab42f221b32c51ec5f4778832bd30.jpeg?w=1200&dpr=1.0 -->
-
-मंत्री बावनकुले के आश्वासन के बाद रोहित पवार ने अपना ट्रैक्टर मार्च समाप्त कर दिया है। सोमवार को दोनों पक्षों के बीच एक महत्वपूर्ण बैठक निर्धारित है। यह बैठक विवाद के समाधान के लिए अहम मानी जा रही है। मंत्री बावनकुले के आश्वासन के बाद रोहित पवार का ट्रैक्टर मार्च खत्म, सोमवार को होगी अहम बैठक।
+**अपडेट:** December 10, 2026 16:25 IST
 
 ---
 
 ## एशिया-प्रशांत
 
-### [हमले में दोषी भाजपा विधायक को अयोग्य ठहराने की मांग; नांदेड़ में ट्रक ने स्कूल वैन को मारी टक्कर](https://www.amarujala.com/india-news/maharashtra-updates-of-10-dec-maharashtra-news-politics-crime-mumbai-thane-maharashtra-news-in-hindi-2026-12-10)
-*Amar Ujala National* - Dec 10, 04:19 IST (iso: 2026-12-09T22:49:08+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/10/29/maharashhatara-apadata-maharashtra-update_c05c4bc4926cdf82655e822da545b54b.jpeg?w=1200&dpr=1.0 -->
+### [150 साल का सबसे भयानक तूफान ‘कानी’, पानी नहीं आसमान से बरसेगी आफत, 2 बवंडरों में फंसेंगे मालदीव के](https://hindi.news18.com/world/south-asia-cyclones-kaani-and-bertrand-threaten-maldives-first-time-in-nearly-150-years-amid-coriolis-effect-and-tourist-alert-heavy-rain-warning-11047177.html)
+*News18 Hindi (World)* - Dec 10, 16:07 IST (iso: 2026-12-10T10:37:31+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Cyclones-Kaani-2026-12-814c8977a5bcc2e921c83037e03a226a-1200x800.jpg -->
 
-महाराष्ट्र में नांदेड़ के पास एक ट्रक ने स्कूल वैन को टक्कर मारी। इस हादसे में कई बच्चे घायल हुए। साथ ही, हमले में दोषी भाजपा विधायक को अयोग्य ठहराने की मांग उठी है। हमले में दोषी भाजपा विधायक को अयोग्य ठहराने की मांग; नांदेड़ में ट्रक ने स्कूल वैन को मारी टक्कर।
+हिंद महासागर में तूफान कानी और बर्ट्रेंड के बीच मालदीव फंसा है। समुद्री गतिविधियों पर रोक लगाई गई है। टूरिस्टों के लिए अलर्ट जारी किया गया है। हिंद महासागर में उठे दो बड़े तूफानों 'कानी' और 'बर्ट्रेंड' के बीच मालदीव फंस गया है. इसे देखते हुए टूरिस्टों के लिए अलर्ट जारी कर दिया गया है. साथ ही डाइविंग और बोटिंग जैसी सभी समुद्री एक्टिविटी पर भी रोक लगा दी गई है.
 
-### [चीन को चिप्स भेजने के आरोपों पर मेगास्पीड की सफाई, चीनी कारोबारी से क्या है कनेक्शन?](https://www.amarujala.com/world/megaspeed-distances-itself-from-chinese-ceo-accused-in-scheme-to-divert-nvidia-chips-to-china-2026-12-10)
-*Amar Ujala World* - Dec 10, 03:04 IST (iso: 2026-12-09T21:34:32+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/enavadaya-vavatha_cbd4739f783a6868666a63c38b455f96.jpeg?w=1200&dpr=1.0 -->
+### [हवा में उड़ते विमान में भिड़े दोनों पायलट, 187 यात्रियों की सांसें अटकी; फिर कैसे हुई लैंडिंग?](https://www.amarujala.com/world/jin-air-pilot-ckocked-his-co-pilot-in-mid-air-in-south-korea-busan-with-187-passengers-on-board-2026-12-10)
+*Amar Ujala World* - Dec 10, 12:21 IST (iso: 2026-12-10T06:51:22+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/jin-air-busan_84f1fb2f0a76804b1890d47d74da72aa.jpeg?w=1200&dpr=1.0 -->
 
-मेगास्पीड ने एनवीडिया चिप्स के चीन री-रूटिंग के मामले में अपने चीनी सीईओ से दूरी बना ली है। कंपनी का दावा है कि यह व्यक्तिगत कार्रवाई थी और कंपनी की नीति से जुड़ा नहीं था। एनवीडिया विवाद: चीन को चिप्स भेजने के आरोपों पर मेगास्पीड की सफाई, चीनी कारोबारी से क्या है कनेक्शन?
+दक्षिण कोरिया में उड़ते विमान के कॉकपिट में दोनों पायलटों के बीच झगड़ा हुआ। 187 यात्रियों को संकट का सामना करना पड़ा। बाद में विमान सुरक्षित रूप से लैंडिंग कर गया। दक्षिण कोरिया: हवा में उड़ते विमान के कॉकपिट में भिड़े दोनों पायलट, 187 यात्रियों की सांसें अटकी; फिर कैसे हुई सुरक्षित लैंडिंग। हवा में उड़ते विमान में भिड़े दोनों पायलट, 187 यात्रियों की सांसें अटकी; फिर कैसे हुई लैंडिंग?
 
-### [PM मोदी की टोरंटो रैली से दूर रहेंगे मार्क कार्नी, 'सिख फॉर जस्टिस' की धमकी से बदला कनाडा पीएम का](https://hindi.news18.com/world/rest-of-world-canada-pm-mark-carney-not-attend-pm-modi-toronto-rally-after-sikhs-for-justice-threats-11045585.html)
-*News18 Hindi (World)* - Dec 10, 02:55 IST (iso: 2026-12-09T21:25:30+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Mark-Carney-2026-12-0adbefcc3bcd4c2ebf3c0b549fc7b52f-1200x800.jpg -->
+### [पीएम मोदी के स्वागत को लेकर उत्साहित भारतवंशी: भारत-कनाडा रिश्तों के लिए अहम है ये दौरा, क्या है](https://www.amarujala.com/world/pm-modi-canada-visit-indo-canadian-community-excitement-why-its-important-2026-12-10)
+*Amar Ujala World* - Dec 10, 11:48 IST (iso: 2026-12-10T06:18:54+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/pm-modi_41672e6dca4400e64c9243c3ae42e858.gif?w=1200&dpr=1.0 -->
 
-कनाडा के पीएम मार्क कार्नी ने टोरंटो में मोदी की रैली में शामिल होने से इनकार कर दिया। 'सिख फॉर जस्टिस' की धमकी और घरेलू राजनीतिक दबाव ने इस फैसले को प्रभावित किया। Mark Carney PM Modi Rally: कनाडा में उठ रहे सियासी विरोध के बाद पीएम मार्क कार्नी ने टोरंटो में होने वाली पीएम मोदी की मेगा रैली से दूरी बना ली है.
+कनाडा में रहने वाले भारतवंशी प्रधानमंत्री मोदी के आगामी दौरे के लिए उत्साहित हैं। वे मानते हैं कि यह यात्रा भारत और कनाडा के रिश्तों को मजबूत करने के लिए अहम है। पीएम मोदी के स्वागत को लेकर उत्साहित भारतवंशी: भारत-कनाडा रिश्तों के लिए अहम है ये दौरा, क्या है कार्यक्रम?
 
-### [खाली बोतल लौटाने पर मिलेंगे पैसे, लागू होगी नई स्कीम; कांच, टिन और एल्यूमिनियम पैकेजिंग भी दायरे में](https://www.amarujala.com/delhi-ncr/delhi-get-money-back-for-returning-empty-bottles-new-scheme-to-be-implemented-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 02:43 IST (iso: 2026-12-09T21:13:57+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/1_1d8c4d9958c7fa6e8835bfe79980dfd6.jpeg?w=1200&dpr=1.0 -->
+### ['कश्मीर में मुजाहिद नहीं भेजे हमने?', पाकिस्तानी सांसद ने मुनीर की इज्जत ही उतार दी, आतंकवाद पर खूब](https://hindi.news18.com/world/pakistan-pakistani-mp-aimal-wali-khan-slams-army-over-terrorism-names-of-kashmir-and-afghanistan-balochistan-11045964.html)
+*News18 Hindi (World)* - Dec 10, 09:21 IST (iso: 2026-12-10T03:51:43+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-wali-khan-2026-12-349c6022c6f964cffbf49d3451260e66-1200x800.jpg -->
 
-दिल्ली में खाली बोतलें और पैकेजिंग वापस करने पर अब पैसे मिलेंगे। यह योजना कांच, टिन और एल्यूमिनियम समेत सभी मुख्य पैकेजिंग सामग्री पर लागू होगी। दिल्ली में अब खाली बोतल और उत्पादों की पैकेजिंग को कूड़े में फेंकने के बजाय वापस लौटाने पर पैसे मिलेंगे। खाली बोतल लौटाने पर मिलेंगे पैसे, लागू होगी नई स्कीम; कांच, टिन और एल्यूमिनियम पैकेजिंग भी दायरे में।
+पाकिस्तानी सांसद एमल वली खान ने सेना पर सीधे हमला किया। उन्होंने 40 हजार आतंकियों को ट्रेनिंग देने का आरोप लगाया। खान का कहना है कि कश्मीर और अफगानिस्तान में मुजाहिद भेजे जाते हैं। संसद में सेना की नीतियों पर विरोध बढ़ रहा है। Pakistan Aimal Wali Khan Slams Army: पाकिस्तान में सेना की नीतियों के खिलाफ अब संसद में आवाज उठ रही है.
 
-### [नगर निगम के इतिहास में अब तक का सबसे बड़ा बजट, राजधानी में स्वच्छता-स्वास्थ्य और विकास का नया रोडमैप](https://www.amarujala.com/delhi-ncr/delhi-largest-ever-budget-in-the-history-of-the-municipal-corporation-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 02:43 IST (iso: 2026-12-09T21:13:14+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/1_30e2e074ce6dec476adc72e1cecca09f.jpeg?w=1200&dpr=1.0 -->
+### [अनीता आनंद बोलीं- भारत भरोसेमंद साझेदार; मोदी-कार्नी की मुलाकात पर क्यों टिकी नजरें?](https://www.amarujala.com/world/canada-unveils-new-foreign-policy-after-two-decades-describes-india-trusted-partner-pm-modi-and-carney-meeting-2026-12-10)
+*Amar Ujala World* - Dec 10, 07:53 IST (iso: 2026-12-10T02:23:11+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/paema-karana-oura-paema-matha_e826d4de4972b44c06ec6ddfc143fd9e.jpeg?w=1200&dpr=1.0 -->
 
-दिल्ली नगर निगम ने 2027-28 के लिए 19,020.16 करोड़ रुपये का बजट प्रस्ताव रखा है। यह नगर निगम के इतिहास में अब तक का सबसे बड़ा वार्षिक खर्च प्रस्ताव है। दिल्ली नगर निगम (एमसीडी) ने वित्तीय वर्ष 2027-28 के लिए 19,020.16 करोड़ रुपये के खर्च का प्रस्ताव रखा है। नगर निगम के इतिहास में अब तक का सबसे बड़ा बजट, राजधानी में स्वच्छता-स्वास्थ्य और विकास का नया रोडमैप।
-
-### [अभी कोई शेड्यूल नहीं... G20 समिट में भारत-अमेरिका ट्रेड डील के ऐलान पर लगा ब्रेक, मार्को रुबियो का](https://hindi.news18.com/world/america-india-us-trade-deal-at-miami-g20-summit-on-hold-what-marco-rubio-said-11045580.html)
-*News18 Hindi (World)* - Dec 10, 02:23 IST (iso: 2026-12-09T20:53:03+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Marco-Rubio-2026-12-ce8bb0b07f82541137a3d2b40c9b28bf-1200x800.jpg -->
-
-अमेरिकी विदेश मंत्री मार्को रुबियो ने मियामी में होने वाले जी20 शिखर सम्मेलन के दौरान भारत-अमेरिका व्यापार समझौते के ऐलान की संभावनाओं को खारिज कर दिया। उन्होंने स्पष्ट किया कि इस बैठक में किसी नए ट्रेड डील पर चर्चा या घोषणा का कोई शेड्यूल तय नहीं है। India US Trade Deal: मियामी में होने वाले जी20 शिखर सम्मेलन के दौरान भारत और अमेरिका के बीच बड़ी ट्रेड डील होने की उम्मीदों को झटका लगा है.
-
-### [शहर के 23 इलाकों में एक्यूआई 200 के पार, आज और कल भी प्रदूषण से राहत की उम्मीद नहीं](https://www.amarujala.com/delhi-ncr/delhi-s-air-quality-worsens-again-aqi-crosses-200-in-23-areas-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 01:14 IST (iso: 2026-12-09T19:44:26+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/05/delhi-ncr-air-pollution_26ed161ef97745372f6c4bda77d87f52.jpeg?w=1200&dpr=1.0 -->
-
-दिल्ली के 23 इलाकों में वायु गुणवत्ता सूचकांक 200 के पार चला गया है। प्रशासन ने आज और कल राहत की उम्मीद नहीं जताई। हवा की गुणवत्ता में सुधार के बाद प्रदूषण स्तर फिर से बढ़ने लगा है। राजधानी दिल्ली में हवा की गुणवत्ता में सुधार के बाद एक बार फिर प्रदूषण बढ़ने लगा है। शहर के 23 इलाकों में एक्यूआई 200 के पार, आज और कल भी प्रदूषण से राहत की उम्मीद नहीं।
-
-### [तातोपानी बॉर्डर खोलने को बेचैन हो रहा नेपाल, चीन ने क्यों लगा रखा है ताला? 3 महीनों में हो गया खेल](https://hindi.news18.com/world/china-nepal-desperate-to-reopen-tatopani-border-with-china-after-3-month-closure-tibetan-refugees-and-trade-in-focus-11045431.html)
-*News18 Hindi (World)* - Dec 09, 23:44 IST (iso: 2026-12-09T18:14:54+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Nepal-Desperate-to-Reopen-Tatopani-Border-With-China-2026-12-3bcfe8fcda04f2d9a1ee8d30811ca274-1200x800.jpg -->
-
-नेपाल चीन से तातोपानी सीमा चौकी खोलने की गुहार लगा रहा है। यह रास्ता करीब तीन महीने से बंद है। बाढ़ और भूस्खलन ने काठमांडू के व्यापार पर दबाव बढ़ा दिया है। चीन सड़क की स्थिति और सुरक्षा को लेकर सख्त रुख अपनाए हुए है। बाढ़, भूस्खलन और भूकंप की मार झेल रहा नेपाल, दक्षिणी तिब्बत से जुड़ी तातोपानी सीमा चौकी खोलने के लिए चीन से गुहार लगा रहा है.
+कनाडा ने दो दशकों बाद अपनी विदेश नीति में बदलाव किया है। नई नीति में भारत को भरोसेमंद साझेदार के रूप में वर्णित किया गया है, जिससे मोदी-कार्नी मुलाकात पर नजरें टिकी हैं। अनीता आनंद बोलीं- भारत भरोसेमंद साझेदार; मोदी-कार्नी की मुलाकात पर क्यों टिकी नजरें?
 
 ---
 
-## यूरोप और रूस
+## दुनिया
 
-### [रोम के दौरे पर पहुंचे मंत्री गजेंद्र सिंह शेखावत; हावड़ा स्टेशन पर ₹4.86 करोड़ की ड्रग्स जब्त](https://www.amarujala.com/india-news/news-updates-of-10-dec-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-12-10)
-*Amar Ujala National* - Dec 10, 04:14 IST (iso: 2026-12-09T22:44:04+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/02/27/aaja-ka-bugdha-khabra_f989854be53005d7e8cde31bdce9e126.jpeg?w=1200&dpr=1.0 -->
+### [आसमान छुएंगे सोने के दाम, 2027 में धरती पर उतरेंगी रहस्यमयी ताकतें, क्या सच होगी 104 साल पहले की](https://hindi.news18.com/world/rest-of-world-prediction-for-2027-gold-rates-will-increase-superhumans-birth-baba-vanga-forecast-before-104-year-11046968.html)
+*News18 Hindi (World)* - Dec 10, 14:30 IST (iso: 2026-12-10T09:00:47+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/2027-prediction-2026-12-95750a6da9d8105ff728c243baab875e-1200x800.jpg -->
 
-केंद्रीय मंत्री गजेंद्र सिंह शेखावत रोम के दौरे पर पहुंच गए। इसी दौरान हावड़ा स्टेशन से 4.86 करोड़ रुपये की नशीली दवाइयां बरामद की गईं। दोनों घटनाएं 10 दिसंबर को सामने आईं। रोम के दौरे पर पहुंचे मंत्री गजेंद्र सिंह शेखावत; हावड़ा स्टेशन पर ₹4.86 करोड़ की ड्रग्स जब्त।
+स्रोत में 2027 के लिए कोई ठोस भविष्यवाणी या तथ्य नहीं है। यह केवल एक सामान्य प्रश्न है कि आने वाले साल में क्या होगा। कोई विशिष्ट घटना या पूर्वानुमान नहीं बताया गया। Predictions For year 2027: हर कोई जानना चाहता है कि आगे आने वाली दुनिया में क्या होने वाला है. खासतौर पर जब भी साल बदलने वाला होता है, ज्यादातर लोग यही सोचते हैं कि आने वाले साल में हमारे साथ क्या होगा?
 
-### [रूस-यूक्रेन जंग अभी खत्म नहीं होने वाली, US की दुनिया को चेतावनी; जेलेंस्की को मार्को रुबियो ने](https://hindi.news18.com/world/america-russia-ukraine-war-not-ending-soon-us-warn-world-marco-rubio-calls-volodymyr-zelenskyy-ungrateful-11045595.html)
-*News18 Hindi (World)* - Dec 10, 03:24 IST (iso: 2026-12-09T21:54:03+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Marco-Rubio-Volodymyr-Zelenskyy-2026-12-72072a37e09e9337fc326598229bbc9c-1200x800.jpg -->
+### [पांच लोगों की मौत और 700 से ज्यादा निगरानी में, क्या संक्रमण की रोकथाम के लिए लगेगा लॉकडाउन?](https://www.amarujala.com/lifestyle/fitness/nipah-virus-kills-five-in-telangana-700-people-quarantined-is-a-lockdown-necessary-to-control-infection-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 12:52 IST (iso: 2026-12-10T07:22:50+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/nipah_b49592130615cbed3502e8539b3f36d1.jpeg?w=1200&dpr=1.0 -->
 
-अमेरिकी विदेश मंत्री मार्को रुबियो ने वोलोदिमीर जेलेंस्की के बयानों को एहसान फरामोशी कहा। रुबियो ने कहा कि युद्ध अभी खत्म नहीं हुआ है। अमेरिका ने यूक्रेन के रुख पर सख्त पलटवार किया है। Russia Ukraine War: यूक्रेनी राष्ट्रपति वोलोदिमीर जेलेंस्की के हालिया आरोपों पर अमेरिका ने बेहद कड़ा रुख अपनाते हुए पलटवार किया है. विदेश विभाग में हुई एक लंबी और खास प्रेस कॉन्फ्रेंस के दौरान अमेरिकी विदेश मंत्री मार्को रुबियो ने जेलेंस्की के रवैये को 'एहसान फरामोश' करार दिया.
+निपाह वायरस संक्रमण से अब तक पांच लोगों की मौत हो चुकी है। 700 से अधिक लोगों को निगरानी में रखा गया है। लॉकडाउन की संभावना पर चर्चा हो रही है। निपाह वायरस एक गंभीर जूनोटिक संक्रमण है, जो जानवरों से इंसानों में फैल सकता है। संक्रमण में बुखार, सिरदर्द और सांस की परेशानी से लेकर दिमाग में सूजन तक हो सकती है।
 
-### [जेलेंस्की के बयान पर भड़के मार्को रूबियो: बोले- अमेरिका की मदद के लिए आभार जताए यूक्रेन, एहसान न](https://www.amarujala.com/world/rubio-calls-zelenskyy-s-g20-remarks-on-trump-ungrateful-says-ukraine-would-not-exist-without-us-support-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 03:00 IST (iso: 2026-12-09T21:30:47+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/amaraka-vathasha-matara-maraka-nprbya_6c2bcf9ea076674559e3097f5a9dc955.jpeg?w=1200&dpr=1.0 -->
+### [सड़क हादसे में घायल हुए खान सर, NH पर तेज रफ्तार ट्रक की चपेट में आई फॉर्च्यूनर गाड़ी; जानिए पूरा](https://www.amarujala.com/bihar/patna/bihar-road-accident-news-faisal-khan-sir-injured-in-road-accident-near-sakaddi-toll-plaza-in-bihar-s-ara-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 12:44 IST (iso: 2026-12-10T07:14:57+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/bihar-news_829e731489b550c8750b5ee04d726137.jpeg?w=1200&dpr=1.0 -->
 
-मार्को रूबियो ने जेलेंस्की के ट्रंप पर किए बयान को अकृतज्ञता बताया। अमेरिकी विदेश मंत्री ने कहा कि बिना अमेरिकी सहायता के यूक्रेन का अस्तित्व संभव नहीं था। जेलेंस्की के बयान पर भड़के मार्को रूबियो: बोले- अमेरिका की मदद के लिए आभार जताए यूक्रेन, एहसान न।
+बिहार के शिक्षक खान सर पटना में सड़क हादसे में घायल हो गए। तेज रफ्तार ट्रक की चपेट में आई उनकी फॉर्च्यूनर गाड़ी। अब उनका इलाज स्थानीय प्राइवेट अस्पताल में चल रहा है। बिहार के चर्चित शिक्षक खान सर से जुड़ी एक घटना ने उनके विद्यार्थियों और प्रशंसकों के बीच चिंता बढ़ा दी है। वह एक सड़क हादसे में बुरी तरह घायल हो गए।
 
-### [महिला आरक्षण कानून पर बोले ओम बिरला: समावेशी लोकतंत्र की दिशा में अहम कदम, जानें क्यों रोमानिया का](https://www.amarujala.com/india-news/indias-landmark-women-reservation-legislation-reflects-commitment-to-inclusive-democracy-says-ls-speaker-birla-2026-12-10)
-*Amar Ujala National* - Dec 10, 01:41 IST (iso: 2026-12-09T20:11:11+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/lkasabha-athhayakashha-oma-bral-ramanayaii-sasatha-ka-paratanathhamadal-ka-satha_21a45fe352400f87c4e84fd6faba2546.jpeg?w=1200&dpr=1.0 -->
+### [विधानसभा चुनाव 2027 की तैयारियां तेज, उत्तर प्रदेश, पंजाब की कमान किसे?](https://www.amarujala.com/india-news/bjp-election-incharges-up-uttarakhand-punjab-and-other-states-assembly-polls-2027-2026-12-10)
+*Amar Ujala Breaking* - Dec 10, 12:19 IST (iso: 2026-12-10T06:49:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/bjp-election-incharge_6b7cd2391d78f7d813e8b9110fd7f828.jpeg?w=1200&dpr=1.0 -->
 
-लोकसभा अध्यक्ष ओम बिरला ने महिला आरक्षण कानून को समावेशी लोकतंत्र की ओर迈ने एक महत्वपूर्ण कदम बताया। उन्होंने इस ऐतिहासिक कानून के लिए रोमानिया की प्रशंसा की, जो इस कानून के प्रभाव को वैश्विक स्तर पर स्वीकार करने का संकेत है। महिला आरक्षण कानून पर बोले ओम बिरला: समावेशी लोकतंत्र की दिशा में अहम कदम, जानें क्यों रोमानिया का।
+भाजपा ने 2027 के विधानसभा चुनावों की तैयारियां तेज कर दी हैं। पार्टी ने पांच चुनाव प्रभारियों की नियुक्ति की है। उत्तर प्रदेश और पंजाब की कमान अब इन प्रभारियों के हाथों में है। भाजपा के पांच चुनाव प्रभारी: विधानसभा चुनाव 2027 की तैयारियां तेज, उत्तर प्रदेश, पंजाब की कमान किसे?
 
-### [जिनपिंग और पुतिन की जुगलबंदी से बढ़ी दुनिया की धड़कनें, चीन-रूस के प्लान से अमेरिका होगा चारों खाने](https://hindi.news18.com/world/china-global-security-equations-set-to-shift-china-and-russia-join-hands-against-us-11045563.html)
-*News18 Hindi (World)* - Dec 10, 01:15 IST (iso: 2026-12-09T19:45:41+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Xi-Jinping-Vladimir-Putin-2026-12-f00d4640d0ed2b4fafbda2506257145f-1200x800.jpg -->
+### [कर्नाटक में धर्मांतरण विरोधी कानून होगा खत्म! विधानसभा में बिल पेश, BJP हमलावर](https://www.abplive.com/news/india/karnataka-congress-government-tables-anti-conversion-law-repeal-bill-public-property-bill-3225347)
+*ABP Live (India)* - Dec 10, 09:18 IST (iso: 2026-12-10T03:48:27+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/18a77bc341e674b1c93415a5dc8eb6081796873010954425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
-चीन और रूस ने सुरक्षा और कानून प्रवर्तन के क्षेत्र में अपनी साझेदारी को मजबूत करने के लिए एक नया समझौता किया है। पेइचिंग में हुई इस बैठक में चीनी अधिकारी छन वनछिंग और रूसी सुरक्षा सचिव सर्गेई शोइगु ने सहयोग के नए स्तर पर सहमति जताई। China Russia Partnership: वैश्विक मंच पर बदलते शक्ति संतुलन के बीच चीन और रूस ने सुरक्षा और कानून प्रवर्तन के मोर्चे पर अपनी साझेदारी को नई ऊंचाई देने के लिए बड़ा कदम उठाया है.
+कर्नाटक की कांग्रेस सरकार ने धर्मांतरण विरोधी कानून खत्म करने का विधेयक पेश किया। साथ ही सार्वजनिक संपत्ति उपयोग नियंत्रण का दूसरा बिल भी लाया गया। इसमें 20 से अधिक लोगों के आयोजन के लिए पूर्व अनुमति अनिवार्य है। कर्नाटक की कांग्रेस सरकार ने बुधवार को विधानसभा में भाजपा सरकार के कार्यकाल में बने धर्मांतरण विरोधी कानून को खत्म करने के लिए विधेयक पेश किया.
+
+### [पश्चिम बंगाल नहीं, अब 'पश्चिम बंग', विधानसभा में पेश होगा राज्य का नाम बदलने का प्रस्ताव](https://www.abplive.com/news/india/west-bengal-name-change-resolution-in-assembly-proposing-rename-paschimbanga-all-languages-3225346)
+*ABP Live (India)* - Dec 10, 09:17 IST (iso: 2026-12-10T03:47:30+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/077cb0022934e0e4dab5186d98bf80ae1796872857063344_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+पश्चिम बंगाल सरकार ने राज्य का नाम बदलने का प्रस्ताव विधानसभा में पेश किया। नया नाम सभी भाषाओं में पश्चिमबंग होगा। इससे मौजूदा इंग्लिश और हिंदी नाम बदल जाएंगे। मंत्रिमंडल ने पिछले महीने इस प्रस्ताव को मंजूरी दे दी थी। पश्चिम बंगाल सरकार गुरुवार (10 दिसंबर) को विधानसभा में एक प्रस्ताव लाएगी, जिसमें राज्य का नाम सभी भाषाओं में 'पश्चिमबंग' करने का सुझाव दिया गया है.
+
+### ['50 फीसदी अनारक्षित वर्ग से मिलेगा 10 फीसदी कोटा', EWS आरक्षण पर सुप्रीम कोर्ट की टिप्पणी](https://www.abplive.com/news/india/supreme-court-ews-10-percent-reservation-from-50-percent-unreserved-category-patna-high-court-3225336)
+*ABP Live (India)* - Dec 10, 08:07 IST (iso: 2026-12-10T02:37:13+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/cbf61ef5dd1f60f061c5a06287147db01796869772836425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+सुप्रीम कोर्ट ने स्पष्ट किया कि EWS के लिए 10 फीसदी आरक्षण सामान्य वर्ग के 50 फीसदी कोटे से ही निकाला जाएगा। पहले से आरक्षण प्राप्त वर्गों को इसका अतिरिक्त लाभ नहीं दिया जा सकता। आर्थिक रूप से कमजोर वर्ग (EWS) के लिए 10 फीसदी आरक्षण को लेकर सुप्रीम कोर्ट ने अहम टिप्पणी की है. शीर्ष अदालत ने कहा है कि EWS का 10 फीसदी आरक्षण 50 फीसदी अनारक्षित (सामान्य) वर्ग के कोटे से निकाला जाना है.
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### [ड्रग्स सिंडिकेट का नेटवर्क नाइजीरिया से न्यूजीलैंड तक, चार देशों में जड़ें; पाकिस्तानी कनेक्शन की](https://www.amarujala.com/delhi-ncr/delhi-drug-syndicate-s-network-spanned-from-nigeria-to-new-zealand-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 03:17 IST (iso: 2026-12-09T21:47:13+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/1_07e0d9b3b2f66d36ca20ead88244b4ec.jpeg?w=1200&dpr=1.0 -->
+### [F-35 या B-2 बॉम्बर नहीं, अमेरिका के 'ब्रह्मास्त्र' से तड़प रहा ईरान, देश बंद करने को हुआ मजबूर](https://hindi.news18.com/world/middle-east-iran-declares-nationwide-holiday-marco-rubio-claims-economic-sanctions-going-right-11046842.html)
+*News18 Hindi (World)* - Dec 10, 13:45 IST (iso: 2026-12-10T08:15:16+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/iran-2026-10-32bcc58eb8be66928d8e336093647e56-1200x800.jpg -->
 
-चंदर विहार में ड्रग्स लैब मिली है। यह सिंडिकेट नाइजीरिया से न्यूजीलैंड तक फैला है। पाकिस्तान से इसकी कनेक्शन की जांच चल रही है। चार देशों में इसकी जड़ें हैं। चंदर विहार में मादक पदार्थ बनाने वाली लैब स्थापित कर ड्रग्स सिंडिकेट चलाया जा रहा था। ड्रग्स सिंडिकेट का नेटवर्क नाइजीरिया से न्यूजीलैंड तक, चार देशों में जड़ें; पाकिस्तानी कनेक्शन की।
+ईरान में ईंधन की कमी के कारण देशभर में छुट्टियां घोषित की गई हैं। अमेरिकी विदेश मंत्री मार्को रुबियो ने कहा कि तेहरान के खिलाफ अमेरिका की रणनीति सही दिशा में काम कर रही है। Iran Desclares Nationwide Holiday: ईरान में इस वक्त सरकारी दफ्तरों से लेकर दूसरे संस्थानों में छुट्टियों का ऐलान कर दिया गया है. इसकी वजह ईंधन की कमी बताई जा रही है.
 
-### [इराक के फैसले से मिडिल-ईस्ट में मच गई खलबली, सुपरपावर अमेरिका भी देखता रह गया, ईरान से यूं निभाई](https://hindi.news18.com/world/middle-east-iraq-decision-middle-east-geopolitics-superpower-us-could-only-look-on-baghdad-open-border-with-iran-11045560.html)
-*News18 Hindi (World)* - Dec 10, 01:00 IST (iso: 2026-12-09T19:30:22+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Iran-Iraq-Border-Crossing-2026-12-3e9f7583927ac809ead87f8a941040ae-1200x800.jpg -->
+### ['बैंक से कैश निकाल लो, थोड़े पैसे रखो पास', एक्सपर्ट ने दी लोगों को चेतावनी, ऑस्ट्रेलिया के बैंकों](https://hindi.news18.com/world/rest-of-world-cyberattack-panic-could-trigger-financial-crisis-australia-warned-not-to-rush-to-withdraw-cash-from-bank-accounts-ws-l-11046343.html)
+*News18 Hindi (World)* - Dec 10, 11:28 IST (iso: 2026-12-10T05:58:05+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/australia-bank-2026-12-acc2394aa2567bbc9a265733f3bdd882-1200x800.jpg -->
 
-इराक ने पूर्वी दियाला प्रांत में ईरान से जुड़ी मंडली सीमा चौकी दोबारा खोल दी है। यह चौकी 13 नवंबर को रखरखाव के लिए बंद की गई थी। तकनीकी तैयारियों के पूरा होने के बाद यातायात फिर से शुरू हो गया है। Iraq Iran Border: मध्य पूर्व की भू-राजनीति और आर्थिक समीकरणों के बीच इराक ने एक बड़ा कदम उठाते हुए पूर्वी दियाला प्रांत में स्थित ईरान से जुड़ी मंडली बॉर्डर क्रॉसिंग को कई सप्ताह के अंतराल के बाद फिर से खोल दिया है.
+ऑस्ट्रेलियाई बैंकों पर साइबर हमले का खतरा बढ़ने पर विशेषज्ञों ने लोगों को चेतावनी दी है। डिजिटल पेमेंट पर निर्भरता कम करने और घर में नकद रखने की सलाह दी गई है। यह चेतावनी अमेरिका, फ्रांस और यूनाइटेड किंगडम के बाद आई है। अमेरिका, फ्रांस और यूनाइटेड किंगडम के बाद अब एक और देश में वॉर्निंग जारी की गई है और कहा गया कि वक्त है कि संभलकर रहा जाए.
 
-### [परमाणु बम पर लगा फतवा खत्म, ईरान ने दी अमेरिका को सरेंडर की चेतावनी](https://hindi.news18.com/world/middle-east-iran-nuclear-fatwa-ends-warns-us-surrender-11045477.html)
-*News18 Hindi (World)* - Dec 09, 23:28 IST (iso: 2026-12-09T17:58:15+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Iran-Warns-US-2026-12-a4073edeaf54f154f109ea692237e11e-1200x800.jpg -->
+### [हूती विद्रोहियों को निशाना बनाते हुए सऊदी अरब ने यमन को दहलाया, मारे गए 16 लोग और 95 घायल](https://www.patrika.com/world-news/yemen-houthis-say-16-killed-and-95-injured-in-saudi-arabia-attacks-21175038)
+*Patrika (World)* - Dec 10, 10:22 IST (iso: 2026-12-10T04:52:09+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/saudi-arabia-attacks-sanaa.webp -->
 
-ईरान ने परमाणु हथियारों के खिलाफ अपने पुराने फतवे को बेमानी बता दिया है। नए सुप्रीम लीडर मुस्तफा खामनेई ने परमाणु कार्यक्रम को राष्ट्रीय संपत्ति घोषित किया है। विदेश मंत्री अब्बास अराकची ने अमेरिका को सरेंडर की चेतावनी दी है। ईरान ने पूर्व सुप्रीम लीडर अली खामनेई की मौत के महीनों बाद परमाणु हथियारों के खिलाफ जारी फतवे को बेमानी बताते हुए अपना रुख बदलने के संकेत दिए हैं.
+सऊदी अरब ने यमन के तीन प्रांतों पर हवाई हमले किए। यह कार्रवाई हूती विद्रोहियों के रियाद और जेद्दा पर हमलों का जवाब थी। हमलों में 16 लोग मारे गए और 95 घायल हुए। दोनों पक्ष एक-दूसरे के इलाकों पर हमले जारी रख रहे हैं। यमन (Yemen) के हूती विद्रोहियों (Houthis) और देश की सरकारी सेना में चल रही जंग के बीच हूतियों की सऊदी अरब (Saudi Arabia) से जंग भी जारी है।
+
+### [ईरान के पिकैक्स माउंटेन पर हमला कर सकता है अमेरिका! डोनाल्ड ट्रंप ने दी चेतावनी, जानिए क्यों अहम है](https://www.patrika.com/world-news/donald-trump-says-us-will-perhaps-strike-pickaxe-mountain-in-iran-21174873)
+*Patrika (World)* - Dec 10, 09:54 IST (iso: 2026-12-10T04:24:53+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/trump-.webp -->
+
+अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने ईरान के पिकैक्स माउंटेन पर हमले की चेतावनी दी है। दोनों देशों के बीच युद्ध का स्थायी अंत नहीं हुआ है। कोई व्यापारिक समझौता नहीं बन पाया है क्योंकि दोनों पक्ष एक-दूसरे की शर्तें स्वीकार नहीं कर रहे हैं। ईरान (Iran) और अमेरिका (United States of America) के बीच तनाव की स्थिति बनी हुई है और युद्ध का स्थायी अंत भी अब तक नहीं हुआ है।
+
+### [ISI ने अमृतसर के पास गांवों में बनाए लॉन्च पैड, लगातार भेज रहा ड्रोन, भारत की सीमा पर पाकिस्तान का](https://hindi.news18.com/news/nation/pakistan-proxy-war-against-india-how-isi-launch-pads-in-amritsar-border-villages-drone-supplying-drug-weapons-rdx-alert-ws-l-11045740.html)
+*News18 Hindi (World)* - Dec 10, 09:39 IST (iso: 2026-12-10T04:09:11+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/06/india-bangladesh-border-drone-surveillance-illegal-infiltration-crackdown-2026-06-073360d58ac441851c002dcda01ada97-1200x800.jpg -->
+
+भारतीय खुफिया एजेंसियों ने पाकिस्तान के पंजाब सीमा पर ड्रोन तस्करी का खुलासा किया। आईएसआई समर्थित नेटवर्क हथियार और ड्रग्स भेज रहा है। तार दुबई और अमेरिका से जुड़े हैं। पंजाब में एंटी-ड्रोन सिस्टम तैनात किया गया है। पाकिस्तान द्वारा पंजाब सीमा पर ड्रोन के जरिए हथियार, ड्रग्स और RDX की तस्करी बढ़ रही है. भारतीय खुफ‍िया एजेंस‍ियों की मानें तो आईएएसआई समर्थित इस नेटवर्क के तार दुबई, अमेरिका और ब्रिटेन से भी जुड़े हैं.
+
+---
+
+## अमेरिका
+
+### ['मैं तुमसे नहीं डरने वाला', ड्रोन से हुआ कोलंबियाई राष्ट्रपति पर हमला, हेलिकॉप्टर पर अटैक, बाल-बाल](https://hindi.news18.com/world/rest-of-world-colombian-president-narrowly-escaped-drone-attack-on-helicopter-called-it-act-of-terrorism-ws-l-11046631.html)
+*News18 Hindi (World)* - Dec 10, 12:52 IST (iso: 2026-12-10T07:22:55+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/colombia-pm-2026-12-1c6ea170f7750369d0eb25fe0af3afb9-1200x800.jpg -->
+
+कोलंबिया के राष्ट्रपति एबेलार्डो डे ला एस्प्रिएला पर ड्रोन से हमला हुआ। वे बाल-बाल बच गए। उन्होंने इसे आतंकी हमला करार दिया और कहा कि वे डरते नहीं हैं। Colombia President Assassination Attack: कोलंबिया के राष्ट्रपति एबेलार्डो डे ला एस्प्रिएला की जान एक ड्रोन हमले में जाते-जाते बची है. उन्होंने इस हमले में बचने के बाद कहा है कि ये आतंकी हमला था और इस तरह कोई उनके हौसलों को तोड़ नहीं पाएगा.
+
+### [जेन्सन हुआंग की सैलरी घटकर सिर्फ 1 डॉलर, कंपनी पर भारी जुर्माने का खतरा](https://www.patrika.com/world-news/nvidia-jensen-huang-1-dollar-salary-china-spy-scandal-export-probe-21174379)
+*Patrika (World)* - Dec 10, 08:47 IST (iso: 2026-12-10T03:17:18+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Jensen-Huang-salary.webp -->
+
+एनवीडिया ने सीईओ जेन्सन हुआंग की बेसिक सैलरी 15 लाख डॉलर से घटाकर एक डॉलर कर दी। कंपनी ने अमेरिकी निर्यात नियमों के उल्लंघन पर भारी जुर्माने का खतरा भी जताया है। यह कदम विवादों के बीच उठाया गया है। Jensen Huang Salary: दुनिया की दिग्गज चिप कंपनी एनवीडिया ने अपने CEO जेन्सन हुआंग की सालाना बेसिक सैलरी 15 लाख डॉलर से घटाकर महज 1 डॉलर कर दी है।
+
+---
+
+## यूरोप और रूस
+
+### [चार देशों की यात्रा पर पीएम मोदी, चेक गणराज्य-कनाडा-यूएस-बेल्जियम का दौरा, भारत-EU ट्रेड डील पर](https://hindi.news18.com/world/rest-of-world-pm-modi-on-four-countries-visit-check-republic-canada-us-beligum-focus-on-india-eu-deal-ws-l-11046540.html)
+*News18 Hindi (World)* - Dec 10, 12:22 IST (iso: 2026-12-10T06:52:10+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pm-modi-2026-12-221d45fdfe682b62d1ec56c9a47d165c-1200x800.jpg -->
+
+प्रधानमंत्री नरेंद्र मोदी चेक गणराज्य, कनाडा, अमेरिका और बेल्जियम के चार देशों के दौरे पर रवाना हो गए। इस यात्रा का मुख्य उद्देश्य अमेरिका और यूरोपीय संघ के बीच व्यापार समझौते पर हस्ताक्षर करना है। PM Modi Four Countries Visit: प्रधानमंत्री नरेंद्र मोदी आज से चार देशों की यात्रा पर रवाना हो चुके हैं. उनकी इस यात्रा की शुरुआत चेक रिपब्लिक से हो रही है.
+
+### [कनाडाई प्रधानमंत्री कार्नी ने क्यों बनाई दूरी? कहा- द्विपक्षीय वार्ता पर रहेगा ध्यान](https://www.amarujala.com/world/mark-carney-skip-pm-modi-toronto-diaspora-rally-ottawa-bilateral-talks-2026-12-10)
+*Amar Ujala World* - Dec 10, 09:54 IST (iso: 2026-12-10T04:24:36+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/pm-modi-toronto-rally_df1229efdf8e4ab9b8f4561b7e2c047f.jpeg?w=1200&dpr=1.0 -->
+
+कनाडाई प्रधानमंत्री मार्क कार्नी ने पीएम मोदी की टोरंटो रैली में भाग नहीं लिया। उन्होंने द्विपक्षीय वार्ताओं पर ध्यान केंद्रित करने का फैसला किया। इससे दोनों देशों के बीच राजनीतिक दूरी स्पष्ट हुई है। पीएम मोदी की टोरंटो रैली: कनाडाई प्रधानमंत्री कार्नी ने क्यों बनाई दूरी? कहा- द्विपक्षीय वार्ता पर रहेगा ध्यान।
+
+### [भारत के लिए गुड न्यूज! EU परिषद ने दी 'मदर ऑफ ऑल डील्स' को मंजूरी, PM मोदी की यात्रा से पहले FTA का](https://hindi.news18.com/world/europe-european-union-gives-green-flag-to-fta-deal-between-india-eu-mother-of-all-deals-done-11045808.html)
+*News18 Hindi (World)* - Dec 10, 09:39 IST (iso: 2026-12-10T04:09:25+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/INDIA-EU-2026-12-41ea49e59097c2ce172ed6ce54e27c81-1200x800.jpg -->
+
+यूरोपीय संघ परिषद ने भारत-ईयू मुक्त व्यापार समझौते को मंजूरी दे दी है। पीएम मोदी की यात्रा से पहले मिली इस मंजूरी ने दिसंबर में औपचारिक दस्तखत का रास्ता साफ किया है। यह डील दोनों पक्षों के बीच व्यापारिक संबंधों को मजबूत करेगी। India-EU FTA Green Flag: भारत और यूरोपीय संघ के बीच ऐतिहासिक मुक्त व्यापार समझौते FTA का रास्ता साफ हो गया है.
+
+### [क्या पीएम नरेंद्र मोदी के अमेरिका दौरे के दौरान ट्रेड डील होगी फाइनल? मार्को रुबियो ने दिया बड़ा](https://www.patrika.com/world-news/marco-rubio-gives-update-on-india-us-trade-deal-ahead-of-pm-narendra-modi-visit-21174433)
+*Patrika (World)* - Dec 10, 08:45 IST (iso: 2026-12-10T03:15:25+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/pm-modi-and-trump-joint-pc-1.webp -->
+
+पीएम मोदी चेक गणराज्य, कनाडा, अमेरिका और बेल्जियम के दौरे पर रवाना हुए। इस यात्रा के दौरान व्यापार, रक्षा और ऊर्जा सहित कई द्विपक्षीय समझौतों पर हस्ताक्षर किए जाएंगे। चार देशों के दौरे के दौरान पीएम मोदी कई अहम समझौतों पर हस्ताक्षर करेंगे और द्विपक्षीय संबंधों को मज़बूत करने पर जोर देंगे। पहले इस बात की भी उम्मीद जताई जा रही थी कि पीएम मोदी के अमेरिका दौरे के दौरान दोनों द।
+
+### [भारत के साथ खत्म हो रही गंगा जल संधि, टेंशन में बांग्लादेश! क्या कर रहा मांग?](https://www.abplive.com/news/india/india-bangladesh-ganga-water-treaty-expire-after-30-years-dhaka-want-renew-pm-tarique-rahman-3225333)
+*ABP Live (India)* - Dec 10, 08:00 IST (iso: 2026-12-10T02:30:11+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/60fdab36752ecffd1396554c7826642b1796868693758344_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+भारत-बांग्लादेश गंगा जल संधि 12 दिसंबर को समाप्त हो रही है। ढाका ने नई गारंटी क्लॉज की मांग की है, लेकिन नई दिल्ली ने अब तक केवल एक बार ही जवाब भेजा है। भारत और बांग्लादेश के बीच 30 साल पहले हुई गंगा जल संधि खत्म होने की ओर है. यह इस साल 12 दिसंबर को एक्सपायर हो जाएगी. बांग्लादेश का इसकी वजह से तनाव बढ़ गया है.
+
+### [यूरोप से अमेरिका तक, PM मोदी 4 देशों के दौरे पर रवाना, बोले- 'संबंधों को मजबूती मिलेगी'](https://www.abplive.com/news/india/pm-modi-embarks-on-4-nation-tour-says-ties-will-be-strengthened-3225335)
+*ABP Live (India)* - Dec 10, 08:00 IST (iso: 2026-12-10T02:30:05+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/57dd0f7b2e7f7130564a286f4af2886d1796869757265130_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+10 से 17 दिसंबर तक पीएम मोदी चार देशों का दौरा करेंगे। इस यात्रा में महत्वपूर्ण खनिज, तकनीकी सहयोग और निवेश जैसे रणनीतिक मुद्दों पर चर्चा का एजेंडा तय है। प्रधानमंत्री नरेंद्र मोदी 10 से 17 दिसंबर तक चार देशों की यात्रा के लिए रवाना हो गए हैं. वो सबसे पहले चेक गणराज्य पहुंचेंगे और फिर उसके बाद कनाडा, अमेरिका और बेल्जियम का दौरा करेंगे.
 
 ---
 
