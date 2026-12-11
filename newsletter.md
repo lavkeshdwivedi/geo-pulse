@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 10, 2026 16:25 IST
+**Updated:** December 11, 2026 09:29 IST
 
 ---
 
@@ -8,9 +8,33 @@
 
 ### [Diez años después, una Colombia dividida reflexiona sobre la paz con las FARC](https://www.crisisgroup.org/es/qna/latin-america-caribbean/colombia/decade-divided-colombia-reflects-peace-farc)
 *International Crisis Group* - Jueves, Diciembr (iso: Jueves, Diciembre 3, 2026 - 15:58)
-<!-- image: https://images.pexels.com/photos/12774460/pexels-photo-12774460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+<!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
+
+### [Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’](https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece)
+*The Hindu (International)* - Dec 11, 08:40 IST (iso: 2026-12-11T03:10:03+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/r533dh/article71801665.ece/alternates/LANDSCAPE_1200/2026-12-10T190821Z_1160633286_RC275PA45FNJ_RTRMADP_3_CZECH-INDIA.JPG -->
+
+Narendra Modi congratulated Israel's new Prime Minister Eisenkot on X. He cited the enduring friendship between the two nations. Modi expressed intent to deepen their Special Strategic Partnership. This aims to benefit both populations and ensure regional stability. “I look forward to working with him to take our Special Strategic Partnership to new heights for the benefit of our peoples and for regional peace and stability,” Prime Minister Narendra Modi wrote in a post on X.
+
+### [Canada Moves To Deport Ex-Iranian Revolutionary Guards, But Some Conscripts Say They Had No Choice](https://www.rferl.org/a/canada-deport-former-iran-revolutionary-guards-irgc/33916999.html)
+*Radio Free Europe / Liberty* - Dec 10, 18:48 IST (iso: 2026-12-10T13:18:11+00:00)
+<!-- image: https://gdb.rferl.org/b476eea4-1c12-48d1-9b5d-5eafa2ecf5db_cx2_cy0_cw96_w1200_h630.jpg -->
+
+Canada notified dozens of Iranians they face deportation after designating the IRGC a terrorist organization. Some affected individuals protested, claiming they were conscripted without choice. The move highlights legal complexities for former military personnel. Canada has informed dozens of Iranians that they are “inadmissible” and could face deportation since it designated the Islamic Revolutionary Guards Corps (IRGC) a terrorist organization -- raising protests from some who say they were conscripted into the force and had no choice in the matter.
+
+### [Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen](https://news.un.org/feed/view/en/story/2026/12/1168981)
+*UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image770x420cropped.jpg -->
+
+Heavy rains in Gaza killed and displaced more people as infrastructure remains severely damaged. The UN warned of ongoing risks after six structures collapsed recently. Unsafe living conditions persist across the territory due to the conflict. More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure.
+
+### [Record 8.7 million face severe hunger as famine risk looms in five counties](https://news.un.org/feed/view/en/story/2026/12/1168980)
+*UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_FAO_South_Sudan_IPC.jpg/image770x420cropped.jpg -->
+
+Three UN agencies warned that 8.7 million people in South Sudan face severe hunger next year. Dry spells and conflict destroyed this year’s harvest. Five counties now face imminent famine risk according to the latest projections. A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.
 
 ### [A welcome defeat of deeper US-Israeli military integration](https://asiatimes.com/2026/12/a-welcome-defeat-of-deeper-us-israeli-military-integration/)
 *Asia Times* - Dec 10, 13:41 IST (iso: 2026-12-10T08:11:24+00:00)
@@ -26,13 +50,13 @@ Cross-party British MPs urged the government to sanction an Israeli non-profit a
 
 ### [Continued fighting in DR Congo impacts Ebola response](https://news.un.org/feed/view/en/story/2026/12/1168966)
 *UN News* - Dec 09, 17:30 IST (iso: 2026-12-09T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/11-06-2026-MONUSCO-DR-Congo.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/11-06-2026-MONUSCO-DR-Congo.jpg/image560x340cropped.jpg -->
 
 The UN Security Council discussed the Democratic Republic of the Congo amid its worst Ebola outbreak. Fighting continues to disrupt the health response. The crisis has produced nearly 13,000 cases and over 6,000 deaths since May, straining local infrastructure. The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.
 
 ### [UN rights chief warns of worsening conflicts, shrinking freedoms](https://news.un.org/feed/view/en/story/2026/12/1168967)
 *UN News* - Dec 09, 17:30 IST (iso: 2026-12-09T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_OHCHR_Turk.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_OHCHR_Turk.jpg/image560x340cropped.jpg -->
 
 The UN rights chief highlighted growing threats to fundamental freedoms globally. She cited Sudanese aid workers and a Mexican journalist who survived an assassination attempt. Activists are demonstrating extraordinary courage while facing escalating risks to their safety and basic rights. From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.
 
@@ -42,45 +66,21 @@ The UN rights chief highlighted growing threats to fundamental freedoms globally
 
 AVIC subsidiary Sichuan Chengfei unveiled two jet-powered attack drones at the Zhuhai air show. The Cloud Shadow-200 and 500 are low-cost, subsonic munitions resembling Iranian designs. Their introduction complicates military planning for a potential conflict with Taiwan. Sichuan Chengfei Integration Technology Co. Ltd., a subsidiary of Aviation Industry Corporation of China (AVIC), unveiled two low-cost, jet-powered one-way attack drones. the Cloud Shadow-200 and Cloud Shadow-500.
 
-### [Nearly 4 million Syrians return home two years after political transition](https://news.un.org/feed/view/en/story/2026/12/1168961)
-*UN News* - Dec 08, 17:30 IST (iso: 2026-12-08T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg -->
-
-UNHCR reports nearly four million Syrians returned home following the recent political transition. The agency urges sustained international support as humanitarian funding remains insufficient. This return marks a significant shift in the displacement landscape. Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.
-
-### [Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal](https://news.un.org/feed/view/en/story/2026/12/1168962)
-*UN News* - Dec 08, 17:30 IST (iso: 2026-12-08T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026_UNFPA_Afghanistan.jpg/image770x420cropped.jpg -->
-
-UN agencies report a sharp rise in gender-based violence across active conflict zones. In Sudan, displaced women face rape and exploitation in overcrowded camps. The agency launched a critical aid appeal to address the growing crisis. In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread.
-
 ---
 
 ## Asia-Pacific
 
-### [Rahman playing Islamic politics in Bangladesh](https://asiatimes.com/2026/12/creed-on-the-wall-rahman-playing-islamic-politics-in-bangladesh/)
-*Asia Times* - Dec 10, 16:07 IST (iso: 2026-12-10T10:37:16+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Bangladesh-Tarique-Rahman-Islam-Kalima.jpg -->
+### [Australia warns cybersecurity threats 'accelerated' by AI](https://www.channelnewsasia.com/world/australia-cybersecurity-attacks-threats-ai-6709406)
+*Channel News Asia* - Dec 11, 08:31 IST (iso: 2026-12-11T03:01:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--zCiK_ZUU--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-10-23T230317Z_1_LYNXMPEM9M1Y2_RTROPTP_3_TECH-AI.JPG?itok=Ysl98Yri -->
 
-Bangladesh's Cabinet Division ordered all government offices and educational institutions to display a new national flag. The directive targets public and private entities, including diplomatic missions. The move signals a shift in state identity politics. At 41.5 inches long and 9.5 inches wide, with brass lettering against a dark maroon background, the latest instrument of Bangladesh’s identity politics comes with precise specifications.
+Australian supermarkets met with the government after a cyberattack on Woolworths. The breach halted online shopping for the country's largest grocer. Officials warned that artificial intelligence has accelerated these digital threats. Several other firms have since reported similar security incidents. Australia's major supermarkets held an emergency meeting with the government this week after a cyberattack on the nation's biggest grocer Woolworths shuttered online shopping.
 
-### [No announcement on India trade deal during Modi’s G20 visit: Rubio](https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece)
-*The Hindu (International)* - Dec 10, 12:25 IST (iso: 2026-12-10T06:55:30+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/c2j9kp/article71797394.ece/alternates/LANDSCAPE_1200/Rubio_6894_.jpg -->
+### [Families turn to opium cultivation as poverty and displacement deepen](https://news.un.org/feed/view/en/story/2026/12/1168973)
+*UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/10-12-2026-UNODC-Myanmar-poppy-02.jpg/image770x420cropped.jpg -->
 
-Secretary of State Marco Rubio stated that no India trade deal will be announced during Prime Minister Modi's G20 visit. He indicated that negotiations require a few more weeks to finalize. This follows earlier hints from the U. S. Ambassador that major agreements were possible. Earlier, U. S. Ambassador to India Sergio Gor had hinted that ‘big things might happen’ when PM Modi meets President Trump, but Mr.
-
-### [Ganga Water Treaty is ‘flawed’, needs to be updated: Bangladesh river expert](https://www.thehindu.com/news/international/ganga-water-treaty-is-flawed-needs-to-be-updated-bangladesh-river-expert/article71552590.ece)
-*The Hindu (International)* - Dec 10, 11:31 IST (iso: 2026-12-10T06:01:36+00:00)
-<!-- image: https://th-i.thgim.com/public/news/national/vwwvch/article71553000.ece/alternates/LANDSCAPE_1200/iStock-1435404243.jpg -->
-
-Manjur A. Chowdhury, chairman of the Bangladesh River Conservation Commission, called the Ganga Water Treaty flawed. The three-decade-old agreement lacks a guarantee clause. It also omits ecological and environmental flow considerations, according to the expert. “The Ganga Water Treaty is three decades old and flawed as it does not include a guarantee clause. It also does not have ecological flow and environmental flow considerations,” Manjur A.
-
-### [Bangladesh seeks new Ganga Water Treaty with guarantee clause from 1977 pact](https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece)
-*The Hindu (International)* - Dec 10, 11:16 IST (iso: 2026-12-10T05:46:12+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/hm3lwq/article71795099.ece/alternates/LANDSCAPE_1200/AFP_D4NC2NQ.jpg -->
-
-Bangladesh requested a new Ganga Water Treaty including a guarantee clause from the 1977 pact. Dhaka wants a guaranteed eighty percent share of water every ten days to prevent deprivation. India rejected the demand as unfeasible and regressive during the negotiations. The 1977 pact provided a “guarantee to Bangladesh of 80% of its share for each 10-day period”; Bangladesh Water Minister says this is needed to prevent Dhaka’s deprivation of fair share; India finds guarantee clause demand “unfeasible and regressive”.
+Opium poppy cultivation in Myanmar rose nine per cent to 58,100 hectares in 2026. Northern Shan State saw a forty-eight per cent increase. Farmers cite the cost of buying food as their primary reason for growing the crop. Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent.
 
 ### [China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap](https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might)
 *The Guardian* - Dec 10, 07:26 IST (iso: 2026-12-10T01:56:53+00:00)
@@ -94,33 +94,39 @@ China displayed uncrewed stealth fighters, swarm drones, and combat humanoid rob
 
 China placed American seismologist Youlin Chen on a secret trial. His wife stated the proceedings occurred because he is American. Trump and Xi have discussed Chen's case twice this year. The US leader is expected to raise the issue again at the upcoming G20 summit. Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week. Youlin Chen, who has r.
 
-### [Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US](https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us)
-*The Guardian* - Dec 10, 00:34 IST (iso: 2026-12-09T19:04:07+00:00)
-<!-- image: https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=560518b8d871cc27e53ea56ea133e5fc -->
-
-Canada released its first major foreign policy update in twenty years to reduce reliance on the United States. The North Star plan prioritizes relationships with Europe, China, and India. Ottawa stated it will no longer be overly dependent on any single partner in its diplomatic strategy. First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and IndiaCanada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot away from the country’s longstanding dependence on the US after a series of threats and aggressions from its southern al.
-
 ### [India courts Korea and Japan to dent China’s shipbuilding lead](https://asiatimes.com/2026/12/india-courts-korea-and-japan-to-dent-chinas-shipbuilding-lead/)
 *Asia Times* - Dec 09, 11:26 IST (iso: 2026-12-09T05:56:42+00:00)
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/India-Shipbuilding.jpg -->
 
 India is courting South Korean and Japanese partners to expand its shipbuilding sector. The strategy aims to counter China’s industrial dominance in maritime manufacturing. Rising tensions in the South and East China Seas have exposed vulnerabilities in regional shipping supply chains. India’s push to expand its shipbuilding industry is attracting foreign industrial partners, but the agreements signed so far suggest a more complex strategy than simply creating a new manufacturing hub.
 
-### [Afghan Carpet Industry Thrives On Cheap Female Labor Under Taliban Rule](https://www.rferl.org/a/afghan-carpet-industry-thrives-on-cheap-female-labor-under-taliban-rule/33915723.html)
-*Radio Free Europe / Liberty* - Dec 08, 20:31 IST (iso: 2026-12-08T15:01:10+00:00)
-<!-- image: https://gdb.rferl.org/128b3e9d-af91-4acf-323a-08df3eea91f6_w1200_h630.jpg -->
-
-Afghanistan exports millions of dollars in handmade carpets annually. Women who weave them earn as little as fifty dollars a month. Taliban rules bar women from higher education and many jobs. Most industry profits go to others, leaving weavers with minimal income. Afghanistan exports millions of dollars' worth of handmade carpets a year, yet the women who weave them earn as little as $50 a month.
-
 ---
 
 ## Europe & Russia
 
-### [PM Modi four-nation tour LIVE updates: Canada calls India 'trusted partner' ahead of Modi's visit](https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece)
-*The Hindu (International)* - Dec 10, 15:40 IST (iso: 2026-12-10T10:10:25+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/mkkznh/article71798271.ece/alternates/LANDSCAPE_1200/HZJLO51b0AA9ytl.jpg -->
+### [India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral](https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece)
+*The Hindu (International)* - Dec 11, 07:21 IST (iso: 2026-12-11T01:51:51+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/xx4fxn/article71802507.ece/alternates/LANDSCAPE_1200/2026-12-10T190727Z_1150542796_RC275PAWNH2N_RTRMADP_3_CZECH-INDIA.JPG -->
 
-Prime Minister Modi began an eight-day tour covering the G20 Summit in the United States. He will hold bilateral meetings with leaders in the Czech Republic and Canada. The trip concludes with talks with European Union leadership in Belgium. During the eight-day tour, the Prime Minister will attend the G20 Summit in the U. S., hold bilateral meetings with his counterparts in the Czech Republic and Canada, and meet the European Union leadership in Belgium.
+India and the Czech Republic elevated their relationship to a strategic partnership. They set a five-year goal to triple bilateral trade. The two nations signed seven agreements covering nuclear energy, health, and defence. They also announced working groups on mining and education. The two sides also signed seven agreements covering nuclear energy, health, sports, defence and people-to-people mobility; in addition, they announced plans for a joint working group on mining, a bilateral defence cooperation plan and a working group on education.
+
+### [In Marathon Call-In Show, Putin Holds Forth On Bears And Municipal Heating, But Little About Ukraine](https://www.rferl.org/a/russia-putin-call-in-show-annual/33917137.html)
+*Radio Free Europe / Liberty* - Dec 10, 21:41 IST (iso: 2026-12-10T16:11:59+00:00)
+<!-- image: https://gdb.rferl.org/3895b4f4-31fb-40a2-887d-ce3b1285d6f1_w1200_h630.jpg -->
+
+Vladimir Putin hosted his annual four-hour televised call-in show. He discussed bears and municipal heating while threatening the West. The President predicted inevitable victory in Ukraine. He used the broadcast to reinforce his status as Russia's unchallenged leader. President Vladimir Putin blustered, nitpicked, lectured, and sympathized for four hours, using his annual, nationally televised call-in show again to threaten the West, predict inevitable victory in Ukraine, and remind Russians that he is the country's unchallenged leader.
+
+### [Pashinian Pushes For Referendums On EU Integration, Azerbaijan Peace Deal](https://www.rferl.org/a/armenia-referendum-eu-russia-pashinyan/33917055.html)
+*Radio Free Europe / Liberty* - Dec 10, 20:04 IST (iso: 2026-12-10T14:34:29+00:00)
+<!-- image: https://gdb.rferl.org/f695d34a-6853-436d-aa38-25095b2b77af_cx0_cy9_cw0_w1200_h630.jpg -->
+
+Armenia will hold two referendums next year on major policy shifts. One vote will address closer integration with the European Union. The second will cover a peace deal with Azerbaijan. These votes will determine the country's future direction and relations with Baku. Next year Armenians will have the chance to vote in two key referendums on issues that affect the future direction of the country, both in terms of pursuing closer ties with the West and addressing a hurdle in normalizing relations with Baku.
+
+### [The Gap Between Putin's Battlefield Briefings And Reality On The Ground](https://www.rferl.org/a/russia-ukraine-war-battlefield-front-line-gains/33917015.html)
+*Radio Free Europe / Liberty* - Dec 10, 19:39 IST (iso: 2026-12-10T14:09:28+00:00)
+<!-- image: https://gdb.rferl.org/c7ff6e12-3390-4232-a73b-b05691cfd755_cx0_cy3_cw0_w1200_h630.jpg -->
+
+Russian military maps presented to Vladimir Putin show significant advances in southern Ukraine. These claimed victories largely exist only on paper. The gap between official briefings and actual ground conditions remains wide. Russian forces have made significant advances on the battlefield in southern Ukraine, according to a military map presented to Russian President Vladimir Putin at the Kremlin. Most of these claimed victories, however, appear to exist only on paper.
 
 ### [Rubio Warns Ukraine War May Drag On, Defends Trump's Russia Strategy](https://www.rferl.org/a/rubio-ukraine-war-trump-russia-strategy/33916607.html)
 *Radio Free Europe / Liberty* - Dec 10, 04:29 IST (iso: 2026-12-09T22:59:13+00:00)
@@ -130,7 +136,7 @@ Marco Rubio warned that the Russia-Ukraine war may continue for years. He urged 
 
 ### [Civilian harm in Ukraine at highest level since early 2022, new report finds](https://news.un.org/feed/view/en/story/2026/12/1168969)
 *UN News* - Dec 09, 17:30 IST (iso: 2026-12-09T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-12-2022-OCHA-Zaporizhzhya-Ukraine.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-12-2022-OCHA-Zaporizhzhya-Ukraine.jpg/image560x340cropped.jpg -->
 
 Russian glide bombs struck an underground school in Komyshuvakha, Zaporizhzhia, on 2 November. The attack collapsed the structure, burying civilians collecting humanitarian aid. A new report identifies this as the highest level of civilian harm in Ukraine since early 2022. Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.
 
@@ -140,27 +146,25 @@ Russian glide bombs struck an underground school in Komyshuvakha, Zaporizhzhia, 
 
 Ukrainian forces launched an underground offensive near Kupyansk, advancing 15 kilometers through an abandoned gas pipeline. Russian troops had used the tunnel system to infiltrate the area. The operation, named Veles, marks the first full-scale subterranean attack in the conflict. Ukrainian forces launched what they described as the first full-scale underground offensive near Kupyansk, advancing 15 kilometers through an abandoned gas pipeline used by Russian troops to infiltrate the area.
 
-### [Two TV Shows Portray Stalin As Strong Leader, Role Model For Today's Russia](https://www.rferl.org/a/russia-stalin-tv-media-propaganda/33915862.html)
-*Radio Free Europe / Liberty* - Dec 09, 01:29 IST (iso: 2026-12-08T19:59:37+00:00)
-<!-- image: https://gdb.rferl.org/92b5734f-50b7-45c5-2d1d-08df3ee80755_w1200_h630.jpg -->
+---
 
-Two new Russian television series depict Josef Stalin as a strong leader. The shows draw parallels to contemporary Russia. They aim to justify wartime sacrifices and promote unquestioning loyalty to current leadership. Two new Russian TV shows are bringing Soviet leader Josef Stalin back to the center of Russian popular culture. Two TV Shows Portray Stalin As Strong Leader, Role Model For Today's Russia.
+## Global / Multilateral
 
-### ['We're Not Trying To Organize The Overthrow Of The Russian Government Or Anything Like That'](https://www.rferl.org/a/russia-wikipedia-internet-censorship-jimmy-wales-ukraine-war/33915699.html)
-*Radio Free Europe / Liberty* - Dec 09, 00:38 IST (iso: 2026-12-08T19:08:56+00:00)
-<!-- image: https://gdb.rferl.org/1802a9de-a144-4498-9c55-08df3eea91fd_cx0_cy9_cw0_w1200_h630.jpg -->
+### [Genocide prevention needs greater investment as new risks emerge, UN adviser warns](https://news.un.org/feed/view/en/story/2026/12/1168982)
+*UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UN-Chaloka-Beyani.jpg/image770x420cropped.jpg -->
 
-Wikipedia founder Jimmy Wales told RFE/RL that the organization will not compromise on free access to knowledge. He addressed Russia's threats to ban the encyclopedia. The war in Ukraine drives Moscow's censorship efforts. In an interview with RFE/RL, Wikipedia founder Jimmy Wales discusses Russia’s threats to ban the online encyclopedia, the role of the war in Ukraine in driving Moscow's censorship, and why Wikipedia will not compromise on free access to knowledge.
-
-### [Drone strikes force children underground as Ukraine enters ‘deadliest winter’](https://news.un.org/feed/view/en/story/2026/12/1168957)
-*UN News* - Dec 08, 17:30 IST (iso: 2026-12-08T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/03-11-2026-UNICEF-Ukraine.jpg/image560x340cropped.jpg -->
-
-UNICEF warns Ukrainian children face their deadliest winter since the 2022 invasion began. Intensifying drone strikes on energy infrastructure have caused long power cuts. Millions are now forced to shelter underground for safety. Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.
+The UN Special Adviser on Genocide Prevention urged greater international investment. Rising tensions and technological changes create new risks. The current legal order faces challenges that require stronger preventive measures globally. The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.
 
 ---
 
 ## Americas
+
+### [Chileans turn on far-right president who took power after election landslide](https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast)
+*The Guardian* - Dec 10, 16:30 IST (iso: 2026-12-10T11:00:26+00:00)
+<!-- image: https://i.guim.co.uk/img/media/06eee304ae03144b7510eb5531900f9c3e7edb56/52_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=ea6782209601f9ec3538f11241cab461 -->
+
+José Antonio Kast faces plunging poll ratings eight months after his landslide victory. Anger over rising fuel prices and public spending cuts has driven the decline. Opposition across the political spectrum is growing against the far-right president. José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cutsBreaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallowEight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency. Chileans across the political spectrum appear to be turning ag.
 
 ### [Central Asian Nations Look To Secure Influence At G20 Summit](https://www.rferl.org/a/central-asia-g20-summit-us-trump-miami/33915084.html)
 *Radio Free Europe / Liberty* - Dec 09, 14:36 IST (iso: 2026-12-09T09:06:29+00:00)

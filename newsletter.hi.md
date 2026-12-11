@@ -1,176 +1,172 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 10, 2026 16:25 IST
-
----
-
-## एशिया-प्रशांत
-
-### [150 साल का सबसे भयानक तूफान ‘कानी’, पानी नहीं आसमान से बरसेगी आफत, 2 बवंडरों में फंसेंगे मालदीव के](https://hindi.news18.com/world/south-asia-cyclones-kaani-and-bertrand-threaten-maldives-first-time-in-nearly-150-years-amid-coriolis-effect-and-tourist-alert-heavy-rain-warning-11047177.html)
-*News18 Hindi (World)* - Dec 10, 16:07 IST (iso: 2026-12-10T10:37:31+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Cyclones-Kaani-2026-12-814c8977a5bcc2e921c83037e03a226a-1200x800.jpg -->
-
-हिंद महासागर में तूफान कानी और बर्ट्रेंड के बीच मालदीव फंसा है। समुद्री गतिविधियों पर रोक लगाई गई है। टूरिस्टों के लिए अलर्ट जारी किया गया है। हिंद महासागर में उठे दो बड़े तूफानों 'कानी' और 'बर्ट्रेंड' के बीच मालदीव फंस गया है. इसे देखते हुए टूरिस्टों के लिए अलर्ट जारी कर दिया गया है. साथ ही डाइविंग और बोटिंग जैसी सभी समुद्री एक्टिविटी पर भी रोक लगा दी गई है.
-
-### [हवा में उड़ते विमान में भिड़े दोनों पायलट, 187 यात्रियों की सांसें अटकी; फिर कैसे हुई लैंडिंग?](https://www.amarujala.com/world/jin-air-pilot-ckocked-his-co-pilot-in-mid-air-in-south-korea-busan-with-187-passengers-on-board-2026-12-10)
-*Amar Ujala World* - Dec 10, 12:21 IST (iso: 2026-12-10T06:51:22+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/jin-air-busan_84f1fb2f0a76804b1890d47d74da72aa.jpeg?w=1200&dpr=1.0 -->
-
-दक्षिण कोरिया में उड़ते विमान के कॉकपिट में दोनों पायलटों के बीच झगड़ा हुआ। 187 यात्रियों को संकट का सामना करना पड़ा। बाद में विमान सुरक्षित रूप से लैंडिंग कर गया। दक्षिण कोरिया: हवा में उड़ते विमान के कॉकपिट में भिड़े दोनों पायलट, 187 यात्रियों की सांसें अटकी; फिर कैसे हुई सुरक्षित लैंडिंग। हवा में उड़ते विमान में भिड़े दोनों पायलट, 187 यात्रियों की सांसें अटकी; फिर कैसे हुई लैंडिंग?
-
-### [पीएम मोदी के स्वागत को लेकर उत्साहित भारतवंशी: भारत-कनाडा रिश्तों के लिए अहम है ये दौरा, क्या है](https://www.amarujala.com/world/pm-modi-canada-visit-indo-canadian-community-excitement-why-its-important-2026-12-10)
-*Amar Ujala World* - Dec 10, 11:48 IST (iso: 2026-12-10T06:18:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/pm-modi_41672e6dca4400e64c9243c3ae42e858.gif?w=1200&dpr=1.0 -->
-
-कनाडा में रहने वाले भारतवंशी प्रधानमंत्री मोदी के आगामी दौरे के लिए उत्साहित हैं। वे मानते हैं कि यह यात्रा भारत और कनाडा के रिश्तों को मजबूत करने के लिए अहम है। पीएम मोदी के स्वागत को लेकर उत्साहित भारतवंशी: भारत-कनाडा रिश्तों के लिए अहम है ये दौरा, क्या है कार्यक्रम?
-
-### ['कश्मीर में मुजाहिद नहीं भेजे हमने?', पाकिस्तानी सांसद ने मुनीर की इज्जत ही उतार दी, आतंकवाद पर खूब](https://hindi.news18.com/world/pakistan-pakistani-mp-aimal-wali-khan-slams-army-over-terrorism-names-of-kashmir-and-afghanistan-balochistan-11045964.html)
-*News18 Hindi (World)* - Dec 10, 09:21 IST (iso: 2026-12-10T03:51:43+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-wali-khan-2026-12-349c6022c6f964cffbf49d3451260e66-1200x800.jpg -->
-
-पाकिस्तानी सांसद एमल वली खान ने सेना पर सीधे हमला किया। उन्होंने 40 हजार आतंकियों को ट्रेनिंग देने का आरोप लगाया। खान का कहना है कि कश्मीर और अफगानिस्तान में मुजाहिद भेजे जाते हैं। संसद में सेना की नीतियों पर विरोध बढ़ रहा है। Pakistan Aimal Wali Khan Slams Army: पाकिस्तान में सेना की नीतियों के खिलाफ अब संसद में आवाज उठ रही है.
-
-### [अनीता आनंद बोलीं- भारत भरोसेमंद साझेदार; मोदी-कार्नी की मुलाकात पर क्यों टिकी नजरें?](https://www.amarujala.com/world/canada-unveils-new-foreign-policy-after-two-decades-describes-india-trusted-partner-pm-modi-and-carney-meeting-2026-12-10)
-*Amar Ujala World* - Dec 10, 07:53 IST (iso: 2026-12-10T02:23:11+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/paema-karana-oura-paema-matha_e826d4de4972b44c06ec6ddfc143fd9e.jpeg?w=1200&dpr=1.0 -->
-
-कनाडा ने दो दशकों बाद अपनी विदेश नीति में बदलाव किया है। नई नीति में भारत को भरोसेमंद साझेदार के रूप में वर्णित किया गया है, जिससे मोदी-कार्नी मुलाकात पर नजरें टिकी हैं। अनीता आनंद बोलीं- भारत भरोसेमंद साझेदार; मोदी-कार्नी की मुलाकात पर क्यों टिकी नजरें?
+**अपडेट:** December 11, 2026 09:29 IST
 
 ---
 
 ## दुनिया
 
-### [आसमान छुएंगे सोने के दाम, 2027 में धरती पर उतरेंगी रहस्यमयी ताकतें, क्या सच होगी 104 साल पहले की](https://hindi.news18.com/world/rest-of-world-prediction-for-2027-gold-rates-will-increase-superhumans-birth-baba-vanga-forecast-before-104-year-11046968.html)
-*News18 Hindi (World)* - Dec 10, 14:30 IST (iso: 2026-12-10T09:00:47+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/2027-prediction-2026-12-95750a6da9d8105ff728c243baab875e-1200x800.jpg -->
+### [इस्राइल में सत्ता परिवर्तन पर बोले PM मोदी नेतन्याहू की हुई छुट्टी, लेकिन PM आवास...](https://www.amarujala.com/video/india-news/pm-modi-on-the-change-of-power-in-israel-netanyahu-is-out-but-the-pm-s-residence-2026-12-11)
+*Amar Ujala National* - Dec 11, 09:28 IST (iso: 2026-12-11T03:58:35+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/isarail-ma-satata-paravaratana-para-bl-pm-matha-natanayaha-ka-haii-chhatata-lkana-pm-aavasa_79dd57a1bb375e4025e9ad04bcb1cc38.jpeg?w=1200&dpr=1.0 -->
 
-स्रोत में 2027 के लिए कोई ठोस भविष्यवाणी या तथ्य नहीं है। यह केवल एक सामान्य प्रश्न है कि आने वाले साल में क्या होगा। कोई विशिष्ट घटना या पूर्वानुमान नहीं बताया गया। Predictions For year 2027: हर कोई जानना चाहता है कि आगे आने वाली दुनिया में क्या होने वाला है. खासतौर पर जब भी साल बदलने वाला होता है, ज्यादातर लोग यही सोचते हैं कि आने वाले साल में हमारे साथ क्या होगा?
+इस्राइल में बेंजामिन नेतन्याहू की सत्ता समाप्त हो गई है। प्रधानमंत्री मोदी ने इस बदलाव पर प्रतिक्रिया दी। नेतन्याहू का कार्यकाल समाप्त हुआ, परंतु प्रधानमंत्री आवास से संबंधित स्थिति अभी स्पष्ट नहीं है। इस्राइल की राजनीति में बड़ा बदलाव हुआ है। बेंजामिन नेतन्याहू की सत्ता खत्म हो गई है।
 
-### [पांच लोगों की मौत और 700 से ज्यादा निगरानी में, क्या संक्रमण की रोकथाम के लिए लगेगा लॉकडाउन?](https://www.amarujala.com/lifestyle/fitness/nipah-virus-kills-five-in-telangana-700-people-quarantined-is-a-lockdown-necessary-to-control-infection-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 12:52 IST (iso: 2026-12-10T07:22:50+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/nipah_b49592130615cbed3502e8539b3f36d1.jpeg?w=1200&dpr=1.0 -->
+### [एक छोटे सवाल में कितनी बिजली और पानी पीता है ChatGPT?: ओपनएआई की रिपोर्ट में खुलासा, आंकड़े देख](https://www.amarujala.com/technology/tech-diary/how-much-water-does-chatgpt-use-openai-reveals-its-energy-carbon-footprint-2026-12-11)
+*Amar Ujala National* - Dec 11, 09:28 IST (iso: 2026-12-11T03:58:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/catajapata-ka-pana-bjal-khapata_55377c04515692b31e20441aaa721a57.jpeg -->
 
-निपाह वायरस संक्रमण से अब तक पांच लोगों की मौत हो चुकी है। 700 से अधिक लोगों को निगरानी में रखा गया है। लॉकडाउन की संभावना पर चर्चा हो रही है। निपाह वायरस एक गंभीर जूनोटिक संक्रमण है, जो जानवरों से इंसानों में फैल सकता है। संक्रमण में बुखार, सिरदर्द और सांस की परेशानी से लेकर दिमाग में सूजन तक हो सकती है।
+ओपनएआई की रिपोर्ट के अनुसार सामान्य प्रॉम्प्ट में 0.33 वॉट-घंटे बिजली खपत होती है। कूलिंग के लिए 0.002 मिलीलीटर पानी लगता है। जटिल प्रॉम्प्ट में पानी की खपत 500 गुना अधिक होती है। गूगल जेमिनी की बिजली खपत कम पाई गई। सामान्य प्रॉम्प्ट में होती है 0.33 वॉट-घंटे बिजली की खपत। कूलिंग में खर्च होता है 0.002 मिलीलीटर पानी। जटिल प्रॉम्प्ट में 500 गुना ज्यादा पानी लगता है।
 
-### [सड़क हादसे में घायल हुए खान सर, NH पर तेज रफ्तार ट्रक की चपेट में आई फॉर्च्यूनर गाड़ी; जानिए पूरा](https://www.amarujala.com/bihar/patna/bihar-road-accident-news-faisal-khan-sir-injured-in-road-accident-near-sakaddi-toll-plaza-in-bihar-s-ara-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 12:44 IST (iso: 2026-12-10T07:14:57+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/bihar-news_829e731489b550c8750b5ee04d726137.jpeg?w=1200&dpr=1.0 -->
+### [राहुल गांधी ने लिस्टिंग को क्यों बताया निजी हाथों में नियंत्रण सौंपने की साजिश? उठाए ये सवाल](https://www.amarujala.com/india-news/rahul-gandhi-remarks-on-tata-sons-forced-listing-rbi-ipo-coerced-transfer-of-control-2026-12-11)
+*Amar Ujala National* - Dec 11, 09:22 IST (iso: 2026-12-11T03:52:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/rahul-gandhi_94dcc38bb22ee2b2169b6b33f8c162f1.jpeg?w=1200&dpr=1.0 -->
 
-बिहार के शिक्षक खान सर पटना में सड़क हादसे में घायल हो गए। तेज रफ्तार ट्रक की चपेट में आई उनकी फॉर्च्यूनर गाड़ी। अब उनका इलाज स्थानीय प्राइवेट अस्पताल में चल रहा है। बिहार के चर्चित शिक्षक खान सर से जुड़ी एक घटना ने उनके विद्यार्थियों और प्रशंसकों के बीच चिंता बढ़ा दी है। वह एक सड़क हादसे में बुरी तरह घायल हो गए।
+राहुल गांधी ने टाटा संस के आईपीओ को निजी हाथों में नियंत्रण सौंपने की साजिश बताया। उन्होंने रिजर्व बैंक के दबाव में हुए जबरन हस्तांतरण पर सवाल उठाए। इस घटनाक्रम को लेकर राजनीतिक विवाद गहराता जा रहा है। टाटा संस आईपीओ: राहुल गांधी ने लिस्टिंग को क्यों बताया निजी हाथों में नियंत्रण सौंपने की साजिश? उठाए ये सवाल।
 
-### [विधानसभा चुनाव 2027 की तैयारियां तेज, उत्तर प्रदेश, पंजाब की कमान किसे?](https://www.amarujala.com/india-news/bjp-election-incharges-up-uttarakhand-punjab-and-other-states-assembly-polls-2027-2026-12-10)
-*Amar Ujala Breaking* - Dec 10, 12:19 IST (iso: 2026-12-10T06:49:33+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/bjp-election-incharge_6b7cd2391d78f7d813e8b9110fd7f828.jpeg?w=1200&dpr=1.0 -->
+### [फॉर्म में गलती है तो तुरंत करें सुधार, कल इतने बजे बंद हो जाएगी करेक्शन विंडो](https://www.amarujala.com/education/aissee-2027-correction-window-open-make-changes-in-application-form-by-december-12-2026-12-11)
+*Amar Ujala National* - Dec 11, 09:10 IST (iso: 2026-12-11T03:40:07+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/aissee-2027-correction-window-open_4f1537e38ec2321bc18e07bed80d3e4d.jpeg?w=1200&dpr=1.0 -->
 
-भाजपा ने 2027 के विधानसभा चुनावों की तैयारियां तेज कर दी हैं। पार्टी ने पांच चुनाव प्रभारियों की नियुक्ति की है। उत्तर प्रदेश और पंजाब की कमान अब इन प्रभारियों के हाथों में है। भाजपा के पांच चुनाव प्रभारी: विधानसभा चुनाव 2027 की तैयारियां तेज, उत्तर प्रदेश, पंजाब की कमान किसे?
+AISSEE 2027 आवेदन फॉर्म में सुधार की अंतिम तारीख 12 दिसंबर 2026 रात 11:50 बजे है। जन्मतिथि, श्रेणी, फोटो, हस्ताक्षर और परीक्षा शहर में बदलाव संभव है। इस समय के बाद कोई सुधार स्वीकार नहीं किया जाएगा। जन्मतिथि, श्रेणी, फोटो, हस्ताक्षर और परीक्षा शहर की प्राथमिकताओं में बदलाव किया जा सकता है। फॉर्म में गलती है तो तुरंत करें सुधार, कल इतने बजे बंद हो जाएगी करेक्शन विंडो।
 
-### [कर्नाटक में धर्मांतरण विरोधी कानून होगा खत्म! विधानसभा में बिल पेश, BJP हमलावर](https://www.abplive.com/news/india/karnataka-congress-government-tables-anti-conversion-law-repeal-bill-public-property-bill-3225347)
-*ABP Live (India)* - Dec 10, 09:18 IST (iso: 2026-12-10T03:48:27+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/18a77bc341e674b1c93415a5dc8eb6081796873010954425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [तेलंगाना में हेमंत सोरेन को रोके जाने पर सियासी घमासान, JMM ने केंद्र तो BJP ने कांग्रेस को घेरा](https://www.amarujala.com/jharkhand/ranchi/hemant-soren-security-stopped-telangana-global-summit-jmm-bjp-political-row-2026-12-11)
+*Amar Ujala Breaking* - Dec 11, 09:04 IST (iso: 2026-12-11T03:34:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/talgana-ma-saema-hamata-sarana-ka-rakana-para-rara_49a4e21b849e3fafdfd0cd3dafcc8471.jpeg?w=1200&dpr=1.0 -->
 
-कर्नाटक की कांग्रेस सरकार ने धर्मांतरण विरोधी कानून खत्म करने का विधेयक पेश किया। साथ ही सार्वजनिक संपत्ति उपयोग नियंत्रण का दूसरा बिल भी लाया गया। इसमें 20 से अधिक लोगों के आयोजन के लिए पूर्व अनुमति अनिवार्य है। कर्नाटक की कांग्रेस सरकार ने बुधवार को विधानसभा में भाजपा सरकार के कार्यकाल में बने धर्मांतरण विरोधी कानून को खत्म करने के लिए विधेयक पेश किया.
+तेलंगाना ग्लोबल समिट में हेमंत सोरेन को रोका गया। वीडियो वायरल होने से झारखंड की राजनीति गरमी। JMM ने केंद्र पर, BJP ने कांग्रेस पर निशाना साधा। तेलंगाना ग्लोबल समिट के दौरान झारखंड के मुख्यमंत्री हेमंत सोरेन को सुरक्षाकर्मियों द्वारा रोके जाने का वीडियो वायरल होने के बाद झारखंड की राजनीति गरमा गई है। तेलंगाना में हेमंत सोरेन को रोके जाने पर सियासी घमासान, JMM ने केंद्र तो BJP ने कांग्रेस को घेरा।
 
-### [पश्चिम बंगाल नहीं, अब 'पश्चिम बंग', विधानसभा में पेश होगा राज्य का नाम बदलने का प्रस्ताव](https://www.abplive.com/news/india/west-bengal-name-change-resolution-in-assembly-proposing-rename-paschimbanga-all-languages-3225346)
-*ABP Live (India)* - Dec 10, 09:17 IST (iso: 2026-12-10T03:47:30+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/077cb0022934e0e4dab5186d98bf80ae1796872857063344_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [प्रदेश में सिपाही बनने का बड़ा मौका, 2954 सिपाहियों की भर्ती के लिए आज से आवेदन; जानिए डिटेल](https://www.amarujala.com/lucknow/up-a-great-opportunity-to-become-a-constable-in-the-state-applications-for-the-recruitment-of-2-954-constabl-2026-12-11)
+*Amar Ujala Breaking* - Dec 11, 09:03 IST (iso: 2026-12-11T03:33:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/08/20/yapa-palsa-sapaha-bharata-parakashha_9dd1b38407a2e9c2622ab7b23db09725.jpeg?w=1200&dpr=1.0 -->
 
-पश्चिम बंगाल सरकार ने राज्य का नाम बदलने का प्रस्ताव विधानसभा में पेश किया। नया नाम सभी भाषाओं में पश्चिमबंग होगा। इससे मौजूदा इंग्लिश और हिंदी नाम बदल जाएंगे। मंत्रिमंडल ने पिछले महीने इस प्रस्ताव को मंजूरी दे दी थी। पश्चिम बंगाल सरकार गुरुवार (10 दिसंबर) को विधानसभा में एक प्रस्ताव लाएगी, जिसमें राज्य का नाम सभी भाषाओं में 'पश्चिमबंग' करने का सुझाव दिया गया है.
+यूपी में 2954 सिपाहियों की भर्ती के लिए आवेदन प्रक्रिया शुरू हुई। 11 दिसंबर से 10 जनवरी तक ऑनलाइन आवेदन किए जा सकते हैं। UP Constable Recruitment: यूपी में सिपाही भर्ती प्रक्रिया आज से शुरू हो जाएगी। 11 दिसंबर से 10 जनवरी तक ऑनलाइन आवेदन अप्लाई किए जा सकेंगे। प्रदेश में सिपाही बनने का बड़ा मौका, 2954 सिपाहियों की भर्ती के लिए आज से आवेदन; जानिए डिटेल।
 
-### ['50 फीसदी अनारक्षित वर्ग से मिलेगा 10 फीसदी कोटा', EWS आरक्षण पर सुप्रीम कोर्ट की टिप्पणी](https://www.abplive.com/news/india/supreme-court-ews-10-percent-reservation-from-50-percent-unreserved-category-patna-high-court-3225336)
-*ABP Live (India)* - Dec 10, 08:07 IST (iso: 2026-12-10T02:37:13+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/cbf61ef5dd1f60f061c5a06287147db01796869772836425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [6600 से अधिक पदों पर भर्तियां, 10वीं पास से लेकर पोस्ट ग्रेजुएट तक के लिए मौका; तुरंत भरें फॉर्म](https://www.amarujala.com/photo-gallery/jobs/last-date-today-11-dec-for-6-612-vacancies-apply-for-exim-bank-sidbi-dsssb-vmmc-and-other-government-jobs-2026-12-11)
+*Amar Ujala National* - Dec 11, 08:46 IST (iso: 2026-12-11T03:16:56+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/sarkari-naukri-2026_7ce6a4bfaa46756416cfdff1a39a34d4.jpeg?w=1200&dpr=1.0 -->
 
-सुप्रीम कोर्ट ने स्पष्ट किया कि EWS के लिए 10 फीसदी आरक्षण सामान्य वर्ग के 50 फीसदी कोटे से ही निकाला जाएगा। पहले से आरक्षण प्राप्त वर्गों को इसका अतिरिक्त लाभ नहीं दिया जा सकता। आर्थिक रूप से कमजोर वर्ग (EWS) के लिए 10 फीसदी आरक्षण को लेकर सुप्रीम कोर्ट ने अहम टिप्पणी की है. शीर्ष अदालत ने कहा है कि EWS का 10 फीसदी आरक्षण 50 फीसदी अनारक्षित (सामान्य) वर्ग के कोटे से निकाला जाना है.
+एक्सिम बैंक, वीएमसीसी सफदरजंग, एसआईडीबीआई, डीएसएसएसबी, जामिया मिल्लिया इस्लामिया और नॉर्दर्न रेलवे में कुल 6,600 से अधिक पदों पर भर्ती के लिए आवेदन की अंतिम तिथि है। 10वीं पास से पोस्ट ग्रेजुएट तक के उम्मीदवार आवेदन कर सकते हैं। आज EXIM Bank, VMMC सफदरजंग अस्पताल, SIDBI, DSSSB, जामिया मिल्लिया इस्लामिया और नॉर्दर्न रेलवे की भर्तियों में आवेदन की अंतिम तिथि है।
 
----
+### [BMW और MINI खरीदना होगा महंगा: कंपनी ने किया दाम बढ़ाने का एलान, कब से व कितनी बढ़ेंगी कीमतें?](https://www.amarujala.com/automobiles/bmw-and-mini-cars-get-costlier-by-up-3-from-january-2027-2026-12-11)
+*Amar Ujala National* - Dec 11, 08:45 IST (iso: 2026-12-11T03:15:10+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/2027-ma-mahaga-haga-bmw-oura-mini-ka-kara_c049bb1acb09f5a28398a669d3e7ef4d.jpeg?w=1200&dpr=1.0 -->
 
-## मध्य पूर्व और अफ्रीका
+बीएमडब्ल्यू और मिनी ने एक जनवरी 2027 से अपनी कारों की कीमतों में तीन प्रतिशत तक की वृद्धि का ऐलान किया है। इनपुट और लॉजिस्टिक्स लागत में बढ़ोतरी को इसकी मुख्य वजह बताया गया है। बीएमडब्ल्यू और मिनी कारों की बढ़ेंगी कीमतेंद्ध एक जनवरी 2027 से लागू होंगे नए दाम। कीमतों में तीन प्रतिशत तक होगा इजाफा। इनपुट और लॉजिस्टिक्स लागत बनी बड़ी वजह।
 
-### [F-35 या B-2 बॉम्बर नहीं, अमेरिका के 'ब्रह्मास्त्र' से तड़प रहा ईरान, देश बंद करने को हुआ मजबूर](https://hindi.news18.com/world/middle-east-iran-declares-nationwide-holiday-marco-rubio-claims-economic-sanctions-going-right-11046842.html)
-*News18 Hindi (World)* - Dec 10, 13:45 IST (iso: 2026-12-10T08:15:16+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/iran-2026-10-32bcc58eb8be66928d8e336093647e56-1200x800.jpg -->
+### [अकेले हैं तो क्या गम है; उम्र के अंतिम पड़ाव पर इन सरकारी सुविधाओं का लें लाभ](https://www.amarujala.com/columns/blog/second-innings-what-s-the-harm-if-you-re-alone-take-advantage-of-these-government-benefits-in-your-later-yea-2026-12-11)
+*Amar Ujala National* - Dec 11, 08:40 IST (iso: 2026-12-11T03:10:11+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/1_adbda9a114ea65428250a67a3d0a2b24.jpeg?w=1200&dpr=1.0 -->
 
-ईरान में ईंधन की कमी के कारण देशभर में छुट्टियां घोषित की गई हैं। अमेरिकी विदेश मंत्री मार्को रुबियो ने कहा कि तेहरान के खिलाफ अमेरिका की रणनीति सही दिशा में काम कर रही है। Iran Desclares Nationwide Holiday: ईरान में इस वक्त सरकारी दफ्तरों से लेकर दूसरे संस्थानों में छुट्टियों का ऐलान कर दिया गया है. इसकी वजह ईंधन की कमी बताई जा रही है.
+उम्र के अंतिम पड़ाव पर अकेले रहने वाले बुजुर्गों के लिए सरकार कई विशेष सुविधाएं प्रदान करती है। इन सरकारी योजनाओं का लाभ उठाकर वरिष्ठ नागरिक अपनी आर्थिक और सामाजिक सुरक्षा सुनिश्चित कर सकते हैं। - दूसरी पारी: अकेले हैं तो क्या गम है; उम्र के अंतिम पड़ाव पर इन सरकारी सुविधाओं का लें लाभ।
 
-### ['बैंक से कैश निकाल लो, थोड़े पैसे रखो पास', एक्सपर्ट ने दी लोगों को चेतावनी, ऑस्ट्रेलिया के बैंकों](https://hindi.news18.com/world/rest-of-world-cyberattack-panic-could-trigger-financial-crisis-australia-warned-not-to-rush-to-withdraw-cash-from-bank-accounts-ws-l-11046343.html)
-*News18 Hindi (World)* - Dec 10, 11:28 IST (iso: 2026-12-10T05:58:05+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/australia-bank-2026-12-acc2394aa2567bbc9a265733f3bdd882-1200x800.jpg -->
+### [बोले- पता नहीं धरती पर कितने दिन और.., स्पीकर ने बीच में खत्म कर दिया संबोधन](https://www.amarujala.com/world/netanyahu-emotional-in-parliament-says-don-t-know-how-many-days-i-have-left-on-earth-speaker-cuts-his-address-2026-12-11)
+*Amar Ujala World* - Dec 11, 08:38 IST (iso: 2026-12-11T03:08:56+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/bjamana-natanayaha_d0e479c9938440b3dbcdc738a3ac9025.jpeg?w=1200&dpr=1.0 -->
 
-ऑस्ट्रेलियाई बैंकों पर साइबर हमले का खतरा बढ़ने पर विशेषज्ञों ने लोगों को चेतावनी दी है। डिजिटल पेमेंट पर निर्भरता कम करने और घर में नकद रखने की सलाह दी गई है। यह चेतावनी अमेरिका, फ्रांस और यूनाइटेड किंगडम के बाद आई है। अमेरिका, फ्रांस और यूनाइटेड किंगडम के बाद अब एक और देश में वॉर्निंग जारी की गई है और कहा गया कि वक्त है कि संभलकर रहा जाए.
+नेतन्याहू ने संसद में भावुक होकर कहा कि उन्हें पता नहीं धरती पर कितने दिन बचे हैं। स्पीकर ने उनके संबोधन को बीच में ही समाप्त कर दिया। बोले- पता नहीं धरती पर कितने दिन और., स्पीकर ने बीच में खत्म कर दिया संबोधन।
 
-### [हूती विद्रोहियों को निशाना बनाते हुए सऊदी अरब ने यमन को दहलाया, मारे गए 16 लोग और 95 घायल](https://www.patrika.com/world-news/yemen-houthis-say-16-killed-and-95-injured-in-saudi-arabia-attacks-21175038)
-*Patrika (World)* - Dec 10, 10:22 IST (iso: 2026-12-10T04:52:09+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/saudi-arabia-attacks-sanaa.webp -->
+### [आदमखोर बाघ को लगा बेहोशी का इंजेक्शन, डार्ट लगते ही जंगल में भागा; तलाशी अभियान जारी, अब आगे क्या?](https://www.amarujala.com/india-news/vandalur-missing-tiger-gfd-22-tranquilised-dart-bushes-revival-dose-search-operation-underway-2026-12-11)
+*Amar Ujala National* - Dec 11, 08:36 IST (iso: 2026-12-11T03:06:17+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/chennai-tiger_355288f7e4a62e889f23934875877636.gif?w=1200&dpr=1.0 -->
 
-सऊदी अरब ने यमन के तीन प्रांतों पर हवाई हमले किए। यह कार्रवाई हूती विद्रोहियों के रियाद और जेद्दा पर हमलों का जवाब थी। हमलों में 16 लोग मारे गए और 95 घायल हुए। दोनों पक्ष एक-दूसरे के इलाकों पर हमले जारी रख रहे हैं। यमन (Yemen) के हूती विद्रोहियों (Houthis) और देश की सरकारी सेना में चल रही जंग के बीच हूतियों की सऊदी अरब (Saudi Arabia) से जंग भी जारी है।
+चेन्नई के वंडलूर में आदमखोर बाघ को बेहोशी का इंजेक्शन दिया गया। डार्ट लगते ही वह जंगल में भाग गया। तलाशी अभियान अभी जारी है। आदमखोर बाघ को लगा बेहोशी का इंजेक्शन, डार्ट लगते ही जंगल में भागा; तलाशी अभियान जारी, अब आगे क्या?
 
-### [ईरान के पिकैक्स माउंटेन पर हमला कर सकता है अमेरिका! डोनाल्ड ट्रंप ने दी चेतावनी, जानिए क्यों अहम है](https://www.patrika.com/world-news/donald-trump-says-us-will-perhaps-strike-pickaxe-mountain-in-iran-21174873)
-*Patrika (World)* - Dec 10, 09:54 IST (iso: 2026-12-10T04:24:53+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/trump-.webp -->
+### [जवानी ऊर्जा और निर्माण का वक्त, तो वृद्धावस्था समझदारी, धैर्य व स्वीकार का समय](https://www.amarujala.com/columns/blog/dawn-of-a-new-dawn-youth-is-a-time-of-energy-and-creation-while-old-age-is-a-time-of-wisdom-patience-2026-12-11)
+*Amar Ujala National* - Dec 11, 08:32 IST (iso: 2026-12-11T03:02:45+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/1_41cbe518f8f5c7c51825030ed08f6134.jpeg?w=1200&dpr=1.0 -->
 
-अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने ईरान के पिकैक्स माउंटेन पर हमले की चेतावनी दी है। दोनों देशों के बीच युद्ध का स्थायी अंत नहीं हुआ है। कोई व्यापारिक समझौता नहीं बन पाया है क्योंकि दोनों पक्ष एक-दूसरे की शर्तें स्वीकार नहीं कर रहे हैं। ईरान (Iran) और अमेरिका (United States of America) के बीच तनाव की स्थिति बनी हुई है और युद्ध का स्थायी अंत भी अब तक नहीं हुआ है।
-
-### [ISI ने अमृतसर के पास गांवों में बनाए लॉन्च पैड, लगातार भेज रहा ड्रोन, भारत की सीमा पर पाकिस्तान का](https://hindi.news18.com/news/nation/pakistan-proxy-war-against-india-how-isi-launch-pads-in-amritsar-border-villages-drone-supplying-drug-weapons-rdx-alert-ws-l-11045740.html)
-*News18 Hindi (World)* - Dec 10, 09:39 IST (iso: 2026-12-10T04:09:11+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/06/india-bangladesh-border-drone-surveillance-illegal-infiltration-crackdown-2026-06-073360d58ac441851c002dcda01ada97-1200x800.jpg -->
-
-भारतीय खुफिया एजेंसियों ने पाकिस्तान के पंजाब सीमा पर ड्रोन तस्करी का खुलासा किया। आईएसआई समर्थित नेटवर्क हथियार और ड्रग्स भेज रहा है। तार दुबई और अमेरिका से जुड़े हैं। पंजाब में एंटी-ड्रोन सिस्टम तैनात किया गया है। पाकिस्तान द्वारा पंजाब सीमा पर ड्रोन के जरिए हथियार, ड्रग्स और RDX की तस्करी बढ़ रही है. भारतीय खुफ‍िया एजेंस‍ियों की मानें तो आईएएसआई समर्थित इस नेटवर्क के तार दुबई, अमेरिका और ब्रिटेन से भी जुड़े हैं.
+नई सुबह का आरंभ जवानी की ऊर्जा और निर्माण से होता है। वृद्धावस्था समझदारी, धैर्य और स्वीकार का समय है। जवानी ऊर्जा और निर्माण का वक्त, तो वृद्धावस्था समझदारी, धैर्य व स्वीकार का समय।
 
 ---
 
-## अमेरिका
+## एशिया-प्रशांत
 
-### ['मैं तुमसे नहीं डरने वाला', ड्रोन से हुआ कोलंबियाई राष्ट्रपति पर हमला, हेलिकॉप्टर पर अटैक, बाल-बाल](https://hindi.news18.com/world/rest-of-world-colombian-president-narrowly-escaped-drone-attack-on-helicopter-called-it-act-of-terrorism-ws-l-11046631.html)
-*News18 Hindi (World)* - Dec 10, 12:52 IST (iso: 2026-12-10T07:22:55+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/colombia-pm-2026-12-1c6ea170f7750369d0eb25fe0af3afb9-1200x800.jpg -->
+### [गुकेश ने स्वीकार की गलतियां, बताया- कहां हुई चूक? सिंदारोव ने भारतीय ग्रैंडमास्टर को सराहा](https://www.amarujala.com/sports/d-gukesh-admitted-silly-mistakes-proved-costly-in-world-chess-championship-match-against-javokhir-sindarov-2026-12-11)
+*Amar Ujala National* - Dec 11, 09:12 IST (iso: 2026-12-11T03:42:46+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/gukesh_9daaf87bd4197c5facea5883c734a202.jpeg?w=1200&dpr=1.0 -->
 
-कोलंबिया के राष्ट्रपति एबेलार्डो डे ला एस्प्रिएला पर ड्रोन से हमला हुआ। वे बाल-बाल बच गए। उन्होंने इसे आतंकी हमला करार दिया और कहा कि वे डरते नहीं हैं। Colombia President Assassination Attack: कोलंबिया के राष्ट्रपति एबेलार्डो डे ला एस्प्रिएला की जान एक ड्रोन हमले में जाते-जाते बची है. उन्होंने इस हमले में बचने के बाद कहा है कि ये आतंकी हमला था और इस तरह कोई उनके हौसलों को तोड़ नहीं पाएगा.
+डी गुकेश ने विश्व चैंपियनशिप खिताब बरकरार नहीं रख सके। उज्बेकिस्तान के जावोखिर सिंदारोव ने उन्हें हराया। गुकेश ने स्वीकार किया कि छोटी गलतियों का खामियाजा भुगतना पड़ा। सिंदारोव ने भारतीय ग्रैंडमास्टर की प्रशंसा की। भारतीय ग्रैंडमास्टर डी गुकेश विश्व चैंपियनशिप का खिताब बरकरार नहीं रख सके। गुकेश को उज्बेकिस्तान के जावोखिर सिंदारोव के खिलाफ हार का सामना करना पड़ा।
 
-### [जेन्सन हुआंग की सैलरी घटकर सिर्फ 1 डॉलर, कंपनी पर भारी जुर्माने का खतरा](https://www.patrika.com/world-news/nvidia-jensen-huang-1-dollar-salary-china-spy-scandal-export-probe-21174379)
-*Patrika (World)* - Dec 10, 08:47 IST (iso: 2026-12-10T03:17:18+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Jensen-Huang-salary.webp -->
+### ['ईठा' ने हफ्तेभर में पार किया 50 करोड़, 'मातृभूमि' का कितना कलेक्शन? नहीं थमी 'रामायण' की कमाई](https://www.amarujala.com/entertainment/box-office-collection-eetha-maatrubhumi-day-7-ramayana-earn-this-much-amount-on-thursday-2026-12-11)
+*Amar Ujala National* - Dec 11, 09:00 IST (iso: 2026-12-11T03:30:06+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/06/bkasa-oifasa-kalkashana_3d9cbb64b4f2f4aa9820c944b29a5762.jpeg?w=1200&dpr=1.0 -->
 
-एनवीडिया ने सीईओ जेन्सन हुआंग की बेसिक सैलरी 15 लाख डॉलर से घटाकर एक डॉलर कर दी। कंपनी ने अमेरिकी निर्यात नियमों के उल्लंघन पर भारी जुर्माने का खतरा भी जताया है। यह कदम विवादों के बीच उठाया गया है। Jensen Huang Salary: दुनिया की दिग्गज चिप कंपनी एनवीडिया ने अपने CEO जेन्सन हुआंग की सालाना बेसिक सैलरी 15 लाख डॉलर से घटाकर महज 1 डॉलर कर दी है।
+फिल्म 'ईठा' ने एक हफ्ते में 50 करोड़ रुपये की कमाई की। 'रामायण' की कुल नेट कमाई 1082.15 करोड़ रुपये हो गई है। 'मातृभूमि' को दर्शकों से जुड़ने में संघर्ष करना पड़ रहा है। 'ईठा' में श्रद्धा कपूर ने लावणी और तमाशा कलाकार विठाबाई का किरदार निभाया है। वहीं, 'मातृभूमि' को सिनेमाघरों में दर्शकों के लिए काफी संघर्ष करना पड़ रहा है।
+
+### [खिताब बरकरार नहीं रख पाए गुकेश: सिंदारोव के खिलाफ चूक पड़ी भारी, किस तरह पिछड़ते गए भारतीय](https://www.amarujala.com/sports/gukesh-misses-golden-chance-as-javokhir-sindarov-is-crowned-world-chess-champion-match-analysis-and-highlights-2026-12-11)
+*Amar Ujala Breaking* - Dec 11, 08:37 IST (iso: 2026-12-11T03:07:55+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/gukesh_44b1f42b876ee1822362ca2f0ad17d91.jpeg?w=1200&dpr=1.0 -->
+
+जावोखिर सिंदारोव ने डी. गुकेश को हराकर विश्व शतरंज चैंपियनशिप जीत ली। गुरुवार के ड्रॉ के बाद उनका स्कोर 7.5-5.5 रहा। उज्बेकिस्तान के जावोखिर सिंदारोव ने भारत के डी. गुकेश को पीछे छोड़ते हुए विश्व शतरंज चैंपियनशिप का खिताब जीत लिया। गुरुवार को 13वां मुकाबला ड्रॉ रहने के साथ सिंदारोव ने 7.5-5.5 की अजेय बढ़त बना ली। खिताब बरकरार नहीं रख पाए गुकेश: सिंदारोव के खिलाफ चूक पड़ी भारी, किस तरह पिछड़ते गए भारतीय।
+
+### [आतंकियों के नाम बदलने से हकीकत नहीं बदलेगी; UN में भारत का कड़ा संदेश, पाक को खूब सुनाया](https://hindi.news18.com/news/nation/india-slams-pakistan-at-un-over-terrorism-afghanistan-issue-says-changing-names-of-terrorists-will-not-alter-reality-11048501.html)
+*News18 Hindi (World)* - Dec 11, 07:58 IST (iso: 2026-12-11T02:28:48+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/india-un-security-council-reform-veto-power-p-harish-2026-10-067b022eb071aa637575b4e5248f8439-1200x800.jpg -->
+
+संयुक्त राष्ट्र में भारत ने पाकिस्तान को आतंकवाद के मुद्दे पर घेरा। पी. हरीश ने कहा कि संगठनों के नाम बदलने से उनकी पहचान नहीं बदलती। लश्कर-ए-तैयबा और जैश-ए-मोहम्मद को पनाह देने वालों की जवाबदेही तय करने की मांग की गई। India Slams Pakistan At UN: अफगानिस्तान के मुद्दे पर भारत ने संयुक्त राष्ट्र सुरक्षा परिषद में पाकिस्तान को आतंकवाद के मुद्दे पर घेरा है.
+
+### [अमेरिका में H-1B वीजा पर नया नियम: विदेशी कर्मचारी रखना हुआ महंगा, भारतीय IT पेशेवरों की बढ़ सकती](https://www.patrika.com/world-news/us-h-1b-visa-perm-new-wage-rule-indian-it-workers-impact-21182815)
+*Patrika (World)* - Dec 11, 07:45 IST (iso: 2026-12-11T02:15:06+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/11/H-1B-Visa.webp -->
+
+अमेरिकी श्रम विभाग ने H-1B वीजा और ग्रीन कार्ड के न्यूनतम वेतन नियमों में बदलाव किया। इससे विदेशी कर्मचारियों को रखना महंगा हो गया। भारतीय आईटी पेशेवरों पर इसका सीधा असर पड़ सकता है। H-1B Visa New Rules: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के प्रशासन ने विदेशी कर्मचारियों को काम पर रखने से जुड़े वेतन नियमों में बड़े बदलाव किए हैं।
 
 ---
 
 ## यूरोप और रूस
 
-### [चार देशों की यात्रा पर पीएम मोदी, चेक गणराज्य-कनाडा-यूएस-बेल्जियम का दौरा, भारत-EU ट्रेड डील पर](https://hindi.news18.com/world/rest-of-world-pm-modi-on-four-countries-visit-check-republic-canada-us-beligum-focus-on-india-eu-deal-ws-l-11046540.html)
-*News18 Hindi (World)* - Dec 10, 12:22 IST (iso: 2026-12-10T06:52:10+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pm-modi-2026-12-221d45fdfe682b62d1ec56c9a47d165c-1200x800.jpg -->
+### [नए साल में रहना है फिट और हेल्दी? दिसंबर में जरूर कराएं ये 10 मेडिकल टेस्ट](https://www.amarujala.com/photo-gallery/lifestyle/fitness/year-end-health-checkup-medical-tests-to-take-before-the-new-year-for-a-healthy-start-2026-12-11)
+*Amar Ujala National* - Dec 11, 09:10 IST (iso: 2026-12-11T03:40:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/health-checkup_f39321a0d025032753711f4e08510d75.jpeg?w=1200&dpr=1.0 -->
 
-प्रधानमंत्री नरेंद्र मोदी चेक गणराज्य, कनाडा, अमेरिका और बेल्जियम के चार देशों के दौरे पर रवाना हो गए। इस यात्रा का मुख्य उद्देश्य अमेरिका और यूरोपीय संघ के बीच व्यापार समझौते पर हस्ताक्षर करना है। PM Modi Four Countries Visit: प्रधानमंत्री नरेंद्र मोदी आज से चार देशों की यात्रा पर रवाना हो चुके हैं. उनकी इस यात्रा की शुरुआत चेक रिपब्लिक से हो रही है.
+दिसंबर में स्वास्थ्य जांच कराने की सलाह दी गई है। इससे बीमारियों का शुरुआती पता चलता है। लेख में दस जरूरी मेडिकल टेस्ट की सूची दी गई है। Year-End Health Checkup: इस लेख में जानें कि साल के आखिरी महीने में कौन-से जरूरी हेल्थ चेकअप और मेडिकल टेस्ट कराने चाहिए, ताकि स्वास्थ्य समस्याओं का समय रहते पता लगाया जा सके।
 
-### [कनाडाई प्रधानमंत्री कार्नी ने क्यों बनाई दूरी? कहा- द्विपक्षीय वार्ता पर रहेगा ध्यान](https://www.amarujala.com/world/mark-carney-skip-pm-modi-toronto-diaspora-rally-ottawa-bilateral-talks-2026-12-10)
-*Amar Ujala World* - Dec 10, 09:54 IST (iso: 2026-12-10T04:24:36+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/pm-modi-toronto-rally_df1229efdf8e4ab9b8f4561b7e2c047f.jpeg?w=1200&dpr=1.0 -->
+### [आपकी सरकार में कितने मंत्री? PM नरेंद्र मोदी ने जैसे ही कहा 77, चेक गणराज्य के पीएम ने बोला- शापो](https://hindi.news18.com/world/europe-pm-narendra-modi-czech-republic-visit-77-ministers-andrej-babis-chapeau-remark-11048467.html)
+*News18 Hindi (World)* - Dec 11, 07:54 IST (iso: 2026-12-11T02:24:35+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Narendra-Modi-Czech-Republic-Visit-2026-12-e87c04c895437e952bf605d8d8bd6012-1200x800.jpg -->
 
-कनाडाई प्रधानमंत्री मार्क कार्नी ने पीएम मोदी की टोरंटो रैली में भाग नहीं लिया। उन्होंने द्विपक्षीय वार्ताओं पर ध्यान केंद्रित करने का फैसला किया। इससे दोनों देशों के बीच राजनीतिक दूरी स्पष्ट हुई है। पीएम मोदी की टोरंटो रैली: कनाडाई प्रधानमंत्री कार्नी ने क्यों बनाई दूरी? कहा- द्विपक्षीय वार्ता पर रहेगा ध्यान।
+प्रधानमंत्री नरेंद्र मोदी ने चेक गणराज्य के पीएम आंद्रेज बाबिश को भारत में 77 मंत्रियों की बात बताई। बाबिश ने फ्रेंच शब्द 'शापो' कहकर इस उपलब्धि को सलाम किया। दोनों ने भारत-चेक रणनीतिक साझेदारी को मजबूत करने पर सहमति जताई। प्रधानमंत्री नरेंद्र मोदी ने जब चेक गणराज्य के पीएम आंद्रेज बाबिश को बताया कि भारत सरकार में 77 मंत्री हैं तो उनका जवाब था- 'शापो'.
 
-### [भारत के लिए गुड न्यूज! EU परिषद ने दी 'मदर ऑफ ऑल डील्स' को मंजूरी, PM मोदी की यात्रा से पहले FTA का](https://hindi.news18.com/world/europe-european-union-gives-green-flag-to-fta-deal-between-india-eu-mother-of-all-deals-done-11045808.html)
-*News18 Hindi (World)* - Dec 10, 09:39 IST (iso: 2026-12-10T04:09:25+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/INDIA-EU-2026-12-41ea49e59097c2ce172ed6ce54e27c81-1200x800.jpg -->
+---
 
-यूरोपीय संघ परिषद ने भारत-ईयू मुक्त व्यापार समझौते को मंजूरी दे दी है। पीएम मोदी की यात्रा से पहले मिली इस मंजूरी ने दिसंबर में औपचारिक दस्तखत का रास्ता साफ किया है। यह डील दोनों पक्षों के बीच व्यापारिक संबंधों को मजबूत करेगी। India-EU FTA Green Flag: भारत और यूरोपीय संघ के बीच ऐतिहासिक मुक्त व्यापार समझौते FTA का रास्ता साफ हो गया है.
+## मध्य पूर्व और अफ्रीका
 
-### [क्या पीएम नरेंद्र मोदी के अमेरिका दौरे के दौरान ट्रेड डील होगी फाइनल? मार्को रुबियो ने दिया बड़ा](https://www.patrika.com/world-news/marco-rubio-gives-update-on-india-us-trade-deal-ahead-of-pm-narendra-modi-visit-21174433)
-*Patrika (World)* - Dec 10, 08:45 IST (iso: 2026-12-10T03:15:25+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/pm-modi-and-trump-joint-pc-1.webp -->
+### [नेतन्याहू गए तो क्या, बना रहेगा भारत-इजरायल का 'याराना'? कैसी रहेगी पीएम मोदी- आइजेनकोट की](https://hindi.news18.com/world/middle-east-how-will-go-israel-india-relations-under-gadi-eisenkot-regime-how-will-be-terms-with-pm-modi-11048621.html)
+*News18 Hindi (World)* - Dec 11, 09:01 IST (iso: 2026-12-11T03:31:07+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/modi-eisenkot-2026-12-7201d1f2c90646e813cae8e9db3c3205-1200x800.jpg -->
 
-पीएम मोदी चेक गणराज्य, कनाडा, अमेरिका और बेल्जियम के दौरे पर रवाना हुए। इस यात्रा के दौरान व्यापार, रक्षा और ऊर्जा सहित कई द्विपक्षीय समझौतों पर हस्ताक्षर किए जाएंगे। चार देशों के दौरे के दौरान पीएम मोदी कई अहम समझौतों पर हस्ताक्षर करेंगे और द्विपक्षीय संबंधों को मज़बूत करने पर जोर देंगे। पहले इस बात की भी उम्मीद जताई जा रही थी कि पीएम मोदी के अमेरिका दौरे के दौरान दोनों द।
+नेतन्याहू के जाने के बाद भारत-इजरायल रिश्तों का भविष्य अज्ञात है। पिछले दशक में रक्षा और तकनीक में दोनों देशों के बंधन मजबूत हुए थे। बेंजामिन नेतन्याहू के नेतृत्व में दोनों देशों ने कई समझौते किए और रक्षा से लेकर तकनीकी जगत तक भारत-इजरायल की दोस्ती का डंका बजा. अब सवाल ये है कि क्या इजरायल में सत्ता बदलने के बाद भी ये दोस्ती ऐसे ही कायम रहेगी?
 
-### [भारत के साथ खत्म हो रही गंगा जल संधि, टेंशन में बांग्लादेश! क्या कर रहा मांग?](https://www.abplive.com/news/india/india-bangladesh-ganga-water-treaty-expire-after-30-years-dhaka-want-renew-pm-tarique-rahman-3225333)
-*ABP Live (India)* - Dec 10, 08:00 IST (iso: 2026-12-10T02:30:11+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/60fdab36752ecffd1396554c7826642b1796868693758344_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [पूर्व सेना प्रमुख, जिन्होंने नेतन्याहू को सत्ता से हटाया; ईरान पर इनकी नीति क्या?](https://www.amarujala.com/india-news/who-is-gadi-eisenkot-israel-former-idf-chief-of-staff-yashar-party-head-now-new-pm-defeat-netanyahu-explainer-2026-12-11)
+*Amar Ujala National* - Dec 11, 08:44 IST (iso: 2026-12-11T03:14:13+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/gadi-eisenkot_2fcd03b5192f6c69857eba25248901c7.jpeg?w=1200&dpr=1.0 -->
 
-भारत-बांग्लादेश गंगा जल संधि 12 दिसंबर को समाप्त हो रही है। ढाका ने नई गारंटी क्लॉज की मांग की है, लेकिन नई दिल्ली ने अब तक केवल एक बार ही जवाब भेजा है। भारत और बांग्लादेश के बीच 30 साल पहले हुई गंगा जल संधि खत्म होने की ओर है. यह इस साल 12 दिसंबर को एक्सपायर हो जाएगी. बांग्लादेश का इसकी वजह से तनाव बढ़ गया है.
+पूर्व सेना प्रमुख गादी आइजेनकोट ने प्रधानमंत्री नेतन्याहू को चुनौती देते हुए याशर पार्टी के नेतृत्व में चुनाव लड़ा। उनकी सैन्य पृष्ठभूमि और नेतन्याहू से नीतिगत अंतर उनके राजनीतिक एजेंडा का केंद्र बना है। कौन हैं गादी आइजेनकॉट? क्या है उनकी पारिवारिक, सैन्य और सियासी पृष्ठभूमि? प्रधानमंत्री नेतन्याहू को चुनौती दे रही उनकी याशर पार्टी का एजेंडा क्या? सैन्य करियर और बेंजामिन नेतन्याहू के साथ उनकी नीतियों में अंतर कितना?
 
-### [यूरोप से अमेरिका तक, PM मोदी 4 देशों के दौरे पर रवाना, बोले- 'संबंधों को मजबूती मिलेगी'](https://www.abplive.com/news/india/pm-modi-embarks-on-4-nation-tour-says-ties-will-be-strengthened-3225335)
-*ABP Live (India)* - Dec 10, 08:00 IST (iso: 2026-12-10T02:30:05+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/10/57dd0f7b2e7f7130564a286f4af2886d1796869757265130_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [पीएम मोदी ने गादी आइजेनकोट को इजरायल का प्रधानमंत्री बनने पर दी बधाई, क्‍या-क्‍या कहा?](https://hindi.news18.com/world/middle-east-pm-narendra-modi-congratulates-gadi-eisenkot-on-becoming-israel-pm-hopes-for-better-relations-ws-l-11048465.html)
+*News18 Hindi (World)* - Dec 11, 08:40 IST (iso: 2026-12-11T03:10:31+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pm-modi-congratulates-israel-pm-gadi-eisenkot-2026-12-8172eaa7ea68f10f266b25f6bfc55f6e-1200x800.jpg -->
 
-10 से 17 दिसंबर तक पीएम मोदी चार देशों का दौरा करेंगे। इस यात्रा में महत्वपूर्ण खनिज, तकनीकी सहयोग और निवेश जैसे रणनीतिक मुद्दों पर चर्चा का एजेंडा तय है। प्रधानमंत्री नरेंद्र मोदी 10 से 17 दिसंबर तक चार देशों की यात्रा के लिए रवाना हो गए हैं. वो सबसे पहले चेक गणराज्य पहुंचेंगे और फिर उसके बाद कनाडा, अमेरिका और बेल्जियम का दौरा करेंगे.
+प्रधानमंत्री नरेंद्र मोदी ने गादी आइजेनकोट को इजरायल के नए प्रधानमंत्री बनने पर बधाई दी। उन्होंने भारत और इजरायल के बीच की चिरस्थायी मित्रता को महत्व देने और संबंधों को नई ऊंचाइयों पर ले जाने की उम्मीद जताई। प्रधानमंत्री नरेंद्र मोदी ने गादी आइजेनकोट को इजराइल का प्रधानमंत्री बनने पर बधाई दी है. पीएम मोदी ने भारत और इजराइल के संबंधों को नई ऊंचाइयों पर ले जाने की उम्मीद जताई है.
+
+### [सत्ता से हटते ही नेतन्याहू ने गादी आइजेनकोट को दी चुनौती, जानें क्या चेतावनी दी](https://www.amarujala.com/world/israel-politics-netanyahu-vows-to-topple-eisenkot-government-calls-it-a-government-of-fraud-and-lies-2026-12-11)
+*Amar Ujala World* - Dec 11, 08:35 IST (iso: 2026-12-11T03:05:01+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/11/parava-parathhanamatara-bjamana-natanayaha_23a2afa564781073b179d63d51801946.jpeg?w=1200&dpr=1.0 -->
+
+नेतन्याहू ने नई सरकार को झूठ और धोखे की सरकार कहकर चुनौती दी। उन्होंने आइजेनकोट की सरकार को गिराने का वादा किया। सत्ता से हटते ही नेतन्याहू ने गादी आइजेनकोट को दी चुनौती, जानें क्या चेतावनी दी।
+
+### [इजरायल में नेतन्याहू का 19 साल का दौर खत्म! गादी आइजेनकोट बने नए प्रधानमंत्री, पद संभालते ही](https://www.patrika.com/world-news/israel-new-pm-gadi-eisenkot-sworn-in-benjamin-netanyahu-ousted-21182788)
+*Patrika (World)* - Dec 11, 08:17 IST (iso: 2026-12-11T02:47:49+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Gadi-Eisenkot.webp -->
+
+गादी आइजेनकोट ने विश्वास मत जीतकर इजरायल के नए प्रधानमंत्री का पद संभाला। 120 सदस्यीय संसद में उनकी गठबंधन सरकार को 58 वोट मिले। इससे बेंजामिन नेतन्याहू का 19 साल का शासन समाप्त हो गया। इजरायल के सबसे लंबे समय तक प्रधानमंत्री रहे बेंजामिन नेतन्याहू की सत्ता से विदाई हो गई है और पूर्व सैन्य प्रमुख तथा यशार पार्टी के नेता गादी आइजेनकोट देश के 15वें प्रधानमंत्री बन गए हैं।
+
+### [सेना की वर्दी से PM की कुर्सी तक, गाजा युद्ध में खोया जवान बेटा, जानें गादी ने कैसे लिखी नेतन्याहू](https://hindi.news18.com/world/middle-east-israel-new-pm-gadi-eisenkot-full-profile-how-he-replaced-netanyahu-from-idf-officer-to-pm-11048499.html)
+*News18 Hindi (World)* - Dec 11, 07:48 IST (iso: 2026-12-11T02:18:56+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/gadi-aijenkot-2026-12-af5104543ff2b501aa884b3b3e2def80-1200x800.jpg -->
+
+पूर्व सैन्य प्रमुख गादी आइजेनकोट ने इजरायल की संसद में बहुमत साबित कर प्रधानमंत्री बने। वे यशार पार्टी के नेता हैं। नेतन्याहू के बाद वे देश के 15वें प्रधानमंत्री बने हैं। Who is Israel new pm Gadi Eisenkot: इजरायल में एक दशक तक सत्ता में रहे बेंजामिन नेतन्याहू को गद्दी से उतारना आसान बात नहीं थी. खासतौर पर किसी ऐसे शख्स के लिए, जो पॉलिटिक्स में न रहकर सेना का हिस्सा रहा हो.
 
 ---
 
