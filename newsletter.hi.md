@@ -1,176 +1,176 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 12, 2026 01:54 IST
-
----
-
-## दुनिया
-
-### [बिहार पहुंचे गृह मंत्री अमित शाह: 20 हजार करोड़ की परियोजनाओं की देंगे सौगात, पुलिसकर्मी भी होंगे](https://www.amarujala.com/bihar/amit-shah-reaches-bihar-on-2-day-visit-to-award-police-personnel-launch-projects-worth-rs-20-000-cr-2026-12-12)
-*Amar Ujala Breaking* - Dec 12, 12:37 IST (iso: 2026-12-12T07:07:36+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/shah-reaches-bihar-on-2-day-visit-to-award-police-personnel-launch-projects-worth-rs-20000-cr_8b431e760a5ea83a2fd3760734e73f91.jpeg?w=1200&dpr=1.0 -->
-
-गृह मंत्री अमित शाह ने बिहार के दो दिवसीय दौरे पर 20,000 करोड़ रुपये की परियोजनाओं का उद्घाटन किया। उन्होंने स्थानीय पुलिस कर्मियों को सम्मानित भी किया। यह दौरा राज्य के सुरक्षा और विकास कार्यक्रमों पर केंद्रित था। बिहार पहुंचे गृह मंत्री अमित शाह: 20 हजार करोड़ की परियोजनाओं की देंगे सौगात, पुलिसकर्मी भी होंगे।
-
-### [राजेंद्र पाल गौतम के 'जिन्ना जी को नमन' वाले बयान ने बिगाड़ दिया कांग्रेस का पूरा खेल!](https://www.amarujala.com/video/india-news/rajendra-pal-gautam-s-remark-paying-homage-to-jinnah-has-completely-derailed-the-congress-s-plans-2026-12-12)
-*Amar Ujala National* - Dec 12, 01:29 IST (iso: 2026-12-11T19:59:43+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/rajendra-pal-gautam-jinnah-ji-remark_ada31acc48ac2ddc89c5c8585b80c292.jpeg?w=1200&dpr=1.0 -->
-
-राजेंद्र पाल गौतम के जिन्ना को नमन देने वाले बयान ने कांग्रेस की रणनीति को प्रभावित किया। इस बयान ने पार्टी के अंदरूनी गतिविधियों को बदल दिया। स्रोत में इसका विस्तृत विश्लेषण नहीं दिया गया है। राजेंद्र पाल गौतम के 'जिन्ना जी को नमन' वाले बयान ने बिगाड़ दिया कांग्रेस का पूरा खेल!
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [सोमालिया में सैन्य हेलीकॉप्टर क्रैश: सभी 13 लोगों की मौत, उड़ान के 10 मिनट बाद टूटा संपर्क; क्या थी](https://www.amarujala.com/world/somali-military-helicopter-crash-kills-all-13-aboard-near-baidoa-2026-12-12)
-*Amar Ujala Breaking* - Dec 12, 12:33 IST (iso: 2026-12-12T07:03:21+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/halkapatara-karasha_d04b6629299ad53f5bf7a5d356d2db48.jpeg?w=1200&dpr=1.0 -->
-
-सोमालिया में एक सैन्य हेलीकॉप्टर क्रैश हो गया, जिसमें 13 लोगों की मौत हो गई। उड़ान के 10 मिनट बाद ही हेलीकॉप्टर से संपर्क टूट गया। घटना की सटीक वजह अभी जांच के अधीन है। सोमालिया में सैन्य हेलीकॉप्टर क्रैश: सभी 13 लोगों की मौत, उड़ान के 10 मिनट बाद टूटा संपर्क; क्या थी वजह?
-
-### [उधर इजरायल में सत्ता बदली, इधर ईरान ने होर्मुज में लगा दिया 24 महीनों का बैन, अब फटेगा महंगाई बम](https://hindi.news18.com/world/middle-east-iran-announces-24-month-strait-of-hormuz-ban-on-ships-visiting-israel-after-gadi-eisenkot-replaces-netanyahu-11050448.html)
-*News18 Hindi (World)* - Dec 11, 22:10 IST (iso: 2026-12-11T16:40:56+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Iran-Hormuz-24-Months-Ban-2026-12-4af6a30cd322529e2dec988a21c7c6a4-1200x800.jpg -->
-
-इजरायल में नए प्रधानमंत्री गादी आइजनकोट के शपथ ग्रहण के दिन ही ईरान ने होर्मुज जलडमरूमध्य पर प्रतिबंध लगाया। 1 जनवरी 2027 से इजरायली बंदरगाहों पर रुकने वाले जहाजों को 24 महीने तक गुजरने की अनुमति नहीं मिलेगी। इससे वैश्विक तेल और गैस की आपूर्ति प्रभावित होगी। इजरायल में बेंजामिन नेतन्याहू की जगह गादी आइजनकोट नए प्रधानमंत्री बने हैं. इसके ठीक अगले ही दिन ईरान ने एक बड़ा ऐलान कर दिया है.
-
-### [PM पद जाने के बाद ईरान को नेतन्याहू का खास संदेश, बोले- ‘चिंता न करें, मैं कहीं नहीं जा रहा’](https://www.patrika.com/world-news/benjamin-netanyahu-message-to-iranian-people-with-old-iran-flag-21187259)
-*Patrika (World)* - Dec 11, 21:43 IST (iso: 2026-12-11T16:13:25+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Benjamin-Netanyahu-Iran-Message.webp -->
-
-इजरायल के पूर्व प्रधानमंत्री बेंजामिन नेतन्याहू ने पद छोड़ने के बाद ईरान की जनता को संदेश भेजा। उन्होंने कहा कि वे कहीं नहीं जा रहे हैं। साथ ही उन्होंने इजरायल और ईरान की दोस्ती दर्शाती एक तस्वीर भी साझा की। Benjamin Netanyahu Iran Message: इजरायल के प्रधानमंत्री की कुर्सी जाने के बाद बेंजामिन नेतन्याहू ने ऐसा संदेश दिया है, जिसने सबका ध्यान खींच लिया है।
-
-### [नेतन्याहू के कुर्सी छोड़ते ही जाग उठा इजरायल का सबसे बड़ा ‘दुश्मन’, अब होगा आइजनकोट का असली इम्तिहान](https://hindi.news18.com/world/middle-east-hamas-vows-continued-resistance-after-netanyahu-exit-gadi-eisenkot-faces-first-big-test-in-israel-vs-gaza-11050386.html)
-*News18 Hindi (World)* - Dec 11, 21:28 IST (iso: 2026-12-11T15:58:07+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Hamas-Vows-Continued-Resistance-after-Netanyahu-Exit-Gadi-Eisenkot-2026-12-fd68c7c97213b0cda1c0af31030d64c3-1200x800.jpg -->
-
-इजरायल में सत्ता परिवर्तन के बाद हमास ने सख्त बयान जारी किया। संगठन का कहना है कि सरकार बदलने से जमीनी हकीकत नहीं बदलती। हमास ने इजरायल के सामने दो मांगें रखी हैं और लड़ाई जारी रखने का संकेत दिया है। बेंजामिन नेतन्याहू के कुर्सी छोड़ने और पूर्व सेना प्रमुख गादी आइजनकोट के इजरायल के नए प्रधानमंत्री बनते ही हमास ने सख्त बयान दिया है.
+**अपडेट:** December 12, 2026 16:19 IST
 
 ---
 
 ## एशिया-प्रशांत
 
-### [अभिनेत्री नोरा फतेही को फिर समन, राउज एवेन्यू कोर्ट ने कथित उगाही मामले में 23 दिसंबर को तलब किया](https://www.amarujala.com/delhi-ncr/rouse-avenue-court-has-issued-fresh-summons-to-bollywood-actor-nora-fatehi-to-depose-as-witnesse-in-mcoca-case-2026-12-12)
-*Amar Ujala Breaking* - Dec 12, 12:09 IST (iso: 2026-12-12T06:39:16+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/06/14/nara-fataha_9ac73dd7a22888f934c0f9db72e4d3c7.jpeg?w=1200&dpr=1.0 -->
+### [पीएम मोदी ने 2030 को लेकर किया बड़ा ऐलान, भारत-कनाडा ट्रेड पर दी गुडन्यूज](https://hindi.news18.com/world/rest-of-world-pm-modi-in-canada-live-toronto-ottawa-grand-event-pm-begins-official-state-visit-mar-carney-livenews-11050698.html)
+*News18 Hindi (World)* - Dec 12, 15:32 IST (iso: 2026-12-12T10:02:24+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pm-modi-2026-12-b6bea1c4f4caad7325c3f6bcb2b70eb1-1200x800.jpg -->
 
-दिल्ली की राउज एवेन्यू कोर्ट ने अभिनेत्री नोरा फतेही को कथित उगाही मामले में समन जारी किया है। कोर्ट ने उन्हें 23 दिसंबर को पेश होने का निर्देश दिया। यह मामला नए सिरे से खोला गया है। दिल्ली की राउज एवेन्यू कोर्ट ने बॉलीवुड अभिनेत्री नोरा फतेही को एक नए समन जारी किए हैं। अभिनेत्री नोरा फतेही को फिर समन, राउज एवेन्यू कोर्ट ने कथित उगाही मामले में 23 दिसंबर को तलब किया।
+नरेंद्र मोदी टोरंटो पहुंचे। उन्होंने भारतीय समुदाय को संबोधित किया। भारत और कनाडा के बीच व्यापार संबंधों में सुधार की उम्मीद जताई गई। यह दौरा दोनों देशों के बीच तनाव कम करने का प्रयास है। PM Modi Canada Visit Live: प्रधानमंत्री नरेंद्र मोदी कनाडा के आधिकारिक दौरे पर पहुंच चुके हैं. टोरंटो शहर पहुंचकर उन्होंने भारतीयों को संबोधित करते हुए 'वी ड्रीम, वी डिलीवर' का मंत्र दिया है.
 
-### [पीएम मोदी का कनाडा दौरा LIVE: टोरंटो पहुंचे प्रधानमंत्री, कहा- विशेष यात्रा की शुरुआत; आज क्या हैं](https://www.amarujala.com/live/world/pm-modi-canada-visit-live-india-canada-relations-pm-meeting-with-mark-carney-bilateral-relations-updates-2026-12-12)
-*Amar Ujala World* - Dec 12, 01:53 IST (iso: 2026-12-11T20:23:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/pm-modi-canada-visit-live-india-canada-relations-pm-meeting-with-mark-carney-bilateral-relations_edeaf514d81e8ca1a2559b39f02ef1ab.jpeg?w=1200&dpr=1.0 -->
+### [IMF देगा पाकिस्तान को 11 हज़ार करोड़ की फंडिंग, जानिए पहले से कितना उधार बकाया](https://www.patrika.com/world-news/imf-approves-1-2-billion-funding-to-pakistan-21193535)
+*Patrika (World)* - Dec 12, 13:49 IST (iso: 2026-12-12T08:19:02+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/pakistan-imf.webp -->
 
-प्रधानमंत्री नरेंद्र मोदी ने टोरंटो पहुंचकर कनाडा दौरे की शुरुआत की। उन्होंने इसे विशेष यात्रा का आरंभ बताया। इस दौरान मार्क कार्नी से मुलाकात और द्विपक्षीय संबंधों पर चर्चा होगी। पीएम मोदी का कनाडा दौरा LIVE: टोरंटो पहुंचे प्रधानमंत्री, कहा- विशेष यात्रा की शुरुआत; आज क्या हैं।
+अंतर्राष्ट्रीय मुद्रा कोष ने पाकिस्तान को 11 हज़ार करोड़ रुपये की वित्तीय सहायता के लिए मंजूरी दे दी है। यह देश की आर्थिक स्थिति सुधारने के लिए एक नया कदम है। पाकिस्तान (Pakistan) की खराब आर्थिक स्थिति किसी से छिपी नहीं है। पाकिस्तान की अर्थव्यवस्था की कमर टूट चुकी है और देश में कंगाली छाई हुई है। अंतर्राष्ट्रीय मुद्रा कोष आईएमएफ – IMF (International Monetary Fund – IMF) कई बार पाकिस्तान को वित्तीय मदद मुहैया करा चुका है, लेकिन अभी भी पाकिस्तान की आर्थिक स्थिति में सुधार नहीं हुआ है।
 
-### [पाकिस्तान को छोड़ अब अफगानिस्तान को मनाने में जुटा चीन, क्या वखान कॉरिडोर वाले ‘लॉलीपॉप’ पर है नजर?](https://hindi.news18.com/world/south-asia-china-ditching-pakistan-for-afghanistan-un-push-frozen-funds-wakhan-corridor-shift-amid-cpec-stalls-amid-balochistan-unrest-11050517.html)
-*News18 Hindi (World)* - Dec 11, 23:53 IST (iso: 2026-12-11T18:23:39+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/China-Afghanistan-policy-2026-12-978d28ea14f1b7274091996388513873-1200x800.jpg -->
+### [30 साल पुरानी गंगा जल संधि खत्म, भारत-बांग्लादेश में क्यों नहीं बनी बात?](https://www.amarujala.com/video/world/30-year-old-ganges-water-treaty-ends-why-couldn-t-india-and-bangladesh-reach-an-agreement-2026-12-12)
+*Amar Ujala World* - Dec 12, 12:16 IST (iso: 2026-12-12T06:46:51+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/ganga-water-treaty-renewal_ad098be40493ce7885a186912091973f.jpeg?w=1200&dpr=1.0 -->
 
-चीन ने संयुक्त राष्ट्र में अफगानिस्तान के साथ बातचीत बढ़ाने की अपील की। बलूचिस्तान में सुरक्षा स्थिति खराब होने से चीन-पाकिस्तान आर्थिक गलियारा प्रभावित हुआ है। चीन अब वखान कॉरिडोर के माध्यम से अफगानिस्तान से सीधा जुड़ने की कोशिश कर रहा है। संयुक्त राष्ट्र सुरक्षा परिषद में चीन ने बड़ी अपील की है. उसने दुनिया के देशों से कहा है कि वो तालिबान सरकार के साथ बातचीत बढ़ाएं.
+भारत और बांग्लादेश के बीच गंगा जल संधि 12 दिसंबर 2026 को समाप्त हो रही है। नई बातचीत न होने से पानी के बंटवारे में तनाव बढ़ सकता है। भारत और बांग्लादेश के रिश्तों में एक बार फिर पानी को लेकर तनाव बढ़ने की आशंका है। इसकी वजह है गंगा नदी के पानी के बंटवारे से जुड़ी 30 साल पुरानी संधि, जिसकी मियाद 12 दिसंबर 2026 को समाप्त हो रही है।
 
-### [गंगा नदी समझौते में बांग्लादेश को किस बात की गारंटी चाहिए, भारत का कौन सा स्टैंड अडिग?](https://hindi.news18.com/world/south-asia-india-bangladesh-ganga-water-treaty-set-to-expire-why-dhaka-wants-guarantee-clause-and-where-delhi-stands-11050144.html)
-*News18 Hindi (World)* - Dec 11, 19:21 IST (iso: 2026-12-11T13:51:06+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Ganga-Water-Treaty-2026-12-bb810d653ccbe19da802f407e8ece9a4-1200x800.jpg -->
+### [पीएम मोदी के संबोधन से पहले रैली में घुसे खालिस्तान समर्थक, लहराया झंडा; भारतीय समुदाय ने कैसे](https://www.amarujala.com/world/canada-pro-khalistan-supporters-wave-separatist-flags-ahead-of-pm-modi-address-indian-diaspora-responds-strong-2026-12-12)
+*Amar Ujala World* - Dec 12, 11:44 IST (iso: 2026-12-12T06:14:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/khalsatana-samarathaka-ka-bharataya-samathaya-ka-lga-na-khathaugdha_4b254e7984e231f5b39c563c6a067b3b.gif?w=1200&dpr=1.0 -->
 
-गंगा जल समझौते की मियाद दिसंबर में खत्म होने जा रही है। बांग्लादेश नए समझौते में 1977 जैसा गारंटी क्लॉज चाहता है ताकि सूखे के दिनों में पानी की कमी न हो। भारत इस मांग को वैज्ञानिक और व्यावहारिक तौर पर असंभव मान रहा है। 1996 के गंगा जल समझौते की मियाद 12 दिसंबर को खत्म होने वाली है. इससे ठीक पहले बांग्लादेश ने एक नई मांग रख दी है.
+टोरंटो में मोदी के संबोधन से पहले खालिस्तान समर्थक रैली में घुसकर झंडा लहराया। स्थानीय भारतीय समुदाय ने तुरंत कार्रवाई कर उन्हें वहां से खदेड़ दिया। कनाडा: पीएम मोदी के संबोधन से पहले रैली में घुसे खालिस्तान समर्थक, लहराया झंडा; भारतीय समुदाय ने कैसे खदेड़ा?
 
-### [अफगानियों के दिल में बसते है हिंदुस्तानी, गली-गली में धुरंधर के फैन, आज देखिए काबुल की बिल्कुल असली](https://hindi.news18.com/world/south-asia-watch-real-kabul-video-afghani-people-love-indians-watch-how-how-the-country-looks-taliban-regime-11049655.html)
-*News18 Hindi (World)* - Dec 11, 18:53 IST (iso: 2026-12-11T13:23:59+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/kabul-news-2026-12-30a05cbb41bdd83144efb32c25fea622-1200x800.jpg -->
+### [PM मोदी की रैली में खालिस्तानियों ने की गुस्ताखी तो हिंदुस्तानियों ने पीट दिया, फिर लगे 'मोदी-मोदी'](https://hindi.news18.com/world/rest-of-world-pro-khalistan-supporters-tackled-by-crowd-in-pm-modi-toronto-event-people-chant-with-tricolours-11051013.html)
+*News18 Hindi (World)* - Dec 12, 10:56 IST (iso: 2026-12-12T05:26:17+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/khalistani-canada-2026-12-dcb0576fb84780b11509e7ebe70ff2ad-1200x800.jpg -->
 
-काबुल की गलियों में भारतीय फिल्मों के शौकीन लोगों की संख्या अधिक है। वीडियो में दिखाया गया कि स्थानीय लोग फास्ट फूड खाते हैं और हिंदी सिनेमा का आनंद लेते हैं। यह दृश्य अफगानिस्तान की आम जनजीवन की वास्तविकता को दर्शाता है। Afghanistan Original Video: अफगानिस्तान को लेकर अक्सर इमेज ऐसी बनती है, जहां सिर्फ और सिर्फ धूल भरी सड़कें और कदम-कदम पर खतरे होंगे.
+टोरंटो रैली में दो खालिस्तान समर्थकों ने माहौल खराब करने की कोशिश की। भारतीय भीड़ ने उन्हें घेरकर झंडे छीन लिए और उन्हें सबक सिखाया। PM Modi Rally Disrupt by Khalistani: पीएम मोदी के टोरंटो संबोधन के दौरान एक वक्त ऐसा भी आया, जब प्रधानमंत्री प्रवासी भारतीयों के बीच भाषण दे रहे थे और दो खालिस्तान समर्थकों ने माहौल खराब करने की कोशिश की.
 
-### [सिंधु जल समझौते को लेकर परमाणु युद्ध पर उतरा पाकिस्तान, ख्वाजा आसिफ ने बौखलाहट में पार की हदें](https://hindi.news18.com/world/pakistan-pakistan-nuclear-threat-over-indus-waters-treaty-defence-minister-khawaja-asif-warns-india-of-nuclear-holocaust-11049896.html)
-*News18 Hindi (World)* - Dec 11, 17:46 IST (iso: 2026-12-11T12:16:42+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Pakistan-Nuclear-Threat-Over-Indus-Waters-Treaty-2026-12-6698c72131c3a84b38ae27c59e0f5a77-1200x800.jpg -->
+### [30 साल बाद भारत-बांग्लादेश गंगा जल-संधि खत्म, शेख हसीना के बाद अब पानी के मुद्दे पर बढ़ेगा तनाव?](https://www.patrika.com/world-news/india-bangladesh-ganga-water-treaty-ends-today-after-30-years-21191865)
+*Patrika (World)* - Dec 12, 10:01 IST (iso: 2026-12-12T04:31:17+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/india-bangladesh-ganga-water-treaty.webp -->
 
-पहलगाम हमले के बाद भारत ने सिंधु जल समझौता स्थगित कर दिया। पाकिस्तान के रक्षा मंत्री ख्वाजा आसिफ ने इस पर भारत को परमाणु प्रलय की धमकी दी। भारत ने अपना फैसला अडिग रखते हुए आतंकवाद के खिलाफ कड़ी कार्रवाई की बात कही। पहलगाम आतंकी हमले के बाद भारत ने 1960 का सिंधु जल समझौता सस्पेंड कर दिया था. अब इस फैसले से पाकिस्तान की बौखलाहट खुलकर सामने आ गई है.
+1996 में हुए भारत-बांग्लादेश गंगा जल संधि का 30 साल पूरे होने पर 12 दिसंबर को समाप्ति हो रही है। पानी के मुद्दे पर भविष्य में तनाव बढ़ने की संभावना है। 1996 में दोनों देशों के बीच हुए इस समझौते का 30 साल बाद आज, दिसंबर 12 को हो रहा है। गंगा नदी का पानी दोनों देशों के लिए बेहद अहम है।
 
-### [खिलौने को सीने लगाए घूमता जो बंदर, 1 साल की उम्र में हुई उस ‘पंच मंकी’ की मौत, आखिर तक मां के प्यार](https://hindi.news18.com/world/rest-of-world-viral-punch-monkey-passed-away-at-age-1-in-japan-zoo-hospital-after-lifelong-bond-with-stuffed-toy-abandoned-by-mother-11049711.html)
-*News18 Hindi (World)* - Dec 11, 16:41 IST (iso: 2026-12-11T11:11:42+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Punch-the-monkey-2026-12-2f4c6c133ec5d58cede5594795c3f87d-1200x800.jpg -->
+### [टोरंटो में पीएम मोदी का 'विकसित भारत' विजन: भारतीय समुदाय बोला- सपनों को पूरा करना हमारा कर्तव्य](https://www.amarujala.com/world/pm-modi-toronto-address-indian-diaspora-praises-we-dream-we-deliver-message-india-canada-trade-2026-12-12)
+*Amar Ujala World* - Dec 12, 09:07 IST (iso: 2026-12-12T03:37:11+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/paema-matha-kanada-thara_bd15d5a16a4f019a8e47d17c4ec17bbb.jpeg?w=1200&dpr=1.0 -->
 
-जापान के इचिकावा सिटी चिड़ियाघर में नन्हा बंदर पंच की एक साल की उम्र में मौत हो गई। मां से अलग होने के बाद वह हमेशा एक नारंगी सॉफ्ट टॉय को साथ रखता था। आंतों की गंभीर बीमारी के कारण उसकी मृत्यु हुई। एक नारंगी सॉफ्ट टॉय को सीने से लगाए घूमने वाला नन्हा जापानी बंदर 'पंच' अब नहीं रहा.
+टोरंटो में भारतीय समुदाय ने मोदी के 'विकसित भारत' संदेश का समर्थन किया। उन्होंने सपनों को पूरा करने को अपना कर्तव्य बताया। भारत-कनाडा व्यापार और विकास के मुद्दे पर चर्चा हुई। टोरंटो में पीएम मोदी का 'विकसित भारत' विजन: भारतीय समुदाय बोला- सपनों को पूरा करना हमारा कर्तव्य।
 
-### [दुनिया का दिल जीतने वाले वायरल बंदर ‘पंच’ की जापान के चिड़ियाघर में मौत](https://www.patrika.com/world-news/punch-monkey-dies-japan-zoo-stuffed-orangutan-toy-21185842)
-*Patrika (World)* - Dec 11, 16:10 IST (iso: 2026-12-11T10:40:38+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Punch-Monkey.webp -->
+### ['भारत-कनाडा संबंध सरकारों से कहीं आगे': जयशंकर बोले- एआई तय करेगा दुनिया में स्वास्थ्य और नवाचार का](https://www.amarujala.com/world/india-canada-relations-india-eam-s-jaishankar-and-canada-foreign-minister-anita-anand-in-ai-hackathon-news-upd-2026-12-12)
+*Amar Ujala World* - Dec 12, 08:23 IST (iso: 2026-12-12T02:53:30+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/s-jaishankar-mea_5f107b4344657a65717a24a6d687678c.jpeg?w=1200&dpr=1.0 -->
 
-जापान के इचिकावा सिटी चिड़ियाघर में वायरल बंदर पंच की एक साल की उम्र में मौत हो गई। मां से अलग होने के बाद वह एक नारंगी सॉफ्ट टॉय को अपना सहारा बनाता था। आंतों की बीमारी के कारण उसकी मृत्यु हुई, जिसने दुनिया भर में गहरा दुख दिलाया। Monkey Punch Death: जापान के चिड़ियाघर में अपनी मां से बिछड़ने के बाद एक सॉफ्ट टॉय को ही अपना सहारा बनाने वाला नन्हा बंदर पंच अब इस दुनिया में नहीं रहा।
+जयशंकर ने टोरंटो में भारत-कनाडा संबंधों को सरकारों से आगे बताया। उन्होंने एआई को स्वास्थ्य और नवाचार का निर्णायक बताया। उन्होंने कहा कि लोग एआई का भविष्य तय करेंगे। टोरंटो में आयोजित 'इंडिया-कनाडा एआई हैकाथॉन' को संबोधित करते हुए भारत के विदेश मंत्री ने कहा, "याद रखें कि एआई आपका भविष्य तय नहीं करेगा, बल्कि आप एआई का भविष्य तय करेंगे।"।
 
----
+### [कनाडाई कर्मचारी की बिगड़ी तबीयत, तो पीएम मोदी ने रुकवाया काफिला, अस्पताल भिजवाकर ही बढ़े आगे](https://hindi.news18.com/world/rest-of-world-pm-modi-stopped-carvan-as-candian-staff-was-feeling-unwell-resumes-after-sending-hospital-11050841.html)
+*News18 Hindi (World)* - Dec 12, 08:16 IST (iso: 2026-12-12T02:46:44+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/PM-CANADA-N-2026-12-f920b5ed7497e16bc4184fd3cd7c1d59-1200x800.jpg -->
 
-## अमेरिका
+टोरंटो में रैली के दौरान एक कनाडाई कर्मचारी की तबीयत खराब हुई। मोदी ने काफिला रोकवाया और उसे अस्पताल भेजवाया। यहां टोरंटो में उन्होंने भारतीय समुदाय के लोगों की एक बड़ी रैली संबोधित की. अपने व्यस्त कार्यक्रम के दौरान उन्होंने एक कनाडाई कर्मचारी की तबीयत खराब होने की सूचना मिलते ही उन्होंने जो संवेदनशीलता दिखाई, उसकी खूब चर्चा हो रही है.
 
-### [कनाडा के दौरे पर पहुंचे प्रधानमंत्री मोदी: रिश्तों में नई शुरुआत की तैयारी, व्यापार समझौते पर लग](https://www.amarujala.com/world/pm-modi-arrives-in-canada-to-further-strengthen-bilateral-partnership-across-multiple-areas-2026-12-12)
-*Amar Ujala Breaking* - Dec 12, 01:08 IST (iso: 2026-12-11T19:38:17+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/pm-modi-arrives-in-canada-to-further-strengthen-bilateral-partnership-across-multiple-areas_6cde4a635dcd5ade6b291f1a59488db7.jpeg?w=1200&dpr=1.0 -->
+### [पाकिस्तान के कराची में आतंकी हमले का डर, अमेरिकी कॉन्सुलेट ने जारी किया सिक्योरिटी अलर्ट](https://hindi.news18.com/world/pakistan-terror-threat-in-karachi-us-consulate-issues-security-alert-in-pakistan-11050742.html)
+*News18 Hindi (World)* - Dec 12, 08:06 IST (iso: 2026-12-12T02:36:33+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Pakistan-Army-2026-12-cbb4adffa1c60c5cc1200b594cb8e7e8-1200x800.jpg -->
 
-प्रधानमंत्री नरेंद्र मोदी ने कनाडा में द्विपक्षीय संबंधों को मजबूत करने के लिए दौरे की शुरुआत की। इस यात्रा का मुख्य उद्देश्य व्यापार समझौते पर सहमति बनाना है। दोनों देशों ने ऊर्जा और तकनीक क्षेत्रों में सहयोग बढ़ाने पर जोर दिया। कनाडा के दौरे पर पहुंचे प्रधानमंत्री मोदी: रिश्तों में नई शुरुआत की तैयारी, व्यापार समझौते पर लग।
+अमेरिकी कॉन्सुलेट ने 11 दिसंबर को कराची में सुरक्षा अलर्ट जारी किया। आतंकी हमले की आशंका पर कर्मचारियों की आवाजाही सीमित की गई। Pakistan News: पाकिस्तान के कराची में आतंकी हमलों की आशंका को देखते हुए अमेरिकी कॉन्सुलेट जनरल ने 11 दिसंबर को सिक्योरिटी अलर्ट जारी किया है. अलर्ट में आशंका जताई गई है कि आतंकी शहर के पर्यटन और परिवहन से जुड़े इलाकों को निशाना बना सकते हैं.
 
-### [अमेरिका पुराने फाइटर जेट को कर रहा अपग्रेड, शीत युद्ध में बनाया गया हथियार अब करेगा ड्रोन हमले नाकाम](https://www.patrika.com/world-news/soviet-fighter-jet-us-f15-fighter-jet-upgrade-drone-hunter-70-rockets-21185644)
-*Patrika (World)* - Dec 11, 16:15 IST (iso: 2026-12-11T10:45:42+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/US-Fighter-Jet.webp -->
+### [कनाडा में गूंजा 'वी ड्रीम, वी डिलीवर' का नारा: पीएम मोदी बोले- भारतीयों ने मेहनत से बनाई पहचान, और](https://www.amarujala.com/world/we-dream-we-deliver-slogan-resonates-in-canada-pm-modi-says-indians-carved-niche-themselves-through-hard-work-2026-12-12)
+*Amar Ujala World* - Dec 12, 07:48 IST (iso: 2026-12-12T02:18:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/paema-narathara-matha_3237e55bc755eecf541e10e637e693f7.jpeg?w=1200&dpr=1.0 -->
 
-अमेरिकी वायुसेना ड्रोन हमलों से निपटने के लिए पुराने F-15 फाइटर जेट को अपग्रेड कर रही है। यह कदम महंगी मिसाइलों के बजाय सस्ते ड्रोन को मारने के लिए उठाया गया है। यह अपग्रेड शीत युद्ध के युद्ध विमानों को आधुनिक युद्ध के लिए तैयार करेगा। US Air Force: आधुनिक युद्ध में ड्रोन के बढ़ते उपयोग के चलते युद्ध का तरीका ही बदल गया है।
+टोरंटो में मोदी ने भारतीय समुदाय को संबोधित किया। उन्होंने कहा कि भारतीयों ने मेहनत से अपनी पहचान बनाई। कनाडा में गूंजा 'वी ड्रीम, वी डिलीवर' का नारा: पीएम मोदी बोले- भारतीयों ने मेहनत से बनाई पहचान, और।
 
 ---
 
 ## यूरोप और रूस
 
-### ['वेलकम पीएम मोदी', पोस्टर्स से पट गई टोरंटो की एक पूरी गली, पलक पांवड़े बिछाए राह देख रहा कनाडा](https://hindi.news18.com/world/rest-of-world-welcome-pm-modi-in-canada-toronto-york-street-lit-up-mark-carney-talks-india-canada-ties-reset-11050656.html)
-*News18 Hindi (World)* - Dec 12, 00:03 IST (iso: 2026-12-11T18:33:39+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/PM-Modi-Canada-Visit-2026-12-d79aee4845e0557f5cf88aa5f86f4731-1200x800.jpg -->
+### [बेलग्रेड के पास हथियार फैक्ट्री में 15 मिनट में 10 से ज्यादा विस्फोट, 700 से ज्यादा घायल, भूकंप के](https://www.patrika.com/world-news/serbia-belgrade-bomb-factory-explosion-700-injured-21193979)
+*Patrika (World)* - Dec 12, 15:13 IST (iso: 2026-12-12T09:43:21+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Serbia-factory-blast.webp -->
 
-टोरंटो में भारतीय समुदाय ने प्रधानमंत्री मोदी के स्वागत के लिए बड़े स्तर पर तैयारी की। यॉर्क स्ट्रीट पर पोस्टर लगे और नियाग्रा फॉल्स को तिरंगे से सजाया गया। यह 2015 के बाद किसी भारतीय प्रधानमंत्री की पहली द्विपक्षीय यात्रा है। प्रधानमंत्री नरेंद्र मोदी 11 और 12 दिसंबर को कनाडा दौरे पर हैं. इसे लेकर टोरंटो में गजब का उत्साह दिख रहा है.
+बेलग्रेड के पास बारिच में विस्फोटक कारखाने में लगातार धमाके हुए। सत्रह मिनट के अंदर दस से अधिक विस्फोट दर्ज किए गए। सात सौ से अधिक लोग घायल हुए। अधिकारियों ने कुछ मौतों की पुष्टि की है। Serbia Explosion: बेलग्रेड के पास बारिच गांव में शनिवार को सर्बिया की ‘प्रवा इस्क्रा नामेंस्का’ (Prva Iskra Namenska) नाम की विस्फोटक फैक्ट्री में जबरदस्त धमाके हुए।
 
-### [यूक्रेन में रूस का डबल अटैक, 2 बसें उड़ाईं फिर कार में फटा बम, 29 मौतों के बाद ‘हॉलीडे सीजफायर’](https://hindi.news18.com/world/europe-russia-ukraine-war-escalates-25-dead-in-zaporizhzhia-bus-attacks-general-killed-in-kyiv-blast-before-holiday-ceasefire-11050599.html)
-*News18 Hindi (World)* - Dec 11, 23:51 IST (iso: 2026-12-11T18:21:55+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/Russia-Ukraine-War-Ceasefire-2026-10-eec676c3e3e5c32e41de769c2941381a-1200x800.jpg -->
+### [कौन थे ब्रिगेडियर जनरल सेरही सिरचेंको, जिनकी मौत से तड़पा यूक्रेन, 'हीरो ऑफ यूक्रेन' की मौत ने](https://hindi.news18.com/world/europe-who-was-brig-gen-serhii-sirchenko-deputy-commander-of-ground-forces-killed-in-car-blast-ws-l-11051718.html)
+*News18 Hindi (World)* - Dec 12, 14:54 IST (iso: 2026-12-12T09:24:28+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/ukraine-gen-2026-12-f765b837fb5e08a4d2f8a7e54882b00b-1200x800.jpg -->
 
-यूक्रेन में रूसी हमलों में 29 लोगों की मौत हो गई। जापोरिज़िया में दो बसों पर हमले में 25 लोग मारे गए। कीव में कार बम धमाके में एक ब्रिगेडियर जनरल समेत चार लोग हताहत हुए। इसके तुरंत बाद ट्रंप ने हॉलिडे सीजफायर का ऐलान किया। रूस और यूक्रेन की जंग में एक ही दिन बड़े हमले हुए. इनमें कुल 29 लोगों की मौत हो गई.
+यूक्रेन के ब्रिगेडियर जनरल सेरही सिरचेंको की कार बम धमाके में मौत हो गई। वे ऑपरेशन कमांड नॉर्थ के उप प्रमुख थे। उनकी मृत्यु ने यूक्रेन में शोक की लहर खड़ी कर दी। यह घटना युद्धविराम के दौरान हुई। Who Was Brig Gen Serhii Sirchenko: यूक्रेन-रूस के युद्ध में कुछ दिनों का युद्धविराम हुआ है लेकिन ये खुशी कीव के लिए मातम में बदल गई, जब उनके ऑपरेशन कमांड नॉर्थ के डिप्टी कमांडर की मौत हो गई.
 
-### [चीन से सस्ते पुर्जे लेकर अमेरिका को बेच रहे दूसरे देश, ट्रंप प्रशासन ने उठाए सवाल](https://www.patrika.com/world-news/donald-trump-targeted-tariffs-india-china-and-14-other-countries-21187526)
-*Patrika (World)* - Dec 11, 22:43 IST (iso: 2026-12-11T17:13:54+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Donald-Trump.webp -->
+### [रूस-यूक्रेन की लड़ाई में सर्बिया को किसने ठोका? डिफेंस फैक्ट्री में धड़ाधड़ धमाके, भूकंप जैसी कांपी](https://hindi.news18.com/world/europe-massive-explosions-in-serbia-serial-blasts-seen-belgrade-defence-factory-11051355.html)
+*News18 Hindi (World)* - Dec 12, 14:27 IST (iso: 2026-12-12T08:57:21+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/serbia-news-2026-12-31fe6af91e44348681d129bf9ddadae9-1200x800.jpg -->
 
-अमेरिकी व्यापार प्रतिनिधि जैमीसन ग्रीर ने 14 देशों पर आरोप लगाया। इन देशों की सरकारी नीतियों से अमेरिका में जरूरत से ज्यादा सामान आया है। इससे अमेरिकी बाजार पर असर पड़ा है। ट्रंप प्रशासन ने इन देशों से सवाल पूछे हैं। India US Trade Relations: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप की टैरिफ नीति को लेकर एक बार फिर भारत समेत कई देशों पर सवाल उठे हैं।
+सर्बिया की राजधानी बेलग्रेड के पास रक्षा कारखाने में कई धमाके हुए। धमाकों की आवाज से पूरा इलाका हिल गया। कारखाने के ऊपर काला धुआं और तेज रोशनी दिखाई दी। घटना के कारण अभी स्पष्ट नहीं हुए हैं। Massive Blasts in Serbia: सर्बिया की राजधानी बेलग्रेड में धमाकों की तेज आवाज सुनाई दी. ये ब्लास्ट डिफेंस फैक्ट्री के पास हुआ और एक के बाद एक कई धमाकों से पूरा इलाका दहल उठा.
 
-### [खुदाई में कुल्हाड़ी लगते ही गूंजी टन की आवाज, छिपा मिला रोमन काल का खजाना, सोने के अक्षरों में](https://hindi.news18.com/world/rest-of-world-ancient-roman-glass-vessel-salacia-portugal-gold-leaf-homobone-inscription-egyptian-blue-pigment-excavation-local18-11050481.html)
-*News18 Hindi (World)* - Dec 11, 22:35 IST (iso: 2026-12-11T17:05:10+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Roman-Khajana-2026-12-69d8a5bcc265cfc93b2455401782f010-1200x800.jpg -->
+### [UK में पिता ने 3 मासूम बेटों की हत्या कर खुद भी दी जान, पत्नी को खिलौने पकड़े मिले बच्चों के शव](https://www.patrika.com/world-news/uk-father-kills-three-sons-and-himself-surrey-case-21192815)
+*Patrika (World)* - Dec 12, 13:03 IST (iso: 2026-12-12T07:33:56+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/11/crime_151c8e.webp -->
 
-पुर्तगाल के सलासिया में खुदाई के दौरान पहली से तीसरी सदी ईस्वी का रोमन कांच का पात्र मिला। इस पर सोने की पन्नी से लैटिन में होमबोन लिखा हुआ है। यह पात्र किसी रसूखदार व्यक्ति के दफन स्थल से जुड़ा माना जा रहा है। पुर्तगाल के सलासिया में खुदाई के दौरान जमीन से अचानक टन की आवाज हुई. जैसे ही कुल्‍हाड़ी इसपर पड़ी, उसकी वजह से यह जोरदार आवाज निकली.
+ब्रिटेन के सरे में एक पिता ने अपने तीन बेटों की हत्या कर खुदकुशी कर ली। पत्नी ने काम से लौटकर उन्हें बिस्तर पर मृत पाया। Crime News: ब्रिटेन के सरे में एक पिता ने अपने ही तीन मासूम बेटों की हत्या करने के बाद खुदकुशी कर ली। पत्नी जब काम से घर लौटी तो तीनों बच्चे अपने माता-पिता के बिस्तर पर मृत पड़े थे।
 
-### [कीव कार बम ब्लास्ट में ‘ऑपरेशनल कमांड नॉर्थ’ के डिप्टी कमांडर की मौत](https://www.patrika.com/world-news/kyiv-car-bomb-blast-senior-military-commander-among-4-killed-21187119)
-*Patrika (World)* - Dec 11, 20:39 IST (iso: 2026-12-11T15:09:50+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Kyiv-explosion.webp -->
+### [रूस-यूक्रेन युद्ध में बड़ी राहत, नए साल और क्रिसमस पर रुकेगी जंग, ट्रंप ने किया 'हॉलिडे सीजफायर' का](https://hindi.news18.com/world/europe-donald-trump-announces-holiday-ceasefire-between-russia-ukraine-in-festive-season-ws-l-11051193.html)
+*News18 Hindi (World)* - Dec 12, 12:06 IST (iso: 2026-12-12T06:36:59+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/russia-ukraine-n-2026-09-ed48bbf889ac1e7cbd6cbc8ba7d8cd64-1200x800.jpg -->
 
-यूक्रेन की राजधानी कीव में शुक्रवार को हुए कार बम विस्फोट में चार लोगों की मौत हो गई। मृतकों में ऑपरेशनल कमांड नॉर्थ के डिप्टी कमांडर ब्रिगेडियर जनरल सेरही सिरचेंको शामिल हैं। साथ ही लेफ्टिनेंट कर्नल बोहदान कालिनियुक और मेजर विक्टर बोरिसोविच भी मारे गए। Ukraine Car Bomb Attack: यूक्रेन की राजधानी कीव के मध्य हिस्से में हुए शुक्रवार को एक कार बम विस्फोट में एक वरिष्ठ सैन्य कमांडर समेत 4 लोगों की मौत हो गई है।
+ट्रंप ने क्रिसमस से नए साल तक रूस-यूक्रेन युद्ध में अस्थायी आतंकविराम का ऐलान किया है। दोनों देशों को इस अवधि में एक-दूसरे पर हमला करने से रोकना इसकी मुख्य शर्त है। Donald Trump Announces Holiday Ceasefire: फेस्टिव सीजन की दस्तक के साथ ही रूस और यूक्रेन युद्ध से जुड़ी हुई एक राहत देने वाली खबर आई है. अमेरिकी राष्ट्रपति ने ऐलान किया है कि दोनों ही देश क्रिसमस से नए साल की छुट्टियों तक एक-दूसरे पर किसी तरह का हमला नहीं करेंगे.
 
-### [रूस का कौन सा सीक्रेट हथियार बना रहा था वैज्ञानिक? न्यूक्लियर प्लांट ब्लास्ट ब्लास्ट हुआ और काम खत्म](https://hindi.news18.com/world/europe-russia-sarov-nuclear-blast-kills-top-scientists-working-on-secret-military-tech-why-putin-hide-his-name-sarov-toll-update-11050279.html)
-*News18 Hindi (World)* - Dec 11, 20:37 IST (iso: 2026-12-11T15:07:29+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Russia-Sarov-Nuclear-Blast-2026-12-7033d8b4bc487ceeb00914a0c1a57f6f-1200x800.jpg -->
+---
 
-रूस के सरोव परमाणु केंद्र में हुए धमाके में छह लोगों की मौत हुई थी। दस्तावेजों से पता चला कि दो मारे गए वैज्ञानिक रक्षा मंत्रालय के लिए गुप्त सैन्य तकनीक पर काम कर रहे थे। प्रशासन ने मृतकों के नाम और परियोजना की जानकारी छिपाई है। रूस के सरोव में परमाणु हथियार रिसर्च सेंटर के अंदर धमाका हुआ था.
+## अमेरिका
 
-### [1 करोड़ डिग्री तापमान! चीन ने धरती पर उतार दिया सूरज जैसा पावरहाउस, 10000 सेकंड से ज्यादा समय तक](https://hindi.news18.com/world/china-china-artificial-sun-hh70-reactor-nuclear-fusion-3-hours-plasma-world-record-11050246.html)
-*News18 Hindi (World)* - Dec 11, 19:51 IST (iso: 2026-12-11T14:21:56+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/China-Plasma-Fusion-2026-12-b4337e9fefb44208ef893ce5b4c105b8-1200x800.jpg -->
+### [25 राज्यों पर मंडराया खतरा, डिजिटल स्ट्राइक का 'इमरजेंसी अलर्ट', अमेरिका के मैरीलैंड में लगी](https://hindi.news18.com/world/america-maryland-declares-emergency-after-cyberattack-hits-insurance-system-11051574.html)
+*News18 Hindi (World)* - Dec 12, 14:05 IST (iso: 2026-12-12T08:35:58+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/MARYLAND-NEWS-2026-12-ab797027dd089713d0069227133dd458-1200x800.jpg -->
 
-चीन की एनर्जी सिंगुलैरिटी कंपनी के एचएच70 रिएक्टर ने न्यूक्लियर फ्यूजन में नया रिकॉर्ड बनाया है। यह रिएक्टर एक करोड़ डिग्री सेल्सियस तापमान पर तीन घंटे नौ मिनट तक प्लाज्मा बनाए रखने में सफल रहा। इसने फ्रांस के वेस्ट रिएक्टर के बीस मिनट के पुराने रिकॉर्ड को तोड़ दिया है। चीन की प्राइवेट कंपनी एनर्जी सिंगुलैरिटी के एचएच70 रिएक्टर ने न्यूक्लियर फ्यूजन में नया वर्ल्ड रिकॉर्ड बनाया है.
+अमेरिका में सातहई राज्यों पर साइबर हमले का खतरा मंडरा रहा है। मैरीलैंड में इमरजेंसी अलर्ट जारी किया गया है। अधिकारियों ने कहा कि खतरे से निपटने का सही उपाय अभी नहीं मिला है। देशभर में अलर्ट की स्थिति बनी हुई है। Emergency Alert For Cyber attack: जरा सोचिए कि एक ऐसे देश के 25 राज्यों में एक साथ खतरा मंडराने लगे, तो क्या स्थिति होगी?
 
-### [साल 2100 तक जमने की कगार पर होंगे करीब 7.5 करोड़ लोग, अटलांटिक की धाराएं थमने से इन 2 देशों पर](https://hindi.news18.com/world/europe-atlantic-ocean-currents-collapse-risk-ireland-uk-freeze-by-2100-claims-study-11050020.html)
-*News18 Hindi (World)* - Dec 11, 18:32 IST (iso: 2026-12-11T13:02:49+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Atlantic-Currents-Flip-2026-12-b7ea30442b273a1b0b45aee9e1ce02be-1200x800.jpg -->
+### [मिलवॉकी के इस्लामिक सेंटर में गोलीबारी का हमलावर ने किया था लाइवस्ट्रीम! मामले पर पुलिस क्या बोली?](https://www.amarujala.com/world/milwaukee-islamic-center-shooting-gunman-livestreamed-attack-social-media-2026-12-12)
+*Amar Ujala World* - Dec 12, 10:01 IST (iso: 2026-12-12T04:31:06+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/milwaukee-mosque-shooting_cc1fcbc3ef161f4e6f46e1793b92e33a.jpeg?w=1200&dpr=1.0 -->
 
-नेचर जर्नल में प्रकाशित अध्ययन के अनुसार 2100 तक अटलांटिक धाराओं की कमजोरी से आयरलैंड और ब्रिटेन में भारी ठंड पड़ सकती है। हैम्बर्ग यूनिवर्सिटी के शोधकर्ताओं ने 26 क्लाइमेट मॉडल का विश्लेषण किया। यह प्रभाव पूरे यूरोप के बजाय मुख्य रूप से इन दो देशों पर पड़ेगा। साल 2100 तक अटलांटिक महासागर की धाराएं कमजोर होने से पूरे यूरोप के बजाय मुख्य रूप से आयरलैंड और ब्रिटेन में भारी ठंड पड़ सकती है.
+मिलवॉकी के इस्लामिक सेंटर में हुई गोलीबारी का हमलावर ने लाइवस्ट्रीम किया। पुलिस ने इस मामले की जांच शुरू कर दी है और विवरण जारी किए हैं। अमेरिका: मिलवॉकी के इस्लामिक सेंटर में गोलीबारी का हमलावर ने किया था लाइवस्ट्रीम! मामले पर पुलिस क्या बोली?
 
-### [गांव के 3 घरों के नीचे दबी थी 1700 साल पुरानी बैंक, मरम्मत के लिए खोदी गई जमीन तो भलभलाकर निकला](https://hindi.news18.com/world/europe-viral-1700-year-old-roman-coin-treasure-found-under-three-houses-in-amphorae-france-meuse-village-11050089.html)
-*News18 Hindi (World)* - Dec 11, 18:31 IST (iso: 2026-12-11T13:01:26+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Viral-1700-Year-Old-Roman-Coin-Treasure-Found-Under-Three-Houses-in-Amphorae-France-2026-12-69f74fa135ca018d5edd23953fd0e03e-1200x800.jpg -->
+### [30,000 से ज़्यादा लोगों ने लगाए ‘मोदी-मोदी’ के नारे, वेन्यू के बाहर खालिस्तानियों ने किया](https://www.patrika.com/world-news/pm-modi-toronto-rally-more-than-30000-people-gathered-khalistan-supporters-protested-outside-venue-21191313)
+*Patrika (World)* - Dec 12, 09:27 IST (iso: 2026-12-12T03:57:52+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/pm-modi-toronto-rally.webp -->
 
-एक गांव में मरम्मत के दौरान तीन पुराने घरों के नीचे मिट्टी के बर्तन मिले। इनमें 1700 साल पुराना रोमन काल का खजाना रखा था। यह खोज उस युग के अमीर जीवनशैली और धन प्रबंधन का प्रमाण है। एक गांव में एक घर को पक्का किया जा रहा था. इसी खुदाई में 1700 साल पुराना राज खुल गया. पुरातत्वविदों को तीन पुराने घरों के नीचे मिट्टी के बड़े बर्तन मिले.
+नरेंद्र मोदी ने टोरंटो के रोजर्स सेंटर में 30,000 से अधिक लोगों को संबोधित किया। रैली के बाहर खालिस्तानी समर्थकों ने विरोध प्रदर्शन किया। कनाडाई प्रधानमंत्री मार्क कार्नी इस कार्यक्रम में शामिल नहीं हुए। पीएम नरेंद्र मोदी (Prime Minister Narendra Modi) अपने चार देशों के दौरे के दूसरे चरण के तहत कनाडा (Canada) पहुंच चुके हैं। कनाडा के टोरंटो में पीएम मोदी ने एक महारैली (Toronto Rally) को संबोधित किया, जिसका आयोजन रोजर्स सेंटर स्टेडियम में हुआ।
+
+### [PM मोदी ने कनाडा के प्रधानमंत्री की जमकर की तारीफ, बोले- 'जब कार्नी बोलते हैं, तो दुनिया सुनती है'](https://hindi.news18.com/world/rest-of-world-pm-modi-praises-canadian-pm-mark-carney-says-when-he-speaks-world-listens-ws-l-11050955.html)
+*News18 Hindi (World)* - Dec 12, 09:06 IST (iso: 2026-12-12T03:36:38+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/PM-Modi-77-2026-12-34b71feda3e9d5b19d32c04278be25d0-1200x800.jpg -->
+
+नरेंद्र मोदी ने कनाडा के प्रधानमंत्री मार्क कार्नी की तारीफ की। उन्होंने कहा कि कार्नी स्पष्ट विचार रखते हैं। मोदी का दावा है कि दुनिया कार्नी की बातों को गंभीरता से सुनती है। PM Modi Canada Visit News: कनाडा के दौरे पर पहुंचे प्रधानमंत्री नरेंद्र मोदी ने वहां के प्रधानमंत्री मार्क कार्नी की दिल खोलकर तारीफ की है. उन्होंने कहा कि वे अपने विचारों में काफी स्पष्ट हैं और जब वे बात करते हैं, तो दुनिया उनकी बातें सुनती है.
+
+### [अमेरिका में शटडाउन का खतरा टला: सीनेट ने अस्थायी फंडिंग बिल को दी मंजूरी, किस विवाद के चलते घंटों](https://www.amarujala.com/world/us-senate-passes-stopgap-funding-bill-avert-government-shutdown-donald-trump-2026-12-12)
+*Amar Ujala World* - Dec 12, 08:41 IST (iso: 2026-12-12T03:11:29+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/us-senate_95e34997b6db5d1793257e35098a49e1.jpeg?w=1200&dpr=1.0 -->
+
+अमेरिकी सीनेट ने अस्थायी फंडिंग बिल को मंजूरी दे दी। इससे सरकार के शटडाउन का खतरा टल गया। घंटों तक चले मतदान के बाद यह निर्णय लिया गया। अमेरिका में शटडाउन का खतरा टला: सीनेट ने अस्थायी फंडिंग बिल को दी मंजूरी, किस विवाद के चलते घंटों रुका मतदान?
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [पहले इजरायल से दोस्ती करो, तभी परमाणु बम की चाभी लो; डोनाल्ड ट्रंप ने सऊदी अरब के आगे रखी शर्त](https://hindi.news18.com/world/america-donald-trump-holds-up-saudi-arabia-nuclear-deal-over-israel-11051409.html)
+*News18 Hindi (World)* - Dec 12, 12:59 IST (iso: 2026-12-12T07:29:42+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Donald-Trump-50-2026-12-ba4efa05fa3ec10d1818654f14c6fbcb-1200x800.jpg -->
+
+डोनाल्ड ट्रंप ने सऊदी अरब को अमेरिकी परमाणु तकनीक देने की शर्त लगाई है। रियाद को पहले इजरायल के साथ राजनयिक संबंध स्थापित करने होंगे। US-Saudi Nuclear Agreement: सऊदी अरब को अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप गच्चा देते दिख रहे हैं. सऊदी अरब को अगर अमेरिकी परमाणु तकनीक हासिल करनी है तो उसे पहले इजरायल से दोस्ती करनी होगी. जी हां, राष्ट्रपति डोनाल्ड ट्रंप चाहते हैं कि रियाद पहले इजरायल के साथ राजनयिक संबंध बनाए, तभी अरबों डॉलर के परमाणु सहयोग समझौते को आगे बढ़ाया जाएगा.
+
+---
+
+## दुनिया
+
+### [अभिषेक बनर्जी की गाड़ी पर भीड़ ने किया पथराव, हमले के बाद टीएमसी सांसद ने क्या आरोप लगाया?](https://www.amarujala.com/india-news/abhishek-banerjee-s-car-attacked-in-kolkata-pelted-with-bricks-and-stones-2026-12-12)
+*Amar Ujala Breaking* - Dec 12, 12:36 IST (iso: 2026-12-12T07:06:22+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/abhashhaka-bnaraja-ka-kara-para-hamal_0141f147d60fd35e8e4382e488a5055e.gif?w=1200&dpr=1.0 -->
+
+कोलकाता में अभिषेक बनर्जी की गाड़ी पर भीड़ ने पथराव किया। टीएमसी सांसद ने इस हमले के लिए विपक्षी दलों को जिम्मेदार ठहराया। अभिषेक बनर्जी की गाड़ी पर भीड़ ने किया पथराव, हमले के बाद टीएमसी सांसद ने क्या आरोप लगाया?
+
+### [पीएम मोदी ने जैसे ही मार्क कार्नी का लिया नाम, लोगों का कुछ यूं था रिएक्शन!](https://www.amarujala.com/video/world/as-soon-as-pm-modi-mentioned-mark-carney-here-s-how-people-reacted-2026-12-12)
+*Amar Ujala World* - Dec 12, 08:17 IST (iso: 2026-12-12T02:47:22+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/pm-matha-na-jasa-ha-mark-carney-ka-lya-nama-lga-ka-kachha-ya-tha-raekashana-pm-modi-canada-visit_7f2ad7e136ef68b6d548fc91e32eab12.jpeg?w=1200&dpr=1.0 -->
+
+पीएम मोदी ने मार्क कार्नी का नाम लिया। श्रोताओं का प्रतिक्रिया दर्शनीय रही। स्रोत में विस्तृत विवरण उपलब्ध नहीं है। पीएम मोदी ने जैसे ही मार्क कार्नी का लिया नाम, लोगों का कुछ यूं था रिएक्शन!
+
+### [इस्राइल की वैश्विक छवि बदलने और तनाव घटाने की चुनौती, क्या नाजुक गठबंधन को साध पाएंगे?](https://www.amarujala.com/world/israel-global-image-challenge-eisenkot-aims-to-reduce-tensions-and-bring-major-change-2026-12-12)
+*Amar Ujala World* - Dec 12, 07:59 IST (iso: 2026-12-12T02:29:55+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/isarail_081079d2593e184b1876502d4bff2fb3.jpeg?w=1200&dpr=1.0 -->
+
+इस्राइल को वैश्विक छवि सुधारने और तनाव घटाने की चुनौती का सामना करना होगा। नाजुक गठबंधन को बनाए रखना मुख्य प्रश्न है। गादी आइजनकोट: इस्राइल की वैश्विक छवि बदलने और तनाव घटाने की चुनौती, क्या नाजुक गठबंधन को साध पाएंगे?
 
 ---
 

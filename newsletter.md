@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 12, 2026 01:54 IST
+**Updated:** December 12, 2026 16:19 IST
 
 ---
 
@@ -11,6 +11,18 @@
 <!-- image: https://images.pexels.com/photos/12774460/pexels-photo-12774460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
+
+### [Security Council LIVE: Syria’s fragile progress](https://news.un.org/feed/view/en/story/2026/12/1168990)
+*UN News* - Dec 11, 17:30 IST (iso: 2026-12-11T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-04-2025-UNOCHA-Syria-11.jpg/image770x420cropped.jpg -->
+
+The UN Security Council reviewed Syria's fragile stability two years after the Assad regime fell. Officials briefed members on ongoing peace efforts and humanitarian needs. The country remains unstable amid lingering security challenges and unresolved political questions. Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war.
+
+### [Armed violence wreaking havoc in Central Africa](https://news.un.org/feed/view/en/story/2026/12/1168985)
+*UN News* - Dec 11, 17:30 IST (iso: 2026-12-11T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-CAR-UNOCA.webp/image770x420cropped.jpg -->
+
+The Security Council discussed efforts to combat the Lord’s Resistance Army in Central Africa. Armed groups continue to spread terror and lawlessness across the region. Officials presented updates on current counterinsurgency operations and regional security measures. The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.
 
 ### [Eritrea condemns UK’s visa ban after clash over migrant returns](https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns)
 *The Guardian* - Dec 11, 17:18 IST (iso: 2026-12-11T11:48:18+00:00)
@@ -38,49 +50,31 @@ Heavy rains in Gaza killed and displaced more people as infrastructure remains s
 
 ### [Record 8.7 million face severe hunger as famine risk looms in five counties](https://news.un.org/feed/view/en/story/2026/12/1168980)
 *UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_FAO_South_Sudan_IPC.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_FAO_South_Sudan_IPC.jpg/image560x340cropped.jpg -->
 
 Three UN agencies warned that 8.7 million people in South Sudan face severe hunger next year. Dry spells and conflict destroyed this year’s harvest. Five counties now face imminent famine risk according to the latest projections. A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.
-
-### [A welcome defeat of deeper US-Israeli military integration](https://asiatimes.com/2026/12/a-welcome-defeat-of-deeper-us-israeli-military-integration/)
-*Asia Times* - Dec 10, 13:41 IST (iso: 2026-12-10T08:11:24+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Israel-Gaza-Military.jpg -->
-
-The draft National Defense Authorization Act of 2027 rejected deeper military integration between the United States and Israel. This outcome halted a two-year push by the Trump administration and congressional supporters. The bill allocates one and a half trillion dollars for defense. The two-year-plus effort by Israel and its US supporters and by the Trump administration and some in Congress, to consolidate even further the longstanding relationship between the US and Israeli militaries, and the US and Israeli weapons researchers and producers, has been defeated.
-
-### [MPs call on UK government to sanction Israeli non-profit accused of promoting illegal settlement](https://news.sky.com/story/mps-call-on-uk-government-to-sanction-israeli-non-profit-accused-of-promoting-illegal-settlement-activities-13621957)
-*Sky News World* - Dec 09, 21:13 IST (iso: 2026-12-09T15:43:00+00:00)
-<!-- image: https://e3.365dm.com/26/12/1920x1080/skynews-shivat-zion-israel_7429201.jpg?20261209211757 -->
-
-Cross-party British MPs urged the government to sanction an Israeli non-profit accused of promoting illegal settlement activities. The call demands concrete action beyond previous promises. The move targets specific organizations facilitating settlement expansion in occupied territories. MPs from three parties have joined two major organisations in calling on the British government to translate the promised sanctions against illegal Israeli settlements into "meaningful action" against a non-profit organisation accused of promoting activities in such settlements.
-
-### [Continued fighting in DR Congo impacts Ebola response](https://news.un.org/feed/view/en/story/2026/12/1168966)
-*UN News* - Dec 09, 17:30 IST (iso: 2026-12-09T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/11-06-2026-MONUSCO-DR-Congo.jpg/image560x340cropped.jpg -->
-
-The UN Security Council discussed the Democratic Republic of the Congo amid its worst Ebola outbreak. Fighting continues to disrupt the health response. The crisis has produced nearly 13,000 cases and over 6,000 deaths since May, straining local infrastructure. The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.
-
-### [UN rights chief warns of worsening conflicts, shrinking freedoms](https://news.un.org/feed/view/en/story/2026/12/1168967)
-*UN News* - Dec 09, 17:30 IST (iso: 2026-12-09T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_OHCHR_Turk.jpg/image560x340cropped.jpg -->
-
-The UN rights chief highlighted growing threats to fundamental freedoms globally. She cited Sudanese aid workers and a Mexican journalist who survived an assassination attempt. Activists are demonstrating extraordinary courage while facing escalating risks to their safety and basic rights. From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.
 
 ---
 
 ## Asia-Pacific
+
+### [Satellite Images Suggest Gold Mining At Kyrgyz World Heritage Site](https://www.rferl.org/a/kyrgyzstan-unesco-heritage-site-gold-mining-western-tien-shan/33917254.html)
+*Radio Free Europe / Liberty* - Dec 12, 15:50 IST (iso: 2026-12-12T10:20:59+00:00)
+<!-- image: https://gdb.rferl.org/BB00F4C7-41C5-4383-99DD-8F32D85E2500_w1200_h630.jpg -->
+
+An environmental group reports gold mining has started at a Kyrgyz World Heritage Site. The work violates an official ban. Extensive damage to the natural landscape is already visible in satellite images. The reserve faces ongoing destruction despite legal protections. An international environmental group has raised the alarm that gold mining has begun at a UNESCO World Heritage Site in Kyrgyzstan, despite an official ban, warning that the work has already caused extensive damage to the natural landscape of the reserve.
+
+### [Why is former Philippines President Rodrigo Duterte facing trial at the ICC?](https://www.thehindu.com/news/international/why-is-former-philippines-president-rodrigo-duterte-facing-trial-at-the-icc-explained/article71806920.ece)
+*The Hindu (International)* - Dec 12, 11:19 IST (iso: 2026-12-12T05:49:52+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/lg74b2/article71806981.ece/alternates/LANDSCAPE_1200/2026-11-30T103516Z_111516760_RC28YOATRC6R_RTRMADP_3_WARCRIMES-PHILIPPINES-DUTERTE.JPG -->
+
+Former Philippines President Rodrigo Duterte faces trial at the International Criminal Court. Agnès Callamard argues the proceedings defend the Court's independence. The case tests the institution's ability to hold powerful leaders accountable. ‘At a moment when the ICC itself is under increasing attack, these proceedings demonstrate why the world must defend the Court’s independence and ability to hold even the most powerful to account,’ said Agnès Callamard.
 
 ### [Japan’s nuclear sub push tests US trust and atomic taboos](https://asiatimes.com/2026/12/japans-nuclear-sub-push-tests-us-trust-and-atomic-taboos/)
 *Asia Times* - Dec 11, 16:42 IST (iso: 2026-12-11T11:12:05+00:00)
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Japan-Nuke-Sub.jpeg -->
 
 Japan is preparing to build its first large vertical-launch submarines. It is formally weighing nuclear propulsion by fiscal 2031. This pivot links undersea counterstrike modernization to regional deterrence anxieties. The move reduces reliance on US military power for undersea defense capabilities. This month, Japan News reported that Japan plans to construct its first large submarine equipped with a vertical [] The post Japan’s.
-
-### [At UNSC, India condemns Pakistan "weaponising" Afghanistan's access to world in breach of](https://www.thehindu.com/news/national/at-unsc-india-condemns-pakistan-weaponising-afghanistans-access-to-world-in-breach-of-international-standards/article71802796.ece)
-*The Hindu (International)* - Dec 11, 16:05 IST (iso: 2026-12-11T10:35:41+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/r50q6g/article71802864.ece/alternates/LANDSCAPE_1200/PTI09_05_2025_000164B.jpg -->
-
-India condemned Pakistan at the UN Security Council for weaponizing Afghanistan's access to the world. Permanent Representative P. Harish criticized Kabul's authorities. He stated that Afghan women's talent is essential for economic self-reliance. The remarks highlighted a breach of international norms regarding regional connectivity. Harish said, ‘Afghanistan’s aspirations for economic self-reliance cannot be fully realised without harnessing the talent, skills and entrepreneurial potential of Afghan women’.
 
 ### [Dollar wrecking ball is back, and Asia’s squarely in its path](https://asiatimes.com/2026/12/dollar-wrecking-ball-is-back-and-asias-squarely-in-its-path/)
 *Asia Times* - Dec 11, 15:30 IST (iso: 2026-12-11T10:00:44+00:00)
@@ -90,15 +84,9 @@ A hawkish US Federal Reserve rate campaign is reverberating across Asian markets
 
 ### [Families turn to opium cultivation as poverty and displacement deepen](https://news.un.org/feed/view/en/story/2026/12/1168973)
 *UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/10-12-2026-UNODC-Myanmar-poppy-02.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/10-12-2026-UNODC-Myanmar-poppy-02.jpg/image560x340cropped.jpg -->
 
 Opium poppy cultivation in Myanmar rose nine per cent to 58,100 hectares in 2026. Northern Shan State saw a forty-eight per cent increase. Farmers cite the cost of buying food as their primary reason for growing the crop. Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent.
-
-### [Rahman playing Islamic politics in Bangladesh](https://asiatimes.com/2026/12/creed-on-the-wall-rahman-playing-islamic-politics-in-bangladesh/)
-*Asia Times* - Dec 10, 16:07 IST (iso: 2026-12-10T10:37:16+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Bangladesh-Tarique-Rahman-Islam-Kalima.jpg -->
-
-Bangladesh's Cabinet Division ordered all government offices and educational institutions to display a new national flag. The directive specifies exact dimensions and brass lettering on a maroon background. This move signals a shift in identity politics, though the precise political objectives behind the new standard remain unclear to observers. At 41.5 inches long and 9.5 inches wide, with brass lettering against a dark maroon background, the latest instrument of Bangladesh’s identity politics comes with precise specifications.
 
 ### [China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap](https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might)
 *The Guardian* - Dec 10, 07:26 IST (iso: 2026-12-10T01:56:53+00:00)
@@ -109,6 +97,24 @@ China displayed uncrewed stealth fighters, swarm drones, and combat humanoid rob
 ---
 
 ## Europe & Russia
+
+### [Estonia Warns Russia's Shadow War Is No Longer Just An Eastern Flank Problem](https://www.rferl.org/a/estonia-minister-taro-russia-sabotage-europe/33918143.html)
+*Radio Free Europe / Liberty* - Dec 12, 12:48 IST (iso: 2026-12-12T07:18:17+00:00)
+<!-- image: https://gdb.rferl.org/8e043be7-3f30-495a-330f-08df3eea91f6_w1200_h630.jpg -->
+
+Estonia's Interior Minister Igor Taro states Russia's covert operations target all of Europe. He rejects the view that this is only an eastern flank issue. The campaign of sabotage represents a broader war against the entire continent. Estonia's Interior Minister Igor Taro says Russia's escalating campaign of sabotage and covert operations across Europe should be understood as a war against the entire continent, not simply a threat to countries on NATO's eastern flank.
+
+### [DiversifyEU plan could create Asian winners at China’s expense](https://asiatimes.com/2026/12/diversifyeu-plan-could-create-asian-winners-at-chinas-expense/)
+*Asia Times* - Dec 12, 12:29 IST (iso: 2026-12-12T06:59:34+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2020/12/EU-China-Trade-Pact-2020.jpg -->
+
+The European Commission proposed DiversifyEU rules to reduce supply chain reliance on China. The package makes single-source dependence costlier for EU firms. Asian economies with alternative production capacity stand to gain. Benefits will vary by sector. The proposed DiversifyEU legislative package is a supply-chain de-risking instrument that makes it costlier for EU firms to rely on a single foreign supplier, implicitly China.
+
+### [Trump Discusses Holiday Truce With Putin, Zelenskyy As Russian Strikes Kill Dozens In Ukraine](https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html)
+*Radio Free Europe / Liberty* - Dec 12, 00:02 IST (iso: 2026-12-11T18:32:44+00:00)
+<!-- image: https://gdb.rferl.org/75e869e0-e656-454c-ad2b-d6848d17e98d_cx0_cy12_cw0_w1200_h630.jpg -->
+
+Russian strikes on two buses in Zaporizhzhya killed at least 25 people. Donald Trump discussed a holiday truce with Putin and Zelenskyy on December 11. The calls occurred amid ongoing heavy attacks on Ukrainian infrastructure. Russian strikes on two passenger buses in the Ukrainian city of Zaporizhzhya killed at least 25 people, as US President Donald Trump spoke by phone with Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy on December 11 to discuss a "holiday cease-fire.".
 
 ### [Why Myanmar’s military comeback is weaker than it looks](https://asiatimes.com/2026/12/why-myanmars-military-comeback-is-weaker-than-it-looks/)
 *Asia Times* - Dec 11, 09:32 IST (iso: 2026-12-11T04:02:34+00:00)
@@ -140,17 +146,21 @@ Russian military maps presented to Vladimir Putin show significant advances in s
 
 Marco Rubio warned that the Russia-Ukraine war may continue for years. He urged Washington and European allies to prepare for a prolonged conflict. This stance supports the Trump administration's ongoing negotiations with Moscow. The warning emphasizes the need for long-term strategic readiness. US Secretary of State Marco Rubio warned that Russia's war against Ukraine could continue well into the future, urging Washington and its European allies to prepare for a prolonged conflict even as the Trump administration pursues negotiations with Moscow.
 
-### [Civilian harm in Ukraine at highest level since early 2022, new report finds](https://news.un.org/feed/view/en/story/2026/12/1168969)
-*UN News* - Dec 09, 17:30 IST (iso: 2026-12-09T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-12-2022-OCHA-Zaporizhzhya-Ukraine.jpg/image560x340cropped.jpg -->
+---
 
-Russian glide bombs struck an underground school in Komyshuvakha, Zaporizhzhia, on 2 November. The attack collapsed the structure, burying civilians collecting humanitarian aid. A new report identifies this as the highest level of civilian harm in Ukraine since early 2022. Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.
+## Americas
 
-### [Ukraine's Underground War: The Battle Through Abandoned Gas Pipelines](https://www.rferl.org/a/inside-ukraine-s-underground-war/33916294.html)
-*Radio Free Europe / Liberty* - Dec 09, 16:42 IST (iso: 2026-12-09T11:12:26+00:00)
-<!-- image: https://gdb.rferl.org/f8411f51-6805-4744-325c-08df3eea91f6_w1200_h630.jpg -->
+### [Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights](https://news.un.org/feed/view/en/story/2026/12/1168993)
+*UN News* - Dec 11, 17:30 IST (iso: 2026-12-11T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-UNOCHA-Haiti-02.jpg/image770x420cropped.jpg -->
 
-Ukrainian forces launched an underground offensive near Kupyansk, advancing 15 kilometers through an abandoned gas pipeline. Russian troops had used the tunnel system to infiltrate the area. The operation, named Veles, marks the first full-scale subterranean attack in the conflict. Ukrainian forces launched what they described as the first full-scale underground offensive near Kupyansk, advancing 15 kilometers through an abandoned gas pipeline used by Russian troops to infiltrate the area.
+Armed violence in Port-au-Prince and Carrefour is displacing thousands of Haitians. The UN warns many remain trapped without access to essential services. The escalation continues to strain humanitarian response capabilities across the capital region. Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.
+
+### [Chileans turn on far-right president who took power after election landslide](https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast)
+*The Guardian* - Dec 10, 16:30 IST (iso: 2026-12-10T11:00:26+00:00)
+<!-- image: https://i.guim.co.uk/img/media/06eee304ae03144b7510eb5531900f9c3e7edb56/52_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=ea6782209601f9ec3538f11241cab461 -->
+
+José Antonio Kast faces plunging poll ratings eight months after his landslide victory. Anger over rising fuel prices and public spending cuts has driven the decline. Opposition across the political spectrum is growing against the far-right president. José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cutsBreaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallowEight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency. Chileans across the political spectrum appear to be turning ag.
 
 ---
 
@@ -158,19 +168,9 @@ Ukrainian forces launched an underground offensive near Kupyansk, advancing 15 k
 
 ### [Genocide prevention needs greater investment as new risks emerge, UN adviser warns](https://news.un.org/feed/view/en/story/2026/12/1168982)
 *UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UN-Chaloka-Beyani.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UN-Chaloka-Beyani.jpg/image560x340cropped.jpg -->
 
 The UN Special Adviser on Genocide Prevention urged greater international investment. Rising tensions and technological changes create new risks. The current legal order faces challenges that require stronger preventive measures globally. The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.
-
----
-
-## Americas
-
-### [Chileans turn on far-right president who took power after election landslide](https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast)
-*The Guardian* - Dec 10, 16:30 IST (iso: 2026-12-10T11:00:26+00:00)
-<!-- image: https://i.guim.co.uk/img/media/06eee304ae03144b7510eb5531900f9c3e7edb56/52_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=ea6782209601f9ec3538f11241cab461 -->
-
-José Antonio Kast faces plunging poll ratings eight months after his landslide victory. Anger over rising fuel prices and public spending cuts has driven the decline. Opposition across the political spectrum is growing against the far-right president. José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cutsBreaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallowEight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency. Chileans across the political spectrum appear to be turning ag.
 
 ---
 
