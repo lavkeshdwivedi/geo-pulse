@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 13, 2026 07:57 IST
+**Updated:** December 13, 2026 22:17 IST
 
 ---
 
@@ -12,11 +12,17 @@
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
 
-### [Eisenkot and his coalition | The man who brought down ‘King Bibi’](https://www.thehindu.com/news/international/eisenkot-and-his-coalition-the-man-who-brought-down-king-bibi/article71808742.ece)
-*The Hindu (International)* - Dec 12, 23:02 IST (iso: 2026-12-12T17:32:27+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/yxgi4d/article71808743.ece/alternates/LANDSCAPE_1200/Israel_Politics_9588_.jpg -->
+### [Thousands join Tel Aviv rallies for and against new Israeli government](https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece)
+*The Hindu (International)* - Dec 13, 18:15 IST (iso: 2026-12-13T12:45:47+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/heu7r3/article71810791.ece/alternates/LANDSCAPE_1200/AP12_13_2026_000045B.jpg -->
 
-Former military chief Eisenkot leads a coalition of ultra-Orthodox Jews, Zionists, and Arabs to end the previous government. He promises a new chapter of healing while maintaining security policies similar to his predecessor. Any move to curb settler violence or offer concessions to Palestinians risks triggering the wrath of the far right. The alliance relies on diverse support to stabilize the political landscape.
+Thousands gathered on Kaplan Street in Tel Aviv to support and oppose the new Israeli government. The location carries weight as the site of major 2023 judicial reform protests. Netanyahu had urged his base to assemble there. The rallies marked a significant public display of political division. Netanyahu had called on his supporters to gather at Tel Aviv's Kaplan Street, a particularly symbolic choice given that in 2023 it saw some of Israel's largest-ever protests against his plan to weaken the independence of the judiciary.
+
+### [Trump downplays reports of Cuba attack planning as Havana bolsters defences](https://www.thehindu.com/news/international/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences/article71810037.ece)
+*The Hindu (International)* - Dec 13, 11:52 IST (iso: 2026-12-13T06:22:55+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/84o0f3/article71810042.ece/alternates/LANDSCAPE_1200/AP12_13_2026_000050B.jpg -->
+
+Trump downplayed reports of planned attacks on Cuba while Havana strengthened its defenses. He cited the island's energy crisis and de facto U. S. fuel embargo. The president stated something will likely happen with Cuba soon. He offered no further details on potential actions. The U. S. President pointed to the country's energy crisis amid a crippling de facto U. S. Trump downplays reports of Cuba attack planning as Havana bolsters defences.
 
 ### [Security Council LIVE: Syria’s fragile progress](https://news.un.org/feed/view/en/story/2026/12/1168990)
 *UN News* - Dec 11, 17:30 IST (iso: 2026-12-11T12:00:00+00:00)
@@ -42,15 +48,9 @@ Eritrea condemned the UK's visa suspension for all its nationals. The Home Offic
 
 Canada notified dozens of Iranians they face deportation after designating the IRGC a terrorist organization. Some affected individuals protested, claiming they were conscripted without choice. The move highlights legal complexities for former military personnel. Canada has informed dozens of Iranians that they are “inadmissible” and could face deportation since it designated the Islamic Revolutionary Guards Corps (IRGC) a terrorist organization -- raising protests from some who say they were conscripted into the force and had no choice in the matter.
 
-### [America needs a Pakistan strategy, not a crisis response](https://asiatimes.com/2026/12/america-needs-a-pakistan-strategy-not-a-crisis-response/)
-*Asia Times* - Dec 10, 18:31 IST (iso: 2026-12-10T13:01:27+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/US-Pakistan-Centcom.jpg -->
-
-Washington treats Pakistan as a transactional asset, engaging only during acute crises. This reactive approach ignores the country's enduring strategic value. Democrats now control both chambers of Congress, setting the stage for a potential shift toward a sustained, long-term engagement strategy rather than episodic crisis management. For decades, Washington has turned to Pakistan when geopolitical crises demanded its cooperation, only to allow the relationship to lose momentum when those crises subsided.
-
 ### [Deadly floods in Gaza, human rights under attack, famine risk in Yemen](https://news.un.org/feed/view/en/story/2026/12/1168981)
 *UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image770x420cropped.jpg -->
 
 Heavy rains in Gaza killed and displaced more people as infrastructure remains severely damaged. The UN warned of ongoing risks after six structures collapsed recently. Unsafe living conditions persist across the territory due to the conflict. More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure.
 
@@ -60,15 +60,21 @@ Heavy rains in Gaza killed and displaced more people as infrastructure remains s
 
 Three UN agencies warned that 8.7 million people in South Sudan face severe hunger next year. Dry spells and conflict destroyed this year’s harvest. Five counties now face imminent famine risk according to the latest projections. A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.
 
+### [‘A minister of water without water’: UN conference closes with call for action, not just talk](https://news.un.org/feed/view/en/story/2026/12/1168977)
+*UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2015/08/22442/image560x340cropped.jpg -->
+
+The UN water conference in Abu Dhabi concluded with a demand for concrete action over rhetoric. Malagasy minister Pemmy Majodina highlighted the gap between policy and reality, noting her home village still lacks basic water access. For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper. For Pemmy Majodina, it is something she grew up with – and her home village still lives with it.
+
 ---
 
 ## Asia-Pacific
 
-### [Trump plans Vietnam trade agreement at G20 as India talks make progress](https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621)
-*Channel News Asia* - Dec 13, 07:27 IST (iso: 2026-12-13T01:57:29+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--2dGdvSla--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2025/05/20/2025-05-19t080522z_661067828_rc2vkeae2t8i_rtrmadp_3_usa-trump-tariffs-vietnam-trump-organization.jpg?itok=2bGeOmjg -->
+### [India and Australia must build their own way into global technology supply chains, says Australian](https://www.thehindu.com/news/national/india-and-australia-must-build-their-own-way-into-global-technology-supply-chains-says-australian-minister-tim-ayres/article71808538.ece)
+*The Hindu (International)* - Dec 13, 11:24 IST (iso: 2026-12-13T05:54:43+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/29nzhb/article71810064.ece/alternates/LANDSCAPE_1200/INF00919.JPG -->
 
-The United States will sign a trade agreement with Vietnam at the G20 summit next week. White House officials confirmed the deal is ready for signature. Negotiators are also nearing a final agreement with India. No announcements regarding US-China trade relations are expected at the event. The United States is set to sign a trade agreement with Vietnam at next week's G20 summit, with negotiators also nearing a deal with India, White House officials said.
+Australian official Tim Ayres urged India and Australia to build independent technology supply chains. He warned against relying on a single partner for critical components. Both nations should develop production capabilities that others cannot easily replace. This approach ensures mutual support and security in global tech networks. The lesson of the last decade, Tim Ayres said, is that 'it’s unwise to have all of your eggs in one basket’.
 
 ### [Satellite Images Suggest Gold Mining At Kyrgyz World Heritage Site](https://www.rferl.org/a/kyrgyzstan-unesco-heritage-site-gold-mining-western-tien-shan/33917254.html)
 *Radio Free Europe / Liberty* - Dec 12, 15:50 IST (iso: 2026-12-12T10:20:59+00:00)
@@ -94,15 +100,15 @@ A hawkish US Federal Reserve rate campaign is reverberating across Asian markets
 
 Opium poppy cultivation in Myanmar rose nine per cent to 58,100 hectares in 2026. Northern Shan State saw a forty-eight per cent increase. Farmers cite the cost of buying food as their primary reason for growing the crop. Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent.
 
-### [China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap](https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might)
-*The Guardian* - Dec 10, 07:26 IST (iso: 2026-12-10T01:56:53+00:00)
-<!-- image: https://i.guim.co.uk/img/media/ce23b1559b7e3043aa818bbefaf06fccfbe89ada/779_55_3159_2526/master/3159.jpg?width=140&quality=85&auto=format&fit=max&s=c5fa0266149c30617ad2e67cdd1cc8f5 -->
-
-China displayed uncrewed stealth fighters, swarm drones, and combat humanoid robots at its major airshow. The hardware showcase highlights Beijing's rapid military technological progress. This development occurs despite China spending significantly less on defense than the United States. Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow. The event in the southern city of.
-
 ---
 
 ## Europe & Russia
+
+### [Serbia Tightens Defense Security After Deadly Explosives Plant Blasts](https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html)
+*Radio Free Europe / Liberty* - Dec 13, 11:09 IST (iso: 2026-12-13T05:39:00+00:00)
+<!-- image: https://gdb.rferl.org/1aa03535-7521-424c-334c-08df3eea91f6_w1200_h630.jpeg -->
+
+Serbia declared three days of national mourning following deadly blasts at an explosives plant. The explosions southwest of Belgrade killed at least 11 people and injured over 1,500. Homes and buildings near the factory were flattened. The government tightened defense security in response to the disaster. Serbia has declared three days of national mourning beginning December 13 after a series of blasts ripped through an explosives factory southwest of Belgrade, killing at least 11 people, injuring more than 1,500, and flattening homes and buildings surrounding the plant.
 
 ### [Estonia Warns Russia's Shadow War Is No Longer Just An Eastern Flank Problem](https://www.rferl.org/a/estonia-minister-taro-russia-sabotage-europe/33918143.html)
 *Radio Free Europe / Liberty* - Dec 12, 12:48 IST (iso: 2026-12-12T07:18:17+00:00)
@@ -121,12 +127,6 @@ The European Commission proposed DiversifyEU rules to reduce supply chain relian
 <!-- image: https://gdb.rferl.org/7390652e-a6f5-4853-bfb0-5454de6de0f2_cx0_cy2_cw84_w1200_h630.jpg -->
 
 Russian strikes on two buses in Zaporizhzhya killed at least 25 people. Donald Trump discussed a holiday truce with Putin and Zelenskyy on December 11. The calls occurred amid ongoing heavy attacks on Ukrainian infrastructure. Russian strikes on two passenger buses in the Ukrainian city of Zaporizhzhya killed at least 25 people, as US President Donald Trump spoke by phone with Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy on December 11 to discuss a "holiday cease-fire.".
-
-### [Why Myanmar’s military comeback is weaker than it looks](https://asiatimes.com/2026/12/why-myanmars-military-comeback-is-weaker-than-it-looks/)
-*Asia Times* - Dec 11, 09:32 IST (iso: 2026-12-11T04:02:34+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Myanmar-Military-Missiles.jpg -->
-
-China and Russia defended Myanmar at the UN Security Council on December 7. They opposed calls for compliance with the International Court of Justice's Rohingya genocide ruling. Military airstrikes have killed over 100 civilians since the November 19 judgment. The generals continue business as usual despite international pressure. China and Russia defended Naypyidaw at the UN Security Council on December 7 amid international calls for Myanmar to comply with the International Court of Justice’s Rohingya genocide ruling.
 
 ### [In Marathon Call-In Show, Putin Holds Forth On Bears And Municipal Heating, But Little About Ukraine](https://www.rferl.org/a/russia-putin-call-in-show-annual/33917137.html)
 *Radio Free Europe / Liberty* - Dec 10, 21:41 IST (iso: 2026-12-10T16:11:59+00:00)
@@ -156,15 +156,15 @@ Russian military maps presented to Vladimir Putin show significant advances in s
 
 Armed violence in Port-au-Prince and Carrefour is displacing thousands of Haitians. The UN warns many remain trapped without access to essential services. The escalation continues to strain humanitarian response capabilities across the capital region. Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.
 
-### [Chileans turn on far-right president who took power after election landslide](https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast)
-*The Guardian* - Dec 10, 16:30 IST (iso: 2026-12-10T11:00:26+00:00)
-<!-- image: https://i.guim.co.uk/img/media/06eee304ae03144b7510eb5531900f9c3e7edb56/52_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=ea6782209601f9ec3538f11241cab461 -->
-
-José Antonio Kast faces plunging poll ratings eight months after his landslide victory. Anger over rising fuel prices and public spending cuts has driven the decline. Opposition across the political spectrum is growing against the far-right president. José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cutsBreaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallowEight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency. Chileans across the political spectrum appear to be turning ag.
-
 ---
 
 ## Global / Multilateral
+
+### [Children take centre stage as UNICEF turns 80](https://news.un.org/feed/view/en/story/2026/12/1168992)
+*UN News* - Dec 11, 17:30 IST (iso: 2026-12-11T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image770x420cropped.jpg -->
+
+UNICEF marked its 80th anniversary by focusing on children's daily struggles. Executive Director Catherine Russell highlighted questions about access to school, food, and safety. The organization emphasized the disparity in children's experiences worldwide. These issues remain central to the agency's mission and advocacy efforts. Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry?
 
 ### [Genocide prevention needs greater investment as new risks emerge, UN adviser warns](https://news.un.org/feed/view/en/story/2026/12/1168982)
 *UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)

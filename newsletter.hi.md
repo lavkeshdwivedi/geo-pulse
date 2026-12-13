@@ -1,172 +1,176 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 13, 2026 07:57 IST
+**अपडेट:** December 13, 2026 22:17 IST
+
+---
+
+## यूरोप और रूस
+
+### [दोनों टांगें कटने के बाद भी नहीं टूटा ऑस्ट्रेलियाई सांसद हेलेन हेन्स का हौसला](https://hindi.news18.com/world/rest-of-world-australian-mp-defies-death-helen-haines-spirit-remains-unbrokenafter-amputation-of-both-her-legs-11054586.html)
+*News18 Hindi (World)* - Dec 13, 21:38 IST (iso: 2026-12-13T16:08:24+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Helen-Haines-2026-12-5a46121c6b7307168754d96872c45aa0-1200x800.jpg -->
+
+ऑस्ट्रेलिया की स्वतंत्र सांसद हेलेन हेन्स ने मेलबर्न के पुनर्वास केंद्र से अपनी पहली सार्वजनिक तस्वीर जारी की। अक्टूबर में हुए हमले में दोनों पैर गंवा चुकी हैं। व्हीलचेयर पर बैठकर उन्होंने आत्मविश्वास से मुस्कुराकर अपनी लड़ाई जारी रखने का संकेत दिया। Australian MP Helen Haines: अक्टूबर में एक सनकी के जानलेवा हमले में अपने दोनों पैर गंवाने वाली ऑस्ट्रेलिया की स्वतंत्र सांसद हेलेन हेन्स ने जिंदगी की जंग जीतने का जज्बा दिखाते हुए दुनिया के सामने अपनी पहली मुस्कान बिखेरी है.
+
+### [समंदर में डूबा था खजाने से भरा जहाज, 443 साल बाद खुला ताला, अस्पताल की मशीन ने बताया कोड](https://hindi.news18.com/world/europe-443-year-old-shipwreck-padlock-unlocked-ct-scan-four-letter-code-treasure-silver-coin-11054335.html)
+*News18 Hindi (World)* - Dec 13, 19:13 IST (iso: 2026-12-13T13:43:24+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/shipwreck-1-2026-12-5a3bbe7f40dd3ecbe3c7b2215b909f58-1200x800.jpg -->
+
+कार्डिफ यूनिवर्सिटी के विशेषज्ञों ने वेल्स के समुद्र तट से मिले 443 साल पुराने पीतल के ताले का कोड सुलझाया। माइक्रो-सीटी स्कैन से चार अक्षरों वाला कोड ANCE मिला। यह ताला 1583 में डूबे जहाज ऐन फ्रांसिस के खजाने का हिस्सा था। खोजकर्ता पीटर ह्यूज ने इसे खोलने में 20 साल लगाए। वेल्स के समुद्र तट पर मिले 443 साल पुराने पीतल के ताले का रहस्य आखिरकार सुलझ गया है.
+
+### [बेल्जियम के प्रधानमंत्री वेवर ने दिया इस्तीफा, राजा ने किया स्वीकार, बजट को लेकर था मतभेद](https://hindi.news18.com/world/rest-of-world-belgium-prime-minister-bart-de-wever-resigns-over-budget-negotiations-ws-l-11053788.html)
+*News18 Hindi (World)* - Dec 13, 14:52 IST (iso: 2026-12-13T09:22:56+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/belgium-pm-2026-12-16cc7204acc89a195cde47fe20822199-1200x800.jpg -->
+
+बेल्जियम के प्रधानमंत्री वेवर ने बजट को लेकर गठबंधन दलों में असहमति के बाद इस्तीफा दे दिया। राजा फिलिप ने उनके इस्तीफे को स्वीकार कर लिया। इससे वहां की मौजूदा सरकार गिर गई। वेवर अगली सरकार बनने तक कार्यकारी प्रधानमंत्री के तौर पर पद पर बने रहेंगे। Belgium PM Resignation: बेल्जियम के प्रधानमंत्री वेवर ने बजट को लेकर गठबंधन दलों में असहमति के बाद अपना इस्तीफा दे दिया.
+
+### [अमेरिकी राष्ट्रपति के बयान ने चौंकाया; क्या जेलेंस्की से नाराज हैं ट्रंप?](https://www.amarujala.com/world/donald-trump-slams-zelensky-over-deal-says-ukraine-is-losing-its-country-ahead-of-g20-summit-2026-12-13)
+*Amar Ujala World* - Dec 13, 11:38 IST (iso: 2026-12-13T06:08:34+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/11/24/danalda-tarapa-oura-valthamara-jalsaka_27f5714f7ac87394729fb9fd6643be4e.jpeg?w=1200&dpr=1.0 -->
+
+ट्रंप ने ज़ेलेंस्की पर हमला करते हुए कहा कि यूक्रेन अपना देश खो रहा है। उन्होंने पुतिन को जी20 शिखर सम्मेलन में शामिल होने का निमंत्रण दिया, जबकि ज़ेलेंस्की को नहीं बुलाया। यह कदम दोनों नेताओं के बीच बढ़ते तनाव को दर्शाता है। अमेरिकी राष्ट्रपति के बयान ने चौंकाया; क्या जेलेंस्की से नाराज हैं ट्रंप?
 
 ---
 
 ## एशिया-प्रशांत
 
-### [पीएम मोदी से द्विपक्षीय मुलाकात करेंगे ट्रंप: बोले- भारत से व्यापार समझौता सही दिशा में; जी-20 में](https://www.amarujala.com/world/trump-says-he-will-hold-bilateral-meeting-with-pm-modi-india-us-trade-deal-going-well-2026-12-13)
-*Amar Ujala World* - Dec 13, 12:30 IST (iso: 2026-12-13T07:00:25+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/danalda-tarapa-narathara-matha_0d367b42fb5915aec5672085428c0b68.jpeg?w=1200&dpr=1.0 -->
+### [गंगा जल संधि खत्म, फिर भी नहीं मान रहा बांग्लादेश, बोला- 31 दिसंबर तक इंतजार कीजिए](https://hindi.news18.com/world/south-asia-india-bangladesh-ganga-water-sharing-treaty-expiry-december-31-new-agreement-11054408.html)
+*News18 Hindi (World)* - Dec 13, 20:56 IST (iso: 2026-12-13T15:26:50+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-24-2026-12-329d848a53a00e63679edc05b1524ab0-1200x800.jpg -->
 
-ट्रंप ने पीएम मोदी से द्विपक्षीय मुलाकात की घोषणा की। उन्होंने भारत-अमेरिका व्यापार समझौते को सही दिशा में आगे बढ़ते बताया। जी-20 शिखर सम्मेलन में इस पर एलान संभव है। पीएम मोदी से द्विपक्षीय मुलाकात करेंगे ट्रंप: बोले- भारत से व्यापार समझौता सही दिशा में; जी-20 में होगा एलान?
+भारत और बांग्लादेश के बीच 1996 का गंगा जल समझौता 12 दिसंबर को समाप्त हो गया। बांग्लादेश इसे 31 दिसंबर तक प्रभावी मान रहा है। ढाका नए समझौते में पानी की गारंटी और अलग संयुक्त समिति की मांग कर रहा है। भारत मौजूदा संयुक्त नदी आयोग के जरिए बातचीत चाहता है। India-Bangladesh Water Treaty: भारत और बांग्लादेश के बीच 1996 का गंगा जल समझौता 12 दिसंबर को 30 साल पूरे होने के साथ खत्म हो गया.
 
-### [मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव](https://www.amarujala.com/world/india-us-trade-deal-to-be-sealed-soon-announcement-expected-in-miami-what-did-ambassador-kwatra-say-2026-12-13)
-*Amar Ujala World* - Dec 13, 07:53 IST (iso: 2026-12-13T02:23:26+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/18/india-us-trade-deal_b91f98129ed3c8c7235f8c21d6cd7d61.jpeg?w=1200&dpr=1.0 -->
+### [100 एयरपोर्ट, 2000 प्लेन और 7000 KM हाईस्पीड रेल! पीएम मोदी के सामने कार्नी ने अपने मंत्रियों को](https://hindi.news18.com/world/rest-of-world-100-airports-2000-planes-and-7000-km-high-speed-rail-standing-next-to-pm-modi-carney-tells-ministers-canada-must-catch-up-11054406.html)
+*News18 Hindi (World)* - Dec 13, 19:46 IST (iso: 2026-12-13T14:16:36+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/PM-Modi-Carney-2026-12-f282ddaeb4a626b192704aca85162ffc-1200x800.jpg -->
 
-भारत-अमेरिका व्यापार समझौते का एलान मियामी में हो सकता है। दूत क्वात्रा ने इसकी संभावना जताई। थानेदार ने कहा कि डेमोक्रेट इस समझौते में बदलाव लाएंगे। भारत-अमेरिका व्यापार समझौता: मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव।
+कनाडा के प्रधानमंत्री मार्क कार्नी ने संयुक्त प्रेस बयान में भारत की इंफ्रास्ट्रक्चर योजनाओं का जिक्र किया। उन्होंने 100 नए एयरपोर्ट, 2000 विमान और 7000 किलोमीटर हाईस्पीड रेल के लक्ष्य का उल्लेख किया। कार्नी ने अपने मंत्रियों को इशारा करते हुए कनाडा को भी इन योजनाओं की याद दिलाने की कोशिश की। भारत की इंफ्रास्ट्रक्चर योजनाओं का जिक्र करते हुए कनाडा के प्रधानमंत्री मार्क कार्नी ने कुछ ऐसा कहा कि उनके अपने मंत्रियों को भी अपने देश की याद आ गई.
 
-### [भारत-कनाडा बनेंगे पीढ़ियों के साझेदार, PM मोदी-कार्नी ने किया संकल्प, 20 समझौतों से रखी नींव](https://hindi.news18.com/world/rest-of-world-pm-modi-pledge-to-build-india-canada-partnership-for-generations-20-mega-deals-ahead-g20-summit-ws-l-11052859.html)
-*News18 Hindi (World)* - Dec 13, 07:32 IST (iso: 2026-12-13T02:02:08+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/India-Canada-CEPA-Deal-2026-12-649bda86103787a9a08efbebf7567ef6-1200x800.jpg -->
+### ['ग्लोबल साउथ' के हक की लड़ाई लड़ने PM मोदी पहुंच रहे मियामी, जानें G20 समिट में क्या होगा भारत का](https://hindi.news18.com/world/america-pm-modi-voice-of-global-south-find-out-what-india-full-agenda-for-miami-g20-summit-11053952.html)
+*News18 Hindi (World)* - Dec 13, 17:35 IST (iso: 2026-12-13T12:05:58+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Narendra-Modi-Donald-Trump-2026-12-66a107f447fcd2f61a1f842dd3efeeb5-1200x800.jpg -->
 
-पीएम मोदी और कार्नी ने भारत-कनाडा को पीढ़ियों के साझेदार बनाने का संकल्प लिया। दोनों देशों के बीच 20 नए समझौतों पर हस्ताक्षर हुए। यह कदम द्विपक्षीय संबंधों को मजबूत करेगा। PM Modi Pledge India-Canada Partnership: भारत-कनाडा के बीच रिश्तों को अब नए सिरे से पीएम मोदी और कनाडाई पीएम कार्नी के जरिये बढ़ाया जा रहा है. दोनों नेताओं ने 20 धुआंधार समझौतों के जरिये इसे मजबूत किया है और संकल्प लिया है कि अब ये रिश्ते पीढ़ियों तक ऐसे ही बने रहेंगे.
+प्रधानमंत्री मोदी मियामी में जी20 शिखर सम्मेलन में शामिल होंगे। भारत ग्लोबल साउथ के मुद्दों पर आवाज उठाएगा। कर्ज संकट और तकनीक तक पहुंच पर चर्चा होगी। भारत और अमेरिका के बीच व्यापार समझौते पर भी नजर रहेगी। G20 Summit News: जी20 समिट में पीएम मोदी की मौजूदगी वैश्विक कूटनीति और व्यापार के कई बड़े समीकरण बदलने वाली है - जहां एक तरफ इस महामंच पर भारत 'ग्लोबल साउथ' की बुलंद आवाज बनकर कर्ज संकट, तकनीक तक पहुंच और आतंकवाद के खिलाफ निर्णायक जंग का मुद्दा उठाएगा, वहीं दूसरी तरफ पूरी दुनिया की निगाहें भारत और अमेरिका के बीच होने वाली बहुप्रतीक्षित ट्रेड डील पर टिकी हैं.
 
-### [पीएम मोदी का विदेश दौरा LIVE: भारत-कनाडा के बीच $50 अरब के व्यापार का लक्ष्य, 2027 में CEPA पर](https://www.amarujala.com/live/world/narendra-modi-in-ottawa-live-g20-summit-florida-us-mea-india-bilateral-meeting-schedule-pm-speech-news-updates-2026-12-12)
-*Amar Ujala National* - Dec 13, 07:25 IST (iso: 2026-12-13T01:55:32+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/kanada-ma-paema-matha_b7b89c1b5e61d11324fe36a5ba802421.gif?w=1200&dpr=1.0 -->
+### [ऑस्ट्रेलिया में भीषण गर्मी, 167 साल का टूट सकता है रिकॉर्ड, कई राज्यों में हीटवेव का अलर्ट](https://hindi.news18.com/world/rest-of-world-australia-heatwave-sydney-167-year-temperature-record-40-degree-11053943.html)
+*News18 Hindi (World)* - Dec 13, 16:09 IST (iso: 2026-12-13T10:39:38+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/heatwave-2026-12-8136a20e36cf7bd3c250ed6a64c8b18a-1200x800.jpg -->
 
-पीएम मोदी ने कनाडा दौरे को यादगार बताया। दोनों देशों ने 2027 तक 50 अरब डॉलर के व्यापार का लक्ष्य रखा। CEPA समझौते पर भी काम जारी है। पीएम का विदेश दौरा LIVE: कनाडा से झलकियां साझा कर प्रधानमंत्री ने दौरे को बताया यादगार, ओटावा में क्या योजना? पीएम मोदी का विदेश दौरा LIVE: भारत-कनाडा के बीच $50 अरब के व्यापार का लक्ष्य, 2027 में CEPA पर।
+ऑस्ट्रेलिया में भीषण गर्मी का प्रकोप जारी है। न्यू साउथ वेल्स समेत कई राज्यों में हीटवेव अलर्ट जारी है। सिडनी में तापमान 40 डिग्री तक पहुंचने का अनुमान है। यह दिसंबर में दूसरी बार ऐसा होगा। 1859 से रखे रिकॉर्ड में यह पहली बार होगा। जब भारत में ठंड पड़ रही है तब ऑस्ट्रेलिया में गर्मी का कहर जारी है.
 
-### [PM मोदी-कार्नी की दोस्ती का युग, भारत-कनाडा के बीच महाडील डन, ट्रेड ही नहीं डिफेंस-इंटेलिजेंस पर भी](https://hindi.news18.com/world/rest-of-world-pm-modi-meets-mark-carney-in-ottawa-as-india-and-canada-eye-50-billion-dollors-cepa-trade-deal-by-2030-livenews-11052710.html)
-*News18 Hindi (World)* - Dec 13, 07:21 IST (iso: 2026-12-13T01:51:47+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/modi-carney-2026-12-7a0f965f17ec7edc06e5025bbcc98cee-1200x800.jpg -->
+### [टेनेसी में घरेलू विवाद बना मुसीबत, हिरासत में गुजरात का युवक; क्यों मंडरा रहा है निर्वासन का खतरा?](https://www.amarujala.com/world/indian-man-from-mehsana-detained-by-ice-after-domestic-dispute-in-tennessee-us-news-2026-12-13)
+*Amar Ujala World* - Dec 13, 11:20 IST (iso: 2026-12-13T05:50:27+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/amaraka-ma-gharal-vavatha-bna-masabta_6ee3796c244489681dc737d0d1314c01.jpeg?w=1200&dpr=1.0 -->
 
-नरेंद्र मोदी और मार्क कार्नी ने ओटावा में सीपा समझौते पर हस्ताक्षर किए। इससे 2030 तक द्विपक्षीय व्यापार दोगुना करने का लक्ष्य रखा गया है। समझौते में रक्षा और खुफिया सहयोग भी शामिल है। PM Modi in Canada Live: 11 साल बाद कनाडा पहुंचे प्रधानमंत्री नरेंद्र मोदी का दौरा दोनों देशों के रिश्तों के लिए बेहद खास रहा है. टोरंटो में रैली के बाद ओटावा में पीएम मोदी और कनाडाई प्रधानमंत्री मार्क कार्नी जब मिले तो दुनिया ने कनाडा-भारत की दोस्ती का नया युग देखा.
+टेनेसी में घरेलू विवाद के बाद आइसीई ने मेहसाणा के एक युवक को हिरासत में लिया। अब उसके लिए निर्वासन का खतरा मंडरा रहा है। यह मामला अमेरिका में भारतीय नागरिकों के लिए कानूनी चुनौतियों को उजागर करता है। टेनेसी में घरेलू विवाद बना मुसीबत, हिरासत में गुजरात का युवक; क्यों मंडरा रहा है निर्वासन का खतरा?
 
-### [क्या सस्ता होगा, कपड़ा-ज्वेलरी से लेकर किन सेक्टरों को मिलेगा बड़ा फायदा?](https://www.patrika.com/world-news/india-canada-cepa-trade-agreement-export-benefits-21199657)
-*Patrika (World)* - Dec 13, 07:09 IST (iso: 2026-12-13T01:39:29+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/India-Canada-CEPA-trade-agreement.webp -->
+### [बंद कमरे में ब्लोअर चलाकर सोए चार युवक, एक की मौत; तीन अस्पताल में भर्ती](https://www.amarujala.com/delhi-ncr/delhi-vijay-vihar-blower-room-four-dj-workers-one-dead-2026-12-13)
+*Amar Ujala Breaking* - Dec 13, 10:01 IST (iso: 2026-12-13T04:31:37+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/blyara-calkara-sa-gae-cara-lga-eka-ka-mata_5c0622735c4f3da3c752e45ec7cabc12.jpeg?w=1200&dpr=1.0 -->
 
-सीपा समझौते के तहत कनाडा भारतीय उत्पादों पर लगभग सभी आयात शुल्क हटाएगा। इससे कपड़ा और ज्वेलरी जैसे क्षेत्रों को बड़ा फायदा मिलेगा। भारतीय निर्यातकों के लिए बाजार में प्रवेश आसान होगा। India-Canada Trade Deal: भारत और कनाडा के बीच व्यापार को बढ़ावा देने की दिशा में व्यापक आर्थिक साझेदारी समझौते (CEPA) पर बातचीत हुई है। इससे भारतीय निर्यातकों को बड़ा फायदा मिलने की उम्मीद जताई जा रही है।
+दिल्ली के विजय विहार में बंद कमरे में ब्लोअर चलाकर चार युवक सोए। एक की मौत हो गई। तीन अन्य की हालत गंभीर है। सभी को अस्पताल भर्ती कराया गया है। दिल्ली के रोहिणी जिले के विजय विहार थाना क्षेत्र में रविवार को एक दर्दनाक हादसे में एक युवक की मौत हो गई, जबकि तीन अन्य की हालत बिगड़ गई।
 
-### [ट्रेड डील और रक्षा सहयोग पर मुहर, न्यूक्लियर सहयोग के लिए NSA स्तर की बनेगी समिति](https://www.patrika.com/world-news/india-canada-relations-nuclear-energy-smr-defence-trade-cooperation-21199647)
-*Patrika (World)* - Dec 13, 06:55 IST (iso: 2026-12-13T01:25:25+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/narendra-modi-Mark-Carney.webp -->
+### [श्रीलंका ने छह विकेट से जीता पहला वनडे: मेंडिस और रत्नायेक के शतक; रोहित-कोहली की मेहनत पर फिरा पानी](https://www.amarujala.com/live/cricket/cricket-news/ind-vs-sl-live-cricket-score-india-vs-sri-lanka-1st-odi-2026-match-at-aca-vdca-stadium-news-in-hindi-2026-12-13)
+*Amar Ujala National* - Dec 13, 10:01 IST (iso: 2026-12-13T04:31:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/bharata-bnama-sharalka_f218ae334052dae4ca147496c646171b.jpeg?w=1200&dpr=1.0 -->
 
-11-12 दिसंबर को पीएम मोदी की कनाडा यात्रा के दौरान दोनों देशों ने व्यापार और रक्षा समझौते किए। न्यूक्लियर सहयोग के लिए NSA स्तर की समिति बनाई जाएगी। India-Canada Relations: लंबे समय तक चले राजनयिक तनाव के बाद भारत और कनाडा के बीच द्विपक्षीय संबंधों ने नई गति पकड़ी है। 11-12 दिसंबर को प्रधानमंत्री नरेंद्र मोदी की कनाडा यात्रा के दौरान दोनों देशों ने व्यापार, रक्षा, अंतरिक्ष और परमाणु ऊर्जा के क्षेत्रों में महत्वपूर्ण समझौते किए।
+श्रीलंका ने पहले वनडे में छह विकेट से जीत दर्ज की। मेंडिस और रत्नायेक ने शतक जड़े। रोहित और कोहली की पारी असफल रही। सीरीज में श्रीलंका आगे निकल गया है। अमर उजाला के लाइव ब्लॉग में आपका स्वागत है। भारत और श्रीलंका के बीच आज तीन मैचों की वनडे सीरीज का पहला मुकाबला खेला जा रहा है। श्रीलंका ने छह विकेट से जीता पहला वनडे: मेंडिस और रत्नायेक के शतक; रोहित-कोहली की मेहनत पर फिरा पानी।
 
-### [शिकंजे में चेन्नई का आदमखोर बाघ; भाजपा-शिअद में बनी सहमति; भारत-श्रीलंका के बीच पहला वनडे मैच आज](https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-13-december-2026-updates-on-amar-ujala-news-in-hindi-2026-12-13)
-*Amar Ujala National* - Dec 13, 06:45 IST (iso: 2026-12-13T01:15:28+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/06/aaja-ka-bugdha-khabra-top-big-news_ffe1c625ef0e1151fc161fefe68385e0.jpeg?w=1200&dpr=1.0 -->
+### [चीनाकुड़ी खदान में मीथेन गैस विस्फोट से बड़ा हादसा , 48 श्रमिक फंसे, बचाव अभियान शुरू](https://www.amarujala.com/india-news/west-bengal-asansol-coal-mine-massive-blast-many-workers-feared-injured-trapped-updates-2026-12-13)
+*Amar Ujala National* - Dec 13, 09:55 IST (iso: 2026-12-13T04:25:39+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/coal-mine-blast-west-bengal_1a896189372968d6a3367ec2c2d3f9f2.jpeg?w=1200&dpr=1.0 -->
 
-चेन्नई में आदमखोर बाघ को शिकंजे में कैद कर लिया गया है। भाजपा और शिअद के बीच सहमति बनी है। भारत और श्रीलंका के बीच पहला वनडे मैच आज खेला जाएगा। सुर्खियां: शिकंजे में चेन्नई का आदमखोर बाघ; भाजपा-शिअद में बनी सहमति; भारत-श्रीलंका के बीच पहला वनडे मैच आज।
-
-### [भारत-श्रीलंका के बीच पहला वनडे; कनाडा दौरा पूरा कर जी20 समिट के लिए अमेरिका रवाना होंगे पीएम मोदी](https://www.amarujala.com/india-news/13-december-2026-major-events-2026-12-12)
-*Amar Ujala Breaking* - Dec 13, 06:17 IST (iso: 2026-12-13T00:47:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/aaja-ka-thana_d986cc16f7bfae0cc77b9d6550605740.gif?w=1200&dpr=1.0 -->
-
-भारत और श्रीलंका के बीच पहला वनडे मैच आज खेला जाएगा। पीएम मोदी कनाडा दौरे के बाद जी20 समिट के लिए अमेरिका रवाना होंगे। भारत-श्रीलंका के बीच पहला वनडे; कनाडा दौरा पूरा कर जी20 समिट के लिए अमेरिका रवाना होंगे पीएम मोदी।
-
-### [पहाड़ों पर तीन फीट बर्फ, शून्य से नीचे पारा; लेकिन मैदानों में ठिठुरन नहीं, दिल्ली में बढ़ने वाली](https://www.amarujala.com/delhi-ncr/3-feet-of-snow-in-the-mountains-mercury-below-zero-but-no-biting-cold-in-the-plains-chilly-in-delhi-2026-12-13)
-*Amar Ujala National* - Dec 13, 06:02 IST (iso: 2026-12-13T00:32:56+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/1_c8061a02ee4ef47b0edb43edc3b7534f.jpeg?w=1200&dpr=1.0 -->
-
-पश्चिमी हिमालय में लगातार भारी बर्फबारी जारी है। पहाड़ी इलाकों में तापमान शून्य से नीचे गिर गया है। इसके विपरीत दिल्ली समेत मैदानी क्षेत्रों में ठंड का प्रभाव कम महसूस हो रहा है। पश्चिमी हिमालयी क्षेत्रों में लगातार भारी बर्फबारी हो रही है। पहाड़ों पर तीन फीट बर्फ, शून्य से नीचे पारा; लेकिन मैदानों में ठिठुरन नहीं, दिल्ली में बढ़ने वाली।
-
-### [PM मोदी से मियामी में खुद मिलेंगे डोनाल्ड ट्रंप, भारत-अमेरिका ट्रेड डील पर दिया बड़ा अपडेट](https://hindi.news18.com/world/america-donald-trump-confirms-miami-meeting-with-pm-modi-hints-at-india-us-pact-progress-11052779.html)
-*News18 Hindi (World)* - Dec 13, 05:50 IST (iso: 2026-12-13T00:20:56+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/Modi-Trump-2026-09-292424744e4527ec66c035bb466c0918-1200x800.jpg -->
-
-डोनाल्ड ट्रंप ने मियामी में होने वाले जी20 शिखर सम्मेलन के दौरान नरेंद्र मोदी से मिलने की पुष्टि की। उन्होंने भारत-अमेरिका व्यापार समझौते पर बातचीत के सकारात्मक रुझानों का जिक्र किया। Donald Trump News: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने पुष्टि की है कि वे मियामी में होने वाले G20 लीडर्स समिट के दौरान प्रधानमंत्री नरेंद्र मोदी के साथ द्विपक्षीय बैठक करेंगे.
-
----
-
-## दुनिया
-
-### [फिनाले से पहले बड़ा उलटफेर, घर से बेघर हुईं कनिका मान; सलमान ने आम्रपाली को किस बात पर फटकारा?](https://www.amarujala.com/entertainment/kanika-mann-evicted-from-bigg-boss-20-salman-scolds-amrapali-and-yung-dsa-in-weekend-ka-vaar-2026-12-13)
-*Amar Ujala Breaking* - Dec 13, 07:31 IST (iso: 2026-12-13T02:01:27+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/kanaka-salmana-oura-aamarapal_c157d4bc0656eb2fc14cdc3f99ab8536.jpeg?w=1200&dpr=1.0 -->
-
-बिग बॉस 20 में कनिका मान को घर से बाहर कर दिया गया। अब घर में सिर्फ छह प्रतिभागी बचे हैं। सलमान खान ने आम्रपाली और गुल्लू को भी फटकारा। बिग बॉस 20 का यह वीकेंड का वार कई मायनाें में खास रहा। शनिवार को कनिका मान के बेघर होने के बाद अब घर में मात्र छह प्रतिभागी बचे हुए है।
-
-### [सड़क परिवहन मंत्रालय की रिपोर्ट में खुलासा: 2025 में 5.03 लाख हादसे, 1.84 लाख मौतें; हर दिन कितनी](https://www.amarujala.com/india-news/road-accidents-in-india-2025-deaths-daily-helmetless-riders-ministry-report-2026-12-13)
-*Amar Ujala Breaking* - Dec 13, 07:06 IST (iso: 2026-12-13T01:36:23+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/saugdhaka-hathasa_1d06845f48c895817f25e033dce2cd26.jpeg?w=1200&dpr=1.0 -->
-
-सड़क परिवहन मंत्रालय की रिपोर्ट के अनुसार 2025 में 5.03 लाख हादसे हुए। इसमें 1.84 लाख लोगों की मौत हुई। यह आंकड़ा प्रतिदिन लगभग 500 जानों के नुकसान को दर्शाता है। सड़क परिवहन मंत्रालय की रिपोर्ट में खुलासा: 2025 में 5.03 लाख हादसे, 1.84 लाख मौतें; हर दिन कितनी जानें गईं?
-
-### [एमपी में मौसम के दो रंग: सुबह घना कोहरा, दिन में गर्मी, विजिबिलिटी 50 मीटर से कम, अब फिर चलेगी](https://www.amarujala.com/madhya-pradesh/bhopal/two-faces-of-weather-in-mp-dense-fog-in-the-morning-heat-during-the-day-visibility-less-than-50-meters-and-2026-12-13)
-*Amar Ujala Breaking* - Dec 13, 07:05 IST (iso: 2026-12-13T01:35:25+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/bhopal_31b964b2eb5fe6becf53eadeb0d6da46.jpeg?w=1200&dpr=1.0 -->
-
-मध्य प्रदेश के ग्वालियर, चंबल, सागर और रीवा संभाग में सुबह घना कोहरा छाया। दृश्यता कई जगह 50 मीटर से कम रही। दिन में तापमान बढ़ने के बावजूद यह स्थिति जारी रही। मध्य प्रदेश में तापमान बढ़ने के बावजूद सुबह घना कोहरा छा रहा है। ग्वालियर, चंबल, सागर और रीवा संभाग के 10 जिलों में अलर्ट है। कुछ जगह दृश्यता 50 मीटर से कम है।
-
-### [बिना थर्ड-पार्टी एप के ब्लॉक करें स्पैम कॉल: एंड्रॉयड-आईफोन की इस सीक्रेट सेटिंग का कैसे करे यूज?](https://www.amarujala.com/technology/tip-of-the-day/stop-spam-calls-without-extra-apps-hidden-android-iphone-settings-you-should-know-2026-12-12)
-*Amar Ujala National* - Dec 13, 07:05 IST (iso: 2026-12-13T01:35:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/paratakatamaka-tasavara_6f17a9d5fa261962f640c5d152169b43.jpeg -->
-
-एंड्रॉयड फोन में इनबिल्ट स्पैम प्रोटेक्शन फीचर उपलब्ध है। आईफोन यूज़र अनजान कॉल को साइलेंस कर सकते हैं। इससे थर्ड-पार्टी ऐप के बिना स्पैम कॉल रोके जा सकते हैं। स्पैम कॉल से परेशान हैं स्मार्टफोन यूजर्स। एंड्रॉयड में इनबिल्ट है स्पैम प्रोटेक्शन फीचर। आईफोन पर अनजान कॉल कर सकते हैं साइलेंस। जरूरी नंबर पहले कॉन्टैक्ट्स में सेव करें। बिना थर्ड-पार्टी एप के ब्लॉक करें स्पैम कॉल: एंड्रॉयड-आईफोन की इस सीक्रेट सेटिंग का कैसे करे यूज?
-
-### [गुंफित और सुमित्रानंदन पंत की कविता- स्वर्णधूलि](https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-gumfit-sumitranandan-pant-ki-kavita-swarnadhuli-2026-12-12)
-*Amar Ujala Breaking* - Dec 13, 07:02 IST (iso: 2026-12-13T01:32:04+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/urdu-adab_9fc58a5824f6c914429195590ff041fe.jpeg?w=1200&dpr=1.0 -->
-
-गुंफित और सुमित्रानंदन पंत की कविता 'स्वर्णधूलि' आज के शब्द में प्रकाशित हुई है। यह साहित्यिक रचना पाठकों के लिए उपलब्ध है। आज का शब्द: गुंफित और सुमित्रानंदन पंत की कविता- स्वर्णधूलि।
-
-### [इंजन पर भारी पड़ सकती है लापरवाही: सर्विस ड्यू होने के बाद कितनी दूरी चला सकते हैं गाड़ी? जानें](https://www.amarujala.com/automobiles/missed-your-car-or-bike-service-know-safe-grace-period-risks-delay-2026-12-12)
-*Amar Ujala National* - Dec 13, 07:01 IST (iso: 2026-12-13T01:31:02+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/ijana-oiyal-varata-oura-safa-lmata-sa-jaugdha-janprra-bta_031d97afef7458108e4f0162d9e7e58a.jpeg?w=1200&dpr=1.0 -->
-
-सर्विस ड्यू के बाद कार को 500 से 1000 किमी और बाइक को 300 से 500 किमी तक चलाया जा सकता है। समय पर सर्विस न कराने से इंजन को भारी नुकसान हो सकता है। सर्विस में कंपनियां देती हैं ग्रेस पीरियड। कार को 500 से एक हजार किमी अतिरिक्त चला सकते हैं। बाइक को 300-500 किमी का मार्जिन होता है।
-
-### [किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर](https://www.amarujala.com/world/how-the-smell-of-books-can-boost-your-mood-and-relieve-mental-stress-2026-12-13)
-*Amar Ujala National* - Dec 13, 06:04 IST (iso: 2026-12-13T00:34:37+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/manasaka-tanava_d238be79641a773f03a83f2dc9cd82b1.jpeg?w=1200&dpr=1.0 -->
-
-किताबों की खुशबू मानसिक थकान और तनाव को कम करने में सहायक हो सकती है। यह सरल तरीका मन को शांत रखने में मददगार साबित होता है। पढ़ाई के दौरान यह सुगंध ध्यान केंद्रित करने में भी उपयोगी है। किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव।
-
-### [नौ दिन बाद शिकंजे में आया आदमखोर बाघ: चेन्नई में जनता और प्रशासन ने ली राहत की सांस, वन मंत्री क्या](https://www.amarujala.com/india-news/man-eating-tiger-captured-after-nine-days-chennai-administration-and-public-get-relief-tn-forest-minister-2026-12-13)
-*Amar Ujala National* - Dec 13, 06:00 IST (iso: 2026-12-13T00:30:00+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/man-eating-tiger-captured-after-nine-days-chennai-administration-and-public-get-relief-tn-forest-m_09a52ee5078714941e30a5162710c049.jpeg?w=1200&dpr=1.0 -->
-
-चेन्नई में नौ दिनों की तलाश के बाद आदमखोर बाघ को शिकंजे में लिया गया। प्रशासन और जनता को इस घटना से राहत मिली। तमिलनाडु के वन मंत्री ने इस पकड़ की पुष्टि की। नौ दिन बाद शिकंजे में आया आदमखोर बाघ: चेन्नई में जनता और प्रशासन ने ली राहत की सांस, वन मंत्री क्या।
-
-### [बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने](https://www.amarujala.com/world/brain-detects-danger-0-7-seconds-early-but-why-does-the-body-fail-to-react-2026-12-13)
-*Amar Ujala National* - Dec 13, 05:49 IST (iso: 2026-12-13T00:19:46+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/masatashhaka_4026c14db37a3526f65b85869d58fbaa.jpeg?w=1200&dpr=1.0 -->
-
-वैज्ञानिकों का कहना है कि मस्तिष्क खतरा 0.7 सेकंड पहले पहचान लेता है। फिर भी शरीर तुरंत प्रतिक्रिया नहीं दे पाता। यह अंतर निर्णय लेने की प्रक्रिया को प्रभावित करता है। बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा।
-
-### [41 सीटों पर लड़ सकती है भाजपा, लोकसभा चुनाव के प्रदर्शन के आधार पर तय हुआ फॉर्मूला](https://www.amarujala.com/india-news/bjp-akali-agreement-bjp-may-contest-41-seats-2026-12-13)
-*Amar Ujala Breaking* - Dec 13, 05:33 IST (iso: 2026-12-13T00:03:46+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/24/amit-shah_2bdc67eb29dd113d871e4a41f59b9659.jpeg?w=1200&dpr=1.0 -->
-
-भाजपा और अकाली दल के बीच सीटों की बंटवारे पर सहमति बनी है। भाजपा 41 सीटों पर चुनाव लड़ सकती है। यह निर्णय लोकसभा चुनाव के प्रदर्शन के आधार पर लिया गया है। भाजपा-अकाली में सहमति: 41 सीटों पर लड़ सकती है भाजपा, लोकसभा चुनाव के प्रदर्शन के आधार पर तय हुआ फॉर्मूला।
-
-### [परिसीमन कानून लागू होने के बाद आगे क्या? महिला आरक्षण से 2029 के चुनाव तक, सात सवालों में समझिए](https://www.amarujala.com/india-news/explainer-what-s-next-after-delimitation-law-is-implemented-understand-in-7-questions-women-reservation-2026-12-13)
-*Amar Ujala Breaking* - Dec 13, 05:23 IST (iso: 2026-12-12T23:53:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/explainer-whats-next-after-delimitation-law-is-implemented-understand-in-7-questions-women-reser_4fcd2c79052f4aafb40d6e596c4ad591.jpeg?w=1200&dpr=1.0 -->
-
-परिसीमन कानून लागू होने के बाद महिला आरक्षण लागू होगा। 2029 के चुनावों तक इस प्रक्रिया को पूरा किया जाएगा। सीटों की संख्या में बदलाव संसद के स्तर पर होगा। महिला आरक्षण से 2029 के चुनाव तक, सात सवालों में समझिए। परिसीमन कानून लागू होने के बाद आगे क्या?
+पश्चिम बंगाल की चीनाकुड़ी खदान में मीथेन गैस विस्फोट हुआ। 48 श्रमिक अंदर फंसे हुए हैं। बचाव अभियान शुरू कर दिया गया है। स्थिति गंभीर बनी हुई है। पश्चिम बंगाल: चीनाकुड़ी खदान में मीथेन गैस विस्फोट से बड़ा हादसा, 48 श्रमिक फंसे, बचाव अभियान शुरू।
 
 ---
 
 ## अमेरिका
 
-### [मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?](https://www.amarujala.com/world/canada-woman-returns-from-the-brink-of-death-and-shares-her-extraordinary-near-death-experience-2026-12-13)
-*Amar Ujala World* - Dec 13, 06:16 IST (iso: 2026-12-13T00:46:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/sara-talra_d0b1cb098737c9a4eb6505e0a5a112f1.jpeg?w=1200&dpr=1.0 -->
+### [काफी मग टूटने पर हुई गिरफ्तारी और चली गई जान, मामले में बुरी फंसी पुलिस, 63 करोड़ चुकाकर छूटा पिंड](https://hindi.news18.com/world/america-us-california-brentwood-7-5-million-settlement-woman-died-after-broken-coffee-mug-arrest-11054382.html)
+*News18 Hindi (World)* - Dec 13, 19:43 IST (iso: 2026-12-13T14:13:22+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Coffee-Mug-2026-12-6298ce9e77a5a16e899dde96bac165f8-1200x800.jpg -->
 
-कनाडा में एक महिला ने मृत्यु के करीब पहुँचने के बाद अलौकिक अनुभव साझा किया। उसने दूसरी दुनिया से जुड़ी विस्तृत कहानी सुनाई। इस घटना ने मृत्यु के बाद के अनुभवों पर चर्चा को नई दिशा दी। कनाडा: मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?
+कैलिफोर्निया के ब्रेंटवुड में 72 वर्षीय योलांडा रामिरेज की पुलिस हिरासत में मौत के बाद विरोध प्रदर्शन हुए। पुलिस प्रशासन ने सिविल केस को 7.5 मिलियन डॉलर के मुआवजे से खत्म किया। यह राशि लगभग 63 करोड़ रुपये के बराबर है। मामला काफी मंग टूटने से शुरू हुआ था। अमेरिका के कैलिफोर्निया के ब्रेंटवुड में काफी मंग टूटने से शुरू हुए विवाद में अरेस्‍ट की गई 72 साल की योलांडा रामिरेज की हिरासत के बाद अस्‍पताल में मौत हो गई थी.
 
-### [अमेरिका में शटडाउन का खतरा टला: ट्रंप ने मार्च तक बढ़ाई सरकारी फंडिंग, विधेयक पर किए हस्ताक्षर; आगे](https://www.amarujala.com/world/trump-signs-short-term-funding-bill-to-avert-us-govt-shutdown-extends-funding-through-march-2026-12-13)
-*Amar Ujala Breaking* - Dec 13, 05:23 IST (iso: 2026-12-12T23:53:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/danalda-tarapa_6260d13a4651defe826d143d5412888a.jpeg?w=1200&dpr=1.0 -->
+### [कनाडा में पीएम मोदी का मजाकिया अंदाज: कार्नी के बैंकिंग करियर पर क्या बोले, ब्याज दर पर कौन सी](https://www.amarujala.com/world/pm-modi-jokes-about-mark-carney-banking-career-at-dinner-hosted-in-his-honour-in-canada-2026-12-13)
+*Amar Ujala World* - Dec 13, 10:52 IST (iso: 2026-12-13T05:22:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/narathara-matha-maraka-karana_2bb7a4face9c363e672bf74fccccc528.jpeg?w=1200&dpr=1.0 -->
 
-अमेरिका में सरकारी शटडाउन का खतरा टल गया है। ट्रंप ने मार्च तक फंडिंग बढ़ाने वाले विधेयक पर हस्ताक्षर किए। अब सरकार की गतिविधियाँ सामान्य रूप से जारी रहेंगी। अमेरिका में शटडाउन का खतरा टला: ट्रंप ने मार्च तक बढ़ाई सरकारी फंडिंग, विधेयक पर किए हस्ताक्षर; आगे क्या होगा?
+कनाडा में होस्ट किए गए डिनर पर पीएम मोदी ने मार्क कार्नी के बैंकिंग करियर पर मज़ाक उड़ाया। उन्होंने ब्याज दरों का जिक्र करते हुए हल्की फुल्की बातचीत की। यह अंदाज दोनों देशों के बीच मैत्रीपूर्ण संबंधों को दर्शाता है। कनाडा में पीएम मोदी का मजाकिया अंदाज: कार्नी के बैंकिंग करियर पर क्या बोले, ब्याज दर पर कौन सी।
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### [यूएई में हमलों के जोखिम के बीच खुला संग्रहालय: ₹8400 करोड़ की आई लागत, दुनियाभर के कलाकारों को दी](https://www.amarujala.com/world/museum-opens-in-uae-amid-threat-of-attacks-cost-8400-crore-space-given-to-artists-from-across-the-world-2026-12-13)
-*Amar Ujala Breaking* - Dec 13, 05:40 IST (iso: 2026-12-13T00:10:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/museum-opens-in-uae-amid-threat-of-attacks-cost-rs8400-crore-space-given-to-artists-from-across-the_bc3a9057247d06b343abf604555bae65.jpeg?w=1200&dpr=1.0 -->
+### [जनवरी में पाकिस्तान से रूस तक दौड़ेगी पहली ट्रेन, पुतिन को सेंधा नमक बेचेंगे शहबाज, लेकिन राह में](https://hindi.news18.com/world/pakistan-first-cargo-train-to-russia-january-2027-iran-route-himalayan-pink-salt-rice-11054219.html)
+*News18 Hindi (World)* - Dec 13, 18:30 IST (iso: 2026-12-13T13:00:03+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-to-russia-2026-12-b49808b0112516c972d0694a067fb70b-1200x800.jpg -->
 
-यूएई में नए संग्रहालय का उद्घाटन हुआ है। इसकी लागत 8400 करोड़ रुपये आई है। दुनियाभर के कलाकारों के लिए यहाँ कार्यशालाओं का आयोजन किया जाएगा। यूएई में हमलों के जोखिम के बीच खुला संग्रहालय: ₹8400 करोड़ की आई लागत, दुनियाभर के कलाकारों को दी।
+पाकिस्तान जनवरी 2027 में रूस के लिए पहली मालगाड़ी चलाने की तैयारी कर रहा है। ट्रेन में सेंधा नमक और चावल भेजा जाएगा। यह ईरान, तुर्कमेनिस्तान और कजाखस्तान के रास्ते रूस पहुंचेगी। बलूचिस्तान में सुरक्षा और टूटी पटरी मुख्य अड़चन हैं। Pakistan To Russia Train News: पाकिस्तान जनवरी 2027 में रूस के लिए अपनी पहली मालगाड़ी चलाने की तैयारी कर रहा है.
+
+### [पुतिन को कुर्सी, जेलेंस्की को ठेंगा, G20 से पहले यूक्रेन पर चौतरफा वार, सऊदी ने भी खड़ी की मुसीबत](https://hindi.news18.com/world/europe-g20-ukraine-not-invited-pressure-on-zelensky-donald-trump-putin-zoom-call-saudi-ammunition-crisis-russia-war-11054089.html)
+*News18 Hindi (World)* - Dec 13, 17:21 IST (iso: 2026-12-13T11:51:31+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/ukranien-2026-12-61b323d9dfc3b880f4f9362c4f75671e-1200x800.jpg -->
+
+जी20 बैठक से पहले यूक्रेन पर दबाव बढ़ रहा है। पुतिन वर्चुअली शामिल होंगे, जेलेंस्की को न्योता नहीं मिला। ट्रंप समझौते का दबाव बना रहे हैं। रूसी हमलों से बिजली संकट गहरा रहा है। सऊदी की खरीद ने सप्लाई पर दबाव डाला है। G20 बैठक से पहले यूक्रेन हर तरफ से दबाव में घिरता जा रहा है. पुतिन वर्चुअली बैठक में शामिल होंगे, जबकि जेलेंस्की को न्योता नहीं मिला.
+
+### [अमेरिका-चीन में नई चिप जंग, तय होगा यूक्रेन और ईरान जंग का भविष्य, भारत ने निकाली ट्रंप टैरिफ की काट](https://hindi.news18.com/world/america-g20-summit-agenda-china-us-chip-tension-nvidia-scandal-ukraine-iran-war-india-donald-trump-tariff-relief-11053954.html)
+*News18 Hindi (World)* - Dec 13, 17:06 IST (iso: 2026-12-13T11:36:45+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Xi-Jinping-Vladimir-Putin-Narendra-Modi-2026-12-f16a85cc30c78437d9dcfd5a3287e6ac-1200x800.jpg -->
+
+ट्रंप की मेजबानी में जी20 शिखर सम्मेलन होगा। अमेरिका और चीन के बीच चिप प्रतिबंधों पर चर्चा होगी। यूक्रेन और ईरान संकट का भविष्य तय होगा। भारत सहित अन्य देशों के लिए टैरिफ में राहत का मुद्दा उठेगा। G20 Summit Agenda: दुनिया की बदलती भू-राजनीतिक परिस्थितियों, व्यापारिक टकराव और तकनीकी वर्चस्व की लड़ाई के बीच 20 शिखर सम्मेलन का आयोजन होने जा रहा है.
+
+### [मोजतबा खामेनेई ने ठुकराई फतवा जारी करने वाली ताकत, अमेरिका-इजरायल को ललकारा, बोले- जंग ईरान खत्म](https://hindi.news18.com/world/middle-east-iran-supreme-leader-mojtaba-khamenei-rejects-marja-status-us-israel-warning-11053858.html)
+*News18 Hindi (World)* - Dec 13, 15:25 IST (iso: 2026-12-13T09:55:35+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/iran-supreme-leader-2026-12-b4f5c41265eafea56b48a225a2b65431-1200x800.jpg -->
+
+ईरान के सर्वोच्च नेता मोजतबा खामेनेई ने वरिष्ठ शिया धार्मिक पद मरजा स्वीकार करने से इनकार कर दिया। उन्होंने कहा कि इस पद के लिए कई योग्य धर्मगुरु पहले से मौजूद हैं। खामेनेई ने सेना को अमेरिका और इजराइल के हमले का तुरंत जवाब देने के लिए तैयार रहने का निर्देश दिया। ईरान के सर्वोच्च नेता मोजतबा खामेनेई ने वरिष्ठ शिया धार्मिक पद 'मरजा' स्वीकार करने से इनकार कर दिया है.
+
+### [UN में भारत को मिलेगा वीटो पावर? UAE से महासचिव पद की उम्मीदवार ने खोले अपने पत्ते](https://hindi.news18.com/world/america-un-secretary-general-contender-lana-nusseibeh-exclusive-interview-hansa-mehta-11053705.html)
+*News18 Hindi (World)* - Dec 13, 14:57 IST (iso: 2026-12-13T09:27:25+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Lana-Nusseibeh-2026-12-73b0dab93485b9a75e75d17659163f8c-1200x800.jpg -->
+
+यूएई की राजनयिक लाना नुसेइबेह संयुक्त राष्ट्र महासचिव पद की दौड़ में शामिल हैं। चुने जाने पर वह संयुक्त राष्ट्र की पहली महिला महासचिव बनेंगी। नुसेइबेह ने भारत को सुरक्षा परिषद में स्थायी सदस्यता देने और संयुक्त राष्ट्र में सुधार की वकालत की। UAE की अनुभवी राजनयिक लाना नुसेइबेह संयुक्त राष्ट्र महासचिव पद की दौड़ में शामिल हैं. चुने जाने पर वह UN की पहली महिला महासचिव होंगी.
+
+### [पहले वेनेजुएला, अब क्यूबा पर होगा US का हमला, राष्ट्रपति को देश छोड़ने का ऑफर, ट्रंप ने क्या कहा?](https://hindi.news18.com/world/america-donald-trump-cuba-military-action-president-diaz-canel-exile-turkey-11053575.html)
+*News18 Hindi (World)* - Dec 13, 13:53 IST (iso: 2026-12-13T08:23:20+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/donald-trump-2026-12-13T133957.227-2026-12-81ed77017ebf69ffa873389511ea29f3-1200x800.jpg -->
+
+अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप की नजर वेनेजुएला के बाद अब क्यूबा पर है। ट्रंप प्रशासन ने क्यूबा के नेताओं को तुर्की में निर्वासन का प्रस्ताव दिया है। ट्रंप ने सैन्य हमले की योजना से इनकार किया, लेकिन कहा कि क्यूबा में जल्द कुछ हो सकता है। वेनेजुएला के बाद अब अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप की नजर क्यूबा पर है. मीडिया रिपोर्ट्स के मुताबिक, ट्रंप प्रशासन ने क्यूबा के राष्ट्रपति मिगेल डियाज-कानेल और पूर्व राष्ट्रपति राउल कास्त्रो समेत कई नेताओं को तुर्की में निर्वासन का प्रस्ताव दिया है.
+
+### [तेल अवीव में पांच घंटे हाईवे जाम, 30 गिरफ्तार-पांच पुलिसकर्मी घायल; नेतन्याहू समर्थक उग्र क्यों?](https://www.amarujala.com/world/tel-aviv-protest-turns-violent-30-arrested-as-netanyahu-supporters-block-highway-for-five-hours-2026-12-13)
+*Amar Ujala World* - Dec 13, 09:38 IST (iso: 2026-12-13T04:08:46+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/tal-avava-ka-saugdhaka-para-sayasa-sagarama_c3ce57a7e6fc631655a58c704f35de10.jpeg?w=1200&dpr=1.0 -->
+
+तेल अवीव में नेतन्याहू समर्थकों ने हाईवे पांच घंटे तक जाम किया। 30 लोगों को गिरफ्तार किया गया। पांच पुलिसकर्मी घायल हुए। प्रदर्शन हिंसक रूप धारण कर गया। तेल अवीव में पांच घंटे हाईवे जाम, 30 गिरफ्तार-पांच पुलिसकर्मी घायल; नेतन्याहू समर्थक उग्र क्यों?
+
+---
+
+## दुनिया
+
+### [3 बार मरकर जिंदा हुआ शख्स, दी दूसरी दुनिया की एक-एक डिटेल, बताया इंसानों से क्या चाहते हैं भगवान](https://hindi.news18.com/world/rest-of-world-man-died-three-times-returns-back-says-jesus-sent-him-back-passes-chilling-message-what-happens-after-death-11053601.html)
+*News18 Hindi (World)* - Dec 13, 14:35 IST (iso: 2026-12-13T09:05:18+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/man-world-2026-12-66ccbcb2c2c4eef2ad5b1e80e270837b-1200x800.jpg -->
+
+एक व्यक्ति का दावा है कि वह तीन बार मरकर स्वर्ग देख आया है। उसने मृत्यु के बाद की दुनिया की विस्तृत जानकारी साझा की। उसने भगवान के संदेश और इंसानों से उनके अपेक्षाओं के बारे में भी बताया। आत्मा कहां जाती है, किससे मिलती और क्या वाकई भगवान या स्वर्ग जैसी चीजें हैं? एक शख्स ने इस पूरे रहस्य को बताया है और उसका दावा कि वो एक नहीं तीन-तीन बार मरकर स्वर्ग देख आया है और भगवान का खास संदेश लेकर वापस लौटा.
+
+### [मेगास्पीड में एलिस की भूमिका पर सवाल, पद छोड़ने के बाद भी रहीं सक्रिय! जांच में नया क्या?](https://www.amarujala.com/world/nvidia-chip-us-china-smuggling-spying-row-ceo-huang-and-alice-relation-post-active-in-megaspeed-news-update-2026-12-13)
+*Amar Ujala World* - Dec 13, 11:19 IST (iso: 2026-12-13T05:49:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/magasapada-ma-elsa-ka-bhamaka-para-saval_446b1b8da3a80e0a9a33ecf6ef0e1e9c.jpeg?w=1200&dpr=1.0 -->
+
+एनवीडिया चिप विवाद की जांच में मेगास्पीड में एलिस की भूमिका पर सवाल उठे हैं। जांच में पाया गया कि उन्होंने पद छोड़ने के बाद भी सक्रिय भूमिका निभाई। यह खुलासा नए सवालों को जन्म दे रहा है। एनवीडिया चिप विवाद: मेगास्पीड में एलिस की भूमिका पर सवाल, पद छोड़ने के बाद भी रहीं सक्रिय! जांच में नया क्या?
+
+### [क्या शाहरुख खान की फिल्म में दिखेंगे आर्यन? सोशल मीडिया पर ट्रेलर को लेकर चल रहीं अटकलें](https://www.amarujala.com/entertainment/bollywood/shah-rukh-khan-film-king-has-reported-aryan-khan-cameo-in-trailer-with-longest-runtime-2026-12-13)
+*Amar Ujala National* - Dec 13, 10:11 IST (iso: 2026-12-13T04:41:07+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/aarayana-khana-falma-kaga-ma-shaharakha-khana-oura-karana-kapara_dd06f068e413e581acff3e2a95b85842.jpeg?w=1200&dpr=1.0 -->
+
+फिल्म 'किंग' के ट्रेलर को लेकर सोशल मीडिया पर अटकलें चल रही हैं। कई रिपोर्ट्स में ट्रेलर की लंबाई और आर्यन खान के शामिल होने की बात कही जा रही है। अभी तक कोई आधिकारिक पुष्टि नहीं हुई है। फिल्म 'किंग’ के ट्रेलर को लेकर कई खबरें सामने आ रही हैं। कई रिपोर्ट्स में ट्रेलर के रन टाइम को लेकर खास जानकारी दी जा रही है।
+
+### [एनडीए में शामिल होगी एनसीपी-एसपी? पार्टी विधायक ने दिए संकेत; सुप्रिया सुले को लेकर बड़ा दावा](https://www.amarujala.com/india-news/maharashtra-ncp-sp-mla-meet-sharad-pawar-for-joing-mahayuti-and-nda-in-centre-supriya-sule-minister-birth-2026-12-13)
+*Amar Ujala Breaking* - Dec 13, 09:34 IST (iso: 2026-12-13T04:04:10+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/maharashtra-ncp-sp_3bcae8c9b49f66bbd5fbc01d3a5e9920.jpeg?w=1200&dpr=1.0 -->
+
+महाराष्ट्र में नौ विधायक शरद पवार से मिलने जा रहे हैं। एनडीए में शामिल होने के संकेत दिए गए हैं। सुप्रिया सुले को लेकर भी बड़ा दावा किया गया है। महाराष्ट्र: शरद पवार से मिलेंगे एनसीपी एसपी के नौ विधायक, क्या एनडीए में शामिल होने पर लगेगी मुहर? एनडीए में शामिल होगी एनसीपी-एसपी? पार्टी विधायक ने दिए संकेत; सुप्रिया सुले को लेकर बड़ा दावा।
 
 ---
 
