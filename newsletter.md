@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 12, 2026 16:19 IST
+**Updated:** December 13, 2026 07:57 IST
 
 ---
 
@@ -8,9 +8,15 @@
 
 ### [Diez años después, una Colombia dividida reflexiona sobre la paz con las FARC](https://www.crisisgroup.org/es/qna/latin-america-caribbean/colombia/decade-divided-colombia-reflects-peace-farc)
 *International Crisis Group* - Jueves, Diciembr (iso: Jueves, Diciembre 3, 2026 - 15:58)
-<!-- image: https://images.pexels.com/photos/12774460/pexels-photo-12774460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+<!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
+
+### [Eisenkot and his coalition | The man who brought down ‘King Bibi’](https://www.thehindu.com/news/international/eisenkot-and-his-coalition-the-man-who-brought-down-king-bibi/article71808742.ece)
+*The Hindu (International)* - Dec 12, 23:02 IST (iso: 2026-12-12T17:32:27+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/yxgi4d/article71808743.ece/alternates/LANDSCAPE_1200/Israel_Politics_9588_.jpg -->
+
+Former military chief Eisenkot leads a coalition of ultra-Orthodox Jews, Zionists, and Arabs to end the previous government. He promises a new chapter of healing while maintaining security policies similar to his predecessor. Any move to curb settler violence or offer concessions to Palestinians risks triggering the wrath of the far right. The alliance relies on diverse support to stabilize the political landscape.
 
 ### [Security Council LIVE: Syria’s fragile progress](https://news.un.org/feed/view/en/story/2026/12/1168990)
 *UN News* - Dec 11, 17:30 IST (iso: 2026-12-11T12:00:00+00:00)
@@ -44,7 +50,7 @@ Washington treats Pakistan as a transactional asset, engaging only during acute 
 
 ### [Deadly floods in Gaza, human rights under attack, famine risk in Yemen](https://news.un.org/feed/view/en/story/2026/12/1168981)
 *UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image560x340cropped.jpg -->
 
 Heavy rains in Gaza killed and displaced more people as infrastructure remains severely damaged. The UN warned of ongoing risks after six structures collapsed recently. Unsafe living conditions persist across the territory due to the conflict. More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure.
 
@@ -58,17 +64,17 @@ Three UN agencies warned that 8.7 million people in South Sudan face severe hung
 
 ## Asia-Pacific
 
+### [Trump plans Vietnam trade agreement at G20 as India talks make progress](https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621)
+*Channel News Asia* - Dec 13, 07:27 IST (iso: 2026-12-13T01:57:29+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--2dGdvSla--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2025/05/20/2025-05-19t080522z_661067828_rc2vkeae2t8i_rtrmadp_3_usa-trump-tariffs-vietnam-trump-organization.jpg?itok=2bGeOmjg -->
+
+The United States will sign a trade agreement with Vietnam at the G20 summit next week. White House officials confirmed the deal is ready for signature. Negotiators are also nearing a final agreement with India. No announcements regarding US-China trade relations are expected at the event. The United States is set to sign a trade agreement with Vietnam at next week's G20 summit, with negotiators also nearing a deal with India, White House officials said.
+
 ### [Satellite Images Suggest Gold Mining At Kyrgyz World Heritage Site](https://www.rferl.org/a/kyrgyzstan-unesco-heritage-site-gold-mining-western-tien-shan/33917254.html)
 *Radio Free Europe / Liberty* - Dec 12, 15:50 IST (iso: 2026-12-12T10:20:59+00:00)
-<!-- image: https://gdb.rferl.org/BB00F4C7-41C5-4383-99DD-8F32D85E2500_w1200_h630.jpg -->
+<!-- image: https://gdb.rferl.org/176AAF0D-4159-4A99-9FAE-C918178EB608.jpg -->
 
 An environmental group reports gold mining has started at a Kyrgyz World Heritage Site. The work violates an official ban. Extensive damage to the natural landscape is already visible in satellite images. The reserve faces ongoing destruction despite legal protections. An international environmental group has raised the alarm that gold mining has begun at a UNESCO World Heritage Site in Kyrgyzstan, despite an official ban, warning that the work has already caused extensive damage to the natural landscape of the reserve.
-
-### [Why is former Philippines President Rodrigo Duterte facing trial at the ICC?](https://www.thehindu.com/news/international/why-is-former-philippines-president-rodrigo-duterte-facing-trial-at-the-icc-explained/article71806920.ece)
-*The Hindu (International)* - Dec 12, 11:19 IST (iso: 2026-12-12T05:49:52+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/lg74b2/article71806981.ece/alternates/LANDSCAPE_1200/2026-11-30T103516Z_111516760_RC28YOATRC6R_RTRMADP_3_WARCRIMES-PHILIPPINES-DUTERTE.JPG -->
-
-Former Philippines President Rodrigo Duterte faces trial at the International Criminal Court. Agnès Callamard argues the proceedings defend the Court's independence. The case tests the institution's ability to hold powerful leaders accountable. ‘At a moment when the ICC itself is under increasing attack, these proceedings demonstrate why the world must defend the Court’s independence and ability to hold even the most powerful to account,’ said Agnès Callamard.
 
 ### [Japan’s nuclear sub push tests US trust and atomic taboos](https://asiatimes.com/2026/12/japans-nuclear-sub-push-tests-us-trust-and-atomic-taboos/)
 *Asia Times* - Dec 11, 16:42 IST (iso: 2026-12-11T11:12:05+00:00)
@@ -112,7 +118,7 @@ The European Commission proposed DiversifyEU rules to reduce supply chain relian
 
 ### [Trump Discusses Holiday Truce With Putin, Zelenskyy As Russian Strikes Kill Dozens In Ukraine](https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html)
 *Radio Free Europe / Liberty* - Dec 12, 00:02 IST (iso: 2026-12-11T18:32:44+00:00)
-<!-- image: https://gdb.rferl.org/75e869e0-e656-454c-ad2b-d6848d17e98d_cx0_cy12_cw0_w1200_h630.jpg -->
+<!-- image: https://gdb.rferl.org/7390652e-a6f5-4853-bfb0-5454de6de0f2_cx0_cy2_cw84_w1200_h630.jpg -->
 
 Russian strikes on two buses in Zaporizhzhya killed at least 25 people. Donald Trump discussed a holiday truce with Putin and Zelenskyy on December 11. The calls occurred amid ongoing heavy attacks on Ukrainian infrastructure. Russian strikes on two passenger buses in the Ukrainian city of Zaporizhzhya killed at least 25 people, as US President Donald Trump spoke by phone with Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy on December 11 to discuss a "holiday cease-fire.".
 
@@ -140,12 +146,6 @@ Armenia will hold two referendums next year on major policy shifts. One vote wil
 
 Russian military maps presented to Vladimir Putin show significant advances in southern Ukraine. These claimed victories largely exist only on paper. The gap between official briefings and actual ground conditions remains wide. Russian forces have made significant advances on the battlefield in southern Ukraine, according to a military map presented to Russian President Vladimir Putin at the Kremlin. Most of these claimed victories, however, appear to exist only on paper.
 
-### [Rubio Warns Ukraine War May Drag On, Defends Trump's Russia Strategy](https://www.rferl.org/a/rubio-ukraine-war-trump-russia-strategy/33916607.html)
-*Radio Free Europe / Liberty* - Dec 10, 04:29 IST (iso: 2026-12-09T22:59:13+00:00)
-<!-- image: https://gdb.rferl.org/70c37f53-b0a5-44cc-a13d-a3c5511d80a9_w1200_h630.jpg -->
-
-Marco Rubio warned that the Russia-Ukraine war may continue for years. He urged Washington and European allies to prepare for a prolonged conflict. This stance supports the Trump administration's ongoing negotiations with Moscow. The warning emphasizes the need for long-term strategic readiness. US Secretary of State Marco Rubio warned that Russia's war against Ukraine could continue well into the future, urging Washington and its European allies to prepare for a prolonged conflict even as the Trump administration pursues negotiations with Moscow.
-
 ---
 
 ## Americas
@@ -168,7 +168,7 @@ José Antonio Kast faces plunging poll ratings eight months after his landslide 
 
 ### [Genocide prevention needs greater investment as new risks emerge, UN adviser warns](https://news.un.org/feed/view/en/story/2026/12/1168982)
 *UN News* - Dec 10, 17:30 IST (iso: 2026-12-10T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UN-Chaloka-Beyani.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UN-Chaloka-Beyani.jpg/image770x420cropped.jpg -->
 
 The UN Special Adviser on Genocide Prevention urged greater international investment. Rising tensions and technological changes create new risks. The current legal order faces challenges that require stronger preventive measures globally. The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.
 

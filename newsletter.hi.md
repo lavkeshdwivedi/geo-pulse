@@ -1,176 +1,172 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 12, 2026 16:19 IST
+**अपडेट:** December 13, 2026 07:57 IST
 
 ---
 
 ## एशिया-प्रशांत
 
-### [पीएम मोदी ने 2030 को लेकर किया बड़ा ऐलान, भारत-कनाडा ट्रेड पर दी गुडन्यूज](https://hindi.news18.com/world/rest-of-world-pm-modi-in-canada-live-toronto-ottawa-grand-event-pm-begins-official-state-visit-mar-carney-livenews-11050698.html)
-*News18 Hindi (World)* - Dec 12, 15:32 IST (iso: 2026-12-12T10:02:24+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pm-modi-2026-12-b6bea1c4f4caad7325c3f6bcb2b70eb1-1200x800.jpg -->
+### [पीएम मोदी से द्विपक्षीय मुलाकात करेंगे ट्रंप: बोले- भारत से व्यापार समझौता सही दिशा में; जी-20 में](https://www.amarujala.com/world/trump-says-he-will-hold-bilateral-meeting-with-pm-modi-india-us-trade-deal-going-well-2026-12-13)
+*Amar Ujala World* - Dec 13, 12:30 IST (iso: 2026-12-13T07:00:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/danalda-tarapa-narathara-matha_0d367b42fb5915aec5672085428c0b68.jpeg?w=1200&dpr=1.0 -->
 
-नरेंद्र मोदी टोरंटो पहुंचे। उन्होंने भारतीय समुदाय को संबोधित किया। भारत और कनाडा के बीच व्यापार संबंधों में सुधार की उम्मीद जताई गई। यह दौरा दोनों देशों के बीच तनाव कम करने का प्रयास है। PM Modi Canada Visit Live: प्रधानमंत्री नरेंद्र मोदी कनाडा के आधिकारिक दौरे पर पहुंच चुके हैं. टोरंटो शहर पहुंचकर उन्होंने भारतीयों को संबोधित करते हुए 'वी ड्रीम, वी डिलीवर' का मंत्र दिया है.
+ट्रंप ने पीएम मोदी से द्विपक्षीय मुलाकात की घोषणा की। उन्होंने भारत-अमेरिका व्यापार समझौते को सही दिशा में आगे बढ़ते बताया। जी-20 शिखर सम्मेलन में इस पर एलान संभव है। पीएम मोदी से द्विपक्षीय मुलाकात करेंगे ट्रंप: बोले- भारत से व्यापार समझौता सही दिशा में; जी-20 में होगा एलान?
 
-### [IMF देगा पाकिस्तान को 11 हज़ार करोड़ की फंडिंग, जानिए पहले से कितना उधार बकाया](https://www.patrika.com/world-news/imf-approves-1-2-billion-funding-to-pakistan-21193535)
-*Patrika (World)* - Dec 12, 13:49 IST (iso: 2026-12-12T08:19:02+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/pakistan-imf.webp -->
+### [मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव](https://www.amarujala.com/world/india-us-trade-deal-to-be-sealed-soon-announcement-expected-in-miami-what-did-ambassador-kwatra-say-2026-12-13)
+*Amar Ujala World* - Dec 13, 07:53 IST (iso: 2026-12-13T02:23:26+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/18/india-us-trade-deal_b91f98129ed3c8c7235f8c21d6cd7d61.jpeg?w=1200&dpr=1.0 -->
 
-अंतर्राष्ट्रीय मुद्रा कोष ने पाकिस्तान को 11 हज़ार करोड़ रुपये की वित्तीय सहायता के लिए मंजूरी दे दी है। यह देश की आर्थिक स्थिति सुधारने के लिए एक नया कदम है। पाकिस्तान (Pakistan) की खराब आर्थिक स्थिति किसी से छिपी नहीं है। पाकिस्तान की अर्थव्यवस्था की कमर टूट चुकी है और देश में कंगाली छाई हुई है। अंतर्राष्ट्रीय मुद्रा कोष आईएमएफ – IMF (International Monetary Fund – IMF) कई बार पाकिस्तान को वित्तीय मदद मुहैया करा चुका है, लेकिन अभी भी पाकिस्तान की आर्थिक स्थिति में सुधार नहीं हुआ है।
+भारत-अमेरिका व्यापार समझौते का एलान मियामी में हो सकता है। दूत क्वात्रा ने इसकी संभावना जताई। थानेदार ने कहा कि डेमोक्रेट इस समझौते में बदलाव लाएंगे। भारत-अमेरिका व्यापार समझौता: मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव।
 
-### [30 साल पुरानी गंगा जल संधि खत्म, भारत-बांग्लादेश में क्यों नहीं बनी बात?](https://www.amarujala.com/video/world/30-year-old-ganges-water-treaty-ends-why-couldn-t-india-and-bangladesh-reach-an-agreement-2026-12-12)
-*Amar Ujala World* - Dec 12, 12:16 IST (iso: 2026-12-12T06:46:51+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/ganga-water-treaty-renewal_ad098be40493ce7885a186912091973f.jpeg?w=1200&dpr=1.0 -->
+### [भारत-कनाडा बनेंगे पीढ़ियों के साझेदार, PM मोदी-कार्नी ने किया संकल्प, 20 समझौतों से रखी नींव](https://hindi.news18.com/world/rest-of-world-pm-modi-pledge-to-build-india-canada-partnership-for-generations-20-mega-deals-ahead-g20-summit-ws-l-11052859.html)
+*News18 Hindi (World)* - Dec 13, 07:32 IST (iso: 2026-12-13T02:02:08+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/India-Canada-CEPA-Deal-2026-12-649bda86103787a9a08efbebf7567ef6-1200x800.jpg -->
 
-भारत और बांग्लादेश के बीच गंगा जल संधि 12 दिसंबर 2026 को समाप्त हो रही है। नई बातचीत न होने से पानी के बंटवारे में तनाव बढ़ सकता है। भारत और बांग्लादेश के रिश्तों में एक बार फिर पानी को लेकर तनाव बढ़ने की आशंका है। इसकी वजह है गंगा नदी के पानी के बंटवारे से जुड़ी 30 साल पुरानी संधि, जिसकी मियाद 12 दिसंबर 2026 को समाप्त हो रही है।
+पीएम मोदी और कार्नी ने भारत-कनाडा को पीढ़ियों के साझेदार बनाने का संकल्प लिया। दोनों देशों के बीच 20 नए समझौतों पर हस्ताक्षर हुए। यह कदम द्विपक्षीय संबंधों को मजबूत करेगा। PM Modi Pledge India-Canada Partnership: भारत-कनाडा के बीच रिश्तों को अब नए सिरे से पीएम मोदी और कनाडाई पीएम कार्नी के जरिये बढ़ाया जा रहा है. दोनों नेताओं ने 20 धुआंधार समझौतों के जरिये इसे मजबूत किया है और संकल्प लिया है कि अब ये रिश्ते पीढ़ियों तक ऐसे ही बने रहेंगे.
 
-### [पीएम मोदी के संबोधन से पहले रैली में घुसे खालिस्तान समर्थक, लहराया झंडा; भारतीय समुदाय ने कैसे](https://www.amarujala.com/world/canada-pro-khalistan-supporters-wave-separatist-flags-ahead-of-pm-modi-address-indian-diaspora-responds-strong-2026-12-12)
-*Amar Ujala World* - Dec 12, 11:44 IST (iso: 2026-12-12T06:14:14+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/khalsatana-samarathaka-ka-bharataya-samathaya-ka-lga-na-khathaugdha_4b254e7984e231f5b39c563c6a067b3b.gif?w=1200&dpr=1.0 -->
+### [पीएम मोदी का विदेश दौरा LIVE: भारत-कनाडा के बीच $50 अरब के व्यापार का लक्ष्य, 2027 में CEPA पर](https://www.amarujala.com/live/world/narendra-modi-in-ottawa-live-g20-summit-florida-us-mea-india-bilateral-meeting-schedule-pm-speech-news-updates-2026-12-12)
+*Amar Ujala National* - Dec 13, 07:25 IST (iso: 2026-12-13T01:55:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/kanada-ma-paema-matha_b7b89c1b5e61d11324fe36a5ba802421.gif?w=1200&dpr=1.0 -->
 
-टोरंटो में मोदी के संबोधन से पहले खालिस्तान समर्थक रैली में घुसकर झंडा लहराया। स्थानीय भारतीय समुदाय ने तुरंत कार्रवाई कर उन्हें वहां से खदेड़ दिया। कनाडा: पीएम मोदी के संबोधन से पहले रैली में घुसे खालिस्तान समर्थक, लहराया झंडा; भारतीय समुदाय ने कैसे खदेड़ा?
+पीएम मोदी ने कनाडा दौरे को यादगार बताया। दोनों देशों ने 2027 तक 50 अरब डॉलर के व्यापार का लक्ष्य रखा। CEPA समझौते पर भी काम जारी है। पीएम का विदेश दौरा LIVE: कनाडा से झलकियां साझा कर प्रधानमंत्री ने दौरे को बताया यादगार, ओटावा में क्या योजना? पीएम मोदी का विदेश दौरा LIVE: भारत-कनाडा के बीच $50 अरब के व्यापार का लक्ष्य, 2027 में CEPA पर।
 
-### [PM मोदी की रैली में खालिस्तानियों ने की गुस्ताखी तो हिंदुस्तानियों ने पीट दिया, फिर लगे 'मोदी-मोदी'](https://hindi.news18.com/world/rest-of-world-pro-khalistan-supporters-tackled-by-crowd-in-pm-modi-toronto-event-people-chant-with-tricolours-11051013.html)
-*News18 Hindi (World)* - Dec 12, 10:56 IST (iso: 2026-12-12T05:26:17+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/khalistani-canada-2026-12-dcb0576fb84780b11509e7ebe70ff2ad-1200x800.jpg -->
+### [PM मोदी-कार्नी की दोस्ती का युग, भारत-कनाडा के बीच महाडील डन, ट्रेड ही नहीं डिफेंस-इंटेलिजेंस पर भी](https://hindi.news18.com/world/rest-of-world-pm-modi-meets-mark-carney-in-ottawa-as-india-and-canada-eye-50-billion-dollors-cepa-trade-deal-by-2030-livenews-11052710.html)
+*News18 Hindi (World)* - Dec 13, 07:21 IST (iso: 2026-12-13T01:51:47+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/modi-carney-2026-12-7a0f965f17ec7edc06e5025bbcc98cee-1200x800.jpg -->
 
-टोरंटो रैली में दो खालिस्तान समर्थकों ने माहौल खराब करने की कोशिश की। भारतीय भीड़ ने उन्हें घेरकर झंडे छीन लिए और उन्हें सबक सिखाया। PM Modi Rally Disrupt by Khalistani: पीएम मोदी के टोरंटो संबोधन के दौरान एक वक्त ऐसा भी आया, जब प्रधानमंत्री प्रवासी भारतीयों के बीच भाषण दे रहे थे और दो खालिस्तान समर्थकों ने माहौल खराब करने की कोशिश की.
+नरेंद्र मोदी और मार्क कार्नी ने ओटावा में सीपा समझौते पर हस्ताक्षर किए। इससे 2030 तक द्विपक्षीय व्यापार दोगुना करने का लक्ष्य रखा गया है। समझौते में रक्षा और खुफिया सहयोग भी शामिल है। PM Modi in Canada Live: 11 साल बाद कनाडा पहुंचे प्रधानमंत्री नरेंद्र मोदी का दौरा दोनों देशों के रिश्तों के लिए बेहद खास रहा है. टोरंटो में रैली के बाद ओटावा में पीएम मोदी और कनाडाई प्रधानमंत्री मार्क कार्नी जब मिले तो दुनिया ने कनाडा-भारत की दोस्ती का नया युग देखा.
 
-### [30 साल बाद भारत-बांग्लादेश गंगा जल-संधि खत्म, शेख हसीना के बाद अब पानी के मुद्दे पर बढ़ेगा तनाव?](https://www.patrika.com/world-news/india-bangladesh-ganga-water-treaty-ends-today-after-30-years-21191865)
-*Patrika (World)* - Dec 12, 10:01 IST (iso: 2026-12-12T04:31:17+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/india-bangladesh-ganga-water-treaty.webp -->
+### [क्या सस्ता होगा, कपड़ा-ज्वेलरी से लेकर किन सेक्टरों को मिलेगा बड़ा फायदा?](https://www.patrika.com/world-news/india-canada-cepa-trade-agreement-export-benefits-21199657)
+*Patrika (World)* - Dec 13, 07:09 IST (iso: 2026-12-13T01:39:29+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/India-Canada-CEPA-trade-agreement.webp -->
 
-1996 में हुए भारत-बांग्लादेश गंगा जल संधि का 30 साल पूरे होने पर 12 दिसंबर को समाप्ति हो रही है। पानी के मुद्दे पर भविष्य में तनाव बढ़ने की संभावना है। 1996 में दोनों देशों के बीच हुए इस समझौते का 30 साल बाद आज, दिसंबर 12 को हो रहा है। गंगा नदी का पानी दोनों देशों के लिए बेहद अहम है।
+सीपा समझौते के तहत कनाडा भारतीय उत्पादों पर लगभग सभी आयात शुल्क हटाएगा। इससे कपड़ा और ज्वेलरी जैसे क्षेत्रों को बड़ा फायदा मिलेगा। भारतीय निर्यातकों के लिए बाजार में प्रवेश आसान होगा। India-Canada Trade Deal: भारत और कनाडा के बीच व्यापार को बढ़ावा देने की दिशा में व्यापक आर्थिक साझेदारी समझौते (CEPA) पर बातचीत हुई है। इससे भारतीय निर्यातकों को बड़ा फायदा मिलने की उम्मीद जताई जा रही है।
 
-### [टोरंटो में पीएम मोदी का 'विकसित भारत' विजन: भारतीय समुदाय बोला- सपनों को पूरा करना हमारा कर्तव्य](https://www.amarujala.com/world/pm-modi-toronto-address-indian-diaspora-praises-we-dream-we-deliver-message-india-canada-trade-2026-12-12)
-*Amar Ujala World* - Dec 12, 09:07 IST (iso: 2026-12-12T03:37:11+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/paema-matha-kanada-thara_bd15d5a16a4f019a8e47d17c4ec17bbb.jpeg?w=1200&dpr=1.0 -->
+### [ट्रेड डील और रक्षा सहयोग पर मुहर, न्यूक्लियर सहयोग के लिए NSA स्तर की बनेगी समिति](https://www.patrika.com/world-news/india-canada-relations-nuclear-energy-smr-defence-trade-cooperation-21199647)
+*Patrika (World)* - Dec 13, 06:55 IST (iso: 2026-12-13T01:25:25+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/narendra-modi-Mark-Carney.webp -->
 
-टोरंटो में भारतीय समुदाय ने मोदी के 'विकसित भारत' संदेश का समर्थन किया। उन्होंने सपनों को पूरा करने को अपना कर्तव्य बताया। भारत-कनाडा व्यापार और विकास के मुद्दे पर चर्चा हुई। टोरंटो में पीएम मोदी का 'विकसित भारत' विजन: भारतीय समुदाय बोला- सपनों को पूरा करना हमारा कर्तव्य।
+11-12 दिसंबर को पीएम मोदी की कनाडा यात्रा के दौरान दोनों देशों ने व्यापार और रक्षा समझौते किए। न्यूक्लियर सहयोग के लिए NSA स्तर की समिति बनाई जाएगी। India-Canada Relations: लंबे समय तक चले राजनयिक तनाव के बाद भारत और कनाडा के बीच द्विपक्षीय संबंधों ने नई गति पकड़ी है। 11-12 दिसंबर को प्रधानमंत्री नरेंद्र मोदी की कनाडा यात्रा के दौरान दोनों देशों ने व्यापार, रक्षा, अंतरिक्ष और परमाणु ऊर्जा के क्षेत्रों में महत्वपूर्ण समझौते किए।
 
-### ['भारत-कनाडा संबंध सरकारों से कहीं आगे': जयशंकर बोले- एआई तय करेगा दुनिया में स्वास्थ्य और नवाचार का](https://www.amarujala.com/world/india-canada-relations-india-eam-s-jaishankar-and-canada-foreign-minister-anita-anand-in-ai-hackathon-news-upd-2026-12-12)
-*Amar Ujala World* - Dec 12, 08:23 IST (iso: 2026-12-12T02:53:30+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/s-jaishankar-mea_5f107b4344657a65717a24a6d687678c.jpeg?w=1200&dpr=1.0 -->
+### [शिकंजे में चेन्नई का आदमखोर बाघ; भाजपा-शिअद में बनी सहमति; भारत-श्रीलंका के बीच पहला वनडे मैच आज](https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-13-december-2026-updates-on-amar-ujala-news-in-hindi-2026-12-13)
+*Amar Ujala National* - Dec 13, 06:45 IST (iso: 2026-12-13T01:15:28+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/06/aaja-ka-bugdha-khabra-top-big-news_ffe1c625ef0e1151fc161fefe68385e0.jpeg?w=1200&dpr=1.0 -->
 
-जयशंकर ने टोरंटो में भारत-कनाडा संबंधों को सरकारों से आगे बताया। उन्होंने एआई को स्वास्थ्य और नवाचार का निर्णायक बताया। उन्होंने कहा कि लोग एआई का भविष्य तय करेंगे। टोरंटो में आयोजित 'इंडिया-कनाडा एआई हैकाथॉन' को संबोधित करते हुए भारत के विदेश मंत्री ने कहा, "याद रखें कि एआई आपका भविष्य तय नहीं करेगा, बल्कि आप एआई का भविष्य तय करेंगे।"।
+चेन्नई में आदमखोर बाघ को शिकंजे में कैद कर लिया गया है। भाजपा और शिअद के बीच सहमति बनी है। भारत और श्रीलंका के बीच पहला वनडे मैच आज खेला जाएगा। सुर्खियां: शिकंजे में चेन्नई का आदमखोर बाघ; भाजपा-शिअद में बनी सहमति; भारत-श्रीलंका के बीच पहला वनडे मैच आज।
 
-### [कनाडाई कर्मचारी की बिगड़ी तबीयत, तो पीएम मोदी ने रुकवाया काफिला, अस्पताल भिजवाकर ही बढ़े आगे](https://hindi.news18.com/world/rest-of-world-pm-modi-stopped-carvan-as-candian-staff-was-feeling-unwell-resumes-after-sending-hospital-11050841.html)
-*News18 Hindi (World)* - Dec 12, 08:16 IST (iso: 2026-12-12T02:46:44+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/PM-CANADA-N-2026-12-f920b5ed7497e16bc4184fd3cd7c1d59-1200x800.jpg -->
+### [भारत-श्रीलंका के बीच पहला वनडे; कनाडा दौरा पूरा कर जी20 समिट के लिए अमेरिका रवाना होंगे पीएम मोदी](https://www.amarujala.com/india-news/13-december-2026-major-events-2026-12-12)
+*Amar Ujala Breaking* - Dec 13, 06:17 IST (iso: 2026-12-13T00:47:41+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/aaja-ka-thana_d986cc16f7bfae0cc77b9d6550605740.gif?w=1200&dpr=1.0 -->
 
-टोरंटो में रैली के दौरान एक कनाडाई कर्मचारी की तबीयत खराब हुई। मोदी ने काफिला रोकवाया और उसे अस्पताल भेजवाया। यहां टोरंटो में उन्होंने भारतीय समुदाय के लोगों की एक बड़ी रैली संबोधित की. अपने व्यस्त कार्यक्रम के दौरान उन्होंने एक कनाडाई कर्मचारी की तबीयत खराब होने की सूचना मिलते ही उन्होंने जो संवेदनशीलता दिखाई, उसकी खूब चर्चा हो रही है.
+भारत और श्रीलंका के बीच पहला वनडे मैच आज खेला जाएगा। पीएम मोदी कनाडा दौरे के बाद जी20 समिट के लिए अमेरिका रवाना होंगे। भारत-श्रीलंका के बीच पहला वनडे; कनाडा दौरा पूरा कर जी20 समिट के लिए अमेरिका रवाना होंगे पीएम मोदी।
 
-### [पाकिस्तान के कराची में आतंकी हमले का डर, अमेरिकी कॉन्सुलेट ने जारी किया सिक्योरिटी अलर्ट](https://hindi.news18.com/world/pakistan-terror-threat-in-karachi-us-consulate-issues-security-alert-in-pakistan-11050742.html)
-*News18 Hindi (World)* - Dec 12, 08:06 IST (iso: 2026-12-12T02:36:33+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Pakistan-Army-2026-12-cbb4adffa1c60c5cc1200b594cb8e7e8-1200x800.jpg -->
+### [पहाड़ों पर तीन फीट बर्फ, शून्य से नीचे पारा; लेकिन मैदानों में ठिठुरन नहीं, दिल्ली में बढ़ने वाली](https://www.amarujala.com/delhi-ncr/3-feet-of-snow-in-the-mountains-mercury-below-zero-but-no-biting-cold-in-the-plains-chilly-in-delhi-2026-12-13)
+*Amar Ujala National* - Dec 13, 06:02 IST (iso: 2026-12-13T00:32:56+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/1_c8061a02ee4ef47b0edb43edc3b7534f.jpeg?w=1200&dpr=1.0 -->
 
-अमेरिकी कॉन्सुलेट ने 11 दिसंबर को कराची में सुरक्षा अलर्ट जारी किया। आतंकी हमले की आशंका पर कर्मचारियों की आवाजाही सीमित की गई। Pakistan News: पाकिस्तान के कराची में आतंकी हमलों की आशंका को देखते हुए अमेरिकी कॉन्सुलेट जनरल ने 11 दिसंबर को सिक्योरिटी अलर्ट जारी किया है. अलर्ट में आशंका जताई गई है कि आतंकी शहर के पर्यटन और परिवहन से जुड़े इलाकों को निशाना बना सकते हैं.
+पश्चिमी हिमालय में लगातार भारी बर्फबारी जारी है। पहाड़ी इलाकों में तापमान शून्य से नीचे गिर गया है। इसके विपरीत दिल्ली समेत मैदानी क्षेत्रों में ठंड का प्रभाव कम महसूस हो रहा है। पश्चिमी हिमालयी क्षेत्रों में लगातार भारी बर्फबारी हो रही है। पहाड़ों पर तीन फीट बर्फ, शून्य से नीचे पारा; लेकिन मैदानों में ठिठुरन नहीं, दिल्ली में बढ़ने वाली।
 
-### [कनाडा में गूंजा 'वी ड्रीम, वी डिलीवर' का नारा: पीएम मोदी बोले- भारतीयों ने मेहनत से बनाई पहचान, और](https://www.amarujala.com/world/we-dream-we-deliver-slogan-resonates-in-canada-pm-modi-says-indians-carved-niche-themselves-through-hard-work-2026-12-12)
-*Amar Ujala World* - Dec 12, 07:48 IST (iso: 2026-12-12T02:18:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/paema-narathara-matha_3237e55bc755eecf541e10e637e693f7.jpeg?w=1200&dpr=1.0 -->
+### [PM मोदी से मियामी में खुद मिलेंगे डोनाल्ड ट्रंप, भारत-अमेरिका ट्रेड डील पर दिया बड़ा अपडेट](https://hindi.news18.com/world/america-donald-trump-confirms-miami-meeting-with-pm-modi-hints-at-india-us-pact-progress-11052779.html)
+*News18 Hindi (World)* - Dec 13, 05:50 IST (iso: 2026-12-13T00:20:56+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/Modi-Trump-2026-09-292424744e4527ec66c035bb466c0918-1200x800.jpg -->
 
-टोरंटो में मोदी ने भारतीय समुदाय को संबोधित किया। उन्होंने कहा कि भारतीयों ने मेहनत से अपनी पहचान बनाई। कनाडा में गूंजा 'वी ड्रीम, वी डिलीवर' का नारा: पीएम मोदी बोले- भारतीयों ने मेहनत से बनाई पहचान, और।
-
----
-
-## यूरोप और रूस
-
-### [बेलग्रेड के पास हथियार फैक्ट्री में 15 मिनट में 10 से ज्यादा विस्फोट, 700 से ज्यादा घायल, भूकंप के](https://www.patrika.com/world-news/serbia-belgrade-bomb-factory-explosion-700-injured-21193979)
-*Patrika (World)* - Dec 12, 15:13 IST (iso: 2026-12-12T09:43:21+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Serbia-factory-blast.webp -->
-
-बेलग्रेड के पास बारिच में विस्फोटक कारखाने में लगातार धमाके हुए। सत्रह मिनट के अंदर दस से अधिक विस्फोट दर्ज किए गए। सात सौ से अधिक लोग घायल हुए। अधिकारियों ने कुछ मौतों की पुष्टि की है। Serbia Explosion: बेलग्रेड के पास बारिच गांव में शनिवार को सर्बिया की ‘प्रवा इस्क्रा नामेंस्का’ (Prva Iskra Namenska) नाम की विस्फोटक फैक्ट्री में जबरदस्त धमाके हुए।
-
-### [कौन थे ब्रिगेडियर जनरल सेरही सिरचेंको, जिनकी मौत से तड़पा यूक्रेन, 'हीरो ऑफ यूक्रेन' की मौत ने](https://hindi.news18.com/world/europe-who-was-brig-gen-serhii-sirchenko-deputy-commander-of-ground-forces-killed-in-car-blast-ws-l-11051718.html)
-*News18 Hindi (World)* - Dec 12, 14:54 IST (iso: 2026-12-12T09:24:28+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/ukraine-gen-2026-12-f765b837fb5e08a4d2f8a7e54882b00b-1200x800.jpg -->
-
-यूक्रेन के ब्रिगेडियर जनरल सेरही सिरचेंको की कार बम धमाके में मौत हो गई। वे ऑपरेशन कमांड नॉर्थ के उप प्रमुख थे। उनकी मृत्यु ने यूक्रेन में शोक की लहर खड़ी कर दी। यह घटना युद्धविराम के दौरान हुई। Who Was Brig Gen Serhii Sirchenko: यूक्रेन-रूस के युद्ध में कुछ दिनों का युद्धविराम हुआ है लेकिन ये खुशी कीव के लिए मातम में बदल गई, जब उनके ऑपरेशन कमांड नॉर्थ के डिप्टी कमांडर की मौत हो गई.
-
-### [रूस-यूक्रेन की लड़ाई में सर्बिया को किसने ठोका? डिफेंस फैक्ट्री में धड़ाधड़ धमाके, भूकंप जैसी कांपी](https://hindi.news18.com/world/europe-massive-explosions-in-serbia-serial-blasts-seen-belgrade-defence-factory-11051355.html)
-*News18 Hindi (World)* - Dec 12, 14:27 IST (iso: 2026-12-12T08:57:21+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/serbia-news-2026-12-31fe6af91e44348681d129bf9ddadae9-1200x800.jpg -->
-
-सर्बिया की राजधानी बेलग्रेड के पास रक्षा कारखाने में कई धमाके हुए। धमाकों की आवाज से पूरा इलाका हिल गया। कारखाने के ऊपर काला धुआं और तेज रोशनी दिखाई दी। घटना के कारण अभी स्पष्ट नहीं हुए हैं। Massive Blasts in Serbia: सर्बिया की राजधानी बेलग्रेड में धमाकों की तेज आवाज सुनाई दी. ये ब्लास्ट डिफेंस फैक्ट्री के पास हुआ और एक के बाद एक कई धमाकों से पूरा इलाका दहल उठा.
-
-### [UK में पिता ने 3 मासूम बेटों की हत्या कर खुद भी दी जान, पत्नी को खिलौने पकड़े मिले बच्चों के शव](https://www.patrika.com/world-news/uk-father-kills-three-sons-and-himself-surrey-case-21192815)
-*Patrika (World)* - Dec 12, 13:03 IST (iso: 2026-12-12T07:33:56+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/11/crime_151c8e.webp -->
-
-ब्रिटेन के सरे में एक पिता ने अपने तीन बेटों की हत्या कर खुदकुशी कर ली। पत्नी ने काम से लौटकर उन्हें बिस्तर पर मृत पाया। Crime News: ब्रिटेन के सरे में एक पिता ने अपने ही तीन मासूम बेटों की हत्या करने के बाद खुदकुशी कर ली। पत्नी जब काम से घर लौटी तो तीनों बच्चे अपने माता-पिता के बिस्तर पर मृत पड़े थे।
-
-### [रूस-यूक्रेन युद्ध में बड़ी राहत, नए साल और क्रिसमस पर रुकेगी जंग, ट्रंप ने किया 'हॉलिडे सीजफायर' का](https://hindi.news18.com/world/europe-donald-trump-announces-holiday-ceasefire-between-russia-ukraine-in-festive-season-ws-l-11051193.html)
-*News18 Hindi (World)* - Dec 12, 12:06 IST (iso: 2026-12-12T06:36:59+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/russia-ukraine-n-2026-09-ed48bbf889ac1e7cbd6cbc8ba7d8cd64-1200x800.jpg -->
-
-ट्रंप ने क्रिसमस से नए साल तक रूस-यूक्रेन युद्ध में अस्थायी आतंकविराम का ऐलान किया है। दोनों देशों को इस अवधि में एक-दूसरे पर हमला करने से रोकना इसकी मुख्य शर्त है। Donald Trump Announces Holiday Ceasefire: फेस्टिव सीजन की दस्तक के साथ ही रूस और यूक्रेन युद्ध से जुड़ी हुई एक राहत देने वाली खबर आई है. अमेरिकी राष्ट्रपति ने ऐलान किया है कि दोनों ही देश क्रिसमस से नए साल की छुट्टियों तक एक-दूसरे पर किसी तरह का हमला नहीं करेंगे.
-
----
-
-## अमेरिका
-
-### [25 राज्यों पर मंडराया खतरा, डिजिटल स्ट्राइक का 'इमरजेंसी अलर्ट', अमेरिका के मैरीलैंड में लगी](https://hindi.news18.com/world/america-maryland-declares-emergency-after-cyberattack-hits-insurance-system-11051574.html)
-*News18 Hindi (World)* - Dec 12, 14:05 IST (iso: 2026-12-12T08:35:58+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/MARYLAND-NEWS-2026-12-ab797027dd089713d0069227133dd458-1200x800.jpg -->
-
-अमेरिका में सातहई राज्यों पर साइबर हमले का खतरा मंडरा रहा है। मैरीलैंड में इमरजेंसी अलर्ट जारी किया गया है। अधिकारियों ने कहा कि खतरे से निपटने का सही उपाय अभी नहीं मिला है। देशभर में अलर्ट की स्थिति बनी हुई है। Emergency Alert For Cyber attack: जरा सोचिए कि एक ऐसे देश के 25 राज्यों में एक साथ खतरा मंडराने लगे, तो क्या स्थिति होगी?
-
-### [मिलवॉकी के इस्लामिक सेंटर में गोलीबारी का हमलावर ने किया था लाइवस्ट्रीम! मामले पर पुलिस क्या बोली?](https://www.amarujala.com/world/milwaukee-islamic-center-shooting-gunman-livestreamed-attack-social-media-2026-12-12)
-*Amar Ujala World* - Dec 12, 10:01 IST (iso: 2026-12-12T04:31:06+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/milwaukee-mosque-shooting_cc1fcbc3ef161f4e6f46e1793b92e33a.jpeg?w=1200&dpr=1.0 -->
-
-मिलवॉकी के इस्लामिक सेंटर में हुई गोलीबारी का हमलावर ने लाइवस्ट्रीम किया। पुलिस ने इस मामले की जांच शुरू कर दी है और विवरण जारी किए हैं। अमेरिका: मिलवॉकी के इस्लामिक सेंटर में गोलीबारी का हमलावर ने किया था लाइवस्ट्रीम! मामले पर पुलिस क्या बोली?
-
-### [30,000 से ज़्यादा लोगों ने लगाए ‘मोदी-मोदी’ के नारे, वेन्यू के बाहर खालिस्तानियों ने किया](https://www.patrika.com/world-news/pm-modi-toronto-rally-more-than-30000-people-gathered-khalistan-supporters-protested-outside-venue-21191313)
-*Patrika (World)* - Dec 12, 09:27 IST (iso: 2026-12-12T03:57:52+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/pm-modi-toronto-rally.webp -->
-
-नरेंद्र मोदी ने टोरंटो के रोजर्स सेंटर में 30,000 से अधिक लोगों को संबोधित किया। रैली के बाहर खालिस्तानी समर्थकों ने विरोध प्रदर्शन किया। कनाडाई प्रधानमंत्री मार्क कार्नी इस कार्यक्रम में शामिल नहीं हुए। पीएम नरेंद्र मोदी (Prime Minister Narendra Modi) अपने चार देशों के दौरे के दूसरे चरण के तहत कनाडा (Canada) पहुंच चुके हैं। कनाडा के टोरंटो में पीएम मोदी ने एक महारैली (Toronto Rally) को संबोधित किया, जिसका आयोजन रोजर्स सेंटर स्टेडियम में हुआ।
-
-### [PM मोदी ने कनाडा के प्रधानमंत्री की जमकर की तारीफ, बोले- 'जब कार्नी बोलते हैं, तो दुनिया सुनती है'](https://hindi.news18.com/world/rest-of-world-pm-modi-praises-canadian-pm-mark-carney-says-when-he-speaks-world-listens-ws-l-11050955.html)
-*News18 Hindi (World)* - Dec 12, 09:06 IST (iso: 2026-12-12T03:36:38+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/PM-Modi-77-2026-12-34b71feda3e9d5b19d32c04278be25d0-1200x800.jpg -->
-
-नरेंद्र मोदी ने कनाडा के प्रधानमंत्री मार्क कार्नी की तारीफ की। उन्होंने कहा कि कार्नी स्पष्ट विचार रखते हैं। मोदी का दावा है कि दुनिया कार्नी की बातों को गंभीरता से सुनती है। PM Modi Canada Visit News: कनाडा के दौरे पर पहुंचे प्रधानमंत्री नरेंद्र मोदी ने वहां के प्रधानमंत्री मार्क कार्नी की दिल खोलकर तारीफ की है. उन्होंने कहा कि वे अपने विचारों में काफी स्पष्ट हैं और जब वे बात करते हैं, तो दुनिया उनकी बातें सुनती है.
-
-### [अमेरिका में शटडाउन का खतरा टला: सीनेट ने अस्थायी फंडिंग बिल को दी मंजूरी, किस विवाद के चलते घंटों](https://www.amarujala.com/world/us-senate-passes-stopgap-funding-bill-avert-government-shutdown-donald-trump-2026-12-12)
-*Amar Ujala World* - Dec 12, 08:41 IST (iso: 2026-12-12T03:11:29+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/us-senate_95e34997b6db5d1793257e35098a49e1.jpeg?w=1200&dpr=1.0 -->
-
-अमेरिकी सीनेट ने अस्थायी फंडिंग बिल को मंजूरी दे दी। इससे सरकार के शटडाउन का खतरा टल गया। घंटों तक चले मतदान के बाद यह निर्णय लिया गया। अमेरिका में शटडाउन का खतरा टला: सीनेट ने अस्थायी फंडिंग बिल को दी मंजूरी, किस विवाद के चलते घंटों रुका मतदान?
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [पहले इजरायल से दोस्ती करो, तभी परमाणु बम की चाभी लो; डोनाल्ड ट्रंप ने सऊदी अरब के आगे रखी शर्त](https://hindi.news18.com/world/america-donald-trump-holds-up-saudi-arabia-nuclear-deal-over-israel-11051409.html)
-*News18 Hindi (World)* - Dec 12, 12:59 IST (iso: 2026-12-12T07:29:42+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Donald-Trump-50-2026-12-ba4efa05fa3ec10d1818654f14c6fbcb-1200x800.jpg -->
-
-डोनाल्ड ट्रंप ने सऊदी अरब को अमेरिकी परमाणु तकनीक देने की शर्त लगाई है। रियाद को पहले इजरायल के साथ राजनयिक संबंध स्थापित करने होंगे। US-Saudi Nuclear Agreement: सऊदी अरब को अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप गच्चा देते दिख रहे हैं. सऊदी अरब को अगर अमेरिकी परमाणु तकनीक हासिल करनी है तो उसे पहले इजरायल से दोस्ती करनी होगी. जी हां, राष्ट्रपति डोनाल्ड ट्रंप चाहते हैं कि रियाद पहले इजरायल के साथ राजनयिक संबंध बनाए, तभी अरबों डॉलर के परमाणु सहयोग समझौते को आगे बढ़ाया जाएगा.
+डोनाल्ड ट्रंप ने मियामी में होने वाले जी20 शिखर सम्मेलन के दौरान नरेंद्र मोदी से मिलने की पुष्टि की। उन्होंने भारत-अमेरिका व्यापार समझौते पर बातचीत के सकारात्मक रुझानों का जिक्र किया। Donald Trump News: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने पुष्टि की है कि वे मियामी में होने वाले G20 लीडर्स समिट के दौरान प्रधानमंत्री नरेंद्र मोदी के साथ द्विपक्षीय बैठक करेंगे.
 
 ---
 
 ## दुनिया
 
-### [अभिषेक बनर्जी की गाड़ी पर भीड़ ने किया पथराव, हमले के बाद टीएमसी सांसद ने क्या आरोप लगाया?](https://www.amarujala.com/india-news/abhishek-banerjee-s-car-attacked-in-kolkata-pelted-with-bricks-and-stones-2026-12-12)
-*Amar Ujala Breaking* - Dec 12, 12:36 IST (iso: 2026-12-12T07:06:22+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/abhashhaka-bnaraja-ka-kara-para-hamal_0141f147d60fd35e8e4382e488a5055e.gif?w=1200&dpr=1.0 -->
+### [फिनाले से पहले बड़ा उलटफेर, घर से बेघर हुईं कनिका मान; सलमान ने आम्रपाली को किस बात पर फटकारा?](https://www.amarujala.com/entertainment/kanika-mann-evicted-from-bigg-boss-20-salman-scolds-amrapali-and-yung-dsa-in-weekend-ka-vaar-2026-12-13)
+*Amar Ujala Breaking* - Dec 13, 07:31 IST (iso: 2026-12-13T02:01:27+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/kanaka-salmana-oura-aamarapal_c157d4bc0656eb2fc14cdc3f99ab8536.jpeg?w=1200&dpr=1.0 -->
 
-कोलकाता में अभिषेक बनर्जी की गाड़ी पर भीड़ ने पथराव किया। टीएमसी सांसद ने इस हमले के लिए विपक्षी दलों को जिम्मेदार ठहराया। अभिषेक बनर्जी की गाड़ी पर भीड़ ने किया पथराव, हमले के बाद टीएमसी सांसद ने क्या आरोप लगाया?
+बिग बॉस 20 में कनिका मान को घर से बाहर कर दिया गया। अब घर में सिर्फ छह प्रतिभागी बचे हैं। सलमान खान ने आम्रपाली और गुल्लू को भी फटकारा। बिग बॉस 20 का यह वीकेंड का वार कई मायनाें में खास रहा। शनिवार को कनिका मान के बेघर होने के बाद अब घर में मात्र छह प्रतिभागी बचे हुए है।
 
-### [पीएम मोदी ने जैसे ही मार्क कार्नी का लिया नाम, लोगों का कुछ यूं था रिएक्शन!](https://www.amarujala.com/video/world/as-soon-as-pm-modi-mentioned-mark-carney-here-s-how-people-reacted-2026-12-12)
-*Amar Ujala World* - Dec 12, 08:17 IST (iso: 2026-12-12T02:47:22+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/pm-matha-na-jasa-ha-mark-carney-ka-lya-nama-lga-ka-kachha-ya-tha-raekashana-pm-modi-canada-visit_7f2ad7e136ef68b6d548fc91e32eab12.jpeg?w=1200&dpr=1.0 -->
+### [सड़क परिवहन मंत्रालय की रिपोर्ट में खुलासा: 2025 में 5.03 लाख हादसे, 1.84 लाख मौतें; हर दिन कितनी](https://www.amarujala.com/india-news/road-accidents-in-india-2025-deaths-daily-helmetless-riders-ministry-report-2026-12-13)
+*Amar Ujala Breaking* - Dec 13, 07:06 IST (iso: 2026-12-13T01:36:23+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/saugdhaka-hathasa_1d06845f48c895817f25e033dce2cd26.jpeg?w=1200&dpr=1.0 -->
 
-पीएम मोदी ने मार्क कार्नी का नाम लिया। श्रोताओं का प्रतिक्रिया दर्शनीय रही। स्रोत में विस्तृत विवरण उपलब्ध नहीं है। पीएम मोदी ने जैसे ही मार्क कार्नी का लिया नाम, लोगों का कुछ यूं था रिएक्शन!
+सड़क परिवहन मंत्रालय की रिपोर्ट के अनुसार 2025 में 5.03 लाख हादसे हुए। इसमें 1.84 लाख लोगों की मौत हुई। यह आंकड़ा प्रतिदिन लगभग 500 जानों के नुकसान को दर्शाता है। सड़क परिवहन मंत्रालय की रिपोर्ट में खुलासा: 2025 में 5.03 लाख हादसे, 1.84 लाख मौतें; हर दिन कितनी जानें गईं?
 
-### [इस्राइल की वैश्विक छवि बदलने और तनाव घटाने की चुनौती, क्या नाजुक गठबंधन को साध पाएंगे?](https://www.amarujala.com/world/israel-global-image-challenge-eisenkot-aims-to-reduce-tensions-and-bring-major-change-2026-12-12)
-*Amar Ujala World* - Dec 12, 07:59 IST (iso: 2026-12-12T02:29:55+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/isarail_081079d2593e184b1876502d4bff2fb3.jpeg?w=1200&dpr=1.0 -->
+### [एमपी में मौसम के दो रंग: सुबह घना कोहरा, दिन में गर्मी, विजिबिलिटी 50 मीटर से कम, अब फिर चलेगी](https://www.amarujala.com/madhya-pradesh/bhopal/two-faces-of-weather-in-mp-dense-fog-in-the-morning-heat-during-the-day-visibility-less-than-50-meters-and-2026-12-13)
+*Amar Ujala Breaking* - Dec 13, 07:05 IST (iso: 2026-12-13T01:35:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/bhopal_31b964b2eb5fe6becf53eadeb0d6da46.jpeg?w=1200&dpr=1.0 -->
 
-इस्राइल को वैश्विक छवि सुधारने और तनाव घटाने की चुनौती का सामना करना होगा। नाजुक गठबंधन को बनाए रखना मुख्य प्रश्न है। गादी आइजनकोट: इस्राइल की वैश्विक छवि बदलने और तनाव घटाने की चुनौती, क्या नाजुक गठबंधन को साध पाएंगे?
+मध्य प्रदेश के ग्वालियर, चंबल, सागर और रीवा संभाग में सुबह घना कोहरा छाया। दृश्यता कई जगह 50 मीटर से कम रही। दिन में तापमान बढ़ने के बावजूद यह स्थिति जारी रही। मध्य प्रदेश में तापमान बढ़ने के बावजूद सुबह घना कोहरा छा रहा है। ग्वालियर, चंबल, सागर और रीवा संभाग के 10 जिलों में अलर्ट है। कुछ जगह दृश्यता 50 मीटर से कम है।
+
+### [बिना थर्ड-पार्टी एप के ब्लॉक करें स्पैम कॉल: एंड्रॉयड-आईफोन की इस सीक्रेट सेटिंग का कैसे करे यूज?](https://www.amarujala.com/technology/tip-of-the-day/stop-spam-calls-without-extra-apps-hidden-android-iphone-settings-you-should-know-2026-12-12)
+*Amar Ujala National* - Dec 13, 07:05 IST (iso: 2026-12-13T01:35:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/paratakatamaka-tasavara_6f17a9d5fa261962f640c5d152169b43.jpeg -->
+
+एंड्रॉयड फोन में इनबिल्ट स्पैम प्रोटेक्शन फीचर उपलब्ध है। आईफोन यूज़र अनजान कॉल को साइलेंस कर सकते हैं। इससे थर्ड-पार्टी ऐप के बिना स्पैम कॉल रोके जा सकते हैं। स्पैम कॉल से परेशान हैं स्मार्टफोन यूजर्स। एंड्रॉयड में इनबिल्ट है स्पैम प्रोटेक्शन फीचर। आईफोन पर अनजान कॉल कर सकते हैं साइलेंस। जरूरी नंबर पहले कॉन्टैक्ट्स में सेव करें। बिना थर्ड-पार्टी एप के ब्लॉक करें स्पैम कॉल: एंड्रॉयड-आईफोन की इस सीक्रेट सेटिंग का कैसे करे यूज?
+
+### [गुंफित और सुमित्रानंदन पंत की कविता- स्वर्णधूलि](https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-gumfit-sumitranandan-pant-ki-kavita-swarnadhuli-2026-12-12)
+*Amar Ujala Breaking* - Dec 13, 07:02 IST (iso: 2026-12-13T01:32:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/urdu-adab_9fc58a5824f6c914429195590ff041fe.jpeg?w=1200&dpr=1.0 -->
+
+गुंफित और सुमित्रानंदन पंत की कविता 'स्वर्णधूलि' आज के शब्द में प्रकाशित हुई है। यह साहित्यिक रचना पाठकों के लिए उपलब्ध है। आज का शब्द: गुंफित और सुमित्रानंदन पंत की कविता- स्वर्णधूलि।
+
+### [इंजन पर भारी पड़ सकती है लापरवाही: सर्विस ड्यू होने के बाद कितनी दूरी चला सकते हैं गाड़ी? जानें](https://www.amarujala.com/automobiles/missed-your-car-or-bike-service-know-safe-grace-period-risks-delay-2026-12-12)
+*Amar Ujala National* - Dec 13, 07:01 IST (iso: 2026-12-13T01:31:02+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/12/ijana-oiyal-varata-oura-safa-lmata-sa-jaugdha-janprra-bta_031d97afef7458108e4f0162d9e7e58a.jpeg?w=1200&dpr=1.0 -->
+
+सर्विस ड्यू के बाद कार को 500 से 1000 किमी और बाइक को 300 से 500 किमी तक चलाया जा सकता है। समय पर सर्विस न कराने से इंजन को भारी नुकसान हो सकता है। सर्विस में कंपनियां देती हैं ग्रेस पीरियड। कार को 500 से एक हजार किमी अतिरिक्त चला सकते हैं। बाइक को 300-500 किमी का मार्जिन होता है।
+
+### [किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर](https://www.amarujala.com/world/how-the-smell-of-books-can-boost-your-mood-and-relieve-mental-stress-2026-12-13)
+*Amar Ujala National* - Dec 13, 06:04 IST (iso: 2026-12-13T00:34:37+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/manasaka-tanava_d238be79641a773f03a83f2dc9cd82b1.jpeg?w=1200&dpr=1.0 -->
+
+किताबों की खुशबू मानसिक थकान और तनाव को कम करने में सहायक हो सकती है। यह सरल तरीका मन को शांत रखने में मददगार साबित होता है। पढ़ाई के दौरान यह सुगंध ध्यान केंद्रित करने में भी उपयोगी है। किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव।
+
+### [नौ दिन बाद शिकंजे में आया आदमखोर बाघ: चेन्नई में जनता और प्रशासन ने ली राहत की सांस, वन मंत्री क्या](https://www.amarujala.com/india-news/man-eating-tiger-captured-after-nine-days-chennai-administration-and-public-get-relief-tn-forest-minister-2026-12-13)
+*Amar Ujala National* - Dec 13, 06:00 IST (iso: 2026-12-13T00:30:00+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/man-eating-tiger-captured-after-nine-days-chennai-administration-and-public-get-relief-tn-forest-m_09a52ee5078714941e30a5162710c049.jpeg?w=1200&dpr=1.0 -->
+
+चेन्नई में नौ दिनों की तलाश के बाद आदमखोर बाघ को शिकंजे में लिया गया। प्रशासन और जनता को इस घटना से राहत मिली। तमिलनाडु के वन मंत्री ने इस पकड़ की पुष्टि की। नौ दिन बाद शिकंजे में आया आदमखोर बाघ: चेन्नई में जनता और प्रशासन ने ली राहत की सांस, वन मंत्री क्या।
+
+### [बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने](https://www.amarujala.com/world/brain-detects-danger-0-7-seconds-early-but-why-does-the-body-fail-to-react-2026-12-13)
+*Amar Ujala National* - Dec 13, 05:49 IST (iso: 2026-12-13T00:19:46+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/masatashhaka_4026c14db37a3526f65b85869d58fbaa.jpeg?w=1200&dpr=1.0 -->
+
+वैज्ञानिकों का कहना है कि मस्तिष्क खतरा 0.7 सेकंड पहले पहचान लेता है। फिर भी शरीर तुरंत प्रतिक्रिया नहीं दे पाता। यह अंतर निर्णय लेने की प्रक्रिया को प्रभावित करता है। बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा।
+
+### [41 सीटों पर लड़ सकती है भाजपा, लोकसभा चुनाव के प्रदर्शन के आधार पर तय हुआ फॉर्मूला](https://www.amarujala.com/india-news/bjp-akali-agreement-bjp-may-contest-41-seats-2026-12-13)
+*Amar Ujala Breaking* - Dec 13, 05:33 IST (iso: 2026-12-13T00:03:46+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/24/amit-shah_2bdc67eb29dd113d871e4a41f59b9659.jpeg?w=1200&dpr=1.0 -->
+
+भाजपा और अकाली दल के बीच सीटों की बंटवारे पर सहमति बनी है। भाजपा 41 सीटों पर चुनाव लड़ सकती है। यह निर्णय लोकसभा चुनाव के प्रदर्शन के आधार पर लिया गया है। भाजपा-अकाली में सहमति: 41 सीटों पर लड़ सकती है भाजपा, लोकसभा चुनाव के प्रदर्शन के आधार पर तय हुआ फॉर्मूला।
+
+### [परिसीमन कानून लागू होने के बाद आगे क्या? महिला आरक्षण से 2029 के चुनाव तक, सात सवालों में समझिए](https://www.amarujala.com/india-news/explainer-what-s-next-after-delimitation-law-is-implemented-understand-in-7-questions-women-reservation-2026-12-13)
+*Amar Ujala Breaking* - Dec 13, 05:23 IST (iso: 2026-12-12T23:53:54+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/explainer-whats-next-after-delimitation-law-is-implemented-understand-in-7-questions-women-reser_4fcd2c79052f4aafb40d6e596c4ad591.jpeg?w=1200&dpr=1.0 -->
+
+परिसीमन कानून लागू होने के बाद महिला आरक्षण लागू होगा। 2029 के चुनावों तक इस प्रक्रिया को पूरा किया जाएगा। सीटों की संख्या में बदलाव संसद के स्तर पर होगा। महिला आरक्षण से 2029 के चुनाव तक, सात सवालों में समझिए। परिसीमन कानून लागू होने के बाद आगे क्या?
+
+---
+
+## अमेरिका
+
+### [मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?](https://www.amarujala.com/world/canada-woman-returns-from-the-brink-of-death-and-shares-her-extraordinary-near-death-experience-2026-12-13)
+*Amar Ujala World* - Dec 13, 06:16 IST (iso: 2026-12-13T00:46:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/sara-talra_d0b1cb098737c9a4eb6505e0a5a112f1.jpeg?w=1200&dpr=1.0 -->
+
+कनाडा में एक महिला ने मृत्यु के करीब पहुँचने के बाद अलौकिक अनुभव साझा किया। उसने दूसरी दुनिया से जुड़ी विस्तृत कहानी सुनाई। इस घटना ने मृत्यु के बाद के अनुभवों पर चर्चा को नई दिशा दी। कनाडा: मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?
+
+### [अमेरिका में शटडाउन का खतरा टला: ट्रंप ने मार्च तक बढ़ाई सरकारी फंडिंग, विधेयक पर किए हस्ताक्षर; आगे](https://www.amarujala.com/world/trump-signs-short-term-funding-bill-to-avert-us-govt-shutdown-extends-funding-through-march-2026-12-13)
+*Amar Ujala Breaking* - Dec 13, 05:23 IST (iso: 2026-12-12T23:53:10+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/danalda-tarapa_6260d13a4651defe826d143d5412888a.jpeg?w=1200&dpr=1.0 -->
+
+अमेरिका में सरकारी शटडाउन का खतरा टल गया है। ट्रंप ने मार्च तक फंडिंग बढ़ाने वाले विधेयक पर हस्ताक्षर किए। अब सरकार की गतिविधियाँ सामान्य रूप से जारी रहेंगी। अमेरिका में शटडाउन का खतरा टला: ट्रंप ने मार्च तक बढ़ाई सरकारी फंडिंग, विधेयक पर किए हस्ताक्षर; आगे क्या होगा?
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [यूएई में हमलों के जोखिम के बीच खुला संग्रहालय: ₹8400 करोड़ की आई लागत, दुनियाभर के कलाकारों को दी](https://www.amarujala.com/world/museum-opens-in-uae-amid-threat-of-attacks-cost-8400-crore-space-given-to-artists-from-across-the-world-2026-12-13)
+*Amar Ujala Breaking* - Dec 13, 05:40 IST (iso: 2026-12-13T00:10:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/museum-opens-in-uae-amid-threat-of-attacks-cost-rs8400-crore-space-given-to-artists-from-across-the_bc3a9057247d06b343abf604555bae65.jpeg?w=1200&dpr=1.0 -->
+
+यूएई में नए संग्रहालय का उद्घाटन हुआ है। इसकी लागत 8400 करोड़ रुपये आई है। दुनियाभर के कलाकारों के लिए यहाँ कार्यशालाओं का आयोजन किया जाएगा। यूएई में हमलों के जोखिम के बीच खुला संग्रहालय: ₹8400 करोड़ की आई लागत, दुनियाभर के कलाकारों को दी।
 
 ---
 
