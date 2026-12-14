@@ -1,176 +1,172 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 13, 2026 22:17 IST
-
----
-
-## यूरोप और रूस
-
-### [दोनों टांगें कटने के बाद भी नहीं टूटा ऑस्ट्रेलियाई सांसद हेलेन हेन्स का हौसला](https://hindi.news18.com/world/rest-of-world-australian-mp-defies-death-helen-haines-spirit-remains-unbrokenafter-amputation-of-both-her-legs-11054586.html)
-*News18 Hindi (World)* - Dec 13, 21:38 IST (iso: 2026-12-13T16:08:24+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Helen-Haines-2026-12-5a46121c6b7307168754d96872c45aa0-1200x800.jpg -->
-
-ऑस्ट्रेलिया की स्वतंत्र सांसद हेलेन हेन्स ने मेलबर्न के पुनर्वास केंद्र से अपनी पहली सार्वजनिक तस्वीर जारी की। अक्टूबर में हुए हमले में दोनों पैर गंवा चुकी हैं। व्हीलचेयर पर बैठकर उन्होंने आत्मविश्वास से मुस्कुराकर अपनी लड़ाई जारी रखने का संकेत दिया। Australian MP Helen Haines: अक्टूबर में एक सनकी के जानलेवा हमले में अपने दोनों पैर गंवाने वाली ऑस्ट्रेलिया की स्वतंत्र सांसद हेलेन हेन्स ने जिंदगी की जंग जीतने का जज्बा दिखाते हुए दुनिया के सामने अपनी पहली मुस्कान बिखेरी है.
-
-### [समंदर में डूबा था खजाने से भरा जहाज, 443 साल बाद खुला ताला, अस्पताल की मशीन ने बताया कोड](https://hindi.news18.com/world/europe-443-year-old-shipwreck-padlock-unlocked-ct-scan-four-letter-code-treasure-silver-coin-11054335.html)
-*News18 Hindi (World)* - Dec 13, 19:13 IST (iso: 2026-12-13T13:43:24+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/shipwreck-1-2026-12-5a3bbe7f40dd3ecbe3c7b2215b909f58-1200x800.jpg -->
-
-कार्डिफ यूनिवर्सिटी के विशेषज्ञों ने वेल्स के समुद्र तट से मिले 443 साल पुराने पीतल के ताले का कोड सुलझाया। माइक्रो-सीटी स्कैन से चार अक्षरों वाला कोड ANCE मिला। यह ताला 1583 में डूबे जहाज ऐन फ्रांसिस के खजाने का हिस्सा था। खोजकर्ता पीटर ह्यूज ने इसे खोलने में 20 साल लगाए। वेल्स के समुद्र तट पर मिले 443 साल पुराने पीतल के ताले का रहस्य आखिरकार सुलझ गया है.
-
-### [बेल्जियम के प्रधानमंत्री वेवर ने दिया इस्तीफा, राजा ने किया स्वीकार, बजट को लेकर था मतभेद](https://hindi.news18.com/world/rest-of-world-belgium-prime-minister-bart-de-wever-resigns-over-budget-negotiations-ws-l-11053788.html)
-*News18 Hindi (World)* - Dec 13, 14:52 IST (iso: 2026-12-13T09:22:56+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/belgium-pm-2026-12-16cc7204acc89a195cde47fe20822199-1200x800.jpg -->
-
-बेल्जियम के प्रधानमंत्री वेवर ने बजट को लेकर गठबंधन दलों में असहमति के बाद इस्तीफा दे दिया। राजा फिलिप ने उनके इस्तीफे को स्वीकार कर लिया। इससे वहां की मौजूदा सरकार गिर गई। वेवर अगली सरकार बनने तक कार्यकारी प्रधानमंत्री के तौर पर पद पर बने रहेंगे। Belgium PM Resignation: बेल्जियम के प्रधानमंत्री वेवर ने बजट को लेकर गठबंधन दलों में असहमति के बाद अपना इस्तीफा दे दिया.
-
-### [अमेरिकी राष्ट्रपति के बयान ने चौंकाया; क्या जेलेंस्की से नाराज हैं ट्रंप?](https://www.amarujala.com/world/donald-trump-slams-zelensky-over-deal-says-ukraine-is-losing-its-country-ahead-of-g20-summit-2026-12-13)
-*Amar Ujala World* - Dec 13, 11:38 IST (iso: 2026-12-13T06:08:34+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/11/24/danalda-tarapa-oura-valthamara-jalsaka_27f5714f7ac87394729fb9fd6643be4e.jpeg?w=1200&dpr=1.0 -->
-
-ट्रंप ने ज़ेलेंस्की पर हमला करते हुए कहा कि यूक्रेन अपना देश खो रहा है। उन्होंने पुतिन को जी20 शिखर सम्मेलन में शामिल होने का निमंत्रण दिया, जबकि ज़ेलेंस्की को नहीं बुलाया। यह कदम दोनों नेताओं के बीच बढ़ते तनाव को दर्शाता है। अमेरिकी राष्ट्रपति के बयान ने चौंकाया; क्या जेलेंस्की से नाराज हैं ट्रंप?
-
----
-
-## एशिया-प्रशांत
-
-### [गंगा जल संधि खत्म, फिर भी नहीं मान रहा बांग्लादेश, बोला- 31 दिसंबर तक इंतजार कीजिए](https://hindi.news18.com/world/south-asia-india-bangladesh-ganga-water-sharing-treaty-expiry-december-31-new-agreement-11054408.html)
-*News18 Hindi (World)* - Dec 13, 20:56 IST (iso: 2026-12-13T15:26:50+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-24-2026-12-329d848a53a00e63679edc05b1524ab0-1200x800.jpg -->
-
-भारत और बांग्लादेश के बीच 1996 का गंगा जल समझौता 12 दिसंबर को समाप्त हो गया। बांग्लादेश इसे 31 दिसंबर तक प्रभावी मान रहा है। ढाका नए समझौते में पानी की गारंटी और अलग संयुक्त समिति की मांग कर रहा है। भारत मौजूदा संयुक्त नदी आयोग के जरिए बातचीत चाहता है। India-Bangladesh Water Treaty: भारत और बांग्लादेश के बीच 1996 का गंगा जल समझौता 12 दिसंबर को 30 साल पूरे होने के साथ खत्म हो गया.
-
-### [100 एयरपोर्ट, 2000 प्लेन और 7000 KM हाईस्पीड रेल! पीएम मोदी के सामने कार्नी ने अपने मंत्रियों को](https://hindi.news18.com/world/rest-of-world-100-airports-2000-planes-and-7000-km-high-speed-rail-standing-next-to-pm-modi-carney-tells-ministers-canada-must-catch-up-11054406.html)
-*News18 Hindi (World)* - Dec 13, 19:46 IST (iso: 2026-12-13T14:16:36+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/PM-Modi-Carney-2026-12-f282ddaeb4a626b192704aca85162ffc-1200x800.jpg -->
-
-कनाडा के प्रधानमंत्री मार्क कार्नी ने संयुक्त प्रेस बयान में भारत की इंफ्रास्ट्रक्चर योजनाओं का जिक्र किया। उन्होंने 100 नए एयरपोर्ट, 2000 विमान और 7000 किलोमीटर हाईस्पीड रेल के लक्ष्य का उल्लेख किया। कार्नी ने अपने मंत्रियों को इशारा करते हुए कनाडा को भी इन योजनाओं की याद दिलाने की कोशिश की। भारत की इंफ्रास्ट्रक्चर योजनाओं का जिक्र करते हुए कनाडा के प्रधानमंत्री मार्क कार्नी ने कुछ ऐसा कहा कि उनके अपने मंत्रियों को भी अपने देश की याद आ गई.
-
-### ['ग्लोबल साउथ' के हक की लड़ाई लड़ने PM मोदी पहुंच रहे मियामी, जानें G20 समिट में क्या होगा भारत का](https://hindi.news18.com/world/america-pm-modi-voice-of-global-south-find-out-what-india-full-agenda-for-miami-g20-summit-11053952.html)
-*News18 Hindi (World)* - Dec 13, 17:35 IST (iso: 2026-12-13T12:05:58+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Narendra-Modi-Donald-Trump-2026-12-66a107f447fcd2f61a1f842dd3efeeb5-1200x800.jpg -->
-
-प्रधानमंत्री मोदी मियामी में जी20 शिखर सम्मेलन में शामिल होंगे। भारत ग्लोबल साउथ के मुद्दों पर आवाज उठाएगा। कर्ज संकट और तकनीक तक पहुंच पर चर्चा होगी। भारत और अमेरिका के बीच व्यापार समझौते पर भी नजर रहेगी। G20 Summit News: जी20 समिट में पीएम मोदी की मौजूदगी वैश्विक कूटनीति और व्यापार के कई बड़े समीकरण बदलने वाली है - जहां एक तरफ इस महामंच पर भारत 'ग्लोबल साउथ' की बुलंद आवाज बनकर कर्ज संकट, तकनीक तक पहुंच और आतंकवाद के खिलाफ निर्णायक जंग का मुद्दा उठाएगा, वहीं दूसरी तरफ पूरी दुनिया की निगाहें भारत और अमेरिका के बीच होने वाली बहुप्रतीक्षित ट्रेड डील पर टिकी हैं.
-
-### [ऑस्ट्रेलिया में भीषण गर्मी, 167 साल का टूट सकता है रिकॉर्ड, कई राज्यों में हीटवेव का अलर्ट](https://hindi.news18.com/world/rest-of-world-australia-heatwave-sydney-167-year-temperature-record-40-degree-11053943.html)
-*News18 Hindi (World)* - Dec 13, 16:09 IST (iso: 2026-12-13T10:39:38+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/heatwave-2026-12-8136a20e36cf7bd3c250ed6a64c8b18a-1200x800.jpg -->
-
-ऑस्ट्रेलिया में भीषण गर्मी का प्रकोप जारी है। न्यू साउथ वेल्स समेत कई राज्यों में हीटवेव अलर्ट जारी है। सिडनी में तापमान 40 डिग्री तक पहुंचने का अनुमान है। यह दिसंबर में दूसरी बार ऐसा होगा। 1859 से रखे रिकॉर्ड में यह पहली बार होगा। जब भारत में ठंड पड़ रही है तब ऑस्ट्रेलिया में गर्मी का कहर जारी है.
-
-### [टेनेसी में घरेलू विवाद बना मुसीबत, हिरासत में गुजरात का युवक; क्यों मंडरा रहा है निर्वासन का खतरा?](https://www.amarujala.com/world/indian-man-from-mehsana-detained-by-ice-after-domestic-dispute-in-tennessee-us-news-2026-12-13)
-*Amar Ujala World* - Dec 13, 11:20 IST (iso: 2026-12-13T05:50:27+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/amaraka-ma-gharal-vavatha-bna-masabta_6ee3796c244489681dc737d0d1314c01.jpeg?w=1200&dpr=1.0 -->
-
-टेनेसी में घरेलू विवाद के बाद आइसीई ने मेहसाणा के एक युवक को हिरासत में लिया। अब उसके लिए निर्वासन का खतरा मंडरा रहा है। यह मामला अमेरिका में भारतीय नागरिकों के लिए कानूनी चुनौतियों को उजागर करता है। टेनेसी में घरेलू विवाद बना मुसीबत, हिरासत में गुजरात का युवक; क्यों मंडरा रहा है निर्वासन का खतरा?
-
-### [बंद कमरे में ब्लोअर चलाकर सोए चार युवक, एक की मौत; तीन अस्पताल में भर्ती](https://www.amarujala.com/delhi-ncr/delhi-vijay-vihar-blower-room-four-dj-workers-one-dead-2026-12-13)
-*Amar Ujala Breaking* - Dec 13, 10:01 IST (iso: 2026-12-13T04:31:37+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/blyara-calkara-sa-gae-cara-lga-eka-ka-mata_5c0622735c4f3da3c752e45ec7cabc12.jpeg?w=1200&dpr=1.0 -->
-
-दिल्ली के विजय विहार में बंद कमरे में ब्लोअर चलाकर चार युवक सोए। एक की मौत हो गई। तीन अन्य की हालत गंभीर है। सभी को अस्पताल भर्ती कराया गया है। दिल्ली के रोहिणी जिले के विजय विहार थाना क्षेत्र में रविवार को एक दर्दनाक हादसे में एक युवक की मौत हो गई, जबकि तीन अन्य की हालत बिगड़ गई।
-
-### [श्रीलंका ने छह विकेट से जीता पहला वनडे: मेंडिस और रत्नायेक के शतक; रोहित-कोहली की मेहनत पर फिरा पानी](https://www.amarujala.com/live/cricket/cricket-news/ind-vs-sl-live-cricket-score-india-vs-sri-lanka-1st-odi-2026-match-at-aca-vdca-stadium-news-in-hindi-2026-12-13)
-*Amar Ujala National* - Dec 13, 10:01 IST (iso: 2026-12-13T04:31:25+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/bharata-bnama-sharalka_f218ae334052dae4ca147496c646171b.jpeg?w=1200&dpr=1.0 -->
-
-श्रीलंका ने पहले वनडे में छह विकेट से जीत दर्ज की। मेंडिस और रत्नायेक ने शतक जड़े। रोहित और कोहली की पारी असफल रही। सीरीज में श्रीलंका आगे निकल गया है। अमर उजाला के लाइव ब्लॉग में आपका स्वागत है। भारत और श्रीलंका के बीच आज तीन मैचों की वनडे सीरीज का पहला मुकाबला खेला जा रहा है। श्रीलंका ने छह विकेट से जीता पहला वनडे: मेंडिस और रत्नायेक के शतक; रोहित-कोहली की मेहनत पर फिरा पानी।
-
-### [चीनाकुड़ी खदान में मीथेन गैस विस्फोट से बड़ा हादसा , 48 श्रमिक फंसे, बचाव अभियान शुरू](https://www.amarujala.com/india-news/west-bengal-asansol-coal-mine-massive-blast-many-workers-feared-injured-trapped-updates-2026-12-13)
-*Amar Ujala National* - Dec 13, 09:55 IST (iso: 2026-12-13T04:25:39+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/coal-mine-blast-west-bengal_1a896189372968d6a3367ec2c2d3f9f2.jpeg?w=1200&dpr=1.0 -->
-
-पश्चिम बंगाल की चीनाकुड़ी खदान में मीथेन गैस विस्फोट हुआ। 48 श्रमिक अंदर फंसे हुए हैं। बचाव अभियान शुरू कर दिया गया है। स्थिति गंभीर बनी हुई है। पश्चिम बंगाल: चीनाकुड़ी खदान में मीथेन गैस विस्फोट से बड़ा हादसा, 48 श्रमिक फंसे, बचाव अभियान शुरू।
-
----
-
-## अमेरिका
-
-### [काफी मग टूटने पर हुई गिरफ्तारी और चली गई जान, मामले में बुरी फंसी पुलिस, 63 करोड़ चुकाकर छूटा पिंड](https://hindi.news18.com/world/america-us-california-brentwood-7-5-million-settlement-woman-died-after-broken-coffee-mug-arrest-11054382.html)
-*News18 Hindi (World)* - Dec 13, 19:43 IST (iso: 2026-12-13T14:13:22+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Coffee-Mug-2026-12-6298ce9e77a5a16e899dde96bac165f8-1200x800.jpg -->
-
-कैलिफोर्निया के ब्रेंटवुड में 72 वर्षीय योलांडा रामिरेज की पुलिस हिरासत में मौत के बाद विरोध प्रदर्शन हुए। पुलिस प्रशासन ने सिविल केस को 7.5 मिलियन डॉलर के मुआवजे से खत्म किया। यह राशि लगभग 63 करोड़ रुपये के बराबर है। मामला काफी मंग टूटने से शुरू हुआ था। अमेरिका के कैलिफोर्निया के ब्रेंटवुड में काफी मंग टूटने से शुरू हुए विवाद में अरेस्‍ट की गई 72 साल की योलांडा रामिरेज की हिरासत के बाद अस्‍पताल में मौत हो गई थी.
-
-### [कनाडा में पीएम मोदी का मजाकिया अंदाज: कार्नी के बैंकिंग करियर पर क्या बोले, ब्याज दर पर कौन सी](https://www.amarujala.com/world/pm-modi-jokes-about-mark-carney-banking-career-at-dinner-hosted-in-his-honour-in-canada-2026-12-13)
-*Amar Ujala World* - Dec 13, 10:52 IST (iso: 2026-12-13T05:22:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/narathara-matha-maraka-karana_2bb7a4face9c363e672bf74fccccc528.jpeg?w=1200&dpr=1.0 -->
-
-कनाडा में होस्ट किए गए डिनर पर पीएम मोदी ने मार्क कार्नी के बैंकिंग करियर पर मज़ाक उड़ाया। उन्होंने ब्याज दरों का जिक्र करते हुए हल्की फुल्की बातचीत की। यह अंदाज दोनों देशों के बीच मैत्रीपूर्ण संबंधों को दर्शाता है। कनाडा में पीएम मोदी का मजाकिया अंदाज: कार्नी के बैंकिंग करियर पर क्या बोले, ब्याज दर पर कौन सी।
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [जनवरी में पाकिस्तान से रूस तक दौड़ेगी पहली ट्रेन, पुतिन को सेंधा नमक बेचेंगे शहबाज, लेकिन राह में](https://hindi.news18.com/world/pakistan-first-cargo-train-to-russia-january-2027-iran-route-himalayan-pink-salt-rice-11054219.html)
-*News18 Hindi (World)* - Dec 13, 18:30 IST (iso: 2026-12-13T13:00:03+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-to-russia-2026-12-b49808b0112516c972d0694a067fb70b-1200x800.jpg -->
-
-पाकिस्तान जनवरी 2027 में रूस के लिए पहली मालगाड़ी चलाने की तैयारी कर रहा है। ट्रेन में सेंधा नमक और चावल भेजा जाएगा। यह ईरान, तुर्कमेनिस्तान और कजाखस्तान के रास्ते रूस पहुंचेगी। बलूचिस्तान में सुरक्षा और टूटी पटरी मुख्य अड़चन हैं। Pakistan To Russia Train News: पाकिस्तान जनवरी 2027 में रूस के लिए अपनी पहली मालगाड़ी चलाने की तैयारी कर रहा है.
-
-### [पुतिन को कुर्सी, जेलेंस्की को ठेंगा, G20 से पहले यूक्रेन पर चौतरफा वार, सऊदी ने भी खड़ी की मुसीबत](https://hindi.news18.com/world/europe-g20-ukraine-not-invited-pressure-on-zelensky-donald-trump-putin-zoom-call-saudi-ammunition-crisis-russia-war-11054089.html)
-*News18 Hindi (World)* - Dec 13, 17:21 IST (iso: 2026-12-13T11:51:31+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/ukranien-2026-12-61b323d9dfc3b880f4f9362c4f75671e-1200x800.jpg -->
-
-जी20 बैठक से पहले यूक्रेन पर दबाव बढ़ रहा है। पुतिन वर्चुअली शामिल होंगे, जेलेंस्की को न्योता नहीं मिला। ट्रंप समझौते का दबाव बना रहे हैं। रूसी हमलों से बिजली संकट गहरा रहा है। सऊदी की खरीद ने सप्लाई पर दबाव डाला है। G20 बैठक से पहले यूक्रेन हर तरफ से दबाव में घिरता जा रहा है. पुतिन वर्चुअली बैठक में शामिल होंगे, जबकि जेलेंस्की को न्योता नहीं मिला.
-
-### [अमेरिका-चीन में नई चिप जंग, तय होगा यूक्रेन और ईरान जंग का भविष्य, भारत ने निकाली ट्रंप टैरिफ की काट](https://hindi.news18.com/world/america-g20-summit-agenda-china-us-chip-tension-nvidia-scandal-ukraine-iran-war-india-donald-trump-tariff-relief-11053954.html)
-*News18 Hindi (World)* - Dec 13, 17:06 IST (iso: 2026-12-13T11:36:45+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Xi-Jinping-Vladimir-Putin-Narendra-Modi-2026-12-f16a85cc30c78437d9dcfd5a3287e6ac-1200x800.jpg -->
-
-ट्रंप की मेजबानी में जी20 शिखर सम्मेलन होगा। अमेरिका और चीन के बीच चिप प्रतिबंधों पर चर्चा होगी। यूक्रेन और ईरान संकट का भविष्य तय होगा। भारत सहित अन्य देशों के लिए टैरिफ में राहत का मुद्दा उठेगा। G20 Summit Agenda: दुनिया की बदलती भू-राजनीतिक परिस्थितियों, व्यापारिक टकराव और तकनीकी वर्चस्व की लड़ाई के बीच 20 शिखर सम्मेलन का आयोजन होने जा रहा है.
-
-### [मोजतबा खामेनेई ने ठुकराई फतवा जारी करने वाली ताकत, अमेरिका-इजरायल को ललकारा, बोले- जंग ईरान खत्म](https://hindi.news18.com/world/middle-east-iran-supreme-leader-mojtaba-khamenei-rejects-marja-status-us-israel-warning-11053858.html)
-*News18 Hindi (World)* - Dec 13, 15:25 IST (iso: 2026-12-13T09:55:35+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/iran-supreme-leader-2026-12-b4f5c41265eafea56b48a225a2b65431-1200x800.jpg -->
-
-ईरान के सर्वोच्च नेता मोजतबा खामेनेई ने वरिष्ठ शिया धार्मिक पद मरजा स्वीकार करने से इनकार कर दिया। उन्होंने कहा कि इस पद के लिए कई योग्य धर्मगुरु पहले से मौजूद हैं। खामेनेई ने सेना को अमेरिका और इजराइल के हमले का तुरंत जवाब देने के लिए तैयार रहने का निर्देश दिया। ईरान के सर्वोच्च नेता मोजतबा खामेनेई ने वरिष्ठ शिया धार्मिक पद 'मरजा' स्वीकार करने से इनकार कर दिया है.
-
-### [UN में भारत को मिलेगा वीटो पावर? UAE से महासचिव पद की उम्मीदवार ने खोले अपने पत्ते](https://hindi.news18.com/world/america-un-secretary-general-contender-lana-nusseibeh-exclusive-interview-hansa-mehta-11053705.html)
-*News18 Hindi (World)* - Dec 13, 14:57 IST (iso: 2026-12-13T09:27:25+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Lana-Nusseibeh-2026-12-73b0dab93485b9a75e75d17659163f8c-1200x800.jpg -->
-
-यूएई की राजनयिक लाना नुसेइबेह संयुक्त राष्ट्र महासचिव पद की दौड़ में शामिल हैं। चुने जाने पर वह संयुक्त राष्ट्र की पहली महिला महासचिव बनेंगी। नुसेइबेह ने भारत को सुरक्षा परिषद में स्थायी सदस्यता देने और संयुक्त राष्ट्र में सुधार की वकालत की। UAE की अनुभवी राजनयिक लाना नुसेइबेह संयुक्त राष्ट्र महासचिव पद की दौड़ में शामिल हैं. चुने जाने पर वह UN की पहली महिला महासचिव होंगी.
-
-### [पहले वेनेजुएला, अब क्यूबा पर होगा US का हमला, राष्ट्रपति को देश छोड़ने का ऑफर, ट्रंप ने क्या कहा?](https://hindi.news18.com/world/america-donald-trump-cuba-military-action-president-diaz-canel-exile-turkey-11053575.html)
-*News18 Hindi (World)* - Dec 13, 13:53 IST (iso: 2026-12-13T08:23:20+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/donald-trump-2026-12-13T133957.227-2026-12-81ed77017ebf69ffa873389511ea29f3-1200x800.jpg -->
-
-अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप की नजर वेनेजुएला के बाद अब क्यूबा पर है। ट्रंप प्रशासन ने क्यूबा के नेताओं को तुर्की में निर्वासन का प्रस्ताव दिया है। ट्रंप ने सैन्य हमले की योजना से इनकार किया, लेकिन कहा कि क्यूबा में जल्द कुछ हो सकता है। वेनेजुएला के बाद अब अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप की नजर क्यूबा पर है. मीडिया रिपोर्ट्स के मुताबिक, ट्रंप प्रशासन ने क्यूबा के राष्ट्रपति मिगेल डियाज-कानेल और पूर्व राष्ट्रपति राउल कास्त्रो समेत कई नेताओं को तुर्की में निर्वासन का प्रस्ताव दिया है.
-
-### [तेल अवीव में पांच घंटे हाईवे जाम, 30 गिरफ्तार-पांच पुलिसकर्मी घायल; नेतन्याहू समर्थक उग्र क्यों?](https://www.amarujala.com/world/tel-aviv-protest-turns-violent-30-arrested-as-netanyahu-supporters-block-highway-for-five-hours-2026-12-13)
-*Amar Ujala World* - Dec 13, 09:38 IST (iso: 2026-12-13T04:08:46+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/tal-avava-ka-saugdhaka-para-sayasa-sagarama_c3ce57a7e6fc631655a58c704f35de10.jpeg?w=1200&dpr=1.0 -->
-
-तेल अवीव में नेतन्याहू समर्थकों ने हाईवे पांच घंटे तक जाम किया। 30 लोगों को गिरफ्तार किया गया। पांच पुलिसकर्मी घायल हुए। प्रदर्शन हिंसक रूप धारण कर गया। तेल अवीव में पांच घंटे हाईवे जाम, 30 गिरफ्तार-पांच पुलिसकर्मी घायल; नेतन्याहू समर्थक उग्र क्यों?
+**अपडेट:** December 14, 2026 12:21 IST
 
 ---
 
 ## दुनिया
 
-### [3 बार मरकर जिंदा हुआ शख्स, दी दूसरी दुनिया की एक-एक डिटेल, बताया इंसानों से क्या चाहते हैं भगवान](https://hindi.news18.com/world/rest-of-world-man-died-three-times-returns-back-says-jesus-sent-him-back-passes-chilling-message-what-happens-after-death-11053601.html)
-*News18 Hindi (World)* - Dec 13, 14:35 IST (iso: 2026-12-13T09:05:18+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/man-world-2026-12-66ccbcb2c2c4eef2ad5b1e80e270837b-1200x800.jpg -->
+### [बंगाल धमाके से ताजा हुई धनबाद की यादें, 20 साल पहले किस वजह से गई थी 50 खनिकों की जान?](https://www.amarujala.com/india-news/bengal-chinakuri-mine-blast-recalls-2006-dhanbad-tragedy-that-killed-50-miners-2026-12-14)
+*Amar Ujala National* - Dec 14, 12:19 IST (iso: 2026-12-14T06:49:45+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/pashacama-bgal-ka-canakaugdha-khathana-ma-thhamaka_975566c5a85f7438427650679b5f6527.jpeg?w=1200&dpr=1.0 -->
 
-एक व्यक्ति का दावा है कि वह तीन बार मरकर स्वर्ग देख आया है। उसने मृत्यु के बाद की दुनिया की विस्तृत जानकारी साझा की। उसने भगवान के संदेश और इंसानों से उनके अपेक्षाओं के बारे में भी बताया। आत्मा कहां जाती है, किससे मिलती और क्या वाकई भगवान या स्वर्ग जैसी चीजें हैं? एक शख्स ने इस पूरे रहस्य को बताया है और उसका दावा कि वो एक नहीं तीन-तीन बार मरकर स्वर्ग देख आया है और भगवान का खास संदेश लेकर वापस लौटा.
+आसनसोल में हुए धमाके ने धनबाद के 20 साल पुराने खनन हादसे की यादें ताजा कर दीं। उस घटना में 50 खनिकों की जान गई थी। आसनसोल हादसा: बंगाल धमाके से ताजा हुई धनबाद की यादें, 20 साल पहले किस वजह से गई थी 50 खनिकों की जान?
 
-### [मेगास्पीड में एलिस की भूमिका पर सवाल, पद छोड़ने के बाद भी रहीं सक्रिय! जांच में नया क्या?](https://www.amarujala.com/world/nvidia-chip-us-china-smuggling-spying-row-ceo-huang-and-alice-relation-post-active-in-megaspeed-news-update-2026-12-13)
-*Amar Ujala World* - Dec 13, 11:19 IST (iso: 2026-12-13T05:49:32+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/magasapada-ma-elsa-ka-bhamaka-para-saval_446b1b8da3a80e0a9a33ecf6ef0e1e9c.jpeg?w=1200&dpr=1.0 -->
+### [12 घंटे बाद भी मजदूरों का सुराग नहीं, परिजनों का फूटा गुस्सा; प्रशासन पर क्या लगाए आरोप?](https://www.amarujala.com/india-news/asansol-incident-no-trace-of-the-workers-even-after-12-hours-families-anger-erupts-serious-allegations-2026-12-14)
+*Amar Ujala National* - Dec 14, 12:19 IST (iso: 2026-12-14T06:49:24+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/aasanasal-hathasa_bb1b1840d7621c0257dad524e983243e.gif?w=1200&dpr=1.0 -->
 
-एनवीडिया चिप विवाद की जांच में मेगास्पीड में एलिस की भूमिका पर सवाल उठे हैं। जांच में पाया गया कि उन्होंने पद छोड़ने के बाद भी सक्रिय भूमिका निभाई। यह खुलासा नए सवालों को जन्म दे रहा है। एनवीडिया चिप विवाद: मेगास्पीड में एलिस की भूमिका पर सवाल, पद छोड़ने के बाद भी रहीं सक्रिय! जांच में नया क्या?
+आसनसोल हादसे के 12 घंटे बाद भी मजदूरों का कोई सुराग नहीं मिला। परिजनों ने प्रशासन पर गंभीर आरोप लगाए। आसनसोल हादसा: 12 घंटे बाद भी मजदूरों का सुराग नहीं, परिजनों का फूटा गुस्सा; प्रशासन पर क्या लगाए आरोप?
 
-### [क्या शाहरुख खान की फिल्म में दिखेंगे आर्यन? सोशल मीडिया पर ट्रेलर को लेकर चल रहीं अटकलें](https://www.amarujala.com/entertainment/bollywood/shah-rukh-khan-film-king-has-reported-aryan-khan-cameo-in-trailer-with-longest-runtime-2026-12-13)
-*Amar Ujala National* - Dec 13, 10:11 IST (iso: 2026-12-13T04:41:07+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/aarayana-khana-falma-kaga-ma-shaharakha-khana-oura-karana-kapara_dd06f068e413e581acff3e2a95b85842.jpeg?w=1200&dpr=1.0 -->
+### [व्हाट्सएप, इंस्टा, फेसबुक एक साथ हुए डाउन, एक्स पर यूजर्स ने लिए मजे!](https://www.amarujala.com/video/india-news/whatsapp-insta-and-facebook-go-down-simultaneously-users-on-x-have-a-field-day-2026-12-14)
+*Amar Ujala National* - Dec 14, 12:17 IST (iso: 2026-12-14T06:47:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/meta-down-news-whatsapp-facebook-instagram-naha-kara-raha-kama-sashal-madaya-x-para-lga-na-le-maja_4d194d533692a74dfbbb82ff9ddd2a6c.jpeg?w=1200&dpr=1.0 -->
 
-फिल्म 'किंग' के ट्रेलर को लेकर सोशल मीडिया पर अटकलें चल रही हैं। कई रिपोर्ट्स में ट्रेलर की लंबाई और आर्यन खान के शामिल होने की बात कही जा रही है। अभी तक कोई आधिकारिक पुष्टि नहीं हुई है। फिल्म 'किंग’ के ट्रेलर को लेकर कई खबरें सामने आ रही हैं। कई रिपोर्ट्स में ट्रेलर के रन टाइम को लेकर खास जानकारी दी जा रही है।
+सोमवार को मेटा के तीन प्रमुख प्लेटफॉर्म व्हाट्सएप, इंस्टाग्राम और फेसबुक तकनीकी खराबी के कारण डाउन रहे। एक्स पर यूजर्स ने इस पर मजाक उड़ाया। मेटा के तीन प्रमुख सोशल मीडिया प्लेटफॉर्म व्हाट्सएप, इंस्टाग्राम और फेसबुक सोमवार को तकनीकी खराबी के चलते प्रभावित हुए। व्हाट्सएप, इंस्टा, फेसबुक एक साथ हुए डाउन, एक्स पर यूजर्स ने लिए मजे!
 
-### [एनडीए में शामिल होगी एनसीपी-एसपी? पार्टी विधायक ने दिए संकेत; सुप्रिया सुले को लेकर बड़ा दावा](https://www.amarujala.com/india-news/maharashtra-ncp-sp-mla-meet-sharad-pawar-for-joing-mahayuti-and-nda-in-centre-supriya-sule-minister-birth-2026-12-13)
-*Amar Ujala Breaking* - Dec 13, 09:34 IST (iso: 2026-12-13T04:04:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/13/maharashtra-ncp-sp_3bcae8c9b49f66bbd5fbc01d3a5e9920.jpeg?w=1200&dpr=1.0 -->
+### [स्कोडा-फॉक्सवैगन को बॉम्बे हाई कोर्ट का झटका: 1.4 अरब डॉलर की कस्टम मांग के खिलाफ याचिका खारिज](https://www.amarujala.com/automobiles/bombay-hc-rejects-skoda-auto-volkswagen-indias-plea-on-140-crore-customs-demand-2026-12-14)
+*Amar Ujala National* - Dec 14, 12:09 IST (iso: 2026-12-14T06:39:11+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/skoda-auto-volkswagen-india_ad8ba5e440f409d3ef2189cb32067158.jpeg?w=1200&dpr=1.0 -->
 
-महाराष्ट्र में नौ विधायक शरद पवार से मिलने जा रहे हैं। एनडीए में शामिल होने के संकेत दिए गए हैं। सुप्रिया सुले को लेकर भी बड़ा दावा किया गया है। महाराष्ट्र: शरद पवार से मिलेंगे एनसीपी एसपी के नौ विधायक, क्या एनडीए में शामिल होने पर लगेगी मुहर? एनडीए में शामिल होगी एनसीपी-एसपी? पार्टी विधायक ने दिए संकेत; सुप्रिया सुले को लेकर बड़ा दावा।
+बॉम्बे हाई कोर्ट ने स्कोडा-फॉक्सवैगन की 1.4 अरब डॉलर की कस्टम मांग के खिलाफ याचिका खारिज कर दी। विभाग का आरोप था कि पुर्जे अलग-अलग आयात दिखाकर कम शुल्क दिया गया। बॉम्बे हाई कोर्ट ने स्कोडा ऑटो फॉक्सवैगन इंडिया की याचिका खारिज की। कंपनी ने सितंबर 2024 के कस्टम नोटिस को चुनौती दी थी। कस्टम विभाग का आरोप है कि पुर्जे अलग-अलग आयात दिखाकर कम शुल्क दिया गया।
+
+### [थोक महंगाई दर नवंबर में घटकर 11.92 प्रतिशत हुई, जानिए क्या कह रहे सरकारी आंकड़े](https://www.amarujala.com/business/business-diary/wholesale-price-index-wpi-inflation-eases-to-11-92-pc-in-november-compared-to-12-29-pc-in-october-govt-2026-12-14)
+*Amar Ujala National* - Dec 14, 12:07 IST (iso: 2026-12-14T06:37:28+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/thaka-mahagaii-thara-ma-narama_9e8e5b93881aa092f5eb1ad48a297a16.jpeg?w=1200&dpr=1.0 -->
+
+सरकारी आंकड़ों के अनुसार नवंबर में थोक महंगाई दर घटकर 11.92 प्रतिशत हो गई। यह व्हाट्सएप प्रोड्यूसर इंडेक्स के आधार पर है। डब्ल्यूपीआई: थोक महंगाई दर नवंबर में घटकर 11.92 pc हो गई, जानिए क्या कह रहे सरकारी आंकड़े। थोक महंगाई दर नवंबर में घटकर 11.92 प्रतिशत हुई, जानिए क्या कह रहे सरकारी आंकड़े।
+
+### [अभिषेक बनर्जी ने सुरक्षा में कटौती के फैसले को दी चुनौती, अदालत ने तत्काल सुनवाई से किया इनकार](https://www.amarujala.com/india-news/supreme-court-abhishek-banerjee-challenges-decision-to-reduce-his-security-court-declines-urgent-hearing-2026-12-14)
+*Amar Ujala National* - Dec 14, 12:02 IST (iso: 2026-12-14T06:32:12+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/07/saparama-karata_dd44b49f9fa5b56b72a63dbbb4c6a5a1.jpeg?w=1200&dpr=1.0 -->
+
+अभिषेक बनर्जी ने सुरक्षा कटौती के फैसले को चुनौती दी। सुप्रीम कोर्ट ने तत्काल सुनवाई की मांग अस्वीकार कर दी। मामला नियमित सुनवाई के लिए रखा गया है। सुप्रीम कोर्ट: अभिषेक बनर्जी ने सुरक्षा में कटौती के फैसले को दी चुनौती, अदालत ने तत्काल सुनवाई से किया इनकार।
+
+### [किचन की चिमनी में तेल जम गया है तो कैसे होगी सफाई? जानें इसे साफ करने के सही और असरदार तरीके](https://www.amarujala.com/photo-gallery/utility/kitchen-chimney-cleaning-tips-how-to-remove-stubborn-grease-and-oil-2026-12-14)
+*Amar Ujala National* - Dec 14, 11:55 IST (iso: 2026-12-14T06:25:20+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/kacana-ka-camana-safa-karana-ka-taraka-kaya-ha_5ac0abc81758b6b295b48f85eef10c72.jpeg?w=1200&dpr=1.0 -->
+
+लगातार खाना बनाने से चिमनी में तेल जम जाता है। घरेलू तरीकों से फिल्टर और अंदरूनी हिस्से साफ किए जा सकते हैं। सही सावधानियों के साथ सफाई असरदार होती है। किचन में लगातार खाना बनाने से चिमनी के फिल्टर और अंदरूनी हिस्सों में तेल व चिकनाई जमने लगती है कुछ आसान घरेलू तरीकों और सही सावधानियों की मदद से चिमनी की सफाई की जा सकती है।
+
+### [बचाव कार्य युद्धस्तर पर जारी, वायुसेना का सी-130 विमान भी तैनात; सीएम शुभेंदु क्या बोले?](https://www.amarujala.com/india-news/cm-suvendu-takes-stock-of-rescue-operation-at-bengal-coal-mine-directs-round-the-clock-efforts-2026-12-14)
+*Amar Ujala National* - Dec 14, 11:55 IST (iso: 2026-12-14T06:25:20+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/bgal-ka-khathana-ma-vasafata-ka-btha-bcava-abhayana-taja_1b6b9ef82a0afbb8cf7ce6fa2b52b131.gif?w=1200&dpr=1.0 -->
+
+आसनसोल कोयला खदान में 48 मजदूर फंसे हैं। सीएम शुभेंदु ने रातभर बचाव कार्य जारी रखने का निर्देश दिया। वायुसेना का सी-130 विमान और NDRF की चार टीमें मौके पर तैनात हैं। बचाव कार्य युद्धस्तर पर जारी, वायुसेना का सी-130 विमान भी तैनात; सीएम शुभेंदु क्या बोले?
+
+### [क्या महायुति में शामिल होगी शरद पवार की पार्टी? मंत्री गोगावले बोले- राजनीति में कुछ भी संभव](https://www.amarujala.com/india-news/why-ncp-sp-joining-mahayuti-minister-bharat-gogawale-says-anything-is-possible-congress-targets-supriya-sule-2026-12-14)
+*Amar Ujala National* - Dec 14, 11:47 IST (iso: 2026-12-14T06:17:49+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/sharatha-pavara-athhayakashha-enasapa-esapa_c336b6d1894999f5da968968b30794f9.jpeg?w=1200&dpr=1.0 -->
+
+महाराष्ट्र के मंत्री भरत गोगावले ने कहा कि राजनीति में कुछ भी संभव है। उन्होंने शरद पवार की पार्टी के महायुति में शामिल होने के सवाल पर सीधा जवाब नहीं दिया। कांग्रेस ने सुप्रीया सुले पर निशाना साधा। महाराष्ट्र: क्या महायुति में शामिल होगी शरद पवार की पार्टी? मंत्री गोगावले बोले- राजनीति में कुछ भी संभव।
+
+### [अब सिफारिश नहीं, योग्यता के आधार पर ही मिलेगी कॉलेज में नौकरी; सरकार की योजना क्या?](https://www.amarujala.com/education/assam-introduces-college-services-recruitment-board-for-transparent-merit-based-faculty-appointments-2026-12-14)
+*Amar Ujala National* - Dec 14, 11:44 IST (iso: 2026-12-14T06:14:37+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/assam-college-services-recruitment-board_3058d76f2e6b64df41291122c97df8a6.jpeg?w=1200&dpr=1.0 -->
+
+असम सरकार ने असम कॉलेज सेवा भर्ती बोर्ड का गठन किया। अब कॉलेजों में शिक्षकों और कर्मचारियों की भर्ती सिफारिश पर नहीं होगी। भर्ती पूरी तरह योग्यता के आधार पर होगी। असम सरकार ने कॉलेजों में शिक्षकों और दूसरे कर्मचारियों की भर्ती को पारदर्शी और योग्यता पर आधारित बनाने के लिए नया कदम उठाया है। राज्य में असम कॉलेज सेवा भर्ती बोर्ड का गठन किया गया है।
+
+### [श्रद्धा कपूर के अभिनय पर क्या बोलीं अनीत पड्डा? एक्ट्रेस ने खुश होकर दिया यह बड़ा ऑफर!](https://www.amarujala.com/entertainment/bollywood/shraddha-kapoor-expressed-her-wish-to-work-with-saiyaara-star-aneet-padda-on-social-media-2026-12-14)
+*Amar Ujala National* - Dec 14, 11:42 IST (iso: 2026-12-14T06:12:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/sharathathha-kapara-anata-padada_6a5b145e5f4fd0efb7651404386d7f12.jpeg?w=1200&dpr=1.0 -->
+
+अनीत पड्डा ने फिल्म 'ईठा' और श्रद्धा कपूर के अभिनय की तारीफ की। श्रद्धा ने इस प्रतिक्रिया पर खुशी जताई। अनीत ने श्रद्धा को एक बड़ा ऑफर दिया। ‘ईठा’ बॉक्स ऑफिस में अच्छा प्रदर्शन कर रही है। अभिनेत्री अनीत पड्डा ने फिल्म और श्रद्धा कपूर की जमकर तारीफ की। इस पर श्रद्धा कपूर ने अपनी प्रतिक्रिया जताई है। श्रद्धा कपूर के अभिनय पर क्या बोलीं अनीत पड्डा?
+
+### [कोटक के सिस्टम आउटेज से यूपीआई समेत कई सेवाएं प्रभावित, बैंक ने क्या बताया?](https://www.amarujala.com/business/business-diary/kotak-bank-apologize-customers-for-the-inconvenience-caused-2026-12-14)
+*Amar Ujala National* - Dec 14, 11:40 IST (iso: 2026-12-14T06:10:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/kotak-bank-services_6dfe437e8e66e95a9cf69bf58c48c3b5.jpeg?w=1200&dpr=1.0 -->
+
+कोटक महिंद्रा बैंक के सिस्टम में गड़बड़ी से यूपीआई, मोबाइल बैंकिंग और एटीएम सेवाएं प्रभावित हुईं। बैंक के इंजीनियर सेवाओं को बहाल करने के प्रयासों में जुटे हुए हैं। कोटक में सिस्टम आउटेज से यूपीआई, मोबाइल बैंकिंग, नेट बैंकिंग, एटीएम और अन्य चैनल प्रभावित हुए। इंजीनियर सेवाएं बहाल करने में जुटे हैं। कोटक के सिस्टम आउटेज से यूपीआई समेत कई सेवाएं प्रभावित, बैंक ने क्या बताया?
+
+### [बिहार के पूर्व सांसद को सरेंडर करने का निर्देश, दो माह की मोहलत की अपील पर अदालत ने क्या कहा?](https://www.amarujala.com/india-news/supreme-court-updates-former-bihar-mp-anand-mohan-surrender-cji-court-hearing-other-legal-news-in-hindi-2026-12-14)
+*Amar Ujala National* - Dec 14, 11:40 IST (iso: 2026-12-14T06:10:22+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/05/06/supreme-court-updates_37693db95c8fb536899fb1003ed3c7c2.jpeg?w=1200&dpr=1.0 -->
+
+सुप्रीम कोर्ट ने बिहार के पूर्व सांसद को सरेंडर करने का निर्देश दिया। अदालत ने दो माह की मोहलत की उनकी अपील पर फैसला सुनाया। सुप्रीम कोर्ट: बिहार के पूर्व सांसद को सरेंडर करने का निर्देश, दो माह की मोहलत की अपील पर अदालत ने क्या कहा?
+
+### ['धुंरधर' फिल्मों के अभिनेता को कैसी लगी 'सतलुज'? 'ब्लाइंड गेम' के निर्देशक को लेकर कही ये बात](https://www.amarujala.com/entertainment/bollywood/arjun-rampal-compares-dhurandhar-with-banned-satluj-says-they-are-honest-films-2026-12-14)
+*Amar Ujala Breaking* - Dec 14, 11:36 IST (iso: 2026-12-14T06:06:12+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/arajana-ramapal_a870d07ce3608a5bfc6ffb8ba3db2dbb.jpeg?w=1200&dpr=1.0 -->
+
+अर्जुन रामपाल जल्द ही फिल्म 'ब्लाइंड गेम' में नजर आएंगे। उन्होंने बताया कि 'धुंरधर' फिल्मों ने उनकी जिंदगी को कैसे बदल दिया। अर्जुन रामपाल जल्द ही 'ब्लाइंड गेम' में नजर आने वाले हैं। उन्होंने बताया है कि 'धुंरधर' फिल्मों ने कैसी उनकी जिंदगी बदली। 'धुंरधर' फिल्मों के अभिनेता को कैसी लगी 'सतलुज'? 'ब्लाइंड गेम' के निर्देशक को लेकर कही ये बात।
+
+### ['मैं मुकदमों से नहीं डरता...', इधर केस खत्म, उधर सपा विधायक ने किया परिसीमन बिल का समर्थन; क्या](https://www.amarujala.com/uttar-pradesh/meerut/up-politics-sp-mla-swami-omvesh-backs-delimitation-bill-after-land-encroachment-case-withdrawal-2026-12-14)
+*Amar Ujala Breaking* - Dec 14, 11:22 IST (iso: 2026-12-14T05:52:35+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/sp-mla-swami-omvesh_dd51eabf45b304e62421764051598485.jpeg?w=1200&dpr=1.0 -->
+
+चांदपुर से सपा विधायक स्वामी ओमवेश ने परिसीमन बिल का समर्थन किया। उन्होंने सोशल मीडिया पर मुकदमों से डरने का दावा खारिज करते हुए सफाई दी। सदन में शनिवार को परिसीमन बिल का समर्थन करने वाले चांदपुर से सपा विधायक स्वामी ओमवेश ने रविवार को सोशल मीडिया के माध्यम से सफाई दी। 'मैं मुकदमों से नहीं डरता ', इधर केस खत्म, उधर सपा विधायक ने किया परिसीमन बिल का समर्थन; क्या।
+
+### [जब खेवनहार ही दावेदार तो सियासी नैया कैसे लगेगी पार? भाजपा में दोहरी चुनौती से निपटने की चिंता](https://www.amarujala.com/uttar-pradesh/agra/up-bjp-amit-shah-faces-dual-challenge-as-party-office-bearers-eye-assembly-election-tickets-2026-12-14)
+*Amar Ujala Breaking* - Dec 14, 10:43 IST (iso: 2026-12-14T05:13:52+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/amit-shah_729c1d545f94b5b6e5bcc78efada0083.jpeg?w=1200&dpr=1.0 -->
+
+अमित शाह आगरा में भाजपा की बैठक में शामिल होंगे। उत्तर प्रदेश विधानसभा चुनाव की तैयारियों पर चर्चा होगी। पार्टी के भीतर खेवनहार को लेकर नई चर्चा शुरू हो गई है। उत्तर प्रदेश में विधानसभा चुनाव की तैयारियों और पार्टी की चुनावी मशीनरी को धार देने के लिए गृह मंत्री अमित शाह सोमवार को आगरा पहुंच रहे हैं। दिनभर चलने वाली बैठकों से पहले भाजपा के भीतर एक नई चर्चा ने जोर पकड़ लिया है।
+
+---
+
+## एशिया-प्रशांत
+
+### [पाकिस्तान में जाली करेंसी की छपाई, ड्रोन से सप्लाई और यहां खपाने का खेल; 10 साल बाद नेटवर्क फिर](https://www.amarujala.com/punjab/amritsar/punjab-fake-currency-network-pakistan-printing-drone-supply-and-local-racket-resurface-after-10-years-2026-12-14)
+*Amar Ujala Breaking* - Dec 14, 11:57 IST (iso: 2026-12-14T06:27:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/punjab-fake-currency_2e9ff39b10f88f1b25016d69b3e65d97.jpeg?w=1200&dpr=1.0 -->
+
+पाकिस्तान में जाली नोटों की छपाई फिर सक्रिय हुई है। ड्रोन के जरिये सीमा पार कर पंजाब में स्थानीय नेटवर्क नोट खपा रहा है। यह खेल दस साल बाद फिर शुरू हुआ है। पाकिस्तान में जाली नोटों की छपाई, सीमा पार से ड्रोन के जरिये खेप की सप्लाई और पंजाब में स्थानीय नेटवर्क के माध्यम से उन्हें खपाने का खेल फिर सक्रिय होता दिखाई दे रहा है।
+
+### [शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 61 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी](https://www.amarujala.com/world/china-earthquake-tremors-shake-many-people-dead-relief-and-rescue-operations-underway-2026-12-14)
+*Amar Ujala World* - Dec 14, 11:47 IST (iso: 2026-12-14T06:17:36+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/strong-earthquake-hits-chinas-gansu-province_9894d0e960d27968ff36ec759698f46a.jpeg?w=1200&dpr=1.0 -->
+
+चीन के गांसू प्रांत में भूकंप और भूस्खलन से 61 लोगों की मौत हुई। 116 लोग घायल हुए। भारी बर्फबारी के बीच राहत और बचाव कार्य जारी हैं। चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी। शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 61 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी।
+
+### [चीन में 5.8 तीव्रता के भूकंप से तबाही, 60 से ज्यादा लोगों की मौत, मलबे से रेस्क्यू जारी](https://hindi.news18.com/world/china-china-earthquake-6-magnitude-in-gansu-province-kills-14-update-11054969.html)
+*News18 Hindi (World)* - Dec 14, 11:46 IST (iso: 2026-12-14T06:16:13+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/china-earthquake-2026-12-a629ebe9958761e68104ead5fbbfe982-1200x800.jpg -->
+
+उत्तर-पश्चिमी चीन के गांसू प्रांत में 5.8 तीव्रता का भूकंप आया। 60 से अधिक लोगों की मौत की पुष्टि हुई। सैकड़ों लोग जख्मी हुए। मलबे से रेस्क्यू कार्य जारी है। China Hits by Earthquake: भारत के पड़ोसी देश चीन में एक बड़ी आपदा आई है, यहां के उत्तर-पश्चिमी इलाके के गांसू प्रांत में ये भूकंप तब आया, जब लोग गहरी नींद में थे.
+
+### [बलूच हमलों के बीच चीन ने बदली रणनीति, ग्वादर से पीछे हट रहीं कंपनियां; अब कहां से हो रहा प्रबंधन?](https://www.amarujala.com/world/pakistan-china-shifts-strategy-amid-baloch-attacks-companies-are-pulling-back-from-gwadar-2026-12-14)
+*Amar Ujala World* - Dec 14, 11:09 IST (iso: 2026-12-14T05:39:12+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/blca-vatharahaya-ka-hamal-sa-cana-ka-bugdhha-cata_f7ecf2668015f0637276ddc3ac2bf4b3.jpeg?w=1200&dpr=1.0 -->
+
+बलूच हमलों के कारण चीनी कंपनियां पाकिस्तान के ग्वादर पोर्ट से पीछे हट रही हैं। चीन ने अपनी रणनीति बदल दी है। अब प्रबंधन ग्वादर से बाहर से किया जा रहा है। पाकिस्तान: बलूच हमलों के बीच चीन ने बदली रणनीति, ग्वादर से पीछे हट रहीं कंपनियां; अब कहां से हो रहा प्रबंधन?
+
+---
+
+## यूरोप और रूस
+
+### [कैसे काम करता है यह क्लाउड सिस्टम, जिसकी खराबी से रुक गईं इंडिगो की फ्लाइट?](https://www.amarujala.com/technology/tech-diary/what-is-microsoft-azure-cloud-computing-system-how-it-works-reason-behind-indigo-flight-outage-2026-12-14)
+*Amar Ujala National* - Dec 14, 11:53 IST (iso: 2026-12-14T06:23:37+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/microsoft-azure_28e1daf9715dc10481833c973ab2f46a.jpeg -->
+
+इंडिगो की उड़ानें माइक्रोसॉफ्ट एज़्यूर क्लाउड सिस्टम की खराबी से रुकीं। यह सिस्टम फ्लाइट ऑपरेशंस के लिए आवश्यक डेटा प्रोसेस करता है। तकनीकी विफलता से कई उड़ानें प्रभावित हुईं। कैसे काम करता है यह क्लाउड सिस्टम, जिसकी खराबी से रुक गईं इंडिगो की फ्लाइट?
+
+### [पीएम मोदी ने 75 साल के रिश्तों को बताया खास, दोनों देशों के बीच किन मुद्दों पर बनी बात?](https://www.amarujala.com/world/india-germany-friendship-pm-modi-highlights-significance-75-years-relations-what-discussed-between-two-nations-2026-12-14)
+*Amar Ujala World* - Dec 14, 10:36 IST (iso: 2026-12-14T05:06:54+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/14/paema-matha-oura-jaramana-casalra-maraja-ka-malkata_2a67b62f949e5943bd7c3ee11c7b2fca.jpeg?w=1200&dpr=1.0 -->
+
+पीएम मोदी ने भारत-जर्मनी के 75 वर्षीय संबंधों को खास बताया। दोनों देशों के बीच कई मुद्दों पर सहमति बनी। यह बैठक द्विपक्षीय संबंधों को मजबूत करने के लिए महत्वपूर्ण रही। भारत-जर्मनी की दोस्ती: पीएम मोदी ने 75 साल के रिश्तों को बताया खास, दोनों देशों के बीच किन मुद्दों पर बनी बात?
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [गणतंत्र दिवस पर दिसानायके होंगे मुख्य अतिथि; गाजा में इस्राइली ड्रोन हमले में तीन लोगों की मौत](https://www.amarujala.com/world/world-updates-of-14-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-14)
+*Amar Ujala World* - Dec 14, 11:24 IST (iso: 2026-12-14T05:54:09+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/13/world-news_a9a44b7feb6dfb83fa28301771838949.jpeg?w=1200&dpr=1.0 -->
+
+गणतंत्र दिवस पर दिसानायके मुख्य अतिथि होंगे। गाजा में इस्राइली ड्रोन हमले में तीन लोगों की मौत हो गई। गणतंत्र दिवस पर दिसानायके होंगे मुख्य अतिथि; गाजा में इस्राइली ड्रोन हमले में तीन लोगों की मौत।
+
+### [ईरान ने कुवैत में अमेरिकी कम्युनिकेशन सेंटर उड़ाया, जहां खड़े रहते हैं F-35 और F-16, वो एयरबेस हुआ](https://hindi.news18.com/world/middle-east-iran-strikes-us-military-communications-centre-at-kuwait-ali-al-salem-air-base-on-target-11055443.html)
+*News18 Hindi (World)* - Dec 14, 11:16 IST (iso: 2026-12-14T05:46:08+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/IRAN-US-2026-12-ff09dbcedece8e25a3fda90dcd9619bb-1200x800.jpg -->
+
+ईरानी ड्रोन ने कुवैत के अली अल सलेम एयरबेस पर अमेरिकी संचार केंद्र को निशाना बनाया। इस एयरबेस में F-35 और F-16 विमान तैनात हैं। यह हमला अमेरिका के G20 शिखर सम्मेलन के दौरान हुआ। Iran strikes US military communications: ईरान-अमेरिका के बीच चल रहा युद्ध थोड़ा धीमा पड़ा ही था कि ईरान ने एक बार फिर से अमेरिका के कम्युनिकेशन सेंटर पर धमाका कर दिया है.
+
+### [अमेरिका G20 में व्यस्त और ईरान ने कर दिया हमला! कुवैत के अली अल सलेम एयरबेस पर अमेरिकी कम्युनिकेशन](https://www.patrika.com/world-news/iran-attacks-communications-centre-at-ali-al-salem-air-base-in-kuwait-21208576)
+*Patrika (World)* - Dec 14, 11:13 IST (iso: 2026-12-14T05:43:50+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/iran-missile-strike.webp -->
+
+अमेरिकी राष्ट्रपति ट्रंप की धमकियों के बीच ईरान ने कुवैत में अमेरिकी संचार केंद्र पर हमला किया। लक्ष्य अली अल सलेम एयरबेस था। यह घटना दोनों देशों के बीच तनाव को और बढ़ा सकती है। ईरान (Iran) और अमेरिका (United States of America) के बीच जल्द ही फिर युद्ध बढ़ सकता है। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप (Donald Trump) पिछले कुछ समय से ईरान पर फिर से हमलों की धमकी दे रहे हैं, लेकिन इसी बीच अब ईरानी सेना ने कुवैत (Kuwait) के अली अल सलेम एयरबेस (Ali Al Salem Air Base) पर अमेरिकी कम्युनिकेशन सेंटर पर हमला कर दिया है।
 
 ---
 
