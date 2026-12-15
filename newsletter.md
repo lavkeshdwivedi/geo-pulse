@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 15, 2026 08:26 IST
+**Updated:** December 16, 2026 03:49 IST
 
 ---
 
@@ -12,23 +12,41 @@
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
 
+### [‘Libya must not become an arena for external conflict’](https://news.un.org/feed/view/en/story/2026/12/1169006)
+*UN News* - Dec 15, 17:30 IST (iso: 2026-12-15T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-04-2026-WFP-Lebanon-01.jpg/image770x420cropped.jpg -->
+
+Libya's High Council of State has largely accepted a UN-brokered deal for presidential and parliamentary elections. The agreement aims to establish a unified government within two years. This development marks a significant shift from the council's initial rejection of the framework. Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years.
+
+### [AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi](https://news.un.org/feed/view/en/story/2026/12/1169005)
+*UN News* - Dec 15, 17:30 IST (iso: 2026-12-15T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Kenya-IGF-01.jpg/image770x420cropped.jpg -->
+
+The UN chief warned that artificial intelligence is outpacing existing regulatory frameworks. Leaders gathered in Nairobi to discuss building a resilient digital future. The forum addresses the dual promise and threat posed by rapid AI advancement to global internet governance. The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).
+
+### [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
+*The Guardian* - Dec 15, 10:30 IST (iso: 2026-12-15T05:00:12+00:00)
+<!-- image: https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b -->
+
+Physicians for Human Rights reported over ninety thousand cases of sexual violence in the Democratic Republic of Congo in 2025. Mass rapes are rising while clinics face direct targeting. Survivors struggle to access medical help as violence continues to surge. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.
+
 ### [Why Iran's Unseen Supreme Leader Turned Down A Religious Promotion](https://www.rferl.org/a/iran-khamenei-maraj-denial-irgc/33919546.html)
 *Radio Free Europe / Liberty* - Dec 14, 19:07 IST (iso: 2026-12-14T13:37:24+00:00)
 <!-- image: https://gdb.rferl.org/47ebdf4a-f736-4360-94ff-19df0a71a320_w1200_h630.jpg -->
 
 Mojtaba Khamenei declined the title of marja, a top Shi'ite religious authority, after weeks of supporter campaigning. His father made a similar move in 1994. The decision raises questions about whether this is choreographed modesty or a signal of his future ruling style. Mojtaba Khamenei has turned down the title of marja, one of Shi'ite Islam's highest religious authorities, after supporters spent weeks campaigning for it.
 
-### [Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter](https://news.un.org/feed/view/en/story/2026/12/1169001)
-*UN News* - Dec 14, 17:30 IST (iso: 2026-12-14T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UNHRC-Volker-Turk.jpg/image770x420cropped.jpg -->
-
-UN human rights chief Volker Türk stated the human cost of Russia's invasion of Ukraine has hit its highest level since 2022. He made this assessment during a Monday dialogue on the country's human rights situation. The remarks highlight the escalating toll on civilians. The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.
-
 ### [Syria finds two more suspected chemical bombs, watchdog tells Security Council](https://news.un.org/feed/view/en/story/2026/12/1169002)
 *UN News* - Dec 14, 17:30 IST (iso: 2026-12-14T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image770x420cropped.jpg -->
 
 Syrian authorities discovered two more large chemical bombs matching those used in the 2017 Khan Shaykhun sarin attack. The chemical weapons watchdog head reported this to the UN Security Council on Monday. He described the discovery as successful multilateralism in action. Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.
+
+### [Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter](https://news.un.org/feed/view/en/story/2026/12/1169001)
+*UN News* - Dec 14, 17:30 IST (iso: 2026-12-14T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UNHRC-Volker-Turk.jpg/image770x420cropped.jpg -->
+
+UN human rights chief Volker Türk stated the human cost of Russia's invasion of Ukraine has hit its highest level since 2022. He made this assessment during a Monday dialogue on the country's human rights situation. The remarks highlight the escalating toll on civilians. The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.
 
 ### [Somalia’s national airline takes off again 35 years after outbreak of civil war](https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu)
 *The Guardian* - Dec 14, 15:27 IST (iso: 2026-12-14T09:57:54+00:00)
@@ -42,67 +60,39 @@ Somali Airlines resumed operations for the first time in 35 years following the 
 
 Campaigners urged the European Union to prioritize human rights in Gulf state dealings. They highlighted political prisoners and migrant labor abuses before a Brussels security summit. Kaja Kallas and Bahrain's foreign minister chaired the EU-Gulf cooperation meeting. Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in BrusselsThe EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, will chair an EU and Gulf Cooper.
 
-### [Security Council LIVE: Syria’s fragile progress](https://news.un.org/feed/view/en/story/2026/12/1168990)
-*UN News* - Dec 11, 17:30 IST (iso: 2026-12-11T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-04-2025-UNOCHA-Syria-11.jpg/image560x340cropped.jpg -->
+### [Israel’s New Government: A Sigh of Relief and Then What?](https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what)
+*International Crisis Group* - Dec 12, 02:14 IST (iso: 2026-12-11T20:44:00+00:00)
+<!-- image: https://images.pexels.com/photos/5499191/pexels-photo-5499191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-The UN Security Council reviewed Syria's fragile stability two years after the Assad regime fell. Officials briefed members on ongoing peace efforts and humanitarian needs. The country remains unstable amid lingering security challenges and unresolved political questions. Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war.
-
-### [Armed violence wreaking havoc in Central Africa](https://news.un.org/feed/view/en/story/2026/12/1168985)
-*UN News* - Dec 11, 17:30 IST (iso: 2026-12-11T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-CAR-UNOCA.webp/image560x340cropped.jpg -->
-
-The Security Council discussed efforts to combat the Lord’s Resistance Army in Central Africa. Armed groups continue to spread terror and lawlessness across the region. Officials presented updates on current counterinsurgency operations and regional security measures. The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.
-
----
-
-## Asia-Pacific
-
-### [Vietnam says trade talks with U.S. concluded, joint statement signed](https://www.thehindu.com/news/international/vietnam-says-trade-talks-with-us-concluded-joint-statement-signed/article71816371.ece)
-*The Hindu (International)* - Dec 15, 07:44 IST (iso: 2026-12-15T02:14:14+00:00)
-<!-- image: https://th-i.thgim.com/public/news/international/uxdu7h/article71816397.ece/alternates/LANDSCAPE_1200/Vietnam-US1.jpg -->
-
-Vietnam and the United States concluded trade negotiations and signed a joint statement. The deal was finalized while Vietnamese officials fast-tracked a $920 million Trump Tower project in Hanoi. The U. S. President dismissed claims of a conflict of interest during the talks. President dismissed the notion that there was a conflict of interest as he negotiated a trade deal with Vietnam at the same time Vietnamese officials were fast-tracking plans for a $920 million Trump Tower in Hanoi.
-
-### [North Korea’s Kim visits nuclear base, eyes weapons push](https://www.thehindu.com/news/international/north-koreas-kim-visits-nuclear-base-eyes-weapons-push/article71815686.ece)
-*The Hindu (International)* - Dec 15, 03:55 IST (iso: 2026-12-14T22:25:48+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/poh5w1/article71815687.ece/alternates/LANDSCAPE_1200/2026-12-14T221617Z_718244699_RC2BVOA41BZ4_RTRMADP_3_NORTHKOREA-NUCLEAR.JPG -->
-
-North Korean leader Kim Jong Un visited a nuclear base to outline future weapons goals. He stated that an elevated nuclear posture would help preserve state security. The visit signals a continued push to expand the country's nuclear capabilities in the coming years. During his visit to the base, Kim Jong Un laid out ‘extensive goals’ for the years ahead and said an ‘elevated nuclear posture, will make a great contribution to preserve the security of the state,’.
-
-### [Izumo F-35B upgrade expands Japan’s reach but tight limits remain](https://asiatimes.com/2026/12/izumo-f-35b-upgrade-expands-japans-reach-but-tight-limits-remain/)
-*Asia Times* - Dec 15, 03:37 IST (iso: 2026-12-14T22:07:42+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-15.52.18-copy.jpeg -->
-
-Japan is converting the JS Izumo into a lead carrier, with its squared-off flight deck now projecting beyond the hull. The refit aims to expand Pacific power projection. However, operational and technological constraints still limit the vessel's full strategic potential. This month, Naval News reported that Japan is making substantial progress in converting the JS Izumo into the Japan Maritime Self-Defense Force’s lead carrier, with photographs showing how far its squared-off flight deck now projects beyond the hull.
-
-### [China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures](https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures)
-*The Guardian* - Dec 14, 17:39 IST (iso: 2026-12-14T12:09:25+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=af03686696c9a3c624d222f2919ed273 -->
-
-A 5.4 magnitude earthquake struck Gansu province in north-west China, killing at least 61 people. About 90 others were injured, with dozens still trapped under rubble. Rescue workers battled sub-zero temperatures and snow to find survivors in the affected areas. The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched co.
-
-### [Satellite Images Suggest Gold Mining At Kyrgyz World Heritage Site](https://www.rferl.org/a/kyrgyzstan-unesco-heritage-site-gold-mining-western-tien-shan/33917254.html)
-*Radio Free Europe / Liberty* - Dec 12, 15:50 IST (iso: 2026-12-12T10:20:59+00:00)
-<!-- image: https://gdb.rferl.org/176AAF0D-4159-4A99-9FAE-C918178EB608.jpg -->
-
-An environmental group reports gold mining has started at a Kyrgyz World Heritage Site. The work violates an official ban. Extensive damage to the natural landscape is already visible in satellite images. The reserve faces ongoing destruction despite legal protections. An international environmental group has raised the alarm that gold mining has begun at a UNESCO World Heritage Site in Kyrgyzstan, despite an official ban, warning that the work has already caused extensive damage to the natural landscape of the reserve.
+The incoming Israeli government assumes office amid international calls for a policy reset toward Palestinians. Outside powers are urged to state their expectations clearly and outline consequences if Israel refuses to change course. This approach aims to secure immediate diplomatic leverage rather than waiting for voluntary shifts in behavior. The incoming Israeli government will hope for breathing room as it assumes office.
 
 ---
 
 ## Europe & Russia
+
+### [500 Ukrainian POWs Return Home In Major Prisoner Exchange](https://www.rferl.org/a/ukraine-russia-prisoner-exchange/33920544.html)
+*Radio Free Europe / Liberty* - Dec 16, 02:48 IST (iso: 2026-12-15T21:18:04+00:00)
+<!-- image: https://gdb.rferl.org/ab35a2fe-db2d-42db-8bc6-08df3ee82709_w1200_h630.jpg -->
+
+Five hundred Ukrainian prisoners of war returned home on December 15. An equal number of Russian detainees were released simultaneously. This marks the largest prisoner exchange of the conflict. Some Ukrainian captives had been held for over four years. Additional releases are expected this week. A group of freed prisoners, some of whom were imprisoned for more than four years, returned to Ukrainian soil on December 15.
+
+### [Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty](https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece)
+*The Hindu (International)* - Dec 15, 20:56 IST (iso: 2026-12-15T15:26:56+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/syjy6h/article71819079.ece/alternates/LANDSCAPE_1200/Jean-Eric%20Paquet%20European%20Union%20Ambassador%20to%20India%20%208.JPG -->
+
+The European Union and India are close to signing a free trade agreement. Ambassador Jean Eric Pacquet called it the largest FTA either side has negotiated. The deal covers over twenty percent of global GDP. A bilateral investment treaty must also be concluded to finalize the framework. “The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe” said the Ambassador of the European Union to India Jean Eric Pacquet.
+
+### [Russia used schools to erode children’s identity, UN inquiry finds](https://news.un.org/feed/view/en/story/2026/12/1169007)
+*UN News* - Dec 15, 17:30 IST (iso: 2026-12-15T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image770x420cropped.jpg -->
+
+A UN inquiry found Russia committed persecution against Ukrainian children. Moscow imposed its school curriculum in occupied areas. This included patriotic and military education. The report identifies this as a crime against humanity. The findings were released on Tuesday. Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.
 
 ### ['All I Could Do Was Cry': Residents Describe Destruction After Serbian Factory Explosion](https://www.rferl.org/a/serbia-factory-explosion-destruction-witnesses/33920009.html)
 *Radio Free Europe / Liberty* - Dec 15, 07:12 IST (iso: 2026-12-15T01:42:10+00:00)
 <!-- image: https://gdb.rferl.org/00fc11c5-9d71-4e3d-33ab-08df3eea91f6_w1200_h630.jpg -->
 
 Residents of Baric, Serbia, described the destruction following deadly blasts at an explosives factory. At least 14 people died and over 1,700 were injured in the explosions. Locals are now struggling to rebuild their shattered homes and recover from the widespread damage. Days after a series of deadly blasts at an explosives factory in the Serbian town of Baric, RFE/RL's Balkan Service spoke to locals who were struggling to rebuild shattered homes.
-
-### [U.K. PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027](https://www.thehindu.com/news/international/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027/article71815688.ece)
-*The Hindu (International)* - Dec 15, 04:09 IST (iso: 2026-12-14T22:39:26+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/z5jh1y/article71815690.ece/alternates/LANDSCAPE_1200/2026-12-14T202803Z_1408941911_RC2W7PAWYZK5_RTRMADP_3_G20-SUMMIT.JPG -->
-
-U. K. Prime Minister Andy Burnham pledged to make AI safety an urgent priority for the G20 in 2027. Speaking at the summit in Florida, he stated Britain will lead this agenda during its presidency. The goal is to secure an international pact on AI safety standards. Speaking at the G20 summit in Florida, Andy Burnham reiterated that Britain will put AI safety at the top of the agenda when it assumes the grouping's presidency next year and bids to secure an international pact.
 
 ### [As Serbia Mourns Factory Blast Victims, EU Urges Probe Into Possible 'Terrorism'](https://www.rferl.org/a/33919762.html)
 *Radio Free Europe / Liberty* - Dec 15, 01:43 IST (iso: 2026-12-14T20:13:52+00:00)
@@ -124,7 +114,7 @@ Russian attacks on Ukraine are intensifying, with increased drone strikes and gr
 
 ### [UN official calls for investigation after deadly blast](https://news.un.org/feed/view/en/story/2026/12/1168995)
 *UN News* - Dec 14, 17:30 IST (iso: 2026-12-14T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Serbia-WHO-01.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Serbia-WHO-01.jpg/image560x340cropped.jpg -->
 
 Senior UN officials expressed solidarity with Serbia following a deadly blast at a military explosives factory near Belgrade. The incident occurred over the weekend. Officials offered emergency assistance and called for a prompt investigation into the cause. Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.
 
@@ -134,43 +124,45 @@ Senior UN officials expressed solidarity with Serbia following a deadly blast at
 
 World leaders gathered in Miami for the G20 summit on December 14 and 15. Vladimir Putin addressed the forum remotely while Ukraine was absent from the guest list. The ongoing war in Ukraine dominated discussions among the attending nations. Russia's war against Ukraine is set to dominate discussions as world leaders gather in southern Florida on December 14-15 for the Group of 20 (G20) summit, where Russian President Vladimir Putin is scheduled to address the forum remotely despite Kyiv’s absence from the guest list.
 
-### [Serbia Tightens Defense Security After Deadly Explosives Plant Blasts](https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html)
-*Radio Free Europe / Liberty* - Dec 13, 11:09 IST (iso: 2026-12-13T05:39:00+00:00)
-<!-- image: https://gdb.rferl.org/f3c0995d-fa15-4567-8b08-08df3ee82709_cx0_cy1_cw0_w1200_h630.jpg -->
-
-Serbia declared three days of national mourning following deadly blasts at an explosives plant. The explosions southwest of Belgrade killed at least 11 people and injured over 1,500. Homes and buildings near the factory were flattened. The government tightened defense security in response to the disaster. Serbia has declared three days of national mourning beginning December 13 after a series of blasts ripped through an explosives factory southwest of Belgrade, killing at least 11 people, injuring more than 1,500, and flattening homes and buildings surrounding the plant.
-
-### [Estonia Warns Russia's Shadow War Is No Longer Just An Eastern Flank Problem](https://www.rferl.org/a/estonia-minister-taro-russia-sabotage-europe/33918143.html)
-*Radio Free Europe / Liberty* - Dec 12, 12:48 IST (iso: 2026-12-12T07:18:17+00:00)
-<!-- image: https://gdb.rferl.org/8e043be7-3f30-495a-330f-08df3eea91f6_w1200_h630.jpg -->
-
-Estonia's Interior Minister Igor Taro states Russia's covert operations target all of Europe. He rejects the view that this is only an eastern flank issue. The campaign of sabotage represents a broader war against the entire continent. Estonia's Interior Minister Igor Taro says Russia's escalating campaign of sabotage and covert operations across Europe should be understood as a war against the entire continent, not simply a threat to countries on NATO's eastern flank.
-
-### [DiversifyEU plan could create Asian winners at China’s expense](https://asiatimes.com/2026/12/diversifyeu-plan-could-create-asian-winners-at-chinas-expense/)
-*Asia Times* - Dec 12, 12:29 IST (iso: 2026-12-12T06:59:34+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2020/12/EU-China-Trade-Pact-2020.jpg -->
-
-The European Commission proposed DiversifyEU rules to reduce supply chain reliance on China. The package makes single-source dependence costlier for EU firms. Asian economies with alternative production capacity stand to gain. Benefits will vary by sector. The proposed DiversifyEU legislative package is a supply-chain de-risking instrument that makes it costlier for EU firms to rely on a single foreign supplier, implicitly China.
-
 ---
 
-## Global / Multilateral
+## Asia-Pacific
 
-### [At G20 summit, PM Wong sets out 3 ways to achieve stronger, more sustained growth](https://www.channelnewsasia.com/singapore/pm-wong-g20-summit-achieve-stronger-growth-6715431)
-*Channel News Asia* - Dec 15, 04:38 IST (iso: 2026-12-14T23:08:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--oFy5arhP--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/15/mddi_02.jpeg?itok=RfC5KDFb -->
+### [South Korea should build a permanent joint forces command](https://asiatimes.com/2026/12/south-korea-should-build-a-permanent-joint-forces-command/)
+*Asia Times* - Dec 16, 01:27 IST (iso: 2026-12-15T19:57:53+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/news-p.v1.20260528.d0c368c9ac4b4983b84559929c2696cc_P1.jpg -->
 
-Singapore Prime Minister Lawrence Wong addressed world leaders at the G20 summit in Miami. He outlined three strategies to achieve stronger and more sustained global growth. Wong urged nations to tackle structural impediments within their own economies and the broader global system. Addressing world leaders at the event in Miami, Prime Minister Lawrence Wong said countries must tackle structural impediments to growth within their own economies and in the global economy, offering three suggestions on how this could be done.
+South Korea needs a permanent joint forces command to handle gray-zone threats. North Korean drones, balloons, and GPS jamming require rapid cross-domain responses. Current structures struggle with these immediate provocations. A unified command would streamline military coordination along the border. Originally published by Pacific Forum, this article is republished with permission. When North Korean unmanned aerial vehicles breach South Korean airspace or trash-carrying balloons drift across the Military Demarcation Line or Pyongyang conducts GPS jamming in the West Sea, Republic of Korea armed forces must execute rapid, cross-domain responses.
 
----
+### [EU lawmakers push for broader weakening of emission targets for cars](https://www.thehindu.com/sci-tech/energy-and-environment/eu-lawmakers-push-for-broader-weakening-of-emission-targets-for-cars/article71818479.ece)
+*The Hindu (International)* - Dec 15, 19:19 IST (iso: 2026-12-15T13:49:06+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/bcxfab/article71818593.ece/alternates/LANDSCAPE_1200/iStock-1320950366.jpg -->
 
-## Americas
+European lawmakers are pushing to weaken car emission targets. The commission proposed lowering the 2035 tailpipe cut from one hundred to ninety percent. This allows continued sales of some polluting vehicles. The shift responds to intense competition from Chinese manufacturers. Under pressure from an industry facing fierce competition from China, the commission suggested last year that the envisaged 100% cut in tailpipe emissions by 2035 be lowered to 90%, opening the door to the continued sale of some polluting vehicles.
 
-### [Violence escalates in Haiti, three-digit global health spending inequality, human rights experts](https://news.un.org/feed/view/en/story/2026/12/1168993)
-*UN News* - Dec 11, 17:30 IST (iso: 2026-12-11T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-UNOCHA-Haiti-02.jpg/image560x340cropped.jpg -->
+### [Major step towards realising full potential of India-U.S. partnership: U.S. envoy on trade deal](https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece)
+*The Hindu (International)* - Dec 15, 16:28 IST (iso: 2026-12-15T10:58:43+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/xx424j/article71817780.ece/alternates/LANDSCAPE_1200/PTI12_15_2026_000044B.jpg -->
 
-Armed violence in Port-au-Prince and Carrefour is displacing thousands of Haitians. The UN warns many remain trapped without access to essential services. The escalation continues to strain humanitarian response capabilities across the capital region. Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.
+The United States and India are preparing domestic processes to finalize their trade agreement. The U. S. Embassy confirmed that both nations expect to sign the deal in the coming months. This step moves the partnership toward formal entry into force. In the coming months, the U. S. and India expect to undertake their respective domestic processes to prepare the agreement for signature and entry into force, the U. S.
+
+### [Can new agreements put past tensions to rest?](https://www.thehindu.com/videos/india-canada-relations-can-new-agreements-put-past-tensions-to-rest-the-hindu-editorial/article71817685.ece)
+*The Hindu (International)* - Dec 15, 15:57 IST (iso: 2026-12-15T10:27:43+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/mrh21y/article71817679.ece/alternates/LANDSCAPE_1200/Trinamool%20Congress%20ECI.png -->
+
+India and Canada are negotiating a Comprehensive Economic Partnership Agreement to reset diplomatic relations. The deal, expected in 2027, would eliminate tariffs on nearly all goods. It aims to double bilateral trade from thirty billion dollars. India and Canada are moving towards a major diplomatic reset under Prime Ministers Narendra Modi and Mark Carney, with agreements covering trade, defence, energy, security and mobility.
+
+### [Izumo F-35B upgrade expands Japan’s reach but tight limits remain](https://asiatimes.com/2026/12/izumo-f-35b-upgrade-expands-japans-reach-but-tight-limits-remain/)
+*Asia Times* - Dec 15, 03:37 IST (iso: 2026-12-14T22:07:42+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-15.52.18-copy.jpeg -->
+
+Japan is converting the JS Izumo into a lead carrier, with its squared-off flight deck now projecting beyond the hull. The refit aims to expand Pacific power projection. However, operational and technological constraints still limit the vessel's full strategic potential. This month, Naval News reported that Japan is making substantial progress in converting the JS Izumo into the Japan Maritime Self-Defense Force’s lead carrier, with photographs showing how far its squared-off flight deck now projects beyond the hull.
+
+### [China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures](https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures)
+*The Guardian* - Dec 14, 17:39 IST (iso: 2026-12-14T12:09:25+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=af03686696c9a3c624d222f2919ed273 -->
+
+A 5.4 magnitude earthquake struck Gansu province in north-west China, killing at least 61 people. About 90 others were injured, with dozens still trapped under rubble. Rescue workers battled sub-zero temperatures and snow to find survivors in the affected areas. The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched co.
 
 ---
 
