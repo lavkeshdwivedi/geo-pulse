@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 16, 2026 03:49 IST
+**Updated:** December 16, 2026 15:30 IST
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### [Diez años después, una Colombia dividida reflexiona sobre la paz con las FARC](https://www.crisisgroup.org/es/qna/latin-america-caribbean/colombia/decade-divided-colombia-reflects-peace-farc)
 *International Crisis Group* - Jueves, Diciembr (iso: Jueves, Diciembre 3, 2026 - 15:58)
-<!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+<!-- image: https://images.pexels.com/photos/12774460/pexels-photo-12774460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
 
@@ -68,19 +68,69 @@ The incoming Israeli government assumes office amid international calls for a po
 
 ---
 
+## World
+
+### [Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report](https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece)
+*The Hindu (International)* - Dec 16, 14:32 IST (iso: 2026-12-16T09:02:14+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/ahgsji/article71820757.ece/alternates/LANDSCAPE_1200/Nvidia_Congress_16231.jpg -->
+
+Jensen Huang told the House Intelligence Committee he had additional affairs with foreigners. Sources said the encounters were not long-term. He offered few details about the timing or nature of those relationships during his classified testimony. People briefed ‌on ⁠his classified testimony to the House Intelligence Committee did not offer a ⁠time frame for when those affairs occurred but said Mr.
+
+---
+
+## Asia-Pacific
+
+### [Revisiting the Bangladesh war of 1971](https://www.thehindu.com/news/international/revisiting-the-bangladesh-war-of-1971/article71819503.ece)
+*The Hindu (International)* - Dec 16, 14:14 IST (iso: 2026-12-16T08:44:10+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/hzl9lc/article71819514.ece/alternates/LANDSCAPE_1200/HP17429.jpg -->
+
+India supported the 1971 liberation of Bangladesh to counter security threats from East Pakistan. The move aligned with its assessment of regional instability. New Delhi now holds a diplomatic obligation to respect the sovereignty of the nation it helped establish. On the 55th anniversary of Bangladesh’s liberation, it is crucial to recall that India’s support for a people’s struggle for freedom coincided with its assessment that continued repression and displacement in East Pakistan threatened its own security; India’s enduring diplomatic obligation is to respect the sovereignty it helped establish and defend.
+
+### [New Zealanders advised to stockpile essentials amid wave of cyber-attacks](https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks)
+*The Guardian* - Dec 16, 07:20 IST (iso: 2026-12-16T01:50:29+00:00)
+<!-- image: https://i.guim.co.uk/img/media/ad0f5911d0fc5b1c359167d9056135826a1bdf2b/575_0_4080_3266/master/4080.jpg?width=140&quality=85&auto=format&fit=max&s=40c565b47417b1992937af10f1b0cb46 -->
+
+New Zealand issued its first government advisory urging citizens to stockpile three days of essentials. The warning follows a surge in cyber-attacks on local businesses and services. The central bank also advised the public to prepare for potential digital disruptions. First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globeNew Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public.
+
+### [South Korea should build a permanent joint forces command](https://asiatimes.com/2026/12/south-korea-should-build-a-permanent-joint-forces-command/)
+*Asia Times* - Dec 16, 01:27 IST (iso: 2026-12-15T19:57:53+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/news-p.v1.20260528.d0c368c9ac4b4983b84559929c2696cc_P1.jpg -->
+
+South Korea needs a permanent joint forces command to handle gray-zone threats. North Korean drones, balloons, and GPS jamming require rapid cross-domain responses. Current structures struggle with these immediate provocations. A unified command would streamline military coordination along the border. Originally published by Pacific Forum, this article is republished with permission. When North Korean unmanned aerial vehicles breach South Korean airspace or trash-carrying balloons drift across the Military Demarcation Line or Pyongyang conducts GPS jamming in the West Sea, Republic of Korea armed forces must execute rapid, cross-domain responses.
+
+### [Izumo F-35B upgrade expands Japan’s reach but tight limits remain](https://asiatimes.com/2026/12/izumo-f-35b-upgrade-expands-japans-reach-but-tight-limits-remain/)
+*Asia Times* - Dec 15, 03:37 IST (iso: 2026-12-14T22:07:42+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-15.52.18-copy.jpeg -->
+
+Japan is converting the JS Izumo into a lead carrier, with its squared-off flight deck now projecting beyond the hull. The refit aims to expand Pacific power projection. However, operational and technological constraints still limit the vessel's full strategic potential. This month, Naval News reported that Japan is making substantial progress in converting the JS Izumo into the Japan Maritime Self-Defense Force’s lead carrier, with photographs showing how far its squared-off flight deck now projects beyond the hull.
+
+### [China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures](https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures)
+*The Guardian* - Dec 14, 17:39 IST (iso: 2026-12-14T12:09:25+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=af03686696c9a3c624d222f2919ed273 -->
+
+A 5.4 magnitude earthquake struck Gansu province in north-west China, killing at least 61 people. About 90 others were injured, with dozens still trapped under rubble. Rescue workers battled sub-zero temperatures and snow to find survivors in the affected areas. The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched co.
+
+---
+
 ## Europe & Russia
+
+### [Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty](https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece)
+*The Hindu (International)* - Dec 16, 13:42 IST (iso: 2026-12-16T08:12:45+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/syjy6h/article71819079.ece/alternates/LANDSCAPE_1200/Jean-Eric%20Paquet%20European%20Union%20Ambassador%20to%20India%20%208.JPG -->
+
+The European Union and India are close to signing a free trade agreement. Ambassador Jean Eric Pacquet called it the largest FTA either side has negotiated. The deal covers over twenty percent of global GDP. A bilateral investment treaty must also be concluded to finalize the framework. “The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe” said the Ambassador of the European Union to India Jean Eric Pacquet.
+
+### [At Least 7 Killed In Russian Ballistic Missile Strike On Kyiv Amid Major POW Swap](https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html)
+*Radio Free Europe / Liberty* - Dec 16, 12:49 IST (iso: 2026-12-16T07:19:49+00:00)
+<!-- image: https://gdb.rferl.org/305b0ba4-a36a-43cf-af5f-449aea17f29b_cx0_cy10_cw0_w1200_h630.jpg -->
+
+A Russian ballistic missile struck Kyiv, killing at least seven people and injuring twenty others. Four children were among the wounded. The attack occurred while both nations completed their largest prisoner exchange since the full-scale invasion began. Moscow's ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was described as the largest prisoner exchange since the start of Russia's full-scale invasion.
 
 ### [500 Ukrainian POWs Return Home In Major Prisoner Exchange](https://www.rferl.org/a/ukraine-russia-prisoner-exchange/33920544.html)
 *Radio Free Europe / Liberty* - Dec 16, 02:48 IST (iso: 2026-12-15T21:18:04+00:00)
 <!-- image: https://gdb.rferl.org/ab35a2fe-db2d-42db-8bc6-08df3ee82709_w1200_h630.jpg -->
 
 Five hundred Ukrainian prisoners of war returned home on December 15. An equal number of Russian detainees were released simultaneously. This marks the largest prisoner exchange of the conflict. Some Ukrainian captives had been held for over four years. Additional releases are expected this week. A group of freed prisoners, some of whom were imprisoned for more than four years, returned to Ukrainian soil on December 15.
-
-### [Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty](https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece)
-*The Hindu (International)* - Dec 15, 20:56 IST (iso: 2026-12-15T15:26:56+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/syjy6h/article71819079.ece/alternates/LANDSCAPE_1200/Jean-Eric%20Paquet%20European%20Union%20Ambassador%20to%20India%20%208.JPG -->
-
-The European Union and India are close to signing a free trade agreement. Ambassador Jean Eric Pacquet called it the largest FTA either side has negotiated. The deal covers over twenty percent of global GDP. A bilateral investment treaty must also be concluded to finalize the framework. “The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe” said the Ambassador of the European Union to India Jean Eric Pacquet.
 
 ### [Russia used schools to erode children’s identity, UN inquiry finds](https://news.un.org/feed/view/en/story/2026/12/1169007)
 *UN News* - Dec 15, 17:30 IST (iso: 2026-12-15T12:00:00+00:00)
@@ -108,7 +158,7 @@ Tajikistan has sharply reduced its reliance on Russian fuel imports in recent mo
 
 ### [Security Council LIVE: Ukraine under fire](https://news.un.org/feed/view/en/story/2026/12/1168998)
 *UN News* - Dec 14, 17:30 IST (iso: 2026-12-14T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg -->
 
 Russian attacks on Ukraine are intensifying, with increased drone strikes and growing civilian casualties. The United Nations Security Council heard briefings on the worsening situation on Monday. Widespread damage and rising casualties continue to define the current phase of the conflict. Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage.
 
@@ -117,52 +167,6 @@ Russian attacks on Ukraine are intensifying, with increased drone strikes and gr
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Serbia-WHO-01.jpg/image560x340cropped.jpg -->
 
 Senior UN officials expressed solidarity with Serbia following a deadly blast at a military explosives factory near Belgrade. The incident occurred over the weekend. Officials offered emergency assistance and called for a prompt investigation into the cause. Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.
-
-### [Russia's War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters](https://www.rferl.org/a/trump-xi-putin-g20-miami-doral-ukraine-russia/33919251.html)
-*Radio Free Europe / Liberty* - Dec 14, 10:30 IST (iso: 2026-12-14T05:00:54+00:00)
-<!-- image: https://gdb.rferl.org/4b5a8699-c226-4566-8806-90bc5dcf4531_cx0_cy13_cw86_w1200_h630.jpg -->
-
-World leaders gathered in Miami for the G20 summit on December 14 and 15. Vladimir Putin addressed the forum remotely while Ukraine was absent from the guest list. The ongoing war in Ukraine dominated discussions among the attending nations. Russia's war against Ukraine is set to dominate discussions as world leaders gather in southern Florida on December 14-15 for the Group of 20 (G20) summit, where Russian President Vladimir Putin is scheduled to address the forum remotely despite Kyiv’s absence from the guest list.
-
----
-
-## Asia-Pacific
-
-### [South Korea should build a permanent joint forces command](https://asiatimes.com/2026/12/south-korea-should-build-a-permanent-joint-forces-command/)
-*Asia Times* - Dec 16, 01:27 IST (iso: 2026-12-15T19:57:53+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/news-p.v1.20260528.d0c368c9ac4b4983b84559929c2696cc_P1.jpg -->
-
-South Korea needs a permanent joint forces command to handle gray-zone threats. North Korean drones, balloons, and GPS jamming require rapid cross-domain responses. Current structures struggle with these immediate provocations. A unified command would streamline military coordination along the border. Originally published by Pacific Forum, this article is republished with permission. When North Korean unmanned aerial vehicles breach South Korean airspace or trash-carrying balloons drift across the Military Demarcation Line or Pyongyang conducts GPS jamming in the West Sea, Republic of Korea armed forces must execute rapid, cross-domain responses.
-
-### [EU lawmakers push for broader weakening of emission targets for cars](https://www.thehindu.com/sci-tech/energy-and-environment/eu-lawmakers-push-for-broader-weakening-of-emission-targets-for-cars/article71818479.ece)
-*The Hindu (International)* - Dec 15, 19:19 IST (iso: 2026-12-15T13:49:06+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/bcxfab/article71818593.ece/alternates/LANDSCAPE_1200/iStock-1320950366.jpg -->
-
-European lawmakers are pushing to weaken car emission targets. The commission proposed lowering the 2035 tailpipe cut from one hundred to ninety percent. This allows continued sales of some polluting vehicles. The shift responds to intense competition from Chinese manufacturers. Under pressure from an industry facing fierce competition from China, the commission suggested last year that the envisaged 100% cut in tailpipe emissions by 2035 be lowered to 90%, opening the door to the continued sale of some polluting vehicles.
-
-### [Major step towards realising full potential of India-U.S. partnership: U.S. envoy on trade deal](https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece)
-*The Hindu (International)* - Dec 15, 16:28 IST (iso: 2026-12-15T10:58:43+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/xx424j/article71817780.ece/alternates/LANDSCAPE_1200/PTI12_15_2026_000044B.jpg -->
-
-The United States and India are preparing domestic processes to finalize their trade agreement. The U. S. Embassy confirmed that both nations expect to sign the deal in the coming months. This step moves the partnership toward formal entry into force. In the coming months, the U. S. and India expect to undertake their respective domestic processes to prepare the agreement for signature and entry into force, the U. S.
-
-### [Can new agreements put past tensions to rest?](https://www.thehindu.com/videos/india-canada-relations-can-new-agreements-put-past-tensions-to-rest-the-hindu-editorial/article71817685.ece)
-*The Hindu (International)* - Dec 15, 15:57 IST (iso: 2026-12-15T10:27:43+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/mrh21y/article71817679.ece/alternates/LANDSCAPE_1200/Trinamool%20Congress%20ECI.png -->
-
-India and Canada are negotiating a Comprehensive Economic Partnership Agreement to reset diplomatic relations. The deal, expected in 2027, would eliminate tariffs on nearly all goods. It aims to double bilateral trade from thirty billion dollars. India and Canada are moving towards a major diplomatic reset under Prime Ministers Narendra Modi and Mark Carney, with agreements covering trade, defence, energy, security and mobility.
-
-### [Izumo F-35B upgrade expands Japan’s reach but tight limits remain](https://asiatimes.com/2026/12/izumo-f-35b-upgrade-expands-japans-reach-but-tight-limits-remain/)
-*Asia Times* - Dec 15, 03:37 IST (iso: 2026-12-14T22:07:42+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-15.52.18-copy.jpeg -->
-
-Japan is converting the JS Izumo into a lead carrier, with its squared-off flight deck now projecting beyond the hull. The refit aims to expand Pacific power projection. However, operational and technological constraints still limit the vessel's full strategic potential. This month, Naval News reported that Japan is making substantial progress in converting the JS Izumo into the Japan Maritime Self-Defense Force’s lead carrier, with photographs showing how far its squared-off flight deck now projects beyond the hull.
-
-### [China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures](https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures)
-*The Guardian* - Dec 14, 17:39 IST (iso: 2026-12-14T12:09:25+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=af03686696c9a3c624d222f2919ed273 -->
-
-A 5.4 magnitude earthquake struck Gansu province in north-west China, killing at least 61 people. About 90 others were injured, with dozens still trapped under rubble. Rescue workers battled sub-zero temperatures and snow to find survivors in the affected areas. The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched co.
 
 ---
 
