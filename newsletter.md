@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 18, 2026 00:57 IST
+**Updated:** December 18, 2026 04:43 IST
 
 ---
 
@@ -18,6 +18,12 @@ Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreem
 
 General Atomics restarted MQ-9A Reaper production in San Diego. Heavy losses in the Iran conflict exposed a critical gap. The US now races to replenish vulnerable aircraft. This pivot complicates the shift toward cheaper drones for a potential Taiwan conflict. General Atomics is reviving its dormant MQ-9A Reaper production line after heavy Iran war losses, exposing a strategic bind as the US races to replenish a vulnerable workhorse while pivoting toward cheaper, mass-produced drones for a potential Taiwan conflict.
 
+### [UN peacekeeping chief presses for aid access as $1.9 billion appeal launches](https://news.un.org/feed/view/en/story/2026/12/1169023)
+*UN News* - Dec 17, 17:30 IST (iso: 2026-12-17T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/14-12-2026-UNMISS-Jean-Pierre-Lacroix.jpg/image770x420cropped.jpg -->
+
+The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as the organization launched a $1.9 billion appeal for 2027. New data indicates a sharp rise in violence against civilians. The request emphasizes unimpeded aid delivery to affected populations. The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.
+
 ### [From Golan to Gaza, Middle East remains on edge](https://news.un.org/feed/view/en/story/2026/12/1169019)
 *UN News* - Dec 17, 17:30 IST (iso: 2026-12-17T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg -->
@@ -30,17 +36,11 @@ The UN Security Council meets to discuss the force monitoring the Israel-Syria c
 
 RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned Europe, the Caucasus, and the Gulf. The pattern suggests a Kremlin-backed sanctions evasion scheme. The aircraft moved assets and people across multiple jurisdictions. RFE/RL tracked a number of Gulfstream private jets flying around Europe, the Caucasus, and the Gulf region over the past several years. One in particular appears to be closely tied to Russian oligarch and Putin confidant Roman Abramovich.
 
-### [Canada spy chief says Iran probably behind attacks on synagogues and US consulate](https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china)
-*The Guardian* - Dec 17, 02:18 IST (iso: 2026-12-16T20:48:09+00:00)
-<!-- image: https://i.guim.co.uk/img/media/de93b78dcfb8e15a2ad2cbee5df1b816711bba86/1194_0_6201_4961/master/6201.jpg?width=140&quality=85&auto=format&fit=max&s=50152c74bfe52d3aae9746e2544c3988 -->
+### [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
+*The Guardian* - Dec 15, 10:30 IST (iso: 2026-12-15T05:00:12+00:00)
+<!-- image: https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b -->
 
-Canadian spy chief Dan Rogers linked a gun-for-hire network to Iran. The group targeted synagogues and the US consulate in Toronto. Rogers also highlighted foreign interference from China and Russia as major threats to national security. Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and RussiaUS politics live – latest updatesThe head of Canada’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spat.
-
-### [‘Libya must not become an arena for external conflict’](https://news.un.org/feed/view/en/story/2026/12/1169006)
-*UN News* - Dec 15, 17:30 IST (iso: 2026-12-15T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-04-2026-WFP-Lebanon-01.jpg/image560x340cropped.jpg -->
-
-Libya's High Council of State has largely accepted a UN-brokered deal for presidential and parliamentary elections. The agreement aims to establish a unified government within two years. This development marks a significant shift from the council's initial rejection of the framework. Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years.
+Physicians for Human Rights reported over 90,000 sexual violence cases in the DRC in 2025. Mass rapes are increasing, and clinics are being targeted. Survivors struggle to find medical and psychological support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.
 
 ---
 
@@ -91,12 +91,6 @@ AI data centers are moving from Singapore, Tokyo, and Seoul to secondary cities.
 <!-- image: https://i.guim.co.uk/img/media/ad0f5911d0fc5b1c359167d9056135826a1bdf2b/575_0_4080_3266/master/4080.jpg?width=140&quality=85&auto=format&fit=max&s=40c565b47417b1992937af10f1b0cb46 -->
 
 New Zealand issued its first government advisory urging citizens to stockpile three days of essentials. The warning follows a surge in cyber-attacks on local businesses and services. The central bank also advised the public to prepare for potential digital disruptions. First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globeNew Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public.
-
-### [South Korea should build a permanent joint forces command](https://asiatimes.com/2026/12/south-korea-should-build-a-permanent-joint-forces-command/)
-*Asia Times* - Dec 16, 01:27 IST (iso: 2026-12-15T19:57:53+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/news-p.v1.20260528.d0c368c9ac4b4983b84559929c2696cc_P1.jpg -->
-
-South Korea needs a permanent joint forces command to handle gray-zone threats. North Korean drones, balloons, and GPS jamming require rapid cross-domain responses. Current structures struggle with these immediate provocations. A unified command would streamline military coordination along the border. Originally published by Pacific Forum, this article is republished with permission. When North Korean unmanned aerial vehicles breach South Korean airspace or trash-carrying balloons drift across the Military Demarcation Line or Pyongyang conducts GPS jamming in the West Sea, Republic of Korea armed forces must execute rapid, cross-domain responses.
 
 ---
 
@@ -165,6 +159,12 @@ A UN inquiry found Russia committed persecution against Ukrainian children. Mosc
 ---
 
 ## Global / Multilateral
+
+### [‘Demonic activity is alive and well’: the exorcists of the Caribbean](https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession)
+*The Guardian* - Dec 17, 16:30 IST (iso: 2026-12-17T11:00:40+00:00)
+<!-- image: https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d -->
+
+In St Lucia, traditional beliefs coexist with Christianity, driving demand for spiritual deliverance. Fr Lambert St Rose’s rectory serves as a hub for exorcisms. People seek help from what they perceive as demonic oppression. Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possessionPerched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat.
 
 ### [Over 30,000 displaced in two weeks as violence grips the capital](https://news.un.org/feed/view/en/story/2026/12/1169018)
 *UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
