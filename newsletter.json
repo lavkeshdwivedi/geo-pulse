@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T14:43:23.533871+00:00",
+  "generated_at": "2026-12-17T19:27:38.371365+00:00",
   "article_count": 50,
-  "total_unique_count": 267,
+  "total_unique_count": 264,
   "digest": {
-    "en": "The EU fined TikTok two billion dollars for harming users while Maduro returned to US court to press his immunity claim. Canada’s spy chief linked Iran to synagogue attacks, and Zelenskyy accused Trump of taking Russia’s side.",
-    "hi": "नई दिल्ली में मोदी और जेलेंस्की की मुलाकात ने रूस-यूक्रेन युद्ध पर भारत का तीन सूत्रीय फॉर्मूला केंद्र बनाया। इसी घंटे अदन की खाड़ी में चीनी जहाज पर हमले ने क्षेत्रीय सुरक्षा को नया मोड़ दिया।"
+    "en": "Maduro’s lawyer asks a US judge to grant the ousted Venezuelan president immunity. Meanwhile, the Philippine senate convicts Sara Duterte, ending her 2028 presidential bid. These legal maneuvers reshape political futures in Caracas and Manila.",
+    "hi": "पुतिन ने नई परमाणु मिसाइलों और पनडुब्बियों का निर्माण घोषित किया, जिससे यूक्रेन में तनाव और गहरा हो रहा है। साथ ही अमेरिकी कांग्रेस ने ट्रंप का एपस्टीन फाइल्स पर वीटो खारिज कर दिया।"
   },
   "articles": [
     {
@@ -13,21 +13,81 @@
       "source": "International Crisis Group",
       "sources": [],
       "published_at": "Jueves, Diciembre 3, 2026 - 15:58",
-      "image_url": "https://images.pexels.com/photos/12774460/pexels-photo-12774460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "image_url": "https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "summary": "Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
     },
     {
-      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
       "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
       "source": "The Guardian",
       "sources": [],
-      "published_at": "2026-12-17T13:24:54+00:00",
+      "published_at": "2026-12-17T17:52:54+00:00",
       "image_url": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e",
       "summary": "Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.",
       "region": "Americas",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir",
+      "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-17T17:24:01+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/afuegs/article71828463.ece/alternates/LANDSCAPE_1200/HXjPgs2bcAATfOF.jpg",
+      "summary": "Bangladesh’s acting foreign minister Kobir confirmed Dhaka and Delhi are negotiating Tarique Rahman’s visit to India. The talks emerged as New Delhi hosted Bangladesh’s health minister for a World Health Organisation forum. The diplomatic engagement signals a thaw in bilateral relations following recent political shifts in Dhaka. Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+      "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-17T16:38:44+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608",
+      "summary": "Canadian Prime Minister Mark Carney received a C$100 fine for failing to disclose his friendship with a Telesat executive. The satellite firm secured a major Arctic contract with the government. Carney maintained he had no role in the decision. Opposition leaders dismissed the penalty as trivial. Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company.",
+      "region": "Americas",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-17T15:09:39+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc",
+      "summary": "The Philippine Senate convicted Vice President Sara Duterte of accumulating unexplained wealth. The 15 to 5 vote removes her from office and bars her 2028 presidential bid. Thousands of riot police deployed to manage opposing crowds gathered for the verdict. Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo DutertePhilippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "PM Modi departs for Delhi after concluding four-nation tour",
+      "url": "https://www.thehindu.com/news/national/pm-modi-departs-for-delhi-after-concluding-four-nation-tour/article71827809.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-17T14:46:26+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/w8itsy/article71827832.ece/alternates/LANDSCAPE_1200/20261217516L.jpg",
+      "summary": "Prime Minister Modi returned to Delhi after concluding a four-nation tour. During the trip, India and the European Union signed a trade pact. The agreement will slash tariffs on 99% of Indian exports to the EU. It also reduces duties on over 96% of EU shipments to India. During PM Modi's tour to Belgium, India and the European Union signed a landmark trade pact, which is set to slash tariffs on 99% of Indian exports to the EU and over 96% of EU shipments to India, according to officials.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Hong Kong twin education shocks reveal region-wide tech-risk gap",
+      "url": "https://asiatimes.com/2026/12/hong-kong-twin-education-shocks-reveal-region-wide-tech-risk-gap/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-17T14:04:48+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/41dce50e-fb00-4718-af1f-73696f4fd3cd_4dd72603-copy-scaled.jpg",
+      "summary": "Hong Kong’s education sector faced two major institutional shocks within seventy-two hours. A cyberattack exposed student records across roughly 50 schools on the eClass platform. Simultaneously, the city’s leading university had to account for significant financial irregularities. Both incidents highlight a systemic gap in regional tech risk management. In the span of seventy-two hours this week, Hong Kong’s education sector was subjected to two separate institutional shocks that point to the same underlying systemic defect.",
+      "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
     },
@@ -44,14 +104,14 @@
       "translations": {}
     },
     {
-      "title": "EU fines TikTok US$2 billion for 'harmful impact' on users",
-      "url": "https://www.channelnewsasia.com/world/eu-fines-tiktok-harmful-impact-6723076",
-      "source": "Channel News Asia",
+      "title": "From Golan to Gaza, Middle East remains on edge",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+      "source": "UN News",
       "sources": [],
-      "published_at": "2026-12-17T11:58:27+00:00",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--oqKol7Hj--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-13T010130Z_1_LYNXNPEMAC02G_RTROPTP_3_SOCIAL-MEDIA-SPAIN-TIKTOK.JPG?itok=LXj9YsRw",
-      "summary": "The European Union fined TikTok two billion dollars. This is the largest penalty under the Digital Services Act. The company must pay within three months. TikTok has until late May 2027 to implement corrective measures for user harm. The fine is the largest ever imposed under the EU's Digital Services Act (DSA). TikTok must pay the fine within three months and has until late May 2027 to lay out the measures it will take to address the violations.",
-      "region": "World",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg",
+      "summary": "The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.",
+      "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
     },
@@ -68,18 +128,6 @@
       "translations": {}
     },
     {
-      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-17T11:00:40+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d",
-      "summary": "Fr Lambert St Rose’s rectory in Castries serves as an exorcism site. Traditional beliefs blend with Christianity in the Caribbean. People seek deliverance from spiritual oppression. The practice remains widespread despite modern religious structures. Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possessionPerched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat.",
-      "region": "Global / Multilateral",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "'Will I Make It?' For Zaporizhzhya Residents, Public Transport Now Carries Risk Of Russian Strikes",
       "url": "https://www.rferl.org/a/ukraine-war-zaporizhzhya-transport-bus-russian-strikes/33922581.html",
       "source": "Radio Free Europe / Liberty",
@@ -87,30 +135,6 @@
       "published_at": "2026-12-17T10:54:03+00:00",
       "image_url": "https://gdb.rferl.org/018f7096-47cb-4b74-2e9d-08df3ee80755_cx3_cy3_cw96_w1200_h630.jpg",
       "summary": "Russian strikes on Zaporizhzhya public transport killed 27 people this month. Two bus attacks in a single day forced residents to weigh daily commutes against the risk of death. The city’s transit network now operates under constant threat from Russian military targets. Residents of Zaporizhzhya are trying to keep up their daily routines as Russian attacks threaten bridges and public transport.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-17T10:38:15+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc",
-      "summary": "The Philippine Senate convicted Vice President Sara Duterte of accumulating unexplained wealth. The 15 to 5 vote removes her from office and bars her 2028 presidential bid. Thousands of riot police deployed to manage opposing crowds gathered for the verdict. Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo DutertePhilippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Trump ‘taking Russia’s side’: Zelenskyy",
-      "url": "https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-17T08:02:24+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/691oty/article71826288.ece/alternates/LANDSCAPE_1200/image%202.jpeg",
-      "summary": "President Zelenskyy accused Donald Trump of taking Russia’s side. The comment followed Trump’s G20 remarks in Miami questioning Ukraine’s desire for a deal. Trump suggested Zelenskyy was not ready to end the conflict that began with Russia’s 2022 invasion. The statement came after Trump said at the G20 in Miami that he did not believe the Ukrainian President wanted to make a deal to end the conflict, which began with Russia’s full-scale invasion in 2022.",
       "region": "Europe & Russia",
       "language": "en",
       "translations": {}
@@ -284,28 +308,202 @@
       "translations": {}
     },
     {
-      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-      "source": "UN News",
+      "title": "जेकेटीपीओ की ओर से 105 उत्पादों की पांचवीं प्रदर्शनी आज से, घाटी के बाजार पहुंचेंगे 10 देशों के",
+      "url": "https://www.amarujala.com/jammu/jammu-jktpo-s-fifth-exhibition-featuring-105-products-begins-today-2026-12-18",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Kenya-IGF-01.jpg/image560x340cropped.jpg",
-      "summary": "The UN chief warned that artificial intelligence is outpacing existing regulatory frameworks. Leaders gathered in Nairobi to discuss building a resilient digital future. The forum addresses the dual promise and threat posed by rapid AI advancement to global internet governance. The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
+      "published_at": "2026-12-18T07:10:21+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/1_ea8e504009b855f93215294d8de630ff.jpeg?w=1200&dpr=1.0",
+      "summary": "जम्मू-कश्मीर ट्रेड प्रमोशन ऑर्गेनाइजेशन ने कला केंद्र जम्मू में पांचवीं इंटरनेशनल बायर-सेलर मीट शुरू की। इसमें 105 पारंपरिक उत्पादों की प्रदर्शनी होगी। लक्ष्य 10 देशों के बाजारों में स्थानीय हस्तशिल्प को पहुंचाना है। प्रदेश की पारंपरिक कला, हथकरघा और हस्तशिल्प उत्पादों को अंतरराष्ट्रीय बाजार में पहचान दिलाने के लिए जम्मू-कश्मीर ट्रेड प्रमोशन ऑर्गेनाइजेशन (जेकेटीपीओ) की पांचवीं इंटरनेशनल बायर-सेलर मीट शुक्रवार से कला केंद्र जम्मू में शुरू होगी।",
+      "region": "Global / Multilateral",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जेकेटीपीओ की ओर से 105 उत्पादों की पांचवीं प्रदर्शनी आज से, घाटी के बाजार पहुंचेंगे 10 देशों के",
+          "summary": "जम्मू-कश्मीर ट्रेड प्रमोशन ऑर्गेनाइजेशन ने कला केंद्र जम्मू में पांचवीं इंटरनेशनल बायर-सेलर मीट शुरू की। इसमें 105 पारंपरिक उत्पादों की प्रदर्शनी होगी। लक्ष्य 10 देशों के बाजारों में स्थानीय हस्तशिल्प को पहुंचाना है। प्रदेश की पारंपरिक कला, हथकरघा और हस्तशिल्प उत्पादों को अंतरराष्ट्रीय बाजार में पहचान दिलाने के लिए जम्मू-कश्मीर ट्रेड प्रमोशन ऑर्गेनाइजेशन (जेकेटीपीओ) की पांचवीं इंटरनेशनल बायर-सेलर मीट शुक्रवार से कला केंद्र जम्मू में शुरू होगी।",
+          "region": "वैश्विक / बहुपक्षीय"
+        }
+      }
     },
     {
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "source": "The Guardian",
+      "title": "फडणवीस सरकार के किसान राहत पैकेज को दीपके ने बताया नाकाफी, कहा- 2 हजार रुपये में परिवार कैसे चलेगा",
+      "url": "https://www.amarujala.com/india-news/abhijit-dipke-slams-maharashtra-govt-s-relief-package-for-farmers-calls-it-meagre-not-realistic-2026-12-18",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-15T05:00:12+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b",
-      "summary": "Physicians for Human Rights reported over ninety thousand cases of sexual violence in the Democratic Republic of Congo in 2025. Mass rapes are rising while clinics face direct targeting. Survivors struggle to access medical help as violence continues to surge. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.",
+      "published_at": "2026-12-18T06:46:11+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/dipke-slams-maharashtra-govts-relief-package-for-farmers-calls-it-meagre-not-realistic_896e82d6a93946abdbf66e541580d606.jpeg?w=1200&dpr=1.0",
+      "summary": "महाराष्ट्र के विपक्षी नेता अभिजीत दीपके ने फडणवीस सरकार के किसान राहत पैकेज को अपर्याप्त बताया। उन्होंने कहा कि 2000 रुपये में परिवार का गुजारा संभव नहीं है। पैकेज को न्यायसंगत नहीं माना गया। फडणवीस सरकार के किसान राहत पैकेज को दीपके ने बताया नाकाफी, कहा- 2 हजार रुपये में परिवार कैसे चलेगा।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "फडणवीस सरकार के किसान राहत पैकेज को दीपके ने बताया नाकाफी, कहा- 2 हजार रुपये में परिवार कैसे चलेगा",
+          "summary": "महाराष्ट्र के विपक्षी नेता अभिजीत दीपके ने फडणवीस सरकार के किसान राहत पैकेज को अपर्याप्त बताया। उन्होंने कहा कि 2000 रुपये में परिवार का गुजारा संभव नहीं है। पैकेज को न्यायसंगत नहीं माना गया। फडणवीस सरकार के किसान राहत पैकेज को दीपके ने बताया नाकाफी, कहा- 2 हजार रुपये में परिवार कैसे चलेगा।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "रूस बनाएगा नई परमाणु मिसाइलें और पनडुब्बियां: राष्ट्रपति पुतिन का एलान; यूक्रेन में कैसे मिलेगी",
+      "url": "https://www.amarujala.com/world/putin-outlines-ambitious-military-modernisation-plans-vows-to-achieve-goals-in-ukraine-2026-12-18",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T06:46:06+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/nprsa-ka-rashhatarapata-valthamara-patana_f03d26caf34d0192834afd1fcd799ee0.jpeg?w=1200&dpr=1.0",
+      "summary": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने नई परमाणु मिसाइलों और पनडुब्बियों के निर्माण का ऐलान किया। यह कदम यूक्रेन युद्ध में रूसी सैन्य क्षमता को बढ़ाने के लिए उठाया गया है। रूस बनाएगा नई परमाणु मिसाइलें और पनडुब्बियां: राष्ट्रपति पुतिन का एलान; यूक्रेन में कैसे मिलेगी बढ़त?",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "रूस बनाएगा नई परमाणु मिसाइलें और पनडुब्बियां: राष्ट्रपति पुतिन का एलान; यूक्रेन में कैसे मिलेगी",
+          "summary": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने नई परमाणु मिसाइलों और पनडुब्बियों के निर्माण का ऐलान किया। यह कदम यूक्रेन युद्ध में रूसी सैन्य क्षमता को बढ़ाने के लिए उठाया गया है। रूस बनाएगा नई परमाणु मिसाइलें और पनडुब्बियां: राष्ट्रपति पुतिन का एलान; यूक्रेन में कैसे मिलेगी बढ़त?",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "बिल्सी कृषि सेवा केंद्र में डकैती की कोशिश, छह नकाबपोश बदमाशों से भिड़ा व्यापारी; फायरिंग और हाथापाई",
+      "url": "https://www.amarujala.com/uttar-pradesh/budaun/budaun-attempted-robbery-at-bilsi-agricultural-service-centre-2026-12-18",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T06:45:42+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/1_be1ebef37ad7a16506af54c89e34c6d4.jpeg?w=1200&dpr=1.0",
+      "summary": "बिल्सी नगर में अजीत कृषि सेवा केंद्र पर छह नकाबपोश बदमाशों ने डकैती का प्रयास किया। व्यापारी ने उनसे भिड़ंत की जिसमें फायरिंग और हाथापाई हुई। घटना बृहस्पतिवार रात नौ बजकर नौ मिनट पर हुई। बिल्सी नगर के मुख्य बाजार में पंजाब नेशनल बैंक के सामने स्थित अजीत कृषि सेवा केंद्र पर बृहस्पतिवार रात 9 बजकर 9 मिनट पर छह हथियारबंद नकाबपोश बदमाशों ने तमंचों के बल पर डकैती का प्रयास किया।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बिल्सी कृषि सेवा केंद्र में डकैती की कोशिश, छह नकाबपोश बदमाशों से भिड़ा व्यापारी; फायरिंग और हाथापाई",
+          "summary": "बिल्सी नगर में अजीत कृषि सेवा केंद्र पर छह नकाबपोश बदमाशों ने डकैती का प्रयास किया। व्यापारी ने उनसे भिड़ंत की जिसमें फायरिंग और हाथापाई हुई। घटना बृहस्पतिवार रात नौ बजकर नौ मिनट पर हुई। बिल्सी नगर के मुख्य बाजार में पंजाब नेशनल बैंक के सामने स्थित अजीत कृषि सेवा केंद्र पर बृहस्पतिवार रात 9 बजकर 9 मिनट पर छह हथियारबंद नकाबपोश बदमाशों ने तमंचों के बल पर डकैती का प्रयास किया।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "अमेरिकी आर्मी पर गिरने वाली है बहुत बड़ी गाज? 200 सैनिक कर रहे भागने की तैयारी, मीनाब स्कूल का",
+      "url": "https://hindi.news18.com/world/america-us-air-force-officer-discharged-as-conscientious-objector-over-iran-war-and-minab-school-strike-as-200-plus-troops-seek-exit-11065676.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T18:28:04+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/US-Air-Force-Officer-Discharged-as-Conscientious-Objector-Over-Iran-War-and-Minab-School-Strike-2026-12-1c443801dbadc14d0f57c70059d9f814-1200x800.jpg",
+      "summary": "ईरान युद्ध के दौरान मीनाब स्कूल पर हमले के बाद अमेरिकी सेना में असंतोष बढ़ा है। सेकंड लेफ्टिनेंट अलेजांद्रो मुनिज ने नैतिक कारणों से सेना छोड़ दी। वे ऐसे पहले अफसर हैं जिन्होंने इस वजह से इस्तीफा दिया। ईरान के साथ चल रही जंग ने अमेरिकी सेना के अंदर खलबली मचा दी है. इसकी बड़ी वजह 28 फरवरी को मीनाब शहर के एक गर्ल्स स्कूल पर हुआ हमला है.",
       "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अमेरिकी आर्मी पर गिरने वाली है बहुत बड़ी गाज? 200 सैनिक कर रहे भागने की तैयारी, मीनाब स्कूल का",
+          "summary": "ईरान युद्ध के दौरान मीनाब स्कूल पर हमले के बाद अमेरिकी सेना में असंतोष बढ़ा है। सेकंड लेफ्टिनेंट अलेजांद्रो मुनिज ने नैतिक कारणों से सेना छोड़ दी। वे ऐसे पहले अफसर हैं जिन्होंने इस वजह से इस्तीफा दिया। ईरान के साथ चल रही जंग ने अमेरिकी सेना के अंदर खलबली मचा दी है. इसकी बड़ी वजह 28 फरवरी को मीनाब शहर के एक गर्ल्स स्कूल पर हुआ हमला है.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "पहले लहरों पर सवारी, फिर 9500 KM की पटरी... चीन से मॉस्को जाएगी ये मालगाड़ी, कश्मीर-कन्याकुमारी से",
+      "url": "https://hindi.news18.com/world/china-china-to-moscow-freight-train-two-and-a-half-times-kashmir-kanyakumari-journey-first-sea-ferry-then-9500-km-rail-track-11065656.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T18:08:26+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/china-moscow-train-2026-12-55592d57db4267e7603c31998de34bc9-1200x800.jpg",
+      "summary": "चीन के हैनान से रूस के मॉस्को के लिए नई रेल-फेरी सेवा शुरू हुई है। यह 9,500 किलोमीटर का सफर पहले समुद्र पार फेरी और फिर रेल से होता है। इससे समुद्री सफर का समय 60 दिन से घटकर 28 दिन रह गया है। चीन के हैनान से रूस के मॉस्को के लिए नई रेल-फेरी मालगाड़ी सेवा शुरू हुई है.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पहले लहरों पर सवारी, फिर 9500 KM की पटरी... चीन से मॉस्को जाएगी ये मालगाड़ी, कश्मीर-कन्याकुमारी से",
+          "summary": "चीन के हैनान से रूस के मॉस्को के लिए नई रेल-फेरी सेवा शुरू हुई है। यह 9,500 किलोमीटर का सफर पहले समुद्र पार फेरी और फिर रेल से होता है। इससे समुद्री सफर का समय 60 दिन से घटकर 28 दिन रह गया है। चीन के हैनान से रूस के मॉस्को के लिए नई रेल-फेरी मालगाड़ी सेवा शुरू हुई है.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "अमेरिकी कांग्रेस ने ट्रंप को दिया डबल झटका- एपस्टीन फाइल्स पर वीटो खारिज, NVIDIA घोटाले में लुटनिक",
+      "url": "https://hindi.news18.com/world/america-us-congress-overrides-trump-epstein-files-veto-in-rare-bipartisan-rebuke-senators-grill-howard-lutnick-over-nvidia-ai-chips-sent-to-china-11065661.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T17:49:42+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/US-Congress-Overrides-Trump-Epstein-Files-Veto-Grill-Howard-Lutnick-2026-12-bb4125c72f36c7b4e601f34048bde426-1200x800.jpg",
+      "summary": "अमेरिकी कांग्रेस ने ट्रंप के एपस्टीन फाइल्स बिल पर वीटो को खारिज कर दिया। सीनेट में हॉवर्ड लुटनिक के खिलाफ भी प्रश्नचर्चा हुई। इसमें एनवीडिया चिप्स के चीन निर्यात का मुद्दा उठा। दोनों घटनाओं में ट्रंप के समर्थन का अभाव रहा। राष्ट्रपति डोनाल्ड ट्रंप के खिलाफ पूरी कांग्रेस खड़ी हो गई. इसमें उनकी अपनी पार्टी के सांसद भी शामिल थे.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अमेरिकी कांग्रेस ने ट्रंप को दिया डबल झटका- एपस्टीन फाइल्स पर वीटो खारिज, NVIDIA घोटाले में लुटनिक",
+          "summary": "अमेरिकी कांग्रेस ने ट्रंप के एपस्टीन फाइल्स बिल पर वीटो को खारिज कर दिया। सीनेट में हॉवर्ड लुटनिक के खिलाफ भी प्रश्नचर्चा हुई। इसमें एनवीडिया चिप्स के चीन निर्यात का मुद्दा उठा। दोनों घटनाओं में ट्रंप के समर्थन का अभाव रहा। राष्ट्रपति डोनाल्ड ट्रंप के खिलाफ पूरी कांग्रेस खड़ी हो गई. इसमें उनकी अपनी पार्टी के सांसद भी शामिल थे.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "60 साल के पिता ने पत्नी-बेटी को प्वाइंट ब्लैंक पर मारी गोली, फिर कर ली आत्महत्या, वजह जानकर सन्न रह",
+      "url": "https://hindi.news18.com/world/america-indian-origin-silicon-valley-dad-kills-wife-teen-daughter-shoot-himself-in-los-altos-39-crore-rupees-bungalow-faced-foreclosure-11065556.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T17:23:11+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/California-Murder-Suicide-2026-12-ac040f036f341647c3cd3d16f5a3ebbc-1200x800.jpg",
+      "summary": "सिलिकॉन वैली में संदीप देब ने अपनी पत्नी संध्या राव और 16 साल की बेटी केयोना को गोली मार दी। इसके बाद उन्होंने आत्महत्या कर ली। प्रॉपर्टी रिकॉर्ड्स की जांच में एक बड़ा खुलासा हुआ है। पड़ोसी इस जानकारी से हैरान हैं। सिलिकॉन वैली में एक भारतीय मूल का परिवार मर्डर-सुसाइड में खत्म हो गया है, सिर्फ एक बेटी बची है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "60 साल के पिता ने पत्नी-बेटी को प्वाइंट ब्लैंक पर मारी गोली, फिर कर ली आत्महत्या, वजह जानकर सन्न रह",
+          "summary": "सिलिकॉन वैली में संदीप देब ने अपनी पत्नी संध्या राव और 16 साल की बेटी केयोना को गोली मार दी। इसके बाद उन्होंने आत्महत्या कर ली। प्रॉपर्टी रिकॉर्ड्स की जांच में एक बड़ा खुलासा हुआ है। पड़ोसी इस जानकारी से हैरान हैं। सिलिकॉन वैली में एक भारतीय मूल का परिवार मर्डर-सुसाइड में खत्म हो गया है, सिर्फ एक बेटी बची है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "800 साल से सड़क के किनारे दबा था खजाना, कुत्ते ने सूंघ लिया और खोदने लगा मिट्टी, अंदर का नजारा देख",
+      "url": "https://hindi.news18.com/news/ajab-gajab/viral-dog-sniffs-out-800-year-old-medieval-silver-coin-hoard-in-poland-stunning-archaeologists-with-rare-13th-century-finds-11065519.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T16:36:53+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Gog-Found-Medieval-Silver-Coins-2026-12-3afd567745a4e8aee532dbf3e3cc25f7-1200x800.jpg",
+      "summary": "पोलैंड में एक कुत्ते ने 13वीं सदी का खजाना सूंघकर निकाला। यह खजाना 1241 के मंगोल हमले के बाद छिपाया गया था। रॉक्लॉ विश्वविद्यालय ने इसे 100 साल की सबसे बड़ी खोज बताया। वैज्ञानिक इस पुराने खजाने की स्थिति पर हैरान हैं। दक्षिण-पश्चिमी पोलैंड में एक कुत्ते करीब 800 साल पुराना खजाना सूंघ लिया. फिर पंजों से मिट्टी खोदकर कुछ ऐसा निकाल दिया, जिसे देखकर वैज्ञानिक भी हैरान रह गए.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "800 साल से सड़क के किनारे दबा था खजाना, कुत्ते ने सूंघ लिया और खोदने लगा मिट्टी, अंदर का नजारा देख",
+          "summary": "पोलैंड में एक कुत्ते ने 13वीं सदी का खजाना सूंघकर निकाला। यह खजाना 1241 के मंगोल हमले के बाद छिपाया गया था। रॉक्लॉ विश्वविद्यालय ने इसे 100 साल की सबसे बड़ी खोज बताया। वैज्ञानिक इस पुराने खजाने की स्थिति पर हैरान हैं। दक्षिण-पश्चिमी पोलैंड में एक कुत्ते करीब 800 साल पुराना खजाना सूंघ लिया. फिर पंजों से मिट्टी खोदकर कुछ ऐसा निकाल दिया, जिसे देखकर वैज्ञानिक भी हैरान रह गए.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "US आर्मी का सबसे पावरफुल अफसर बनने वाला था ये शख्स, एक ड्रोन ने छीन लिया प्रमोशन, कौन हैं",
+      "url": "https://hindi.news18.com/world/america-iran-war-fallout-stalls-lt-gen-patrick-frank-promotion-as-senate-blocks-trump-northern-command-nominee-over-kuwait-drone-strike-11065378.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T15:34:18+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Iran-War-Fallout-Stalls-Lt-Gen-Patrick-Frank-Promotion-2026-12-52a612bd19f360ccee62851238536e3f-1200x800.jpg",
+      "summary": "अमेरिकी सीनेट ने लेफ्टिनेंट जनरल पैट्रिक फ्रैंक के प्रमोशन पर वोटिंग रोक दी। ट्रंप ने उन्हें यूएस नॉर्दर्न कमांड के चीफ बनाने के लिए चुना था। कुवैत में ईरानी ड्रोन हमले में छह सैनिकों की मौत के बाद सुनवाई रुकी। फ्रैंक का पदोन्नति प्रक्रिया अब अटकी हुई है। ईरान युद्ध के बीच अमेरिकी सेना के बड़े अफसर लेफ्टिनेंट जनरल पैट्रिक फ्रैंक का प्रमोशन रुक गया है.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "US आर्मी का सबसे पावरफुल अफसर बनने वाला था ये शख्स, एक ड्रोन ने छीन लिया प्रमोशन, कौन हैं",
+          "summary": "अमेरिकी सीनेट ने लेफ्टिनेंट जनरल पैट्रिक फ्रैंक के प्रमोशन पर वोटिंग रोक दी। ट्रंप ने उन्हें यूएस नॉर्दर्न कमांड के चीफ बनाने के लिए चुना था। कुवैत में ईरानी ड्रोन हमले में छह सैनिकों की मौत के बाद सुनवाई रुकी। फ्रैंक का पदोन्नति प्रक्रिया अब अटकी हुई है। ईरान युद्ध के बीच अमेरिकी सेना के बड़े अफसर लेफ्टिनेंट जनरल पैट्रिक फ्रैंक का प्रमोशन रुक गया है.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "ब्रिटेन में 700 साल पुरानी परंपरा खत्म होगी? 800+ सदस्यों वाले हाउस ऑफ लॉर्ड्स की जगह चुनकर आएगी नई",
+      "url": "https://hindi.news18.com/world/britain-uk-pm-andy-burnham-plan-to-abolish-700-year-house-of-lords-new-elected-senate-11065421.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T15:33:08+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Britain-Parliament-N-2026-12-ec47045d7c8876c797dc5755c56e9b5e-1200x800.jpg",
+      "summary": "ब्रिटेन के प्रधानमंत्री एंडी बर्नहम ने 700 साल पुराने हाउस ऑफ लॉर्ड्स को समाप्त करने का प्रस्ताव रखा है। इसकी जगह चुना हुआ 'सीनेट ऑफ द नेशंस एंड रीजंस' बनाया जाएगा। यह बदलाव 2029 के आम चुनाव के बाद लागू होगा। सरकार का यह फैसला सत्ता के विकेंद्रीकरण का हिस्सा है। ब्रिटेन के प्रधानमंत्री एंडी बर्नहम ने 700 साल पुराने हाउस ऑफ लॉर्ड्स को खत्म कर उसकी जगह चुना हुआ 'सीनेट ऑफ द नेशंस एंड रीजंस' बनाने का प्रस्ताव दिया है.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ब्रिटेन में 700 साल पुरानी परंपरा खत्म होगी? 800+ सदस्यों वाले हाउस ऑफ लॉर्ड्स की जगह चुनकर आएगी नई",
+          "summary": "ब्रिटेन के प्रधानमंत्री एंडी बर्नहम ने 700 साल पुराने हाउस ऑफ लॉर्ड्स को समाप्त करने का प्रस्ताव रखा है। इसकी जगह चुना हुआ 'सीनेट ऑफ द नेशंस एंड रीजंस' बनाया जाएगा। यह बदलाव 2029 के आम चुनाव के बाद लागू होगा। सरकार का यह फैसला सत्ता के विकेंद्रीकरण का हिस्सा है। ब्रिटेन के प्रधानमंत्री एंडी बर्नहम ने 700 साल पुराने हाउस ऑफ लॉर्ड्स को खत्म कर उसकी जगह चुना हुआ 'सीनेट ऑफ द नेशंस एंड रीजंस' बनाने का प्रस्ताव दिया है.",
+          "region": "यूरोप और रूस"
+        }
+      }
     },
     {
       "title": "भारत बॉर्डर पर बांग्लादेश की किलेबंदी...रेत की बोरियों से बनाई दीवारें, शेख हसीना के लौटने से पहले",
@@ -556,204 +754,6 @@
           "title": "SIR पर सवाल के बीच CEC ज्ञानेश कुमार बोले, 'जिन लोंगो के नाम हटाए जाते हैं, उनकी...'",
           "summary": "CEC ज्ञानेश कुमार ने SIR में नाम हटाने के आरोपों का जवाब दिया। उन्होंने बताया कि बूथ लेवल ऑफिसर्स फॉर्म भरवाते हैं। तैयार सूची राजनीतिक दलों के एजेंटों को दी जाती है। यह प्रक्रिया पारदर्शी है और तैयारियों की समीक्षा जारी है। मुख्य चुनाव आयुक्त (सीईसी) ज्ञानेश कुमार इन दिनों विधानसभा चुनाव की तैयारियों में जुटे हैं. उन्होंने आज उत्तराखंड विधानसभा चुनाव की तैयारियों की समीक्षा की.",
           "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "भारत-EU के बीच सिर्फ FTA नहीं, 'ऑपरेशन अटलांटा' पर भी सहमति, चीन-पाकिस्तान पर कसेंगे नकेल",
-      "url": "https://hindi.news18.com/world/europe-india-european-union-agreement-over-naval-co-operation-operation-atlanta-what-it-means-ws-l-11064105.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-17T07:28:04+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/eu-india-2026-12-eece6c881aa7e1670fe7a693a8e36c71-1200x800.jpg",
-      "summary": "भारत और यूरोपीय संघ ने हिंद महासागर में चीन और पाकिस्तान की गतिविधियों पर नजर रखने के लिए नौसैनिक सहयोग समझौते पर हस्ताक्षर किए। यह कदम क्षेत्रीय सुरक्षा स्थिति को प्रभावित करता है। India-EU Naval Co-operation Benefits: भारत और यूरोपीय संघ के बीच मदर ऑफ ऑल डील्स पर दस्तखत करते ही एक ऐतिहासिक समझौता हुआ है. इसके साथ ही दोनों देशों के बीच एक ऐसे को-ऑपरेशन पर भी नजरें हैं, जो पड़ोसी देश चीन और पाकिस्तान की हिंद महासागर की गतिविधियों को लेकर अहम है.",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भारत-EU के बीच सिर्फ FTA नहीं, 'ऑपरेशन अटलांटा' पर भी सहमति, चीन-पाकिस्तान पर कसेंगे नकेल",
-          "summary": "भारत और यूरोपीय संघ ने हिंद महासागर में चीन और पाकिस्तान की गतिविधियों पर नजर रखने के लिए नौसैनिक सहयोग समझौते पर हस्ताक्षर किए। यह कदम क्षेत्रीय सुरक्षा स्थिति को प्रभावित करता है। India-EU Naval Co-operation Benefits: भारत और यूरोपीय संघ के बीच मदर ऑफ ऑल डील्स पर दस्तखत करते ही एक ऐतिहासिक समझौता हुआ है. इसके साथ ही दोनों देशों के बीच एक ऐसे को-ऑपरेशन पर भी नजरें हैं, जो पड़ोसी देश चीन और पाकिस्तान की हिंद महासागर की गतिविधियों को लेकर अहम है.",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "तमिलनाडु में विधायकों को स्कॉर्पियो, DMK ने बताया फिजूलखर्ची, CM विजय ने क्या कहा?",
-      "url": "https://www.abplive.com/news/india/tamil-nadu-cm-joseph-vijay-suv-mahindra-scorpio-to-mlas-dmk-and-aiadmk-oppose-3228271",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-17T07:27:29+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/b40b7220e944d4fd2855298859e4ec8f1797503196923124_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "तमिलनाडु CM विजय ने विधायकों को 123 स्कॉर्पियो SUV दीं। TVK ने इसे जनसेवा में सुधार और भ्रष्टाचार में कमी का कारण बताया। DMK ने लगभग 10 लाख करोड़ रुपये के कर्ज के बीच इसे फिजूलखर्ची करार दिया। तमिलनाडु के मुख्यमंत्री जोसेफ विजय ने गुरुवार को विधायकों को 123 SUV (महिंद्रा स्कॉर्पियो) सौंपीं. TVK ने इस कदम का बचाव करते हुए कहा कि इससे विधायकों को जनता की बेहतर सेवा करने में मदद मिलेगी और भ्रष्टाचार कम होगा.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "तमिलनाडु में विधायकों को स्कॉर्पियो, DMK ने बताया फिजूलखर्ची, CM विजय ने क्या कहा?",
-          "summary": "तमिलनाडु CM विजय ने विधायकों को 123 स्कॉर्पियो SUV दीं। TVK ने इसे जनसेवा में सुधार और भ्रष्टाचार में कमी का कारण बताया। DMK ने लगभग 10 लाख करोड़ रुपये के कर्ज के बीच इसे फिजूलखर्ची करार दिया। तमिलनाडु के मुख्यमंत्री जोसेफ विजय ने गुरुवार को विधायकों को 123 SUV (महिंद्रा स्कॉर्पियो) सौंपीं. TVK ने इस कदम का बचाव करते हुए कहा कि इससे विधायकों को जनता की बेहतर सेवा करने में मदद मिलेगी और भ्रष्टाचार कम होगा.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "कोलकाता की शिपिंग कॉर्पोरेशन बिल्डिंग में लगी भीषण आग, 1 की मौत, 3 को किया रेस्क्यू",
-      "url": "https://www.abplive.com/news/india/kolkata-shipping-corporation-of-india-building-major-fire-breaks-out-1-dead-3228284",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-17T07:26:44+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/f024724c3c0b2fc49c472bd7454a97911797492842047355_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "कोलकाता की 13 स्ट्रैंड रोड स्थित शिपिंग कॉर्पोरेशन बिल्डिंग में गुरुवार सुबह भीषण आग लग गई। इस हादसे में एक व्यक्ति की मौत हो गई और तीन लोगों को सुरक्षित बाहर निकाला गया। बिल्डिंग में पश्चिम बंगाल के मुख्य निर्वाचन अधिकारी का कार्यालय भी स्थित है। कोलकाता में शिपिंग कॉर्पोरेशन की बिल्डिंग (13 स्ट्रैंड रोड) में आग लग गई है.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कोलकाता की शिपिंग कॉर्पोरेशन बिल्डिंग में लगी भीषण आग, 1 की मौत, 3 को किया रेस्क्यू",
-          "summary": "कोलकाता की 13 स्ट्रैंड रोड स्थित शिपिंग कॉर्पोरेशन बिल्डिंग में गुरुवार सुबह भीषण आग लग गई। इस हादसे में एक व्यक्ति की मौत हो गई और तीन लोगों को सुरक्षित बाहर निकाला गया। बिल्डिंग में पश्चिम बंगाल के मुख्य निर्वाचन अधिकारी का कार्यालय भी स्थित है। कोलकाता में शिपिंग कॉर्पोरेशन की बिल्डिंग (13 स्ट्रैंड रोड) में आग लग गई है.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "सुप्रीम कोर्ट कॉलेजियम का बड़ा फैसला, इलाहाबाद हाईकोर्ट के लिए 15 नामों की सिफारिश",
-      "url": "https://www.abplive.com/news/india/allahabad-high-court-15-judges-supreme-court-collegium-approved-3228277",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-17T07:19:20+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/b9ec872f6df814284a70da5ddb23683f1797491722649355_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "सुप्रीम कोर्ट कॉलेजियम ने इलाहाबाद हाईकोर्ट में न्यायाधीशों की नियुक्ति हेतु 15 अधिवक्ताओं के नामों की सिफारिश की है। यह फैसला उत्तर प्रदेश की न्यायिक व्यवस्था को बेहतर बनाने के उद्देश्य से लिया गया है। सभी 15 नामों पर कॉलेजियम की बैठक में सहमति बनी है। उत्तर प्रदेश की न्यायिक व्यवस्था को बेहतर बनाने के लिए सु्प्रीम कोर्ट ने एक बड़ा कदम उठाया है.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सुप्रीम कोर्ट कॉलेजियम का बड़ा फैसला, इलाहाबाद हाईकोर्ट के लिए 15 नामों की सिफारिश",
-          "summary": "सुप्रीम कोर्ट कॉलेजियम ने इलाहाबाद हाईकोर्ट में न्यायाधीशों की नियुक्ति हेतु 15 अधिवक्ताओं के नामों की सिफारिश की है। यह फैसला उत्तर प्रदेश की न्यायिक व्यवस्था को बेहतर बनाने के उद्देश्य से लिया गया है। सभी 15 नामों पर कॉलेजियम की बैठक में सहमति बनी है। उत्तर प्रदेश की न्यायिक व्यवस्था को बेहतर बनाने के लिए सु्प्रीम कोर्ट ने एक बड़ा कदम उठाया है.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "ब्राजील के विरोध के बीच घोषणापत्र पर लगी मुहर, बिना सर्वसम्मति के जारी किया गया",
-      "url": "https://www.amarujala.com/world/g20-miami-declaration-issued-without-consensus-19-members-back-us-led-business-agenda-2026-12-17",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-17T07:12:33+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/16/g20-leaders-summit-live-donald-trump-pm-modi-xi-jinping-mark-carney-and-other-world-leaders-in-m_ddd422d5cf4e4256a7f0d2c13045c10d.gif?w=1200&dpr=1.0",
-      "summary": "ब्राजील के विरोध के बावजूद 19 सदस्यों के समर्थन से जी20 मियामी घोषणापत्र जारी हो गया। सर्वसम्मति के बिना यह फैसला लिया गया। ब्राजील के विरोध के बीच घोषणापत्र पर लगी मुहर, बिना सर्वसम्मति के जारी किया गया।",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ब्राजील के विरोध के बीच घोषणापत्र पर लगी मुहर, बिना सर्वसम्मति के जारी किया गया",
-          "summary": "ब्राजील के विरोध के बावजूद 19 सदस्यों के समर्थन से जी20 मियामी घोषणापत्र जारी हो गया। सर्वसम्मति के बिना यह फैसला लिया गया। ब्राजील के विरोध के बीच घोषणापत्र पर लगी मुहर, बिना सर्वसम्मति के जारी किया गया।",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "शराब से कोकीन तक, देश में नशे का कितना बड़ा जाल? जनवरी से शुरू होगा मेगा सर्वे",
-      "url": "https://www.abplive.com/news/india/alcohol-to-cocaine-how-widespread-is-drug-use-in-india-mega-survey-to-begin-in-january-2027-3228264",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-17T06:47:07+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/16062bbefe4ba1dcd05369aad9d839441797489873284130_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "भारत में मादक पदार्थों के सेवन का आकलन करने हेतु जनवरी 2027 तक राष्ट्रीय सर्वे शुरू होगा। इस सर्वे में देशभर के लगभग 20 लाख लोगों को शामिल किया जाएगा। पांच राज्यों में विधानसभा चुनावों के कारण फील्डवर्क चुनाव के बाद कराया जाएगा। भारत में मादक पदार्थों के सेवन और उससे जुड़ी समस्याओं का आकलन करने के लिए अब तक का सबसे बड़ा राष्ट्रीय सर्वे जनवरी 2027 तक शुरू होने की उम्मीद है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शराब से कोकीन तक, देश में नशे का कितना बड़ा जाल? जनवरी से शुरू होगा मेगा सर्वे",
-          "summary": "भारत में मादक पदार्थों के सेवन का आकलन करने हेतु जनवरी 2027 तक राष्ट्रीय सर्वे शुरू होगा। इस सर्वे में देशभर के लगभग 20 लाख लोगों को शामिल किया जाएगा। पांच राज्यों में विधानसभा चुनावों के कारण फील्डवर्क चुनाव के बाद कराया जाएगा। भारत में मादक पदार्थों के सेवन और उससे जुड़ी समस्याओं का आकलन करने के लिए अब तक का सबसे बड़ा राष्ट्रीय सर्वे जनवरी 2027 तक शुरू होने की उम्मीद है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "बेल्जियम के पीएम वेवर की खत्‍म हुई उदासी, PM मोदी से मिल पूरा किया पुराना वादा, गिफ्ट किया चॉकलेट",
-      "url": "https://hindi.news18.com/news/nation/belgian-pm-bart-de-wever-fulfilled-promise-by-giving-pm-narendra-modi-chocolate-made-india-gate-11064023.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-17T06:46:59+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/India-Gate-2026-12-4ca6af821be73954a5caaea39e36402e-1200x800.jpg",
-      "summary": "बेल्जियम के पीएम बार्ट डी वेवर ने मोदी को चॉकलेट से बना इंडिया गेट गिफ्ट किया। यह तोहफा ब्रसेल्स में दिया गया। PM Modi Chocolate Gift: प्रधानमंत्री नरेंद्र मोदी को ब्रसेल्स में बेल्जियम के प्रधानमंत्री बार्ट डी वेवर ने एक खास गिफ्ट दिया है. यह गिफ्ट चॉकलेट से बना इंडिया गेट था, जिसे '#ChocolateIndiaGate' नाम दिया गया है. इस तोहफे के पीछे भी एक दिलचस्प कहानी है, जिसका सीधा संबंध बेल्जियम के प्रधानमंत्री वेवर से है.",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "बेल्जियम के पीएम वेवर की खत्‍म हुई उदासी, PM मोदी से मिल पूरा किया पुराना वादा, गिफ्ट किया चॉकलेट",
-          "summary": "बेल्जियम के पीएम बार्ट डी वेवर ने मोदी को चॉकलेट से बना इंडिया गेट गिफ्ट किया। यह तोहफा ब्रसेल्स में दिया गया। PM Modi Chocolate Gift: प्रधानमंत्री नरेंद्र मोदी को ब्रसेल्स में बेल्जियम के प्रधानमंत्री बार्ट डी वेवर ने एक खास गिफ्ट दिया है. यह गिफ्ट चॉकलेट से बना इंडिया गेट था, जिसे '#ChocolateIndiaGate' नाम दिया गया है. इस तोहफे के पीछे भी एक दिलचस्प कहानी है, जिसका सीधा संबंध बेल्जियम के प्रधानमंत्री वेवर से है.",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "बंगाल खदान हादसे में 33 मजदूरों की मौत पर बोले राहुल गांधी- 'उनकी जान इतनी सस्ती क्यों?'",
-      "url": "https://www.abplive.com/news/india/bengal-coal-mine-tragedy-rahul-gandhi-question-on-safety-says-why-is-their-life-considered-cheap-3228259",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-17T06:40:43+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/72a8ae178dce9a3b9af26ef9db5e0eab1797488274167355_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "राहुल गांधी ने आसनसोल की चिनाकुड़ी कोयला खदान में हुए विस्फोट पर शोक जताया है। इस हादसे में 33 मजदूरों की मौत हो गई है। उन्होंने खदानों में मजदूरों की सुरक्षा पर सवाल उठाते हुए उनकी जान को सस्ता मानने की आलोचना की है। कांग्रेस नेता राहुल गांधी ने पश्चिम बंगाल के आसनसोल स्थित चिनाकुड़ी नंबर-3 कोयला खदान में हुए विस्फोट पर शोक जताया है.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "बंगाल खदान हादसे में 33 मजदूरों की मौत पर बोले राहुल गांधी- 'उनकी जान इतनी सस्ती क्यों?'",
-          "summary": "राहुल गांधी ने आसनसोल की चिनाकुड़ी कोयला खदान में हुए विस्फोट पर शोक जताया है। इस हादसे में 33 मजदूरों की मौत हो गई है। उन्होंने खदानों में मजदूरों की सुरक्षा पर सवाल उठाते हुए उनकी जान को सस्ता मानने की आलोचना की है। कांग्रेस नेता राहुल गांधी ने पश्चिम बंगाल के आसनसोल स्थित चिनाकुड़ी नंबर-3 कोयला खदान में हुए विस्फोट पर शोक जताया है.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "भारत-EU ट्रे़ड डील से कौन सा 90% सामान सस्ता होगा? चमड़ा, कपड़ा और गहने समेत लिस्ट में क्या",
-      "url": "https://www.abplive.com/news/world/india-eu-free-trade-deal-what-benefits-give-to-indian-market-g20-summit-modi-import-export-explained-3228252",
-      "source": "ABP Live (World)",
-      "sources": [],
-      "published_at": "2026-12-17T06:19:30+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/4ef9d132b48d742acd980c614f89ac9f17974879565511317_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "16 दिसंबर 2026 को ब्रसेल्स में पीयूष गोयल और मारोस शेफकोविच ने भारत-यूरोपीय यूनियन व्यापार समझौते पर हस्ताक्षर किए। इससे चमड़ा, कपड़ा और गहने समेत 90 प्रतिशत सामान सस्ता होने की उम्मीद है। ब्रसेल्स में 16 दिसंबर 2026 को वाणिज्य मंत्री पीयूष गोयल और EU ट्रेड कमिश्नर मारोस शेफकोविच ने एक समझौते पर साइन किए. तब एक ऐसा आर्थिक गठजोड़ बना, जिसकी तुलना दुनिया के किसी भी व्यापार समझौते से नहीं की जा सकती.",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भारत-EU ट्रे़ड डील से कौन सा 90% सामान सस्ता होगा? चमड़ा, कपड़ा और गहने समेत लिस्ट में क्या",
-          "summary": "16 दिसंबर 2026 को ब्रसेल्स में पीयूष गोयल और मारोस शेफकोविच ने भारत-यूरोपीय यूनियन व्यापार समझौते पर हस्ताक्षर किए। इससे चमड़ा, कपड़ा और गहने समेत 90 प्रतिशत सामान सस्ता होने की उम्मीद है। ब्रसेल्स में 16 दिसंबर 2026 को वाणिज्य मंत्री पीयूष गोयल और EU ट्रेड कमिश्नर मारोस शेफकोविच ने एक समझौते पर साइन किए. तब एक ऐसा आर्थिक गठजोड़ बना, जिसकी तुलना दुनिया के किसी भी व्यापार समझौते से नहीं की जा सकती.",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "'पहले भी वही चिंता और अब भी...', भारत-EU डील से आखिर खुश क्यों नहीं कांग्रेस?",
-      "url": "https://www.abplive.com/news/india/india-eu-fta-in-brussels-congress-jairam-ramesh-on-import-and-cbam-issues-3228244",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-17T06:12:15+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/f752133a286f5f018c7fe38c3d44fcfe17974872409021200_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "कांग्रेस ने भारत और यूरोपियन यूनियन के बीच हुए मुक्त व्यापार समझौते पर चिंता जताई है। पार्टी महासचिव जयराम रमेश ने कहा कि इस डील से भारत के व्यापार घाटे पर पड़ने वाले असर पर नजर रखना ज़रूरी है। भारत और यूरोपियन यूनियन (EU) के बीच हुए मुक्त व्यापार समझौते (FTA) पर कांग्रेस का रिएक्शन आया है. पार्टी महासचिव और सांसद जयराम रमेश ने इस पर पार्टी की चिंता सामने रखी है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'पहले भी वही चिंता और अब भी...', भारत-EU डील से आखिर खुश क्यों नहीं कांग्रेस?",
-          "summary": "कांग्रेस ने भारत और यूरोपियन यूनियन के बीच हुए मुक्त व्यापार समझौते पर चिंता जताई है। पार्टी महासचिव जयराम रमेश ने कहा कि इस डील से भारत के व्यापार घाटे पर पड़ने वाले असर पर नजर रखना ज़रूरी है। भारत और यूरोपियन यूनियन (EU) के बीच हुए मुक्त व्यापार समझौते (FTA) पर कांग्रेस का रिएक्शन आया है. पार्टी महासचिव और सांसद जयराम रमेश ने इस पर पार्टी की चिंता सामने रखी है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "सीरिया में नेपाली शांति सैनिकों पर हमला: चार की मौत, 11 घायल; पीएम बालेन शाह और विदेश मंत्री ने",
-      "url": "https://www.amarujala.com/world/nepalese-peacekeepers-attacked-in-syria-four-killed-11-injured-what-did-pm-balen-shah-and-foreign-minister-say-2026-12-17",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-17T06:10:43+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/shashara-khanal-vathasha-matara-napal_d5cb8f4baa08f93a82b1e34386fad247.jpeg?w=1200&dpr=1.0",
-      "summary": "सीरिया में नेपाली शांति सैनिकों पर हमले में चार की मौत हुई और 11 घायल हुए। प्रधानमंत्री बालेन शाह और विदेश मंत्री ने घटना पर प्रतिक्रिया दी। सीरिया में नेपाली शांति सैनिकों पर हमला: चार की मौत, 11 घायल; पीएम बालेन शाह और विदेश मंत्री ने।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सीरिया में नेपाली शांति सैनिकों पर हमला: चार की मौत, 11 घायल; पीएम बालेन शाह और विदेश मंत्री ने",
-          "summary": "सीरिया में नेपाली शांति सैनिकों पर हमले में चार की मौत हुई और 11 घायल हुए। प्रधानमंत्री बालेन शाह और विदेश मंत्री ने घटना पर प्रतिक्रिया दी। सीरिया में नेपाली शांति सैनिकों पर हमला: चार की मौत, 11 घायल; पीएम बालेन शाह और विदेश मंत्री ने।",
-          "region": "मध्य पूर्व और अफ्रीका"
         }
       }
     }
