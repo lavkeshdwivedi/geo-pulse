@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 17, 2026 13:22 IST
+**Updated:** December 17, 2026 20:13 IST
 
 ---
 
@@ -11,6 +11,18 @@
 <!-- image: https://images.pexels.com/photos/12774460/pexels-photo-12774460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
+
+### [Iran war drone losses drive costly MQ-9 reboot amid Taiwan shift](https://asiatimes.com/2026/12/iran-war-drone-losses-drive-costly-mq-9-reboot-amid-taiwan-shift/)
+*Asia Times* - Dec 17, 18:03 IST (iso: 2026-12-17T12:33:17+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-02.00.45.jpeg -->
+
+General Atomics restarted MQ-9A Reaper production in San Diego. Heavy losses in the Iran conflict exposed a critical gap. The US now races to replenish vulnerable aircraft. This pivot complicates the shift toward cheaper drones for a potential Taiwan conflict. General Atomics is reviving its dormant MQ-9A Reaper production line after heavy Iran war losses, exposing a strategic bind as the US races to replenish a vulnerable workhorse while pivoting toward cheaper, mass-produced drones for a potential Taiwan conflict.
+
+### [Private Jets, A Russian Oligarch, And A Kremlin-Backed Sanctions Evasion Scheme](https://www.rferl.org/a/russia-georgia-abramovich-ivanishvili-jets-sanctions/33922605.html)
+*Radio Free Europe / Liberty* - Dec 17, 16:56 IST (iso: 2026-12-17T11:26:01+00:00)
+<!-- image: https://gdb.rferl.org/089d0000-0a00-0242-bfa0-08da125a14fa_cx3_cy8_cw86_w1200_h630.jpg -->
+
+RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned Europe, the Caucasus, and the Gulf. The pattern suggests a Kremlin-backed sanctions evasion scheme. The aircraft moved assets and people across multiple jurisdictions. RFE/RL tracked a number of Gulfstream private jets flying around Europe, the Caucasus, and the Gulf region over the past several years. One in particular appears to be closely tied to Russian oligarch and Putin confidant Roman Abramovich.
 
 ### [Canada spy chief says Iran probably behind attacks on synagogues and US consulate](https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china)
 *The Guardian* - Dec 17, 02:18 IST (iso: 2026-12-16T20:48:09+00:00)
@@ -36,33 +48,63 @@ The UN chief warned that artificial intelligence is outpacing existing regulator
 
 Physicians for Human Rights reported over ninety thousand cases of sexual violence in the Democratic Republic of Congo in 2025. Mass rapes are rising while clinics face direct targeting. Survivors struggle to access medical help as violence continues to surge. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.
 
-### [Syria finds two more suspected chemical bombs, watchdog tells Security Council](https://news.un.org/feed/view/en/story/2026/12/1169002)
-*UN News* - Dec 14, 17:30 IST (iso: 2026-12-14T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg -->
+---
 
-Syrian authorities discovered two more large chemical bombs matching those used in the 2017 Khan Shaykhun sarin attack. The chemical weapons watchdog head reported this to the UN Security Council on Monday. He described the discovery as successful multilateralism in action. Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.
+## Americas
 
-### [Somalia’s national airline takes off again 35 years after outbreak of civil war](https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu)
-*The Guardian* - Dec 14, 15:27 IST (iso: 2026-12-14T09:57:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=c947ddb78985e95e936772a0c94ed54f -->
+### [Venezuela’s Nicolás Maduro returns to US court to press immunity claim](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
+*The Guardian* - Dec 17, 18:54 IST (iso: 2026-12-17T13:24:54+00:00)
+<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
 
-Somali Airlines resumed operations for the first time in 35 years following the civil war. A ceremony at Mogadishu airport preceded the inaugural passenger flight to Nairobi. The aircraft carried 164 passengers on Sunday. Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to serviceSomali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neig.
+Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
 
-### [Israel’s New Government: A Sigh of Relief and Then What?](https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what)
-*International Crisis Group* - Dec 12, 02:14 IST (iso: 2026-12-11T20:44:00+00:00)
-<!-- image: https://images.pexels.com/photos/5499191/pexels-photo-5499191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+---
 
-The incoming Israeli government assumes office amid international calls for a policy reset toward Palestinians. Outside powers are urged to state their expectations clearly and outline consequences if Israel refuses to change course. This approach aims to secure immediate diplomatic leverage rather than waiting for voluntary shifts in behavior. The incoming Israeli government will hope for breathing room as it assumes office.
+## World
 
-### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
-*International Crisis Group* - Dec 11, 05:30 IST (iso: 2026-12-11T00:00:00+00:00)
-<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+### [EU fines TikTok US$2 billion for 'harmful impact' on users](https://www.channelnewsasia.com/world/eu-fines-tiktok-harmful-impact-6723076)
+*Channel News Asia* - Dec 17, 17:28 IST (iso: 2026-12-17T11:58:27+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--oqKol7Hj--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-13T010130Z_1_LYNXNPEMAC02G_RTROPTP_3_SOCIAL-MEDIA-SPAIN-TIKTOK.JPG?itok=LXj9YsRw -->
 
-Crisis Group's weekly radar tracks global conflicts and crises. Field experts explain why specific hotspots matter. The brief covers under-reported trends and major developments. It offers context on what should be done next. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching. Whether an under-reported trend or a headline-grabbing development, our field experts explain why it matters or what should be done.
+The European Union fined TikTok two billion dollars. This is the largest penalty under the Digital Services Act. The company must pay within three months. TikTok has until late May 2027 to implement corrective measures for user harm. The fine is the largest ever imposed under the EU's Digital Services Act (DSA). TikTok must pay the fine within three months and has until late May 2027 to lay out the measures it will take to address the violations.
+
+---
+
+## Global / Multilateral
+
+### [‘Demonic activity is alive and well’: the exorcists of the Caribbean](https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession)
+*The Guardian* - Dec 17, 16:30 IST (iso: 2026-12-17T11:00:40+00:00)
+<!-- image: https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d -->
+
+Fr Lambert St Rose’s rectory in Castries serves as an exorcism site. Traditional beliefs blend with Christianity in the Caribbean. People seek deliverance from spiritual oppression. The practice remains widespread despite modern religious structures. Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possessionPerched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat.
+
+### [Over 30,000 displaced in two weeks as violence grips the capital](https://news.un.org/feed/view/en/story/2026/12/1169018)
+*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image770x420cropped.jpg -->
+
+Over 30,000 people fled Port-au-Prince violence since 30 November. Gangs and security forces drove the displacement. An anti-gang operation in Carrefour killed nearly 300 people in nine days, stranding thousands more in the area. More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.
 
 ---
 
 ## Europe & Russia
+
+### ['Will I Make It?' For Zaporizhzhya Residents, Public Transport Now Carries Risk Of Russian Strikes](https://www.rferl.org/a/ukraine-war-zaporizhzhya-transport-bus-russian-strikes/33922581.html)
+*Radio Free Europe / Liberty* - Dec 17, 16:24 IST (iso: 2026-12-17T10:54:03+00:00)
+<!-- image: https://gdb.rferl.org/018f7096-47cb-4b74-2e9d-08df3ee80755_cx3_cy3_cw96_w1200_h630.jpg -->
+
+Russian strikes on Zaporizhzhya public transport killed 27 people this month. Two bus attacks in a single day forced residents to weigh daily commutes against the risk of death. The city’s transit network now operates under constant threat from Russian military targets. Residents of Zaporizhzhya are trying to keep up their daily routines as Russian attacks threaten bridges and public transport.
+
+### [Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid](https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid)
+*The Guardian* - Dec 17, 16:08 IST (iso: 2026-12-17T10:38:15+00:00)
+<!-- image: https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc -->
+
+The Philippine Senate convicted Vice President Sara Duterte of accumulating unexplained wealth. The 15 to 5 vote removes her from office and bars her 2028 presidential bid. Thousands of riot police deployed to manage opposing crowds gathered for the verdict. Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo DutertePhilippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20.
+
+### [Trump ‘taking Russia’s side’: Zelenskyy](https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece)
+*The Hindu (International)* - Dec 17, 13:32 IST (iso: 2026-12-17T08:02:24+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/691oty/article71826288.ece/alternates/LANDSCAPE_1200/image%202.jpeg -->
+
+President Zelenskyy accused Donald Trump of taking Russia’s side. The comment followed Trump’s G20 remarks in Miami questioning Ukraine’s desire for a deal. Trump suggested Zelenskyy was not ready to end the conflict that began with Russia’s 2022 invasion. The statement came after Trump said at the G20 in Miami that he did not believe the Ukrainian President wanted to make a deal to end the conflict, which began with Russia’s full-scale invasion in 2022.
 
 ### [Peruvians living with flood risk begin latest climate litigation against German energy company](https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company)
 *The Guardian* - Dec 17, 10:30 IST (iso: 2026-12-17T05:00:05+00:00)
@@ -106,12 +148,6 @@ Five hundred Ukrainian prisoners of war returned home on December 15. An equal n
 
 A UN inquiry found Russia committed persecution against Ukrainian children. Moscow imposed its school curriculum in occupied areas. This included patriotic and military education. The report identifies this as a crime against humanity. The findings were released on Tuesday. Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.
 
-### ['All I Could Do Was Cry': Residents Describe Destruction After Serbian Factory Explosion](https://www.rferl.org/a/serbia-factory-explosion-destruction-witnesses/33920009.html)
-*Radio Free Europe / Liberty* - Dec 15, 07:12 IST (iso: 2026-12-15T01:42:10+00:00)
-<!-- image: https://gdb.rferl.org/00fc11c5-9d71-4e3d-33ab-08df3eea91f6_w1200_h630.jpg -->
-
-Residents of Baric, Serbia, described the destruction following deadly blasts at an explosives factory. At least 14 people died and over 1,700 were injured in the explosions. Locals are now struggling to rebuild their shattered homes and recover from the widespread damage. Days after a series of deadly blasts at an explosives factory in the Serbian town of Baric, RFE/RL's Balkan Service spoke to locals who were struggling to rebuild shattered homes.
-
 ---
 
 ## Asia-Pacific
@@ -139,34 +175,6 @@ New Zealand issued its first government advisory urging citizens to stockpile th
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/news-p.v1.20260528.d0c368c9ac4b4983b84559929c2696cc_P1.jpg -->
 
 South Korea needs a permanent joint forces command to handle gray-zone threats. North Korean drones, balloons, and GPS jamming require rapid cross-domain responses. Current structures struggle with these immediate provocations. A unified command would streamline military coordination along the border. Originally published by Pacific Forum, this article is republished with permission. When North Korean unmanned aerial vehicles breach South Korean airspace or trash-carrying balloons drift across the Military Demarcation Line or Pyongyang conducts GPS jamming in the West Sea, Republic of Korea armed forces must execute rapid, cross-domain responses.
-
-### [Izumo F-35B upgrade expands Japan’s reach but tight limits remain](https://asiatimes.com/2026/12/izumo-f-35b-upgrade-expands-japans-reach-but-tight-limits-remain/)
-*Asia Times* - Dec 15, 03:37 IST (iso: 2026-12-14T22:07:42+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-15.52.18-copy.jpeg -->
-
-Japan is converting the JS Izumo into a lead carrier, with its squared-off flight deck now projecting beyond the hull. The refit aims to expand Pacific power projection. However, operational and technological constraints still limit the vessel's full strategic potential. This month, Naval News reported that Japan is making substantial progress in converting the JS Izumo into the Japan Maritime Self-Defense Force’s lead carrier, with photographs showing how far its squared-off flight deck now projects beyond the hull.
-
-### [China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures](https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures)
-*The Guardian* - Dec 14, 17:39 IST (iso: 2026-12-14T12:09:25+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=af03686696c9a3c624d222f2919ed273 -->
-
-A 5.4 magnitude earthquake struck Gansu province in north-west China, killing at least 61 people. About 90 others were injured, with dozens still trapped under rubble. Rescue workers battled sub-zero temperatures and snow to find survivors in the affected areas. The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched co.
-
-### [Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback](https://www.crisisgroup.org/cmt/asia-pacific/bangladesh/steering-bangladesh-collision-course-sheikh-hasina-seeks-comeback)
-*International Crisis Group* - Dec 11, 05:30 IST (iso: 2026-12-11T00:00:00+00:00)
-<!-- image: https://images.pexels.com/photos/5371147/pexels-photo-5371147.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Sheikh Hasina pledged to return to Bangladesh from exile, mobilizing supporters and sparking violence. Her comeback bid is unlikely to succeed. Analysts urge her party to halt the campaign. The government should restore order without resorting to mass arrests. Former premier Sheikh Hasina has vowed to return to Bangladesh from exile. She is unlikely to do so, but her pledge is mobilising supporters and sparking violence.
-
----
-
-## Global / Multilateral
-
-### [Over 30,000 displaced in two weeks as violence grips the capital](https://news.un.org/feed/view/en/story/2026/12/1169018)
-*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image770x420cropped.jpg -->
-
-Over 30,000 people fled Port-au-Prince violence since 30 November. Gangs and security forces drove the displacement. An anti-gang operation in Carrefour killed nearly 300 people in nine days, stranding thousands more in the area. More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.
 
 ---
 

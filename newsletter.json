@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T07:52:35.539429+00:00",
+  "generated_at": "2026-12-17T14:43:23.533871+00:00",
   "article_count": 50,
-  "total_unique_count": 280,
+  "total_unique_count": 267,
   "digest": {
-    "en": "Russian missile strikes killed at least nine in Ukraine while 500 prisoners returned home in a major exchange. Canada’s spy chief now links Iran to synagogue attacks, shifting the regional threat calculus.",
-    "hi": "India and the European Union signed a comprehensive free trade agreement and agreed to launch Operation Atlanta, tightening scrutiny on China‑Pakistan trade routes. The pact follows Beijing’s recent pressure on Pakistani exporters, prompting Islamabad to seek stricter customs checks."
+    "en": "The EU fined TikTok two billion dollars for harming users while Maduro returned to US court to press his immunity claim. Canada’s spy chief linked Iran to synagogue attacks, and Zelenskyy accused Trump of taking Russia’s side.",
+    "hi": "नई दिल्ली में मोदी और जेलेंस्की की मुलाकात ने रूस-यूक्रेन युद्ध पर भारत का तीन सूत्रीय फॉर्मूला केंद्र बनाया। इसी घंटे अदन की खाड़ी में चीनी जहाज पर हमले ने क्षेत्रीय सुरक्षा को नया मोड़ दिया।"
   },
   "articles": [
     {
@@ -16,6 +16,102 @@
       "image_url": "https://images.pexels.com/photos/12774460/pexels-photo-12774460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "summary": "Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.",
       "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-17T13:24:54+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e",
+      "summary": "Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.",
+      "region": "Americas",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Iran war drone losses drive costly MQ-9 reboot amid Taiwan shift",
+      "url": "https://asiatimes.com/2026/12/iran-war-drone-losses-drive-costly-mq-9-reboot-amid-taiwan-shift/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-17T12:33:17+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-02.00.45.jpeg",
+      "summary": "General Atomics restarted MQ-9A Reaper production in San Diego. Heavy losses in the Iran conflict exposed a critical gap. The US now races to replenish vulnerable aircraft. This pivot complicates the shift toward cheaper drones for a potential Taiwan conflict. General Atomics is reviving its dormant MQ-9A Reaper production line after heavy Iran war losses, exposing a strategic bind as the US races to replenish a vulnerable workhorse while pivoting toward cheaper, mass-produced drones for a potential Taiwan conflict.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "EU fines TikTok US$2 billion for 'harmful impact' on users",
+      "url": "https://www.channelnewsasia.com/world/eu-fines-tiktok-harmful-impact-6723076",
+      "source": "Channel News Asia",
+      "sources": [],
+      "published_at": "2026-12-17T11:58:27+00:00",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--oqKol7Hj--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-13T010130Z_1_LYNXNPEMAC02G_RTROPTP_3_SOCIAL-MEDIA-SPAIN-TIKTOK.JPG?itok=LXj9YsRw",
+      "summary": "The European Union fined TikTok two billion dollars. This is the largest penalty under the Digital Services Act. The company must pay within three months. TikTok has until late May 2027 to implement corrective measures for user harm. The fine is the largest ever imposed under the EU's Digital Services Act (DSA). TikTok must pay the fine within three months and has until late May 2027 to lay out the measures it will take to address the violations.",
+      "region": "World",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Private Jets, A Russian Oligarch, And A Kremlin-Backed Sanctions Evasion Scheme",
+      "url": "https://www.rferl.org/a/russia-georgia-abramovich-ivanishvili-jets-sanctions/33922605.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-17T11:26:01+00:00",
+      "image_url": "https://gdb.rferl.org/089d0000-0a00-0242-bfa0-08da125a14fa_cx3_cy8_cw86_w1200_h630.jpg",
+      "summary": "RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned Europe, the Caucasus, and the Gulf. The pattern suggests a Kremlin-backed sanctions evasion scheme. The aircraft moved assets and people across multiple jurisdictions. RFE/RL tracked a number of Gulfstream private jets flying around Europe, the Caucasus, and the Gulf region over the past several years. One in particular appears to be closely tied to Russian oligarch and Putin confidant Roman Abramovich.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-17T11:00:40+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d",
+      "summary": "Fr Lambert St Rose’s rectory in Castries serves as an exorcism site. Traditional beliefs blend with Christianity in the Caribbean. People seek deliverance from spiritual oppression. The practice remains widespread despite modern religious structures. Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possessionPerched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat.",
+      "region": "Global / Multilateral",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "'Will I Make It?' For Zaporizhzhya Residents, Public Transport Now Carries Risk Of Russian Strikes",
+      "url": "https://www.rferl.org/a/ukraine-war-zaporizhzhya-transport-bus-russian-strikes/33922581.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-17T10:54:03+00:00",
+      "image_url": "https://gdb.rferl.org/018f7096-47cb-4b74-2e9d-08df3ee80755_cx3_cy3_cw96_w1200_h630.jpg",
+      "summary": "Russian strikes on Zaporizhzhya public transport killed 27 people this month. Two bus attacks in a single day forced residents to weigh daily commutes against the risk of death. The city’s transit network now operates under constant threat from Russian military targets. Residents of Zaporizhzhya are trying to keep up their daily routines as Russian attacks threaten bridges and public transport.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-17T10:38:15+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc",
+      "summary": "The Philippine Senate convicted Vice President Sara Duterte of accumulating unexplained wealth. The 15 to 5 vote removes her from office and bars her 2028 presidential bid. Thousands of riot police deployed to manage opposing crowds gathered for the verdict. Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo DutertePhilippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Trump ‘taking Russia’s side’: Zelenskyy",
+      "url": "https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-17T08:02:24+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/691oty/article71826288.ece/alternates/LANDSCAPE_1200/image%202.jpeg",
+      "summary": "President Zelenskyy accused Donald Trump of taking Russia’s side. The comment followed Trump’s G20 remarks in Miami questioning Ukraine’s desire for a deal. Trump suggested Zelenskyy was not ready to end the conflict that began with Russia’s 2022 invasion. The statement came after Trump said at the G20 in Miami that he did not believe the Ukrainian President wanted to make a deal to end the conflict, which began with Russia’s full-scale invasion in 2022.",
+      "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
@@ -212,100 +308,256 @@
       "translations": {}
     },
     {
-      "title": "'All I Could Do Was Cry': Residents Describe Destruction After Serbian Factory Explosion",
-      "url": "https://www.rferl.org/a/serbia-factory-explosion-destruction-witnesses/33920009.html",
-      "source": "Radio Free Europe / Liberty",
+      "title": "भारत बॉर्डर पर बांग्लादेश की किलेबंदी...रेत की बोरियों से बनाई दीवारें, शेख हसीना के लौटने से पहले",
+      "url": "https://hindi.news18.com/world/south-asia-bangladesh-fortifies-india-border-with-sandbag-walls-ahead-of-sheikh-hasina-return-136-bgb-platoons-deployed-high-alert-11065256.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-15T01:42:10+00:00",
-      "image_url": "https://gdb.rferl.org/00fc11c5-9d71-4e3d-33ab-08df3eea91f6_w1200_h630.jpg",
-      "summary": "Residents of Baric, Serbia, described the destruction following deadly blasts at an explosives factory. At least 14 people died and over 1,700 were injured in the explosions. Locals are now struggling to rebuild their shattered homes and recover from the widespread damage. Days after a series of deadly blasts at an explosives factory in the Serbian town of Baric, RFE/RL's Balkan Service spoke to locals who were struggling to rebuild shattered homes.",
+      "published_at": "2026-12-17T14:39:58+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Bangladesh-High-Alert-Before-Sheikh-Hasina-Return-2026-12-ca023d81de292852973738670493ba32-1200x800.jpg",
+      "summary": "बांग्लादेश ने शेख हसीना के लौटने से पहले सीमा पर रेत की बोरियों की दीवारें बनाईं। नौ जिलों में 136 प्लाटून तैनात किए गए। हेलीपैड के चारों ओर बाड़ लगाई गई। यह कदम हिंसा को रोकने के लिए उठा गया। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना 31 दिसंबर तक अपने देश लौट सकती हैं. उनके इस ऐलान से वहां भारी हड़कंप मच गया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "भारत बॉर्डर पर बांग्लादेश की किलेबंदी...रेत की बोरियों से बनाई दीवारें, शेख हसीना के लौटने से पहले",
+          "summary": "बांग्लादेश ने शेख हसीना के लौटने से पहले सीमा पर रेत की बोरियों की दीवारें बनाईं। नौ जिलों में 136 प्लाटून तैनात किए गए। हेलीपैड के चारों ओर बाड़ लगाई गई। यह कदम हिंसा को रोकने के लिए उठा गया। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना 31 दिसंबर तक अपने देश लौट सकती हैं. उनके इस ऐलान से वहां भारी हड़कंप मच गया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "चीन अपनी ही नेवी को क्यों कर रहा टॉर्चर? अमेरिका के अब्राहम लिंकन से लिया सबक, लियोनिंग एयरक्राफ्ट",
+      "url": "https://hindi.news18.com/world/china-china-liaoning-aircraft-carrier-sets-60-day-record-at-sea-learning-tough-lessons-from-us-navy-uss-abraham-lincoln-crisis-11065117.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T13:33:06+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/China-Liaoning-Aircraft-Carrier-2026-12-3b46958c516ff3e1248bd7d50669baaa-1200x800.jpg",
+      "summary": "चीन ने अपने एयरक्राफ्ट कैरियर लियोनिंग को 60 दिनों तक समंदर में रखा। यह नया रिकॉर्ड है। लक्ष्य नौसेना को कठिन परिस्थितियों में टिके रहने की आदत डालना है। अमेरिका के अब्राहम लिंकन से सीख ली गई। चीन ने अपने एयरक्राफ्ट कैरियर 'लियोनिंग' को लगातार 60 दिनों से समंदर में तैनात किया है. ऐसा करके उसने एक नया रिकॉर्ड बना लिया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "चीन अपनी ही नेवी को क्यों कर रहा टॉर्चर? अमेरिका के अब्राहम लिंकन से लिया सबक, लियोनिंग एयरक्राफ्ट",
+          "summary": "चीन ने अपने एयरक्राफ्ट कैरियर लियोनिंग को 60 दिनों तक समंदर में रखा। यह नया रिकॉर्ड है। लक्ष्य नौसेना को कठिन परिस्थितियों में टिके रहने की आदत डालना है। अमेरिका के अब्राहम लिंकन से सीख ली गई। चीन ने अपने एयरक्राफ्ट कैरियर 'लियोनिंग' को लगातार 60 दिनों से समंदर में तैनात किया है. ऐसा करके उसने एक नया रिकॉर्ड बना लिया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "रूस-यूक्रेन युद्ध के बीच PM मोदी और जेलेंस्की की मुलाकात, शांति के लिए भारत ने रखा 3 सूत्रीय",
+      "url": "https://www.patrika.com/world-news/modi-zelensky-meeting-brussels-russia-ukraine-war-peace-plan-21236934",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-17T12:54:25+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Modi-Zelenskyy-Meeting.webp",
+      "summary": "ब्रसेल्स में पीएम मोदी और जेलेंस्की की मुलाकात हुई। रूस-यूक्रेन युद्ध को रोकने के लिए भारत ने तीन सूत्रीय शांति फॉर्मूला प्रस्तुत किया। जेलेंस्की पहले पेरिस में बैठक करके ब्रसेल्स आए थे। यह कूटनीतिक प्रयास जारी है। Modi Zelenskyy Meeting: रूस और यूक्रेन के बीच चल रही जंग को रोकने की कोशिशों के बीच गुरुवार को बेल्जियम की राजधानी ब्रसेल्स में एक बड़ी कूटनीतिक मुलाकात देखने को मिली।",
       "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "रूस-यूक्रेन युद्ध के बीच PM मोदी और जेलेंस्की की मुलाकात, शांति के लिए भारत ने रखा 3 सूत्रीय",
+          "summary": "ब्रसेल्स में पीएम मोदी और जेलेंस्की की मुलाकात हुई। रूस-यूक्रेन युद्ध को रोकने के लिए भारत ने तीन सूत्रीय शांति फॉर्मूला प्रस्तुत किया। जेलेंस्की पहले पेरिस में बैठक करके ब्रसेल्स आए थे। यह कूटनीतिक प्रयास जारी है। Modi Zelenskyy Meeting: रूस और यूक्रेन के बीच चल रही जंग को रोकने की कोशिशों के बीच गुरुवार को बेल्जियम की राजधानी ब्रसेल्स में एक बड़ी कूटनीतिक मुलाकात देखने को मिली।",
+          "region": "यूरोप और रूस"
+        }
+      }
     },
     {
-      "title": "Izumo F-35B upgrade expands Japan’s reach but tight limits remain",
-      "url": "https://asiatimes.com/2026/12/izumo-f-35b-upgrade-expands-japans-reach-but-tight-limits-remain/",
-      "source": "Asia Times",
+      "title": "रूस-यूक्रेन जंग खत्म कराने के लिए भारत का प्लान... PM मोदी ने दिया 3 सूत्रों का फॉर्मूला, जेलेंस्की",
+      "url": "https://hindi.news18.com/world/europe-3-point-formula-to-end-russia-ukraine-war-pm-modi-talk-with-volodymyr-zelenskiy-11064892.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-14T22:07:42+00:00",
-      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-15.52.18-copy.jpeg",
-      "summary": "Japan is converting the JS Izumo into a lead carrier, with its squared-off flight deck now projecting beyond the hull. The refit aims to expand Pacific power projection. However, operational and technological constraints still limit the vessel's full strategic potential. This month, Naval News reported that Japan is making substantial progress in converting the JS Izumo into the Japan Maritime Self-Defense Force’s lead carrier, with photographs showing how far its squared-off flight deck now projects beyond the hull.",
+      "published_at": "2026-12-17T12:38:46+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Volodymyr-Zelenskiy-Narendra-Modi-2026-12-72dc8ece7b1e29be2b21b5944dd07d45-1200x800.jpg",
+      "summary": "भारत ने रूस-यूक्रेन युद्ध समाधान के लिए तीन सूत्रीय फॉर्मूला दिया। मोदी ने जेलेंस्की के साथ इसका विस्तार से चर्चा की। लक्ष्य युद्ध रोकना और सप्लाई चेन बचाना है। यह व्यावहारिक रोडमैप माना जा रहा है। PM Modi Zelenskiy Meeting: रूस और यूक्रेन के बीच चल रहे खूनी संघर्ष को रोकने के लिए अब दुनिया की नजरें भारत के 'तीन सूत्रीय शांति फॉर्मूले' पर टिक गई हैं.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "रूस-यूक्रेन जंग खत्म कराने के लिए भारत का प्लान... PM मोदी ने दिया 3 सूत्रों का फॉर्मूला, जेलेंस्की",
+          "summary": "भारत ने रूस-यूक्रेन युद्ध समाधान के लिए तीन सूत्रीय फॉर्मूला दिया। मोदी ने जेलेंस्की के साथ इसका विस्तार से चर्चा की। लक्ष्य युद्ध रोकना और सप्लाई चेन बचाना है। यह व्यावहारिक रोडमैप माना जा रहा है। PM Modi Zelenskiy Meeting: रूस और यूक्रेन के बीच चल रहे खूनी संघर्ष को रोकने के लिए अब दुनिया की नजरें भारत के 'तीन सूत्रीय शांति फॉर्मूले' पर टिक गई हैं.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "सऊदी अरब में मिला 1500 साल पुराना मंदिर, खुदाई में निकलीं 324 कब्रें, अब पता चला क्यों पहरा देते थे",
+      "url": "https://hindi.news18.com/world/middle-east-1500-year-old-temple-and-324-graves-discovered-on-saudi-arabia-farasan-islands-once-guarded-by-roman-soldiers-11064929.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T12:21:00+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Saudi-Arabia-Temple-2026-12-fc1064c1de356b099a65b8b78308986f-1200x800.jpg",
+      "summary": "सऊदी अरब के फरसान द्वीपों में 1500 साल पुराना मंदिर मिला। इसके पास 324 ईसाई कब्रें मिलीं। सऊदी और फ्रांसीसी टीम ने यह खोज की। मंदिर की बनावट इथियोपिया और सीरिया जैसी है। सऊदी अरब के फरसान द्वीपों पर खुदाई में बड़ी खोज हुई है. यहां वैज्ञानिकों को करीब 1,500 साल पुराना एक मंदिर मिला है. इसके पास ही एक कब्रिस्तान है, जिसमें 324 ईसाई कब्रें हैं.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "सऊदी अरब में मिला 1500 साल पुराना मंदिर, खुदाई में निकलीं 324 कब्रें, अब पता चला क्यों पहरा देते थे",
+          "summary": "सऊदी अरब के फरसान द्वीपों में 1500 साल पुराना मंदिर मिला। इसके पास 324 ईसाई कब्रें मिलीं। सऊदी और फ्रांसीसी टीम ने यह खोज की। मंदिर की बनावट इथियोपिया और सीरिया जैसी है। सऊदी अरब के फरसान द्वीपों पर खुदाई में बड़ी खोज हुई है. यहां वैज्ञानिकों को करीब 1,500 साल पुराना एक मंदिर मिला है. इसके पास ही एक कब्रिस्तान है, जिसमें 324 ईसाई कब्रें हैं.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "जिबूती के पास समुद्र में डूबा जहाज, 2 भारतीयों समेत 4 लोग लापता",
+      "url": "https://www.patrika.com/world-news/djibouti-ship-sinks-2-indians-missing-21236529",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-17T11:31:23+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Djibouti-Ship.webp",
+      "summary": "16 दिसंबर को अदन की खाड़ी में एक टैंकर पर प्रोजेक्टाइल से हमला हुआ। जहाज डूब गया और 23 में से 19 को बचाया गया। चार लोग लापता हैं, जिनमें दो भारतीय शामिल हैं। Djibouti Ship Incident: जिबूती के तट के पास समुद्र में एक केमिकल और ऑयल टैंकर के डूबने से हड़कंप मच गया है। जहाज पर कुल 23 लोग सवार थे, जिनमें से 19 क्रू मेंबर्स को सुरक्षित बचा लिया गया है।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जिबूती के पास समुद्र में डूबा जहाज, 2 भारतीयों समेत 4 लोग लापता",
+          "summary": "16 दिसंबर को अदन की खाड़ी में एक टैंकर पर प्रोजेक्टाइल से हमला हुआ। जहाज डूब गया और 23 में से 19 को बचाया गया। चार लोग लापता हैं, जिनमें दो भारतीय शामिल हैं। Djibouti Ship Incident: जिबूती के तट के पास समुद्र में एक केमिकल और ऑयल टैंकर के डूबने से हड़कंप मच गया है। जहाज पर कुल 23 लोग सवार थे, जिनमें से 19 क्रू मेंबर्स को सुरक्षित बचा लिया गया है।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "पीएम मोदी ने UAE घुमाया फोन, भारत को कैसे मिली 56 हजार करोड़ की ऑयल डील? जानें इनसाइड स्टोरी",
+      "url": "https://hindi.news18.com/world/middle-east-how-pm-modi-abu-dhabi-phone-call-sealed-india-uae-oil-deal-worth-56-thousand-crore-rupees-inside-story-revealed-in-book-11064607.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T11:19:12+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/India-UAE-Oil-Deal-2026-12-0a74888869aeba81cd6a581e29e4492e-1200x800.jpg",
+      "summary": "पीएम मोदी ने 2018 में शेख मोहम्मद को फोन किया। इस बातचीत के बाद भारत को अबू धाबी के लोअर जाकुम क्षेत्र में 600 मिलियन डॉलर की तेल डील मिली। अबू धाबी के लोअर जाकुम ऑयलफील्ड में 600 मिलियन डॉलर की डील पाने के लिए भारत ने अपनी पुरानी रणनीति बदली. सरकारी मंजूरियों की रफ्तार भी तेज की गई, बोली शॉर्टलिस्ट होने के बाद पीएम मोदी ने एक चिट्ठी लिखी फिर जनवरी 2018 में उन्होंने शेख मोहम्मद बिन जायद अल नाहयान को एक फोन कॉल किया.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पीएम मोदी ने UAE घुमाया फोन, भारत को कैसे मिली 56 हजार करोड़ की ऑयल डील? जानें इनसाइड स्टोरी",
+          "summary": "पीएम मोदी ने 2018 में शेख मोहम्मद को फोन किया। इस बातचीत के बाद भारत को अबू धाबी के लोअर जाकुम क्षेत्र में 600 मिलियन डॉलर की तेल डील मिली। अबू धाबी के लोअर जाकुम ऑयलफील्ड में 600 मिलियन डॉलर की डील पाने के लिए भारत ने अपनी पुरानी रणनीति बदली. सरकारी मंजूरियों की रफ्तार भी तेज की गई, बोली शॉर्टलिस्ट होने के बाद पीएम मोदी ने एक चिट्ठी लिखी फिर जनवरी 2018 में उन्होंने शेख मोहम्मद बिन जायद अल नाहयान को एक फोन कॉल किया.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "कॉलेज के लिए बेकरी में काटीं ब्रेड, घरों में संभाले बच्चे, आज 30 भाषाओं में पढ़ी जाती हैं चित्रा",
+      "url": "https://www.patrika.com/world-news/chitra-banerjee-divakaruni-houston-indiaspora-honour-21236247",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-17T10:32:07+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Chitra-Divakaruni.webp",
+      "summary": "चित्रा बनर्जी दिवाकरुणी ने 19 साल की उम्र में कोलकाता छोड़कर अमेरिका में पढ़ाई की। बेकरी में काम कर खर्च उठाया। अब उन्हें ह्यूस्टन की 125 प्रभावशाली हस्तियों में गिना जाता है। Chitra Banerjee Divakaruni, Indian American Author: 19 साल की उम्र में कोलकाता से अमेरिका पहुंची एक छात्रा ने पढ़ाई का खर्च उठाने के लिए कई छोटे-बड़े काम किए।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "कॉलेज के लिए बेकरी में काटीं ब्रेड, घरों में संभाले बच्चे, आज 30 भाषाओं में पढ़ी जाती हैं चित्रा",
+          "summary": "चित्रा बनर्जी दिवाकरुणी ने 19 साल की उम्र में कोलकाता छोड़कर अमेरिका में पढ़ाई की। बेकरी में काम कर खर्च उठाया। अब उन्हें ह्यूस्टन की 125 प्रभावशाली हस्तियों में गिना जाता है। Chitra Banerjee Divakaruni, Indian American Author: 19 साल की उम्र में कोलकाता से अमेरिका पहुंची एक छात्रा ने पढ़ाई का खर्च उठाने के लिए कई छोटे-बड़े काम किए।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "मरने के कितने दिन बाद होता है पुनर्जन्म? 1678 केस स्टडी कर वैज्ञानिकों ने खोला रहस्य, जानिए क्या",
+      "url": "https://hindi.news18.com/world/rest-of-world-science-behind-reincarnation-surprising-pattern-disvcovered-by-scientists-university-of-verginia-11064524.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T09:27:32+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/death-exp-2026-11-178f1bb3a8548c64144a5f923bf3e2f7-1200x800.jpg",
+      "summary": "वर्जीनिया विश्वविद्यालय के वैज्ञानिकों ने 1678 केस का अध्ययन किया। उन्होंने पुनर्जन्म के समय के बारे में नए तथ्य प्रस्तुत किए। यह अध्ययन आधुनिक विज्ञान के लिए एक नया आयाम है। यह सवाल सदियों से इंसान को उलझाता आया है. धर्म और दर्शन में पुनर्जन्म की अवधारणा को अलग-अलग तरीके से बताया गया है लेकिन आधुनिक विज्ञान के लिए यह अब भी एक रहस्य है.",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "मरने के कितने दिन बाद होता है पुनर्जन्म? 1678 केस स्टडी कर वैज्ञानिकों ने खोला रहस्य, जानिए क्या",
+          "summary": "वर्जीनिया विश्वविद्यालय के वैज्ञानिकों ने 1678 केस का अध्ययन किया। उन्होंने पुनर्जन्म के समय के बारे में नए तथ्य प्रस्तुत किए। यह अध्ययन आधुनिक विज्ञान के लिए एक नया आयाम है। यह सवाल सदियों से इंसान को उलझाता आया है. धर्म और दर्शन में पुनर्जन्म की अवधारणा को अलग-अलग तरीके से बताया गया है लेकिन आधुनिक विज्ञान के लिए यह अब भी एक रहस्य है.",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "अदन की खाड़ी में चीनी शिप पर हुआ अटैक, 2 भारतीय समेत 4 लोग लापता, लगातार हमलों से बढ़ी चिंता",
+      "url": "https://hindi.news18.com/world/middle-east-chinese-ship-under-attack-of-unknown-projectile-2-indians-missing-in-gulf-of-adan-ws-l-11064429.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-17T08:56:22+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/BAB-EL-MANDEB-2026-12-c4fe14dd6576936f8b87a25e0a0151dd-1200x800.jpg",
+      "summary": "16 दिसंबर को अदन की खाड़ी में चीनी जहाज पर अज्ञात प्रोजेक्टाइल से हमला हुआ। चार लोग लापता हैं, जिनमें दो भारतीय नाविक शामिल हैं। लगातार हमलों से समुद्री सुरक्षा की चिंता बढ़ी है। खाड़ी में चल रहे युद्ध की वजह से किसी भी समुद्री रास्ते में जहाज सुरक्षित नहीं रह गए हैं. चाहे होर्मुज हो, काला सागर हो या फिर अदन की खाड़ी, आए दिन यहां जहाजों पर हमलों की खबरें आ रही हैं.",
       "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अदन की खाड़ी में चीनी शिप पर हुआ अटैक, 2 भारतीय समेत 4 लोग लापता, लगातार हमलों से बढ़ी चिंता",
+          "summary": "16 दिसंबर को अदन की खाड़ी में चीनी जहाज पर अज्ञात प्रोजेक्टाइल से हमला हुआ। चार लोग लापता हैं, जिनमें दो भारतीय नाविक शामिल हैं। लगातार हमलों से समुद्री सुरक्षा की चिंता बढ़ी है। खाड़ी में चल रहे युद्ध की वजह से किसी भी समुद्री रास्ते में जहाज सुरक्षित नहीं रह गए हैं. चाहे होर्मुज हो, काला सागर हो या फिर अदन की खाड़ी, आए दिन यहां जहाजों पर हमलों की खबरें आ रही हैं.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
     },
     {
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "source": "The Guardian",
+      "title": "PM मोदी से मिलेंगे जेलेंस्की, क्या रूक जाएगी रूस-यूक्रेन की जंग? जो US से न हो पाया, कर दिखाएगा",
+      "url": "https://hindi.news18.com/world/europe-russia-ukraine-war-discussion-between-pm-modi-zelensky-in-brussels-peace-proposal-by-india-11064204.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-14T12:09:25+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=af03686696c9a3c624d222f2919ed273",
-      "summary": "A 5.4 magnitude earthquake struck Gansu province in north-west China, killing at least 61 people. About 90 others were injured, with dozens still trapped under rubble. Rescue workers battled sub-zero temperatures and snow to find survivors in the affected areas. The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched co.",
+      "published_at": "2026-12-17T08:31:03+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/ZELENSKY-MODI-2026-12-beb6431b9e7faef10f40663659c3e2d7-1200x800.jpg",
+      "summary": "जेलेंस्की भारत आएंगे और पीएम मोदी से मिलेंगे। दोनों देशों के साथ भारत के अच्छे रिश्ते इसे संभावित मध्यस्थ बनाते हैं। अमेरिका के प्रयासों के विफल होने के बाद यह मुलाकात युद्ध समाधान की उम्मीद जगाती है। PM Modi-Zelensky Meeting: आधुनिक इतिहास की सबसे लंबे समय तक चलने वाली जंग बन चुकी है रूस-यूक्रेन युद्ध. इसे बंद कराने के अमेरिका ने खूब प्रयास किए लेकिन वो दोनों पक्षों को मना नहीं पाया.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "PM मोदी से मिलेंगे जेलेंस्की, क्या रूक जाएगी रूस-यूक्रेन की जंग? जो US से न हो पाया, कर दिखाएगा",
+          "summary": "जेलेंस्की भारत आएंगे और पीएम मोदी से मिलेंगे। दोनों देशों के साथ भारत के अच्छे रिश्ते इसे संभावित मध्यस्थ बनाते हैं। अमेरिका के प्रयासों के विफल होने के बाद यह मुलाकात युद्ध समाधान की उम्मीद जगाती है। PM Modi-Zelensky Meeting: आधुनिक इतिहास की सबसे लंबे समय तक चलने वाली जंग बन चुकी है रूस-यूक्रेन युद्ध. इसे बंद कराने के अमेरिका ने खूब प्रयास किए लेकिन वो दोनों पक्षों को मना नहीं पाया.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "किंग चार्ल्स III की हत्या और बकिंघम पैलेस पर इस्लामिक झंडा फहराने की साजिश करने वाले को 20 साल की",
+      "url": "https://www.patrika.com/world-news/ilyas-akhtar-who-was-planning-to-kill-king-charles-iii-and-hoist-islamic-flag-on-buckingham-palace-sentenced-for-20-years-21235050",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-17T08:10:46+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/ilyas.webp",
+      "summary": "इंग्लैंड में इलियास अख्तर को 20 साल की सज़ा मिली। उसने किंग चार्ल्स III की हत्या की साजिश रची थी। वह बकिंघम पैलेस पर इस्लामिक झंडा फहराने की भी योजना बना रहा था। अख्तर को लोन वुल्फ आतंकी माना जाता है। इंग्लैंड (England) में 22 वर्षीय आतंकी इलियास अख्तर (Ilyas Akhtar) को 20 साल की जेल की सज़ा सुनाई गई है।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "किंग चार्ल्स III की हत्या और बकिंघम पैलेस पर इस्लामिक झंडा फहराने की साजिश करने वाले को 20 साल की",
+          "summary": "इंग्लैंड में इलियास अख्तर को 20 साल की सज़ा मिली। उसने किंग चार्ल्स III की हत्या की साजिश रची थी। वह बकिंघम पैलेस पर इस्लामिक झंडा फहराने की भी योजना बना रहा था। अख्तर को लोन वुल्फ आतंकी माना जाता है। इंग्लैंड (England) में 22 वर्षीय आतंकी इलियास अख्तर (Ilyas Akhtar) को 20 साल की जेल की सज़ा सुनाई गई है।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "असदुद्दीन ओवैसी ने परिसीमन के बहाने फारूक अब्दुल्ला पर किया पलटवार, क्या है दावा?",
+      "url": "https://www.abplive.com/news/india/asaduddin-owaisi-hits-back-at-farooq-abdullah-questions-nc-and-india-bloc-unity-over-haneefa-jan-3228279",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-17T07:33:09+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/71b9a1c7a0fb5920fb2431c151f5f9511797492334983130_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "असदुद्दीन ओवैसी ने फारूक अब्दुल्ला पर अप्रत्यक्ष पलटवार किया। उन्होंने लद्दाख परिसीमन पर न्यूज़ आर्टिकल साझा किया। इससे NC और सहयोगियों की राजनीति पर सवाल उठे। INDIA गठबंधन के एकजुटता के दावों पर भी प्रश्नचिह्न लगा। ऑल इंडिया मजलिस-ए-इत्तेहादुल मुस्लिमीन प्रमुख असदुद्दीन ओवैसी ने नेशनल कॉन्फ्रेंस के अध्यक्ष फारूक अब्दुल्ला पर अप्रत्यक्ष रूप से पलटवार किया है. ओवैसी ने बिना कोई टिप्पणी किए एक न्यूज आर्टिकल सोशल मीडिया पर साझा किया है.",
       "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "असदुद्दीन ओवैसी ने परिसीमन के बहाने फारूक अब्दुल्ला पर किया पलटवार, क्या है दावा?",
+          "summary": "असदुद्दीन ओवैसी ने फारूक अब्दुल्ला पर अप्रत्यक्ष पलटवार किया। उन्होंने लद्दाख परिसीमन पर न्यूज़ आर्टिकल साझा किया। इससे NC और सहयोगियों की राजनीति पर सवाल उठे। INDIA गठबंधन के एकजुटता के दावों पर भी प्रश्नचिह्न लगा। ऑल इंडिया मजलिस-ए-इत्तेहादुल मुस्लिमीन प्रमुख असदुद्दीन ओवैसी ने नेशनल कॉन्फ्रेंस के अध्यक्ष फारूक अब्दुल्ला पर अप्रत्यक्ष रूप से पलटवार किया है. ओवैसी ने बिना कोई टिप्पणी किए एक न्यूज आर्टिकल सोशल मीडिया पर साझा किया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
     },
     {
-      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-      "source": "UN News",
+      "title": "SIR पर सवाल के बीच CEC ज्ञानेश कुमार बोले, 'जिन लोंगो के नाम हटाए जाते हैं, उनकी...'",
+      "url": "https://www.abplive.com/news/india/chief-election-commissioner-gyanesh-kumar-on-uttarakhand-election-2027-and-sir-3228287",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg",
-      "summary": "Syrian authorities discovered two more large chemical bombs matching those used in the 2017 Khan Shaykhun sarin attack. The chemical weapons watchdog head reported this to the UN Security Council on Monday. He described the discovery as successful multilateralism in action. Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-14T09:57:54+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=c947ddb78985e95e936772a0c94ed54f",
-      "summary": "Somali Airlines resumed operations for the first time in 35 years following the civil war. A ceremony at Mogadishu airport preceded the inaugural passenger flight to Nairobi. The aircraft carried 164 passengers on Sunday. Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to serviceSomali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neig.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Israel’s New Government: A Sigh of Relief and Then What?",
-      "url": "https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what",
-      "source": "International Crisis Group",
-      "sources": [],
-      "published_at": "2026-12-11T20:44:00+00:00",
-      "image_url": "https://images.pexels.com/photos/5499191/pexels-photo-5499191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-      "summary": "The incoming Israeli government assumes office amid international calls for a policy reset toward Palestinians. Outside powers are urged to state their expectations clearly and outline consequences if Israel refuses to change course. This approach aims to secure immediate diplomatic leverage rather than waiting for voluntary shifts in behavior. The incoming Israeli government will hope for breathing room as it assumes office.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback",
-      "url": "https://www.crisisgroup.org/cmt/asia-pacific/bangladesh/steering-bangladesh-collision-course-sheikh-hasina-seeks-comeback",
-      "source": "International Crisis Group",
-      "sources": [],
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "image_url": "https://images.pexels.com/photos/5371147/pexels-photo-5371147.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-      "summary": "Sheikh Hasina pledged to return to Bangladesh from exile, mobilizing supporters and sparking violence. Her comeback bid is unlikely to succeed. Analysts urge her party to halt the campaign. The government should restore order without resorting to mass arrests. Former premier Sheikh Hasina has vowed to return to Bangladesh from exile. She is unlikely to do so, but her pledge is mobilising supporters and sparking violence.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "On Our Radar",
-      "url": "https://www.crisisgroup.org/sco/global/our-radar",
-      "source": "International Crisis Group",
-      "sources": [],
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "image_url": "https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-      "summary": "Crisis Group's weekly radar tracks global conflicts and crises. Field experts explain why specific hotspots matter. The brief covers under-reported trends and major developments. It offers context on what should be done next. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching. Whether an under-reported trend or a headline-grabbing development, our field experts explain why it matters or what should be done.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
+      "published_at": "2026-12-17T07:32:04+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/69dd1e3f4e7da49b9c6456e6835473d51797492408922124_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "CEC ज्ञानेश कुमार ने SIR में नाम हटाने के आरोपों का जवाब दिया। उन्होंने बताया कि बूथ लेवल ऑफिसर्स फॉर्म भरवाते हैं। तैयार सूची राजनीतिक दलों के एजेंटों को दी जाती है। यह प्रक्रिया पारदर्शी है और तैयारियों की समीक्षा जारी है। मुख्य चुनाव आयुक्त (सीईसी) ज्ञानेश कुमार इन दिनों विधानसभा चुनाव की तैयारियों में जुटे हैं. उन्होंने आज उत्तराखंड विधानसभा चुनाव की तैयारियों की समीक्षा की.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "SIR पर सवाल के बीच CEC ज्ञानेश कुमार बोले, 'जिन लोंगो के नाम हटाए जाते हैं, उनकी...'",
+          "summary": "CEC ज्ञानेश कुमार ने SIR में नाम हटाने के आरोपों का जवाब दिया। उन्होंने बताया कि बूथ लेवल ऑफिसर्स फॉर्म भरवाते हैं। तैयार सूची राजनीतिक दलों के एजेंटों को दी जाती है। यह प्रक्रिया पारदर्शी है और तैयारियों की समीक्षा जारी है। मुख्य चुनाव आयुक्त (सीईसी) ज्ञानेश कुमार इन दिनों विधानसभा चुनाव की तैयारियों में जुटे हैं. उन्होंने आज उत्तराखंड विधानसभा चुनाव की तैयारियों की समीक्षा की.",
+          "region": "दुनिया"
+        }
+      }
     },
     {
       "title": "भारत-EU के बीच सिर्फ FTA नहीं, 'ऑपरेशन अटलांटा' पर भी सहमति, चीन-पाकिस्तान पर कसेंगे नकेल",
@@ -326,81 +578,63 @@
       }
     },
     {
-      "title": "कोरोना वैक्सीन को हार्ट अटैक से जोड़ना सही नहीं, संवाद में NMC अध्यक्ष ने बताई इसकी वजह",
-      "url": "https://www.amarujala.com/photo-gallery/lifestyle/fitness/amar-ujala-haryana-samwad-2026-dr-abhijat-chandrakant-sheth-spoke-about-heart-attack-cases-increase-2026-12-17",
-      "source": "Amar Ujala National",
+      "title": "तमिलनाडु में विधायकों को स्कॉर्पियो, DMK ने बताया फिजूलखर्ची, CM विजय ने क्या कहा?",
+      "url": "https://www.abplive.com/news/india/tamil-nadu-cm-joseph-vijay-suv-mahindra-scorpio-to-mlas-dmk-and-aiadmk-oppose-3228271",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-17T07:27:47+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/amara-ujal-harayanae-savatha_26dec9c65850652ff58911d926665615.jpeg?w=1200&dpr=1.0",
-      "summary": "राष्ट्रीय चिकित्सा परिषद के अध्यक्ष डॉ. अभिजात चंद्रकांत सेठ ने कहा कि कोरोना वैक्सीन और हार्ट अटैक के बीच कोई सीधा संबंध नहीं है। उन्होंने बढ़ते हार्ट अटैक मामलों के अन्य कारणों पर प्रकाश डाला। 'अमर उजाला संवाद हरियाणा 2026' कार्यक्रम डॉ अभिजात चंद्रकांत सेठ ने लगातार बढ़ रहे हार्ट अटैक के मामलों के बारे में भी जानकारी दी।",
+      "published_at": "2026-12-17T07:27:29+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/b40b7220e944d4fd2855298859e4ec8f1797503196923124_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "तमिलनाडु CM विजय ने विधायकों को 123 स्कॉर्पियो SUV दीं। TVK ने इसे जनसेवा में सुधार और भ्रष्टाचार में कमी का कारण बताया। DMK ने लगभग 10 लाख करोड़ रुपये के कर्ज के बीच इसे फिजूलखर्ची करार दिया। तमिलनाडु के मुख्यमंत्री जोसेफ विजय ने गुरुवार को विधायकों को 123 SUV (महिंद्रा स्कॉर्पियो) सौंपीं. TVK ने इस कदम का बचाव करते हुए कहा कि इससे विधायकों को जनता की बेहतर सेवा करने में मदद मिलेगी और भ्रष्टाचार कम होगा.",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "कोरोना वैक्सीन को हार्ट अटैक से जोड़ना सही नहीं, संवाद में NMC अध्यक्ष ने बताई इसकी वजह",
-          "summary": "राष्ट्रीय चिकित्सा परिषद के अध्यक्ष डॉ. अभिजात चंद्रकांत सेठ ने कहा कि कोरोना वैक्सीन और हार्ट अटैक के बीच कोई सीधा संबंध नहीं है। उन्होंने बढ़ते हार्ट अटैक मामलों के अन्य कारणों पर प्रकाश डाला। 'अमर उजाला संवाद हरियाणा 2026' कार्यक्रम डॉ अभिजात चंद्रकांत सेठ ने लगातार बढ़ रहे हार्ट अटैक के मामलों के बारे में भी जानकारी दी।",
+          "title": "तमिलनाडु में विधायकों को स्कॉर्पियो, DMK ने बताया फिजूलखर्ची, CM विजय ने क्या कहा?",
+          "summary": "तमिलनाडु CM विजय ने विधायकों को 123 स्कॉर्पियो SUV दीं। TVK ने इसे जनसेवा में सुधार और भ्रष्टाचार में कमी का कारण बताया। DMK ने लगभग 10 लाख करोड़ रुपये के कर्ज के बीच इसे फिजूलखर्ची करार दिया। तमिलनाडु के मुख्यमंत्री जोसेफ विजय ने गुरुवार को विधायकों को 123 SUV (महिंद्रा स्कॉर्पियो) सौंपीं. TVK ने इस कदम का बचाव करते हुए कहा कि इससे विधायकों को जनता की बेहतर सेवा करने में मदद मिलेगी और भ्रष्टाचार कम होगा.",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "10वीं-आईटीआई से लेकर इंजीनियरिंग तक के उम्मीदवारों को मौका: डीआरडीओ में 144 पदों पर भर्ती, ऐसे करें",
-      "url": "https://www.amarujala.com/jobs/drdo-recruitment-2026-144-internship-and-apprenticeship-positions-check-stipend-and-last-dates-2026-12-17",
-      "source": "Amar Ujala National",
+      "title": "कोलकाता की शिपिंग कॉर्पोरेशन बिल्डिंग में लगी भीषण आग, 1 की मौत, 3 को किया रेस्क्यू",
+      "url": "https://www.abplive.com/news/india/kolkata-shipping-corporation-of-india-building-major-fire-breaks-out-1-dead-3228284",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-17T07:19:37+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/drdo-recruitment-2026_f7222fc71d6abc6b746418eab442ab84.jpeg?w=1200&dpr=1.0",
-      "summary": "डीआरडीओ की चार प्रयोगशालाओं में इंजीनियरिंग और विज्ञान के उम्मीदवारों के लिए 144 इंटरनशिप और अप्रेंटिसशिप पद खाली हैं। चयनित उम्मीदवारों को हर महीने 10,900 से 15,000 रुपये तक का स्टाइपेंड दिया जाएगा। डीआरडीओ की चार प्रयोगशालाओं में इंजीनियरिंग, विज्ञान, डिप्लोमा और आईटीआई उम्मीदवारों के लिए इंटर्नशिप और अप्रेंटिसशिप के 144 अवसर हैं। चयनित उम्मीदवारों को हर महीने 10,900 से 15,000 रुपये तक स्टाइपेंड मिलेगा।",
+      "published_at": "2026-12-17T07:26:44+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/f024724c3c0b2fc49c472bd7454a97911797492842047355_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "कोलकाता की 13 स्ट्रैंड रोड स्थित शिपिंग कॉर्पोरेशन बिल्डिंग में गुरुवार सुबह भीषण आग लग गई। इस हादसे में एक व्यक्ति की मौत हो गई और तीन लोगों को सुरक्षित बाहर निकाला गया। बिल्डिंग में पश्चिम बंगाल के मुख्य निर्वाचन अधिकारी का कार्यालय भी स्थित है। कोलकाता में शिपिंग कॉर्पोरेशन की बिल्डिंग (13 स्ट्रैंड रोड) में आग लग गई है.",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "10वीं-आईटीआई से लेकर इंजीनियरिंग तक के उम्मीदवारों को मौका: डीआरडीओ में 144 पदों पर भर्ती, ऐसे करें",
-          "summary": "डीआरडीओ की चार प्रयोगशालाओं में इंजीनियरिंग और विज्ञान के उम्मीदवारों के लिए 144 इंटरनशिप और अप्रेंटिसशिप पद खाली हैं। चयनित उम्मीदवारों को हर महीने 10,900 से 15,000 रुपये तक का स्टाइपेंड दिया जाएगा। डीआरडीओ की चार प्रयोगशालाओं में इंजीनियरिंग, विज्ञान, डिप्लोमा और आईटीआई उम्मीदवारों के लिए इंटर्नशिप और अप्रेंटिसशिप के 144 अवसर हैं। चयनित उम्मीदवारों को हर महीने 10,900 से 15,000 रुपये तक स्टाइपेंड मिलेगा।",
+          "title": "कोलकाता की शिपिंग कॉर्पोरेशन बिल्डिंग में लगी भीषण आग, 1 की मौत, 3 को किया रेस्क्यू",
+          "summary": "कोलकाता की 13 स्ट्रैंड रोड स्थित शिपिंग कॉर्पोरेशन बिल्डिंग में गुरुवार सुबह भीषण आग लग गई। इस हादसे में एक व्यक्ति की मौत हो गई और तीन लोगों को सुरक्षित बाहर निकाला गया। बिल्डिंग में पश्चिम बंगाल के मुख्य निर्वाचन अधिकारी का कार्यालय भी स्थित है। कोलकाता में शिपिंग कॉर्पोरेशन की बिल्डिंग (13 स्ट्रैंड रोड) में आग लग गई है.",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "सास- बहू आज खाने में क्या बनाया है? बहू का जवाब सुनकर पेट पकड़कर हंसेंगे आप",
-      "url": "https://www.amarujala.com/photo-gallery/humour/funny-saas-bahu-hilarious-comedy-funny-hindi-jokes-goes-viral-on-internet-2026-12-17",
-      "source": "Amar Ujala National",
+      "title": "सुप्रीम कोर्ट कॉलेजियम का बड़ा फैसला, इलाहाबाद हाईकोर्ट के लिए 15 नामों की सिफारिश",
+      "url": "https://www.abplive.com/news/india/allahabad-high-court-15-judges-supreme-court-collegium-approved-3228277",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-17T07:16:00+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/07/22/viral-funny-jokes_16b22121d5c3840ecb0fd1c6a59a0182.jpeg?w=1200&dpr=1.0",
-      "summary": "यह समाचार आइटम एक व्यंग्यपूर्ण प्रश्न पर आधारित है। इसमें सास और बहू के बीच खाने के विषय पर हल्की-फुल्की बातचीत का उल्लेख है। कोई ठोस तथ्य या घटना नहीं है। जब हम खुलकर हंसते हैं तो कुछ देर के लिए ही सही, रोजमर्रा की चिंताओं को भूल जाते हैं। इसलिए जरूरी है कि दिनभर की व्यस्तता के बीच अपने लिए भी थोड़ा समय निकालें और हंसी-मजाक करें।",
+      "published_at": "2026-12-17T07:19:20+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/b9ec872f6df814284a70da5ddb23683f1797491722649355_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "सुप्रीम कोर्ट कॉलेजियम ने इलाहाबाद हाईकोर्ट में न्यायाधीशों की नियुक्ति हेतु 15 अधिवक्ताओं के नामों की सिफारिश की है। यह फैसला उत्तर प्रदेश की न्यायिक व्यवस्था को बेहतर बनाने के उद्देश्य से लिया गया है। सभी 15 नामों पर कॉलेजियम की बैठक में सहमति बनी है। उत्तर प्रदेश की न्यायिक व्यवस्था को बेहतर बनाने के लिए सु्प्रीम कोर्ट ने एक बड़ा कदम उठाया है.",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "सास- बहू आज खाने में क्या बनाया है? बहू का जवाब सुनकर पेट पकड़कर हंसेंगे आप",
-          "summary": "यह समाचार आइटम एक व्यंग्यपूर्ण प्रश्न पर आधारित है। इसमें सास और बहू के बीच खाने के विषय पर हल्की-फुल्की बातचीत का उल्लेख है। कोई ठोस तथ्य या घटना नहीं है। जब हम खुलकर हंसते हैं तो कुछ देर के लिए ही सही, रोजमर्रा की चिंताओं को भूल जाते हैं। इसलिए जरूरी है कि दिनभर की व्यस्तता के बीच अपने लिए भी थोड़ा समय निकालें और हंसी-मजाक करें।",
+          "title": "सुप्रीम कोर्ट कॉलेजियम का बड़ा फैसला, इलाहाबाद हाईकोर्ट के लिए 15 नामों की सिफारिश",
+          "summary": "सुप्रीम कोर्ट कॉलेजियम ने इलाहाबाद हाईकोर्ट में न्यायाधीशों की नियुक्ति हेतु 15 अधिवक्ताओं के नामों की सिफारिश की है। यह फैसला उत्तर प्रदेश की न्यायिक व्यवस्था को बेहतर बनाने के उद्देश्य से लिया गया है। सभी 15 नामों पर कॉलेजियम की बैठक में सहमति बनी है। उत्तर प्रदेश की न्यायिक व्यवस्था को बेहतर बनाने के लिए सु्प्रीम कोर्ट ने एक बड़ा कदम उठाया है.",
           "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "21 साल बाद आयरलैंड का दौरा करेगी भारतीय महिला टीम: अगले साल खेली जाएगी सीमित ओवरों की सीरीज, होंगे",
-      "url": "https://www.amarujala.com/cricket/cricket-news/ireland-will-host-indian-women-team-for-first-time-in-21-years-in-landmark-2027-series-know-details-2026-12-17",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-17T07:14:05+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/10/23/bharataya-mahal-tama_50c93f572cf42aef6264c37780128394.jpeg?w=1200&dpr=1.0",
-      "summary": "भारतीय महिला क्रिकेट टीम जुलाई 2027 में 21 साल बाद आयरलैंड का दौरा करेगी। दोनों टीमों के बीच तीन वनडे और तीन टी20 मैचों की सीरीज खेली जाएगी। दोनों टीमों के बीच तीन वनडे और तीन टी20 मैचों की ऐतिहासिक सीरीज खेली जाएगी। 21 साल बाद आयरलैंड का दौरा करेगी भारतीय महिला टीम: अगले साल खेली जाएगी सीमित ओवरों की सीरीज, होंगे।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "21 साल बाद आयरलैंड का दौरा करेगी भारतीय महिला टीम: अगले साल खेली जाएगी सीमित ओवरों की सीरीज, होंगे",
-          "summary": "भारतीय महिला क्रिकेट टीम जुलाई 2027 में 21 साल बाद आयरलैंड का दौरा करेगी। दोनों टीमों के बीच तीन वनडे और तीन टी20 मैचों की सीरीज खेली जाएगी। दोनों टीमों के बीच तीन वनडे और तीन टी20 मैचों की ऐतिहासिक सीरीज खेली जाएगी। 21 साल बाद आयरलैंड का दौरा करेगी भारतीय महिला टीम: अगले साल खेली जाएगी सीमित ओवरों की सीरीज, होंगे।",
-          "region": "यूरोप और रूस"
         }
       }
     },
     {
       "title": "ब्राजील के विरोध के बीच घोषणापत्र पर लगी मुहर, बिना सर्वसम्मति के जारी किया गया",
       "url": "https://www.amarujala.com/world/g20-miami-declaration-issued-without-consensus-19-members-back-us-led-business-agenda-2026-12-17",
-      "source": "Amar Ujala Breaking",
+      "source": "Amar Ujala World",
       "sources": [],
       "published_at": "2026-12-17T07:12:33+00:00",
       "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/16/g20-leaders-summit-live-donald-trump-pm-modi-xi-jinping-mark-carney-and-other-world-leaders-in-m_ddd422d5cf4e4256a7f0d2c13045c10d.gif?w=1200&dpr=1.0",
@@ -416,56 +650,20 @@
       }
     },
     {
-      "title": "मार्को यानसेन के साथ ये क्या हुआ!: IPL से संन्यास लेकर पाकिस्तान जाने की थी तैयारी, पर अब न घर के",
-      "url": "https://www.amarujala.com/cricket/ipl-vs-psl-row-cricket-south-africa-sides-with-bcci-denies-noc-to-marco-jansen-after-ipl-retirement-2026-12-17",
-      "source": "Amar Ujala Breaking",
+      "title": "शराब से कोकीन तक, देश में नशे का कितना बड़ा जाल? जनवरी से शुरू होगा मेगा सर्वे",
+      "url": "https://www.abplive.com/news/india/alcohol-to-cocaine-how-widespread-is-drug-use-in-india-mega-survey-to-begin-in-january-2027-3228264",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-17T07:08:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/marco-jansen-psl-noc-denied-cricket-south-africa-bcci-ipl-vs-psl-2027-devajit-saikia-bcci-stateme_7f948bcc409d339be4c7c9eaee5da1b9.jpeg?w=1200&dpr=1.0",
-      "summary": "मार्को यानसेन ने IPL 2027 ऑक्शन से एक हफ्ते पहले संन्यास लिया। अब वे PSL में खेलने की तैयारी कर रहे हैं। IPL 2027 ऑक्शन से ठीक एक हफ्ते पहले संन्यास लेकर पाकिस्तान सुपर लीग (PSL) में मोटी रकम बटोरने का सपना देख रहे साउथ अफ्रीकी ऑलराउंडर मार्को यानसेन को बड़ा झटका लगा है। मार्को यानसेन के साथ ये क्या हुआ!: IPL से संन्यास लेकर पाकिस्तान जाने की थी तैयारी, पर अब न घर के।",
+      "published_at": "2026-12-17T06:47:07+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/16062bbefe4ba1dcd05369aad9d839441797489873284130_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "भारत में मादक पदार्थों के सेवन का आकलन करने हेतु जनवरी 2027 तक राष्ट्रीय सर्वे शुरू होगा। इस सर्वे में देशभर के लगभग 20 लाख लोगों को शामिल किया जाएगा। पांच राज्यों में विधानसभा चुनावों के कारण फील्डवर्क चुनाव के बाद कराया जाएगा। भारत में मादक पदार्थों के सेवन और उससे जुड़ी समस्याओं का आकलन करने के लिए अब तक का सबसे बड़ा राष्ट्रीय सर्वे जनवरी 2027 तक शुरू होने की उम्मीद है.",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "मार्को यानसेन के साथ ये क्या हुआ!: IPL से संन्यास लेकर पाकिस्तान जाने की थी तैयारी, पर अब न घर के",
-          "summary": "मार्को यानसेन ने IPL 2027 ऑक्शन से एक हफ्ते पहले संन्यास लिया। अब वे PSL में खेलने की तैयारी कर रहे हैं। IPL 2027 ऑक्शन से ठीक एक हफ्ते पहले संन्यास लेकर पाकिस्तान सुपर लीग (PSL) में मोटी रकम बटोरने का सपना देख रहे साउथ अफ्रीकी ऑलराउंडर मार्को यानसेन को बड़ा झटका लगा है। मार्को यानसेन के साथ ये क्या हुआ!: IPL से संन्यास लेकर पाकिस्तान जाने की थी तैयारी, पर अब न घर के।",
+          "title": "शराब से कोकीन तक, देश में नशे का कितना बड़ा जाल? जनवरी से शुरू होगा मेगा सर्वे",
+          "summary": "भारत में मादक पदार्थों के सेवन का आकलन करने हेतु जनवरी 2027 तक राष्ट्रीय सर्वे शुरू होगा। इस सर्वे में देशभर के लगभग 20 लाख लोगों को शामिल किया जाएगा। पांच राज्यों में विधानसभा चुनावों के कारण फील्डवर्क चुनाव के बाद कराया जाएगा। भारत में मादक पदार्थों के सेवन और उससे जुड़ी समस्याओं का आकलन करने के लिए अब तक का सबसे बड़ा राष्ट्रीय सर्वे जनवरी 2027 तक शुरू होने की उम्मीद है.",
           "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "ट्रांसजेंडर महिलाओं के यौन शोषण पर चलेगा दुष्कर्म का केस, पुलिसकर्मी पर क्या है आरोप?",
-      "url": "https://www.amarujala.com/india-news/man-can-be-prosecuted-for-molestation-of-transgender-who-is-recognised-as-woman-kerala-hc-2026-12-17",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-17T07:01:49+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/karal-haiikarata-ka-ahama-fasal_5ee829967140b276eaeed7eb674fec63.jpeg?w=1200&dpr=1.0",
-      "summary": "केरल हाई कोर्ट ने फैसला सुनाया कि ट्रांसजेंडर महिलाओं का यौन शोषण दुष्कर्म के तहत दंडनीय है। पुलिसकर्मी पर इसी आधार पर केस चलेगा। केरल अदालत का फैसला: ट्रांसजेंडर महिलाओं का हुआ यौन शोषण तो चलेगा दुष्कर्म का केस, पुलिसकर्मी पर क्या आरोप? ट्रांसजेंडर महिलाओं के यौन शोषण पर चलेगा दुष्कर्म का केस, पुलिसकर्मी पर क्या है आरोप?",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ट्रांसजेंडर महिलाओं के यौन शोषण पर चलेगा दुष्कर्म का केस, पुलिसकर्मी पर क्या है आरोप?",
-          "summary": "केरल हाई कोर्ट ने फैसला सुनाया कि ट्रांसजेंडर महिलाओं का यौन शोषण दुष्कर्म के तहत दंडनीय है। पुलिसकर्मी पर इसी आधार पर केस चलेगा। केरल अदालत का फैसला: ट्रांसजेंडर महिलाओं का हुआ यौन शोषण तो चलेगा दुष्कर्म का केस, पुलिसकर्मी पर क्या आरोप? ट्रांसजेंडर महिलाओं के यौन शोषण पर चलेगा दुष्कर्म का केस, पुलिसकर्मी पर क्या है आरोप?",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "पीड़ित परिवार को न्याय दिलाने में मदद करेगी सरकार, बेटी बोली- बदला जाए सरकारी वकील",
-      "url": "https://www.amarujala.com/india-news/daughter-of-jayabalakrishnan-who-lost-life-in-cheranalloor-accident-met-keralam-hm-demanded-change-prosecutor-2026-12-17",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-17T06:47:53+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/karalma-ka-gaha-matara-sa-mal-mataka-ka-bta_09fde28a9a53b8e7696c6b8bd53c78ec.jpeg?w=1200&dpr=1.0",
-      "summary": "जयबालाकृष्णन की बेटी ने केरल के मुख्यमंत्री से सरकारी वकील बदलने की मांग की। वे अपने पिता के मामले में न्याय चाहती हैं। पीड़ित परिवार को न्याय दिलाने में मदद करेगी सरकार, बेटी बोली- बदला जाए सरकारी वकील।",
-      "region": "Global / Multilateral",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पीड़ित परिवार को न्याय दिलाने में मदद करेगी सरकार, बेटी बोली- बदला जाए सरकारी वकील",
-          "summary": "जयबालाकृष्णन की बेटी ने केरल के मुख्यमंत्री से सरकारी वकील बदलने की मांग की। वे अपने पिता के मामले में न्याय चाहती हैं। पीड़ित परिवार को न्याय दिलाने में मदद करेगी सरकार, बेटी बोली- बदला जाए सरकारी वकील।",
-          "region": "वैश्विक / बहुपक्षीय"
         }
       }
     },
@@ -488,37 +686,19 @@
       }
     },
     {
-      "title": "यूपी से पंजाब तक किसानों और निषाद वोट बैंक पर भाजपा की नजर, क्या बदलेगा सियासी समीकरण?",
-      "url": "https://www.amarujala.com/india-news/india-us-trade-deal-bjp-eyes-farmers-nishad-vote-bank-from-up-to-punjab-will-the-political-equation-change-2026-12-17",
-      "source": "Amar Ujala Breaking",
+      "title": "बंगाल खदान हादसे में 33 मजदूरों की मौत पर बोले राहुल गांधी- 'उनकी जान इतनी सस्ती क्यों?'",
+      "url": "https://www.abplive.com/news/india/bengal-coal-mine-tragedy-rahul-gandhi-question-on-safety-says-why-is-their-life-considered-cheap-3228259",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-17T06:36:56+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/bharata-amaraka-tarada-dal-sa-bhajapa-ka-bugdha-canava-thava_ec817b6ca4052fd2f8f3319ce7d7c101.jpeg?w=1200&dpr=1.0",
-      "summary": "भारत-यूएस व्यापार समझौते के बाद भाजपा यूपी और पंजाब में किसानों व निषाद समुदाय के वोटों पर ध्यान केंद्रित कर रही है। पार्टी इस बदलाव से सियासी समीकरण में असर की उम्मीद कर रही है। भारत-यूएस ट्रेड डील: यूपी से पंजाब तक किसानों और निषाद वोट बैंक पर भाजपा की नजर, क्या बदलेगा सियासी समीकरण?",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "यूपी से पंजाब तक किसानों और निषाद वोट बैंक पर भाजपा की नजर, क्या बदलेगा सियासी समीकरण?",
-          "summary": "भारत-यूएस व्यापार समझौते के बाद भाजपा यूपी और पंजाब में किसानों व निषाद समुदाय के वोटों पर ध्यान केंद्रित कर रही है। पार्टी इस बदलाव से सियासी समीकरण में असर की उम्मीद कर रही है। भारत-यूएस ट्रेड डील: यूपी से पंजाब तक किसानों और निषाद वोट बैंक पर भाजपा की नजर, क्या बदलेगा सियासी समीकरण?",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "मुख्य निर्वाचन अधिकारी कार्यालय वाली इमारत में कैसे लगी आग? कई लोगों के फंसे होने की आशंका",
-      "url": "https://www.amarujala.com/india-news/west-bengal-kolkata-major-fire-breaks-out-at-building-housing-ceo-office-several-feared-trapped-2026-12-17",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-17T06:26:12+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/10/14/two-women-dead-after-fire-breaks-out-in-multi-storey-palghar-building_e7267b9b69357dbcc017c18a5431c9db.jpeg?w=1200&dpr=1.0",
-      "summary": "पश्चिम बंगाल के मुख्य निर्वाचन अधिकारी कार्यालय की इमारत में अचानक आग लग गई। प्रशासन ने कई लोगों के अंदर फंसे होने की आशंका जताई है। बचाव कार्य जारी है। पश्चिम बंगाल: मुख्य निर्वाचन अधिकारी कार्यालय वाली इमारत में कैसे लगी आग? कई लोगों के फंसे होने की आशंका।",
+      "published_at": "2026-12-17T06:40:43+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/72a8ae178dce9a3b9af26ef9db5e0eab1797488274167355_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "राहुल गांधी ने आसनसोल की चिनाकुड़ी कोयला खदान में हुए विस्फोट पर शोक जताया है। इस हादसे में 33 मजदूरों की मौत हो गई है। उन्होंने खदानों में मजदूरों की सुरक्षा पर सवाल उठाते हुए उनकी जान को सस्ता मानने की आलोचना की है। कांग्रेस नेता राहुल गांधी ने पश्चिम बंगाल के आसनसोल स्थित चिनाकुड़ी नंबर-3 कोयला खदान में हुए विस्फोट पर शोक जताया है.",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "मुख्य निर्वाचन अधिकारी कार्यालय वाली इमारत में कैसे लगी आग? कई लोगों के फंसे होने की आशंका",
-          "summary": "पश्चिम बंगाल के मुख्य निर्वाचन अधिकारी कार्यालय की इमारत में अचानक आग लग गई। प्रशासन ने कई लोगों के अंदर फंसे होने की आशंका जताई है। बचाव कार्य जारी है। पश्चिम बंगाल: मुख्य निर्वाचन अधिकारी कार्यालय वाली इमारत में कैसे लगी आग? कई लोगों के फंसे होने की आशंका।",
+          "title": "बंगाल खदान हादसे में 33 मजदूरों की मौत पर बोले राहुल गांधी- 'उनकी जान इतनी सस्ती क्यों?'",
+          "summary": "राहुल गांधी ने आसनसोल की चिनाकुड़ी कोयला खदान में हुए विस्फोट पर शोक जताया है। इस हादसे में 33 मजदूरों की मौत हो गई है। उन्होंने खदानों में मजदूरों की सुरक्षा पर सवाल उठाते हुए उनकी जान को सस्ता मानने की आलोचना की है। कांग्रेस नेता राहुल गांधी ने पश्चिम बंगाल के आसनसोल स्थित चिनाकुड़ी नंबर-3 कोयला खदान में हुए विस्फोट पर शोक जताया है.",
           "region": "दुनिया"
         }
       }
@@ -542,38 +722,20 @@
       }
     },
     {
-      "title": "‘डूम’ को डेवलप करने में भटका MCU, नहीं कायम रख पाए रोमांच; क्रेडिट सीन ने बचाई लाज",
-      "url": "https://www.amarujala.com/entertainment/movie-review/avengers-doomsday-movie-review-and-rating-in-hindi-starring-robert-downey-junior-as-doctor-doom-from-mcu-2026-12-17",
-      "source": "Amar Ujala Breaking",
+      "title": "'पहले भी वही चिंता और अब भी...', भारत-EU डील से आखिर खुश क्यों नहीं कांग्रेस?",
+      "url": "https://www.abplive.com/news/india/india-eu-fta-in-brussels-congress-jairam-ramesh-on-import-and-cbam-issues-3228244",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-17T06:18:22+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/evajarasa-damasada-mava-ravaya_26e6de12fe8c0d77f37380f7bbb3e4f5.jpeg?w=1200&dpr=1.0",
-      "summary": "मार्वल की पांचवीं एवेंजर्स फिल्म 'डूम्सडे' सात साल बाद रिलीज हुई है। इसमें रॉबर्ट डाउनी जूनियर विलेन 'डूम' के रूप में नजर आएंगे। फिल्म में कई सुपरहीरो गायब हैं। मार्वल सिनेमैटिक यूनिवर्स सात साल बाद अपनी सुपरहीरो सीरीज 'एवेंजर्स' की पांचवी फिल्म 'डूम्सडे' लेकर लौटा है। फिल्म से भले ही कई सुपरहीरो गायब हैं पर राॅबर्ट डाउनी जूनियर को विलन 'डूम' के किरदार में देखने के लिए सभी उत्सुक हैं।",
-      "region": "Europe & Russia",
+      "published_at": "2026-12-17T06:12:15+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/17/f752133a286f5f018c7fe38c3d44fcfe17974872409021200_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "कांग्रेस ने भारत और यूरोपियन यूनियन के बीच हुए मुक्त व्यापार समझौते पर चिंता जताई है। पार्टी महासचिव जयराम रमेश ने कहा कि इस डील से भारत के व्यापार घाटे पर पड़ने वाले असर पर नजर रखना ज़रूरी है। भारत और यूरोपियन यूनियन (EU) के बीच हुए मुक्त व्यापार समझौते (FTA) पर कांग्रेस का रिएक्शन आया है. पार्टी महासचिव और सांसद जयराम रमेश ने इस पर पार्टी की चिंता सामने रखी है.",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "‘डूम’ को डेवलप करने में भटका MCU, नहीं कायम रख पाए रोमांच; क्रेडिट सीन ने बचाई लाज",
-          "summary": "मार्वल की पांचवीं एवेंजर्स फिल्म 'डूम्सडे' सात साल बाद रिलीज हुई है। इसमें रॉबर्ट डाउनी जूनियर विलेन 'डूम' के रूप में नजर आएंगे। फिल्म में कई सुपरहीरो गायब हैं। मार्वल सिनेमैटिक यूनिवर्स सात साल बाद अपनी सुपरहीरो सीरीज 'एवेंजर्स' की पांचवी फिल्म 'डूम्सडे' लेकर लौटा है। फिल्म से भले ही कई सुपरहीरो गायब हैं पर राॅबर्ट डाउनी जूनियर को विलन 'डूम' के किरदार में देखने के लिए सभी उत्सुक हैं।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "आसनसोल में अब तक 33 मौतें, 84 घंटे से फंसे हैं 29 श्रमिक; अब तक कितने गिरफ्तार?",
-      "url": "https://www.amarujala.com/live/india-news/asansol-mine-tragedy-live-updates-death-toll-rises-many-workers-still-trapped-what-latest-on-rescue-operations-2026-12-16",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-17T06:17:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/16/bgal-khathana-hathasa_855e60e54863b6c9c11c5fff696aa1f5.gif?w=1200&dpr=1.0",
-      "summary": "आसनसोल में हुए हादसे में अब तक 33 लोगों की मौत हो चुकी है। 29 श्रमिक 84 घंटों से फंसे हुए हैं। प्रशासन ने शवों की पहचान के लिए डीएनए जांच शुरू कर दी है। आसनसोल हादसा LIVE: अब तक मृतकों की संख्या हुई 18, डीएनए जांच से होगी शवों की पहचान; बचाव में जुटे विशेषज्ञ। आसनसोल में अब तक 33 मौतें, 84 घंटे से फंसे हैं 29 श्रमिक; अब तक कितने गिरफ्तार?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आसनसोल में अब तक 33 मौतें, 84 घंटे से फंसे हैं 29 श्रमिक; अब तक कितने गिरफ्तार?",
-          "summary": "आसनसोल में हुए हादसे में अब तक 33 लोगों की मौत हो चुकी है। 29 श्रमिक 84 घंटों से फंसे हुए हैं। प्रशासन ने शवों की पहचान के लिए डीएनए जांच शुरू कर दी है। आसनसोल हादसा LIVE: अब तक मृतकों की संख्या हुई 18, डीएनए जांच से होगी शवों की पहचान; बचाव में जुटे विशेषज्ञ। आसनसोल में अब तक 33 मौतें, 84 घंटे से फंसे हैं 29 श्रमिक; अब तक कितने गिरफ्तार?",
-          "region": "दुनिया"
+          "title": "'पहले भी वही चिंता और अब भी...', भारत-EU डील से आखिर खुश क्यों नहीं कांग्रेस?",
+          "summary": "कांग्रेस ने भारत और यूरोपियन यूनियन के बीच हुए मुक्त व्यापार समझौते पर चिंता जताई है। पार्टी महासचिव जयराम रमेश ने कहा कि इस डील से भारत के व्यापार घाटे पर पड़ने वाले असर पर नजर रखना ज़रूरी है। भारत और यूरोपियन यूनियन (EU) के बीच हुए मुक्त व्यापार समझौते (FTA) पर कांग्रेस का रिएक्शन आया है. पार्टी महासचिव और सांसद जयराम रमेश ने इस पर पार्टी की चिंता सामने रखी है.",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
@@ -592,168 +754,6 @@
           "title": "सीरिया में नेपाली शांति सैनिकों पर हमला: चार की मौत, 11 घायल; पीएम बालेन शाह और विदेश मंत्री ने",
           "summary": "सीरिया में नेपाली शांति सैनिकों पर हमले में चार की मौत हुई और 11 घायल हुए। प्रधानमंत्री बालेन शाह और विदेश मंत्री ने घटना पर प्रतिक्रिया दी। सीरिया में नेपाली शांति सैनिकों पर हमला: चार की मौत, 11 घायल; पीएम बालेन शाह और विदेश मंत्री ने।",
           "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "एपस्टीन फाइल्स पर ट्रंप का बड़ा दांव, 419 सांसदों के समर्थन वाले बिल पर लगाया वीटो; अपनी ही पार्टी",
-      "url": "https://www.patrika.com/world-news/trump-veto-epstein-files-bill-us-congress-21234429",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-17T06:07:07+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Jeffrey-Epstein.webp",
-      "summary": "ट्रंप ने एपस्टीन दस्तावेज सार्वजनिक करने वाले बिल पर वीटो लगाया। बिल को 419 सांसदों का समर्थन था। रिपब्लिकन सांसद थॉमस मैसी ने फैसले को चुनौती दी। Donald Trump: अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने जेफ्री एपस्टीन से जुड़े दस्तावेज सार्वजनिक करने के लिए लाए गए बिल पर आखिरी समय में वीटो लगा दिया। आधी रात की समयसीमा खत्म होने से करीब 10 मिनट पहले लिए गए इस फैसले ने अमेरिकी राजनीति में नया विवाद खड़ा कर दिया है।",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "एपस्टीन फाइल्स पर ट्रंप का बड़ा दांव, 419 सांसदों के समर्थन वाले बिल पर लगाया वीटो; अपनी ही पार्टी",
-          "summary": "ट्रंप ने एपस्टीन दस्तावेज सार्वजनिक करने वाले बिल पर वीटो लगाया। बिल को 419 सांसदों का समर्थन था। रिपब्लिकन सांसद थॉमस मैसी ने फैसले को चुनौती दी। Donald Trump: अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने जेफ्री एपस्टीन से जुड़े दस्तावेज सार्वजनिक करने के लिए लाए गए बिल पर आखिरी समय में वीटो लगा दिया। आधी रात की समयसीमा खत्म होने से करीब 10 मिनट पहले लिए गए इस फैसले ने अमेरिकी राजनीति में नया विवाद खड़ा कर दिया है।",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "बच्चों की प्राइवेसी मामले में गूगल को बड़ा झटका, जेमिनी केस में देगा 1 अरब डॉलर का जुर्माना",
-      "url": "https://www.amarujala.com/world/children-privacy-gemini-case-setback-for-google-give-one-billion-dollar-compensation-2026-12-17",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-17T06:05:06+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2025/09/05/google-lawsuit_6366feb42d60498e07b5e29b131f5d7f.jpeg?w=1200&dpr=1.0",
-      "summary": "गूगल को जेमिनी केस में बच्चों की गोपनीयता उल्लंघन पर 1 अरब डॉलर का जुर्माना देना होगा। यह राशि लगभग 8400 करोड़ रुपये के बराबर है। बच्चों की प्राइवेसी मामले में गूगल को बड़ा झटका, जेमिनी केस में देगा 1 अरब डॉलर का जुर्माना।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "बच्चों की प्राइवेसी मामले में गूगल को बड़ा झटका, जेमिनी केस में देगा 1 अरब डॉलर का जुर्माना",
-          "summary": "गूगल को जेमिनी केस में बच्चों की गोपनीयता उल्लंघन पर 1 अरब डॉलर का जुर्माना देना होगा। यह राशि लगभग 8400 करोड़ रुपये के बराबर है। बच्चों की प्राइवेसी मामले में गूगल को बड़ा झटका, जेमिनी केस में देगा 1 अरब डॉलर का जुर्माना।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "बच्चों से खिलवाड़ कर रहा था Google, देना होगा 8400 करोड़ का जुर्माना, बदलेंगे नियम भी",
-      "url": "https://hindi.news18.com/world/america-google-to-pay-8400-crore-fine-in-ftc-settlement-let-schools-opt-out-of-ai-mode-parents-schools-complaint-ws-l-11063664.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-17T05:51:12+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/10/google-shares-2026-10-c532cd9a2e5b575e9321c5067af45529-1200x800.jpg",
-      "summary": "गूगल को बच्चों की सुरक्षा और गोपनीयता के उल्लंघन पर 1 अरब डॉलर का जुर्माना देना होगा। कंपनी को अपने नियमों में भी बदलाव करना होगा। Google to pay 8400 Crore Fine: टेक कंपनियों की बादशाह मानी जाने वाली गूगल को बच्चों के माता-पिता के आगे झुकना पड़ा है. आखिरकार इस टेक कंपनी को बच्चों की प्राइवेसी और सिक्योरिटी में सेंध लगाने के बदले 1 अरब डॉलर यानि करीब 8400 करोड़ रुपये से ज्यादा जुर्माना देना पड़ेगा.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "बच्चों से खिलवाड़ कर रहा था Google, देना होगा 8400 करोड़ का जुर्माना, बदलेंगे नियम भी",
-          "summary": "गूगल को बच्चों की सुरक्षा और गोपनीयता के उल्लंघन पर 1 अरब डॉलर का जुर्माना देना होगा। कंपनी को अपने नियमों में भी बदलाव करना होगा। Google to pay 8400 Crore Fine: टेक कंपनियों की बादशाह मानी जाने वाली गूगल को बच्चों के माता-पिता के आगे झुकना पड़ा है. आखिरकार इस टेक कंपनी को बच्चों की प्राइवेसी और सिक्योरिटी में सेंध लगाने के बदले 1 अरब डॉलर यानि करीब 8400 करोड़ रुपये से ज्यादा जुर्माना देना पड़ेगा.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "ब्रसेल्स में 'मेलोडी' मोमेंट, सभी नेताओं के साथ सेल्फी, फिर PM मोदी से दोस्ताना अंदाज में हाथ",
-      "url": "https://hindi.news18.com/world/europe-giorgia-meloni-pm-modi-selfie-video-goes-viral-during-india-eu-fta-in-brussels-ws-l-11063402.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-17T05:48:55+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/MODI-MELONI-2026-12-96b186a58c228a4049b937d84b9a1b66-1200x800.jpg",
-      "summary": "ब्रसेल्स में यूरोपीय संघ की बैठक के दौरान जॉर्जिया मेलोनी ने नेताओं के साथ सेल्फी ली। उन्होंने पीएम मोदी के साथ दोस्ताना अंदाज में हाथ मिलाया। Giorgia Meloni PM Modi selfie video: प्रधानमंत्री नरेंद्र मोदी और इटैलियन पीएम जॉर्जिया मेलोनी के बीच की दोस्ती सोशल मीडिया पर खूब चर्चा का विषय बनी रहती है. एक बार फिर से दोनों ग्लोबल लीडर्स का दोस्ताना अंदाजा यूरोपियन यूनियन में दिखाई दिया, जब मेलोनी अपने अंदाज में नेताओं के साथ सेल्फी क्लिक करती दिखीं.",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ब्रसेल्स में 'मेलोडी' मोमेंट, सभी नेताओं के साथ सेल्फी, फिर PM मोदी से दोस्ताना अंदाज में हाथ",
-          "summary": "ब्रसेल्स में यूरोपीय संघ की बैठक के दौरान जॉर्जिया मेलोनी ने नेताओं के साथ सेल्फी ली। उन्होंने पीएम मोदी के साथ दोस्ताना अंदाज में हाथ मिलाया। Giorgia Meloni PM Modi selfie video: प्रधानमंत्री नरेंद्र मोदी और इटैलियन पीएम जॉर्जिया मेलोनी के बीच की दोस्ती सोशल मीडिया पर खूब चर्चा का विषय बनी रहती है. एक बार फिर से दोनों ग्लोबल लीडर्स का दोस्ताना अंदाजा यूरोपियन यूनियन में दिखाई दिया, जब मेलोनी अपने अंदाज में नेताओं के साथ सेल्फी क्लिक करती दिखीं.",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "Rahul Gandhi Saharanpur Rally Live: सहारनपुर पहुंचे दोनों नेता, राहुल-अखिलेश के पोस्टर ने खींचा",
-      "url": "https://www.amarujala.com/uttar-pradesh/saharanpur/rahul-and-priyanka-gandhi-to-address-congress-rally-in-saharanpur-today-2026-12-17",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-17T05:27:34+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/saharanapara-ma-rahal-ka-ral_d9648954a75920eee2a2612a6151eafc.jpeg?w=1200&dpr=1.0",
-      "summary": "सहारनपुर में कांग्रेस की रैली के लिए सुबह से ही भीड़ जुट गई। राहुल और प्रियंका गांधी के पोस्टर लोगों का ध्यान खींचे। इमरान मसूद ने ट्रेड डील पर निशाना साधा। सहारनपुर में राहुल-प्रियंका की कांग्रेस रैली के लिए आज सुबह से ही भीड़ जुटनी शुरू हो गई है। वहीं इमरान मसूद ने ट्रेड डील पर साधा निशाना।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "Rahul Gandhi Saharanpur Rally Live: सहारनपुर पहुंचे दोनों नेता, राहुल-अखिलेश के पोस्टर ने खींचा",
-          "summary": "सहारनपुर में कांग्रेस की रैली के लिए सुबह से ही भीड़ जुट गई। राहुल और प्रियंका गांधी के पोस्टर लोगों का ध्यान खींचे। इमरान मसूद ने ट्रेड डील पर निशाना साधा। सहारनपुर में राहुल-प्रियंका की कांग्रेस रैली के लिए आज सुबह से ही भीड़ जुटनी शुरू हो गई है। वहीं इमरान मसूद ने ट्रेड डील पर साधा निशाना।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "अमेरिका में भारतीय मूल के युवक पर मानव तस्करी का आरोप; गुटेरेस ने वीटो के दुरुपयोग पर जताई चिंत",
-      "url": "https://www.amarujala.com/world/world-updates-of-17-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-17",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-17T05:26:45+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2025/02/27/world-updates_ada29d0698ac05730f42b55e98101cbe.jpeg?w=1200&dpr=1.0",
-      "summary": "तुर्किये ने इंडोनेशिया से खरीदे S-400 मिसाइल प्रणाली को वापस लेने की संभावना जताई है। इससे रूसी हथियारों के यूरोप में पुनर्वितरण का नया रास्ता खुल सकता है। रूस से खरीदे S-400 इंडोनेशिया को दे सकता है तुर्किये; वेस्ट बैंक में हिंसा पर पोप ने जताई चिंता। अमेरिका में भारतीय मूल के युवक पर मानव तस्करी का आरोप; गुटेरेस ने वीटो के दुरुपयोग पर जताई चिंत।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "अमेरिका में भारतीय मूल के युवक पर मानव तस्करी का आरोप; गुटेरेस ने वीटो के दुरुपयोग पर जताई चिंत",
-          "summary": "तुर्किये ने इंडोनेशिया से खरीदे S-400 मिसाइल प्रणाली को वापस लेने की संभावना जताई है। इससे रूसी हथियारों के यूरोप में पुनर्वितरण का नया रास्ता खुल सकता है। रूस से खरीदे S-400 इंडोनेशिया को दे सकता है तुर्किये; वेस्ट बैंक में हिंसा पर पोप ने जताई चिंता। अमेरिका में भारतीय मूल के युवक पर मानव तस्करी का आरोप; गुटेरेस ने वीटो के दुरुपयोग पर जताई चिंत।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "जॉर्जिया मेलोनी ने स्टेज पर सभी को इग्नोर कर सिर्फ पीएम नरेंद्र मोदी से मिलाया हाथ, वायरल हुआ वीडियो",
-      "url": "https://www.patrika.com/world-news/giorgia-meloni-shook-hands-with-only-pm-narendra-modi-and-then-walked-out-video-goes-viral-21234213",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-17T05:10:30+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/meloni-shakes-hands-with-pm-modi.webp",
-      "summary": "ब्रसेल्स में भारत और यूरोपीय यूनियन के बीच मुक्त व्यापार समझौते पर हस्ताक्षर हुए। इसे 'मदर ऑफ ऑल डील्स' कहा जा रहा है। जॉर्जिया मेलोनी ने स्टेज पर केवल नरेंद्र मोदी से हाथ मिलाया। बेल्जियम (Belgium) के ब्रसेल्स (Brussels) शहर में भारत (India) और यूरोपीय यूनियन (European Union – EU) के बीच फ्री ट्रेड एग्रीमेंट (India-EU FTA), जिसे ‘मदर ऑफ ऑल डील्स’ (Mother of All Deals) भी कहा जा रहा है, पर हस्ताक्षर हो गए हैं।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "जॉर्जिया मेलोनी ने स्टेज पर सभी को इग्नोर कर सिर्फ पीएम नरेंद्र मोदी से मिलाया हाथ, वायरल हुआ वीडियो",
-          "summary": "ब्रसेल्स में भारत और यूरोपीय यूनियन के बीच मुक्त व्यापार समझौते पर हस्ताक्षर हुए। इसे 'मदर ऑफ ऑल डील्स' कहा जा रहा है। जॉर्जिया मेलोनी ने स्टेज पर केवल नरेंद्र मोदी से हाथ मिलाया। बेल्जियम (Belgium) के ब्रसेल्स (Brussels) शहर में भारत (India) और यूरोपीय यूनियन (European Union – EU) के बीच फ्री ट्रेड एग्रीमेंट (India-EU FTA), जिसे ‘मदर ऑफ ऑल डील्स’ (Mother of All Deals) भी कहा जा रहा है, पर हस्ताक्षर हो गए हैं।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "संघर्ष रोकने में नाकाम सुरक्षा परिषद, भारत ने कहा- व्यापक सुधार के बिना नहीं बनेगी स्थायी शांति",
-      "url": "https://www.amarujala.com/world/india-at-un-reform-of-unsc-key-to-enduring-peace-preventing-reignition-of-conflict-2026-12-17",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-17T05:03:35+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/unsc-united-nations_4e88f8c6aba499fb05d7c2e832bb79ea.jpeg?w=1200&dpr=1.0",
-      "summary": "संयुक्त राष्ट्र सुरक्षा परिषद संघर्ष रोकने में असफल रही। भारत ने कहा कि व्यापक सुधार के बिना स्थायी शांति संभव नहीं है। परिषद की कार्यप्रणाली पर सवाल उठे। यूएनएससी: संघर्ष रोकने में नाकाम सुरक्षा परिषद, भारत ने कहा- व्यापक सुधार के बिना नहीं बनेगी स्थायी शांति।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "संघर्ष रोकने में नाकाम सुरक्षा परिषद, भारत ने कहा- व्यापक सुधार के बिना नहीं बनेगी स्थायी शांति",
-          "summary": "संयुक्त राष्ट्र सुरक्षा परिषद संघर्ष रोकने में असफल रही। भारत ने कहा कि व्यापक सुधार के बिना स्थायी शांति संभव नहीं है। परिषद की कार्यप्रणाली पर सवाल उठे। यूएनएससी: संघर्ष रोकने में नाकाम सुरक्षा परिषद, भारत ने कहा- व्यापक सुधार के बिना नहीं बनेगी स्थायी शांति।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "₹19.75 करोड़ पाने पर सिद्धार्थ ने किसे दिया श्रेय?: खुद क्रिकेटर नहीं बन सके पिता, तो बेटे के लिए",
-      "url": "https://www.amarujala.com/cricket/from-father-s-throwdowns-to-rs-19-75-crore-ipl-deal-emotional-journey-of-uncapped-star-siddharth-joon-2026-12-16",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-17T05:00:45+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/16/siddharth-joon-father-parveen-joon-siddharth-joon-ipl-2027-lucknow-super-giants-highest-paid-unc_d6a209331772bd516bd5b0adff30316b.jpeg?w=1200&dpr=1.0",
-      "summary": "आईपीएल 2027 नीलामी में सिद्धार्थ जून 19.75 करोड़ रुपये में बिके। वे सबसे महंगे अनकैप्ड खिलाड़ी बने। उनकी सफलता के पीछे पिता प्रवीण जून का त्याग है। आईपीएल 2027 के लिए नीलामी में 19.75 करोड़ रुपये में बिककर सबसे महंगे अनकैप्ड खिलाड़ी बने 21 वर्षीय सिद्धार्थ जून की सफलता के पीछे उनके पिता प्रवीण जून का अधूरा सपना और वर्षों का त्याग है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "₹19.75 करोड़ पाने पर सिद्धार्थ ने किसे दिया श्रेय?: खुद क्रिकेटर नहीं बन सके पिता, तो बेटे के लिए",
-          "summary": "आईपीएल 2027 नीलामी में सिद्धार्थ जून 19.75 करोड़ रुपये में बिके। वे सबसे महंगे अनकैप्ड खिलाड़ी बने। उनकी सफलता के पीछे पिता प्रवीण जून का त्याग है। आईपीएल 2027 के लिए नीलामी में 19.75 करोड़ रुपये में बिककर सबसे महंगे अनकैप्ड खिलाड़ी बने 21 वर्षीय सिद्धार्थ जून की सफलता के पीछे उनके पिता प्रवीण जून का अधूरा सपना और वर्षों का त्याग है।",
-          "region": "दुनिया"
         }
       }
     }
