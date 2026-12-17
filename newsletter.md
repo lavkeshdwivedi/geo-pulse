@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 17, 2026 06:41 IST
+**Updated:** December 17, 2026 13:22 IST
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### [Diez años después, una Colombia dividida reflexiona sobre la paz con las FARC](https://www.crisisgroup.org/es/qna/latin-america-caribbean/colombia/decade-divided-colombia-reflects-peace-farc)
 *International Crisis Group* - Jueves, Diciembr (iso: Jueves, Diciembre 3, 2026 - 15:58)
-<!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+<!-- image: https://images.pexels.com/photos/12774460/pexels-photo-12774460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
 
@@ -54,15 +54,67 @@ Somali Airlines resumed operations for the first time in 35 years following the 
 
 The incoming Israeli government assumes office amid international calls for a policy reset toward Palestinians. Outside powers are urged to state their expectations clearly and outline consequences if Israel refuses to change course. This approach aims to secure immediate diplomatic leverage rather than waiting for voluntary shifts in behavior. The incoming Israeli government will hope for breathing room as it assumes office.
 
+### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
+*International Crisis Group* - Dec 11, 05:30 IST (iso: 2026-12-11T00:00:00+00:00)
+<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Crisis Group's weekly radar tracks global conflicts and crises. Field experts explain why specific hotspots matter. The brief covers under-reported trends and major developments. It offers context on what should be done next. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching. Whether an under-reported trend or a headline-grabbing development, our field experts explain why it matters or what should be done.
+
+---
+
+## Europe & Russia
+
+### [Peruvians living with flood risk begin latest climate litigation against German energy company](https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company)
+*The Guardian* - Dec 17, 10:30 IST (iso: 2026-12-17T05:00:05+00:00)
+<!-- image: https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6 -->
+
+Four Peruvians facing home loss from a melting glacier filed climate damages claims against RWE in Essen. The suit targets the German energy company's headquarters. Claimants seek to build on prior litigation precedent. The case highlights direct human impact from glacial retreat. Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, h.
+
+### [Living Conditions In Crimea Deteriorate As Anger Grows](https://www.rferl.org/a/crimea-deteriorating-conditions-bridge-war-russia-ukraine/33922101.html)
+*Radio Free Europe / Liberty* - Dec 17, 01:56 IST (iso: 2026-12-16T20:26:40+00:00)
+<!-- image: https://gdb.rferl.org/c5dca94a-03a4-4c73-3359-08df407f9921_w1200_h630.jpg -->
+
+Ukrainian drone strikes on infrastructure have worsened living conditions in Crimea. The November attack on the Crimea Bridge deepened the peninsula's isolation. Residents are now questioning the stability of Russian control over the region. Deteriorating conditions caused primarily by Ukrainian drone strikes on infrastructure, and a growing sense of isolation following the November attack on the Crimea Bridge, is causing some on the peninsula to murmur what was once virtually unthinkable.
+
+### [Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage](https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html)
+*Radio Free Europe / Liberty* - Dec 16, 21:03 IST (iso: 2026-12-16T15:33:12+00:00)
+<!-- image: https://gdb.rferl.org/22584819-1b6f-49e7-2fb1-08df3ee80755_cx0_cy5_cw0_w1200_h630.jpg -->
+
+An explosion hit the Prva Iskra factory in Serbia, a key European explosives producer. The incident fuels suspicions of Russian sabotage. European countries are currently investigating a series of fires and incidents in the military and defense sectors, some linked to Russia. The explosion at the Prva Iskra factory in Serbia, one of Europe's key producers of explosives used in ammunition production, comes at a time when European countries are investigating a series of fires and incidents in the military and defense industries, some of which have been linked to Russia.
+
+### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
+*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image770x420cropped.jpg -->
+
+UN human rights UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’. As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.
+
+### [At Least 9 Killed In Russian Missile Strikes On Ukraine Amid Major POW Swap](https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html)
+*Radio Free Europe / Liberty* - Dec 16, 12:49 IST (iso: 2026-12-16T07:19:49+00:00)
+<!-- image: https://gdb.rferl.org/305b0ba4-a36a-43cf-af5f-449aea17f29b_cx0_cy10_cw0_w1200_h630.jpg -->
+
+A Russian ballistic missile struck Kyiv, killing at least seven people and injuring twenty others. Four children were among the wounded. The attack occurred while both nations completed their largest prisoner exchange since the full-scale invasion began. Moscow's ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was described as the largest prisoner exchange since the start of Russia's full-scale invasion.
+
+### [500 Ukrainian POWs Return Home In Major Prisoner Exchange](https://www.rferl.org/a/ukraine-russia-prisoner-exchange/33920544.html)
+*Radio Free Europe / Liberty* - Dec 16, 02:48 IST (iso: 2026-12-15T21:18:04+00:00)
+<!-- image: https://gdb.rferl.org/ab35a2fe-db2d-42db-8bc6-08df3ee82709_w1200_h630.jpg -->
+
+Five hundred Ukrainian prisoners of war returned home on December 15. An equal number of Russian detainees were released simultaneously. This marks the largest prisoner exchange of the conflict. Some Ukrainian captives had been held for over four years. Additional releases are expected this week. A group of freed prisoners, some of whom were imprisoned for more than four years, returned to Ukrainian soil on December 15.
+
+### [Russia used schools to erode children’s identity, UN inquiry finds](https://news.un.org/feed/view/en/story/2026/12/1169007)
+*UN News* - Dec 15, 17:30 IST (iso: 2026-12-15T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg -->
+
+A UN inquiry found Russia committed persecution against Ukrainian children. Moscow imposed its school curriculum in occupied areas. This included patriotic and military education. The report identifies this as a crime against humanity. The findings were released on Tuesday. Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.
+
+### ['All I Could Do Was Cry': Residents Describe Destruction After Serbian Factory Explosion](https://www.rferl.org/a/serbia-factory-explosion-destruction-witnesses/33920009.html)
+*Radio Free Europe / Liberty* - Dec 15, 07:12 IST (iso: 2026-12-15T01:42:10+00:00)
+<!-- image: https://gdb.rferl.org/00fc11c5-9d71-4e3d-33ab-08df3eea91f6_w1200_h630.jpg -->
+
+Residents of Baric, Serbia, described the destruction following deadly blasts at an explosives factory. At least 14 people died and over 1,700 were injured in the explosions. Locals are now struggling to rebuild their shattered homes and recover from the widespread damage. Days after a series of deadly blasts at an explosives factory in the Serbian town of Baric, RFE/RL's Balkan Service spoke to locals who were struggling to rebuild shattered homes.
+
 ---
 
 ## Asia-Pacific
-
-### [India-Pakistan films and TV dramas find fans across borders, but restrictions limit businesses](https://www.channelnewsasia.com/asia/india-pakistan-films-and-tv-dramas-find-fans-across-borders-restrictions-limit-businesses-opportunities-6720281)
-*Channel News Asia* - Dec 17, 03:30 IST (iso: 2026-12-16T22:00:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--U9P1rvK6--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/16/afp_20261203_d9d879e_v1_highres_pakistanindiamediastreaming.jpg?itok=lSroSklL -->
-
-Cross-border film and TV deals between India and Pakistan face regulatory hurdles. Shared linguistic ties make the markets natural fits, but restrictions block commercial growth. Companies are now pivoting to other regions to expand their audience reach. Shared cultural and linguistic ties make India and Pakistan natural markets for each other’s dramas and movies. Experts tell CNA that while cross-border content deals make commercial sense, restrictions are limiting business opportunities and prompting companies to seek growth in other markets.
 
 ### [Trump-Xi meal signals calm but US‑China tensions haven’t gone away](https://asiatimes.com/2026/12/trump-xi-meal-signals-calm-but-us-china-tensions-havent-gone-away/)
 *Asia Times* - Dec 16, 21:50 IST (iso: 2026-12-16T16:20:55+00:00)
@@ -100,63 +152,11 @@ Japan is converting the JS Izumo into a lead carrier, with its squared-off fligh
 
 A 5.4 magnitude earthquake struck Gansu province in north-west China, killing at least 61 people. About 90 others were injured, with dozens still trapped under rubble. Rescue workers battled sub-zero temperatures and snow to find survivors in the affected areas. The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched co.
 
-### [Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan](https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan)
-*The Guardian* - Dec 11, 16:02 IST (iso: 2026-12-11T10:32:12+00:00)
-<!-- image: https://i.guim.co.uk/img/media/76e3cd325c01f09ec46760ee6c9b42e9a3c8a654/288_0_2333_1866/master/2333.jpg?width=140&quality=85&auto=format&fit=max&s=7aa1ea1e332510edc25b18a8c68b0a8b -->
+### [Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback](https://www.crisisgroup.org/cmt/asia-pacific/bangladesh/steering-bangladesh-collision-course-sheikh-hasina-seeks-comeback)
+*International Crisis Group* - Dec 11, 05:30 IST (iso: 2026-12-11T00:00:00+00:00)
+<!-- image: https://images.pexels.com/photos/5371147/pexels-photo-5371147.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-Punch, a one-year-old Japanese macaque, died at Ichikawa city zoo after falling ill. The animal had bonded with an orangutan plushie, capturing global attention. The zoo confirmed he passed away at a veterinary facility on Friday. His death ends a viral story of animal affection. Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this weekA young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo said.
-
----
-
-## Europe & Russia
-
-### [Living Conditions In Crimea Deteriorate As Anger Grows](https://www.rferl.org/a/crimea-deteriorating-conditions-bridge-war-russia-ukraine/33922101.html)
-*Radio Free Europe / Liberty* - Dec 17, 01:56 IST (iso: 2026-12-16T20:26:40+00:00)
-<!-- image: https://gdb.rferl.org/c5dca94a-03a4-4c73-3359-08df407f9921_w1200_h630.jpg -->
-
-Ukrainian drone strikes on infrastructure have worsened living conditions in Crimea. The November attack on the Crimea Bridge deepened the peninsula's isolation. Residents are now questioning the stability of Russian control over the region. Deteriorating conditions caused primarily by Ukrainian drone strikes on infrastructure, and a growing sense of isolation following the November attack on the Crimea Bridge, is causing some on the peninsula to murmur what was once virtually unthinkable.
-
-### [World leaders chart own course, expose rifts with Trump at G-20](https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece)
-*The Hindu (International)* - Dec 16, 23:15 IST (iso: 2026-12-16T17:45:52+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/pnxgzd/article71824400.ece/alternates/LANDSCAPE_1200/20261216028L.jpg -->
-
-Canada, Brazil, and Mexico announced plans for closer trade and critical minerals cooperation at the G-20. Leaders criticized the agenda for ignoring climate change. Finland sought safeguards on artificial intelligence technology. Trump and Xi Jinping held talks over a private dinner during the summit. Canada, Brazil and Mexico announce plans for closer cooperation on trade and critical minerals; leaders criticise G-20 agenda for ignoring climate change; Finland seeks safeguards on AI technology; Trump and Xi hold talks over private dinner.
-
-### [Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage](https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html)
-*Radio Free Europe / Liberty* - Dec 16, 21:03 IST (iso: 2026-12-16T15:33:12+00:00)
-<!-- image: https://gdb.rferl.org/22584819-1b6f-49e7-2fb1-08df3ee80755_cx0_cy5_cw0_w1200_h630.jpg -->
-
-An explosion hit the Prva Iskra factory in Serbia, a key European explosives producer. The incident fuels suspicions of Russian sabotage. European countries are currently investigating a series of fires and incidents in the military and defense sectors, some linked to Russia. The explosion at the Prva Iskra factory in Serbia, one of Europe's key producers of explosives used in ammunition production, comes at a time when European countries are investigating a series of fires and incidents in the military and defense industries, some of which have been linked to Russia.
-
-### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
-*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image770x420cropped.jpg -->
-
-UN human rights UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’.
-
-### [At Least 9 Killed In Russian Missile Strikes On Ukraine Amid Major POW Swap](https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html)
-*Radio Free Europe / Liberty* - Dec 16, 12:49 IST (iso: 2026-12-16T07:19:49+00:00)
-<!-- image: https://gdb.rferl.org/305b0ba4-a36a-43cf-af5f-449aea17f29b_cx0_cy10_cw0_w1200_h630.jpg -->
-
-A Russian ballistic missile struck Kyiv, killing at least seven people and injuring twenty others. Four children were among the wounded. The attack occurred while both nations completed their largest prisoner exchange since the full-scale invasion began. Moscow's ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was described as the largest prisoner exchange since the start of Russia's full-scale invasion.
-
-### [500 Ukrainian POWs Return Home In Major Prisoner Exchange](https://www.rferl.org/a/ukraine-russia-prisoner-exchange/33920544.html)
-*Radio Free Europe / Liberty* - Dec 16, 02:48 IST (iso: 2026-12-15T21:18:04+00:00)
-<!-- image: https://gdb.rferl.org/ab35a2fe-db2d-42db-8bc6-08df3ee82709_w1200_h630.jpg -->
-
-Five hundred Ukrainian prisoners of war returned home on December 15. An equal number of Russian detainees were released simultaneously. This marks the largest prisoner exchange of the conflict. Some Ukrainian captives had been held for over four years. Additional releases are expected this week. A group of freed prisoners, some of whom were imprisoned for more than four years, returned to Ukrainian soil on December 15.
-
-### [Russia used schools to erode children’s identity, UN inquiry finds](https://news.un.org/feed/view/en/story/2026/12/1169007)
-*UN News* - Dec 15, 17:30 IST (iso: 2026-12-15T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg -->
-
-A UN inquiry found Russia committed persecution against Ukrainian children. Moscow imposed its school curriculum in occupied areas. This included patriotic and military education. The report identifies this as a crime against humanity. The findings were released on Tuesday. Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.
-
-### ['All I Could Do Was Cry': Residents Describe Destruction After Serbian Factory Explosion](https://www.rferl.org/a/serbia-factory-explosion-destruction-witnesses/33920009.html)
-*Radio Free Europe / Liberty* - Dec 15, 07:12 IST (iso: 2026-12-15T01:42:10+00:00)
-<!-- image: https://gdb.rferl.org/00fc11c5-9d71-4e3d-33ab-08df3eea91f6_w1200_h630.jpg -->
-
-Residents of Baric, Serbia, described the destruction following deadly blasts at an explosives factory. At least 14 people died and over 1,700 were injured in the explosions. Locals are now struggling to rebuild their shattered homes and recover from the widespread damage. Days after a series of deadly blasts at an explosives factory in the Serbian town of Baric, RFE/RL's Balkan Service spoke to locals who were struggling to rebuild shattered homes.
+Sheikh Hasina pledged to return to Bangladesh from exile, mobilizing supporters and sparking violence. Her comeback bid is unlikely to succeed. Analysts urge her party to halt the campaign. The government should restore order without resorting to mass arrests. Former premier Sheikh Hasina has vowed to return to Bangladesh from exile. She is unlikely to do so, but her pledge is mobilising supporters and sparking violence.
 
 ---
 
