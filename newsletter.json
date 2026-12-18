@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T02:55:07.448333+00:00",
+  "generated_at": "2026-12-18T08:57:52.745870+00:00",
   "article_count": 50,
-  "total_unique_count": 279,
+  "total_unique_count": 265,
   "digest": {
-    "en": "Maduro’s lawyer asks a US judge for immunity while his political future hangs in the balance. Meanwhile, the Philippine senate just ended Sara Duterte’s 2028 presidential bid. Two leaders, two different legal battles, same week.",
-    "hi": "रूस ने राष्ट्रपति पुतिन के आदेश पर नई परमाणु मिसाइलें और पनडुब्बियां विकसित करने की योजना घोषित की, निर्माण स्थल सिवेस्टोपोल और नॉविक में निर्धारित हैं।"
+    "en": "The UN votes on withdrawing its Lebanon force while Iran scrambles to replace lost drones. Meanwhile, the Philippine Senate convicts Sara Duterte, ending her 2028 bid. These moves reshape regional power balances.",
+    "hi": "पाकिस्तान में इस घंटे 2.53 करोड़ बच्चे स्कूल छोड़ रहे हैं, जबकि 86 लाख युवा मजदूरी में लगे हैं, शिक्षा मंत्रालय ने आंकड़े जारी किए।"
   },
   "articles": [
     {
@@ -20,6 +20,54 @@
       "translations": {}
     },
     {
+      "title": "United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+      "url": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-18T07:09:11+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/6gfyfx/article71830194.ece/alternates/LANDSCAPE_1200/Lebanon_Peacekeeping_Force_91663.jpg",
+      "summary": "The United Nations will vote to begin drawing down the UN Interim Force in Lebanon on December 31. The resolution allows the force to escort humanitarian convoys and assist Lebanese armed forces during the transition. This marks a shift for the nearly 50-year-old mission. The resolution would enable the peacekeeping force, known as the UN Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the drawdown that is set to begin Dec.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "The twin trials dragging down a Filipino political dynasty",
+      "url": "https://www.channelnewsasia.com/asia/philippines-rodrigo-sara-duterte-impeachment-icc-trial-6725086",
+      "source": "Channel News Asia",
+      "sources": [],
+      "published_at": "2026-12-18T06:30:00+00:00",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--pkYyITZI--/c_crop,h_1125,w_2000,x_0,y_55/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/2026-12-17t092734z_2018743699_rc294bao0lr3_rtrmadp_3_philippines-politics-conviction.JPG?itok=eXaaj3Oj",
+      "summary": "Sara Duterte’s removal deepens political uncertainty in the Philippines. The country faces a slowing economy, a public funds corruption scandal, and rising hostility with Beijing in the South China Sea. The twin trials now drag down the political dynasty. Sara Duterte’s removal brings a new phase of political uncertainty to a country that is already struggling with a slowing economy, a corruption scandal involving public funds and hostility with Beijing in the South China Sea.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "India coal mine blast kills 42, few hopes left for trapped workers",
+      "url": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-42-hopes-fade-trapped-workers-6724976",
+      "source": "Channel News Asia",
+      "sources": [],
+      "published_at": "2026-12-18T06:30:00+00:00",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--wO-Fu3l0--/c_crop,h_449,w_799,x_1,y_88/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T051545Z_2_LYNXNPEMBH0BU_RTROPTP_3_INDIA-BLAST-MINE.JPG?itok=LsTIlhfN",
+      "summary": "A coal mine blast in India killed 42 people. Rescuers face lethal carbon monoxide and methane gases in the final passage. The risk of further explosions and fires leaves few hopes for the trapped workers. The final stretch of the passage into the mine is proving challenging for rescuers to cross because of lethal gases such as carbon monoxide and methane, as well as the risk of further explosions and fires, authorities said.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-18T03:33:59+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/86680c4249b667ca7b33d93262604760372b43a8/229_0_1554_1244/master/1554.jpg?width=140&quality=85&auto=format&fit=max&s=dbf6fcda120e5efa9d29d861f5c8b106",
+      "summary": "The US called China’s account of a Trump-Xi conversation inaccurate. Beijing claimed Trump told Xi the US does not support Taiwan’s leader’s views. The comments follow a dinner in Miami and are likely to irritate Beijing. Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leaderThe US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
       "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
       "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
       "source": "The Guardian",
@@ -28,18 +76,6 @@
       "image_url": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e",
       "summary": "Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.",
       "region": "Americas",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir",
-      "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-17T17:24:01+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/afuegs/article71828463.ece/alternates/LANDSCAPE_1200/HXjPgs2bcAATfOF.jpg",
-      "summary": "Bangladesh’s acting foreign minister Kobir confirmed Dhaka and Delhi are negotiating Tarique Rahman’s visit to India. The talks emerged as New Delhi hosted Bangladesh’s health minister for a World Health Organisation forum. The diplomatic engagement signals a thaw in bilateral relations following recent political shifts in Dhaka. Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md.",
-      "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
     },
@@ -63,18 +99,6 @@
       "published_at": "2026-12-17T15:09:39+00:00",
       "image_url": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc",
       "summary": "The Philippine Senate convicted Vice President Sara Duterte of accumulating unexplained wealth. The 15 to 5 vote removes her from office and bars her 2028 presidential bid. Thousands of riot police deployed to manage opposing crowds gathered for the verdict. Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo DutertePhilippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "PM Modi departs for Delhi after concluding four-nation tour",
-      "url": "https://www.thehindu.com/news/national/pm-modi-departs-for-delhi-after-concluding-four-nation-tour/article71827809.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-17T14:46:26+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/w8itsy/article71827832.ece/alternates/LANDSCAPE_1200/20261217516L.jpg",
-      "summary": "Prime Minister Modi returned to Delhi after concluding a four-nation tour. During the trip, India and the European Union signed a trade pact. The agreement will slash tariffs on 99% of Indian exports to the EU. It also reduces duties on over 96% of EU shipments to India. During PM Modi's tour to Belgium, India and the European Union signed a landmark trade pact, which is set to slash tariffs on 99% of Indian exports to the EU and over 96% of EU shipments to India, according to officials.",
       "region": "Europe & Russia",
       "language": "en",
       "translations": {}
@@ -284,44 +308,326 @@
       "translations": {}
     },
     {
-      "title": "Russia used schools to erode children’s identity, UN inquiry finds",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-      "source": "UN News",
+      "title": "पाकिस्तानी बच्चों के हाथ से किसने फेंकी कलम? 2.53 करोड़ ने छोड़ा स्कूल, 86 लाख कर रहे मजदूरी",
+      "url": "https://hindi.news18.com/world/pakistan-over-2-crore-in-pakistani-children-deprived-of-school-86-lakh-pushed-in-child-labour-ws-l-11067116.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
-      "summary": "A UN inquiry found Russia committed persecution against Ukrainian children. Moscow imposed its school curriculum in occupied areas. This included patriotic and military education. The report identifies this as a crime against humanity. The findings were released on Tuesday. Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
+      "published_at": "2026-12-18T08:56:35+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-child-2026-12-a10cae087e6bc79c7082aade0f810562-1200x800.jpg",
+      "summary": "पाकिस्तान में शिक्षा मंत्री की रिपोर्ट के अनुसार 2.5 करोड़ बच्चे स्कूल नहीं जा रहे हैं। इनमें से 86 लाख बच्चे मजदूरी कर रहे हैं। देश में गरीबी बढ़ने के कारण शिक्षा प्रणाली पर गहरा प्रभाव पड़ा है। पाकिस्तान में गरीबी और बदहाली का जो आलम है, उसे लेकर संसद में रिपोर्ट पेश की गई और पता चला कि यहां गरीबी घटने के बजाय और ज्यादा बढ़ गई है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पाकिस्तानी बच्चों के हाथ से किसने फेंकी कलम? 2.53 करोड़ ने छोड़ा स्कूल, 86 लाख कर रहे मजदूरी",
+          "summary": "पाकिस्तान में शिक्षा मंत्री की रिपोर्ट के अनुसार 2.5 करोड़ बच्चे स्कूल नहीं जा रहे हैं। इनमें से 86 लाख बच्चे मजदूरी कर रहे हैं। देश में गरीबी बढ़ने के कारण शिक्षा प्रणाली पर गहरा प्रभाव पड़ा है। पाकिस्तान में गरीबी और बदहाली का जो आलम है, उसे लेकर संसद में रिपोर्ट पेश की गई और पता चला कि यहां गरीबी घटने के बजाय और ज्यादा बढ़ गई है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
     },
     {
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "source": "The Guardian",
+      "title": "झील में क्रैश फाइटर जेट निकालने गई अमेरिकी एयरफोर्स, पानी में मिल गया 146 साल पहले डूबा जहाज, आज भी",
+      "url": "https://hindi.news18.com/world/america-missing-us-air-force-f101-voodoo-fighter-jet-search-finds-146-year-old-tom-boy-shipwreck-lake-superior-11066970.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-15T05:00:12+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b",
-      "summary": "Physicians for Human Rights reported over 90,000 sexual violence cases in the DRC in 2025. Mass rapes are increasing, and clinics are being targeted. Survivors struggle to find medical and psychological support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
+      "published_at": "2026-12-18T08:45:28+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/shipwreck-fround-2026-12-30f0e1c497d69c37837f95ad33dc0841-1200x800.jpg",
+      "summary": "अमेरिकी एयरफोर्स ने लेक सुपीरियर में लापता विमान की तलाश के दौरान 146 साल पुराना जहाज मिला। टॉम बॉय नामक यह जहाज 1880 में डूबा था। आज भी इसके मस्तूल खड़े हैं और पेंट के निशान सुरक्षित हैं। अमेरिका की लेक सुपीरियर में लापता लड़ाकू विमान की तलाश कर रहे शोधकर्ताओं को 146 साल पुराना जहाज मिला है. 'टॉम बॉय' नाम का यह जहाज 1 अगस्त 1880 को बारूद के 2,000 पीपे लेकर डूब गया था.",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "झील में क्रैश फाइटर जेट निकालने गई अमेरिकी एयरफोर्स, पानी में मिल गया 146 साल पहले डूबा जहाज, आज भी",
+          "summary": "अमेरिकी एयरफोर्स ने लेक सुपीरियर में लापता विमान की तलाश के दौरान 146 साल पुराना जहाज मिला। टॉम बॉय नामक यह जहाज 1880 में डूबा था। आज भी इसके मस्तूल खड़े हैं और पेंट के निशान सुरक्षित हैं। अमेरिका की लेक सुपीरियर में लापता लड़ाकू विमान की तलाश कर रहे शोधकर्ताओं को 146 साल पुराना जहाज मिला है. 'टॉम बॉय' नाम का यह जहाज 1 अगस्त 1880 को बारूद के 2,000 पीपे लेकर डूब गया था.",
+          "region": "अमेरिका"
+        }
+      }
     },
     {
-      "title": "रूस बनाएगा नई परमाणु मिसाइलें और पनडुब्बियां: राष्ट्रपति पुतिन का एलान; यूक्रेन में कैसे मिलेगी",
-      "url": "https://www.amarujala.com/world/putin-outlines-ambitious-military-modernisation-plans-vows-to-achieve-goals-in-ukraine-2026-12-18",
-      "source": "Amar Ujala World",
+      "title": "ब्रिटेन में Grooming Gangs का खौफनाक सच! 100 से ज्यादा पुरुषों ने किया दुष्कर्म, पीड़िता ने सुनाई",
+      "url": "https://www.patrika.com/world-news/uk-grooming-gangs-victim-100-men-abuse-claim-21244344",
+      "source": "Patrika (World)",
       "sources": [],
-      "published_at": "2026-12-18T06:46:06+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/nprsa-ka-rashhatarapata-valthamara-patana_f03d26caf34d0192834afd1fcd799ee0.jpeg?w=1200&dpr=1.0",
-      "summary": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने नई परमाणु मिसाइलों और पनडुब्बियों के निर्माण का ऐलान किया। यह कदम यूक्रेन युद्ध में रूसी सैन्य क्षमता को बढ़ाने के लिए उठाया गया है। रूस बनाएगा नई परमाणु मिसाइलें और पनडुब्बियां: राष्ट्रपति पुतिन का एलान; यूक्रेन में कैसे मिलेगी बढ़त?",
+      "published_at": "2026-12-18T08:31:38+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Victim-Girl.webp",
+      "summary": "ब्रिटेन में एक पीड़िता ने ग्रूमिंग गैंग्स के खिलाफ गवाही दी। उसने बताया कि 14 साल की उम्र से उसे निशाना बनाया गया। पुलिस और सोशल सर्विसेज ने सालों तक कोई ठोस कदम नहीं उठाया। Britain Grooming Gangs Case: ब्रिटेन में बच्चों और किशोरियों के खिलाफ होने वाले ग्रूमिंग गैंग्स का मुद्दा एक बार फिर गरमा गया है। इस बार एक पीड़िता सामने आई है और उसने जो कुछ बताया है, उसने वहां की पुलिस, सोशल सर्विसेज और पूरी व्यवस्था की साख पर बड़े सवाल खड़े कर दिए हैं।",
       "region": "Europe & Russia",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "रूस बनाएगा नई परमाणु मिसाइलें और पनडुब्बियां: राष्ट्रपति पुतिन का एलान; यूक्रेन में कैसे मिलेगी",
-          "summary": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने नई परमाणु मिसाइलों और पनडुब्बियों के निर्माण का ऐलान किया। यह कदम यूक्रेन युद्ध में रूसी सैन्य क्षमता को बढ़ाने के लिए उठाया गया है। रूस बनाएगा नई परमाणु मिसाइलें और पनडुब्बियां: राष्ट्रपति पुतिन का एलान; यूक्रेन में कैसे मिलेगी बढ़त?",
+          "title": "ब्रिटेन में Grooming Gangs का खौफनाक सच! 100 से ज्यादा पुरुषों ने किया दुष्कर्म, पीड़िता ने सुनाई",
+          "summary": "ब्रिटेन में एक पीड़िता ने ग्रूमिंग गैंग्स के खिलाफ गवाही दी। उसने बताया कि 14 साल की उम्र से उसे निशाना बनाया गया। पुलिस और सोशल सर्विसेज ने सालों तक कोई ठोस कदम नहीं उठाया। Britain Grooming Gangs Case: ब्रिटेन में बच्चों और किशोरियों के खिलाफ होने वाले ग्रूमिंग गैंग्स का मुद्दा एक बार फिर गरमा गया है। इस बार एक पीड़िता सामने आई है और उसने जो कुछ बताया है, उसने वहां की पुलिस, सोशल सर्विसेज और पूरी व्यवस्था की साख पर बड़े सवाल खड़े कर दिए हैं।",
           "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "ट्रंप ने सेक्स स्कैंडल में फंसे जेनसेंग को तो बचा लिया, उद्योग मंत्री की कुर्सी पर खतरा, भारत से",
+      "url": "https://hindi.news18.com/world/america-us-commerce-secretary-howard-lutnick-in-trouble-over-janson-huang-case-ws-l-11066826.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T08:14:31+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/TRUMP-LUTNIK-2026-12-34091203866c2e74793498a6a0811385-1200x800.jpg",
+      "summary": "अमेरिका में डेमोक्रेट्स ने उद्योग मंत्री होवर्ड लटनिक पर दबाव बनाया। यह विवाद NVIDIA की एडवांस AI चिप्स की चीन तक कथित अवैध सप्लाई से जुड़ा है। ट्रंप ने पहले जेंसन हुआंग को बचाया था। Howard Lutnick in Trouble: अमेरिका में जेंसन हुआंग केस के बाद से राजनीति में हलचल मची हुई है. पहले खुद जेंसन को बचाने के लिए ट्रंप ने अपना सारा जोर लगा दिया लेकिन अब उनके उद्योग मंत्री पर डेमोक्रेट्स ने दबाव बनाना शुरू कर दिया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ट्रंप ने सेक्स स्कैंडल में फंसे जेनसेंग को तो बचा लिया, उद्योग मंत्री की कुर्सी पर खतरा, भारत से",
+          "summary": "अमेरिका में डेमोक्रेट्स ने उद्योग मंत्री होवर्ड लटनिक पर दबाव बनाया। यह विवाद NVIDIA की एडवांस AI चिप्स की चीन तक कथित अवैध सप्लाई से जुड़ा है। ट्रंप ने पहले जेंसन हुआंग को बचाया था। Howard Lutnick in Trouble: अमेरिका में जेंसन हुआंग केस के बाद से राजनीति में हलचल मची हुई है. पहले खुद जेंसन को बचाने के लिए ट्रंप ने अपना सारा जोर लगा दिया लेकिन अब उनके उद्योग मंत्री पर डेमोक्रेट्स ने दबाव बनाना शुरू कर दिया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "ताइवान को अमेरिका से मिले तीन और एफ-16 लड़ाकू विमान; नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन",
+      "url": "https://www.amarujala.com/world/world-updates-of-18-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-18",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-18T07:29:33+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0",
+      "summary": "ताइवान को अमेरिका से तीन और एफ-16 लड़ाकू विमान मिले। इसी दिन नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन हुआ। इस्राइल में नेतन्याहू ने समर्थकों से कानून मानने की अपील की। ताइवान को अमेरिका से मिले तीन और एफ-16 लड़ाकू विमान; नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ताइवान को अमेरिका से मिले तीन और एफ-16 लड़ाकू विमान; नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन",
+          "summary": "ताइवान को अमेरिका से तीन और एफ-16 लड़ाकू विमान मिले। इसी दिन नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन हुआ। इस्राइल में नेतन्याहू ने समर्थकों से कानून मानने की अपील की। ताइवान को अमेरिका से मिले तीन और एफ-16 लड़ाकू विमान; नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "मिसाइलों के नाम गौरी-गजनवी, हीरो चाहिए तो हिंदू राजा पोरस, पाकिस्तान का डबल स्टैंडर्ड देखिए",
+      "url": "https://hindi.news18.com/world/pakistan-king-porus-statue-jhelum-alexander-the-great-battle-pre-islamic-history-ghori-ghaznavi-missiles-hindu-king-11066891.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T07:28:26+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/porus-2026-12-a2b46023c328f5491f5b6de99d61e7c3-1200x800.jpg",
+      "summary": "पाकिस्तान के झेलम शहर में प्राचीन भारतीय राजा पोरस की मूर्ति स्थापित की जा रही है। स्थानीय मंत्री ने इसे अपनी मिट्टी का हीरो बताया। यह कदम इस्लाम से पूर्व की ऐतिहासिक विरासत को प्रमुखता देने की कोशिश है। King Porus Statue Pakistan: पाकिस्तान के पंजाब प्रांत के झेलम शहर में प्राचीन भारतीय हिंदू राजा पोरस की मूर्ति लगाई जा रही है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "मिसाइलों के नाम गौरी-गजनवी, हीरो चाहिए तो हिंदू राजा पोरस, पाकिस्तान का डबल स्टैंडर्ड देखिए",
+          "summary": "पाकिस्तान के झेलम शहर में प्राचीन भारतीय राजा पोरस की मूर्ति स्थापित की जा रही है। स्थानीय मंत्री ने इसे अपनी मिट्टी का हीरो बताया। यह कदम इस्लाम से पूर्व की ऐतिहासिक विरासत को प्रमुखता देने की कोशिश है। King Porus Statue Pakistan: पाकिस्तान के पंजाब प्रांत के झेलम शहर में प्राचीन भारतीय हिंदू राजा पोरस की मूर्ति लगाई जा रही है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पाकिस्तानी मीडिया दिग्गज सलमान इकबाल पर लास वेगास में दुष्कर्म का आरोप, महिला ने ठोका मुकदमा, पुलिस",
+      "url": "https://www.patrika.com/world-news/salman-iqbal-las-vegas-lawsuit-karachi-kings-owner-sexual-assault-allegation-21244013",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-18T07:20:04+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Salman-Iqbal_ea7446.webp",
+      "summary": "लास वेगास में एक महिला ने सलमान इकबाल पर यौन उत्पीड़न का आरोप लगाया है। स्थानीय पुलिस ने रिपोर्ट दर्ज कर जांच शुरू कर दी है। एआरवाई डिजिटल के प्रमुख ने अब तक कोई सार्वजनिक प्रतिक्रिया नहीं दी है। Salman Iqbal Rape Allegation: पाकिस्तान के बड़े मीडिया समूह एआरवाई डिजिटल नेटवर्क के प्रमुख और कराची किंग्स के मालिक सलमान इकबाल मुश्किल में घिर गए हैं।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पाकिस्तानी मीडिया दिग्गज सलमान इकबाल पर लास वेगास में दुष्कर्म का आरोप, महिला ने ठोका मुकदमा, पुलिस",
+          "summary": "लास वेगास में एक महिला ने सलमान इकबाल पर यौन उत्पीड़न का आरोप लगाया है। स्थानीय पुलिस ने रिपोर्ट दर्ज कर जांच शुरू कर दी है। एआरवाई डिजिटल के प्रमुख ने अब तक कोई सार्वजनिक प्रतिक्रिया नहीं दी है। Salman Iqbal Rape Allegation: पाकिस्तान के बड़े मीडिया समूह एआरवाई डिजिटल नेटवर्क के प्रमुख और कराची किंग्स के मालिक सलमान इकबाल मुश्किल में घिर गए हैं।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "वेनेजुएला के अपदस्थ राष्ट्रपति ने सुनवाई को दी चुनौती, दलील पर कोर्ट क्या बोली?",
+      "url": "https://www.amarujala.com/world/lawsuit-against-maduro-us-ousted-venezuelan-president-challenges-hearing-what-court-say-response-to-argument-2026-12-18",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-18T07:12:17+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/vanajael-ka-rashhatarapata-nakalsa-mathara_ddc3ed5dd755eb9e863ba0edb5c4a960.jpeg?w=1200&dpr=1.0",
+      "summary": "अमेरिका में अपदस्थ वेनेजुएलाई राष्ट्रपति मादुरो ने न्यायालयीन सुनवाई को चुनौती दी है। अदालत ने उनकी दलीलों पर अपना फैसला सुनाया है। यह कानूनी प्रक्रिया अब आगे बढ़ रही है। वेनेजुएला के अपदस्थ राष्ट्रपति ने सुनवाई को दी चुनौती, दलील पर कोर्ट क्या बोली?",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "वेनेजुएला के अपदस्थ राष्ट्रपति ने सुनवाई को दी चुनौती, दलील पर कोर्ट क्या बोली?",
+          "summary": "अमेरिका में अपदस्थ वेनेजुएलाई राष्ट्रपति मादुरो ने न्यायालयीन सुनवाई को चुनौती दी है। अदालत ने उनकी दलीलों पर अपना फैसला सुनाया है। यह कानूनी प्रक्रिया अब आगे बढ़ रही है। वेनेजुएला के अपदस्थ राष्ट्रपति ने सुनवाई को दी चुनौती, दलील पर कोर्ट क्या बोली?",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "जाह्नवी चौधरी को अजरबैजान से लाया गया भारत, 20 दिन में एक्शन; अब मिलन ढाबा हत्याकांड के खुलेंगे राज",
+      "url": "https://www.amarujala.com/photo-gallery/haryana/rohtak/milan-dhaba-murder-case-extradition-process-initiated-shooter-sahil-sent-to-jail-2026-12-18",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T07:03:35+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/malna-dhab-hatayakada_5a9e06bd5d12bd3c96e6150d359d4224.png?w=1200&dpr=1.0",
+      "summary": "अजरबैजान की राजधानी बाकू से वांछित जाह्नवी चौधरी और केशव शिवाला को भारत लाया गया है। दोनों को मिलन ढाबा हत्याकांड के मामले में गिरफ्तार किया गया। यह कार्रवाई 20 दिनों में पूरी हुई। मिलन ढाबा हत्याकांड में वांछित जाह्नवी चौधरी और केशव शिवाला को अजरबैजान की राजधानी बाकू से भारत लाया गया। जाह्नवी चौधरी को अजरबैजान से लाया गया भारत, 20 दिन में एक्शन; अब मिलन ढाबा हत्याकांड के खुलेंगे राज।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जाह्नवी चौधरी को अजरबैजान से लाया गया भारत, 20 दिन में एक्शन; अब मिलन ढाबा हत्याकांड के खुलेंगे राज",
+          "summary": "अजरबैजान की राजधानी बाकू से वांछित जाह्नवी चौधरी और केशव शिवाला को भारत लाया गया है। दोनों को मिलन ढाबा हत्याकांड के मामले में गिरफ्तार किया गया। यह कार्रवाई 20 दिनों में पूरी हुई। मिलन ढाबा हत्याकांड में वांछित जाह्नवी चौधरी और केशव शिवाला को अजरबैजान की राजधानी बाकू से भारत लाया गया। जाह्नवी चौधरी को अजरबैजान से लाया गया भारत, 20 दिन में एक्शन; अब मिलन ढाबा हत्याकांड के खुलेंगे राज।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "वेनेजुएला के बाद अब क्यूबा की बारी? पेंटागन में हाईलेवल मीटिंग से हड़कंप, नए ऑपरेशन की तैयारी में",
+      "url": "https://hindi.news18.com/world/america-us-planning-operation-in-cuba-as-high-level-meeting-in-pentagon-sparks-military-planning-rumours-ws-l-11066218.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T06:54:43+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Donald-Trump-Cuba-Military-Action-2026-12-bc8a70d19f1321bb650617668351dde3-1200x800.jpg",
+      "summary": "पेंटागन में क्यूबा से जुड़ी हाई लेवल मीटिंग हुई है। इससे नए सैन्य ऑपरेशन की तैयारी की अटकलें बढ़ी हैं। ट्रंप ने पहले भी क्यूबा को धमकी दी थी। US Planning Operation in Cuba: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप का मन युद्ध से अब भी नहीं भरा है. पहले वेनेजुएला, ईरान और अब वो क्यूबा पर नजर गड़ाए हुए है. पहले भी क्यूबा को ट्रंप ने धमकी दी थी, लेकिन अब खबरें हैं कि पेंटागन में एक हाई लेवल मीटिंग हुई है, जिसके बाद से अटकलें तेज हैं कि कुछ बड़ा होने वाला है.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "वेनेजुएला के बाद अब क्यूबा की बारी? पेंटागन में हाईलेवल मीटिंग से हड़कंप, नए ऑपरेशन की तैयारी में",
+          "summary": "पेंटागन में क्यूबा से जुड़ी हाई लेवल मीटिंग हुई है। इससे नए सैन्य ऑपरेशन की तैयारी की अटकलें बढ़ी हैं। ट्रंप ने पहले भी क्यूबा को धमकी दी थी। US Planning Operation in Cuba: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप का मन युद्ध से अब भी नहीं भरा है. पहले वेनेजुएला, ईरान और अब वो क्यूबा पर नजर गड़ाए हुए है. पहले भी क्यूबा को ट्रंप ने धमकी दी थी, लेकिन अब खबरें हैं कि पेंटागन में एक हाई लेवल मीटिंग हुई है, जिसके बाद से अटकलें तेज हैं कि कुछ बड़ा होने वाला है.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "क्या संयुक्त राष्ट्र रुकवा सकता है शेख हसीना की फांसी? बांस-बल्ली लिए तैयार है सरकार, कैसे होगी",
+      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-tarique-rahman-government-prepares-high-alert-on-border-ws-l-11066529.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T06:46:31+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/08/Tarique-Rahman-Sheikh-Hasina-2026-08-1ebb72e3d455b3ba5c02da3de4cf2f3e-1200x800.jpg",
+      "summary": "बांग्लादेश में तारिक रहमान सरकार ने शेख हसीना की वापसी रोकने के लिए सभी प्रवेश रास्तों पर कड़ी निगरानी बढ़ा दी है। हसीना ने 31 दिसंबर से पहले लौटने का ऐलान किया है। सरकार ने सुरक्षा बलों को हाई अलर्ट पर रखा है। Sheikh Hasina Return High Alert: बांग्लादेश में पूर्व पीएम शेख हसीना की वापसी के ऐलान के बाद तारिक रहमान सरकार पूरी तरह से अलर्ट पर है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "क्या संयुक्त राष्ट्र रुकवा सकता है शेख हसीना की फांसी? बांस-बल्ली लिए तैयार है सरकार, कैसे होगी",
+          "summary": "बांग्लादेश में तारिक रहमान सरकार ने शेख हसीना की वापसी रोकने के लिए सभी प्रवेश रास्तों पर कड़ी निगरानी बढ़ा दी है। हसीना ने 31 दिसंबर से पहले लौटने का ऐलान किया है। सरकार ने सुरक्षा बलों को हाई अलर्ट पर रखा है। Sheikh Hasina Return High Alert: बांग्लादेश में पूर्व पीएम शेख हसीना की वापसी के ऐलान के बाद तारिक रहमान सरकार पूरी तरह से अलर्ट पर है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "आसनसोल में मृतकों का आंकड़ा 42 हुआ, और धमाकों का खतरा बरकरार; केंद्र-राज्य सरकार के निर्देश क्या?",
+      "url": "https://www.amarujala.com/india-news/west-bengal-mine-death-toll-asansol-explosions-risk-central-and-state-govt-pm-modi-cm-suvendu-news-updates-2026-12-18",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T05:40:49+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/bengal-mine-blast-death-toll_d916ef8aaf85225268eeead63b544b18.gif?w=1200&dpr=1.0",
+      "summary": "आसनसोल की खदान विस्फोट में मृतकों की संख्या 42 तक पहुंच गई है। क्षेत्र में और धमाकों का खतरा बना हुआ है। केंद्र और राज्य सरकार ने स्थिति पर नज़र रखने के निर्देश जारी किए हैं। बंगाल खदान: आसनसोल में मृतकों का आंकड़ा 42 हुआ, और धमाकों का खतरा बरकरार; केंद्र-राज्य सरकार के निर्देश क्या?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "आसनसोल में मृतकों का आंकड़ा 42 हुआ, और धमाकों का खतरा बरकरार; केंद्र-राज्य सरकार के निर्देश क्या?",
+          "summary": "आसनसोल की खदान विस्फोट में मृतकों की संख्या 42 तक पहुंच गई है। क्षेत्र में और धमाकों का खतरा बना हुआ है। केंद्र और राज्य सरकार ने स्थिति पर नज़र रखने के निर्देश जारी किए हैं। बंगाल खदान: आसनसोल में मृतकों का आंकड़ा 42 हुआ, और धमाकों का खतरा बरकरार; केंद्र-राज्य सरकार के निर्देश क्या?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "भारत में 50 करोड़ आए गरीबी से बाहर, पाकिस्तान में 7.2 करोड़ और गरीब हुए, बलूचिस्तान की हालत सबसे",
+      "url": "https://hindi.news18.com/world/pakistan-pakistan-vs-india-poverty-rate-balochistan-in-worst-condition-7-crore-moved-below-poverty-rate-ws-l-11066484.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T05:39:00+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-flour-2026-12-9ca952ede207a684c65fc6ef20ff1592-1200x800.jpg",
+      "summary": "वर्ल्ड बैंक की रिपोर्ट के अनुसार पाकिस्तान में 7.2 करोड़ लोग गरीबी में चले गए हैं। इसी अवधि में भारत में 50 करोड़ लोग गरीबी से बाहर आए। बलूचिस्तान की आर्थिक स्थिति सबसे खराब बनी हुई है। Pakistan Poverty Rate Increase: भारत के पड़ोसी देश पाकिस्तान में गरीबी और महंगाई से जुड़े जो ताजा आंकड़े सामने आए हैं, वो साबित करता है कि ये देश अवाम से ज्यादा जंग की तैयारी पर ध्यान देता है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "भारत में 50 करोड़ आए गरीबी से बाहर, पाकिस्तान में 7.2 करोड़ और गरीब हुए, बलूचिस्तान की हालत सबसे",
+          "summary": "वर्ल्ड बैंक की रिपोर्ट के अनुसार पाकिस्तान में 7.2 करोड़ लोग गरीबी में चले गए हैं। इसी अवधि में भारत में 50 करोड़ लोग गरीबी से बाहर आए। बलूचिस्तान की आर्थिक स्थिति सबसे खराब बनी हुई है। Pakistan Poverty Rate Increase: भारत के पड़ोसी देश पाकिस्तान में गरीबी और महंगाई से जुड़े जो ताजा आंकड़े सामने आए हैं, वो साबित करता है कि ये देश अवाम से ज्यादा जंग की तैयारी पर ध्यान देता है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "ट्रंप को पूर्व खुफिया प्रमुख तुलसी गबार्ड ने घेरा, बोलीं- जनता को सच जानने का हक; और क्या कहा",
+      "url": "https://www.amarujala.com/world/public-has-right-to-know-truth-former-intelligence-official-tulsi-gabbard-corners-trump-over-epstein-files-2026-12-18",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-18T05:31:13+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/parava-khafaya-paramakha-talsa-gabrada_31f7dffd011da51698b5d6dbf58cb588.jpeg?w=1200&dpr=1.0",
+      "summary": "तुलसी गबार्ड ने ट्रंप से एपस्टीन फाइल्स के खुलासे की मांग की है। उन्होंने कहा कि जनता को सच जानने का अधिकार है। पूर्व खुफिया प्रमुख ने ट्रंप पर सवाल उठाए हैं। ट्रंप को पूर्व खुफिया प्रमुख तुलसी गबार्ड ने घेरा, बोलीं- जनता को सच जानने का हक; और क्या कहा।",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ट्रंप को पूर्व खुफिया प्रमुख तुलसी गबार्ड ने घेरा, बोलीं- जनता को सच जानने का हक; और क्या कहा",
+          "summary": "तुलसी गबार्ड ने ट्रंप से एपस्टीन फाइल्स के खुलासे की मांग की है। उन्होंने कहा कि जनता को सच जानने का अधिकार है। पूर्व खुफिया प्रमुख ने ट्रंप पर सवाल उठाए हैं। ट्रंप को पूर्व खुफिया प्रमुख तुलसी गबार्ड ने घेरा, बोलीं- जनता को सच जानने का हक; और क्या कहा।",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "शाह के मंत्र से बदलेगी भाजपा की रणनीति, बूथों पर जातीय गोलबंदी की तैयारी; पीडीए की काट में जुटी",
+      "url": "https://www.amarujala.com/lucknow/up-elections-bjp-s-strategy-to-shift-following-shah-s-directive-preparations-underway-for-caste-based-mobili-2026-12-18",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T05:24:25+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/shaha-ka-matara-sa-bthalga-bhajapa-ka-ranaenata_4810800158af24ae39d4ae9f0c583c6a.jpeg?w=1200&dpr=1.0",
+      "summary": "भाजपा ने 2027 विधानसभा चुनाव के लिए बूथ स्तर पर नई रणनीति तैयार की है। अमित शाह के सुझाव पर हर बूथ में सौ नए वोट जुड़ाने का लक्ष्य रखा गया है। जातीय संपर्क बढ़ाने पर विशेष जोर दिया जा रहा है। अमित शाह के सुझावों के मुताबिक हर बूथ पर सौ नए वोट जोड़ने, जातीय संपर्क बढ़ाने और नाराज वर्गों को मनाने पर जोर रहेगा।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "शाह के मंत्र से बदलेगी भाजपा की रणनीति, बूथों पर जातीय गोलबंदी की तैयारी; पीडीए की काट में जुटी",
+          "summary": "भाजपा ने 2027 विधानसभा चुनाव के लिए बूथ स्तर पर नई रणनीति तैयार की है। अमित शाह के सुझाव पर हर बूथ में सौ नए वोट जुड़ाने का लक्ष्य रखा गया है। जातीय संपर्क बढ़ाने पर विशेष जोर दिया जा रहा है। अमित शाह के सुझावों के मुताबिक हर बूथ पर सौ नए वोट जोड़ने, जातीय संपर्क बढ़ाने और नाराज वर्गों को मनाने पर जोर रहेगा।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज, अदालत के नए फैसले में क्या?",
+      "url": "https://www.amarujala.com/india-news/supreme-court-sambhal-mosque-dispute-survey-commissioner-action-trial-court-instructions-hindi-news-updates-2026-12-18",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T05:22:44+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/supreme-court_c1c07a66e9f9854fdfecda877512c126.jpeg?w=1200&dpr=1.0",
+      "summary": "सुप्रीम कोर्ट ने संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज कर दी। अदालत ने मौजूदा प्रक्रिया को जारी रखने का निर्देश दिया। इस फैसले से स्थिति का आगे का रास्ता स्पष्ट नहीं हुआ। सुप्रीम कोर्ट: संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज, अदालत के नए फैसले में क्या?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज, अदालत के नए फैसले में क्या?",
+          "summary": "सुप्रीम कोर्ट ने संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज कर दी। अदालत ने मौजूदा प्रक्रिया को जारी रखने का निर्देश दिया। इस फैसले से स्थिति का आगे का रास्ता स्पष्ट नहीं हुआ। सुप्रीम कोर्ट: संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज, अदालत के नए फैसले में क्या?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "मजदूर के बेटे का कमाल, हिंदी मीडियम से पढ़कर IIT में गोल्ड मेडल, अमेरिका से कर रहे PhD",
+      "url": "https://hindi.news18.com/news/career/education-migrant-worker-son-rahul-kumar-iit-roorkee-gold-medallist-university-of-utah-phd-success-story-11066158.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T05:06:26+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Rahul-Kumar-IIT-Roorkee-Success-Story-2026-12-4cc6de8f3abda29f8abc43969754e09c-1200x800.jpg",
+      "summary": "नालंदा के मजदूर के बेटे राहुल कुमार ने हिंदी मीडियम से पढ़कर आईआईटी रुड़की से गोल्ड मेडल जीता। अब वह अमेरिका की यूनिवर्सिटी ऑफ यूटा में पीएचडी कर रहे हैं। उन्होंने भाषा और गरीबी के बाधाओं को पार किया। प्रवासी मजदूर के बेटे राहुल कुमार ने गरीबी, बीमारी और भाषा के तानों को मात देकर आईआईटी रुड़की से गोल्ड मेडल जीता.",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "मजदूर के बेटे का कमाल, हिंदी मीडियम से पढ़कर IIT में गोल्ड मेडल, अमेरिका से कर रहे PhD",
+          "summary": "नालंदा के मजदूर के बेटे राहुल कुमार ने हिंदी मीडियम से पढ़कर आईआईटी रुड़की से गोल्ड मेडल जीता। अब वह अमेरिका की यूनिवर्सिटी ऑफ यूटा में पीएचडी कर रहे हैं। उन्होंने भाषा और गरीबी के बाधाओं को पार किया। प्रवासी मजदूर के बेटे राहुल कुमार ने गरीबी, बीमारी और भाषा के तानों को मात देकर आईआईटी रुड़की से गोल्ड मेडल जीता.",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "पुलिस का घेराव करने गए आवामी लीग समर्थक, 15 घायल; शेख हसीना की वापसी से पहले तनाव क्यों?",
+      "url": "https://www.amarujala.com/world/15-people-injured-in-clashes-in-bangladesh-ahead-of-sheikh-hasina-planned-return-what-is-new-update-2026-12-18",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-18T03:58:30+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/shakha-hasana-bgalthasha-ka-parava-paema_cf89bd6ec3b6bcc25645aaf1ece870de.jpeg?w=1200&dpr=1.0",
+      "summary": "बांग्लादेश में पुलिस के घेराव के दौरान आवामी लीग समर्थकों के साथ झड़प हुई। इसमें 15 लोग घायल हुए। शेख हसीना की वापसी से पहले देश में तनाव बढ़ गया है। स्थिति अब अस्थिर हो गई है। पुलिस का घेराव करने गए आवामी लीग समर्थक, 15 घायल; शेख हसीना की वापसी से पहले तनाव क्यों?",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पुलिस का घेराव करने गए आवामी लीग समर्थक, 15 घायल; शेख हसीना की वापसी से पहले तनाव क्यों?",
+          "summary": "बांग्लादेश में पुलिस के घेराव के दौरान आवामी लीग समर्थकों के साथ झड़प हुई। इसमें 15 लोग घायल हुए। शेख हसीना की वापसी से पहले देश में तनाव बढ़ गया है। स्थिति अब अस्थिर हो गई है। पुलिस का घेराव करने गए आवामी लीग समर्थक, 15 घायल; शेख हसीना की वापसी से पहले तनाव क्यों?",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
@@ -330,7 +636,7 @@
       "url": "https://hindi.news18.com/world/south-asia-bangladesh-pm-tarique-rahman-eying-india-visit-after-30-year-ganga-water-treaty-expires-11066080.html",
       "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-18T02:54:00+00:00",
+      "published_at": "2026-12-18T03:03:11+00:00",
       "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/10/tarique-rahman-5-2026-10-25ea84c9226ea0323885cc8cd44f9eb7-1200x800.jpg",
       "summary": "बांग्लादेश विदेश मंत्री हुमायूं कबीर भारत से गंगा जल संधि पर बातचीत कर रहे हैं। प्रधानमंत्री तारिक रहमान का भारत आने की संभावना है। मौजूदा संधि का समय समाप्त हो चुका है। Tarique Rahman India Visit: भारत और बांग्लादेश के बीच 30 साल की गंगा जल संधि को एक्सपायर हुए एक हफ्ता हो चुका है. इसी बीच खबरें हैं कि बांग्लादेशी विदेश मंत्री हुमायूं कबीर भारत के साथ बातचीत कर रहे हैं और जल्द ही बांग्लादेश प्रधानमंत्री इस मुद्दे पर बातचीत के लिए भारत भी आ सकते हैं.",
       "region": "Asia-Pacific",
@@ -339,78 +645,6 @@
         "hi": {
           "title": "'गंगाजल' लेने भारत आएंगे तारिक रहमान? बांग्लादेशी विदेश मंत्री सेट कर रहे फील्डिंग, तारीख तय नहीं",
           "summary": "बांग्लादेश विदेश मंत्री हुमायूं कबीर भारत से गंगा जल संधि पर बातचीत कर रहे हैं। प्रधानमंत्री तारिक रहमान का भारत आने की संभावना है। मौजूदा संधि का समय समाप्त हो चुका है। Tarique Rahman India Visit: भारत और बांग्लादेश के बीच 30 साल की गंगा जल संधि को एक्सपायर हुए एक हफ्ता हो चुका है. इसी बीच खबरें हैं कि बांग्लादेशी विदेश मंत्री हुमायूं कबीर भारत के साथ बातचीत कर रहे हैं और जल्द ही बांग्लादेश प्रधानमंत्री इस मुद्दे पर बातचीत के लिए भारत भी आ सकते हैं.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "पीएम मोदी ने दिल्ली एयरपोर्ट पर की समीक्षा बैठक, गृह मंत्री, NDRF अधिकारी समेत कौन शामिल?",
-      "url": "https://www.amarujala.com/india-news/bengal-mine-pm-modi-review-asansol-incident-delhi-airport-meeting-home-minister-ndrf-officials-cm-suvendu-news-2026-12-18",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T02:46:29+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/bgal-khathana-hathasa-para-paema-matha-ka-bthaka_a590afc8c43ff7ba0d9581af049d34f2.jpeg?w=1200&dpr=1.0",
-      "summary": "प्रधानमंत्री मोदी ने दिल्ली एयरपोर्ट पर बंगाल खदान हादसे की समीक्षा बैठक की। गृह मंत्री और NDRF अधिकारी इस बैठक में शामिल हुए। हादसे के प्रबंधन पर चर्चा हुई। बंगाल खदान हादसा: पीएम मोदी ने दिल्ली एयरपोर्ट पर की समीक्षा बैठक, गृह मंत्री, NDRF अधिकारी समेत कौन शामिल?",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पीएम मोदी ने दिल्ली एयरपोर्ट पर की समीक्षा बैठक, गृह मंत्री, NDRF अधिकारी समेत कौन शामिल?",
-          "summary": "प्रधानमंत्री मोदी ने दिल्ली एयरपोर्ट पर बंगाल खदान हादसे की समीक्षा बैठक की। गृह मंत्री और NDRF अधिकारी इस बैठक में शामिल हुए। हादसे के प्रबंधन पर चर्चा हुई। बंगाल खदान हादसा: पीएम मोदी ने दिल्ली एयरपोर्ट पर की समीक्षा बैठक, गृह मंत्री, NDRF अधिकारी समेत कौन शामिल?",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "क्या आ गई है 25वीं किस्त जारी होने की तारीख? यहां जानें और दूर करें कंफ्यूजन",
-      "url": "https://www.amarujala.com/photo-gallery/utility/pm-kisan-25th-installment-date-has-the-government-announced-the-next-2000-rupees-payment-date-2026-12-18",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T02:36:29+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/25va-kasata-kab-malga-aapaka_05082f98bb4b8ae266fe9c83c4166c2c.jpeg?w=1200&dpr=1.0",
-      "summary": "पीएम किसान योजना की 25वीं किस्त के लिए किसानों को ई-केवाईसी पूरा करना होगा। भू-सत्यापन और आधार लिंकिंग भी आवश्यक शर्तें हैं। इन प्रक्रियाओं के बाद ही किस्त जारी होगी। पीएम किसान योजना की 25वीं किस्त का इंतजार योजना से जुड़े किसान बेसब्री से कर रहे हैं किस्त का लाभ लेने के लिए ई-केवाईसी, भू-सत्यापन और आधार लिंकिंग जैसे काम करवाने जरूरी होते हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "क्या आ गई है 25वीं किस्त जारी होने की तारीख? यहां जानें और दूर करें कंफ्यूजन",
-          "summary": "पीएम किसान योजना की 25वीं किस्त के लिए किसानों को ई-केवाईसी पूरा करना होगा। भू-सत्यापन और आधार लिंकिंग भी आवश्यक शर्तें हैं। इन प्रक्रियाओं के बाद ही किस्त जारी होगी। पीएम किसान योजना की 25वीं किस्त का इंतजार योजना से जुड़े किसान बेसब्री से कर रहे हैं किस्त का लाभ लेने के लिए ई-केवाईसी, भू-सत्यापन और आधार लिंकिंग जैसे काम करवाने जरूरी होते हैं।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "'व्यापार समझौते से देश की अर्थव्यवस्था को नई ऊंचाई मिलेगी', प्रधानमंत्री ने ट्वीट कर क्या कहा?",
-      "url": "https://www.amarujala.com/india-news/pm-modi-said-three-trade-deals-pace-india-economy-benefits-youth-employments-2026-12-18",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T02:28:19+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/14/ja20_39af25dc1fd07d3cc855e0fe67b8ecbe.jpeg?w=1200&dpr=1.0",
-      "summary": "प्रधानमंत्री मोदी ने ट्वीट में कहा कि व्यापार समझौते से अर्थव्यवस्था को नई ऊंचाई मिलेगी। उन्होंने इस समझौते के सकारात्मक प्रभाव पर जोर दिया। पीएम मोदी: 'व्यापार समझौते से देश की अर्थव्यवस्था को नई ऊंचाई मिलेगी', प्रधानमंत्री ने ट्वीट में क्या-क्या लिखा। 'व्यापार समझौते से देश की अर्थव्यवस्था को नई ऊंचाई मिलेगी', प्रधानमंत्री ने ट्वीट कर क्या कहा?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'व्यापार समझौते से देश की अर्थव्यवस्था को नई ऊंचाई मिलेगी', प्रधानमंत्री ने ट्वीट कर क्या कहा?",
-          "summary": "प्रधानमंत्री मोदी ने ट्वीट में कहा कि व्यापार समझौते से अर्थव्यवस्था को नई ऊंचाई मिलेगी। उन्होंने इस समझौते के सकारात्मक प्रभाव पर जोर दिया। पीएम मोदी: 'व्यापार समझौते से देश की अर्थव्यवस्था को नई ऊंचाई मिलेगी', प्रधानमंत्री ने ट्वीट में क्या-क्या लिखा। 'व्यापार समझौते से देश की अर्थव्यवस्था को नई ऊंचाई मिलेगी', प्रधानमंत्री ने ट्वीट कर क्या कहा?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "उत्तर भारत में ठंड और कोहरे का डबल अटैक: अगले पांच दिन इन राज्यों में शीतलहर बरपाएगा कहर, कहां",
-      "url": "https://www.amarujala.com/india-news/blow-of-cold-and-fog-in-north-india-cold-waves-wreak-havoc-in-these-states-next-five-days-where-rain-expected-2026-12-18",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T02:23:07+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/sakataka-tasavara_09274669ee06bbf7746529d804c1d65d.gif?w=1200&dpr=1.0",
-      "summary": "उत्तर भारत में अगले पांच दिन ठंड और कोहरे का प्रकोप रहेगा। कई राज्यों में शीतलहर का असर देखने को मिलेगा। कुछ इलाकों में बारिश की संभावना भी बनी हुई है। उत्तर भारत में ठंड और कोहरे का डबल अटैक: अगले पांच दिन इन राज्यों में शीतलहर बरपाएगा कहर, कहां।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "उत्तर भारत में ठंड और कोहरे का डबल अटैक: अगले पांच दिन इन राज्यों में शीतलहर बरपाएगा कहर, कहां",
-          "summary": "उत्तर भारत में अगले पांच दिन ठंड और कोहरे का प्रकोप रहेगा। कई राज्यों में शीतलहर का असर देखने को मिलेगा। कुछ इलाकों में बारिश की संभावना भी बनी हुई है। उत्तर भारत में ठंड और कोहरे का डबल अटैक: अगले पांच दिन इन राज्यों में शीतलहर बरपाएगा कहर, कहां।",
           "region": "एशिया-प्रशांत"
         }
       }
@@ -436,7 +670,7 @@
     {
       "title": "एक ही ब्लड टेस्ट से 100 तरह के कैंसर की होगी पहचान, दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर",
       "url": "https://www.amarujala.com/world/100-types-of-cancer-to-be-identified-through-blood-test-world-s-1st-multi-cancer-detection-test-approved-2026-12-18",
-      "source": "Amar Ujala National",
+      "source": "Amar Ujala World",
       "sources": [],
       "published_at": "2026-12-18T02:19:09+00:00",
       "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/1_65f2d95bf8dacfd8df9c3b8e14a4c33c.jpeg?w=1200&dpr=1.0",
@@ -448,42 +682,6 @@
           "title": "एक ही ब्लड टेस्ट से 100 तरह के कैंसर की होगी पहचान, दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर",
           "summary": "दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर हुआ है। यह एक ही ब्लड टेस्ट के जरिए 100 तरह के कैंसर की पहचान करने में सक्षम है। एक ही ब्लड टेस्ट से 100 तरह के कैंसर की होगी पहचान, दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर।",
           "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "पहले दिन हिलाया 'बाहुबली 2' का सिंहासन, किस भाषा में हुई सबसे ज्यादा कमाई?",
-      "url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-total-earning-of-eetha-and-ramayana-2026-12-18",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T02:18:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/bkasa-oifasa-kalkashana_3a5dd1a34d8b1f8fd61da4a60148ac45.jpeg?w=1200&dpr=1.0",
-      "summary": "एवेंजर्स डूम्सडे ने पहले दिन बॉक्स ऑफिस पर अच्छी शुरुआत की। ईठा की कमाई पर इस फिल्म का खास असर नहीं पड़ा। 'एवेंजर्स डूम्सडे' ने पहले दिन बॉक्स ऑफिस पर अच्छी शुरुआत की है। 'ईठा' की कमाई पर इस फिल्म का खास असर नहीं पड़ा है। पहले दिन हिलाया 'बाहुबली 2' का सिंहासन, किस भाषा में हुई सबसे ज्यादा कमाई?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पहले दिन हिलाया 'बाहुबली 2' का सिंहासन, किस भाषा में हुई सबसे ज्यादा कमाई?",
-          "summary": "एवेंजर्स डूम्सडे ने पहले दिन बॉक्स ऑफिस पर अच्छी शुरुआत की। ईठा की कमाई पर इस फिल्म का खास असर नहीं पड़ा। 'एवेंजर्स डूम्सडे' ने पहले दिन बॉक्स ऑफिस पर अच्छी शुरुआत की है। 'ईठा' की कमाई पर इस फिल्म का खास असर नहीं पड़ा है। पहले दिन हिलाया 'बाहुबली 2' का सिंहासन, किस भाषा में हुई सबसे ज्यादा कमाई?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "यूपी लेखपाल भर्ती का फाइनल रिजल्ट जारी, 7,890 अभ्यर्थियों का चयन; ऐसे चेक करें अपना नाम",
-      "url": "https://www.amarujala.com/jobs/up-lekhpal-final-result-2026-released-7890-candidates-selected-for-7994-posts-2026-12-18",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T02:17:01+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/yapa-lkhapal-bharata-ka-fainal-rajalta-jara_b8e9dd323d7d6be195e6bdf4624a6440.jpeg?w=1200&dpr=1.0",
-      "summary": "यूपीएसएसएससी ने लेखपाल मुख्य परीक्षा 2026 का फाइनल रिजल्ट जारी किया। कुल 7,994 पदों में से 7,890 अभ्यर्थियों का चयन हुआ है। यूपीएसएसएससी ने लेखपाल मुख्य परीक्षा 2026 का फाइनल रिजल्ट जारी कर दिया है। कुल 7,994 पदों में से 7,890 पर उम्मीदवारों का चयन हुआ है। अभ्यर्थी आयोग की आधिकारिक वेबसाइट। यूपी लेखपाल भर्ती का फाइनल रिजल्ट जारी, 7,890 अभ्यर्थियों का चयन; ऐसे चेक करें अपना नाम।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "यूपी लेखपाल भर्ती का फाइनल रिजल्ट जारी, 7,890 अभ्यर्थियों का चयन; ऐसे चेक करें अपना नाम",
-          "summary": "यूपीएसएसएससी ने लेखपाल मुख्य परीक्षा 2026 का फाइनल रिजल्ट जारी किया। कुल 7,994 पदों में से 7,890 अभ्यर्थियों का चयन हुआ है। यूपीएसएसएससी ने लेखपाल मुख्य परीक्षा 2026 का फाइनल रिजल्ट जारी कर दिया है। कुल 7,994 पदों में से 7,890 पर उम्मीदवारों का चयन हुआ है। अभ्यर्थी आयोग की आधिकारिक वेबसाइट। यूपी लेखपाल भर्ती का फाइनल रिजल्ट जारी, 7,890 अभ्यर्थियों का चयन; ऐसे चेक करें अपना नाम।",
-          "region": "यूरोप और रूस"
         }
       }
     },
@@ -542,117 +740,9 @@
       }
     },
     {
-      "title": "सीनियर इंस्ट्रक्टर भर्ती का रिजल्ट जारी, 5,084 अभ्यर्थी मुख्य परीक्षा के लिए चयनित; ऐसे करें चेक",
-      "url": "https://www.amarujala.com/jobs/upsssc-senior-instructor-result-2026-out-5084-candidates-shortlisted-for-mains-check-cutoff-2026-12-18",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T01:55:19+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/upsssc-senior-instructor-result-2026_7f713c9649c5ad0f81e7e8c6154ca86b.jpeg?w=1200&dpr=1.0",
-      "summary": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग ने सीनियर इंस्ट्रक्टर भर्ती 2026 का परिणाम जारी किया है। कुल 132 पदों के लिए 5084 अभ्यर्थियों को मुख्य परीक्षा के लिए चयनित किया गया है। उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग ने सीनियर इंस्ट्रक्टर कैडर भर्ती परीक्षा 2026 का परिणाम जारी कर दिया है। इस भर्ती में कुल 132 पदों को भरा जाएगा।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सीनियर इंस्ट्रक्टर भर्ती का रिजल्ट जारी, 5,084 अभ्यर्थी मुख्य परीक्षा के लिए चयनित; ऐसे करें चेक",
-          "summary": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग ने सीनियर इंस्ट्रक्टर भर्ती 2026 का परिणाम जारी किया है। कुल 132 पदों के लिए 5084 अभ्यर्थियों को मुख्य परीक्षा के लिए चयनित किया गया है। उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग ने सीनियर इंस्ट्रक्टर कैडर भर्ती परीक्षा 2026 का परिणाम जारी कर दिया है। इस भर्ती में कुल 132 पदों को भरा जाएगा।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "घर केवल मकान नहीं होता; पति की यादें और बेटे का साथ, बुजुर्ग मां इस दुविधा से कैसे उबरें?",
-      "url": "https://www.amarujala.com/columns/blog/second-innings-a-home-is-more-than-just-a-house-memories-of-husband-elderly-mother-navigate-this-dilemma-2026-12-18",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T01:50:37+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/1_3d24ba0cb2e755e37e4034c4ab4c93b0.jpeg?w=1200&dpr=1.0",
-      "summary": "एक बुजुर्ग मां अपने पति की यादों और बेटे के साथ रहने के बीच संघर्ष कर रही हैं। उनके लिए घर केवल एक मकान नहीं, बल्कि भावनात्मक संतुलन का केंद्र है। - दूसरी पारी: घर केवल मकान नहीं होता; पति की यादें और बेटे का साथ, बुजुर्ग मां इस दुविधा से कैसे उबरें?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "घर केवल मकान नहीं होता; पति की यादें और बेटे का साथ, बुजुर्ग मां इस दुविधा से कैसे उबरें?",
-          "summary": "एक बुजुर्ग मां अपने पति की यादों और बेटे के साथ रहने के बीच संघर्ष कर रही हैं। उनके लिए घर केवल एक मकान नहीं, बल्कि भावनात्मक संतुलन का केंद्र है। - दूसरी पारी: घर केवल मकान नहीं होता; पति की यादें और बेटे का साथ, बुजुर्ग मां इस दुविधा से कैसे उबरें?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "नया अध्याय लिखा जाना बाकी है: जिंदगी अधूरी नहीं, बल्कि निरंतर आगे बढ़ती हुई कहानी है",
-      "url": "https://www.amarujala.com/columns/blog/new-chapter-is-yet-to-be-written-life-is-not-incomplete-it-is-a-story-that-is-constantly-moving-forward-2026-12-18",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T01:38:13+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/1_2f75dbba7662d791d7c1fdc19e3df26a.jpeg?w=1200&dpr=1.0",
-      "summary": "जीवन को अधूरा नहीं, बल्कि निरंतर आगे बढ़ती हुई कहानी माना जाता है। नया अध्याय अभी लिखा जाना बाकी है और प्रत्येक दिन नई शुरुआत का मौका देता है। नया अध्याय लिखा जाना बाकी है: जिंदगी अधूरी नहीं, बल्कि निरंतर आगे बढ़ती हुई कहानी है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "नया अध्याय लिखा जाना बाकी है: जिंदगी अधूरी नहीं, बल्कि निरंतर आगे बढ़ती हुई कहानी है",
-          "summary": "जीवन को अधूरा नहीं, बल्कि निरंतर आगे बढ़ती हुई कहानी माना जाता है। नया अध्याय अभी लिखा जाना बाकी है और प्रत्येक दिन नई शुरुआत का मौका देता है। नया अध्याय लिखा जाना बाकी है: जिंदगी अधूरी नहीं, बल्कि निरंतर आगे बढ़ती हुई कहानी है।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "रोजाना इस्तेमाल के लिए खरीद रहे इलेक्ट्रिक स्कूटर?: शहर में चलाने के लिए यह पांच स्कूटर हैं बेस्ट",
-      "url": "https://www.amarujala.com/automobiles/top-electric-scooters-for-everyday-office-and-city-rides-2026-12-17",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T01:36:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/rajana-isatamal-ka-le-paca-bsata-sakatara_e2f83e68bf475b6bad90c806ff322f04.jpeg?w=1200&dpr=1.0",
-      "summary": "बजाज, टीवीएस, हीरो, एम्पायर और रिवर के पांच इलेक्ट्रिक स्कूटर शहरी सफर के लिए उपयुक्त माने गए। एथर के मॉडल्स पर भी उपभोक्ताओं का भरोसा बना हुआ है। ये विकल्प रोजाना उपयोग के लिए बेहतर विकल्प प्रस्तुत करते हैं। रोजाना सफर के लिए इलेक्ट्रिक स्कूटर। बजाज, टीवीएस और हीरो लिस्ट में शामिल। एम्पीयर और रिवर के स्कूटर भी सूची में।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "रोजाना इस्तेमाल के लिए खरीद रहे इलेक्ट्रिक स्कूटर?: शहर में चलाने के लिए यह पांच स्कूटर हैं बेस्ट",
-          "summary": "बजाज, टीवीएस, हीरो, एम्पायर और रिवर के पांच इलेक्ट्रिक स्कूटर शहरी सफर के लिए उपयुक्त माने गए। एथर के मॉडल्स पर भी उपभोक्ताओं का भरोसा बना हुआ है। ये विकल्प रोजाना उपयोग के लिए बेहतर विकल्प प्रस्तुत करते हैं। रोजाना सफर के लिए इलेक्ट्रिक स्कूटर। बजाज, टीवीएस और हीरो लिस्ट में शामिल। एम्पीयर और रिवर के स्कूटर भी सूची में।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "किसी की बॉडी में छिपी लाइट तो किसी ने भरी उड़ान, इन 5 कारों को देख चौंक जाएंगे आप",
-      "url": "https://www.amarujala.com/photo-gallery/automobiles/futuristic-cars-unveiled-in-2026-from-concepts-to-flying-cars-a-glimpse-tomorrow-2026-12-17",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T01:31:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/2026-ka-5-fayacarasataka-kara_d18a994eb91139758942074d0a5aef0f.jpeg?w=1200&dpr=1.0",
-      "summary": "2026 में एक्यूरा, फिएट टोपोलिनो और टेस्ला रोडस्टर जैसे फ्यूचरिस्टिक कारों का प्रदर्शन हुआ। टेस्ला रोडस्टर ने उड़ान भरने की क्षमता दिखाकर ध्यान खींचा। ये वाहन डिजाइन और तकनीक के नए मानक स्थापित करते दिखे। * 2026 में दिखीं शानदार फ्यूचरिस्टिक कारें। * एक्यूरा ने पेश किया अनोखा कॉन्सेप्ट। * फिएट टोपोलिनो ने आकर्षित किया सभी का ध्यान। * टेस्ला रोडस्टर ने उड़ान से कार लवर्स का चौंकाया।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "किसी की बॉडी में छिपी लाइट तो किसी ने भरी उड़ान, इन 5 कारों को देख चौंक जाएंगे आप",
-          "summary": "2026 में एक्यूरा, फिएट टोपोलिनो और टेस्ला रोडस्टर जैसे फ्यूचरिस्टिक कारों का प्रदर्शन हुआ। टेस्ला रोडस्टर ने उड़ान भरने की क्षमता दिखाकर ध्यान खींचा। ये वाहन डिजाइन और तकनीक के नए मानक स्थापित करते दिखे। * 2026 में दिखीं शानदार फ्यूचरिस्टिक कारें। * एक्यूरा ने पेश किया अनोखा कॉन्सेप्ट। * फिएट टोपोलिनो ने आकर्षित किया सभी का ध्यान। * टेस्ला रोडस्टर ने उड़ान से कार लवर्स का चौंकाया।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "जियो का 198 रुपये वाला रिचार्ज बंद: सस्ते प्लान से दूरी बढ़ रही दूरी, 2026 में कितने महंगे हुए",
-      "url": "https://www.amarujala.com/technology/tech-diary/mobile-recharge-price-hike-2026-jio-airtel-vi-bsnl-cheap-plans-2026-12-17",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T01:30:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/mobile-recharge-price-hike-2026_c40c8b44b1fed215714dbbe3a94bb619.jpeg",
-      "summary": "जियो ने 198 रुपये के सस्ते रिचार्ज प्लान को समाप्त कर दिया है। 2026 में एयरटेल, वीआई और बीएसएनएल भी सस्ते प्लानों से दूरी बना रहे हैं। इससे मोबाइल रिचार्ज की कीमतों में उल्लेखनीय वृद्धि दर्ज की गई है। जियो का 198 रुपये वाला रिचार्ज बंद: सस्ते प्लान से दूरी बढ़ रही दूरी, 2026 में कितने महंगे हुए।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "जियो का 198 रुपये वाला रिचार्ज बंद: सस्ते प्लान से दूरी बढ़ रही दूरी, 2026 में कितने महंगे हुए",
-          "summary": "जियो ने 198 रुपये के सस्ते रिचार्ज प्लान को समाप्त कर दिया है। 2026 में एयरटेल, वीआई और बीएसएनएल भी सस्ते प्लानों से दूरी बना रहे हैं। इससे मोबाइल रिचार्ज की कीमतों में उल्लेखनीय वृद्धि दर्ज की गई है। जियो का 198 रुपये वाला रिचार्ज बंद: सस्ते प्लान से दूरी बढ़ रही दूरी, 2026 में कितने महंगे हुए।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
       "title": "'संविधान की रक्षा करना मेरा कर्तव्य': वीटो खारिज होने पर भड़के राष्ट्रपति ट्रंप, कानून को बताया",
       "url": "https://www.amarujala.com/world/what-i-do-have-to-do-is-protect-the-constitution-trump-after-congress-overrides-epstein-files-bill-veto-2026-12-18",
-      "source": "Amar Ujala Breaking",
+      "source": "Amar Ujala World",
       "sources": [],
       "published_at": "2026-12-18T01:25:11+00:00",
       "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/what-i-do-have-to-do-is-protect-the-constitution-trump-after-congress-overrides-epstein-files-bil_6cf3ed70c43d217f33f338356b22e049.jpeg?w=1200&dpr=1.0",
@@ -664,96 +754,6 @@
           "title": "'संविधान की रक्षा करना मेरा कर्तव्य': वीटो खारिज होने पर भड़के राष्ट्रपति ट्रंप, कानून को बताया",
           "summary": "अमेरिकी कांग्रेस ने एपस्टीन फाइल्स बिल पर ट्रंप के वीटो को खारिज कर दिया। ट्रंप ने कानून को असंवैधानिक बताया और संविधान की रक्षा को अपना कर्तव्य बताया। इस घटनाक्रम ने राजनीतिक तनाव को और बढ़ा दिया है। 'संविधान की रक्षा करना मेरा कर्तव्य': वीटो खारिज होने पर भड़के राष्ट्रपति ट्रंप, कानून को बताया।",
           "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "ट्रंप का दावा- कई बड़े व्यापार समझौते कतार में, भारत में अमेरिकी कंपनियों को मिलेगी शुल्क से छूट",
-      "url": "https://www.amarujala.com/world/a-lot-of-deals-are-in-the-wings-donald-trump-touts-major-economic-pacts-highlights-tariff-free-business-2026-12-18",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T01:24:28+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/donald-trump_7c4c04a1da3184464d0b4d8d8f67abd9.jpeg?w=1200&dpr=1.0",
-      "summary": "ट्रंप का दावा है कि कई बड़े व्यापार समझौते लंबित हैं। भारत में अमेरिकी कंपनियों को शुल्क से छूट मिलने की संभावना जताई गई है। ये कदम द्विपक्षीय व्यापार संबंधों को मजबूत करने के उद्देश्य से लिए जा रहे हैं। अमेरिका: ट्रंप का दावा- कई बड़े व्यापार समझौते कतार में, भारत में अमेरिकी कंपनियों को मिलेगी शुल्क से छूट।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ट्रंप का दावा- कई बड़े व्यापार समझौते कतार में, भारत में अमेरिकी कंपनियों को मिलेगी शुल्क से छूट",
-          "summary": "ट्रंप का दावा है कि कई बड़े व्यापार समझौते लंबित हैं। भारत में अमेरिकी कंपनियों को शुल्क से छूट मिलने की संभावना जताई गई है। ये कदम द्विपक्षीय व्यापार संबंधों को मजबूत करने के उद्देश्य से लिए जा रहे हैं। अमेरिका: ट्रंप का दावा- कई बड़े व्यापार समझौते कतार में, भारत में अमेरिकी कंपनियों को मिलेगी शुल्क से छूट।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "विकसित भारत की दिशा में निर्णायक कदम: भारत-ईयू समझौता, पीएम मोदी की आर्थिक कूटनीति में एक और बड़ी",
-      "url": "https://www.amarujala.com/columns/opinion/a-decisive-step-towards-a-developed-india-india-eu-agreement-another-major-achievement-of-pm-modi-2026-12-18",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T00:59:27+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/pm-modi-with-eu-leaders_454986d7ce37b82b9c76d8b2dca72a83.jpeg?w=1200&dpr=1.0",
-      "summary": "भारत और यूरोपीय संघ ने व्यापक व्यापार समझौते पर सहमति जताई है। यह करार दोनों पक्षों के बीच कृषि, सेवाओं और डिजिटल क्षेत्र में बाधाओं को कम करने का मार्ग प्रशस्त करता है। विकसित भारत की दिशा में निर्णायक कदम: भारत-ईयू समझौता, पीएम मोदी की आर्थिक कूटनीति में एक और बड़ी।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "विकसित भारत की दिशा में निर्णायक कदम: भारत-ईयू समझौता, पीएम मोदी की आर्थिक कूटनीति में एक और बड़ी",
-          "summary": "भारत और यूरोपीय संघ ने व्यापक व्यापार समझौते पर सहमति जताई है। यह करार दोनों पक्षों के बीच कृषि, सेवाओं और डिजिटल क्षेत्र में बाधाओं को कम करने का मार्ग प्रशस्त करता है। विकसित भारत की दिशा में निर्णायक कदम: भारत-ईयू समझौता, पीएम मोदी की आर्थिक कूटनीति में एक और बड़ी।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "2027 के चुनाव से पहले जानिए 2012, 2017 और 2022 में किसका रहा दबदबा, किस सीट पर कौन जीता?",
-      "url": "https://www.amarujala.com/election/uttar-pradesh-assembly-election-aligarh-division-history-political-equation-bjp-sp-bsp-congress-rld-2026-12-16",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T00:31:06+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/16/utatara-parathasha-vathhanasabha-canava_3924996162444555c6ae4512e627375c.jpeg?w=1200&dpr=1.0",
-      "summary": "उत्तर प्रदेश विधानसभा चुनावों में अलीगढ़ जिले का राजनीतिक इतिहास जांचा जा रहा है। बीजेपी, समाजवादी पार्टी, बसपा और कांग्रेस के बीच पिछले तीन चरणों में सीटों का बंटवारा बदलता रहा है। 2027 के चुनाव से पहले जानिए 2012, 2017 और 2022 में किसका रहा दबदबा, किस सीट पर कौन जीता?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "2027 के चुनाव से पहले जानिए 2012, 2017 और 2022 में किसका रहा दबदबा, किस सीट पर कौन जीता?",
-          "summary": "उत्तर प्रदेश विधानसभा चुनावों में अलीगढ़ जिले का राजनीतिक इतिहास जांचा जा रहा है। बीजेपी, समाजवादी पार्टी, बसपा और कांग्रेस के बीच पिछले तीन चरणों में सीटों का बंटवारा बदलता रहा है। 2027 के चुनाव से पहले जानिए 2012, 2017 और 2022 में किसका रहा दबदबा, किस सीट पर कौन जीता?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "राष्ट्रपति द्रौपदी मुर्मू का पुदुचेरी दौरा, शीतकालीन सत्र से पहले कांग्रेस की बैठक",
-      "url": "https://www.amarujala.com/india-news/18-december-2026-major-event-2026-12-17",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T00:30:56+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/17/aaja-ka-khabra_a1017515eb8d22100b62bfc6a7391f1d.gif?w=1200&dpr=1.0",
-      "summary": "राष्ट्रपति द्रौपदी मुर्मू पुदुचेरी के दौरे पर हैं। इसी दिन संसद के शीतकालीन सत्र से पहले कांग्रेस की महत्वपूर्ण बैठक भी निर्धारित है, जिसमें आगामी रणनीति पर चर्चा होगी। नमस्कार! आज है शुक्रवार, 18 दिसंबर इस खबर के जरिए हम आपको बताएंगे कि आज देश-दुनिया में क्या कुछ होने वाला है? आइए जानते हैं राष्ट्रपति द्रौपदी मुर्मू का पुदुचेरी दौरा, शीतकालीन सत्र से पहले कांग्रेस की बैठक।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "राष्ट्रपति द्रौपदी मुर्मू का पुदुचेरी दौरा, शीतकालीन सत्र से पहले कांग्रेस की बैठक",
-          "summary": "राष्ट्रपति द्रौपदी मुर्मू पुदुचेरी के दौरे पर हैं। इसी दिन संसद के शीतकालीन सत्र से पहले कांग्रेस की महत्वपूर्ण बैठक भी निर्धारित है, जिसमें आगामी रणनीति पर चर्चा होगी। नमस्कार! आज है शुक्रवार, 18 दिसंबर इस खबर के जरिए हम आपको बताएंगे कि आज देश-दुनिया में क्या कुछ होने वाला है? आइए जानते हैं राष्ट्रपति द्रौपदी मुर्मू का पुदुचेरी दौरा, शीतकालीन सत्र से पहले कांग्रेस की बैठक।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "ब्रिटेन में ऐतिहासिक बदलाव की हो रही तैयारी: खत्म होगा हाउस ऑफ लॉर्ड्स अब जनता ही चुनेगी नई सीनेट",
-      "url": "https://www.amarujala.com/world/historic-changes-in-the-making-in-britain-house-of-lords-to-be-abolished-new-senate-to-be-elected-by-public-2026-12-18",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T00:29:07+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/historic-changes-in-the-making-in-britain-house-of-lords-to-be-abolished-new-senate-to-be-elected_4af359e1e306a2d72b05e3365f19ab86.jpeg?w=1200&dpr=1.0",
-      "summary": "ब्रिटेन में हाउस ऑफ लॉर्ड्स को समाप्त कर जनता द्वारा चुनी जाने वाली नई सीनेट बनाने की तैयारी चल रही है। यह संसदीय संरचना में बड़ा संवैधानिक बदलाव होगा और लोकतांत्रिक जवाबदेही को बढ़ावा देगा। ब्रिटेन में ऐतिहासिक बदलाव की हो रही तैयारी: खत्म होगा हाउस ऑफ लॉर्ड्स अब जनता ही चुनेगी नई सीनेट।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ब्रिटेन में ऐतिहासिक बदलाव की हो रही तैयारी: खत्म होगा हाउस ऑफ लॉर्ड्स अब जनता ही चुनेगी नई सीनेट",
-          "summary": "ब्रिटेन में हाउस ऑफ लॉर्ड्स को समाप्त कर जनता द्वारा चुनी जाने वाली नई सीनेट बनाने की तैयारी चल रही है। यह संसदीय संरचना में बड़ा संवैधानिक बदलाव होगा और लोकतांत्रिक जवाबदेही को बढ़ावा देगा। ब्रिटेन में ऐतिहासिक बदलाव की हो रही तैयारी: खत्म होगा हाउस ऑफ लॉर्ड्स अब जनता ही चुनेगी नई सीनेट।",
-          "region": "यूरोप और रूस"
         }
       }
     }

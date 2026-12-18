@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 18, 2026 08:25 IST
+**Updated:** December 18, 2026 14:27 IST
 
 ---
 
@@ -11,6 +11,12 @@
 <!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
+
+### [United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon](https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece)
+*The Hindu (International)* - Dec 18, 12:39 IST (iso: 2026-12-18T07:09:11+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/6gfyfx/article71830194.ece/alternates/LANDSCAPE_1200/Lebanon_Peacekeeping_Force_91663.jpg -->
+
+The United Nations will vote to begin drawing down the UN Interim Force in Lebanon on December 31. The resolution allows the force to escort humanitarian convoys and assist Lebanese armed forces during the transition. This marks a shift for the nearly 50-year-old mission. The resolution would enable the peacekeeping force, known as the UN Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the drawdown that is set to begin Dec.
 
 ### [Iran war drone losses drive costly MQ-9 reboot amid Taiwan shift](https://asiatimes.com/2026/12/iran-war-drone-losses-drive-costly-mq-9-reboot-amid-taiwan-shift/)
 *Asia Times* - Dec 17, 18:03 IST (iso: 2026-12-17T12:33:17+00:00)
@@ -36,37 +42,27 @@ The UN Security Council meets to discuss the force monitoring the Israel-Syria c
 
 RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned Europe, the Caucasus, and the Gulf. The pattern suggests a Kremlin-backed sanctions evasion scheme. The aircraft moved assets and people across multiple jurisdictions. RFE/RL tracked a number of Gulfstream private jets flying around Europe, the Caucasus, and the Gulf region over the past several years. One in particular appears to be closely tied to Russian oligarch and Putin confidant Roman Abramovich.
 
-### [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
-*The Guardian* - Dec 15, 10:30 IST (iso: 2026-12-15T05:00:12+00:00)
-<!-- image: https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b -->
-
-Physicians for Human Rights reported over 90,000 sexual violence cases in the DRC in 2025. Mass rapes are increasing, and clinics are being targeted. Survivors struggle to find medical and psychological support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.
-
----
-
-## Americas
-
-### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
-*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
-
-Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
-
-### [Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO](https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship)
-*The Guardian* - Dec 17, 22:08 IST (iso: 2026-12-17T16:38:44+00:00)
-<!-- image: https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608 -->
-
-Canadian Prime Minister Mark Carney received a C$100 fine for failing to disclose his friendship with a Telesat executive. The satellite firm secured a major Arctic contract with the government. Carney maintained he had no role in the decision. Opposition leaders dismissed the penalty as trivial. Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company.
-
 ---
 
 ## Asia-Pacific
 
-### [Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir](https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece)
-*The Hindu (International)* - Dec 17, 22:54 IST (iso: 2026-12-17T17:24:01+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/afuegs/article71828463.ece/alternates/LANDSCAPE_1200/HXjPgs2bcAATfOF.jpg -->
+### [The twin trials dragging down a Filipino political dynasty](https://www.channelnewsasia.com/asia/philippines-rodrigo-sara-duterte-impeachment-icc-trial-6725086)
+*Channel News Asia* - Dec 18, 12:00 IST (iso: 2026-12-18T06:30:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--pkYyITZI--/c_crop,h_1125,w_2000,x_0,y_55/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/2026-12-17t092734z_2018743699_rc294bao0lr3_rtrmadp_3_philippines-politics-conviction.JPG?itok=eXaaj3Oj -->
 
-Bangladesh’s acting foreign minister Kobir confirmed Dhaka and Delhi are negotiating Tarique Rahman’s visit to India. The talks emerged as New Delhi hosted Bangladesh’s health minister for a World Health Organisation forum. The diplomatic engagement signals a thaw in bilateral relations following recent political shifts in Dhaka. Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md.
+Sara Duterte’s removal deepens political uncertainty in the Philippines. The country faces a slowing economy, a public funds corruption scandal, and rising hostility with Beijing in the South China Sea. The twin trials now drag down the political dynasty. Sara Duterte’s removal brings a new phase of political uncertainty to a country that is already struggling with a slowing economy, a corruption scandal involving public funds and hostility with Beijing in the South China Sea.
+
+### [India coal mine blast kills 42, few hopes left for trapped workers](https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-42-hopes-fade-trapped-workers-6724976)
+*Channel News Asia* - Dec 18, 12:00 IST (iso: 2026-12-18T06:30:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--wO-Fu3l0--/c_crop,h_449,w_799,x_1,y_88/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T051545Z_2_LYNXNPEMBH0BU_RTROPTP_3_INDIA-BLAST-MINE.JPG?itok=LsTIlhfN -->
+
+A coal mine blast in India killed 42 people. Rescuers face lethal carbon monoxide and methane gases in the final passage. The risk of further explosions and fires leaves few hopes for the trapped workers. The final stretch of the passage into the mine is proving challenging for rescuers to cross because of lethal gases such as carbon monoxide and methane, as well as the risk of further explosions and fires, authorities said.
+
+### [US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan](https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate)
+*The Guardian* - Dec 18, 09:03 IST (iso: 2026-12-18T03:33:59+00:00)
+<!-- image: https://i.guim.co.uk/img/media/86680c4249b667ca7b33d93262604760372b43a8/229_0_1554_1244/master/1554.jpg?width=140&quality=85&auto=format&fit=max&s=dbf6fcda120e5efa9d29d861f5c8b106 -->
+
+The US called China’s account of a Trump-Xi conversation inaccurate. Beijing claimed Trump told Xi the US does not support Taiwan’s leader’s views. The comments follow a dinner in Miami and are likely to irritate Beijing. Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leaderThe US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as.
 
 ### [Hong Kong twin education shocks reveal region-wide tech-risk gap](https://asiatimes.com/2026/12/hong-kong-twin-education-shocks-reveal-region-wide-tech-risk-gap/)
 *Asia Times* - Dec 17, 19:34 IST (iso: 2026-12-17T14:04:48+00:00)
@@ -94,6 +90,22 @@ New Zealand issued its first government advisory urging citizens to stockpile th
 
 ---
 
+## Americas
+
+### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
+*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
+<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
+
+Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
+
+### [Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO](https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship)
+*The Guardian* - Dec 17, 22:08 IST (iso: 2026-12-17T16:38:44+00:00)
+<!-- image: https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608 -->
+
+Canadian Prime Minister Mark Carney received a C$100 fine for failing to disclose his friendship with a Telesat executive. The satellite firm secured a major Arctic contract with the government. Carney maintained he had no role in the decision. Opposition leaders dismissed the penalty as trivial. Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company.
+
+---
+
 ## Europe & Russia
 
 ### [Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid](https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid)
@@ -101,12 +113,6 @@ New Zealand issued its first government advisory urging citizens to stockpile th
 <!-- image: https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc -->
 
 The Philippine Senate convicted Vice President Sara Duterte of accumulating unexplained wealth. The 15 to 5 vote removes her from office and bars her 2028 presidential bid. Thousands of riot police deployed to manage opposing crowds gathered for the verdict. Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo DutertePhilippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20.
-
-### [PM Modi departs for Delhi after concluding four-nation tour](https://www.thehindu.com/news/national/pm-modi-departs-for-delhi-after-concluding-four-nation-tour/article71827809.ece)
-*The Hindu (International)* - Dec 17, 20:16 IST (iso: 2026-12-17T14:46:26+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/w8itsy/article71827832.ece/alternates/LANDSCAPE_1200/20261217516L.jpg -->
-
-Prime Minister Modi returned to Delhi after concluding a four-nation tour. During the trip, India and the European Union signed a trade pact. The agreement will slash tariffs on 99% of Indian exports to the EU. It also reduces duties on over 96% of EU shipments to India. During PM Modi's tour to Belgium, India and the European Union signed a landmark trade pact, which is set to slash tariffs on 99% of Indian exports to the EU and over 96% of EU shipments to India, according to officials.
 
 ### ['Will I Make It?' For Zaporizhzhya Residents, Public Transport Now Carries Risk Of Russian Strikes](https://www.rferl.org/a/ukraine-war-zaporizhzhya-transport-bus-russian-strikes/33922581.html)
 *Radio Free Europe / Liberty* - Dec 17, 16:24 IST (iso: 2026-12-17T10:54:03+00:00)
@@ -149,12 +155,6 @@ A Russian ballistic missile struck Kyiv, killing at least seven people and injur
 <!-- image: https://gdb.rferl.org/ab35a2fe-db2d-42db-8bc6-08df3ee82709_w1200_h630.jpg -->
 
 Five hundred Ukrainian prisoners of war returned home on December 15. An equal number of Russian detainees were released simultaneously. This marks the largest prisoner exchange of the conflict. Some Ukrainian captives had been held for over four years. Additional releases are expected this week. A group of freed prisoners, some of whom were imprisoned for more than four years, returned to Ukrainian soil on December 15.
-
-### [Russia used schools to erode children’s identity, UN inquiry finds](https://news.un.org/feed/view/en/story/2026/12/1169007)
-*UN News* - Dec 15, 17:30 IST (iso: 2026-12-15T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg -->
-
-A UN inquiry found Russia committed persecution against Ukrainian children. Moscow imposed its school curriculum in occupied areas. This included patriotic and military education. The report identifies this as a crime against humanity. The findings were released on Tuesday. Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.
 
 ---
 
