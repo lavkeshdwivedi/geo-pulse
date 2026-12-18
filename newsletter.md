@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 18, 2026 21:01 IST
+**Updated:** December 19, 2026 01:42 IST
 
 ---
 
@@ -11,6 +11,12 @@
 <!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
+
+### [Families Challenge Iran's Official Death Toll From Protest Crackdown](https://www.rferl.org/a/families-challenge-iran-s-official-death-toll-from-protest-crackdown/33923598.html)
+*Radio Free Europe / Liberty* - Dec 18, 21:45 IST (iso: 2026-12-18T16:15:46+00:00)
+<!-- image: https://gdb.rferl.org/47586546-09f8-4a77-f176-08df5c400b87_w1200_h630.jpg -->
+
+Families of victims from Iran’s January protest crackdown are challenging official death tolls. Foreign Minister Abbas Araqchi claimed all names were published. Families say many victims are missing from the government list. They are paying tribute to those excluded from the official record. Families of victims of Iran's crackdown on January protests are challenging Iranian Foreign Minister Abbas Araqchi's assertion that authorities have published the names of everyone killed.
 
 ### [Iran war drone losses drive costly MQ-9 reboot amid Taiwan shift](https://asiatimes.com/2026/12/iran-war-drone-losses-drive-costly-mq-9-reboot-amid-taiwan-shift/)
 *Asia Times* - Dec 17, 18:03 IST (iso: 2026-12-17T12:33:17+00:00)
@@ -36,15 +42,49 @@ The UN Security Council meets to discuss the force monitoring the Israel-Syria c
 
 RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned Europe, the Caucasus, and the Gulf. The pattern suggests a Kremlin-backed sanctions evasion scheme. The aircraft moved assets and people across multiple jurisdictions. RFE/RL tracked a number of Gulfstream private jets flying around Europe, the Caucasus, and the Gulf region over the past several years. One in particular appears to be closely tied to Russian oligarch and Putin confidant Roman Abramovich.
 
-### [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
-*The Guardian* - Dec 15, 10:30 IST (iso: 2026-12-15T05:00:12+00:00)
-<!-- image: https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b -->
+---
 
-Physicians for Human Rights reported over 90,000 sexual violence cases in the Democratic Republic of Congo in 2025. The organization noted a surge in mass rapes and attacks on medical clinics. Survivors face significant barriers in accessing care and support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.
+## Americas
+
+### [Landslide kills 21 in Peru as El Niño causes havoc in Latin America](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)
+*The Guardian* - Dec 19, 00:53 IST (iso: 2026-12-18T19:23:13+00:00)
+<!-- image: https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e -->
+
+A landslide in Peru killed 21 people as El Niño intensified across Latin America. Flooding in Paraguay displaced over 30,000 households. The warming eastern Pacific pattern is driving severe weather events. Regional infrastructure struggles to cope with the scale of the disruption. Flooding caused by the climate phenomenon has also displaced more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs.
+
+### [Canada’s top court cites racial profiling in forbidding arbitrary police stops](https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police)
+*The Guardian* - Dec 18, 22:48 IST (iso: 2026-12-18T17:18:16+00:00)
+<!-- image: https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb -->
+
+Canada’s Supreme Court ruled that arbitrary police stops violate rights. The decision targeted Quebec’s highway safety code. The court found the law disproportionately led to racial profiling. Police no longer have wide latitude to pull over drivers without cause. Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: o.
+
+### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
+*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
+
+The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
+
+### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
+*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
+<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
+
+Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
+
+### [Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO](https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship)
+*The Guardian* - Dec 17, 22:08 IST (iso: 2026-12-17T16:38:44+00:00)
+<!-- image: https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608 -->
+
+Canadian Prime Minister Mark Carney received a C$100 fine for failing to disclose his friendship with a Telesat executive. The satellite firm secured a major Arctic contract with the government. Carney maintained he had no role in the decision. Opposition leaders dismissed the penalty as trivial. Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company.
 
 ---
 
 ## Asia-Pacific
+
+### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
+*The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e -->
+
+The Guardian published US government records detailing RFK Jr’s 2019 trip to Samoa. He was then leading Children’s Health Defense. Kennedy claimed the visit had nothing to do with vaccines. His testimony is now under Senate inquiry regarding his actions during that period. Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiryRFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit itRobert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense.
 
 ### [China guarded on India's trade pacts with U.S., EU, Canada; state media sees supply-chain ambitions](https://www.thehindu.com/news/international/china-guarded-on-indias-trade-pacts-with-us-eu-canada-state-media-sees-supply-chain-ambitions/article71831388.ece)
 *The Hindu (International)* - Dec 18, 18:47 IST (iso: 2026-12-18T13:17:49+00:00)
@@ -52,11 +92,11 @@ Physicians for Human Rights reported over 90,000 sexual violence cases in the De
 
 Beijing watches India's new trade deals with the U. S., EU, and Canada. State media notes potential supply chain shifts. Indian manufacturers may reduce reliance on Chinese imports. This could alter regional economic dynamics. No official Chinese response has been issued yet. Although China has not explicitly commented on India's trade agreements with top economies, observers say Beijing may closely watch their potential impact on its economic interests, particularly if Indian manufacturers gradually diversify their supply chains and reduce dependence on Chinese imports.
 
-### [Japan’s new PM commits to higher defence spend, ties with India, Quad](https://www.thehindu.com/news/international/japans-new-pm-commits-to-higher-defence-spend-ties-with-india-quad/article70198094.ece)
-*The Hindu (International)* - Dec 18, 17:27 IST (iso: 2026-12-18T11:57:58+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/mtvztf/article70199464.ece/alternates/LANDSCAPE_1200/2025-10-24T050712Z_1024294321_RC25IHA39WP6_RTRMADP_3_JAPAN-POLITICS.JPG -->
+### [‘More and more children are going to die’ as clinics close](https://news.un.org/feed/view/en/story/2026/12/1169027)
+*UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg -->
 
-Prime Minister Sanae Takaichi pledged increased defense spending. She emphasized strengthening the Japan-India partnership. Tokyo views India as crucial for a free and open Indo-Pacific. The Quad remains a central pillar of Japanese foreign policy. Sanae Takaichi said she ‘looks forward’ to promoting the Japan-India Strategic and Global Partnership; ‘in order to promote the main pillar of Tokyo’s diplomacy, a Free and Open Indo-Pacific, India is a crucial partner,’ says an Assistant Minister.
+UNICEF warned on 18 December that funding cuts will close health centres across Afghanistan, increasing child mortality. The agency said a record one million children received treatment for acute malnutrition this year, but the closures will reverse gains and leave many without care. More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.
 
 ### [Record rainfall in Florida and snowfall in China after earthquake cause chaos](https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake)
 *The Guardian* - Dec 18, 16:47 IST (iso: 2026-12-18T11:17:06+00:00)
@@ -69,12 +109,6 @@ Tornadoes and heavy rain hit Florida. Gansu province in China faced blizzards af
 <!-- image: https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=47af7a24c369f5a67c6540e1e041bfa5 -->
 
 RFK Jr. visited Samoa in 2019 for vaccine research. Senate investigators are reviewing his testimony. Records show he framed a local tragedy as a natural experiment. The trip involved questionable scientific methods. His actions are under formal scrutiny. Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went thereRobert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with sc.
-
-### [US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan](https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate)
-*The Guardian* - Dec 18, 09:03 IST (iso: 2026-12-18T03:33:59+00:00)
-<!-- image: https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/392_97_3608_2887/master/3608.jpg?width=140&quality=85&auto=format&fit=max&s=502cd84c636589397070a33e1c84849b -->
-
-The US called China’s account of a Trump-Xi conversation inaccurate. Beijing claimed Trump told Xi the US does not support Taiwan’s leader’s views. The comments follow a dinner in Miami and are likely to irritate Beijing. Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leaderThe US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as.
 
 ### [Hong Kong twin education shocks reveal region-wide tech-risk gap](https://asiatimes.com/2026/12/hong-kong-twin-education-shocks-reveal-region-wide-tech-risk-gap/)
 *Asia Times* - Dec 17, 19:34 IST (iso: 2026-12-17T14:04:48+00:00)
@@ -116,23 +150,11 @@ Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after 
 
 Russian strikes on Zaporizhzhya public transport killed 27 people this month. Two bus attacks in a single day forced residents to weigh daily commutes against the risk of death. The city’s transit network now operates under constant threat from Russian military targets. Residents of Zaporizhzhya are trying to keep up their daily routines as Russian attacks threaten bridges and public transport.
 
-### [Peruvians living with flood risk begin latest climate litigation against German energy company](https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company)
-*The Guardian* - Dec 17, 10:30 IST (iso: 2026-12-17T05:00:05+00:00)
-<!-- image: https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6 -->
-
-Four Peruvians facing home loss from a melting glacier filed climate damages claims against RWE in Essen. The suit targets the German energy company's headquarters. Claimants seek to build on prior litigation precedent. The case highlights direct human impact from glacial retreat. Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, h.
-
 ### [Living Conditions In Crimea Deteriorate As Anger Grows](https://www.rferl.org/a/crimea-deteriorating-conditions-bridge-war-russia-ukraine/33922101.html)
 *Radio Free Europe / Liberty* - Dec 17, 01:56 IST (iso: 2026-12-16T20:26:40+00:00)
 <!-- image: https://gdb.rferl.org/c5dca94a-03a4-4c73-3359-08df407f9921_w1200_h630.jpg -->
 
 Ukrainian drone strikes on infrastructure have worsened living conditions in Crimea. The November attack on the Crimea Bridge deepened the peninsula's isolation. Residents are now questioning the stability of Russian control over the region. Deteriorating conditions caused primarily by Ukrainian drone strikes on infrastructure, and a growing sense of isolation following the November attack on the Crimea Bridge, is causing some on the peninsula to murmur what was once virtually unthinkable.
-
-### [Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage](https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html)
-*Radio Free Europe / Liberty* - Dec 16, 21:03 IST (iso: 2026-12-16T15:33:12+00:00)
-<!-- image: https://gdb.rferl.org/22584819-1b6f-49e7-2fb1-08df3ee80755_cx0_cy5_cw0_w1200_h630.jpg -->
-
-An explosion hit the Prva Iskra factory in Serbia, a key European explosives producer. The incident fuels suspicions of Russian sabotage. European countries are currently investigating a series of fires and incidents in the military and defense sectors, some linked to Russia. The explosion at the Prva Iskra factory in Serbia, one of Europe's key producers of explosives used in ammunition production, comes at a time when European countries are investigating a series of fires and incidents in the military and defense industries, some of which have been linked to Russia.
 
 ### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
 *UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
@@ -142,29 +164,7 @@ UN human rights UN rights chief urges enforceable global rules as AI agents risk
 
 ---
 
-## Americas
-
-### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
-*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
-
-Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
-
-### [Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO](https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship)
-*The Guardian* - Dec 17, 22:08 IST (iso: 2026-12-17T16:38:44+00:00)
-<!-- image: https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608 -->
-
-Canadian Prime Minister Mark Carney received a C$100 fine for failing to disclose his friendship with a Telesat executive. The satellite firm secured a major Arctic contract with the government. Carney maintained he had no role in the decision. Opposition leaders dismissed the penalty as trivial. Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company.
-
----
-
 ## Global / Multilateral
-
-### [‘Demonic activity is alive and well’: the exorcists of the Caribbean](https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession)
-*The Guardian* - Dec 17, 16:30 IST (iso: 2026-12-17T11:00:40+00:00)
-<!-- image: https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d -->
-
-In St Lucia, traditional beliefs coexist with Christianity, driving demand for spiritual deliverance. Fr Lambert St Rose’s rectory serves as a hub for exorcisms. People seek help from what they perceive as demonic oppression. Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possessionPerched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat.
 
 ### [Over 30,000 displaced in two weeks as violence grips the capital](https://news.un.org/feed/view/en/story/2026/12/1169018)
 *UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)

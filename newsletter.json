@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T15:31:00.685449+00:00",
+  "generated_at": "2026-12-18T20:12:32.232546+00:00",
   "article_count": 50,
-  "total_unique_count": 264,
+  "total_unique_count": 278,
   "digest": {
-    "en": "Japan's new prime minister is pushing record defense spending while telling citizens to prepare for conflict. In Washington, the US corrected China's misquotation of Trump to defuse tensions in Taiwan.",
-    "hi": "चीन ने ताइजिंग-6 नामक सबसे बड़ा छाता वाला उपग्रह अंतरिक्ष में तैनात किया, रात हो या बादल, सब देखेगा। इस बीच, भारतीय नौसेना ने हिंद महासागर में 540 करोड़ की ड्रग्स पकड़ी और चार पाकिस्तानी गिरफ्तार किए।"
+    "en": "Japan’s record defence budget signals a hard pivot toward conflict readiness. Meanwhile, Peru’s El Niño floods and Iran’s disputed protest death tolls expose fragile state control. These diverging crises test how governments manage both external threats and internal unrest.",
+    "hi": "चीन के ताइजिंग-6 सैटेलाइट ने अंतरिक्ष में सबसे बड़ा छाता तैनात करके रात और बादलों के बीच निगरानी की क्षमता का नया मानक स्थापित किया है। इसी वक्त हिंद महासागर में भारतीय नौसेना ने पाकिस्तानी नागरिकों को गिरफ्तार करके 540 करोड़ रुपये की ड्रग्स जब्त की है।"
   },
   "articles": [
     {
@@ -16,6 +16,66 @@
       "image_url": "https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "summary": "Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.",
       "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-18T19:23:13+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+      "summary": "A landslide in Peru killed 21 people as El Niño intensified across Latin America. Flooding in Paraguay displaced over 30,000 households. The warming eastern Pacific pattern is driving severe weather events. Regional infrastructure struggles to cope with the scale of the disruption. Flooding caused by the climate phenomenon has also displaced more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs.",
+      "region": "Americas",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-18T17:58:54+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e",
+      "summary": "The Guardian published US government records detailing RFK Jr’s 2019 trip to Samoa. He was then leading Children’s Health Defense. Kennedy claimed the visit had nothing to do with vaccines. His testimony is now under Senate inquiry regarding his actions during that period. Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiryRFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit itRobert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-18T17:18:16+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb",
+      "summary": "Canada’s Supreme Court ruled that arbitrary police stops violate rights. The decision targeted Quebec’s highway safety code. The court found the law disproportionately led to racial profiling. Police no longer have wide latitude to pull over drivers without cause. Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: o.",
+      "region": "Americas",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Families Challenge Iran's Official Death Toll From Protest Crackdown",
+      "url": "https://www.rferl.org/a/families-challenge-iran-s-official-death-toll-from-protest-crackdown/33923598.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-18T16:15:46+00:00",
+      "image_url": "https://gdb.rferl.org/47586546-09f8-4a77-f176-08df5c400b87_w1200_h630.jpg",
+      "summary": "Families of victims from Iran’s January protest crackdown are challenging official death tolls. Foreign Minister Abbas Araqchi claimed all names were published. Families say many victims are missing from the government list. They are paying tribute to those excluded from the official record. Families of victims of Iran's crackdown on January protests are challenging Iranian Foreign Minister Abbas Araqchi's assertion that authorities have published the names of everyone killed.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Sentinel ICBM cost surge tests deterrence in tripolar nuclear era",
+      "url": "https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-18T15:12:43+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg",
+      "summary": "The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.",
+      "region": "Americas",
       "language": "en",
       "translations": {}
     },
@@ -32,13 +92,13 @@
       "translations": {}
     },
     {
-      "title": "Japan’s new PM commits to higher defence spend, ties with India, Quad",
-      "url": "https://www.thehindu.com/news/international/japans-new-pm-commits-to-higher-defence-spend-ties-with-india-quad/article70198094.ece",
-      "source": "The Hindu (International)",
+      "title": "‘More and more children are going to die’ as clinics close",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+      "source": "UN News",
       "sources": [],
-      "published_at": "2026-12-18T11:57:58+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/mtvztf/article70199464.ece/alternates/LANDSCAPE_1200/2025-10-24T050712Z_1024294321_RC25IHA39WP6_RTRMADP_3_JAPAN-POLITICS.JPG",
-      "summary": "Prime Minister Sanae Takaichi pledged increased defense spending. She emphasized strengthening the Japan-India partnership. Tokyo views India as crucial for a free and open Indo-Pacific. The Quad remains a central pillar of Japanese foreign policy. Sanae Takaichi said she ‘looks forward’ to promoting the Japan-India Strategic and Global Partnership; ‘in order to promote the main pillar of Tokyo’s diplomacy, a Free and Open Indo-Pacific, India is a crucial partner,’ says an Assistant Minister.",
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg",
+      "summary": "UNICEF warned on 18 December that funding cuts will close health centres across Afghanistan, increasing child mortality. The agency said a record one million children received treatment for acute malnutrition this year, but the closures will reverse gains and leave many without care. More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
       "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
@@ -88,18 +148,6 @@
       "image_url": "https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg",
       "summary": "Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.",
       "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-18T03:33:59+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/392_97_3608_2887/master/3608.jpg?width=140&quality=85&auto=format&fit=max&s=502cd84c636589397070a33e1c84849b",
-      "summary": "The US called China’s account of a Trump-Xi conversation inaccurate. Beijing claimed Trump told Xi the US does not support Taiwan’s leader’s views. The comments follow a dinner in Miami and are likely to irritate Beijing. Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leaderThe US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as.",
-      "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
     },
@@ -188,18 +236,6 @@
       "translations": {}
     },
     {
-      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-17T11:00:40+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d",
-      "summary": "In St Lucia, traditional beliefs coexist with Christianity, driving demand for spiritual deliverance. Fr Lambert St Rose’s rectory serves as a hub for exorcisms. People seek help from what they perceive as demonic oppression. Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possessionPerched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat.",
-      "region": "Global / Multilateral",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "'Will I Make It?' For Zaporizhzhya Residents, Public Transport Now Carries Risk Of Russian Strikes",
       "url": "https://www.rferl.org/a/ukraine-war-zaporizhzhya-transport-bus-russian-strikes/33922581.html",
       "source": "Radio Free Europe / Liberty",
@@ -207,18 +243,6 @@
       "published_at": "2026-12-17T10:54:03+00:00",
       "image_url": "https://gdb.rferl.org/018f7096-47cb-4b74-2e9d-08df3ee80755_cx3_cy3_cw96_w1200_h630.jpg",
       "summary": "Russian strikes on Zaporizhzhya public transport killed 27 people this month. Two bus attacks in a single day forced residents to weigh daily commutes against the risk of death. The city’s transit network now operates under constant threat from Russian military targets. Residents of Zaporizhzhya are trying to keep up their daily routines as Russian attacks threaten bridges and public transport.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-17T05:00:05+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6",
-      "summary": "Four Peruvians facing home loss from a melting glacier filed climate damages claims against RWE in Essen. The suit targets the German energy company's headquarters. Claimants seek to build on prior litigation precedent. The case highlights direct human impact from glacial retreat. Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, h.",
       "region": "Europe & Russia",
       "language": "en",
       "translations": {}
@@ -260,18 +284,6 @@
       "translations": {}
     },
     {
-      "title": "Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage",
-      "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-12-16T15:33:12+00:00",
-      "image_url": "https://gdb.rferl.org/22584819-1b6f-49e7-2fb1-08df3ee80755_cx0_cy5_cw0_w1200_h630.jpg",
-      "summary": "An explosion hit the Prva Iskra factory in Serbia, a key European explosives producer. The incident fuels suspicions of Russian sabotage. European countries are currently investigating a series of fires and incidents in the military and defense sectors, some linked to Russia. The explosion at the Prva Iskra factory in Serbia, one of Europe's key producers of explosives used in ammunition production, comes at a time when European countries are investigating a series of fires and incidents in the military and defense industries, some of which have been linked to Russia.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Over 30,000 displaced in two weeks as violence grips the capital",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
       "source": "UN News",
@@ -296,23 +308,173 @@
       "translations": {}
     },
     {
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "source": "The Guardian",
+      "title": "सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माने का प्रस्ताव, गो-संरक्षण के लिए प्राधिकरण की मांग",
+      "url": "https://www.amarujala.com/delhi-ncr/delhi-proposal-for-a-fine-of-up-to-five-lakh-rupees-for-leaving-cows-on-the-streets-2026-12-19",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-15T05:00:12+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b",
-      "summary": "Physicians for Human Rights reported over 90,000 sexual violence cases in the Democratic Republic of Congo in 2025. The organization noted a surge in mass rapes and attacks on medical clinics. Survivors face significant barriers in accessing care and support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.",
+      "published_at": "2026-12-19T07:29:22+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/1_3bef5b43b57e98d0abf8c6c5c72897a9.jpeg?w=1200&dpr=1.0",
+      "summary": "दिल्ली विधानसभा में पेश प्रस्ताव के तहत सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माना लगाने की मांग की गई है। प्रस्ताव गो-संरक्षण के लिए नए प्राधिकरण की स्थापना भी चाहता है। दिल्ली की सड़कों पर गाय छोड़ने वाले पशुपालकों पर अब पांच लाख रुपये तक जुर्माना लगाने का प्रस्ताव विधानसभा में रखा गया है। सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माने का प्रस्ताव, गो-संरक्षण के लिए प्राधिकरण की मांग।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माने का प्रस्ताव, गो-संरक्षण के लिए प्राधिकरण की मांग",
+          "summary": "दिल्ली विधानसभा में पेश प्रस्ताव के तहत सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माना लगाने की मांग की गई है। प्रस्ताव गो-संरक्षण के लिए नए प्राधिकरण की स्थापना भी चाहता है। दिल्ली की सड़कों पर गाय छोड़ने वाले पशुपालकों पर अब पांच लाख रुपये तक जुर्माना लगाने का प्रस्ताव विधानसभा में रखा गया है। सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माने का प्रस्ताव, गो-संरक्षण के लिए प्राधिकरण की मांग।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या",
+      "url": "https://www.amarujala.com/india-news/after-chhattisgarh-assembly-vandalism-efforts-underway-to-incite-tribals-in-odisha-govt-2026-12-19",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-19T07:18:50+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/04/15/mohan-charan-majhi_8e741a1062a962b82e75bb9fb0be7206.jpeg?w=1200&dpr=1.0",
+      "summary": "ओडिशा सरकार ने छत्तीसगढ़ की घटना के बाद आदिवासियों के प्रदर्शन के वीडियो को मनगढ़ंत बताया है। सरकार ने इस घटनाक्रम के बाद सतर्कता बरतने का फैसला किया है। छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या अपील की?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या",
+          "summary": "ओडिशा सरकार ने छत्तीसगढ़ की घटना के बाद आदिवासियों के प्रदर्शन के वीडियो को मनगढ़ंत बताया है। सरकार ने इस घटनाक्रम के बाद सतर्कता बरतने का फैसला किया है। छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या अपील की?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के इस्तेमाल को बढ़ावा दे रहा मंत्रालय: नितिन गडकरी",
+      "url": "https://www.amarujala.com/automobiles/nitin-gadkari-says-union-transport-ministry-pushing-alternative-and-recycled-materials-in-highway-construction-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-19T06:37:19+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/nitin-gadkari_3ec1bbbaf09fdfd1c9eb887add6a9493.jpeg?w=1200&dpr=1.0",
+      "summary": "नितिन गडकरी ने बताया कि केंद्रीय परिवहन मंत्रालय हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के उपयोग को बढ़ावा दे रहा है। मंत्रालय वैकल्पिक और रीसायकल्ड सामग्री के इस्तेमाल पर जोर दे रहा है। हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के इस्तेमाल को बढ़ावा दे रहा मंत्रालय: नितिन गडकरी।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के इस्तेमाल को बढ़ावा दे रहा मंत्रालय: नितिन गडकरी",
+          "summary": "नितिन गडकरी ने बताया कि केंद्रीय परिवहन मंत्रालय हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के उपयोग को बढ़ावा दे रहा है। मंत्रालय वैकल्पिक और रीसायकल्ड सामग्री के इस्तेमाल पर जोर दे रहा है। हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के इस्तेमाल को बढ़ावा दे रहा मंत्रालय: नितिन गडकरी।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "दो दिन कोहरे में कमी के आसार, तापमान में आंशिक बढ़ोतरी से सर्दी से कुछ राहत की उम्मीद",
+      "url": "https://www.amarujala.com/lucknow/bitter-cold-in-up-chilly-days-and-shivering-nights-intense-cold-persists-get-latest-weather-update-2026-12-18",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-19T06:31:54+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/4cplus/2025/12/26/bhashhanae-thada-ka-asara-jara_b6df424ddd14e5d64c11ce0567c69a83.jpeg?w=1200&dpr=1.0",
+      "summary": "उत्तर प्रदेश में कड़ाके की ठंड और घने कोहरे का प्रकोप जारी है। उत्तर-पश्चिमी हवाओं के चलते तापमान में गिरावट दर्ज की जा रही है। दो दिन में कोहरे में कमी और तापमान में आंशिक बढ़ोतरी की उम्मीद है। उत्तर प्रदेश में कड़ाके की ठंड का प्रकोप जारी है। घने कोहरे और बर्फीले उत्तर-पश्चिमी हवाओं के चलते दिन और रात के तापमान में लगातार गिरावट दर्ज की जा रही है।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "दो दिन कोहरे में कमी के आसार, तापमान में आंशिक बढ़ोतरी से सर्दी से कुछ राहत की उम्मीद",
+          "summary": "उत्तर प्रदेश में कड़ाके की ठंड और घने कोहरे का प्रकोप जारी है। उत्तर-पश्चिमी हवाओं के चलते तापमान में गिरावट दर्ज की जा रही है। दो दिन में कोहरे में कमी और तापमान में आंशिक बढ़ोतरी की उम्मीद है। उत्तर प्रदेश में कड़ाके की ठंड का प्रकोप जारी है। घने कोहरे और बर्फीले उत्तर-पश्चिमी हवाओं के चलते दिन और रात के तापमान में लगातार गिरावट दर्ज की जा रही है।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "असम में विकास कार्यों की बदहाल तस्वीर: अधूरे निर्माण, ठेकों में अनियमितता; सीएजी रिपोर्ट में क्या",
+      "url": "https://www.amarujala.com/india-news/cag-flags-systemic-lapses-unfruitful-spending-across-assam-govt-departments-2026-12-19",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-18T20:00:44+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/bharata-ka-nayataraka-eva-mahalkha-parakashhaka_d2932a5980009f1ae8d15ebea94feb3c.jpeg?w=1200&dpr=1.0",
+      "summary": "सीएजी रिपोर्ट ने असम में विकास कार्यों की बदहाल स्थिति उजागर की है। रिपोर्ट में अधूरे निर्माण और ठेकों में अनियमितता के गंभीर खुलासे हुए हैं। असम में विकास कार्यों की बदहाल तस्वीर: अधूरे निर्माण, ठेकों में अनियमितता; सीएजी रिपोर्ट में क्या खुलासे हुए?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "असम में विकास कार्यों की बदहाल तस्वीर: अधूरे निर्माण, ठेकों में अनियमितता; सीएजी रिपोर्ट में क्या",
+          "summary": "सीएजी रिपोर्ट ने असम में विकास कार्यों की बदहाल स्थिति उजागर की है। रिपोर्ट में अधूरे निर्माण और ठेकों में अनियमितता के गंभीर खुलासे हुए हैं। असम में विकास कार्यों की बदहाल तस्वीर: अधूरे निर्माण, ठेकों में अनियमितता; सीएजी रिपोर्ट में क्या खुलासे हुए?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी, जानें सब कुछ",
+      "url": "https://www.amarujala.com/india-news/sabarimala-gold-theft-case-prosecution-sanction-granted-for-former-cpi-m-mla-two-others-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T19:49:36+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/sabarimala-gold-theft-case-prosecution-sanction-granted-for-former-cpim-mla-two-others_62d8d9d7c2b6382196fd38fac6de617b.jpeg?w=1200&dpr=1.0",
+      "summary": "केरल में सबरीमाला सोना चोरी मामले में माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी दी गई है। पुलिस ने जांच पूरी करके आरोपियों के खिलाफ कार्रवाई का रास्ता खोल दिया है। माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी, जानें सब कुछ।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी, जानें सब कुछ",
+          "summary": "केरल में सबरीमाला सोना चोरी मामले में माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी दी गई है। पुलिस ने जांच पूरी करके आरोपियों के खिलाफ कार्रवाई का रास्ता खोल दिया है। माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी, जानें सब कुछ।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "नेपाली विदेश मंत्री दल के साथ सीरिया और इस्राइल रवाना, हमले की जगह का करेंगे मुआयना",
+      "url": "https://www.amarujala.com/world/nepal-s-fm-khanal-led-delegation-leaves-for-syria-and-israel-to-inspect-site-of-attack-on-un-peacekeepers-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T19:31:51+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/nepals-fm-khanal-led-delegation-leaves-for-syria-and-israel-to-inspect-site-of-attack-on-un-peaceke_5c19faf48472bba5bd62be2fe330ddaf.jpeg?w=1200&dpr=1.0",
+      "summary": "नेपाल के विदेश मंत्री प्रदीप ज्ञवाली ने सीरिया और इस्राइल के लिए रवाना होने से पहले संयुक्त राष्ट्र शांति सैनिकों पर हमले की जांच का ऐलान किया। उनका दल हमले के स्थल का निरीक्षण करेगा और घटना की गहराई से पड़ताल करेगा। नेपाली विदेश मंत्री दल के साथ सीरिया और इस्राइल रवाना, हमले की जगह का करेंगे मुआयना।",
       "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "नेपाली विदेश मंत्री दल के साथ सीरिया और इस्राइल रवाना, हमले की जगह का करेंगे मुआयना",
+          "summary": "नेपाल के विदेश मंत्री प्रदीप ज्ञवाली ने सीरिया और इस्राइल के लिए रवाना होने से पहले संयुक्त राष्ट्र शांति सैनिकों पर हमले की जांच का ऐलान किया। उनका दल हमले के स्थल का निरीक्षण करेगा और घटना की गहराई से पड़ताल करेगा। नेपाली विदेश मंत्री दल के साथ सीरिया और इस्राइल रवाना, हमले की जगह का करेंगे मुआयना।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "चीनी रिएक्टर ने मचाई सनसनी! 1 करोड़ डिग्री तापमान पर 5.5 घंटे प्लाज्मा टिकाने का दावा",
+      "url": "https://hindi.news18.com/world/china-china-energy-singularity-hh70-fusion-record-19835-seconds-ws-n-11068159.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T17:35:07+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/China-Plasma-Record2-2026-12-f9cde7599259a99e57a13df67c64d805-1200x800.jpg",
+      "summary": "चीनी कंपनी ने एचएच70 टोकामक रिएक्टर से 19,835 सेकंड तक सुपरहॉट प्लाज्मा संभाले रखने का दावा किया है। यह रिकॉर्ड सफल हो तो 2003 का जापानी रिकॉर्ड टूटेगा। तीन दिन पहले इसी रिएक्टर ने तीन घंटे का आंकड़ा पार किया था। China Fusion Record: एक चीनी कंपनी ने न्यूक्लियर फ्यूजन में नया वर्ल्ड रिकॉर्ड बनाने का दावा किया है. कंपनी के मुताबिक एचएच70 टोकामक रिएक्टर ने 10,699वें प्रयोग में 19,835 सेकंड यानी करीब साढ़े पांच घंटे तक सुपरहॉट प्लाज्मा को संभाले रखा.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "चीनी रिएक्टर ने मचाई सनसनी! 1 करोड़ डिग्री तापमान पर 5.5 घंटे प्लाज्मा टिकाने का दावा",
+          "summary": "चीनी कंपनी ने एचएच70 टोकामक रिएक्टर से 19,835 सेकंड तक सुपरहॉट प्लाज्मा संभाले रखने का दावा किया है। यह रिकॉर्ड सफल हो तो 2003 का जापानी रिकॉर्ड टूटेगा। तीन दिन पहले इसी रिएक्टर ने तीन घंटे का आंकड़ा पार किया था। China Fusion Record: एक चीनी कंपनी ने न्यूक्लियर फ्यूजन में नया वर्ल्ड रिकॉर्ड बनाने का दावा किया है. कंपनी के मुताबिक एचएच70 टोकामक रिएक्टर ने 10,699वें प्रयोग में 19,835 सेकंड यानी करीब साढ़े पांच घंटे तक सुपरहॉट प्लाज्मा को संभाले रखा.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "भारत-EU नौसैनिक सहयोग से हिंद महासागर में बढ़ेगी सुरक्षा, जापान को भी साथ लाने की तैयारी",
+      "url": "https://www.patrika.com/world-news/india-eu-japan-naval-cooperation-maritime-security-atalanta-21246712",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-18T17:32:18+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/India-EU-Naval-Cooperation.webp",
+      "summary": "यूरोपीय संघ हिंद महासागर में समुद्री सुरक्षा बढ़ाने के लिए भारत और जापान के साथ नौसैनिक सहयोग बढ़ा रहा है। इसका उद्देश्य मध्य पूर्व और हिंद महासागर में नौवहन की स्वतंत्रता सुनिश्चित करना और साझा सुरक्षा चुनौतियों का समाधान निकालना है। India EU Naval Cooperation: यूरोपीय संघ (EU) समुद्री सुरक्षा मजबूत करने के लिए भारत और जापान के साथ नौसैनिक सहयोग बढ़ाने की दिशा में काम कर रहा है।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "भारत-EU नौसैनिक सहयोग से हिंद महासागर में बढ़ेगी सुरक्षा, जापान को भी साथ लाने की तैयारी",
+          "summary": "यूरोपीय संघ हिंद महासागर में समुद्री सुरक्षा बढ़ाने के लिए भारत और जापान के साथ नौसैनिक सहयोग बढ़ा रहा है। इसका उद्देश्य मध्य पूर्व और हिंद महासागर में नौवहन की स्वतंत्रता सुनिश्चित करना और साझा सुरक्षा चुनौतियों का समाधान निकालना है। India EU Naval Cooperation: यूरोपीय संघ (EU) समुद्री सुरक्षा मजबूत करने के लिए भारत और जापान के साथ नौसैनिक सहयोग बढ़ाने की दिशा में काम कर रहा है।",
+          "region": "यूरोप और रूस"
+        }
+      }
     },
     {
       "title": "चीन ने अंतरिक्ष में तैनात किया सबसे बड़ा छाता वाला सैटेलाइट, रात हो या बादल, सब देखेगा ताइजिंग-6",
       "url": "https://hindi.news18.com/world/china-taijing-6-radar-satellite-launch-sar-technology-night-cloud-surveillance-11067910.html",
       "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-18T15:02:59+00:00",
+      "published_at": "2026-12-18T16:32:43+00:00",
       "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/china-17-2026-12-edb5eff425d8826a3b290415e3324eb6-1200x800.jpg",
       "summary": "चीन ने ताइजिंग-6 रडार सैटेलाइट लॉन्च किया है। इसमें 30 वर्ग मीटर से बड़ा एंटीना है। यह SAR तकनीक से रात और बादलों में भी तस्वीरें ले सकता है। चीन इसे आपदा प्रबंधन के लिए उपयोगी बता रहा है। चीन ने ताइजिंग-6 नाम का नया रडार सैटेलाइट लॉन्च किया है. इसमें 30 वर्ग मीटर से बड़ा छाते जैसा एंटीना लगा है.",
       "region": "Asia-Pacific",
@@ -592,168 +754,6 @@
           "title": "UK से पाकिस्तान निकाह करने आया दूल्हा, बारात निकलने से पहले लड़े रिश्तेदार, दूल्हे समेत 3 की मौत",
           "summary": "मैनचेस्टर से पाकिस्तान आए 24 वर्षीय मुसैयब अब्बास की बारात के दौरान कार से टक्कर मारकर हत्या कर दी गई। तीन लोगों की मौत हुई। विवाद की जड़ें यूरोप में थीं और ज्यादातर आरोपी ब्रिटिश नागरिक हैं। ब्रिटेन के मैनचेस्टर से शादी करने पाकिस्तान पहुंचे 24 साल के मुसैयब अब्बास की अपनी ही बारात के दौरान हत्या कर दी गई.",
           "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "पाकिस्तान में शादी करने गया ब्रिटिश युवक, निकाह के 2 दिन बाद रिश्तेदारों ने कार से कुचलकर मार डाला",
-      "url": "https://www.patrika.com/world-news/pakistan-british-groom-murder-after-wedding-21244958",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-18T11:16:37+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Musayyib-Abbas.webp",
-      "summary": "पंजाब के लाला मूसा में ब्रिटिश नागरिक मुसैयब अब्बास की रिश्तेदारों द्वारा कार से कुचलकर हत्या कर दी गई। वह विवाद सुलझाने की कोशिश कर रहा था। सीसीटीवी फुटेज में एसयूवी बाइक को टक्कर मारती दिखाई दे रही है। British Man Murder: ब्रिटेन से पाकिस्तान में शादी करने पहुंचे 24 साल के युवक की खुशियां महज दो दिन में मातम में बदल गईं।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पाकिस्तान में शादी करने गया ब्रिटिश युवक, निकाह के 2 दिन बाद रिश्तेदारों ने कार से कुचलकर मार डाला",
-          "summary": "पंजाब के लाला मूसा में ब्रिटिश नागरिक मुसैयब अब्बास की रिश्तेदारों द्वारा कार से कुचलकर हत्या कर दी गई। वह विवाद सुलझाने की कोशिश कर रहा था। सीसीटीवी फुटेज में एसयूवी बाइक को टक्कर मारती दिखाई दे रही है। British Man Murder: ब्रिटेन से पाकिस्तान में शादी करने पहुंचे 24 साल के युवक की खुशियां महज दो दिन में मातम में बदल गईं।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "आने वाले चुनौतियों के लिए भारत कितना तैयार? CDS राजा सुब्रमणि ने बताई 3 बड़ी बातें",
-      "url": "https://www.abplive.com/news/india/cds-raja-subramani-indian-military-strategic-capabilities-security-challenges-3228830",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T11:01:15+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/4bb5c6ddfa2f1a1da7766c2b9939ed1c17975899967121115_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "सीडीएस राजा सुब्रमणि ने 18 दिसंबर 2026 को कहा कि भारत को आर्थिक, सैन्य और आंतरिक रूप से मजबूत होना चाहिए। उन्होंने बदलावों का अनुमान लगाने के बजाय परिणामों को आकार देने पर जोर दिया। CDS जनरल एन. एस. राजा सुब्रमणि ने शुक्रवार (18 दिसंबर 2026) को कहा कि दुनिया एक बड़े बदलाव के दौर से गुजर रही है. सुरक्षा के बदलते माहौल के बीच भारत को आर्थिक रूप से मजबूत, सैन्य रूप से विश्वसनीय और आंतरिक रूप से एकजुट होकर अपनी रणनीतिक क्षमताओं को विकसित करना चाहिए.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आने वाले चुनौतियों के लिए भारत कितना तैयार? CDS राजा सुब्रमणि ने बताई 3 बड़ी बातें",
-          "summary": "सीडीएस राजा सुब्रमणि ने 18 दिसंबर 2026 को कहा कि भारत को आर्थिक, सैन्य और आंतरिक रूप से मजबूत होना चाहिए। उन्होंने बदलावों का अनुमान लगाने के बजाय परिणामों को आकार देने पर जोर दिया। CDS जनरल एन. एस. राजा सुब्रमणि ने शुक्रवार (18 दिसंबर 2026) को कहा कि दुनिया एक बड़े बदलाव के दौर से गुजर रही है. सुरक्षा के बदलते माहौल के बीच भारत को आर्थिक रूप से मजबूत, सैन्य रूप से विश्वसनीय और आंतरिक रूप से एकजुट होकर अपनी रणनीतिक क्षमताओं को विकसित करना चाहिए.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "भारत लौटने के सवाल पर IPL के पूर्व चेयरमैन ललित मोदी का रिएक्शन, 'मेरे मन में सिर्फ...'",
-      "url": "https://www.abplive.com/news/india/former-ipl-chairman-lalit-modi-reaction-to-returning-to-india-after-acquiring-british-citizenship-3228818",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T10:50:15+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/54657748f506a1e11e8bd5190e01c50417975895458161126_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "आईपीएल के पूर्व चेयरमैन ललित मोदी ने 16 वर्षों के बाद भारत लौटने की इच्छा जाहिर की। उन्होंने पिछले महीने ब्रिटेन की नागरिकता हासिल करने की घोषणा की थी। IPL के पूर्व चेयरमैन ललित मोदी को भारत छोड़कर लंदन गए करीब 16 साल बीत चुके हैं, लेकिन अब इतने सालों के बाद उन्होंने भारत लौटने की अपनी इच्छा जाहिर की है.",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भारत लौटने के सवाल पर IPL के पूर्व चेयरमैन ललित मोदी का रिएक्शन, 'मेरे मन में सिर्फ...'",
-          "summary": "आईपीएल के पूर्व चेयरमैन ललित मोदी ने 16 वर्षों के बाद भारत लौटने की इच्छा जाहिर की। उन्होंने पिछले महीने ब्रिटेन की नागरिकता हासिल करने की घोषणा की थी। IPL के पूर्व चेयरमैन ललित मोदी को भारत छोड़कर लंदन गए करीब 16 साल बीत चुके हैं, लेकिन अब इतने सालों के बाद उन्होंने भारत लौटने की अपनी इच्छा जाहिर की है.",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "सऊदी ने 2 बांग्लादेशियों को फांसी देकर चुपचाप दफनाया, परिवार को भी नहीं दी खबर, इंतजार करती रही मां",
-      "url": "https://hindi.news18.com/world/south-asia-saudi-arabia-executes-two-bangladeshi-citizens-nazrul-islam-sweetie-akhter-bodies-buried-family-informing-11067310.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T10:45:32+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-news-19-2026-12-69d5f6df988df89b17178dc15045ab4f-1200x800.jpg",
-      "summary": "सऊदी अरब ने 14 अक्टूबर को दो बांग्लादेशियों को फांसी दी और शव वहीं दफना दिए। परिवार को सूचना नहीं दी गई। बांग्लादेश का दावा है कि उन्हें मुकदमे की जानकारी तक नहीं मिली। सऊदी अरब में 14 अक्टूबर को फांसी दिए गए बांग्लादेश के दो नागरिकों नजरुल इस्लाम और स्वीटी अख्तर के शव वहीं दफना दिए गए हैं. सऊदी अधिकारियों का कहना है कि बांग्लादेशी दूतावास ने शवों की मांग नहीं की थी.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सऊदी ने 2 बांग्लादेशियों को फांसी देकर चुपचाप दफनाया, परिवार को भी नहीं दी खबर, इंतजार करती रही मां",
-          "summary": "सऊदी अरब ने 14 अक्टूबर को दो बांग्लादेशियों को फांसी दी और शव वहीं दफना दिए। परिवार को सूचना नहीं दी गई। बांग्लादेश का दावा है कि उन्हें मुकदमे की जानकारी तक नहीं मिली। सऊदी अरब में 14 अक्टूबर को फांसी दिए गए बांग्लादेश के दो नागरिकों नजरुल इस्लाम और स्वीटी अख्तर के शव वहीं दफना दिए गए हैं. सऊदी अधिकारियों का कहना है कि बांग्लादेशी दूतावास ने शवों की मांग नहीं की थी.",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "राहुल गांधी बोले- भारत में लोकतंत्र हाईजैक, सोशल मीडिया भी निशाने पर",
-      "url": "https://www.abplive.com/news/india/rahul-gandhi-alleges-democracy-hijacked-targets-modi-government-meta-social-media-3228806",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T10:38:34+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/9d4d80128e841b3cc1c178e56b4db4ae1797587663192425_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "राहुल गांधी ने नई दिल्ली में केंद्र पर लोकतंत्र और मीडिया को दबाने का आरोप लगाया। उन्होंने कहा कि नेताओं को विदेशी सोशल मीडिया पर निर्भर रहना पड़ता है। लोकसभा में नेता प्रतिपक्ष राहुल गांधी ने केंद्र सरकार पर लोकतांत्रिक संस्थाओं और अभिव्यक्ति की आजादी को प्रभावित करने का आरोप लगाया है. नई दिल्ली स्थित इंदिरा भवन में आयोजित 'द कॉन्क्लेव- विदहेल्ड इन इंडिया' कार्यक्रम में उन्होंने कहा कि भारत में किसी नेता को अपने लोगों तक अपनी बात पहुंचाने के लिए विदेशी सोशल मीडिया कंपनियों के प्लेटफॉर्म का सहारा लेना पड़ता है, जबकि मीडिया का रास्ता बंद है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "राहुल गांधी बोले- भारत में लोकतंत्र हाईजैक, सोशल मीडिया भी निशाने पर",
-          "summary": "राहुल गांधी ने नई दिल्ली में केंद्र पर लोकतंत्र और मीडिया को दबाने का आरोप लगाया। उन्होंने कहा कि नेताओं को विदेशी सोशल मीडिया पर निर्भर रहना पड़ता है। लोकसभा में नेता प्रतिपक्ष राहुल गांधी ने केंद्र सरकार पर लोकतांत्रिक संस्थाओं और अभिव्यक्ति की आजादी को प्रभावित करने का आरोप लगाया है. नई दिल्ली स्थित इंदिरा भवन में आयोजित 'द कॉन्क्लेव- विदहेल्ड इन इंडिया' कार्यक्रम में उन्होंने कहा कि भारत में किसी नेता को अपने लोगों तक अपनी बात पहुंचाने के लिए विदेशी सोशल मीडिया कंपनियों के प्लेटफॉर्म का सहारा लेना पड़ता है, जबकि मीडिया का रास्ता बंद है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "पाकिस्तान में पुलिस की बगावत, अमन कमेटी भंग करने के IG के आदेश को खुली चुनौती, बोले- बर्खास्त करना",
-      "url": "https://hindi.news18.com/world/pakistan-khyber-pakhtunkhwa-police-revolt-ig-zulfiqar-hamid-amn-peace-committees-lakki-marwat-ban-terrorists-11067204.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T10:02:15+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pistan-police-2026-12-432f0093e6151fb9ac5cbe35756636ab-1200x800.jpg",
-      "summary": "खैबर पख्तूनख्वा में पुलिस ने आईजी जुल्फिकार हामिद के आदेश को अस्वीकार कर दिया। लक्की मरवत के कर्मियों ने अमन कमेटी भंग करने से इनकार किया। पाकिस्तान के खैबर पख्तूनख्वा प्रांत में पुलिस और अपने ही शीर्ष अधिकारी के बीच टकराव हो गया है. लक्की मरवत के पुलिसकर्मियों ने IG जुल्फिकार हामिद के उस आदेश को मानने से इनकार कर दिया है, जिसमें अमन कमेटियों को भंग करने को कहा गया था.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पाकिस्तान में पुलिस की बगावत, अमन कमेटी भंग करने के IG के आदेश को खुली चुनौती, बोले- बर्खास्त करना",
-          "summary": "खैबर पख्तूनख्वा में पुलिस ने आईजी जुल्फिकार हामिद के आदेश को अस्वीकार कर दिया। लक्की मरवत के कर्मियों ने अमन कमेटी भंग करने से इनकार किया। पाकिस्तान के खैबर पख्तूनख्वा प्रांत में पुलिस और अपने ही शीर्ष अधिकारी के बीच टकराव हो गया है. लक्की मरवत के पुलिसकर्मियों ने IG जुल्फिकार हामिद के उस आदेश को मानने से इनकार कर दिया है, जिसमें अमन कमेटियों को भंग करने को कहा गया था.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "'दुनिया पर मंडरा रहा है बड़ा खतरा', 2027 को लेकर बाबा वेंगा की डरावनी भविष्यवाणी, साथ ही गुड न्यूज",
-      "url": "https://hindi.news18.com/world/rest-of-world-2027-predictions-baba-vanga-world-war-three-on-door-gold-rates-crash-good-news-ws-l-11067232.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T09:42:29+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/baba-vanga-1-2026-12-8b7e9eecb0d9df7f8059e9226f0f82c9-1200x800.jpg",
-      "summary": "बाबा वेंगा ने 2027 के लिए विश्व स्तरीय खतरे की भविष्यवाणी की है। साथ ही उन्होंने कुछ सकारात्मक घटनाओं का भी अनुमान लगाया है। Baba Vanga 2027 Prediction: हर कोई आने वाले भविष्य के बारे में जानना चाहता है. सोचिए अगर आपको कोई पहले ही बता दे कि आपकी लाइफ में क्या होने वाला है, तो कितना दिलचस्प होगा? अब सौ फीसदी भविष्य तो कोई नहीं बता सकता लेकिन बाबा वेंगा की बताई हुई बातों को काफी हद तक सही होते हुए देखा जा सकता है.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'दुनिया पर मंडरा रहा है बड़ा खतरा', 2027 को लेकर बाबा वेंगा की डरावनी भविष्यवाणी, साथ ही गुड न्यूज",
-          "summary": "बाबा वेंगा ने 2027 के लिए विश्व स्तरीय खतरे की भविष्यवाणी की है। साथ ही उन्होंने कुछ सकारात्मक घटनाओं का भी अनुमान लगाया है। Baba Vanga 2027 Prediction: हर कोई आने वाले भविष्य के बारे में जानना चाहता है. सोचिए अगर आपको कोई पहले ही बता दे कि आपकी लाइफ में क्या होने वाला है, तो कितना दिलचस्प होगा? अब सौ फीसदी भविष्य तो कोई नहीं बता सकता लेकिन बाबा वेंगा की बताई हुई बातों को काफी हद तक सही होते हुए देखा जा सकता है.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "ब्रिटेन में Grooming Gangs का खौफनाक सच! 100 से ज्यादा पुरुषों ने किया दुष्कर्म, पीड़िता ने सुनाई",
-      "url": "https://www.patrika.com/world-news/uk-grooming-gangs-victim-100-men-abuse-claim-21244344",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-18T09:28:13+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Victim-Girl.webp",
-      "summary": "ब्रिटेन में एक पीड़िता ने ग्रूमिंग गैंग्स के खिलाफ गवाही दी। उसने बताया कि 14 साल की उम्र से उसे निशाना बनाया गया। पुलिस और सोशल सर्विसेज ने सालों तक कोई ठोस कदम नहीं उठाया। Britain Grooming Gangs Case: ब्रिटेन में बच्चों और किशोरियों के खिलाफ होने वाले ग्रूमिंग गैंग्स का मुद्दा एक बार फिर गरमा गया है। इस बार एक पीड़िता सामने आई है और उसने जो कुछ बताया है, उसने वहां की पुलिस, सोशल सर्विसेज और पूरी व्यवस्था की साख पर बड़े सवाल खड़े कर दिए हैं।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ब्रिटेन में Grooming Gangs का खौफनाक सच! 100 से ज्यादा पुरुषों ने किया दुष्कर्म, पीड़िता ने सुनाई",
-          "summary": "ब्रिटेन में एक पीड़िता ने ग्रूमिंग गैंग्स के खिलाफ गवाही दी। उसने बताया कि 14 साल की उम्र से उसे निशाना बनाया गया। पुलिस और सोशल सर्विसेज ने सालों तक कोई ठोस कदम नहीं उठाया। Britain Grooming Gangs Case: ब्रिटेन में बच्चों और किशोरियों के खिलाफ होने वाले ग्रूमिंग गैंग्स का मुद्दा एक बार फिर गरमा गया है। इस बार एक पीड़िता सामने आई है और उसने जो कुछ बताया है, उसने वहां की पुलिस, सोशल सर्विसेज और पूरी व्यवस्था की साख पर बड़े सवाल खड़े कर दिए हैं।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "पाकिस्तानी बच्चों के हाथ से किसने फेंकी कलम? 2.53 करोड़ ने छोड़ा स्कूल, 86 लाख कर रहे मजदूरी",
-      "url": "https://hindi.news18.com/world/pakistan-over-2-crore-in-pakistani-children-deprived-of-school-86-lakh-pushed-in-child-labour-ws-l-11067116.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T08:56:35+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-child-2026-12-a10cae087e6bc79c7082aade0f810562-1200x800.jpg",
-      "summary": "पाकिस्तान में शिक्षा मंत्री की रिपोर्ट के अनुसार 2.5 करोड़ बच्चे स्कूल नहीं जा रहे हैं। इनमें से 86 लाख बच्चे मजदूरी कर रहे हैं। देश में गरीबी बढ़ने के कारण शिक्षा प्रणाली पर गहरा प्रभाव पड़ा है। पाकिस्तान में गरीबी और बदहाली का जो आलम है, उसे लेकर संसद में रिपोर्ट पेश की गई और पता चला कि यहां गरीबी घटने के बजाय और ज्यादा बढ़ गई है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पाकिस्तानी बच्चों के हाथ से किसने फेंकी कलम? 2.53 करोड़ ने छोड़ा स्कूल, 86 लाख कर रहे मजदूरी",
-          "summary": "पाकिस्तान में शिक्षा मंत्री की रिपोर्ट के अनुसार 2.5 करोड़ बच्चे स्कूल नहीं जा रहे हैं। इनमें से 86 लाख बच्चे मजदूरी कर रहे हैं। देश में गरीबी बढ़ने के कारण शिक्षा प्रणाली पर गहरा प्रभाव पड़ा है। पाकिस्तान में गरीबी और बदहाली का जो आलम है, उसे लेकर संसद में रिपोर्ट पेश की गई और पता चला कि यहां गरीबी घटने के बजाय और ज्यादा बढ़ गई है.",
-          "region": "एशिया-प्रशांत"
         }
       }
     }
