@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T08:57:52.745870+00:00",
+  "generated_at": "2026-12-18T15:31:00.685449+00:00",
   "article_count": 50,
-  "total_unique_count": 265,
+  "total_unique_count": 264,
   "digest": {
-    "en": "The UN votes on withdrawing its Lebanon force while Iran scrambles to replace lost drones. Meanwhile, the Philippine Senate convicts Sara Duterte, ending her 2028 bid. These moves reshape regional power balances.",
-    "hi": "पाकिस्तान में इस घंटे 2.53 करोड़ बच्चे स्कूल छोड़ रहे हैं, जबकि 86 लाख युवा मजदूरी में लगे हैं, शिक्षा मंत्रालय ने आंकड़े जारी किए।"
+    "en": "Japan's new prime minister is pushing record defense spending while telling citizens to prepare for conflict. In Washington, the US corrected China's misquotation of Trump to defuse tensions in Taiwan.",
+    "hi": "चीन ने ताइजिंग-6 नामक सबसे बड़ा छाता वाला उपग्रह अंतरिक्ष में तैनात किया, रात हो या बादल, सब देखेगा। इस बीच, भारतीय नौसेना ने हिंद महासागर में 540 करोड़ की ड्रग्स पकड़ी और चार पाकिस्तानी गिरफ्तार किए।"
   },
   "articles": [
     {
@@ -20,38 +20,74 @@
       "translations": {}
     },
     {
-      "title": "United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
-      "url": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece",
+      "title": "China guarded on India's trade pacts with U.S., EU, Canada; state media sees supply-chain ambitions",
+      "url": "https://www.thehindu.com/news/international/china-guarded-on-indias-trade-pacts-with-us-eu-canada-state-media-sees-supply-chain-ambitions/article71831388.ece",
       "source": "The Hindu (International)",
       "sources": [],
-      "published_at": "2026-12-18T07:09:11+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/6gfyfx/article71830194.ece/alternates/LANDSCAPE_1200/Lebanon_Peacekeeping_Force_91663.jpg",
-      "summary": "The United Nations will vote to begin drawing down the UN Interim Force in Lebanon on December 31. The resolution allows the force to escort humanitarian convoys and assist Lebanese armed forces during the transition. This marks a shift for the nearly 50-year-old mission. The resolution would enable the peacekeeping force, known as the UN Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the drawdown that is set to begin Dec.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "The twin trials dragging down a Filipino political dynasty",
-      "url": "https://www.channelnewsasia.com/asia/philippines-rodrigo-sara-duterte-impeachment-icc-trial-6725086",
-      "source": "Channel News Asia",
-      "sources": [],
-      "published_at": "2026-12-18T06:30:00+00:00",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--pkYyITZI--/c_crop,h_1125,w_2000,x_0,y_55/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/2026-12-17t092734z_2018743699_rc294bao0lr3_rtrmadp_3_philippines-politics-conviction.JPG?itok=eXaaj3Oj",
-      "summary": "Sara Duterte’s removal deepens political uncertainty in the Philippines. The country faces a slowing economy, a public funds corruption scandal, and rising hostility with Beijing in the South China Sea. The twin trials now drag down the political dynasty. Sara Duterte’s removal brings a new phase of political uncertainty to a country that is already struggling with a slowing economy, a corruption scandal involving public funds and hostility with Beijing in the South China Sea.",
+      "published_at": "2026-12-18T13:17:49+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/as8ofv/article71831426.ece/alternates/LANDSCAPE_1200/2025-06-17T102048Z_1368458796_RC2V4CANZNRE_RTRMADP_3_IRAN-NUCLEAR-CHINA-EMBASSY.JPG",
+      "summary": "Beijing watches India's new trade deals with the U. S., EU, and Canada. State media notes potential supply chain shifts. Indian manufacturers may reduce reliance on Chinese imports. This could alter regional economic dynamics. No official Chinese response has been issued yet. Although China has not explicitly commented on India's trade agreements with top economies, observers say Beijing may closely watch their potential impact on its economic interests, particularly if Indian manufacturers gradually diversify their supply chains and reduce dependence on Chinese imports.",
       "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
     },
     {
-      "title": "India coal mine blast kills 42, few hopes left for trapped workers",
-      "url": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-42-hopes-fade-trapped-workers-6724976",
-      "source": "Channel News Asia",
+      "title": "Japan’s new PM commits to higher defence spend, ties with India, Quad",
+      "url": "https://www.thehindu.com/news/international/japans-new-pm-commits-to-higher-defence-spend-ties-with-india-quad/article70198094.ece",
+      "source": "The Hindu (International)",
       "sources": [],
-      "published_at": "2026-12-18T06:30:00+00:00",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--wO-Fu3l0--/c_crop,h_449,w_799,x_1,y_88/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T051545Z_2_LYNXNPEMBH0BU_RTROPTP_3_INDIA-BLAST-MINE.JPG?itok=LsTIlhfN",
-      "summary": "A coal mine blast in India killed 42 people. Rescuers face lethal carbon monoxide and methane gases in the final passage. The risk of further explosions and fires leaves few hopes for the trapped workers. The final stretch of the passage into the mine is proving challenging for rescuers to cross because of lethal gases such as carbon monoxide and methane, as well as the risk of further explosions and fires, authorities said.",
+      "published_at": "2026-12-18T11:57:58+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/mtvztf/article70199464.ece/alternates/LANDSCAPE_1200/2025-10-24T050712Z_1024294321_RC25IHA39WP6_RTRMADP_3_JAPAN-POLITICS.JPG",
+      "summary": "Prime Minister Sanae Takaichi pledged increased defense spending. She emphasized strengthening the Japan-India partnership. Tokyo views India as crucial for a free and open Indo-Pacific. The Quad remains a central pillar of Japanese foreign policy. Sanae Takaichi said she ‘looks forward’ to promoting the Japan-India Strategic and Global Partnership; ‘in order to promote the main pillar of Tokyo’s diplomacy, a Free and Open Indo-Pacific, India is a crucial partner,’ says an Assistant Minister.",
       "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-18T11:17:06+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=97d6bb4d7b5a90ec95e6c08a75a71644",
+      "summary": "Tornadoes and heavy rain hit Florida. Gansu province in China faced blizzards after an earthquake. Displaced residents struggled with severe weather. The National Weather Service issued multiple severe thunderstorm and tornado warnings across the state. Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced peopleA big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly aff.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-18T11:00:06+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=47af7a24c369f5a67c6540e1e041bfa5",
+      "summary": "RFK Jr. visited Samoa in 2019 for vaccine research. Senate investigators are reviewing his testimony. Records show he framed a local tragedy as a natural experiment. The trip involved questionable scientific methods. His actions are under formal scrutiny. Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went thereRobert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with sc.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+      "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-18T10:14:12+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/e689158a6a7a041a11675180d58a839ca6294f94/86_0_4846_3878/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=4ff91d1a7eaf4d4564625efae0af70eb",
+      "summary": "Japan announced its largest military buildup since World War II. The new security plan cites China as the greatest strategic challenge. Officials told citizens to prepare for long-term conflict. Rising tensions over the Taiwan Strait drove the spending increase. New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan StraitJapan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and renewed Chinese pressure on Taiwan fuelling the country’s biggest military buildup since the end of the second world war. The.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker",
+      "url": "https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-18T10:01:37+00:00",
+      "image_url": "https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg",
+      "summary": "Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.",
+      "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
@@ -61,7 +97,7 @@
       "source": "The Guardian",
       "sources": [],
       "published_at": "2026-12-18T03:33:59+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/86680c4249b667ca7b33d93262604760372b43a8/229_0_1554_1244/master/1554.jpg?width=140&quality=85&auto=format&fit=max&s=dbf6fcda120e5efa9d29d861f5c8b106",
+      "image_url": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/392_97_3608_2887/master/3608.jpg?width=140&quality=85&auto=format&fit=max&s=502cd84c636589397070a33e1c84849b",
       "summary": "The US called China’s account of a Trump-Xi conversation inaccurate. Beijing claimed Trump told Xi the US does not support Taiwan’s leader’s views. The comments follow a dinner in Miami and are likely to irritate Beijing. Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leaderThe US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as.",
       "region": "Asia-Pacific",
       "language": "en",
@@ -88,18 +124,6 @@
       "image_url": "https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608",
       "summary": "Canadian Prime Minister Mark Carney received a C$100 fine for failing to disclose his friendship with a Telesat executive. The satellite firm secured a major Arctic contract with the government. Carney maintained he had no role in the decision. Opposition leaders dismissed the penalty as trivial. Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company.",
       "region": "Americas",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-17T15:09:39+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc",
-      "summary": "The Philippine Senate convicted Vice President Sara Duterte of accumulating unexplained wealth. The 15 to 5 vote removes her from office and bars her 2028 presidential bid. Thousands of riot police deployed to manage opposing crowds gathered for the verdict. Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo DutertePhilippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20.",
-      "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
@@ -272,40 +296,448 @@
       "translations": {}
     },
     {
-      "title": "At Least 9 Killed In Russian Missile Strikes On Ukraine Amid Major POW Swap",
-      "url": "https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-12-16T07:19:49+00:00",
-      "image_url": "https://gdb.rferl.org/305b0ba4-a36a-43cf-af5f-449aea17f29b_cx0_cy10_cw0_w1200_h630.jpg",
-      "summary": "A Russian ballistic missile struck Kyiv, killing at least seven people and injuring twenty others. Four children were among the wounded. The attack occurred while both nations completed their largest prisoner exchange since the full-scale invasion began. Moscow's ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was described as the largest prisoner exchange since the start of Russia's full-scale invasion.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
       "source": "The Guardian",
       "sources": [],
-      "published_at": "2026-12-16T01:50:29+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/ad0f5911d0fc5b1c359167d9056135826a1bdf2b/575_0_4080_3266/master/4080.jpg?width=140&quality=85&auto=format&fit=max&s=40c565b47417b1992937af10f1b0cb46",
-      "summary": "New Zealand issued its first government advisory urging citizens to stockpile three days of essentials. The warning follows a surge in cyber-attacks on local businesses and services. The central bank also advised the public to prepare for potential digital disruptions. First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globeNew Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public.",
-      "region": "Asia-Pacific",
+      "published_at": "2026-12-15T05:00:12+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b",
+      "summary": "Physicians for Human Rights reported over 90,000 sexual violence cases in the Democratic Republic of Congo in 2025. The organization noted a surge in mass rapes and attacks on medical clinics. Survivors face significant barriers in accessing care and support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.",
+      "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
     },
     {
-      "title": "500 Ukrainian POWs Return Home In Major Prisoner Exchange",
-      "url": "https://www.rferl.org/a/ukraine-russia-prisoner-exchange/33920544.html",
-      "source": "Radio Free Europe / Liberty",
+      "title": "चीन ने अंतरिक्ष में तैनात किया सबसे बड़ा छाता वाला सैटेलाइट, रात हो या बादल, सब देखेगा ताइजिंग-6",
+      "url": "https://hindi.news18.com/world/china-taijing-6-radar-satellite-launch-sar-technology-night-cloud-surveillance-11067910.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-15T21:18:04+00:00",
-      "image_url": "https://gdb.rferl.org/ab35a2fe-db2d-42db-8bc6-08df3ee82709_w1200_h630.jpg",
-      "summary": "Five hundred Ukrainian prisoners of war returned home on December 15. An equal number of Russian detainees were released simultaneously. This marks the largest prisoner exchange of the conflict. Some Ukrainian captives had been held for over four years. Additional releases are expected this week. A group of freed prisoners, some of whom were imprisoned for more than four years, returned to Ukrainian soil on December 15.",
+      "published_at": "2026-12-18T15:02:59+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/china-17-2026-12-edb5eff425d8826a3b290415e3324eb6-1200x800.jpg",
+      "summary": "चीन ने ताइजिंग-6 रडार सैटेलाइट लॉन्च किया है। इसमें 30 वर्ग मीटर से बड़ा एंटीना है। यह SAR तकनीक से रात और बादलों में भी तस्वीरें ले सकता है। चीन इसे आपदा प्रबंधन के लिए उपयोगी बता रहा है। चीन ने ताइजिंग-6 नाम का नया रडार सैटेलाइट लॉन्च किया है. इसमें 30 वर्ग मीटर से बड़ा छाते जैसा एंटीना लगा है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "चीन ने अंतरिक्ष में तैनात किया सबसे बड़ा छाता वाला सैटेलाइट, रात हो या बादल, सब देखेगा ताइजिंग-6",
+          "summary": "चीन ने ताइजिंग-6 रडार सैटेलाइट लॉन्च किया है। इसमें 30 वर्ग मीटर से बड़ा एंटीना है। यह SAR तकनीक से रात और बादलों में भी तस्वीरें ले सकता है। चीन इसे आपदा प्रबंधन के लिए उपयोगी बता रहा है। चीन ने ताइजिंग-6 नाम का नया रडार सैटेलाइट लॉन्च किया है. इसमें 30 वर्ग मीटर से बड़ा छाते जैसा एंटीना लगा है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "हिंद महासागर में भारतीय नौसेना का एक्शन, 540 करोड़ की ड्रग्स पकड़ी, 4 पाकिस्तानी गिरफ्तार",
+      "url": "https://hindi.news18.com/world/rest-of-world-indian-navy-mauritius-joint-operation-indian-ocean-360-kg-crystal-meth-drugs-4-pakistani-five-iranian-arrested-11067848.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T14:28:40+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/indiannavy-ship-2026-12-bb51c4ae7575b7c19baaa3c5f160ae1d-1200x800.jpg",
+      "summary": "भारतीय नौसेना और मॉरीशस कोस्ट गार्ड ने हिंद महासागर में 360 किलो क्रिस्टल मेथ बरामद की है। इसकी कीमत 540 करोड़ रुपये है। जहाज पर सवार नौ लोगों को हिरासत में लिया गया। इनमें चार पाकिस्तानी और पाँच ईरानी नागरिक शामिल हैं। भारतीय नौसेना और मॉरीशस नेशनल कोस्ट गार्ड ने हिंद महासागर में संयुक्त ऑपरेशन कर 360 किलो संदिग्ध क्रिस्टल मेथ बरामद की है.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "हिंद महासागर में भारतीय नौसेना का एक्शन, 540 करोड़ की ड्रग्स पकड़ी, 4 पाकिस्तानी गिरफ्तार",
+          "summary": "भारतीय नौसेना और मॉरीशस कोस्ट गार्ड ने हिंद महासागर में 360 किलो क्रिस्टल मेथ बरामद की है। इसकी कीमत 540 करोड़ रुपये है। जहाज पर सवार नौ लोगों को हिरासत में लिया गया। इनमें चार पाकिस्तानी और पाँच ईरानी नागरिक शामिल हैं। भारतीय नौसेना और मॉरीशस नेशनल कोस्ट गार्ड ने हिंद महासागर में संयुक्त ऑपरेशन कर 360 किलो संदिग्ध क्रिस्टल मेथ बरामद की है.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "रूस के पास समंदर में 7.2 तीव्रता का भूकंप, दूर-दूर तक कांपी धरती, जापान तक लगे झटके",
+      "url": "https://hindi.news18.com/world/rest-of-world-russia-earthquake-magnitude-7-2-near-shikotan-island-usgs-earthquake-december-18-11067726.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T13:46:48+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/russia-earthquake-1-2026-12-f8e0a313ac42750f52399f3ed7627460-1200x800.jpg",
+      "summary": "रूस के शिकोतान द्वीप के पास 18 दिसंबर को 7.2 तीव्रता का भूकंप आया। USGS के अनुसार केंद्र द्वीप से 78 किलोमीटर पूर्व में था। गहराई 65 किलोमीटर थी। भारतीय समय के अनुसार यह शाम 6:24 बजे आया। रूस के शिकोतान द्वीप के पास शुक्रवार, 18 दिसंबर को 7.2 तीव्रता का शक्तिशाली भूकंप आया. अमेरिकी भूवैज्ञानिक सर्वेक्षण (USGS) के शुरुआती आंकड़ों के मुताबिक, भूकंप का केंद्र द्वीप से करीब 78 किलोमीटर पूर्व में और जमीन से 65 किलोमीटर की गहराई में था.",
       "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "रूस के पास समंदर में 7.2 तीव्रता का भूकंप, दूर-दूर तक कांपी धरती, जापान तक लगे झटके",
+          "summary": "रूस के शिकोतान द्वीप के पास 18 दिसंबर को 7.2 तीव्रता का भूकंप आया। USGS के अनुसार केंद्र द्वीप से 78 किलोमीटर पूर्व में था। गहराई 65 किलोमीटर थी। भारतीय समय के अनुसार यह शाम 6:24 बजे आया। रूस के शिकोतान द्वीप के पास शुक्रवार, 18 दिसंबर को 7.2 तीव्रता का शक्तिशाली भूकंप आया. अमेरिकी भूवैज्ञानिक सर्वेक्षण (USGS) के शुरुआती आंकड़ों के मुताबिक, भूकंप का केंद्र द्वीप से करीब 78 किलोमीटर पूर्व में और जमीन से 65 किलोमीटर की गहराई में था.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "लैम्पेडुसा के पास चट्टानों से टकराई प्रवासियों की नाव, 6 बच्चों समेत 15 की मौत",
+      "url": "https://www.patrika.com/world-news/lampedusa-migrant-boat-sinks-15-dead-6-children-21246020",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-18T13:39:49+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Italy-migrant-boat-capsized.webp",
+      "summary": "इटली के लैम्पेडुसा द्वीप के पास प्रवासियों की रबर नाव चट्टानों से टकराकर डूब गई। अंधेरे में हुई इस दुर्घटना में कम से कम 15 लोगों की मौत हो गई। मृतकों में छह बच्चे शामिल हैं। लगभग पचास प्रवासियों को तट पर ले जाया गया। Lampedusa Boat Tragedy: इटली के लैम्पेडुसा द्वीप के पास बीती रात अंधेरे में प्रवासियों की एक नाव चट्टानों से टकरा गई, जिससे नाव में सवार 6 बच्चों समेमत कम से कम 15 प्रवासियों की डूबने से मौत हो गई।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "लैम्पेडुसा के पास चट्टानों से टकराई प्रवासियों की नाव, 6 बच्चों समेत 15 की मौत",
+          "summary": "इटली के लैम्पेडुसा द्वीप के पास प्रवासियों की रबर नाव चट्टानों से टकराकर डूब गई। अंधेरे में हुई इस दुर्घटना में कम से कम 15 लोगों की मौत हो गई। मृतकों में छह बच्चे शामिल हैं। लगभग पचास प्रवासियों को तट पर ले जाया गया। Lampedusa Boat Tragedy: इटली के लैम्पेडुसा द्वीप के पास बीती रात अंधेरे में प्रवासियों की एक नाव चट्टानों से टकरा गई, जिससे नाव में सवार 6 बच्चों समेमत कम से कम 15 प्रवासियों की डूबने से मौत हो गई।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "'रक्षा-व्यापार करेंगे मजूबत', इजरायल के नए प्रधानमंत्री आइजनकोट ने पीएम मोदी को किया फोन",
+      "url": "https://www.abplive.com/news/india/pm-modi-phone-call-israel-new-pm-gadi-eisenkot-india-israel-ties-3228899",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T13:13:26+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/dae7c8bf07c0f6ff5bed37e4f2b3586a1797600006259425_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "प्रधानमंत्री नरेंद्र मोदी ने इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की। मोदी ने उन्हें पद पर चुने जाने की बधाई दी। आइसेनकोट ने भारत के साथ रिश्तों को मजबूत करने की इच्छा जताई। उन्होंने युद्ध के दौरान समर्थन के लिए भी धन्यवाद दिया। प्रधानमंत्री नरेंद्र मोदी ने शुक्रवार को इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'रक्षा-व्यापार करेंगे मजूबत', इजरायल के नए प्रधानमंत्री आइजनकोट ने पीएम मोदी को किया फोन",
+          "summary": "प्रधानमंत्री नरेंद्र मोदी ने इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की। मोदी ने उन्हें पद पर चुने जाने की बधाई दी। आइसेनकोट ने भारत के साथ रिश्तों को मजबूत करने की इच्छा जताई। उन्होंने युद्ध के दौरान समर्थन के लिए भी धन्यवाद दिया। प्रधानमंत्री नरेंद्र मोदी ने शुक्रवार को इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "रूस से S-400 लेने गए थे मुनीर-शहबाज, पुतिन ने मुंह पर कर दिया मना, भारत को नहीं कर सकते नाराज",
+      "url": "https://hindi.news18.com/world/pakistan-s400-deal-russia-refuses-turkey-missile-system-india-relations-asim-munir-trump-g20-11067642.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T13:06:40+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-russia-1-2026-12-e1b8abd51f8ba01a119b8c2cfe27120d-1200x800.jpg",
+      "summary": "पाकिस्तान सेना प्रमुख असीम मुनीर ने रूस से दो S-400 मिसाइल सिस्टम खरीदने की मंजूरी मांगी, लेकिन मॉस्को ने नकारात्मक जवाब दिया। इसका कारण भारत-रूस रक्षा संबंधों की मजबूती बताई जा रही है। पाकिस्तान तुर्की से दो S-400 मिसाइल सिस्टम हासिल करना चाहता था. दावा है कि सेना प्रमुख असीम मुनीर ने रूस से इसके लिए मंजूरी मांगी, लेकिन मॉस्को ने कोई सकारात्मक जवाब नहीं दिया.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "रूस से S-400 लेने गए थे मुनीर-शहबाज, पुतिन ने मुंह पर कर दिया मना, भारत को नहीं कर सकते नाराज",
+          "summary": "पाकिस्तान सेना प्रमुख असीम मुनीर ने रूस से दो S-400 मिसाइल सिस्टम खरीदने की मंजूरी मांगी, लेकिन मॉस्को ने नकारात्मक जवाब दिया। इसका कारण भारत-रूस रक्षा संबंधों की मजबूती बताई जा रही है। पाकिस्तान तुर्की से दो S-400 मिसाइल सिस्टम हासिल करना चाहता था. दावा है कि सेना प्रमुख असीम मुनीर ने रूस से इसके लिए मंजूरी मांगी, लेकिन मॉस्को ने कोई सकारात्मक जवाब नहीं दिया.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "'फैशन चला है विवाह नहीं करेंगे', मोहन भागवत बोले-1.9 के नीचे चला गया हिन्दुओं का प्रजन्न दर",
+      "url": "https://www.abplive.com/news/india/rss-chief-mohan-bhagwat-hindu-population-fertility-rate-marriage-trend-3228879",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T13:02:28+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/b28604bae7e2482992c9cf5e908b2cfd17975979150101115_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "RSS सरसंघचालक मोहन भागवत ने मुंबई में कहा कि कई राज्यों में हिंदुओं की प्रजनन दर 1.9 के नीचे गिर गई है। उन्होंने शादी न करने के चलते फैशन को इसकी वजह बताया और जनसंख्या संरक्षण की अपील की। राष्ट्रीय स्वयंसेवक संघ (RSS) के सरसंघचालक मोहन भागवत में मुबंई में आयोजित विश्व हिंदू सम्मेलन 2026 कार्यक्रम में हिंदुओं की आबादी को लेकर बड़ा बयान दिया है.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'फैशन चला है विवाह नहीं करेंगे', मोहन भागवत बोले-1.9 के नीचे चला गया हिन्दुओं का प्रजन्न दर",
+          "summary": "RSS सरसंघचालक मोहन भागवत ने मुंबई में कहा कि कई राज्यों में हिंदुओं की प्रजनन दर 1.9 के नीचे गिर गई है। उन्होंने शादी न करने के चलते फैशन को इसकी वजह बताया और जनसंख्या संरक्षण की अपील की। राष्ट्रीय स्वयंसेवक संघ (RSS) के सरसंघचालक मोहन भागवत में मुबंई में आयोजित विश्व हिंदू सम्मेलन 2026 कार्यक्रम में हिंदुओं की आबादी को लेकर बड़ा बयान दिया है.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "फांसी के बाद परिवार से छिपाई गई आखिरी खबर, सऊदी अरब में नजरूल और स्वीटी के शवों पर 2 महीने बाद बड़ा",
+      "url": "https://www.patrika.com/world-news/saudi-arabia-bangladesh-nazrul-sweety-buried-secret-revealed-21245253",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-18T12:26:13+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Saudi-Arab-Couple-Death.webp",
+      "summary": "सऊदी अरब में फांसी के दो महीने बाद बांग्लादेशी नागरिक नजरूल इस्लाम और स्वीटी अख्तर के शवों को वहीं दफना दिया गया। परिवारों को इसकी जानकारी नहीं दी गई, जो बांग्लादेश विदेश मंत्रालय की रिपोर्ट में सामने आई। Saudi Arab Nazrul Sweety Case: सऊदी अरब में मृत्युदंड के करीब दो महीने बाद दो बांग्लादेशी नागरिकों के शवों को लेकर बड़ा खुलासा हुआ है।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "फांसी के बाद परिवार से छिपाई गई आखिरी खबर, सऊदी अरब में नजरूल और स्वीटी के शवों पर 2 महीने बाद बड़ा",
+          "summary": "सऊदी अरब में फांसी के दो महीने बाद बांग्लादेशी नागरिक नजरूल इस्लाम और स्वीटी अख्तर के शवों को वहीं दफना दिया गया। परिवारों को इसकी जानकारी नहीं दी गई, जो बांग्लादेश विदेश मंत्रालय की रिपोर्ट में सामने आई। Saudi Arab Nazrul Sweety Case: सऊदी अरब में मृत्युदंड के करीब दो महीने बाद दो बांग्लादेशी नागरिकों के शवों को लेकर बड़ा खुलासा हुआ है।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "ब्रिटेन में ग्रूमिंग गैंग का खौफनाक चेहरा, 14 साल की बच्ची से 100 से ज्यादा पाकिस्तानियों ने किया",
+      "url": "https://hindi.news18.com/world/britain-uk-grooming-gangs-inquiry-jade-nurse-testimony-100-pakistani-men-sexual-abuse-trafficking-france-11067565.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T12:20:46+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/uk-pakistani-2026-12-b090adfc08863a222abb2f5229680d5d-1200x800.jpg",
+      "summary": "ब्रिटेन में जेड नर्स ने दावा किया कि 14 साल की उम्र से 100 से अधिक पाकिस्तानी पुरुषों ने उसका यौन शोषण किया। सुनवाई में अन्य पीड़िताओं ने भी पुलिस और प्रशासन की नाकामी के गंभीर आरोप लगाए। ब्रिटेन में ग्रूमिंग गैंग्स की राष्ट्रीय जांच के दौरान जेड नर्स नाम की महिला ने दावा किया कि 14 साल की उम्र से 100 से ज्यादा पाकिस्तानी पुरुषों ने उसका यौन शोषण किया.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ब्रिटेन में ग्रूमिंग गैंग का खौफनाक चेहरा, 14 साल की बच्ची से 100 से ज्यादा पाकिस्तानियों ने किया",
+          "summary": "ब्रिटेन में जेड नर्स ने दावा किया कि 14 साल की उम्र से 100 से अधिक पाकिस्तानी पुरुषों ने उसका यौन शोषण किया। सुनवाई में अन्य पीड़िताओं ने भी पुलिस और प्रशासन की नाकामी के गंभीर आरोप लगाए। ब्रिटेन में ग्रूमिंग गैंग्स की राष्ट्रीय जांच के दौरान जेड नर्स नाम की महिला ने दावा किया कि 14 साल की उम्र से 100 से ज्यादा पाकिस्तानी पुरुषों ने उसका यौन शोषण किया.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "अमित शाह ने शरद पवार से की मुलाकात, क्या बनेगा नया सियासी समीकरण?",
+      "url": "https://www.abplive.com/news/india/amit-shah-meets-ncp-sp-chief-sharad-pawar-at-his-residence-in-mumbai-3228875",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T12:12:37+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/c61f16682c6fef42c52a711509286e7817975985929431126_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "केंद्रीय गृह मंत्री अमित शाह ने 18 दिसंबर को मुंबई के सिल्वर ओक पर शरद पवार से मुलाकात की। इस दौरान पवार की पत्नी प्रतिभा पवार और अन्य परिवारजन मौजूद रहे, जबकि सुप्रिया सुले पुणे में थीं। केंद्रीय गृह मंत्री अमित शाह ने शुक्रवार (18 दिसंबर) को राष्ट्रवादी कांग्रेस पार्टी- शरदचंद्र पवार (NCP-SP) के प्रमुख शरद पवार से उनके मुंबई स्थित घर सिल्वर ओक पर मुलाकात की.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अमित शाह ने शरद पवार से की मुलाकात, क्या बनेगा नया सियासी समीकरण?",
+          "summary": "केंद्रीय गृह मंत्री अमित शाह ने 18 दिसंबर को मुंबई के सिल्वर ओक पर शरद पवार से मुलाकात की। इस दौरान पवार की पत्नी प्रतिभा पवार और अन्य परिवारजन मौजूद रहे, जबकि सुप्रिया सुले पुणे में थीं। केंद्रीय गृह मंत्री अमित शाह ने शुक्रवार (18 दिसंबर) को राष्ट्रवादी कांग्रेस पार्टी- शरदचंद्र पवार (NCP-SP) के प्रमुख शरद पवार से उनके मुंबई स्थित घर सिल्वर ओक पर मुलाकात की.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "नितिन नवीन की अध्यक्षता में पहली BJP कार्यसमिति की बैठक, चुनावी राज्यों में धार देने पर मंथन",
+      "url": "https://www.abplive.com/news/india/nitin-nabin-to-lead-his-first-bjp-working-committee-meeting-in-delhi-pm-modi-address-sunil-bansal-3228849",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T11:52:49+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/364ba500c4c44a3802f70c797837b1281797595298506120_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "नितिन गडकरी की अध्यक्षता में भाजपा की पहली राष्ट्रीय कार्यकारिणी बैठक 19-20 दिसंबर को दिल्ली में होगी। 361 प्रतिनिधि और कार्यकारिणी सदस्य उपस्थित रहेंगे। चुनावी राज्यों की रणनीति पर चर्चा होगी। भारतीय जनता पार्टी (BJP) की राष्ट्रीय कार्यकारिणी की बैठक 19 और 20 दिसंबर को दिल्ली में आयोजित की जा रही है. इसकी अध्यक्षता पार्टी के राष्ट्रीय अध्यक्ष नितिन नवीन करेंगे.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "नितिन नवीन की अध्यक्षता में पहली BJP कार्यसमिति की बैठक, चुनावी राज्यों में धार देने पर मंथन",
+          "summary": "नितिन गडकरी की अध्यक्षता में भाजपा की पहली राष्ट्रीय कार्यकारिणी बैठक 19-20 दिसंबर को दिल्ली में होगी। 361 प्रतिनिधि और कार्यकारिणी सदस्य उपस्थित रहेंगे। चुनावी राज्यों की रणनीति पर चर्चा होगी। भारतीय जनता पार्टी (BJP) की राष्ट्रीय कार्यकारिणी की बैठक 19 और 20 दिसंबर को दिल्ली में आयोजित की जा रही है. इसकी अध्यक्षता पार्टी के राष्ट्रीय अध्यक्ष नितिन नवीन करेंगे.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "भाजपा की राष्ट्रीय कार्यकारिणी में दो नई नियुक्तियां, जानें नितिन नवीन ने किसे दी जगह",
+      "url": "https://www.abplive.com/news/india/bjp-national-executive-ravi-shankar-prasad-tejasvi-surya-appointment-3228863",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T11:51:55+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/bb969bda24d4c96433f8c631253a042b1797595083343425_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "भाजपा ने राष्ट्रीय कार्यकारिणी में दो नए सदस्यों को शामिल किया है। बिहार के सांसद रविशंकर प्रसाद और कर्नाटक के तेजस्वी सूर्या को अतिरिक्त सदस्य बनाया गया। नियुक्तियां तत्काल प्रभाव से लागू हैं। भारतीय जनता पार्टी ने अपनी राष्ट्रीय कार्यकारिणी का विस्तार करते हुए दो नए सदस्यों की नियुक्ति की है. भाजपा के राष्ट्रीय अध्यक्ष नितिन नवीन ने बिहार से सांसद रविशंकर प्रसाद और कर्नाटक से सांसद तेजस्वी सूर्या को राष्ट्रीय कार्यकारिणी में अतिरिक्त सदस्य बनाया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "भाजपा की राष्ट्रीय कार्यकारिणी में दो नई नियुक्तियां, जानें नितिन नवीन ने किसे दी जगह",
+          "summary": "भाजपा ने राष्ट्रीय कार्यकारिणी में दो नए सदस्यों को शामिल किया है। बिहार के सांसद रविशंकर प्रसाद और कर्नाटक के तेजस्वी सूर्या को अतिरिक्त सदस्य बनाया गया। नियुक्तियां तत्काल प्रभाव से लागू हैं। भारतीय जनता पार्टी ने अपनी राष्ट्रीय कार्यकारिणी का विस्तार करते हुए दो नए सदस्यों की नियुक्ति की है. भाजपा के राष्ट्रीय अध्यक्ष नितिन नवीन ने बिहार से सांसद रविशंकर प्रसाद और कर्नाटक से सांसद तेजस्वी सूर्या को राष्ट्रीय कार्यकारिणी में अतिरिक्त सदस्य बनाया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "ईरान ने LIVE टीवी पर पहली बार दिखाई समुद्री बारूदी सुरंग, कहा- जहाजों का धुआं निकाल देती है ये",
+      "url": "https://www.patrika.com/world-news/us-iran-war-shows-first-timeo-naval-mines-live-tv-studio-strait-of-hormuz-21245192",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-18T11:45:16+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Iran-Naval-Mines.webp",
+      "summary": "ईरान ने पहली बार लाइव टीवी पर अपनी समुद्री बारूदी सुरंग दिखाई। यह होर्मुज स्ट्रेट में जहाजों के लिए खतरा है। अमेरिका और इजरायल के साथ तनाव के बीच यह कदम उठाया गया। US-Iran War: अमेरिका और इजरायल का ईरान से युद्ध छिड़ने के बाद से ही होर्मुज स्ट्रेट पर लगातार नाकेबंदी देखने को मिल रही है। आए दिन किसी न किसी जहाज के समुद्री बारूदी सुरंग से टकराकर विस्फोट होने की खबर देखने को मिलती है।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ईरान ने LIVE टीवी पर पहली बार दिखाई समुद्री बारूदी सुरंग, कहा- जहाजों का धुआं निकाल देती है ये",
+          "summary": "ईरान ने पहली बार लाइव टीवी पर अपनी समुद्री बारूदी सुरंग दिखाई। यह होर्मुज स्ट्रेट में जहाजों के लिए खतरा है। अमेरिका और इजरायल के साथ तनाव के बीच यह कदम उठाया गया। US-Iran War: अमेरिका और इजरायल का ईरान से युद्ध छिड़ने के बाद से ही होर्मुज स्ट्रेट पर लगातार नाकेबंदी देखने को मिल रही है। आए दिन किसी न किसी जहाज के समुद्री बारूदी सुरंग से टकराकर विस्फोट होने की खबर देखने को मिलती है।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "'जल्द विधानसभा का स्पेशल सत्र बुलाएं...', स्टालिन ने CM विजय को लिखा लेटर, की ये मांग",
+      "url": "https://www.abplive.com/news/india/mk-stalin-demands-cm-vijay-convene-tamil-nadu-legislative-assembly-special-session-water-issue-3228860",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T11:43:53+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/6ff3f70a70cb0128100ebe053e0e2b8017975940986671368_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "डीएमके प्रमुख एमके स्टालिन ने तमिलनाडु मुख्यमंत्री जोसेफ विजय को पत्र लिखा। उन्होंने सूखे और किसानों की समस्याओं पर विधानसभा का विशेष सत्र बुलाने की मांग की। कम बारिश और पानी की कमी पर चर्चा होनी चाहिए। डीएमके प्रमुख एमके स्टालिन ने तमिलनाडु के मुख्यमंत्री जोसेफ विजय से फौरन विधानसभा का विशेष सत्र बुलाने की अपील की है. उन्होंने इस सत्र को बुलाकर राज्य में फैले सूखे, फसलों के भारी नुकसान, किसानों की परेशानियों और पीने के पानी की कमी पर चर्चा करने की मांग की है.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'जल्द विधानसभा का स्पेशल सत्र बुलाएं...', स्टालिन ने CM विजय को लिखा लेटर, की ये मांग",
+          "summary": "डीएमके प्रमुख एमके स्टालिन ने तमिलनाडु मुख्यमंत्री जोसेफ विजय को पत्र लिखा। उन्होंने सूखे और किसानों की समस्याओं पर विधानसभा का विशेष सत्र बुलाने की मांग की। कम बारिश और पानी की कमी पर चर्चा होनी चाहिए। डीएमके प्रमुख एमके स्टालिन ने तमिलनाडु के मुख्यमंत्री जोसेफ विजय से फौरन विधानसभा का विशेष सत्र बुलाने की अपील की है. उन्होंने इस सत्र को बुलाकर राज्य में फैले सूखे, फसलों के भारी नुकसान, किसानों की परेशानियों और पीने के पानी की कमी पर चर्चा करने की मांग की है.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "LoC के पास मारखोर का रेस्क्यू, दाचीगाम अभयारण्य में छोड़ा जाएगा; PoK में लाखों डॉलर में हो रहा शिकार",
+      "url": "https://www.abplive.com/news/india/markhor-rescued-near-loc-uri-pok-trophy-hunting-for-millions-3228857",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T11:38:51+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/248513b234e3b8b4e90c6e440220532a1797593901671425_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "बारामूला के उरी में नियंत्रण रेखा के पास दुर्लभ मारखोर को बचाया गया। पुलिस और वन्यजीव विभाग की टीम ने स्थानीय लोगों की मदद से रेस्क्यू किया। अब इसे दाचीगाम अभयारण्य में छोड़ा जाएगा। जम्मू-कश्मीर के बारामूला जिले में नियंत्रण रेखा (LoC) के पास एक दुर्लभ और लुप्तप्राय जंगली बकरी मारखोर को बचाया गया है. उरी के सिलिकोट इलाके में जम्मू-कश्मीर पुलिस और वन्यजीव विभाग की संयुक्त टीम ने स्थानीय लोगों की मदद से इस मारखोर का रेस्क्यू किया.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "LoC के पास मारखोर का रेस्क्यू, दाचीगाम अभयारण्य में छोड़ा जाएगा; PoK में लाखों डॉलर में हो रहा शिकार",
+          "summary": "बारामूला के उरी में नियंत्रण रेखा के पास दुर्लभ मारखोर को बचाया गया। पुलिस और वन्यजीव विभाग की टीम ने स्थानीय लोगों की मदद से रेस्क्यू किया। अब इसे दाचीगाम अभयारण्य में छोड़ा जाएगा। जम्मू-कश्मीर के बारामूला जिले में नियंत्रण रेखा (LoC) के पास एक दुर्लभ और लुप्तप्राय जंगली बकरी मारखोर को बचाया गया है. उरी के सिलिकोट इलाके में जम्मू-कश्मीर पुलिस और वन्यजीव विभाग की संयुक्त टीम ने स्थानीय लोगों की मदद से इस मारखोर का रेस्क्यू किया.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "UK से पाकिस्तान निकाह करने आया दूल्हा, बारात निकलने से पहले लड़े रिश्तेदार, दूल्हे समेत 3 की मौत",
+      "url": "https://hindi.news18.com/world/pakistan-british-groom-musaiyab-abbas-killed-wedding-baraat-family-dispute-lalamusa-11067431.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T11:16:56+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-60-2026-12-adb7a5f29bfbb9310a1fb3eab2fffc72-1200x800.jpg",
+      "summary": "मैनचेस्टर से पाकिस्तान आए 24 वर्षीय मुसैयब अब्बास की बारात के दौरान कार से टक्कर मारकर हत्या कर दी गई। तीन लोगों की मौत हुई। विवाद की जड़ें यूरोप में थीं और ज्यादातर आरोपी ब्रिटिश नागरिक हैं। ब्रिटेन के मैनचेस्टर से शादी करने पाकिस्तान पहुंचे 24 साल के मुसैयब अब्बास की अपनी ही बारात के दौरान हत्या कर दी गई.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "UK से पाकिस्तान निकाह करने आया दूल्हा, बारात निकलने से पहले लड़े रिश्तेदार, दूल्हे समेत 3 की मौत",
+          "summary": "मैनचेस्टर से पाकिस्तान आए 24 वर्षीय मुसैयब अब्बास की बारात के दौरान कार से टक्कर मारकर हत्या कर दी गई। तीन लोगों की मौत हुई। विवाद की जड़ें यूरोप में थीं और ज्यादातर आरोपी ब्रिटिश नागरिक हैं। ब्रिटेन के मैनचेस्टर से शादी करने पाकिस्तान पहुंचे 24 साल के मुसैयब अब्बास की अपनी ही बारात के दौरान हत्या कर दी गई.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "पाकिस्तान में शादी करने गया ब्रिटिश युवक, निकाह के 2 दिन बाद रिश्तेदारों ने कार से कुचलकर मार डाला",
+      "url": "https://www.patrika.com/world-news/pakistan-british-groom-murder-after-wedding-21244958",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-18T11:16:37+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Musayyib-Abbas.webp",
+      "summary": "पंजाब के लाला मूसा में ब्रिटिश नागरिक मुसैयब अब्बास की रिश्तेदारों द्वारा कार से कुचलकर हत्या कर दी गई। वह विवाद सुलझाने की कोशिश कर रहा था। सीसीटीवी फुटेज में एसयूवी बाइक को टक्कर मारती दिखाई दे रही है। British Man Murder: ब्रिटेन से पाकिस्तान में शादी करने पहुंचे 24 साल के युवक की खुशियां महज दो दिन में मातम में बदल गईं।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पाकिस्तान में शादी करने गया ब्रिटिश युवक, निकाह के 2 दिन बाद रिश्तेदारों ने कार से कुचलकर मार डाला",
+          "summary": "पंजाब के लाला मूसा में ब्रिटिश नागरिक मुसैयब अब्बास की रिश्तेदारों द्वारा कार से कुचलकर हत्या कर दी गई। वह विवाद सुलझाने की कोशिश कर रहा था। सीसीटीवी फुटेज में एसयूवी बाइक को टक्कर मारती दिखाई दे रही है। British Man Murder: ब्रिटेन से पाकिस्तान में शादी करने पहुंचे 24 साल के युवक की खुशियां महज दो दिन में मातम में बदल गईं।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "आने वाले चुनौतियों के लिए भारत कितना तैयार? CDS राजा सुब्रमणि ने बताई 3 बड़ी बातें",
+      "url": "https://www.abplive.com/news/india/cds-raja-subramani-indian-military-strategic-capabilities-security-challenges-3228830",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T11:01:15+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/4bb5c6ddfa2f1a1da7766c2b9939ed1c17975899967121115_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "सीडीएस राजा सुब्रमणि ने 18 दिसंबर 2026 को कहा कि भारत को आर्थिक, सैन्य और आंतरिक रूप से मजबूत होना चाहिए। उन्होंने बदलावों का अनुमान लगाने के बजाय परिणामों को आकार देने पर जोर दिया। CDS जनरल एन. एस. राजा सुब्रमणि ने शुक्रवार (18 दिसंबर 2026) को कहा कि दुनिया एक बड़े बदलाव के दौर से गुजर रही है. सुरक्षा के बदलते माहौल के बीच भारत को आर्थिक रूप से मजबूत, सैन्य रूप से विश्वसनीय और आंतरिक रूप से एकजुट होकर अपनी रणनीतिक क्षमताओं को विकसित करना चाहिए.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "आने वाले चुनौतियों के लिए भारत कितना तैयार? CDS राजा सुब्रमणि ने बताई 3 बड़ी बातें",
+          "summary": "सीडीएस राजा सुब्रमणि ने 18 दिसंबर 2026 को कहा कि भारत को आर्थिक, सैन्य और आंतरिक रूप से मजबूत होना चाहिए। उन्होंने बदलावों का अनुमान लगाने के बजाय परिणामों को आकार देने पर जोर दिया। CDS जनरल एन. एस. राजा सुब्रमणि ने शुक्रवार (18 दिसंबर 2026) को कहा कि दुनिया एक बड़े बदलाव के दौर से गुजर रही है. सुरक्षा के बदलते माहौल के बीच भारत को आर्थिक रूप से मजबूत, सैन्य रूप से विश्वसनीय और आंतरिक रूप से एकजुट होकर अपनी रणनीतिक क्षमताओं को विकसित करना चाहिए.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "भारत लौटने के सवाल पर IPL के पूर्व चेयरमैन ललित मोदी का रिएक्शन, 'मेरे मन में सिर्फ...'",
+      "url": "https://www.abplive.com/news/india/former-ipl-chairman-lalit-modi-reaction-to-returning-to-india-after-acquiring-british-citizenship-3228818",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T10:50:15+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/54657748f506a1e11e8bd5190e01c50417975895458161126_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "आईपीएल के पूर्व चेयरमैन ललित मोदी ने 16 वर्षों के बाद भारत लौटने की इच्छा जाहिर की। उन्होंने पिछले महीने ब्रिटेन की नागरिकता हासिल करने की घोषणा की थी। IPL के पूर्व चेयरमैन ललित मोदी को भारत छोड़कर लंदन गए करीब 16 साल बीत चुके हैं, लेकिन अब इतने सालों के बाद उन्होंने भारत लौटने की अपनी इच्छा जाहिर की है.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "भारत लौटने के सवाल पर IPL के पूर्व चेयरमैन ललित मोदी का रिएक्शन, 'मेरे मन में सिर्फ...'",
+          "summary": "आईपीएल के पूर्व चेयरमैन ललित मोदी ने 16 वर्षों के बाद भारत लौटने की इच्छा जाहिर की। उन्होंने पिछले महीने ब्रिटेन की नागरिकता हासिल करने की घोषणा की थी। IPL के पूर्व चेयरमैन ललित मोदी को भारत छोड़कर लंदन गए करीब 16 साल बीत चुके हैं, लेकिन अब इतने सालों के बाद उन्होंने भारत लौटने की अपनी इच्छा जाहिर की है.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "सऊदी ने 2 बांग्लादेशियों को फांसी देकर चुपचाप दफनाया, परिवार को भी नहीं दी खबर, इंतजार करती रही मां",
+      "url": "https://hindi.news18.com/world/south-asia-saudi-arabia-executes-two-bangladeshi-citizens-nazrul-islam-sweetie-akhter-bodies-buried-family-informing-11067310.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T10:45:32+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-news-19-2026-12-69d5f6df988df89b17178dc15045ab4f-1200x800.jpg",
+      "summary": "सऊदी अरब ने 14 अक्टूबर को दो बांग्लादेशियों को फांसी दी और शव वहीं दफना दिए। परिवार को सूचना नहीं दी गई। बांग्लादेश का दावा है कि उन्हें मुकदमे की जानकारी तक नहीं मिली। सऊदी अरब में 14 अक्टूबर को फांसी दिए गए बांग्लादेश के दो नागरिकों नजरुल इस्लाम और स्वीटी अख्तर के शव वहीं दफना दिए गए हैं. सऊदी अधिकारियों का कहना है कि बांग्लादेशी दूतावास ने शवों की मांग नहीं की थी.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "सऊदी ने 2 बांग्लादेशियों को फांसी देकर चुपचाप दफनाया, परिवार को भी नहीं दी खबर, इंतजार करती रही मां",
+          "summary": "सऊदी अरब ने 14 अक्टूबर को दो बांग्लादेशियों को फांसी दी और शव वहीं दफना दिए। परिवार को सूचना नहीं दी गई। बांग्लादेश का दावा है कि उन्हें मुकदमे की जानकारी तक नहीं मिली। सऊदी अरब में 14 अक्टूबर को फांसी दिए गए बांग्लादेश के दो नागरिकों नजरुल इस्लाम और स्वीटी अख्तर के शव वहीं दफना दिए गए हैं. सऊदी अधिकारियों का कहना है कि बांग्लादेशी दूतावास ने शवों की मांग नहीं की थी.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "राहुल गांधी बोले- भारत में लोकतंत्र हाईजैक, सोशल मीडिया भी निशाने पर",
+      "url": "https://www.abplive.com/news/india/rahul-gandhi-alleges-democracy-hijacked-targets-modi-government-meta-social-media-3228806",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-18T10:38:34+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/9d4d80128e841b3cc1c178e56b4db4ae1797587663192425_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "राहुल गांधी ने नई दिल्ली में केंद्र पर लोकतंत्र और मीडिया को दबाने का आरोप लगाया। उन्होंने कहा कि नेताओं को विदेशी सोशल मीडिया पर निर्भर रहना पड़ता है। लोकसभा में नेता प्रतिपक्ष राहुल गांधी ने केंद्र सरकार पर लोकतांत्रिक संस्थाओं और अभिव्यक्ति की आजादी को प्रभावित करने का आरोप लगाया है. नई दिल्ली स्थित इंदिरा भवन में आयोजित 'द कॉन्क्लेव- विदहेल्ड इन इंडिया' कार्यक्रम में उन्होंने कहा कि भारत में किसी नेता को अपने लोगों तक अपनी बात पहुंचाने के लिए विदेशी सोशल मीडिया कंपनियों के प्लेटफॉर्म का सहारा लेना पड़ता है, जबकि मीडिया का रास्ता बंद है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "राहुल गांधी बोले- भारत में लोकतंत्र हाईजैक, सोशल मीडिया भी निशाने पर",
+          "summary": "राहुल गांधी ने नई दिल्ली में केंद्र पर लोकतंत्र और मीडिया को दबाने का आरोप लगाया। उन्होंने कहा कि नेताओं को विदेशी सोशल मीडिया पर निर्भर रहना पड़ता है। लोकसभा में नेता प्रतिपक्ष राहुल गांधी ने केंद्र सरकार पर लोकतांत्रिक संस्थाओं और अभिव्यक्ति की आजादी को प्रभावित करने का आरोप लगाया है. नई दिल्ली स्थित इंदिरा भवन में आयोजित 'द कॉन्क्लेव- विदहेल्ड इन इंडिया' कार्यक्रम में उन्होंने कहा कि भारत में किसी नेता को अपने लोगों तक अपनी बात पहुंचाने के लिए विदेशी सोशल मीडिया कंपनियों के प्लेटफॉर्म का सहारा लेना पड़ता है, जबकि मीडिया का रास्ता बंद है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पाकिस्तान में पुलिस की बगावत, अमन कमेटी भंग करने के IG के आदेश को खुली चुनौती, बोले- बर्खास्त करना",
+      "url": "https://hindi.news18.com/world/pakistan-khyber-pakhtunkhwa-police-revolt-ig-zulfiqar-hamid-amn-peace-committees-lakki-marwat-ban-terrorists-11067204.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T10:02:15+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pistan-police-2026-12-432f0093e6151fb9ac5cbe35756636ab-1200x800.jpg",
+      "summary": "खैबर पख्तूनख्वा में पुलिस ने आईजी जुल्फिकार हामिद के आदेश को अस्वीकार कर दिया। लक्की मरवत के कर्मियों ने अमन कमेटी भंग करने से इनकार किया। पाकिस्तान के खैबर पख्तूनख्वा प्रांत में पुलिस और अपने ही शीर्ष अधिकारी के बीच टकराव हो गया है. लक्की मरवत के पुलिसकर्मियों ने IG जुल्फिकार हामिद के उस आदेश को मानने से इनकार कर दिया है, जिसमें अमन कमेटियों को भंग करने को कहा गया था.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पाकिस्तान में पुलिस की बगावत, अमन कमेटी भंग करने के IG के आदेश को खुली चुनौती, बोले- बर्खास्त करना",
+          "summary": "खैबर पख्तूनख्वा में पुलिस ने आईजी जुल्फिकार हामिद के आदेश को अस्वीकार कर दिया। लक्की मरवत के कर्मियों ने अमन कमेटी भंग करने से इनकार किया। पाकिस्तान के खैबर पख्तूनख्वा प्रांत में पुलिस और अपने ही शीर्ष अधिकारी के बीच टकराव हो गया है. लक्की मरवत के पुलिसकर्मियों ने IG जुल्फिकार हामिद के उस आदेश को मानने से इनकार कर दिया है, जिसमें अमन कमेटियों को भंग करने को कहा गया था.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "'दुनिया पर मंडरा रहा है बड़ा खतरा', 2027 को लेकर बाबा वेंगा की डरावनी भविष्यवाणी, साथ ही गुड न्यूज",
+      "url": "https://hindi.news18.com/world/rest-of-world-2027-predictions-baba-vanga-world-war-three-on-door-gold-rates-crash-good-news-ws-l-11067232.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-18T09:42:29+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/baba-vanga-1-2026-12-8b7e9eecb0d9df7f8059e9226f0f82c9-1200x800.jpg",
+      "summary": "बाबा वेंगा ने 2027 के लिए विश्व स्तरीय खतरे की भविष्यवाणी की है। साथ ही उन्होंने कुछ सकारात्मक घटनाओं का भी अनुमान लगाया है। Baba Vanga 2027 Prediction: हर कोई आने वाले भविष्य के बारे में जानना चाहता है. सोचिए अगर आपको कोई पहले ही बता दे कि आपकी लाइफ में क्या होने वाला है, तो कितना दिलचस्प होगा? अब सौ फीसदी भविष्य तो कोई नहीं बता सकता लेकिन बाबा वेंगा की बताई हुई बातों को काफी हद तक सही होते हुए देखा जा सकता है.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'दुनिया पर मंडरा रहा है बड़ा खतरा', 2027 को लेकर बाबा वेंगा की डरावनी भविष्यवाणी, साथ ही गुड न्यूज",
+          "summary": "बाबा वेंगा ने 2027 के लिए विश्व स्तरीय खतरे की भविष्यवाणी की है। साथ ही उन्होंने कुछ सकारात्मक घटनाओं का भी अनुमान लगाया है। Baba Vanga 2027 Prediction: हर कोई आने वाले भविष्य के बारे में जानना चाहता है. सोचिए अगर आपको कोई पहले ही बता दे कि आपकी लाइफ में क्या होने वाला है, तो कितना दिलचस्प होगा? अब सौ फीसदी भविष्य तो कोई नहीं बता सकता लेकिन बाबा वेंगा की बताई हुई बातों को काफी हद तक सही होते हुए देखा जा सकता है.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "ब्रिटेन में Grooming Gangs का खौफनाक सच! 100 से ज्यादा पुरुषों ने किया दुष्कर्म, पीड़िता ने सुनाई",
+      "url": "https://www.patrika.com/world-news/uk-grooming-gangs-victim-100-men-abuse-claim-21244344",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-18T09:28:13+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Victim-Girl.webp",
+      "summary": "ब्रिटेन में एक पीड़िता ने ग्रूमिंग गैंग्स के खिलाफ गवाही दी। उसने बताया कि 14 साल की उम्र से उसे निशाना बनाया गया। पुलिस और सोशल सर्विसेज ने सालों तक कोई ठोस कदम नहीं उठाया। Britain Grooming Gangs Case: ब्रिटेन में बच्चों और किशोरियों के खिलाफ होने वाले ग्रूमिंग गैंग्स का मुद्दा एक बार फिर गरमा गया है। इस बार एक पीड़िता सामने आई है और उसने जो कुछ बताया है, उसने वहां की पुलिस, सोशल सर्विसेज और पूरी व्यवस्था की साख पर बड़े सवाल खड़े कर दिए हैं।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ब्रिटेन में Grooming Gangs का खौफनाक सच! 100 से ज्यादा पुरुषों ने किया दुष्कर्म, पीड़िता ने सुनाई",
+          "summary": "ब्रिटेन में एक पीड़िता ने ग्रूमिंग गैंग्स के खिलाफ गवाही दी। उसने बताया कि 14 साल की उम्र से उसे निशाना बनाया गया। पुलिस और सोशल सर्विसेज ने सालों तक कोई ठोस कदम नहीं उठाया। Britain Grooming Gangs Case: ब्रिटेन में बच्चों और किशोरियों के खिलाफ होने वाले ग्रूमिंग गैंग्स का मुद्दा एक बार फिर गरमा गया है। इस बार एक पीड़िता सामने आई है और उसने जो कुछ बताया है, उसने वहां की पुलिस, सोशल सर्विसेज और पूरी व्यवस्था की साख पर बड़े सवाल खड़े कर दिए हैं।",
+          "region": "यूरोप और रूस"
+        }
+      }
     },
     {
       "title": "पाकिस्तानी बच्चों के हाथ से किसने फेंकी कलम? 2.53 करोड़ ने छोड़ा स्कूल, 86 लाख कर रहे मजदूरी",
@@ -322,438 +754,6 @@
           "title": "पाकिस्तानी बच्चों के हाथ से किसने फेंकी कलम? 2.53 करोड़ ने छोड़ा स्कूल, 86 लाख कर रहे मजदूरी",
           "summary": "पाकिस्तान में शिक्षा मंत्री की रिपोर्ट के अनुसार 2.5 करोड़ बच्चे स्कूल नहीं जा रहे हैं। इनमें से 86 लाख बच्चे मजदूरी कर रहे हैं। देश में गरीबी बढ़ने के कारण शिक्षा प्रणाली पर गहरा प्रभाव पड़ा है। पाकिस्तान में गरीबी और बदहाली का जो आलम है, उसे लेकर संसद में रिपोर्ट पेश की गई और पता चला कि यहां गरीबी घटने के बजाय और ज्यादा बढ़ गई है.",
           "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "झील में क्रैश फाइटर जेट निकालने गई अमेरिकी एयरफोर्स, पानी में मिल गया 146 साल पहले डूबा जहाज, आज भी",
-      "url": "https://hindi.news18.com/world/america-missing-us-air-force-f101-voodoo-fighter-jet-search-finds-146-year-old-tom-boy-shipwreck-lake-superior-11066970.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T08:45:28+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/shipwreck-fround-2026-12-30f0e1c497d69c37837f95ad33dc0841-1200x800.jpg",
-      "summary": "अमेरिकी एयरफोर्स ने लेक सुपीरियर में लापता विमान की तलाश के दौरान 146 साल पुराना जहाज मिला। टॉम बॉय नामक यह जहाज 1880 में डूबा था। आज भी इसके मस्तूल खड़े हैं और पेंट के निशान सुरक्षित हैं। अमेरिका की लेक सुपीरियर में लापता लड़ाकू विमान की तलाश कर रहे शोधकर्ताओं को 146 साल पुराना जहाज मिला है. 'टॉम बॉय' नाम का यह जहाज 1 अगस्त 1880 को बारूद के 2,000 पीपे लेकर डूब गया था.",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "झील में क्रैश फाइटर जेट निकालने गई अमेरिकी एयरफोर्स, पानी में मिल गया 146 साल पहले डूबा जहाज, आज भी",
-          "summary": "अमेरिकी एयरफोर्स ने लेक सुपीरियर में लापता विमान की तलाश के दौरान 146 साल पुराना जहाज मिला। टॉम बॉय नामक यह जहाज 1880 में डूबा था। आज भी इसके मस्तूल खड़े हैं और पेंट के निशान सुरक्षित हैं। अमेरिका की लेक सुपीरियर में लापता लड़ाकू विमान की तलाश कर रहे शोधकर्ताओं को 146 साल पुराना जहाज मिला है. 'टॉम बॉय' नाम का यह जहाज 1 अगस्त 1880 को बारूद के 2,000 पीपे लेकर डूब गया था.",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "ब्रिटेन में Grooming Gangs का खौफनाक सच! 100 से ज्यादा पुरुषों ने किया दुष्कर्म, पीड़िता ने सुनाई",
-      "url": "https://www.patrika.com/world-news/uk-grooming-gangs-victim-100-men-abuse-claim-21244344",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-18T08:31:38+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Victim-Girl.webp",
-      "summary": "ब्रिटेन में एक पीड़िता ने ग्रूमिंग गैंग्स के खिलाफ गवाही दी। उसने बताया कि 14 साल की उम्र से उसे निशाना बनाया गया। पुलिस और सोशल सर्विसेज ने सालों तक कोई ठोस कदम नहीं उठाया। Britain Grooming Gangs Case: ब्रिटेन में बच्चों और किशोरियों के खिलाफ होने वाले ग्रूमिंग गैंग्स का मुद्दा एक बार फिर गरमा गया है। इस बार एक पीड़िता सामने आई है और उसने जो कुछ बताया है, उसने वहां की पुलिस, सोशल सर्विसेज और पूरी व्यवस्था की साख पर बड़े सवाल खड़े कर दिए हैं।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ब्रिटेन में Grooming Gangs का खौफनाक सच! 100 से ज्यादा पुरुषों ने किया दुष्कर्म, पीड़िता ने सुनाई",
-          "summary": "ब्रिटेन में एक पीड़िता ने ग्रूमिंग गैंग्स के खिलाफ गवाही दी। उसने बताया कि 14 साल की उम्र से उसे निशाना बनाया गया। पुलिस और सोशल सर्विसेज ने सालों तक कोई ठोस कदम नहीं उठाया। Britain Grooming Gangs Case: ब्रिटेन में बच्चों और किशोरियों के खिलाफ होने वाले ग्रूमिंग गैंग्स का मुद्दा एक बार फिर गरमा गया है। इस बार एक पीड़िता सामने आई है और उसने जो कुछ बताया है, उसने वहां की पुलिस, सोशल सर्विसेज और पूरी व्यवस्था की साख पर बड़े सवाल खड़े कर दिए हैं।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "ट्रंप ने सेक्स स्कैंडल में फंसे जेनसेंग को तो बचा लिया, उद्योग मंत्री की कुर्सी पर खतरा, भारत से",
-      "url": "https://hindi.news18.com/world/america-us-commerce-secretary-howard-lutnick-in-trouble-over-janson-huang-case-ws-l-11066826.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T08:14:31+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/TRUMP-LUTNIK-2026-12-34091203866c2e74793498a6a0811385-1200x800.jpg",
-      "summary": "अमेरिका में डेमोक्रेट्स ने उद्योग मंत्री होवर्ड लटनिक पर दबाव बनाया। यह विवाद NVIDIA की एडवांस AI चिप्स की चीन तक कथित अवैध सप्लाई से जुड़ा है। ट्रंप ने पहले जेंसन हुआंग को बचाया था। Howard Lutnick in Trouble: अमेरिका में जेंसन हुआंग केस के बाद से राजनीति में हलचल मची हुई है. पहले खुद जेंसन को बचाने के लिए ट्रंप ने अपना सारा जोर लगा दिया लेकिन अब उनके उद्योग मंत्री पर डेमोक्रेट्स ने दबाव बनाना शुरू कर दिया है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ट्रंप ने सेक्स स्कैंडल में फंसे जेनसेंग को तो बचा लिया, उद्योग मंत्री की कुर्सी पर खतरा, भारत से",
-          "summary": "अमेरिका में डेमोक्रेट्स ने उद्योग मंत्री होवर्ड लटनिक पर दबाव बनाया। यह विवाद NVIDIA की एडवांस AI चिप्स की चीन तक कथित अवैध सप्लाई से जुड़ा है। ट्रंप ने पहले जेंसन हुआंग को बचाया था। Howard Lutnick in Trouble: अमेरिका में जेंसन हुआंग केस के बाद से राजनीति में हलचल मची हुई है. पहले खुद जेंसन को बचाने के लिए ट्रंप ने अपना सारा जोर लगा दिया लेकिन अब उनके उद्योग मंत्री पर डेमोक्रेट्स ने दबाव बनाना शुरू कर दिया है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "ताइवान को अमेरिका से मिले तीन और एफ-16 लड़ाकू विमान; नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन",
-      "url": "https://www.amarujala.com/world/world-updates-of-18-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-18",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T07:29:33+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0",
-      "summary": "ताइवान को अमेरिका से तीन और एफ-16 लड़ाकू विमान मिले। इसी दिन नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन हुआ। इस्राइल में नेतन्याहू ने समर्थकों से कानून मानने की अपील की। ताइवान को अमेरिका से मिले तीन और एफ-16 लड़ाकू विमान; नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ताइवान को अमेरिका से मिले तीन और एफ-16 लड़ाकू विमान; नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन",
-          "summary": "ताइवान को अमेरिका से तीन और एफ-16 लड़ाकू विमान मिले। इसी दिन नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन हुआ। इस्राइल में नेतन्याहू ने समर्थकों से कानून मानने की अपील की। ताइवान को अमेरिका से मिले तीन और एफ-16 लड़ाकू विमान; नेपाल के वरिष्ठ नेता महंत ठाकुर का निधन।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "मिसाइलों के नाम गौरी-गजनवी, हीरो चाहिए तो हिंदू राजा पोरस, पाकिस्तान का डबल स्टैंडर्ड देखिए",
-      "url": "https://hindi.news18.com/world/pakistan-king-porus-statue-jhelum-alexander-the-great-battle-pre-islamic-history-ghori-ghaznavi-missiles-hindu-king-11066891.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T07:28:26+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/porus-2026-12-a2b46023c328f5491f5b6de99d61e7c3-1200x800.jpg",
-      "summary": "पाकिस्तान के झेलम शहर में प्राचीन भारतीय राजा पोरस की मूर्ति स्थापित की जा रही है। स्थानीय मंत्री ने इसे अपनी मिट्टी का हीरो बताया। यह कदम इस्लाम से पूर्व की ऐतिहासिक विरासत को प्रमुखता देने की कोशिश है। King Porus Statue Pakistan: पाकिस्तान के पंजाब प्रांत के झेलम शहर में प्राचीन भारतीय हिंदू राजा पोरस की मूर्ति लगाई जा रही है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "मिसाइलों के नाम गौरी-गजनवी, हीरो चाहिए तो हिंदू राजा पोरस, पाकिस्तान का डबल स्टैंडर्ड देखिए",
-          "summary": "पाकिस्तान के झेलम शहर में प्राचीन भारतीय राजा पोरस की मूर्ति स्थापित की जा रही है। स्थानीय मंत्री ने इसे अपनी मिट्टी का हीरो बताया। यह कदम इस्लाम से पूर्व की ऐतिहासिक विरासत को प्रमुखता देने की कोशिश है। King Porus Statue Pakistan: पाकिस्तान के पंजाब प्रांत के झेलम शहर में प्राचीन भारतीय हिंदू राजा पोरस की मूर्ति लगाई जा रही है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "पाकिस्तानी मीडिया दिग्गज सलमान इकबाल पर लास वेगास में दुष्कर्म का आरोप, महिला ने ठोका मुकदमा, पुलिस",
-      "url": "https://www.patrika.com/world-news/salman-iqbal-las-vegas-lawsuit-karachi-kings-owner-sexual-assault-allegation-21244013",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-18T07:20:04+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Salman-Iqbal_ea7446.webp",
-      "summary": "लास वेगास में एक महिला ने सलमान इकबाल पर यौन उत्पीड़न का आरोप लगाया है। स्थानीय पुलिस ने रिपोर्ट दर्ज कर जांच शुरू कर दी है। एआरवाई डिजिटल के प्रमुख ने अब तक कोई सार्वजनिक प्रतिक्रिया नहीं दी है। Salman Iqbal Rape Allegation: पाकिस्तान के बड़े मीडिया समूह एआरवाई डिजिटल नेटवर्क के प्रमुख और कराची किंग्स के मालिक सलमान इकबाल मुश्किल में घिर गए हैं।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पाकिस्तानी मीडिया दिग्गज सलमान इकबाल पर लास वेगास में दुष्कर्म का आरोप, महिला ने ठोका मुकदमा, पुलिस",
-          "summary": "लास वेगास में एक महिला ने सलमान इकबाल पर यौन उत्पीड़न का आरोप लगाया है। स्थानीय पुलिस ने रिपोर्ट दर्ज कर जांच शुरू कर दी है। एआरवाई डिजिटल के प्रमुख ने अब तक कोई सार्वजनिक प्रतिक्रिया नहीं दी है। Salman Iqbal Rape Allegation: पाकिस्तान के बड़े मीडिया समूह एआरवाई डिजिटल नेटवर्क के प्रमुख और कराची किंग्स के मालिक सलमान इकबाल मुश्किल में घिर गए हैं।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "वेनेजुएला के अपदस्थ राष्ट्रपति ने सुनवाई को दी चुनौती, दलील पर कोर्ट क्या बोली?",
-      "url": "https://www.amarujala.com/world/lawsuit-against-maduro-us-ousted-venezuelan-president-challenges-hearing-what-court-say-response-to-argument-2026-12-18",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T07:12:17+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/vanajael-ka-rashhatarapata-nakalsa-mathara_ddc3ed5dd755eb9e863ba0edb5c4a960.jpeg?w=1200&dpr=1.0",
-      "summary": "अमेरिका में अपदस्थ वेनेजुएलाई राष्ट्रपति मादुरो ने न्यायालयीन सुनवाई को चुनौती दी है। अदालत ने उनकी दलीलों पर अपना फैसला सुनाया है। यह कानूनी प्रक्रिया अब आगे बढ़ रही है। वेनेजुएला के अपदस्थ राष्ट्रपति ने सुनवाई को दी चुनौती, दलील पर कोर्ट क्या बोली?",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "वेनेजुएला के अपदस्थ राष्ट्रपति ने सुनवाई को दी चुनौती, दलील पर कोर्ट क्या बोली?",
-          "summary": "अमेरिका में अपदस्थ वेनेजुएलाई राष्ट्रपति मादुरो ने न्यायालयीन सुनवाई को चुनौती दी है। अदालत ने उनकी दलीलों पर अपना फैसला सुनाया है। यह कानूनी प्रक्रिया अब आगे बढ़ रही है। वेनेजुएला के अपदस्थ राष्ट्रपति ने सुनवाई को दी चुनौती, दलील पर कोर्ट क्या बोली?",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "जाह्नवी चौधरी को अजरबैजान से लाया गया भारत, 20 दिन में एक्शन; अब मिलन ढाबा हत्याकांड के खुलेंगे राज",
-      "url": "https://www.amarujala.com/photo-gallery/haryana/rohtak/milan-dhaba-murder-case-extradition-process-initiated-shooter-sahil-sent-to-jail-2026-12-18",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T07:03:35+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/malna-dhab-hatayakada_5a9e06bd5d12bd3c96e6150d359d4224.png?w=1200&dpr=1.0",
-      "summary": "अजरबैजान की राजधानी बाकू से वांछित जाह्नवी चौधरी और केशव शिवाला को भारत लाया गया है। दोनों को मिलन ढाबा हत्याकांड के मामले में गिरफ्तार किया गया। यह कार्रवाई 20 दिनों में पूरी हुई। मिलन ढाबा हत्याकांड में वांछित जाह्नवी चौधरी और केशव शिवाला को अजरबैजान की राजधानी बाकू से भारत लाया गया। जाह्नवी चौधरी को अजरबैजान से लाया गया भारत, 20 दिन में एक्शन; अब मिलन ढाबा हत्याकांड के खुलेंगे राज।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "जाह्नवी चौधरी को अजरबैजान से लाया गया भारत, 20 दिन में एक्शन; अब मिलन ढाबा हत्याकांड के खुलेंगे राज",
-          "summary": "अजरबैजान की राजधानी बाकू से वांछित जाह्नवी चौधरी और केशव शिवाला को भारत लाया गया है। दोनों को मिलन ढाबा हत्याकांड के मामले में गिरफ्तार किया गया। यह कार्रवाई 20 दिनों में पूरी हुई। मिलन ढाबा हत्याकांड में वांछित जाह्नवी चौधरी और केशव शिवाला को अजरबैजान की राजधानी बाकू से भारत लाया गया। जाह्नवी चौधरी को अजरबैजान से लाया गया भारत, 20 दिन में एक्शन; अब मिलन ढाबा हत्याकांड के खुलेंगे राज।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "वेनेजुएला के बाद अब क्यूबा की बारी? पेंटागन में हाईलेवल मीटिंग से हड़कंप, नए ऑपरेशन की तैयारी में",
-      "url": "https://hindi.news18.com/world/america-us-planning-operation-in-cuba-as-high-level-meeting-in-pentagon-sparks-military-planning-rumours-ws-l-11066218.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T06:54:43+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Donald-Trump-Cuba-Military-Action-2026-12-bc8a70d19f1321bb650617668351dde3-1200x800.jpg",
-      "summary": "पेंटागन में क्यूबा से जुड़ी हाई लेवल मीटिंग हुई है। इससे नए सैन्य ऑपरेशन की तैयारी की अटकलें बढ़ी हैं। ट्रंप ने पहले भी क्यूबा को धमकी दी थी। US Planning Operation in Cuba: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप का मन युद्ध से अब भी नहीं भरा है. पहले वेनेजुएला, ईरान और अब वो क्यूबा पर नजर गड़ाए हुए है. पहले भी क्यूबा को ट्रंप ने धमकी दी थी, लेकिन अब खबरें हैं कि पेंटागन में एक हाई लेवल मीटिंग हुई है, जिसके बाद से अटकलें तेज हैं कि कुछ बड़ा होने वाला है.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "वेनेजुएला के बाद अब क्यूबा की बारी? पेंटागन में हाईलेवल मीटिंग से हड़कंप, नए ऑपरेशन की तैयारी में",
-          "summary": "पेंटागन में क्यूबा से जुड़ी हाई लेवल मीटिंग हुई है। इससे नए सैन्य ऑपरेशन की तैयारी की अटकलें बढ़ी हैं। ट्रंप ने पहले भी क्यूबा को धमकी दी थी। US Planning Operation in Cuba: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप का मन युद्ध से अब भी नहीं भरा है. पहले वेनेजुएला, ईरान और अब वो क्यूबा पर नजर गड़ाए हुए है. पहले भी क्यूबा को ट्रंप ने धमकी दी थी, लेकिन अब खबरें हैं कि पेंटागन में एक हाई लेवल मीटिंग हुई है, जिसके बाद से अटकलें तेज हैं कि कुछ बड़ा होने वाला है.",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "क्या संयुक्त राष्ट्र रुकवा सकता है शेख हसीना की फांसी? बांस-बल्ली लिए तैयार है सरकार, कैसे होगी",
-      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-tarique-rahman-government-prepares-high-alert-on-border-ws-l-11066529.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T06:46:31+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/08/Tarique-Rahman-Sheikh-Hasina-2026-08-1ebb72e3d455b3ba5c02da3de4cf2f3e-1200x800.jpg",
-      "summary": "बांग्लादेश में तारिक रहमान सरकार ने शेख हसीना की वापसी रोकने के लिए सभी प्रवेश रास्तों पर कड़ी निगरानी बढ़ा दी है। हसीना ने 31 दिसंबर से पहले लौटने का ऐलान किया है। सरकार ने सुरक्षा बलों को हाई अलर्ट पर रखा है। Sheikh Hasina Return High Alert: बांग्लादेश में पूर्व पीएम शेख हसीना की वापसी के ऐलान के बाद तारिक रहमान सरकार पूरी तरह से अलर्ट पर है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "क्या संयुक्त राष्ट्र रुकवा सकता है शेख हसीना की फांसी? बांस-बल्ली लिए तैयार है सरकार, कैसे होगी",
-          "summary": "बांग्लादेश में तारिक रहमान सरकार ने शेख हसीना की वापसी रोकने के लिए सभी प्रवेश रास्तों पर कड़ी निगरानी बढ़ा दी है। हसीना ने 31 दिसंबर से पहले लौटने का ऐलान किया है। सरकार ने सुरक्षा बलों को हाई अलर्ट पर रखा है। Sheikh Hasina Return High Alert: बांग्लादेश में पूर्व पीएम शेख हसीना की वापसी के ऐलान के बाद तारिक रहमान सरकार पूरी तरह से अलर्ट पर है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "आसनसोल में मृतकों का आंकड़ा 42 हुआ, और धमाकों का खतरा बरकरार; केंद्र-राज्य सरकार के निर्देश क्या?",
-      "url": "https://www.amarujala.com/india-news/west-bengal-mine-death-toll-asansol-explosions-risk-central-and-state-govt-pm-modi-cm-suvendu-news-updates-2026-12-18",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T05:40:49+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/bengal-mine-blast-death-toll_d916ef8aaf85225268eeead63b544b18.gif?w=1200&dpr=1.0",
-      "summary": "आसनसोल की खदान विस्फोट में मृतकों की संख्या 42 तक पहुंच गई है। क्षेत्र में और धमाकों का खतरा बना हुआ है। केंद्र और राज्य सरकार ने स्थिति पर नज़र रखने के निर्देश जारी किए हैं। बंगाल खदान: आसनसोल में मृतकों का आंकड़ा 42 हुआ, और धमाकों का खतरा बरकरार; केंद्र-राज्य सरकार के निर्देश क्या?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आसनसोल में मृतकों का आंकड़ा 42 हुआ, और धमाकों का खतरा बरकरार; केंद्र-राज्य सरकार के निर्देश क्या?",
-          "summary": "आसनसोल की खदान विस्फोट में मृतकों की संख्या 42 तक पहुंच गई है। क्षेत्र में और धमाकों का खतरा बना हुआ है। केंद्र और राज्य सरकार ने स्थिति पर नज़र रखने के निर्देश जारी किए हैं। बंगाल खदान: आसनसोल में मृतकों का आंकड़ा 42 हुआ, और धमाकों का खतरा बरकरार; केंद्र-राज्य सरकार के निर्देश क्या?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "भारत में 50 करोड़ आए गरीबी से बाहर, पाकिस्तान में 7.2 करोड़ और गरीब हुए, बलूचिस्तान की हालत सबसे",
-      "url": "https://hindi.news18.com/world/pakistan-pakistan-vs-india-poverty-rate-balochistan-in-worst-condition-7-crore-moved-below-poverty-rate-ws-l-11066484.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T05:39:00+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-flour-2026-12-9ca952ede207a684c65fc6ef20ff1592-1200x800.jpg",
-      "summary": "वर्ल्ड बैंक की रिपोर्ट के अनुसार पाकिस्तान में 7.2 करोड़ लोग गरीबी में चले गए हैं। इसी अवधि में भारत में 50 करोड़ लोग गरीबी से बाहर आए। बलूचिस्तान की आर्थिक स्थिति सबसे खराब बनी हुई है। Pakistan Poverty Rate Increase: भारत के पड़ोसी देश पाकिस्तान में गरीबी और महंगाई से जुड़े जो ताजा आंकड़े सामने आए हैं, वो साबित करता है कि ये देश अवाम से ज्यादा जंग की तैयारी पर ध्यान देता है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भारत में 50 करोड़ आए गरीबी से बाहर, पाकिस्तान में 7.2 करोड़ और गरीब हुए, बलूचिस्तान की हालत सबसे",
-          "summary": "वर्ल्ड बैंक की रिपोर्ट के अनुसार पाकिस्तान में 7.2 करोड़ लोग गरीबी में चले गए हैं। इसी अवधि में भारत में 50 करोड़ लोग गरीबी से बाहर आए। बलूचिस्तान की आर्थिक स्थिति सबसे खराब बनी हुई है। Pakistan Poverty Rate Increase: भारत के पड़ोसी देश पाकिस्तान में गरीबी और महंगाई से जुड़े जो ताजा आंकड़े सामने आए हैं, वो साबित करता है कि ये देश अवाम से ज्यादा जंग की तैयारी पर ध्यान देता है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "ट्रंप को पूर्व खुफिया प्रमुख तुलसी गबार्ड ने घेरा, बोलीं- जनता को सच जानने का हक; और क्या कहा",
-      "url": "https://www.amarujala.com/world/public-has-right-to-know-truth-former-intelligence-official-tulsi-gabbard-corners-trump-over-epstein-files-2026-12-18",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T05:31:13+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/parava-khafaya-paramakha-talsa-gabrada_31f7dffd011da51698b5d6dbf58cb588.jpeg?w=1200&dpr=1.0",
-      "summary": "तुलसी गबार्ड ने ट्रंप से एपस्टीन फाइल्स के खुलासे की मांग की है। उन्होंने कहा कि जनता को सच जानने का अधिकार है। पूर्व खुफिया प्रमुख ने ट्रंप पर सवाल उठाए हैं। ट्रंप को पूर्व खुफिया प्रमुख तुलसी गबार्ड ने घेरा, बोलीं- जनता को सच जानने का हक; और क्या कहा।",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ट्रंप को पूर्व खुफिया प्रमुख तुलसी गबार्ड ने घेरा, बोलीं- जनता को सच जानने का हक; और क्या कहा",
-          "summary": "तुलसी गबार्ड ने ट्रंप से एपस्टीन फाइल्स के खुलासे की मांग की है। उन्होंने कहा कि जनता को सच जानने का अधिकार है। पूर्व खुफिया प्रमुख ने ट्रंप पर सवाल उठाए हैं। ट्रंप को पूर्व खुफिया प्रमुख तुलसी गबार्ड ने घेरा, बोलीं- जनता को सच जानने का हक; और क्या कहा।",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "शाह के मंत्र से बदलेगी भाजपा की रणनीति, बूथों पर जातीय गोलबंदी की तैयारी; पीडीए की काट में जुटी",
-      "url": "https://www.amarujala.com/lucknow/up-elections-bjp-s-strategy-to-shift-following-shah-s-directive-preparations-underway-for-caste-based-mobili-2026-12-18",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T05:24:25+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/shaha-ka-matara-sa-bthalga-bhajapa-ka-ranaenata_4810800158af24ae39d4ae9f0c583c6a.jpeg?w=1200&dpr=1.0",
-      "summary": "भाजपा ने 2027 विधानसभा चुनाव के लिए बूथ स्तर पर नई रणनीति तैयार की है। अमित शाह के सुझाव पर हर बूथ में सौ नए वोट जुड़ाने का लक्ष्य रखा गया है। जातीय संपर्क बढ़ाने पर विशेष जोर दिया जा रहा है। अमित शाह के सुझावों के मुताबिक हर बूथ पर सौ नए वोट जोड़ने, जातीय संपर्क बढ़ाने और नाराज वर्गों को मनाने पर जोर रहेगा।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शाह के मंत्र से बदलेगी भाजपा की रणनीति, बूथों पर जातीय गोलबंदी की तैयारी; पीडीए की काट में जुटी",
-          "summary": "भाजपा ने 2027 विधानसभा चुनाव के लिए बूथ स्तर पर नई रणनीति तैयार की है। अमित शाह के सुझाव पर हर बूथ में सौ नए वोट जुड़ाने का लक्ष्य रखा गया है। जातीय संपर्क बढ़ाने पर विशेष जोर दिया जा रहा है। अमित शाह के सुझावों के मुताबिक हर बूथ पर सौ नए वोट जोड़ने, जातीय संपर्क बढ़ाने और नाराज वर्गों को मनाने पर जोर रहेगा।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज, अदालत के नए फैसले में क्या?",
-      "url": "https://www.amarujala.com/india-news/supreme-court-sambhal-mosque-dispute-survey-commissioner-action-trial-court-instructions-hindi-news-updates-2026-12-18",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T05:22:44+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/supreme-court_c1c07a66e9f9854fdfecda877512c126.jpeg?w=1200&dpr=1.0",
-      "summary": "सुप्रीम कोर्ट ने संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज कर दी। अदालत ने मौजूदा प्रक्रिया को जारी रखने का निर्देश दिया। इस फैसले से स्थिति का आगे का रास्ता स्पष्ट नहीं हुआ। सुप्रीम कोर्ट: संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज, अदालत के नए फैसले में क्या?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज, अदालत के नए फैसले में क्या?",
-          "summary": "सुप्रीम कोर्ट ने संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज कर दी। अदालत ने मौजूदा प्रक्रिया को जारी रखने का निर्देश दिया। इस फैसले से स्थिति का आगे का रास्ता स्पष्ट नहीं हुआ। सुप्रीम कोर्ट: संभल मस्जिद विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज, अदालत के नए फैसले में क्या?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "मजदूर के बेटे का कमाल, हिंदी मीडियम से पढ़कर IIT में गोल्ड मेडल, अमेरिका से कर रहे PhD",
-      "url": "https://hindi.news18.com/news/career/education-migrant-worker-son-rahul-kumar-iit-roorkee-gold-medallist-university-of-utah-phd-success-story-11066158.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T05:06:26+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Rahul-Kumar-IIT-Roorkee-Success-Story-2026-12-4cc6de8f3abda29f8abc43969754e09c-1200x800.jpg",
-      "summary": "नालंदा के मजदूर के बेटे राहुल कुमार ने हिंदी मीडियम से पढ़कर आईआईटी रुड़की से गोल्ड मेडल जीता। अब वह अमेरिका की यूनिवर्सिटी ऑफ यूटा में पीएचडी कर रहे हैं। उन्होंने भाषा और गरीबी के बाधाओं को पार किया। प्रवासी मजदूर के बेटे राहुल कुमार ने गरीबी, बीमारी और भाषा के तानों को मात देकर आईआईटी रुड़की से गोल्ड मेडल जीता.",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "मजदूर के बेटे का कमाल, हिंदी मीडियम से पढ़कर IIT में गोल्ड मेडल, अमेरिका से कर रहे PhD",
-          "summary": "नालंदा के मजदूर के बेटे राहुल कुमार ने हिंदी मीडियम से पढ़कर आईआईटी रुड़की से गोल्ड मेडल जीता। अब वह अमेरिका की यूनिवर्सिटी ऑफ यूटा में पीएचडी कर रहे हैं। उन्होंने भाषा और गरीबी के बाधाओं को पार किया। प्रवासी मजदूर के बेटे राहुल कुमार ने गरीबी, बीमारी और भाषा के तानों को मात देकर आईआईटी रुड़की से गोल्ड मेडल जीता.",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "पुलिस का घेराव करने गए आवामी लीग समर्थक, 15 घायल; शेख हसीना की वापसी से पहले तनाव क्यों?",
-      "url": "https://www.amarujala.com/world/15-people-injured-in-clashes-in-bangladesh-ahead-of-sheikh-hasina-planned-return-what-is-new-update-2026-12-18",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T03:58:30+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/shakha-hasana-bgalthasha-ka-parava-paema_cf89bd6ec3b6bcc25645aaf1ece870de.jpeg?w=1200&dpr=1.0",
-      "summary": "बांग्लादेश में पुलिस के घेराव के दौरान आवामी लीग समर्थकों के साथ झड़प हुई। इसमें 15 लोग घायल हुए। शेख हसीना की वापसी से पहले देश में तनाव बढ़ गया है। स्थिति अब अस्थिर हो गई है। पुलिस का घेराव करने गए आवामी लीग समर्थक, 15 घायल; शेख हसीना की वापसी से पहले तनाव क्यों?",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पुलिस का घेराव करने गए आवामी लीग समर्थक, 15 घायल; शेख हसीना की वापसी से पहले तनाव क्यों?",
-          "summary": "बांग्लादेश में पुलिस के घेराव के दौरान आवामी लीग समर्थकों के साथ झड़प हुई। इसमें 15 लोग घायल हुए। शेख हसीना की वापसी से पहले देश में तनाव बढ़ गया है। स्थिति अब अस्थिर हो गई है। पुलिस का घेराव करने गए आवामी लीग समर्थक, 15 घायल; शेख हसीना की वापसी से पहले तनाव क्यों?",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "'गंगाजल' लेने भारत आएंगे तारिक रहमान? बांग्लादेशी विदेश मंत्री सेट कर रहे फील्डिंग, तारीख तय नहीं",
-      "url": "https://hindi.news18.com/world/south-asia-bangladesh-pm-tarique-rahman-eying-india-visit-after-30-year-ganga-water-treaty-expires-11066080.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T03:03:11+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/10/tarique-rahman-5-2026-10-25ea84c9226ea0323885cc8cd44f9eb7-1200x800.jpg",
-      "summary": "बांग्लादेश विदेश मंत्री हुमायूं कबीर भारत से गंगा जल संधि पर बातचीत कर रहे हैं। प्रधानमंत्री तारिक रहमान का भारत आने की संभावना है। मौजूदा संधि का समय समाप्त हो चुका है। Tarique Rahman India Visit: भारत और बांग्लादेश के बीच 30 साल की गंगा जल संधि को एक्सपायर हुए एक हफ्ता हो चुका है. इसी बीच खबरें हैं कि बांग्लादेशी विदेश मंत्री हुमायूं कबीर भारत के साथ बातचीत कर रहे हैं और जल्द ही बांग्लादेश प्रधानमंत्री इस मुद्दे पर बातचीत के लिए भारत भी आ सकते हैं.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'गंगाजल' लेने भारत आएंगे तारिक रहमान? बांग्लादेशी विदेश मंत्री सेट कर रहे फील्डिंग, तारीख तय नहीं",
-          "summary": "बांग्लादेश विदेश मंत्री हुमायूं कबीर भारत से गंगा जल संधि पर बातचीत कर रहे हैं। प्रधानमंत्री तारिक रहमान का भारत आने की संभावना है। मौजूदा संधि का समय समाप्त हो चुका है। Tarique Rahman India Visit: भारत और बांग्लादेश के बीच 30 साल की गंगा जल संधि को एक्सपायर हुए एक हफ्ता हो चुका है. इसी बीच खबरें हैं कि बांग्लादेशी विदेश मंत्री हुमायूं कबीर भारत के साथ बातचीत कर रहे हैं और जल्द ही बांग्लादेश प्रधानमंत्री इस मुद्दे पर बातचीत के लिए भारत भी आ सकते हैं.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "प्रवासियों के लिए खुशखबरी, ट्रंप प्रशासन को अमेरिकी अदालत ने दिया झटका, इमिग्रेशन अपील के नए नियमों",
-      "url": "https://hindi.news18.com/world/america-us-courts-blocks-trump-administration-immigration-appeal-new-rules-good-news-for-migrants-ws-l-11065814.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T02:21:08+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/donald-trumpnews-2026-12-ac86b38874a452998a70bd9cfc2cb27d-1200x800.jpg",
-      "summary": "अमेरिकी अदालत ने ट्रंप प्रशासन के नए इमिग्रेशन अपील नियमों पर रोक लगा दी। इससे प्रवासियों को देश छोड़ने के आदेश के खिलाफ अपील करने के लिए 10 दिन की कठोर समय सीमा से राहत मिली है। US Court Blocks Trump Immigration Appeal Rules: अमेरिका में उन प्रवासियों के लिए राहत की खबर है, जिनके सिर पर देश से निकाले जाने का खतरा मंडरा रहा था.",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "प्रवासियों के लिए खुशखबरी, ट्रंप प्रशासन को अमेरिकी अदालत ने दिया झटका, इमिग्रेशन अपील के नए नियमों",
-          "summary": "अमेरिकी अदालत ने ट्रंप प्रशासन के नए इमिग्रेशन अपील नियमों पर रोक लगा दी। इससे प्रवासियों को देश छोड़ने के आदेश के खिलाफ अपील करने के लिए 10 दिन की कठोर समय सीमा से राहत मिली है। US Court Blocks Trump Immigration Appeal Rules: अमेरिका में उन प्रवासियों के लिए राहत की खबर है, जिनके सिर पर देश से निकाले जाने का खतरा मंडरा रहा था.",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "एक ही ब्लड टेस्ट से 100 तरह के कैंसर की होगी पहचान, दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर",
-      "url": "https://www.amarujala.com/world/100-types-of-cancer-to-be-identified-through-blood-test-world-s-1st-multi-cancer-detection-test-approved-2026-12-18",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T02:19:09+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/1_65f2d95bf8dacfd8df9c3b8e14a4c33c.jpeg?w=1200&dpr=1.0",
-      "summary": "दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर हुआ है। यह एक ही ब्लड टेस्ट के जरिए 100 तरह के कैंसर की पहचान करने में सक्षम है। एक ही ब्लड टेस्ट से 100 तरह के कैंसर की होगी पहचान, दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "एक ही ब्लड टेस्ट से 100 तरह के कैंसर की होगी पहचान, दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर",
-          "summary": "दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर हुआ है। यह एक ही ब्लड टेस्ट के जरिए 100 तरह के कैंसर की पहचान करने में सक्षम है। एक ही ब्लड टेस्ट से 100 तरह के कैंसर की होगी पहचान, दुनिया का पहला मल्टी कैंसर डिटेक्शन टेस्ट मंजूर।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "अमेरिकी नाकेबंदी के जवाब में ईरानी सेना ने तेज़ किए हमले, तेल के 8 जहाजों को बनाया निशाना",
-      "url": "https://www.patrika.com/world-news/iran-hits-8-oil-tankers-in-retaliation-for-the-us-blockade-21242059",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-18T02:13:28+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/oil-tanker-explosion-in-gulf.webp",
-      "summary": "अमेरिकी नाकेबंदी के जवाब में ईरानी सेना ने हमले तेज किए। उसने तेल के आठ जहाजों को निशाना बनाया। ईरान (Iran) और अमेरिका (United States of America) के बीच तनाव कम होने का नाम नहीं ले रहा है। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप (Donald Trump) एक बार फिर ईरान पर हमले शुरू करने के बारे में विचार कर रहे हैं। वहीँ ईरान की तरफ से भी साफ कर दिया गया है कि वो अमेरिका के दबाव के आगे नहीं झुकेगा।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "अमेरिकी नाकेबंदी के जवाब में ईरानी सेना ने तेज़ किए हमले, तेल के 8 जहाजों को बनाया निशाना",
-          "summary": "अमेरिकी नाकेबंदी के जवाब में ईरानी सेना ने हमले तेज किए। उसने तेल के आठ जहाजों को निशाना बनाया। ईरान (Iran) और अमेरिका (United States of America) के बीच तनाव कम होने का नाम नहीं ले रहा है। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप (Donald Trump) एक बार फिर ईरान पर हमले शुरू करने के बारे में विचार कर रहे हैं। वहीँ ईरान की तरफ से भी साफ कर दिया गया है कि वो अमेरिका के दबाव के आगे नहीं झुकेगा।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "कॉलेजों में घट रहा छात्रों का संवाद; अकेलेपन और मानसिक समस्याओं में घिर रहे विद्यार्थी?",
-      "url": "https://www.amarujala.com/world/ai-use-reduces-student-interaction-in-us-colleges-raises-concerns-over-loneliness-and-mental-health-2026-12-18",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T02:08:28+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/catabta-ka-cakakara-ma-thasata-sa-thara-hae-chhatara_0482c9a067829900f05a55d7d7307c49.jpeg?w=1200&dpr=1.0",
-      "summary": "कॉलेजों में एआई के बढ़ते इस्तेमाल से छात्रों के बीच सामाजिक संवाद में गिरावट दर्ज की गई है। इस बदलाव से विद्यार्थियों में अकेलेपन और मानसिक स्वास्थ्य संबंधी समस्याओं में उल्लेखनीय वृद्धि देखी जा रही है। एआई का बढ़ता इस्तेमाल: कॉलेजों में घट रहा छात्रों का संवाद; अकेलेपन और मानसिक समस्याओं में घिर रहे विद्यार्थी?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कॉलेजों में घट रहा छात्रों का संवाद; अकेलेपन और मानसिक समस्याओं में घिर रहे विद्यार्थी?",
-          "summary": "कॉलेजों में एआई के बढ़ते इस्तेमाल से छात्रों के बीच सामाजिक संवाद में गिरावट दर्ज की गई है। इस बदलाव से विद्यार्थियों में अकेलेपन और मानसिक स्वास्थ्य संबंधी समस्याओं में उल्लेखनीय वृद्धि देखी जा रही है। एआई का बढ़ता इस्तेमाल: कॉलेजों में घट रहा छात्रों का संवाद; अकेलेपन और मानसिक समस्याओं में घिर रहे विद्यार्थी?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "ईरान ने 24 घंटे में उड़ाए 8 तेल टैंकर, 10 महीने का सबसे बड़ा हमला, अमेरिकी नाकेबंदी फुस्स, हाथ से",
-      "url": "https://hindi.news18.com/world/middle-east-iran-hit-record-8-tanker-in-single-day-since-war-begins-how-trump-is-loosing-the-grip-from-hormuz-ws-l-11065931.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T02:00:08+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/10/hormuz-attack-1-2026-10-967cd9ebf2b1bb1608e1ff6fc16c8e2f-1200x800.jpg",
-      "summary": "ईरान ने एक ही दिन में आठ तेल टैंकरों पर हमला कर दिया। यह पिछले दस महीनों में सबसे बड़ा एकदिनिक हमला है। इस घटना ने अमेरिकी नाकेबंदी को चुनौती दी है। Iran Hits 8 Tankers in Single Day: ईरान-अमेरिका के युद्ध में पिछले 10 महीनों में ऐसा कभी नहीं हुआ कि एक ही दिन में ईरान ने 8-8 तेल टैंकर ठोक दिए हैं.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ईरान ने 24 घंटे में उड़ाए 8 तेल टैंकर, 10 महीने का सबसे बड़ा हमला, अमेरिकी नाकेबंदी फुस्स, हाथ से",
-          "summary": "ईरान ने एक ही दिन में आठ तेल टैंकरों पर हमला कर दिया। यह पिछले दस महीनों में सबसे बड़ा एकदिनिक हमला है। इस घटना ने अमेरिकी नाकेबंदी को चुनौती दी है। Iran Hits 8 Tankers in Single Day: ईरान-अमेरिका के युद्ध में पिछले 10 महीनों में ऐसा कभी नहीं हुआ कि एक ही दिन में ईरान ने 8-8 तेल टैंकर ठोक दिए हैं.",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "'संविधान की रक्षा करना मेरा कर्तव्य': वीटो खारिज होने पर भड़के राष्ट्रपति ट्रंप, कानून को बताया",
-      "url": "https://www.amarujala.com/world/what-i-do-have-to-do-is-protect-the-constitution-trump-after-congress-overrides-epstein-files-bill-veto-2026-12-18",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T01:25:11+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/what-i-do-have-to-do-is-protect-the-constitution-trump-after-congress-overrides-epstein-files-bil_6cf3ed70c43d217f33f338356b22e049.jpeg?w=1200&dpr=1.0",
-      "summary": "अमेरिकी कांग्रेस ने एपस्टीन फाइल्स बिल पर ट्रंप के वीटो को खारिज कर दिया। ट्रंप ने कानून को असंवैधानिक बताया और संविधान की रक्षा को अपना कर्तव्य बताया। इस घटनाक्रम ने राजनीतिक तनाव को और बढ़ा दिया है। 'संविधान की रक्षा करना मेरा कर्तव्य': वीटो खारिज होने पर भड़के राष्ट्रपति ट्रंप, कानून को बताया।",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'संविधान की रक्षा करना मेरा कर्तव्य': वीटो खारिज होने पर भड़के राष्ट्रपति ट्रंप, कानून को बताया",
-          "summary": "अमेरिकी कांग्रेस ने एपस्टीन फाइल्स बिल पर ट्रंप के वीटो को खारिज कर दिया। ट्रंप ने कानून को असंवैधानिक बताया और संविधान की रक्षा को अपना कर्तव्य बताया। इस घटनाक्रम ने राजनीतिक तनाव को और बढ़ा दिया है। 'संविधान की रक्षा करना मेरा कर्तव्य': वीटो खारिज होने पर भड़के राष्ट्रपति ट्रंप, कानून को बताया।",
-          "region": "अमेरिका"
         }
       }
     }

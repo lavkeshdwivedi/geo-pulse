@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 18, 2026 14:27 IST
+**Updated:** December 18, 2026 21:01 IST
 
 ---
 
@@ -11,12 +11,6 @@
 <!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
-
-### [United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon](https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece)
-*The Hindu (International)* - Dec 18, 12:39 IST (iso: 2026-12-18T07:09:11+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/6gfyfx/article71830194.ece/alternates/LANDSCAPE_1200/Lebanon_Peacekeeping_Force_91663.jpg -->
-
-The United Nations will vote to begin drawing down the UN Interim Force in Lebanon on December 31. The resolution allows the force to escort humanitarian convoys and assist Lebanese armed forces during the transition. This marks a shift for the nearly 50-year-old mission. The resolution would enable the peacekeeping force, known as the UN Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the drawdown that is set to begin Dec.
 
 ### [Iran war drone losses drive costly MQ-9 reboot amid Taiwan shift](https://asiatimes.com/2026/12/iran-war-drone-losses-drive-costly-mq-9-reboot-amid-taiwan-shift/)
 *Asia Times* - Dec 17, 18:03 IST (iso: 2026-12-17T12:33:17+00:00)
@@ -42,25 +36,43 @@ The UN Security Council meets to discuss the force monitoring the Israel-Syria c
 
 RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned Europe, the Caucasus, and the Gulf. The pattern suggests a Kremlin-backed sanctions evasion scheme. The aircraft moved assets and people across multiple jurisdictions. RFE/RL tracked a number of Gulfstream private jets flying around Europe, the Caucasus, and the Gulf region over the past several years. One in particular appears to be closely tied to Russian oligarch and Putin confidant Roman Abramovich.
 
+### [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
+*The Guardian* - Dec 15, 10:30 IST (iso: 2026-12-15T05:00:12+00:00)
+<!-- image: https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b -->
+
+Physicians for Human Rights reported over 90,000 sexual violence cases in the Democratic Republic of Congo in 2025. The organization noted a surge in mass rapes and attacks on medical clinics. Survivors face significant barriers in accessing care and support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.
+
 ---
 
 ## Asia-Pacific
 
-### [The twin trials dragging down a Filipino political dynasty](https://www.channelnewsasia.com/asia/philippines-rodrigo-sara-duterte-impeachment-icc-trial-6725086)
-*Channel News Asia* - Dec 18, 12:00 IST (iso: 2026-12-18T06:30:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--pkYyITZI--/c_crop,h_1125,w_2000,x_0,y_55/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/2026-12-17t092734z_2018743699_rc294bao0lr3_rtrmadp_3_philippines-politics-conviction.JPG?itok=eXaaj3Oj -->
+### [China guarded on India's trade pacts with U.S., EU, Canada; state media sees supply-chain ambitions](https://www.thehindu.com/news/international/china-guarded-on-indias-trade-pacts-with-us-eu-canada-state-media-sees-supply-chain-ambitions/article71831388.ece)
+*The Hindu (International)* - Dec 18, 18:47 IST (iso: 2026-12-18T13:17:49+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/as8ofv/article71831426.ece/alternates/LANDSCAPE_1200/2025-06-17T102048Z_1368458796_RC2V4CANZNRE_RTRMADP_3_IRAN-NUCLEAR-CHINA-EMBASSY.JPG -->
 
-Sara Duterte’s removal deepens political uncertainty in the Philippines. The country faces a slowing economy, a public funds corruption scandal, and rising hostility with Beijing in the South China Sea. The twin trials now drag down the political dynasty. Sara Duterte’s removal brings a new phase of political uncertainty to a country that is already struggling with a slowing economy, a corruption scandal involving public funds and hostility with Beijing in the South China Sea.
+Beijing watches India's new trade deals with the U. S., EU, and Canada. State media notes potential supply chain shifts. Indian manufacturers may reduce reliance on Chinese imports. This could alter regional economic dynamics. No official Chinese response has been issued yet. Although China has not explicitly commented on India's trade agreements with top economies, observers say Beijing may closely watch their potential impact on its economic interests, particularly if Indian manufacturers gradually diversify their supply chains and reduce dependence on Chinese imports.
 
-### [India coal mine blast kills 42, few hopes left for trapped workers](https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-42-hopes-fade-trapped-workers-6724976)
-*Channel News Asia* - Dec 18, 12:00 IST (iso: 2026-12-18T06:30:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--wO-Fu3l0--/c_crop,h_449,w_799,x_1,y_88/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T051545Z_2_LYNXNPEMBH0BU_RTROPTP_3_INDIA-BLAST-MINE.JPG?itok=LsTIlhfN -->
+### [Japan’s new PM commits to higher defence spend, ties with India, Quad](https://www.thehindu.com/news/international/japans-new-pm-commits-to-higher-defence-spend-ties-with-india-quad/article70198094.ece)
+*The Hindu (International)* - Dec 18, 17:27 IST (iso: 2026-12-18T11:57:58+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/mtvztf/article70199464.ece/alternates/LANDSCAPE_1200/2025-10-24T050712Z_1024294321_RC25IHA39WP6_RTRMADP_3_JAPAN-POLITICS.JPG -->
 
-A coal mine blast in India killed 42 people. Rescuers face lethal carbon monoxide and methane gases in the final passage. The risk of further explosions and fires leaves few hopes for the trapped workers. The final stretch of the passage into the mine is proving challenging for rescuers to cross because of lethal gases such as carbon monoxide and methane, as well as the risk of further explosions and fires, authorities said.
+Prime Minister Sanae Takaichi pledged increased defense spending. She emphasized strengthening the Japan-India partnership. Tokyo views India as crucial for a free and open Indo-Pacific. The Quad remains a central pillar of Japanese foreign policy. Sanae Takaichi said she ‘looks forward’ to promoting the Japan-India Strategic and Global Partnership; ‘in order to promote the main pillar of Tokyo’s diplomacy, a Free and Open Indo-Pacific, India is a crucial partner,’ says an Assistant Minister.
+
+### [Record rainfall in Florida and snowfall in China after earthquake cause chaos](https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake)
+*The Guardian* - Dec 18, 16:47 IST (iso: 2026-12-18T11:17:06+00:00)
+<!-- image: https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=97d6bb4d7b5a90ec95e6c08a75a71644 -->
+
+Tornadoes and heavy rain hit Florida. Gansu province in China faced blizzards after an earthquake. Displaced residents struggled with severe weather. The National Weather Service issued multiple severe thunderstorm and tornado warnings across the state. Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced peopleA big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly aff.
+
+### [RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles)
+*The Guardian* - Dec 18, 16:30 IST (iso: 2026-12-18T11:00:06+00:00)
+<!-- image: https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=47af7a24c369f5a67c6540e1e041bfa5 -->
+
+RFK Jr. visited Samoa in 2019 for vaccine research. Senate investigators are reviewing his testimony. Records show he framed a local tragedy as a natural experiment. The trip involved questionable scientific methods. His actions are under formal scrutiny. Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went thereRobert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with sc.
 
 ### [US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan](https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate)
 *The Guardian* - Dec 18, 09:03 IST (iso: 2026-12-18T03:33:59+00:00)
-<!-- image: https://i.guim.co.uk/img/media/86680c4249b667ca7b33d93262604760372b43a8/229_0_1554_1244/master/1554.jpg?width=140&quality=85&auto=format&fit=max&s=dbf6fcda120e5efa9d29d861f5c8b106 -->
+<!-- image: https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/392_97_3608_2887/master/3608.jpg?width=140&quality=85&auto=format&fit=max&s=502cd84c636589397070a33e1c84849b -->
 
 The US called China’s account of a Trump-Xi conversation inaccurate. Beijing claimed Trump told Xi the US does not support Taiwan’s leader’s views. The comments follow a dinner in Miami and are likely to irritate Beijing. Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leaderThe US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as.
 
@@ -82,37 +94,21 @@ Trump and Xi Jinping met for dinner at a Florida golf resort after the G-20 summ
 
 AI data centers are moving from Singapore, Tokyo, and Seoul to secondary cities. Power grid caps and water restrictions block expansion in major financial hubs. Cloud giants and sovereign funds are seeking spare baseload electricity in heavy-industrial ports. New artificial intelligence data centers are hitting physical limits in Asia’s premier financial capitals. Blocked by capped power grids, water restrictions and local permitting freezes in cities such as Singapore, Tokyo and Seoul, cloud giants and sovereign funds are retreating to heavy-industrial ports and peripheral islands where spare baseload electricity still exists.
 
-### [New Zealanders advised to stockpile essentials amid wave of cyber-attacks](https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks)
-*The Guardian* - Dec 16, 07:20 IST (iso: 2026-12-16T01:50:29+00:00)
-<!-- image: https://i.guim.co.uk/img/media/ad0f5911d0fc5b1c359167d9056135826a1bdf2b/575_0_4080_3266/master/4080.jpg?width=140&quality=85&auto=format&fit=max&s=40c565b47417b1992937af10f1b0cb46 -->
-
-New Zealand issued its first government advisory urging citizens to stockpile three days of essentials. The warning follows a surge in cyber-attacks on local businesses and services. The central bank also advised the public to prepare for potential digital disruptions. First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globeNew Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public.
-
----
-
-## Americas
-
-### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
-*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
-
-Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
-
-### [Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO](https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship)
-*The Guardian* - Dec 17, 22:08 IST (iso: 2026-12-17T16:38:44+00:00)
-<!-- image: https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608 -->
-
-Canadian Prime Minister Mark Carney received a C$100 fine for failing to disclose his friendship with a Telesat executive. The satellite firm secured a major Arctic contract with the government. Carney maintained he had no role in the decision. Opposition leaders dismissed the penalty as trivial. Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company.
-
 ---
 
 ## Europe & Russia
 
-### [Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid](https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid)
-*The Guardian* - Dec 17, 20:39 IST (iso: 2026-12-17T15:09:39+00:00)
-<!-- image: https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc -->
+### [Japan announces record defence spending as it tells citizens to prepare for conflict](https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict)
+*The Guardian* - Dec 18, 15:44 IST (iso: 2026-12-18T10:14:12+00:00)
+<!-- image: https://i.guim.co.uk/img/media/e689158a6a7a041a11675180d58a839ca6294f94/86_0_4846_3878/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=4ff91d1a7eaf4d4564625efae0af70eb -->
 
-The Philippine Senate convicted Vice President Sara Duterte of accumulating unexplained wealth. The 15 to 5 vote removes her from office and bars her 2028 presidential bid. Thousands of riot police deployed to manage opposing crowds gathered for the verdict. Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo DutertePhilippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20.
+Japan announced its largest military buildup since World War II. The new security plan cites China as the greatest strategic challenge. Officials told citizens to prepare for long-term conflict. Rising tensions over the Taiwan Strait drove the spending increase. New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan StraitJapan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and renewed Chinese pressure on Taiwan fuelling the country’s biggest military buildup since the end of the second world war. The.
+
+### [Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker](https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html)
+*Radio Free Europe / Liberty* - Dec 18, 15:31 IST (iso: 2026-12-18T10:01:37+00:00)
+<!-- image: https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg -->
+
+Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.
 
 ### ['Will I Make It?' For Zaporizhzhya Residents, Public Transport Now Carries Risk Of Russian Strikes](https://www.rferl.org/a/ukraine-war-zaporizhzhya-transport-bus-russian-strikes/33922581.html)
 *Radio Free Europe / Liberty* - Dec 17, 16:24 IST (iso: 2026-12-17T10:54:03+00:00)
@@ -144,17 +140,21 @@ An explosion hit the Prva Iskra factory in Serbia, a key European explosives pro
 
 UN human rights UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’. As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.
 
-### [At Least 9 Killed In Russian Missile Strikes On Ukraine Amid Major POW Swap](https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html)
-*Radio Free Europe / Liberty* - Dec 16, 12:49 IST (iso: 2026-12-16T07:19:49+00:00)
-<!-- image: https://gdb.rferl.org/305b0ba4-a36a-43cf-af5f-449aea17f29b_cx0_cy10_cw0_w1200_h630.jpg -->
+---
 
-A Russian ballistic missile struck Kyiv, killing at least seven people and injuring twenty others. Four children were among the wounded. The attack occurred while both nations completed their largest prisoner exchange since the full-scale invasion began. Moscow's ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was described as the largest prisoner exchange since the start of Russia's full-scale invasion.
+## Americas
 
-### [500 Ukrainian POWs Return Home In Major Prisoner Exchange](https://www.rferl.org/a/ukraine-russia-prisoner-exchange/33920544.html)
-*Radio Free Europe / Liberty* - Dec 16, 02:48 IST (iso: 2026-12-15T21:18:04+00:00)
-<!-- image: https://gdb.rferl.org/ab35a2fe-db2d-42db-8bc6-08df3ee82709_w1200_h630.jpg -->
+### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
+*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
+<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
 
-Five hundred Ukrainian prisoners of war returned home on December 15. An equal number of Russian detainees were released simultaneously. This marks the largest prisoner exchange of the conflict. Some Ukrainian captives had been held for over four years. Additional releases are expected this week. A group of freed prisoners, some of whom were imprisoned for more than four years, returned to Ukrainian soil on December 15.
+Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
+
+### [Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO](https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship)
+*The Guardian* - Dec 17, 22:08 IST (iso: 2026-12-17T16:38:44+00:00)
+<!-- image: https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608 -->
+
+Canadian Prime Minister Mark Carney received a C$100 fine for failing to disclose his friendship with a Telesat executive. The satellite firm secured a major Arctic contract with the government. Carney maintained he had no role in the decision. Opposition leaders dismissed the penalty as trivial. Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company.
 
 ---
 
