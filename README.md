@@ -49,13 +49,13 @@ Hourly geopolitics news aggregation. Smart update detection so it only publishes
 <!-- README-AUTO-STATUS:START -->
 ## Project Status (auto-updated)
 
-- Last newsletter build: 2026-12-18 20:12 UTC
+- Last newsletter build: 2026-12-18 23:59 UTC
 - Stories published on homepage: 50
-- Unique stories found this run: 278
-- Latest archive file: 2026-12-18-20.md
-- Total archived editions: 2456
+- Unique stories found this run: 254
+- Latest archive file: 2026-12-19-00.md
+- Total archived editions: 2457
 - Configured schedule (cron): `0 * * * *`
-- README status last synced: 2026-12-18 20:14 UTC
+- README status last synced: 2026-12-19 00:02 UTC
 <!-- README-AUTO-STATUS:END -->
 
 ## Configuration

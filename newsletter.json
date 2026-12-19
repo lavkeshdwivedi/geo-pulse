@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T20:12:32.232546+00:00",
+  "generated_at": "2026-12-18T23:59:15.070568+00:00",
   "article_count": 50,
-  "total_unique_count": 278,
+  "total_unique_count": 254,
   "digest": {
-    "en": "Japan’s record defence budget signals a hard pivot toward conflict readiness. Meanwhile, Peru’s El Niño floods and Iran’s disputed protest death tolls expose fragile state control. These diverging crises test how governments manage both external threats and internal unrest.",
-    "hi": "चीन के ताइजिंग-6 सैटेलाइट ने अंतरिक्ष में सबसे बड़ा छाता तैनात करके रात और बादलों के बीच निगरानी की क्षमता का नया मानक स्थापित किया है। इसी वक्त हिंद महासागर में भारतीय नौसेना ने पाकिस्तानी नागरिकों को गिरफ्तार करके 540 करोड़ रुपये की ड्रग्स जब्त की है।"
+    "en": "The UN votes to shrink its Lebanon peacekeeping force while families dispute Iran’s official death toll from the protest crackdown. Meanwhile, a hawkish Fed turn pressures Indonesia, Japan, and the Philippines, and a Sentinel ICBM cost surge tests deterrence in a tripolar nuclear era.",
+    "hi": "दिल्ली के तापमान में गिरावट और उत्तर भारत में बर्फबारी सर्दी को गहरा रही है। इसी बीच अमेरिका में बर्फीले तूफान से बारह हजार घरों की बिजली चली गई। ईरान ने मिनाब हमले की अमेरिकी जांच की मांग भी रखी है।"
   },
   "articles": [
     {
@@ -15,6 +15,18 @@
       "published_at": "Jueves, Diciembre 3, 2026 - 15:58",
       "image_url": "https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "summary": "Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+      "url": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-18T20:42:47+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/6gfyfx/article71830194.ece/alternates/LANDSCAPE_1200/Lebanon_Peacekeeping_Force_91663.jpg",
+      "summary": "The United Nations will vote to begin drawing down the UN Interim Force in Lebanon on December 31. The resolution allows the force to escort humanitarian convoys and assist Lebanese armed forces during the transition period. The resolution would enable the peacekeeping force, known as the UN Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the drawdown that is set to begin Dec.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -68,6 +80,18 @@
       "translations": {}
     },
     {
+      "title": "Indonesia, Japan, Philippines paying price for hawkish Fed turn",
+      "url": "https://asiatimes.com/2026/12/indonesia-not-alone-in-paying-the-price-for-the-hawkish-fed-turn/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-18T15:20:19+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/US-Federal-Reserve-US-Fed-US-Flag.jpg",
+      "summary": "Bank Indonesia raised interest rates for the second consecutive month to defend the rupiah. The Federal Reserve’s hawkish stance strengthened the dollar, pushing the Indonesian currency to record lows. TOKYO – Bank Indonesia just raised rates for the second month running, and inflation isn’t the reason. The pressure is coming from Washington. The Federal Reserve’s hawkish turn has strengthened the dollar and squeezed emerging-market currencies, pushing the rupiah to record lows.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
       "title": "Sentinel ICBM cost surge tests deterrence in tripolar nuclear era",
       "url": "https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/",
       "source": "Asia Times",
@@ -80,18 +104,6 @@
       "translations": {}
     },
     {
-      "title": "China guarded on India's trade pacts with U.S., EU, Canada; state media sees supply-chain ambitions",
-      "url": "https://www.thehindu.com/news/international/china-guarded-on-indias-trade-pacts-with-us-eu-canada-state-media-sees-supply-chain-ambitions/article71831388.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-18T13:17:49+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/as8ofv/article71831426.ece/alternates/LANDSCAPE_1200/2025-06-17T102048Z_1368458796_RC2V4CANZNRE_RTRMADP_3_IRAN-NUCLEAR-CHINA-EMBASSY.JPG",
-      "summary": "Beijing watches India's new trade deals with the U. S., EU, and Canada. State media notes potential supply chain shifts. Indian manufacturers may reduce reliance on Chinese imports. This could alter regional economic dynamics. No official Chinese response has been issued yet. Although China has not explicitly commented on India's trade agreements with top economies, observers say Beijing may closely watch their potential impact on its economic interests, particularly if Indian manufacturers gradually diversify their supply chains and reduce dependence on Chinese imports.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "‘More and more children are going to die’ as clinics close",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
       "source": "UN News",
@@ -100,6 +112,18 @@
       "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg",
       "summary": "UNICEF warned on 18 December that funding cuts will close health centres across Afghanistan, increasing child mortality. The agency said a record one million children received treatment for acute malnutrition this year, but the closures will reverse gains and leave many without care. More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
       "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image770x420cropped.jpg",
+      "summary": "Secretary-General António Guterres urged Member States to sustain United Nations reform efforts. He warned that the organization cannot allow successive crises to dictate its future as he presents his final progress report. As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+      "region": "Global / Multilateral",
       "language": "en",
       "translations": {}
     },
@@ -164,18 +188,6 @@
       "translations": {}
     },
     {
-      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-      "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-17T16:38:44+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608",
-      "summary": "Canadian Prime Minister Mark Carney received a C$100 fine for failing to disclose his friendship with a Telesat executive. The satellite firm secured a major Arctic contract with the government. Carney maintained he had no role in the decision. Opposition leaders dismissed the penalty as trivial. Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decisionMark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company.",
-      "region": "Americas",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Hong Kong twin education shocks reveal region-wide tech-risk gap",
       "url": "https://asiatimes.com/2026/12/hong-kong-twin-education-shocks-reveal-region-wide-tech-risk-gap/",
       "source": "Asia Times",
@@ -200,18 +212,6 @@
       "translations": {}
     },
     {
-      "title": "UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-17T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/14-12-2026-UNMISS-Jean-Pierre-Lacroix.jpg/image770x420cropped.jpg",
-      "summary": "The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as the organization launched a $1.9 billion appeal for 2027. New data indicates a sharp rise in violence against civilians. The request emphasizes unimpeded aid delivery to affected populations. The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "From Golan to Gaza, Middle East remains on edge",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
       "source": "UN News",
@@ -219,6 +219,18 @@
       "published_at": "2026-12-17T12:00:00+00:00",
       "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg",
       "summary": "The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/14-12-2026-UNMISS-Jean-Pierre-Lacroix.jpg/image770x420cropped.jpg",
+      "summary": "The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as the organization launched a $1.9 billion appeal for 2027. New data indicates a sharp rise in violence against civilians. The request emphasizes unimpeded aid delivery to affected populations. The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -296,18 +308,6 @@
       "translations": {}
     },
     {
-      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image770x420cropped.jpg",
-      "summary": "UN human rights UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’. As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माने का प्रस्ताव, गो-संरक्षण के लिए प्राधिकरण की मांग",
       "url": "https://www.amarujala.com/delhi-ncr/delhi-proposal-for-a-fine-of-up-to-five-lakh-rupees-for-leaving-cows-on-the-streets-2026-12-19",
       "source": "Amar Ujala Breaking",
@@ -328,7 +328,7 @@
     {
       "title": "छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या",
       "url": "https://www.amarujala.com/india-news/after-chhattisgarh-assembly-vandalism-efforts-underway-to-incite-tribals-in-odisha-govt-2026-12-19",
-      "source": "Amar Ujala National",
+      "source": "Amar Ujala Breaking",
       "sources": [],
       "published_at": "2026-12-19T07:18:50+00:00",
       "image_url": "https://staticimg.amarujala.com/assets/images/2026/04/15/mohan-charan-majhi_8e741a1062a962b82e75bb9fb0be7206.jpeg?w=1200&dpr=1.0",
@@ -339,24 +339,6 @@
         "hi": {
           "title": "छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या",
           "summary": "ओडिशा सरकार ने छत्तीसगढ़ की घटना के बाद आदिवासियों के प्रदर्शन के वीडियो को मनगढ़ंत बताया है। सरकार ने इस घटनाक्रम के बाद सतर्कता बरतने का फैसला किया है। छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या अपील की?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के इस्तेमाल को बढ़ावा दे रहा मंत्रालय: नितिन गडकरी",
-      "url": "https://www.amarujala.com/automobiles/nitin-gadkari-says-union-transport-ministry-pushing-alternative-and-recycled-materials-in-highway-construction-2026-12-19",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-19T06:37:19+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/nitin-gadkari_3ec1bbbaf09fdfd1c9eb887add6a9493.jpeg?w=1200&dpr=1.0",
-      "summary": "नितिन गडकरी ने बताया कि केंद्रीय परिवहन मंत्रालय हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के उपयोग को बढ़ावा दे रहा है। मंत्रालय वैकल्पिक और रीसायकल्ड सामग्री के इस्तेमाल पर जोर दे रहा है। हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के इस्तेमाल को बढ़ावा दे रहा मंत्रालय: नितिन गडकरी।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के इस्तेमाल को बढ़ावा दे रहा मंत्रालय: नितिन गडकरी",
-          "summary": "नितिन गडकरी ने बताया कि केंद्रीय परिवहन मंत्रालय हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के उपयोग को बढ़ावा दे रहा है। मंत्रालय वैकल्पिक और रीसायकल्ड सामग्री के इस्तेमाल पर जोर दे रहा है। हाईवे निर्माण में प्लास्टिक और म्युनिसिपल वेस्ट के इस्तेमाल को बढ़ावा दे रहा मंत्रालय: नितिन गडकरी।",
           "region": "दुनिया"
         }
       }
@@ -380,9 +362,243 @@
       }
     },
     {
+      "title": "ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया",
+      "url": "https://www.amarujala.com/world/justice-cannot-have-a-double-standard-iran-links-epstein-transparency-push-to-demand-probe-into-minab-strike-2026-12-19",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-18T23:52:09+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/20/iirana-ka-vathasha-mataralya-ka-paravakata-isamail-bghaii_dc0a46ab0f3b15d549629b6e72789916.jpeg?w=1200&dpr=1.0",
+      "summary": "ईरान ने अमेरिका से मिनाब हमले की जांच की मांग की। उन्होंने एपस्टीन मामले को उठाते हुए दोहरे मानदंडों का विरोध किया। 'दोहरे मानदंड नहीं चल सकते': ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया",
+          "summary": "ईरान ने अमेरिका से मिनाब हमले की जांच की मांग की। उन्होंने एपस्टीन मामले को उठाते हुए दोहरे मानदंडों का विरोध किया। 'दोहरे मानदंड नहीं चल सकते': ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "भाजपा और शिरोमणि अकाली दल के बीच तय हुआ 45-72 का फार्मूला, अगले हफ्ते घोषणा संभव",
+      "url": "https://www.amarujala.com/india-news/punjab-elections-2027-45-72-seat-sharing-formula-finalized-between-bjp-sad-announcement-likely-next-week-2026-12-19",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-18T23:43:55+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/punjab-elections-2027-45-72-seat-sharing-formula-finalized-between-bjp-sad-announcement-likely-nex_429d172a305bd66d8d56502a3605064d.jpeg?w=1200&dpr=1.0",
+      "summary": "भाजपा और शिरोमणि अकाली दल ने पंजाब चुनावों के लिए 45-72 सीटों का बंटवारा तय किया। अगले हफ्ते इसकी घोषणा संभव है। भाजपा और शिरोमणि अकाली दल के बीच तय हुआ 45-72 का फार्मूला, अगले हफ्ते घोषणा संभव।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "भाजपा और शिरोमणि अकाली दल के बीच तय हुआ 45-72 का फार्मूला, अगले हफ्ते घोषणा संभव",
+          "summary": "भाजपा और शिरोमणि अकाली दल ने पंजाब चुनावों के लिए 45-72 सीटों का बंटवारा तय किया। अगले हफ्ते इसकी घोषणा संभव है। भाजपा और शिरोमणि अकाली दल के बीच तय हुआ 45-72 का फार्मूला, अगले हफ्ते घोषणा संभव।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी",
+      "url": "https://www.amarujala.com/world/world-updates-of-19-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-19",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-18T23:31:46+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0",
+      "summary": "डोनाल्ड ट्रंप ने अगले साल किम जोंग उन से मिलने की घोषणा की। उन्होंने दक्षिण कोरिया से अमेरिकी सैनिक हटाने की भी धमकी दी। अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी",
+          "summary": "डोनाल्ड ट्रंप ने अगले साल किम जोंग उन से मिलने की घोषणा की। उन्होंने दक्षिण कोरिया से अमेरिकी सैनिक हटाने की भी धमकी दी। अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "कांग्रेस बोली- किसानों को राहत देने में नाकाम सरकार; नासिक में ठेकेदार से कमीशन मांगने का आरोप",
+      "url": "https://www.amarujala.com/india-news/maharashtra-updates-of-19-dec-maharashtra-news-politics-crime-mumbai-thane-maharashtra-news-in-hindi-2026-12-19",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-18T23:23:14+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/10/29/maharashhatara-apadata-maharashtra-update_c05c4bc4926cdf82655e822da545b54b.jpeg?w=1200&dpr=1.0",
+      "summary": "कांग्रेस ने महाराष्ट्र सरकार को किसानों की राहत में नाकाम बताया। नासिक में ठेकेदार से कमीशन मांगने का आरोप भी लगाया गया। कांग्रेस बोली- किसानों को राहत देने में नाकाम सरकार; नासिक में ठेकेदार से कमीशन मांगने का आरोप।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "कांग्रेस बोली- किसानों को राहत देने में नाकाम सरकार; नासिक में ठेकेदार से कमीशन मांगने का आरोप",
+          "summary": "कांग्रेस ने महाराष्ट्र सरकार को किसानों की राहत में नाकाम बताया। नासिक में ठेकेदार से कमीशन मांगने का आरोप भी लगाया गया। कांग्रेस बोली- किसानों को राहत देने में नाकाम सरकार; नासिक में ठेकेदार से कमीशन मांगने का आरोप।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया?",
+      "url": "https://www.amarujala.com/world/more-opportunity-for-workers-more-customers-for-businesses-canadian-pm-mark-carney-on-cepa-2026-12-19",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-18T23:22:27+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/kanada-ka-parathhanamatara-maraka-karana_6c48c2e00aaac9369e2ac8fa9c865ed3.jpeg?w=1200&dpr=1.0",
+      "summary": "पीएम कार्नी ने भारत-कनाडा व्यापार समझौते से कामगारों को अवसर मिलेंगे, कहा। कारोबारियों को नए ग्राहक मिलने का दावा किया गया। भारत-कनाडा व्यापार समझौता: पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया?",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया?",
+          "summary": "पीएम कार्नी ने भारत-कनाडा व्यापार समझौते से कामगारों को अवसर मिलेंगे, कहा। कारोबारियों को नए ग्राहक मिलने का दावा किया गया। भारत-कनाडा व्यापार समझौता: पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया?",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर",
+      "url": "https://www.amarujala.com/india-news/bjp-to-hold-first-national-executive-meeting-under-nitin-nabin-on-december-19-20-news-in-hindi-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T22:55:46+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/bjp-to-hold-first-national-executive-meeting-under-nitin-nabin-on-december-19-20-news-in-hindi_6a8dc26ff99572c05d986068d5380fef.jpeg?w=1200&dpr=1.0",
+      "summary": "नितिन गडकरी ने 19 दिसंबर को भाजपा की पहली राष्ट्रीय कार्यकारिणी बैठक की अध्यक्षता की। पांच राज्यों के विधानसभा चुनावों की रणनीति पर चर्चा हुई। बैठक दिल्ली में आयोजित की गई। आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर",
+          "summary": "नितिन गडकरी ने 19 दिसंबर को भाजपा की पहली राष्ट्रीय कार्यकारिणी बैठक की अध्यक्षता की। पांच राज्यों के विधानसभा चुनावों की रणनीति पर चर्चा हुई। बैठक दिल्ली में आयोजित की गई। आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "उत्तर भारत में कड़ाके की ठंड, पहाड़ी राज्यों में बर्फबारी से जमे नदी-नाले; दिल्ली में और गिरेगा पारा",
+      "url": "https://www.amarujala.com/delhi-ncr/weather-severe-cold-in-north-india-snowfall-in-hilly-states-mercury-to-drop-further-in-delhi-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T22:19:38+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/1_f4890cfd040f916d547c2955d9bbd043.jpeg?w=1200&dpr=1.0",
+      "summary": "उत्तर भारत में कड़ाके की ठंड ने जनजीवन को प्रभावित किया। पहाड़ी राज्यों में बर्फबारी से नदियां जम गईं। दिल्ली में तापमान और गिरने की संभावना है। बुनियादी सेवाएं प्रभावित हुई हैं। उत्तर भारत और पहाड़ी राज्यों में कड़ाके की ठंड ने जनजीवन और बुनियादी सेवाओं पर गहरा असर डाला है। उत्तर भारत में कड़ाके की ठंड, पहाड़ी राज्यों में बर्फबारी से जमे नदी-नाले; दिल्ली में और गिरेगा पारा।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "उत्तर भारत में कड़ाके की ठंड, पहाड़ी राज्यों में बर्फबारी से जमे नदी-नाले; दिल्ली में और गिरेगा पारा",
+          "summary": "उत्तर भारत में कड़ाके की ठंड ने जनजीवन को प्रभावित किया। पहाड़ी राज्यों में बर्फबारी से नदियां जम गईं। दिल्ली में तापमान और गिरने की संभावना है। बुनियादी सेवाएं प्रभावित हुई हैं। उत्तर भारत और पहाड़ी राज्यों में कड़ाके की ठंड ने जनजीवन और बुनियादी सेवाओं पर गहरा असर डाला है। उत्तर भारत में कड़ाके की ठंड, पहाड़ी राज्यों में बर्फबारी से जमे नदी-नाले; दिल्ली में और गिरेगा पारा।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "अवदान और कीर्ति चौधरी की कविता- हर पंक्ति से",
+      "url": "https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-avdan-keerti-chaudhari-ki-kavita-har-pankti-se-2026-12-18",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T22:17:19+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/aaj-ka-shabd_f23b5607c67338ea50d02b79be7d0326.jpeg?w=1200&dpr=1.0",
+      "summary": "कीर्ति चौधरी की कविता 'हर पंक्ति से' प्रकाशित हुई है। इसमें अवदान और भावनात्मक गहराई का वर्णन है। कविता ने पाठकों का ध्यान खींचा। यह साहित्यिक मंच पर चर्चित रही। आज का शब्द: अवदान और कीर्ति चौधरी की कविता- हर पंक्ति से।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अवदान और कीर्ति चौधरी की कविता- हर पंक्ति से",
+          "summary": "कीर्ति चौधरी की कविता 'हर पंक्ति से' प्रकाशित हुई है। इसमें अवदान और भावनात्मक गहराई का वर्णन है। कविता ने पाठकों का ध्यान खींचा। यह साहित्यिक मंच पर चर्चित रही। आज का शब्द: अवदान और कीर्ति चौधरी की कविता- हर पंक्ति से।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे",
+      "url": "https://www.amarujala.com/world/maine-blizzard-power-outage-more-than-12000-homes-businesses-without-electricity-restoration-efforts-continue-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T20:33:15+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/02/25/amaraka-ma-bhara-brafabra_878805015f57c7ae6a11d67527dce612.gif?w=1200&dpr=1.0",
+      "summary": "अमेरिका में बर्फीले तूफान ने 12 हजार घरों की बिजली काट दी। गिरे पेड़ों ने यातायात को बाधित किया। स्थानीय प्रशासन ने राहत कार्य शुरू किए। बिजली आपूर्ति बहाल होने में समय लगेगा। अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे हालात?",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे",
+          "summary": "अमेरिका में बर्फीले तूफान ने 12 हजार घरों की बिजली काट दी। गिरे पेड़ों ने यातायात को बाधित किया। स्थानीय प्रशासन ने राहत कार्य शुरू किए। बिजली आपूर्ति बहाल होने में समय लगेगा। अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे हालात?",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "भाजपा की राष्ट्रीय कार्यकारिणी के लिए यमुनापार तैयार, पार्टी ने झोंकी ताकत; व्यापक यातायात प्रबंध",
+      "url": "https://www.amarujala.com/delhi-ncr/trans-yamuna-area-ready-for-bjp-national-executive-meeting-extensive-traffic-arrangements-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-18T20:28:17+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/1_1591e8ec8690d4ef303bc4df12f32aaf.jpeg?w=1200&dpr=1.0",
+      "summary": "दिल्ली प्रदेश भाजपा ने यमुनापार में बैठक की तैयारियां पूरी कीं। व्यापक यातायात प्रबंधन का इंतजाम किया गया। पार्टी ने सुरक्षा और लॉजिस्टिक्स में ताकत लगाई। दो दिवसीय बैठक सुचारू रूप से चलेगी। भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी की बैठक के लिए दिल्ली प्रदेश भाजपा ने यमुनापार में तैयारियों को अंतिम रूप दे दिया है। भाजपा की राष्ट्रीय कार्यकारिणी के लिए यमुनापार तैयार, पार्टी ने झोंकी ताकत; व्यापक यातायात प्रबंध।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "भाजपा की राष्ट्रीय कार्यकारिणी के लिए यमुनापार तैयार, पार्टी ने झोंकी ताकत; व्यापक यातायात प्रबंध",
+          "summary": "दिल्ली प्रदेश भाजपा ने यमुनापार में बैठक की तैयारियां पूरी कीं। व्यापक यातायात प्रबंधन का इंतजाम किया गया। पार्टी ने सुरक्षा और लॉजिस्टिक्स में ताकत लगाई। दो दिवसीय बैठक सुचारू रूप से चलेगी। भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी की बैठक के लिए दिल्ली प्रदेश भाजपा ने यमुनापार में तैयारियों को अंतिम रूप दे दिया है। भाजपा की राष्ट्रीय कार्यकारिणी के लिए यमुनापार तैयार, पार्टी ने झोंकी ताकत; व्यापक यातायात प्रबंध।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "शेख हसीना, राजनीतिक हिंसा और गारमेंट उद्योग… बांग्लादेश की BNP सरकार क्यों घिरी?",
+      "url": "https://www.patrika.com/world-news/bangladesh-bnp-government-political-crisis-garment-industry-shift-india-21246721",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-18T20:22:02+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/11/sheikh-hasina_.webp",
+      "summary": "बांग्लादेश की बीएनपी सरकार शेख हसीना की भारत से वापसी और गारमेंट सेक्टर में जारी अशांति के कारण घिरी है। यह स्थिति देश की प्रशासनिक क्षमता और आर्थिक प्राथमिकताओं पर गहरा प्रभाव डाल रही है। Bangladesh: बांग्लादेश की BNP सरकार एक साथ दो बड़े संकटों का सामना कर रही है। पूर्व प्रधानमंत्री शेख हसीना की भारत से संभावित वापसी को लेकर राजनीतिक तनाव बढ़ रहा है, वहीं देश के गारमेंट सेक्टर में कई हफ्तों से जारी अशांति ने आर्थिक मुश्किलें बढ़ा दी हैं।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "शेख हसीना, राजनीतिक हिंसा और गारमेंट उद्योग… बांग्लादेश की BNP सरकार क्यों घिरी?",
+          "summary": "बांग्लादेश की बीएनपी सरकार शेख हसीना की भारत से वापसी और गारमेंट सेक्टर में जारी अशांति के कारण घिरी है। यह स्थिति देश की प्रशासनिक क्षमता और आर्थिक प्राथमिकताओं पर गहरा प्रभाव डाल रही है। Bangladesh: बांग्लादेश की BNP सरकार एक साथ दो बड़े संकटों का सामना कर रही है। पूर्व प्रधानमंत्री शेख हसीना की भारत से संभावित वापसी को लेकर राजनीतिक तनाव बढ़ रहा है, वहीं देश के गारमेंट सेक्टर में कई हफ्तों से जारी अशांति ने आर्थिक मुश्किलें बढ़ा दी हैं।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "एपस्टीन मामले में पारदर्शिता की मांग का हवाला देकर ईरान ने अमेरिका को घेरा, मिनाब हमले की जांच की",
+      "url": "https://www.patrika.com/world-news/iran-demands-us-war-crimes-probe-minab-lamerd-epstein-files-21247302",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-18T20:20:24+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Iran-US-war.webp",
+      "summary": "ईरान ने अमेरिका पर दोहरे मानदंड अपनाने का आरोप लगाया है। विदेश मंत्रालय प्रवक्ता इस्माइल बकाई ने एपस्टीन दस्तावेजों के हवाले से मिनाब और लामेरद में हुए हमलों की जांच की मांग की है। Iran US war: ईरान ने अमेरिका पर जवाबदेही के मामले में दोहरे मानदंड अपनाने का आरोप लगाया है। ईरानी विदेश मंत्रालय के प्रवक्ता इस्माइल बकाई ने अमेरिकी कांग्रेस में जेफ्री एपस्टीन से जुड़े दस्तावेज सार्वजनिक करने के लिए हुई कार्रवाई का हवाला देते हुए ईरान के मिनाब और लामेरद शहरों में हुए कथित हमलों की भी जांच कराने की मांग की है।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "एपस्टीन मामले में पारदर्शिता की मांग का हवाला देकर ईरान ने अमेरिका को घेरा, मिनाब हमले की जांच की",
+          "summary": "ईरान ने अमेरिका पर दोहरे मानदंड अपनाने का आरोप लगाया है। विदेश मंत्रालय प्रवक्ता इस्माइल बकाई ने एपस्टीन दस्तावेजों के हवाले से मिनाब और लामेरद में हुए हमलों की जांच की मांग की है। Iran US war: ईरान ने अमेरिका पर जवाबदेही के मामले में दोहरे मानदंड अपनाने का आरोप लगाया है। ईरानी विदेश मंत्रालय के प्रवक्ता इस्माइल बकाई ने अमेरिकी कांग्रेस में जेफ्री एपस्टीन से जुड़े दस्तावेज सार्वजनिक करने के लिए हुई कार्रवाई का हवाला देते हुए ईरान के मिनाब और लामेरद शहरों में हुए कथित हमलों की भी जांच कराने की मांग की है।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "जापान में बड़े भूकंप की चेतावनी: इन प्रांतों में जारी किया गया अलर्ट, आठ तीव्रता के झटके का खतरा 10",
+      "url": "https://www.amarujala.com/world/japan-warns-of-possible-major-earthquake-after-magnitude-7-2-quake-off-hokkaido-news-in-hindi-2026-12-19",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-18T20:20:11+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido_0d302534928cf2c233e6d5532b545bc4.jpeg?w=1200&dpr=1.0",
+      "summary": "होकाइडो के समुद्र में 7.2 तीव्रता के भूकंप के बाद जापान ने बड़े भूकंप की चेतावनी जारी की है। कई प्रांतों में अलर्ट जारी कर आठ तीव्रता के झटके के खतरे को दस गुना बढ़ा दिया गया है। जापान में बड़े भूकंप की चेतावनी: इन प्रांतों में जारी किया गया अलर्ट, आठ तीव्रता के झटके का खतरा 10।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जापान में बड़े भूकंप की चेतावनी: इन प्रांतों में जारी किया गया अलर्ट, आठ तीव्रता के झटके का खतरा 10",
+          "summary": "होकाइडो के समुद्र में 7.2 तीव्रता के भूकंप के बाद जापान ने बड़े भूकंप की चेतावनी जारी की है। कई प्रांतों में अलर्ट जारी कर आठ तीव्रता के झटके के खतरे को दस गुना बढ़ा दिया गया है। जापान में बड़े भूकंप की चेतावनी: इन प्रांतों में जारी किया गया अलर्ट, आठ तीव्रता के झटके का खतरा 10।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
       "title": "असम में विकास कार्यों की बदहाल तस्वीर: अधूरे निर्माण, ठेकों में अनियमितता; सीएजी रिपोर्ट में क्या",
       "url": "https://www.amarujala.com/india-news/cag-flags-systemic-lapses-unfruitful-spending-across-assam-govt-departments-2026-12-19",
-      "source": "Amar Ujala National",
+      "source": "Amar Ujala Breaking",
       "sources": [],
       "published_at": "2026-12-18T20:00:44+00:00",
       "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/bharata-ka-nayataraka-eva-mahalkha-parakashhaka_d2932a5980009f1ae8d15ebea94feb3c.jpeg?w=1200&dpr=1.0",
@@ -398,27 +614,9 @@
       }
     },
     {
-      "title": "माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी, जानें सब कुछ",
-      "url": "https://www.amarujala.com/india-news/sabarimala-gold-theft-case-prosecution-sanction-granted-for-former-cpi-m-mla-two-others-2026-12-19",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T19:49:36+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/sabarimala-gold-theft-case-prosecution-sanction-granted-for-former-cpim-mla-two-others_62d8d9d7c2b6382196fd38fac6de617b.jpeg?w=1200&dpr=1.0",
-      "summary": "केरल में सबरीमाला सोना चोरी मामले में माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी दी गई है। पुलिस ने जांच पूरी करके आरोपियों के खिलाफ कार्रवाई का रास्ता खोल दिया है। माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी, जानें सब कुछ।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी, जानें सब कुछ",
-          "summary": "केरल में सबरीमाला सोना चोरी मामले में माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी दी गई है। पुलिस ने जांच पूरी करके आरोपियों के खिलाफ कार्रवाई का रास्ता खोल दिया है। माकपा के पूर्व विधायक समेत तीन लोगों के खिलाफ मुकदमा चलाने की मंजूरी, जानें सब कुछ।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
       "title": "नेपाली विदेश मंत्री दल के साथ सीरिया और इस्राइल रवाना, हमले की जगह का करेंगे मुआयना",
       "url": "https://www.amarujala.com/world/nepal-s-fm-khanal-led-delegation-leaves-for-syria-and-israel-to-inspect-site-of-attack-on-un-peacekeepers-2026-12-19",
-      "source": "Amar Ujala Breaking",
+      "source": "Amar Ujala World",
       "sources": [],
       "published_at": "2026-12-18T19:31:51+00:00",
       "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/nepals-fm-khanal-led-delegation-leaves-for-syria-and-israel-to-inspect-site-of-attack-on-un-peaceke_5c19faf48472bba5bd62be2fe330ddaf.jpeg?w=1200&dpr=1.0",
@@ -556,204 +754,6 @@
           "title": "'रक्षा-व्यापार करेंगे मजूबत', इजरायल के नए प्रधानमंत्री आइजनकोट ने पीएम मोदी को किया फोन",
           "summary": "प्रधानमंत्री नरेंद्र मोदी ने इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की। मोदी ने उन्हें पद पर चुने जाने की बधाई दी। आइसेनकोट ने भारत के साथ रिश्तों को मजबूत करने की इच्छा जताई। उन्होंने युद्ध के दौरान समर्थन के लिए भी धन्यवाद दिया। प्रधानमंत्री नरेंद्र मोदी ने शुक्रवार को इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की.",
           "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "रूस से S-400 लेने गए थे मुनीर-शहबाज, पुतिन ने मुंह पर कर दिया मना, भारत को नहीं कर सकते नाराज",
-      "url": "https://hindi.news18.com/world/pakistan-s400-deal-russia-refuses-turkey-missile-system-india-relations-asim-munir-trump-g20-11067642.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T13:06:40+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-russia-1-2026-12-e1b8abd51f8ba01a119b8c2cfe27120d-1200x800.jpg",
-      "summary": "पाकिस्तान सेना प्रमुख असीम मुनीर ने रूस से दो S-400 मिसाइल सिस्टम खरीदने की मंजूरी मांगी, लेकिन मॉस्को ने नकारात्मक जवाब दिया। इसका कारण भारत-रूस रक्षा संबंधों की मजबूती बताई जा रही है। पाकिस्तान तुर्की से दो S-400 मिसाइल सिस्टम हासिल करना चाहता था. दावा है कि सेना प्रमुख असीम मुनीर ने रूस से इसके लिए मंजूरी मांगी, लेकिन मॉस्को ने कोई सकारात्मक जवाब नहीं दिया.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "रूस से S-400 लेने गए थे मुनीर-शहबाज, पुतिन ने मुंह पर कर दिया मना, भारत को नहीं कर सकते नाराज",
-          "summary": "पाकिस्तान सेना प्रमुख असीम मुनीर ने रूस से दो S-400 मिसाइल सिस्टम खरीदने की मंजूरी मांगी, लेकिन मॉस्को ने नकारात्मक जवाब दिया। इसका कारण भारत-रूस रक्षा संबंधों की मजबूती बताई जा रही है। पाकिस्तान तुर्की से दो S-400 मिसाइल सिस्टम हासिल करना चाहता था. दावा है कि सेना प्रमुख असीम मुनीर ने रूस से इसके लिए मंजूरी मांगी, लेकिन मॉस्को ने कोई सकारात्मक जवाब नहीं दिया.",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "'फैशन चला है विवाह नहीं करेंगे', मोहन भागवत बोले-1.9 के नीचे चला गया हिन्दुओं का प्रजन्न दर",
-      "url": "https://www.abplive.com/news/india/rss-chief-mohan-bhagwat-hindu-population-fertility-rate-marriage-trend-3228879",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T13:02:28+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/b28604bae7e2482992c9cf5e908b2cfd17975979150101115_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "RSS सरसंघचालक मोहन भागवत ने मुंबई में कहा कि कई राज्यों में हिंदुओं की प्रजनन दर 1.9 के नीचे गिर गई है। उन्होंने शादी न करने के चलते फैशन को इसकी वजह बताया और जनसंख्या संरक्षण की अपील की। राष्ट्रीय स्वयंसेवक संघ (RSS) के सरसंघचालक मोहन भागवत में मुबंई में आयोजित विश्व हिंदू सम्मेलन 2026 कार्यक्रम में हिंदुओं की आबादी को लेकर बड़ा बयान दिया है.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'फैशन चला है विवाह नहीं करेंगे', मोहन भागवत बोले-1.9 के नीचे चला गया हिन्दुओं का प्रजन्न दर",
-          "summary": "RSS सरसंघचालक मोहन भागवत ने मुंबई में कहा कि कई राज्यों में हिंदुओं की प्रजनन दर 1.9 के नीचे गिर गई है। उन्होंने शादी न करने के चलते फैशन को इसकी वजह बताया और जनसंख्या संरक्षण की अपील की। राष्ट्रीय स्वयंसेवक संघ (RSS) के सरसंघचालक मोहन भागवत में मुबंई में आयोजित विश्व हिंदू सम्मेलन 2026 कार्यक्रम में हिंदुओं की आबादी को लेकर बड़ा बयान दिया है.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "फांसी के बाद परिवार से छिपाई गई आखिरी खबर, सऊदी अरब में नजरूल और स्वीटी के शवों पर 2 महीने बाद बड़ा",
-      "url": "https://www.patrika.com/world-news/saudi-arabia-bangladesh-nazrul-sweety-buried-secret-revealed-21245253",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-18T12:26:13+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Saudi-Arab-Couple-Death.webp",
-      "summary": "सऊदी अरब में फांसी के दो महीने बाद बांग्लादेशी नागरिक नजरूल इस्लाम और स्वीटी अख्तर के शवों को वहीं दफना दिया गया। परिवारों को इसकी जानकारी नहीं दी गई, जो बांग्लादेश विदेश मंत्रालय की रिपोर्ट में सामने आई। Saudi Arab Nazrul Sweety Case: सऊदी अरब में मृत्युदंड के करीब दो महीने बाद दो बांग्लादेशी नागरिकों के शवों को लेकर बड़ा खुलासा हुआ है।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "फांसी के बाद परिवार से छिपाई गई आखिरी खबर, सऊदी अरब में नजरूल और स्वीटी के शवों पर 2 महीने बाद बड़ा",
-          "summary": "सऊदी अरब में फांसी के दो महीने बाद बांग्लादेशी नागरिक नजरूल इस्लाम और स्वीटी अख्तर के शवों को वहीं दफना दिया गया। परिवारों को इसकी जानकारी नहीं दी गई, जो बांग्लादेश विदेश मंत्रालय की रिपोर्ट में सामने आई। Saudi Arab Nazrul Sweety Case: सऊदी अरब में मृत्युदंड के करीब दो महीने बाद दो बांग्लादेशी नागरिकों के शवों को लेकर बड़ा खुलासा हुआ है।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "ब्रिटेन में ग्रूमिंग गैंग का खौफनाक चेहरा, 14 साल की बच्ची से 100 से ज्यादा पाकिस्तानियों ने किया",
-      "url": "https://hindi.news18.com/world/britain-uk-grooming-gangs-inquiry-jade-nurse-testimony-100-pakistani-men-sexual-abuse-trafficking-france-11067565.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T12:20:46+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/uk-pakistani-2026-12-b090adfc08863a222abb2f5229680d5d-1200x800.jpg",
-      "summary": "ब्रिटेन में जेड नर्स ने दावा किया कि 14 साल की उम्र से 100 से अधिक पाकिस्तानी पुरुषों ने उसका यौन शोषण किया। सुनवाई में अन्य पीड़िताओं ने भी पुलिस और प्रशासन की नाकामी के गंभीर आरोप लगाए। ब्रिटेन में ग्रूमिंग गैंग्स की राष्ट्रीय जांच के दौरान जेड नर्स नाम की महिला ने दावा किया कि 14 साल की उम्र से 100 से ज्यादा पाकिस्तानी पुरुषों ने उसका यौन शोषण किया.",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ब्रिटेन में ग्रूमिंग गैंग का खौफनाक चेहरा, 14 साल की बच्ची से 100 से ज्यादा पाकिस्तानियों ने किया",
-          "summary": "ब्रिटेन में जेड नर्स ने दावा किया कि 14 साल की उम्र से 100 से अधिक पाकिस्तानी पुरुषों ने उसका यौन शोषण किया। सुनवाई में अन्य पीड़िताओं ने भी पुलिस और प्रशासन की नाकामी के गंभीर आरोप लगाए। ब्रिटेन में ग्रूमिंग गैंग्स की राष्ट्रीय जांच के दौरान जेड नर्स नाम की महिला ने दावा किया कि 14 साल की उम्र से 100 से ज्यादा पाकिस्तानी पुरुषों ने उसका यौन शोषण किया.",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "अमित शाह ने शरद पवार से की मुलाकात, क्या बनेगा नया सियासी समीकरण?",
-      "url": "https://www.abplive.com/news/india/amit-shah-meets-ncp-sp-chief-sharad-pawar-at-his-residence-in-mumbai-3228875",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T12:12:37+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/c61f16682c6fef42c52a711509286e7817975985929431126_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "केंद्रीय गृह मंत्री अमित शाह ने 18 दिसंबर को मुंबई के सिल्वर ओक पर शरद पवार से मुलाकात की। इस दौरान पवार की पत्नी प्रतिभा पवार और अन्य परिवारजन मौजूद रहे, जबकि सुप्रिया सुले पुणे में थीं। केंद्रीय गृह मंत्री अमित शाह ने शुक्रवार (18 दिसंबर) को राष्ट्रवादी कांग्रेस पार्टी- शरदचंद्र पवार (NCP-SP) के प्रमुख शरद पवार से उनके मुंबई स्थित घर सिल्वर ओक पर मुलाकात की.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "अमित शाह ने शरद पवार से की मुलाकात, क्या बनेगा नया सियासी समीकरण?",
-          "summary": "केंद्रीय गृह मंत्री अमित शाह ने 18 दिसंबर को मुंबई के सिल्वर ओक पर शरद पवार से मुलाकात की। इस दौरान पवार की पत्नी प्रतिभा पवार और अन्य परिवारजन मौजूद रहे, जबकि सुप्रिया सुले पुणे में थीं। केंद्रीय गृह मंत्री अमित शाह ने शुक्रवार (18 दिसंबर) को राष्ट्रवादी कांग्रेस पार्टी- शरदचंद्र पवार (NCP-SP) के प्रमुख शरद पवार से उनके मुंबई स्थित घर सिल्वर ओक पर मुलाकात की.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "नितिन नवीन की अध्यक्षता में पहली BJP कार्यसमिति की बैठक, चुनावी राज्यों में धार देने पर मंथन",
-      "url": "https://www.abplive.com/news/india/nitin-nabin-to-lead-his-first-bjp-working-committee-meeting-in-delhi-pm-modi-address-sunil-bansal-3228849",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T11:52:49+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/364ba500c4c44a3802f70c797837b1281797595298506120_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "नितिन गडकरी की अध्यक्षता में भाजपा की पहली राष्ट्रीय कार्यकारिणी बैठक 19-20 दिसंबर को दिल्ली में होगी। 361 प्रतिनिधि और कार्यकारिणी सदस्य उपस्थित रहेंगे। चुनावी राज्यों की रणनीति पर चर्चा होगी। भारतीय जनता पार्टी (BJP) की राष्ट्रीय कार्यकारिणी की बैठक 19 और 20 दिसंबर को दिल्ली में आयोजित की जा रही है. इसकी अध्यक्षता पार्टी के राष्ट्रीय अध्यक्ष नितिन नवीन करेंगे.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "नितिन नवीन की अध्यक्षता में पहली BJP कार्यसमिति की बैठक, चुनावी राज्यों में धार देने पर मंथन",
-          "summary": "नितिन गडकरी की अध्यक्षता में भाजपा की पहली राष्ट्रीय कार्यकारिणी बैठक 19-20 दिसंबर को दिल्ली में होगी। 361 प्रतिनिधि और कार्यकारिणी सदस्य उपस्थित रहेंगे। चुनावी राज्यों की रणनीति पर चर्चा होगी। भारतीय जनता पार्टी (BJP) की राष्ट्रीय कार्यकारिणी की बैठक 19 और 20 दिसंबर को दिल्ली में आयोजित की जा रही है. इसकी अध्यक्षता पार्टी के राष्ट्रीय अध्यक्ष नितिन नवीन करेंगे.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "भाजपा की राष्ट्रीय कार्यकारिणी में दो नई नियुक्तियां, जानें नितिन नवीन ने किसे दी जगह",
-      "url": "https://www.abplive.com/news/india/bjp-national-executive-ravi-shankar-prasad-tejasvi-surya-appointment-3228863",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T11:51:55+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/bb969bda24d4c96433f8c631253a042b1797595083343425_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "भाजपा ने राष्ट्रीय कार्यकारिणी में दो नए सदस्यों को शामिल किया है। बिहार के सांसद रविशंकर प्रसाद और कर्नाटक के तेजस्वी सूर्या को अतिरिक्त सदस्य बनाया गया। नियुक्तियां तत्काल प्रभाव से लागू हैं। भारतीय जनता पार्टी ने अपनी राष्ट्रीय कार्यकारिणी का विस्तार करते हुए दो नए सदस्यों की नियुक्ति की है. भाजपा के राष्ट्रीय अध्यक्ष नितिन नवीन ने बिहार से सांसद रविशंकर प्रसाद और कर्नाटक से सांसद तेजस्वी सूर्या को राष्ट्रीय कार्यकारिणी में अतिरिक्त सदस्य बनाया है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भाजपा की राष्ट्रीय कार्यकारिणी में दो नई नियुक्तियां, जानें नितिन नवीन ने किसे दी जगह",
-          "summary": "भाजपा ने राष्ट्रीय कार्यकारिणी में दो नए सदस्यों को शामिल किया है। बिहार के सांसद रविशंकर प्रसाद और कर्नाटक के तेजस्वी सूर्या को अतिरिक्त सदस्य बनाया गया। नियुक्तियां तत्काल प्रभाव से लागू हैं। भारतीय जनता पार्टी ने अपनी राष्ट्रीय कार्यकारिणी का विस्तार करते हुए दो नए सदस्यों की नियुक्ति की है. भाजपा के राष्ट्रीय अध्यक्ष नितिन नवीन ने बिहार से सांसद रविशंकर प्रसाद और कर्नाटक से सांसद तेजस्वी सूर्या को राष्ट्रीय कार्यकारिणी में अतिरिक्त सदस्य बनाया है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "ईरान ने LIVE टीवी पर पहली बार दिखाई समुद्री बारूदी सुरंग, कहा- जहाजों का धुआं निकाल देती है ये",
-      "url": "https://www.patrika.com/world-news/us-iran-war-shows-first-timeo-naval-mines-live-tv-studio-strait-of-hormuz-21245192",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-18T11:45:16+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Iran-Naval-Mines.webp",
-      "summary": "ईरान ने पहली बार लाइव टीवी पर अपनी समुद्री बारूदी सुरंग दिखाई। यह होर्मुज स्ट्रेट में जहाजों के लिए खतरा है। अमेरिका और इजरायल के साथ तनाव के बीच यह कदम उठाया गया। US-Iran War: अमेरिका और इजरायल का ईरान से युद्ध छिड़ने के बाद से ही होर्मुज स्ट्रेट पर लगातार नाकेबंदी देखने को मिल रही है। आए दिन किसी न किसी जहाज के समुद्री बारूदी सुरंग से टकराकर विस्फोट होने की खबर देखने को मिलती है।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ईरान ने LIVE टीवी पर पहली बार दिखाई समुद्री बारूदी सुरंग, कहा- जहाजों का धुआं निकाल देती है ये",
-          "summary": "ईरान ने पहली बार लाइव टीवी पर अपनी समुद्री बारूदी सुरंग दिखाई। यह होर्मुज स्ट्रेट में जहाजों के लिए खतरा है। अमेरिका और इजरायल के साथ तनाव के बीच यह कदम उठाया गया। US-Iran War: अमेरिका और इजरायल का ईरान से युद्ध छिड़ने के बाद से ही होर्मुज स्ट्रेट पर लगातार नाकेबंदी देखने को मिल रही है। आए दिन किसी न किसी जहाज के समुद्री बारूदी सुरंग से टकराकर विस्फोट होने की खबर देखने को मिलती है।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "'जल्द विधानसभा का स्पेशल सत्र बुलाएं...', स्टालिन ने CM विजय को लिखा लेटर, की ये मांग",
-      "url": "https://www.abplive.com/news/india/mk-stalin-demands-cm-vijay-convene-tamil-nadu-legislative-assembly-special-session-water-issue-3228860",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T11:43:53+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/6ff3f70a70cb0128100ebe053e0e2b8017975940986671368_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "डीएमके प्रमुख एमके स्टालिन ने तमिलनाडु मुख्यमंत्री जोसेफ विजय को पत्र लिखा। उन्होंने सूखे और किसानों की समस्याओं पर विधानसभा का विशेष सत्र बुलाने की मांग की। कम बारिश और पानी की कमी पर चर्चा होनी चाहिए। डीएमके प्रमुख एमके स्टालिन ने तमिलनाडु के मुख्यमंत्री जोसेफ विजय से फौरन विधानसभा का विशेष सत्र बुलाने की अपील की है. उन्होंने इस सत्र को बुलाकर राज्य में फैले सूखे, फसलों के भारी नुकसान, किसानों की परेशानियों और पीने के पानी की कमी पर चर्चा करने की मांग की है.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'जल्द विधानसभा का स्पेशल सत्र बुलाएं...', स्टालिन ने CM विजय को लिखा लेटर, की ये मांग",
-          "summary": "डीएमके प्रमुख एमके स्टालिन ने तमिलनाडु मुख्यमंत्री जोसेफ विजय को पत्र लिखा। उन्होंने सूखे और किसानों की समस्याओं पर विधानसभा का विशेष सत्र बुलाने की मांग की। कम बारिश और पानी की कमी पर चर्चा होनी चाहिए। डीएमके प्रमुख एमके स्टालिन ने तमिलनाडु के मुख्यमंत्री जोसेफ विजय से फौरन विधानसभा का विशेष सत्र बुलाने की अपील की है. उन्होंने इस सत्र को बुलाकर राज्य में फैले सूखे, फसलों के भारी नुकसान, किसानों की परेशानियों और पीने के पानी की कमी पर चर्चा करने की मांग की है.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "LoC के पास मारखोर का रेस्क्यू, दाचीगाम अभयारण्य में छोड़ा जाएगा; PoK में लाखों डॉलर में हो रहा शिकार",
-      "url": "https://www.abplive.com/news/india/markhor-rescued-near-loc-uri-pok-trophy-hunting-for-millions-3228857",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T11:38:51+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/248513b234e3b8b4e90c6e440220532a1797593901671425_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "बारामूला के उरी में नियंत्रण रेखा के पास दुर्लभ मारखोर को बचाया गया। पुलिस और वन्यजीव विभाग की टीम ने स्थानीय लोगों की मदद से रेस्क्यू किया। अब इसे दाचीगाम अभयारण्य में छोड़ा जाएगा। जम्मू-कश्मीर के बारामूला जिले में नियंत्रण रेखा (LoC) के पास एक दुर्लभ और लुप्तप्राय जंगली बकरी मारखोर को बचाया गया है. उरी के सिलिकोट इलाके में जम्मू-कश्मीर पुलिस और वन्यजीव विभाग की संयुक्त टीम ने स्थानीय लोगों की मदद से इस मारखोर का रेस्क्यू किया.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "LoC के पास मारखोर का रेस्क्यू, दाचीगाम अभयारण्य में छोड़ा जाएगा; PoK में लाखों डॉलर में हो रहा शिकार",
-          "summary": "बारामूला के उरी में नियंत्रण रेखा के पास दुर्लभ मारखोर को बचाया गया। पुलिस और वन्यजीव विभाग की टीम ने स्थानीय लोगों की मदद से रेस्क्यू किया। अब इसे दाचीगाम अभयारण्य में छोड़ा जाएगा। जम्मू-कश्मीर के बारामूला जिले में नियंत्रण रेखा (LoC) के पास एक दुर्लभ और लुप्तप्राय जंगली बकरी मारखोर को बचाया गया है. उरी के सिलिकोट इलाके में जम्मू-कश्मीर पुलिस और वन्यजीव विभाग की संयुक्त टीम ने स्थानीय लोगों की मदद से इस मारखोर का रेस्क्यू किया.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "UK से पाकिस्तान निकाह करने आया दूल्हा, बारात निकलने से पहले लड़े रिश्तेदार, दूल्हे समेत 3 की मौत",
-      "url": "https://hindi.news18.com/world/pakistan-british-groom-musaiyab-abbas-killed-wedding-baraat-family-dispute-lalamusa-11067431.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-18T11:16:56+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-60-2026-12-adb7a5f29bfbb9310a1fb3eab2fffc72-1200x800.jpg",
-      "summary": "मैनचेस्टर से पाकिस्तान आए 24 वर्षीय मुसैयब अब्बास की बारात के दौरान कार से टक्कर मारकर हत्या कर दी गई। तीन लोगों की मौत हुई। विवाद की जड़ें यूरोप में थीं और ज्यादातर आरोपी ब्रिटिश नागरिक हैं। ब्रिटेन के मैनचेस्टर से शादी करने पाकिस्तान पहुंचे 24 साल के मुसैयब अब्बास की अपनी ही बारात के दौरान हत्या कर दी गई.",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "UK से पाकिस्तान निकाह करने आया दूल्हा, बारात निकलने से पहले लड़े रिश्तेदार, दूल्हे समेत 3 की मौत",
-          "summary": "मैनचेस्टर से पाकिस्तान आए 24 वर्षीय मुसैयब अब्बास की बारात के दौरान कार से टक्कर मारकर हत्या कर दी गई। तीन लोगों की मौत हुई। विवाद की जड़ें यूरोप में थीं और ज्यादातर आरोपी ब्रिटिश नागरिक हैं। ब्रिटेन के मैनचेस्टर से शादी करने पाकिस्तान पहुंचे 24 साल के मुसैयब अब्बास की अपनी ही बारात के दौरान हत्या कर दी गई.",
-          "region": "यूरोप और रूस"
         }
       }
     }
