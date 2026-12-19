@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 19, 2026 05:29 IST
+**Updated:** December 19, 2026 09:02 IST
 
 ---
 
@@ -30,17 +30,17 @@ Families of victims from Iran’s January protest crackdown are challenging offi
 
 General Atomics restarted MQ-9A Reaper production in San Diego. Heavy losses in the Iran conflict exposed a critical gap. The US now races to replenish vulnerable aircraft. This pivot complicates the shift toward cheaper drones for a potential Taiwan conflict. General Atomics is reviving its dormant MQ-9A Reaper production line after heavy Iran war losses, exposing a strategic bind as the US races to replenish a vulnerable workhorse while pivoting toward cheaper, mass-produced drones for a potential Taiwan conflict.
 
-### [From Golan to Gaza, Middle East remains on edge](https://news.un.org/feed/view/en/story/2026/12/1169019)
-*UN News* - Dec 17, 17:30 IST (iso: 2026-12-17T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg -->
-
-The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.
-
 ### [UN peacekeeping chief presses for aid access as $1.9 billion appeal launches](https://news.un.org/feed/view/en/story/2026/12/1169023)
 *UN News* - Dec 17, 17:30 IST (iso: 2026-12-17T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/14-12-2026-UNMISS-Jean-Pierre-Lacroix.jpg/image770x420cropped.jpg -->
 
 The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as the organization launched a $1.9 billion appeal for 2027. New data indicates a sharp rise in violence against civilians. The request emphasizes unimpeded aid delivery to affected populations. The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.
+
+### [From Golan to Gaza, Middle East remains on edge](https://news.un.org/feed/view/en/story/2026/12/1169019)
+*UN News* - Dec 17, 17:30 IST (iso: 2026-12-17T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg -->
+
+The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.
 
 ### [Private Jets, A Russian Oligarch, And A Kremlin-Backed Sanctions Evasion Scheme](https://www.rferl.org/a/russia-georgia-abramovich-ivanishvili-jets-sanctions/33922605.html)
 *Radio Free Europe / Liberty* - Dec 17, 16:56 IST (iso: 2026-12-17T11:26:01+00:00)
@@ -50,35 +50,13 @@ RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned E
 
 ---
 
-## Americas
-
-### [Landslide kills 21 in Peru as El Niño causes havoc in Latin America](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)
-*The Guardian* - Dec 19, 00:53 IST (iso: 2026-12-18T19:23:13+00:00)
-<!-- image: https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e -->
-
-A landslide in Peru killed 21 people as El Niño intensified across Latin America. Flooding in Paraguay displaced over 30,000 households. The warming eastern Pacific pattern is driving severe weather events. Regional infrastructure struggles to cope with the scale of the disruption. Flooding caused by the climate phenomenon has also displaced more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs.
-
-### [Canada’s top court cites racial profiling in forbidding arbitrary police stops](https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police)
-*The Guardian* - Dec 18, 22:48 IST (iso: 2026-12-18T17:18:16+00:00)
-<!-- image: https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb -->
-
-Canada’s Supreme Court ruled that arbitrary police stops violate rights. The decision targeted Quebec’s highway safety code. The court found the law disproportionately led to racial profiling. Police no longer have wide latitude to pull over drivers without cause. Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: o.
-
-### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
-*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
-
-The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
-
-### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
-*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
-
-Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
-
----
-
 ## Asia-Pacific
+
+### [NoMad Singapore brings New York dining glamour to Orchard Road with 4 restaurants and bars, and no](https://www.channelnewsasia.com/lifestyle/dining/nomad-singapore-orchard-road-restaurants-bars-6725041)
+*Channel News Asia* - Dec 19, 04:22 IST (iso: 2026-12-18T22:52:27+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--Sit-e_iP--/c_crop,h_1123,w_1997,x_1,y_345/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/img_9951.jpeg?itok=S0BRrPGM -->
+
+NoMad Singapore opened on Orchard Road with four restaurants and bars, importing the New York hotel dining model to the island. The original Manhattan property earned a Michelin star and hosted one of the world’s best bars. The Singapore location includes NoMad Grill, which serves American comfort food in a dimly lit, wood-paneled room. The hotel aims to replicate the celebrity-driven atmosphere of its New York counterpart.
 
 ### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
 *The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
@@ -130,6 +108,34 @@ AI data centers are moving from Singapore, Tokyo, and Seoul to secondary cities.
 
 ---
 
+## Americas
+
+### [Landslide kills 21 in Peru as El Niño causes havoc in Latin America](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)
+*The Guardian* - Dec 19, 00:53 IST (iso: 2026-12-18T19:23:13+00:00)
+<!-- image: https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e -->
+
+A landslide in Peru killed 21 people as El Niño intensified across Latin America. Flooding in Paraguay displaced over 30,000 households. The warming eastern Pacific pattern is driving severe weather events. Regional infrastructure struggles to cope with the scale of the disruption. Flooding caused by the climate phenomenon has also displaced more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs.
+
+### [Canada’s top court cites racial profiling in forbidding arbitrary police stops](https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police)
+*The Guardian* - Dec 18, 22:48 IST (iso: 2026-12-18T17:18:16+00:00)
+<!-- image: https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb -->
+
+Canada’s Supreme Court ruled that arbitrary police stops violate rights. The decision targeted Quebec’s highway safety code. The court found the law disproportionately led to racial profiling. Police no longer have wide latitude to pull over drivers without cause. Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: o.
+
+### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
+*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
+
+The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
+
+### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
+*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
+<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
+
+Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
+
+---
+
 ## Global / Multilateral
 
 ### [Guterres urges continued UN reform as he presents final UN80 progress report](https://news.un.org/feed/view/en/story/2026/12/1169031)
@@ -147,12 +153,6 @@ Over 30,000 people fled Port-au-Prince violence since 30 November. Gangs and sec
 ---
 
 ## Europe & Russia
-
-### [Japan announces record defence spending as it tells citizens to prepare for conflict](https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict)
-*The Guardian* - Dec 18, 15:44 IST (iso: 2026-12-18T10:14:12+00:00)
-<!-- image: https://i.guim.co.uk/img/media/e689158a6a7a041a11675180d58a839ca6294f94/86_0_4846_3878/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=4ff91d1a7eaf4d4564625efae0af70eb -->
-
-Japan announced its largest military buildup since World War II. The new security plan cites China as the greatest strategic challenge. Officials told citizens to prepare for long-term conflict. Rising tensions over the Taiwan Strait drove the spending increase. New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan StraitJapan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and renewed Chinese pressure on Taiwan fuelling the country’s biggest military buildup since the end of the second world war. The.
 
 ### [Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker](https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html)
 *Radio Free Europe / Liberty* - Dec 18, 15:31 IST (iso: 2026-12-18T10:01:37+00:00)

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T23:59:15.070568+00:00",
+  "generated_at": "2026-12-19T03:32:51.895508+00:00",
   "article_count": 50,
-  "total_unique_count": 254,
+  "total_unique_count": 262,
   "digest": {
-    "en": "The UN votes to shrink its Lebanon peacekeeping force while families dispute Iran’s official death toll from the protest crackdown. Meanwhile, a hawkish Fed turn pressures Indonesia, Japan, and the Philippines, and a Sentinel ICBM cost surge tests deterrence in a tripolar nuclear era.",
-    "hi": "दिल्ली के तापमान में गिरावट और उत्तर भारत में बर्फबारी सर्दी को गहरा रही है। इसी बीच अमेरिका में बर्फीले तूफान से बारह हजार घरों की बिजली चली गई। ईरान ने मिनाब हमले की अमेरिकी जांच की मांग भी रखी है।"
+    "en": "The UN votes on withdrawing its Lebanon peacekeepers, a move that reshapes the region's security architecture. Simultaneously, Canada's supreme court rules against arbitrary police stops, citing racial profiling in a landmark legal shift.",
+    "hi": "गूगल के एक और इंजीनियर ने एआई की छिपी सोच को लेकर इस्तीफा दे दिया है। इसी बीच अमेरिका ने ईरान पर भारत समेत कई देशों की कंपनियों के खिलाफ नए प्रतिबंध लगाए हैं।"
   },
   "articles": [
     {
@@ -16,6 +16,18 @@
       "image_url": "https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "summary": "Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.",
       "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "NoMad Singapore brings New York dining glamour to Orchard Road with 4 restaurants and bars, and no",
+      "url": "https://www.channelnewsasia.com/lifestyle/dining/nomad-singapore-orchard-road-restaurants-bars-6725041",
+      "source": "Channel News Asia",
+      "sources": [],
+      "published_at": "2026-12-18T22:52:27+00:00",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--Sit-e_iP--/c_crop,h_1123,w_1997,x_1,y_345/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/img_9951.jpeg?itok=S0BRrPGM",
+      "summary": "NoMad Singapore opened on Orchard Road with four restaurants and bars, importing the New York hotel dining model to the island. The original Manhattan property earned a Michelin star and hosted one of the world’s best bars. The Singapore location includes NoMad Grill, which serves American comfort food in a dimly lit, wood-paneled room. The hotel aims to replicate the celebrity-driven atmosphere of its New York counterpart.",
+      "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
     },
@@ -104,18 +116,6 @@
       "translations": {}
     },
     {
-      "title": "‘More and more children are going to die’ as clinics close",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg",
-      "summary": "UNICEF warned on 18 December that funding cuts will close health centres across Afghanistan, increasing child mortality. The agency said a record one million children received treatment for acute malnutrition this year, but the closures will reverse gains and leave many without care. More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
       "source": "UN News",
@@ -124,6 +124,18 @@
       "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image770x420cropped.jpg",
       "summary": "Secretary-General António Guterres urged Member States to sustain United Nations reform efforts. He warned that the organization cannot allow successive crises to dictate its future as he presents his final progress report. As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
       "region": "Global / Multilateral",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "‘More and more children are going to die’ as clinics close",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg",
+      "summary": "UNICEF warned on 18 December that funding cuts will close health centres across Afghanistan, increasing child mortality. The agency said a record one million children received treatment for acute malnutrition this year, but the closures will reverse gains and leave many without care. More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+      "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
     },
@@ -148,18 +160,6 @@
       "image_url": "https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=47af7a24c369f5a67c6540e1e041bfa5",
       "summary": "RFK Jr. visited Samoa in 2019 for vaccine research. Senate investigators are reviewing his testimony. Records show he framed a local tragedy as a natural experiment. The trip involved questionable scientific methods. His actions are under formal scrutiny. Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went thereRobert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with sc.",
       "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-      "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-      "source": "The Guardian",
-      "sources": [],
-      "published_at": "2026-12-18T10:14:12+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/e689158a6a7a041a11675180d58a839ca6294f94/86_0_4846_3878/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=4ff91d1a7eaf4d4564625efae0af70eb",
-      "summary": "Japan announced its largest military buildup since World War II. The new security plan cites China as the greatest strategic challenge. Officials told citizens to prepare for long-term conflict. Rising tensions over the Taiwan Strait drove the spending increase. New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan StraitJapan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and renewed Chinese pressure on Taiwan fuelling the country’s biggest military buildup since the end of the second world war. The.",
-      "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
@@ -212,18 +212,6 @@
       "translations": {}
     },
     {
-      "title": "From Golan to Gaza, Middle East remains on edge",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-17T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg",
-      "summary": "The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
       "source": "UN News",
@@ -231,6 +219,18 @@
       "published_at": "2026-12-17T12:00:00+00:00",
       "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/14-12-2026-UNMISS-Jean-Pierre-Lacroix.jpg/image770x420cropped.jpg",
       "summary": "The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as the organization launched a $1.9 billion appeal for 2027. New data indicates a sharp rise in violence against civilians. The request emphasizes unimpeded aid delivery to affected populations. The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "From Golan to Gaza, Middle East remains on edge",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg",
+      "summary": "The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -308,452 +308,452 @@
       "translations": {}
     },
     {
-      "title": "सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माने का प्रस्ताव, गो-संरक्षण के लिए प्राधिकरण की मांग",
-      "url": "https://www.amarujala.com/delhi-ncr/delhi-proposal-for-a-fine-of-up-to-five-lakh-rupees-for-leaving-cows-on-the-streets-2026-12-19",
-      "source": "Amar Ujala Breaking",
+      "title": "पहले दौर का सीट आवंटन परिणाम आज, 1650 सीटों पर 34 हजार से अधिक अभ्यर्थियों की नजर",
+      "url": "https://www.amarujala.com/education/ini-cet-january-2027-round-1-seat-allotment-result-today-check-dates-and-counselling-rules-2026-12-19",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-19T07:29:22+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/1_3bef5b43b57e98d0abf8c6c5c72897a9.jpeg?w=1200&dpr=1.0",
-      "summary": "दिल्ली विधानसभा में पेश प्रस्ताव के तहत सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माना लगाने की मांग की गई है। प्रस्ताव गो-संरक्षण के लिए नए प्राधिकरण की स्थापना भी चाहता है। दिल्ली की सड़कों पर गाय छोड़ने वाले पशुपालकों पर अब पांच लाख रुपये तक जुर्माना लगाने का प्रस्ताव विधानसभा में रखा गया है। सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माने का प्रस्ताव, गो-संरक्षण के लिए प्राधिकरण की मांग।",
+      "published_at": "2026-12-19T03:29:12+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/ini-cet-counselling_afd9d49082614b3a9f98a97a6d35ba0c.jpeg?w=1200&dpr=1.0",
+      "summary": "आईएनआई सीईटी जनवरी 2027 काउंसलिंग के पहले राउंड का परिणाम 19 दिसंबर को जारी होगा। 34 हजार से अधिक अभ्यर्थियों की नजर 1650 सीटों पर है। अभ्यर्थी पीडीएफ में अपना रैंक, संस्थान और पाठ्यक्रम देख सकेंगे। एम्स आज 19 दिसंबर को आईएनआई सीईटी जनवरी 2027 काउंसलिंग के पहले राउंड का सीट आवंटन परिणाम जारी करेगा। अभ्यर्थी आवंटन पीडीएफ में अपना रोल नंबर, रैंक, संस्थान और पाठ्यक्रम देख सकेंगे।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पहले दौर का सीट आवंटन परिणाम आज, 1650 सीटों पर 34 हजार से अधिक अभ्यर्थियों की नजर",
+          "summary": "आईएनआई सीईटी जनवरी 2027 काउंसलिंग के पहले राउंड का परिणाम 19 दिसंबर को जारी होगा। 34 हजार से अधिक अभ्यर्थियों की नजर 1650 सीटों पर है। अभ्यर्थी पीडीएफ में अपना रैंक, संस्थान और पाठ्यक्रम देख सकेंगे। एम्स आज 19 दिसंबर को आईएनआई सीईटी जनवरी 2027 काउंसलिंग के पहले राउंड का सीट आवंटन परिणाम जारी करेगा। अभ्यर्थी आवंटन पीडीएफ में अपना रोल नंबर, रैंक, संस्थान और पाठ्यक्रम देख सकेंगे।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "बेटी इनाया को क्यों लाइमलाइट से दूर रखती हैं अभिनेत्री? एआई और सोशल मीडिया को लेकर कही ये बात",
+      "url": "https://www.amarujala.com/entertainment/soha-ali-khan-reveals-why-she-keep-her-daughter-inaaya-away-from-public-eye-2026-12-19",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-19T03:28:29+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2025/02/19/saha-al-khana_9d40c0d8b8705ecdf5e61cf4de05af29.jpeg?w=1200&dpr=1.0",
+      "summary": "सोहा अली खान ने दिल्ली में हुए एक इवेंट पर मदरहुड की चुनौतियों पर बात की। उन्होंने बच्चों की प्राइवेसी को लेकर चिंता जताई। एआई और सोशल मीडिया के खतरे को लेकर भी उनका रुख स्पष्ट रहा। सोहा अली खान हाल ही में दिल्ली में हुए एक इवेंट का हिस्सा बनीं। इवेंट में अभिनेत्री मदरहुड की चुनौतियों को लेकर बात की।",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माने का प्रस्ताव, गो-संरक्षण के लिए प्राधिकरण की मांग",
-          "summary": "दिल्ली विधानसभा में पेश प्रस्ताव के तहत सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माना लगाने की मांग की गई है। प्रस्ताव गो-संरक्षण के लिए नए प्राधिकरण की स्थापना भी चाहता है। दिल्ली की सड़कों पर गाय छोड़ने वाले पशुपालकों पर अब पांच लाख रुपये तक जुर्माना लगाने का प्रस्ताव विधानसभा में रखा गया है। सड़कों पर गाय छोड़ने पर पांच लाख रुपये तक जुर्माने का प्रस्ताव, गो-संरक्षण के लिए प्राधिकरण की मांग।",
+          "title": "बेटी इनाया को क्यों लाइमलाइट से दूर रखती हैं अभिनेत्री? एआई और सोशल मीडिया को लेकर कही ये बात",
+          "summary": "सोहा अली खान ने दिल्ली में हुए एक इवेंट पर मदरहुड की चुनौतियों पर बात की। उन्होंने बच्चों की प्राइवेसी को लेकर चिंता जताई। एआई और सोशल मीडिया के खतरे को लेकर भी उनका रुख स्पष्ट रहा। सोहा अली खान हाल ही में दिल्ली में हुए एक इवेंट का हिस्सा बनीं। इवेंट में अभिनेत्री मदरहुड की चुनौतियों को लेकर बात की।",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या",
-      "url": "https://www.amarujala.com/india-news/after-chhattisgarh-assembly-vandalism-efforts-underway-to-incite-tribals-in-odisha-govt-2026-12-19",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-19T07:18:50+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/04/15/mohan-charan-majhi_8e741a1062a962b82e75bb9fb0be7206.jpeg?w=1200&dpr=1.0",
-      "summary": "ओडिशा सरकार ने छत्तीसगढ़ की घटना के बाद आदिवासियों के प्रदर्शन के वीडियो को मनगढ़ंत बताया है। सरकार ने इस घटनाक्रम के बाद सतर्कता बरतने का फैसला किया है। छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या अपील की?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या",
-          "summary": "ओडिशा सरकार ने छत्तीसगढ़ की घटना के बाद आदिवासियों के प्रदर्शन के वीडियो को मनगढ़ंत बताया है। सरकार ने इस घटनाक्रम के बाद सतर्कता बरतने का फैसला किया है। छत्तीसगढ़ की घटना के बाद ओडिशा सरकार सतर्क: आदिवासियों के प्रदर्शन के वीडियो को बताया मनगढ़ंत; क्या अपील की?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "दो दिन कोहरे में कमी के आसार, तापमान में आंशिक बढ़ोतरी से सर्दी से कुछ राहत की उम्मीद",
-      "url": "https://www.amarujala.com/lucknow/bitter-cold-in-up-chilly-days-and-shivering-nights-intense-cold-persists-get-latest-weather-update-2026-12-18",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-19T06:31:54+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/4cplus/2025/12/26/bhashhanae-thada-ka-asara-jara_b6df424ddd14e5d64c11ce0567c69a83.jpeg?w=1200&dpr=1.0",
-      "summary": "उत्तर प्रदेश में कड़ाके की ठंड और घने कोहरे का प्रकोप जारी है। उत्तर-पश्चिमी हवाओं के चलते तापमान में गिरावट दर्ज की जा रही है। दो दिन में कोहरे में कमी और तापमान में आंशिक बढ़ोतरी की उम्मीद है। उत्तर प्रदेश में कड़ाके की ठंड का प्रकोप जारी है। घने कोहरे और बर्फीले उत्तर-पश्चिमी हवाओं के चलते दिन और रात के तापमान में लगातार गिरावट दर्ज की जा रही है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "दो दिन कोहरे में कमी के आसार, तापमान में आंशिक बढ़ोतरी से सर्दी से कुछ राहत की उम्मीद",
-          "summary": "उत्तर प्रदेश में कड़ाके की ठंड और घने कोहरे का प्रकोप जारी है। उत्तर-पश्चिमी हवाओं के चलते तापमान में गिरावट दर्ज की जा रही है। दो दिन में कोहरे में कमी और तापमान में आंशिक बढ़ोतरी की उम्मीद है। उत्तर प्रदेश में कड़ाके की ठंड का प्रकोप जारी है। घने कोहरे और बर्फीले उत्तर-पश्चिमी हवाओं के चलते दिन और रात के तापमान में लगातार गिरावट दर्ज की जा रही है।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया",
-      "url": "https://www.amarujala.com/world/justice-cannot-have-a-double-standard-iran-links-epstein-transparency-push-to-demand-probe-into-minab-strike-2026-12-19",
+      "title": "'अपनी सोच छिपाने में कामयाब हो रहा एआई...': गूगल से एक महीने के अंदर दूसरे इंजीनियर का इस्तीफा",
+      "url": "https://www.amarujala.com/world/ai-succeeding-in-concealing-own-thinking-second-engineer-resigns-from-google-within-month-what-concerns-raise-2026-12-19",
       "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-18T23:52:09+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/20/iirana-ka-vathasha-mataralya-ka-paravakata-isamail-bghaii_dc0a46ab0f3b15d549629b6e72789916.jpeg?w=1200&dpr=1.0",
-      "summary": "ईरान ने अमेरिका से मिनाब हमले की जांच की मांग की। उन्होंने एपस्टीन मामले को उठाते हुए दोहरे मानदंडों का विरोध किया। 'दोहरे मानदंड नहीं चल सकते': ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया।",
+      "published_at": "2026-12-19T03:27:11+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/gagal-ka-itaraparatablta-tama-ka-parava-paramakha-nal-natha_099bbeb93cb4a2a0a403e76c18f3bad1.jpeg?w=1200&dpr=1.0",
+      "summary": "गूगल से एक महीने के भीतर दूसरे इंजीनियर ने इस्तीफा दिया। उन्होंने एआई की सोच छिपाने की क्षमता पर चिंता जताई। यह कदम कंपनी के भीतर बढ़ते असहमति का संकेत है। 'अपनी सोच छिपाने में कामयाब हो रहा एआई ': गूगल से एक महीने के अंदर दूसरे इंजीनियर का इस्तीफा।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'अपनी सोच छिपाने में कामयाब हो रहा एआई...': गूगल से एक महीने के अंदर दूसरे इंजीनियर का इस्तीफा",
+          "summary": "गूगल से एक महीने के भीतर दूसरे इंजीनियर ने इस्तीफा दिया। उन्होंने एआई की सोच छिपाने की क्षमता पर चिंता जताई। यह कदम कंपनी के भीतर बढ़ते असहमति का संकेत है। 'अपनी सोच छिपाने में कामयाब हो रहा एआई ': गूगल से एक महीने के अंदर दूसरे इंजीनियर का इस्तीफा।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?",
+      "url": "https://www.amarujala.com/world/usa-sanctions-firms-of-india-china-pakistan-for-iran-oil-trade-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-19T03:14:35+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/04/01/iran-oil-tanker_ace6c1be3ee3a1067040224165b3c056.jpeg?w=1200&dpr=1.0",
+      "summary": "अमेरिका ने ईरान से तेल व्यापार को लेकर कड़ा रुख अपनाया है। भारत, चीन और पाकिस्तान की कंपनियों पर प्रतिबंध लगाए गए हैं। यह कदम क्षेत्रीय ऊर्जा गतिविधियों पर सीधा असर डालेगा। अमेरिका: ईरान से तेल व्यापार को लेकर यूएस का कड़ा रुख, भारत-चीन और पाकिस्तान की कंपनियों पर लगाया प्रतिबंध। ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?",
       "region": "Middle East & Africa",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया",
-          "summary": "ईरान ने अमेरिका से मिनाब हमले की जांच की मांग की। उन्होंने एपस्टीन मामले को उठाते हुए दोहरे मानदंडों का विरोध किया। 'दोहरे मानदंड नहीं चल सकते': ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया।",
+          "title": "ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?",
+          "summary": "अमेरिका ने ईरान से तेल व्यापार को लेकर कड़ा रुख अपनाया है। भारत, चीन और पाकिस्तान की कंपनियों पर प्रतिबंध लगाए गए हैं। यह कदम क्षेत्रीय ऊर्जा गतिविधियों पर सीधा असर डालेगा। अमेरिका: ईरान से तेल व्यापार को लेकर यूएस का कड़ा रुख, भारत-चीन और पाकिस्तान की कंपनियों पर लगाया प्रतिबंध। ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?",
           "region": "मध्य पूर्व और अफ्रीका"
         }
       }
     },
     {
-      "title": "भाजपा और शिरोमणि अकाली दल के बीच तय हुआ 45-72 का फार्मूला, अगले हफ्ते घोषणा संभव",
-      "url": "https://www.amarujala.com/india-news/punjab-elections-2027-45-72-seat-sharing-formula-finalized-between-bjp-sad-announcement-likely-next-week-2026-12-19",
+      "title": "कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?",
+      "url": "https://www.amarujala.com/technology/tech-diary/google-launches-gemini-helium-cuts-coding-costs-by-up-30-works-twice-fast-2026-12-19",
       "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-18T23:43:55+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/punjab-elections-2027-45-72-seat-sharing-formula-finalized-between-bjp-sad-announcement-likely-nex_429d172a305bd66d8d56502a3605064d.jpeg?w=1200&dpr=1.0",
-      "summary": "भाजपा और शिरोमणि अकाली दल ने पंजाब चुनावों के लिए 45-72 सीटों का बंटवारा तय किया। अगले हफ्ते इसकी घोषणा संभव है। भाजपा और शिरोमणि अकाली दल के बीच तय हुआ 45-72 का फार्मूला, अगले हफ्ते घोषणा संभव।",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भाजपा और शिरोमणि अकाली दल के बीच तय हुआ 45-72 का फार्मूला, अगले हफ्ते घोषणा संभव",
-          "summary": "भाजपा और शिरोमणि अकाली दल ने पंजाब चुनावों के लिए 45-72 सीटों का बंटवारा तय किया। अगले हफ्ते इसकी घोषणा संभव है। भाजपा और शिरोमणि अकाली दल के बीच तय हुआ 45-72 का फार्मूला, अगले हफ्ते घोषणा संभव।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी",
-      "url": "https://www.amarujala.com/world/world-updates-of-19-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-19",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T23:31:46+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0",
-      "summary": "डोनाल्ड ट्रंप ने अगले साल किम जोंग उन से मिलने की घोषणा की। उन्होंने दक्षिण कोरिया से अमेरिकी सैनिक हटाने की भी धमकी दी। अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी",
-          "summary": "डोनाल्ड ट्रंप ने अगले साल किम जोंग उन से मिलने की घोषणा की। उन्होंने दक्षिण कोरिया से अमेरिकी सैनिक हटाने की भी धमकी दी। अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "कांग्रेस बोली- किसानों को राहत देने में नाकाम सरकार; नासिक में ठेकेदार से कमीशन मांगने का आरोप",
-      "url": "https://www.amarujala.com/india-news/maharashtra-updates-of-19-dec-maharashtra-news-politics-crime-mumbai-thane-maharashtra-news-in-hindi-2026-12-19",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-18T23:23:14+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/10/29/maharashhatara-apadata-maharashtra-update_c05c4bc4926cdf82655e822da545b54b.jpeg?w=1200&dpr=1.0",
-      "summary": "कांग्रेस ने महाराष्ट्र सरकार को किसानों की राहत में नाकाम बताया। नासिक में ठेकेदार से कमीशन मांगने का आरोप भी लगाया गया। कांग्रेस बोली- किसानों को राहत देने में नाकाम सरकार; नासिक में ठेकेदार से कमीशन मांगने का आरोप।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कांग्रेस बोली- किसानों को राहत देने में नाकाम सरकार; नासिक में ठेकेदार से कमीशन मांगने का आरोप",
-          "summary": "कांग्रेस ने महाराष्ट्र सरकार को किसानों की राहत में नाकाम बताया। नासिक में ठेकेदार से कमीशन मांगने का आरोप भी लगाया गया। कांग्रेस बोली- किसानों को राहत देने में नाकाम सरकार; नासिक में ठेकेदार से कमीशन मांगने का आरोप।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया?",
-      "url": "https://www.amarujala.com/world/more-opportunity-for-workers-more-customers-for-businesses-canadian-pm-mark-carney-on-cepa-2026-12-19",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-18T23:22:27+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/kanada-ka-parathhanamatara-maraka-karana_6c48c2e00aaac9369e2ac8fa9c865ed3.jpeg?w=1200&dpr=1.0",
-      "summary": "पीएम कार्नी ने भारत-कनाडा व्यापार समझौते से कामगारों को अवसर मिलेंगे, कहा। कारोबारियों को नए ग्राहक मिलने का दावा किया गया। भारत-कनाडा व्यापार समझौता: पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया?",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया?",
-          "summary": "पीएम कार्नी ने भारत-कनाडा व्यापार समझौते से कामगारों को अवसर मिलेंगे, कहा। कारोबारियों को नए ग्राहक मिलने का दावा किया गया। भारत-कनाडा व्यापार समझौता: पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया?",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर",
-      "url": "https://www.amarujala.com/india-news/bjp-to-hold-first-national-executive-meeting-under-nitin-nabin-on-december-19-20-news-in-hindi-2026-12-19",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T22:55:46+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/bjp-to-hold-first-national-executive-meeting-under-nitin-nabin-on-december-19-20-news-in-hindi_6a8dc26ff99572c05d986068d5380fef.jpeg?w=1200&dpr=1.0",
-      "summary": "नितिन गडकरी ने 19 दिसंबर को भाजपा की पहली राष्ट्रीय कार्यकारिणी बैठक की अध्यक्षता की। पांच राज्यों के विधानसभा चुनावों की रणनीति पर चर्चा हुई। बैठक दिल्ली में आयोजित की गई। आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर।",
+      "published_at": "2026-12-19T03:05:12+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/jamana-halyama_0bdec2fced658d407385c9eccfc1c675.jpeg",
+      "summary": "गूगल ने जेमिनी हीलियम मॉडल पेश किया है। यह कोडिंग खर्च 20 से 30 प्रतिशत तक घटा सकता है। इंटरैक्शन दोगुनी तेजी से पूरे होंगे। एक साथ कई काम संभालने की क्षमता भी है। गूगल ने जेमिनी हीलियम पेश किया है। कोडिंग खर्च 20 से 30 प्रतिशत तक घट सकता है। कई काम एक साथ संभाल सकेगा एक्सेस। कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर",
-          "summary": "नितिन गडकरी ने 19 दिसंबर को भाजपा की पहली राष्ट्रीय कार्यकारिणी बैठक की अध्यक्षता की। पांच राज्यों के विधानसभा चुनावों की रणनीति पर चर्चा हुई। बैठक दिल्ली में आयोजित की गई। आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर।",
+          "title": "कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?",
+          "summary": "गूगल ने जेमिनी हीलियम मॉडल पेश किया है। यह कोडिंग खर्च 20 से 30 प्रतिशत तक घटा सकता है। इंटरैक्शन दोगुनी तेजी से पूरे होंगे। एक साथ कई काम संभालने की क्षमता भी है। गूगल ने जेमिनी हीलियम पेश किया है। कोडिंग खर्च 20 से 30 प्रतिशत तक घट सकता है। कई काम एक साथ संभाल सकेगा एक्सेस। कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "उत्तर भारत में कड़ाके की ठंड, पहाड़ी राज्यों में बर्फबारी से जमे नदी-नाले; दिल्ली में और गिरेगा पारा",
-      "url": "https://www.amarujala.com/delhi-ncr/weather-severe-cold-in-north-india-snowfall-in-hilly-states-mercury-to-drop-further-in-delhi-2026-12-19",
-      "source": "Amar Ujala Breaking",
+      "title": "12वीं की समय-सारणी में हुआ बदलाव, 11 मार्च से शुरू होंगे पेपर, देखें संशोधित डेटशीट",
+      "url": "https://www.amarujala.com/education/assam-hs-routine-2027-revised-check-class-12-exam-dates-and-practical-schedule-2026-12-19",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-18T22:19:38+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/1_f4890cfd040f916d547c2955d9bbd043.jpeg?w=1200&dpr=1.0",
-      "summary": "उत्तर भारत में कड़ाके की ठंड ने जनजीवन को प्रभावित किया। पहाड़ी राज्यों में बर्फबारी से नदियां जम गईं। दिल्ली में तापमान और गिरने की संभावना है। बुनियादी सेवाएं प्रभावित हुई हैं। उत्तर भारत और पहाड़ी राज्यों में कड़ाके की ठंड ने जनजीवन और बुनियादी सेवाओं पर गहरा असर डाला है। उत्तर भारत में कड़ाके की ठंड, पहाड़ी राज्यों में बर्फबारी से जमे नदी-नाले; दिल्ली में और गिरेगा पारा।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "उत्तर भारत में कड़ाके की ठंड, पहाड़ी राज्यों में बर्फबारी से जमे नदी-नाले; दिल्ली में और गिरेगा पारा",
-          "summary": "उत्तर भारत में कड़ाके की ठंड ने जनजीवन को प्रभावित किया। पहाड़ी राज्यों में बर्फबारी से नदियां जम गईं। दिल्ली में तापमान और गिरने की संभावना है। बुनियादी सेवाएं प्रभावित हुई हैं। उत्तर भारत और पहाड़ी राज्यों में कड़ाके की ठंड ने जनजीवन और बुनियादी सेवाओं पर गहरा असर डाला है। उत्तर भारत में कड़ाके की ठंड, पहाड़ी राज्यों में बर्फबारी से जमे नदी-नाले; दिल्ली में और गिरेगा पारा।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "अवदान और कीर्ति चौधरी की कविता- हर पंक्ति से",
-      "url": "https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-avdan-keerti-chaudhari-ki-kavita-har-pankti-se-2026-12-18",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-18T22:17:19+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/aaj-ka-shabd_f23b5607c67338ea50d02b79be7d0326.jpeg?w=1200&dpr=1.0",
-      "summary": "कीर्ति चौधरी की कविता 'हर पंक्ति से' प्रकाशित हुई है। इसमें अवदान और भावनात्मक गहराई का वर्णन है। कविता ने पाठकों का ध्यान खींचा। यह साहित्यिक मंच पर चर्चित रही। आज का शब्द: अवदान और कीर्ति चौधरी की कविता- हर पंक्ति से।",
+      "published_at": "2026-12-19T03:01:17+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2025/06/20/exam_9fe73541baa9733912dc6989f4c3bfe2.jpeg?w=1200&dpr=1.0",
+      "summary": "असम बोर्ड ने कक्षा 12 की परीक्षाओं की तारीखें बदल दी हैं। परीक्षाएं 11 मार्च से 9 अप्रैल तक होंगी। प्रायोगिक परीक्षाएं जनवरी में आयोजित की जाएंगी। असम बोर्ड ने कक्षा 12वीं की अंतिम परीक्षा 2027 की संशोधित समय-सारणी जारी कर दी है। 12वीं की समय-सारणी में हुआ बदलाव, 11 मार्च से शुरू होंगे पेपर, देखें संशोधित डेटशीट।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "अवदान और कीर्ति चौधरी की कविता- हर पंक्ति से",
-          "summary": "कीर्ति चौधरी की कविता 'हर पंक्ति से' प्रकाशित हुई है। इसमें अवदान और भावनात्मक गहराई का वर्णन है। कविता ने पाठकों का ध्यान खींचा। यह साहित्यिक मंच पर चर्चित रही। आज का शब्द: अवदान और कीर्ति चौधरी की कविता- हर पंक्ति से।",
+          "title": "12वीं की समय-सारणी में हुआ बदलाव, 11 मार्च से शुरू होंगे पेपर, देखें संशोधित डेटशीट",
+          "summary": "असम बोर्ड ने कक्षा 12 की परीक्षाओं की तारीखें बदल दी हैं। परीक्षाएं 11 मार्च से 9 अप्रैल तक होंगी। प्रायोगिक परीक्षाएं जनवरी में आयोजित की जाएंगी। असम बोर्ड ने कक्षा 12वीं की अंतिम परीक्षा 2027 की संशोधित समय-सारणी जारी कर दी है। 12वीं की समय-सारणी में हुआ बदलाव, 11 मार्च से शुरू होंगे पेपर, देखें संशोधित डेटशीट।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे",
-      "url": "https://www.amarujala.com/world/maine-blizzard-power-outage-more-than-12000-homes-businesses-without-electricity-restoration-efforts-continue-2026-12-19",
-      "source": "Amar Ujala Breaking",
+      "title": "42 मौतों की पुष्टि, अब तक 34 शव बाहर निकाले गए; रेस्क्यू अभियान में क्यों हो रही देरी?",
+      "url": "https://www.amarujala.com/india-news/bengal-mine-blast-11-more-bodies-brought-to-surface-total-rises-to-34-2026-12-19",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-18T20:33:15+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/02/25/amaraka-ma-bhara-brafabra_878805015f57c7ae6a11d67527dce612.gif?w=1200&dpr=1.0",
-      "summary": "अमेरिका में बर्फीले तूफान ने 12 हजार घरों की बिजली काट दी। गिरे पेड़ों ने यातायात को बाधित किया। स्थानीय प्रशासन ने राहत कार्य शुरू किए। बिजली आपूर्ति बहाल होने में समय लगेगा। अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे हालात?",
+      "published_at": "2026-12-19T03:00:16+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/15/bgal-khathana-hathasa_bec0bd854a66b8556674c6d76cc8638e.gif?w=1200&dpr=1.0",
+      "summary": "बंगाल की खदान में हुए विस्फोट में 42 मौतों की पुष्टि हुई है। अब तक 34 शवों को बाहर निकाला गया है। रेस्क्यू दल को बाकी शवों तक पहुंचने में देरी हो रही है। बंगाल खदान हादसा: 42 मौतों की पुष्टि, अब तक 34 शव बाहर निकाले गए; रेस्क्यू अभियान में क्यों हो रही देरी?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "42 मौतों की पुष्टि, अब तक 34 शव बाहर निकाले गए; रेस्क्यू अभियान में क्यों हो रही देरी?",
+          "summary": "बंगाल की खदान में हुए विस्फोट में 42 मौतों की पुष्टि हुई है। अब तक 34 शवों को बाहर निकाला गया है। रेस्क्यू दल को बाकी शवों तक पहुंचने में देरी हो रही है। बंगाल खदान हादसा: 42 मौतों की पुष्टि, अब तक 34 शव बाहर निकाले गए; रेस्क्यू अभियान में क्यों हो रही देरी?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "काम और परिवार का दबाव बढ़ा रहा है स्ट्रेस? इन तरीकों से पा सकते हैं आराम",
+      "url": "https://www.amarujala.com/photo-gallery/lifestyle/fitness/how-to-manage-stress-in-everyday-life-causes-of-stress-and-effective-ways-to-get-relief-2026-12-18",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-19T03:00:03+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/03/international-stress-awareness-week_7212c294c75eeba2db8b26429b076338.jpeg?w=1200&dpr=1.0",
+      "summary": "लंबे समय तक बना तनाव सेहत बिगाड़ सकता है। नियमित व्यायाम, अच्छी नींद और संतुलित भोजन से इसे नियंत्रित किया जा सकता है। अपनों से बातचीत और सांस लेने के अभ्यास भी मददगार हैं। स्ट्रेस जीवन की सामान्य प्रतिक्रिया है, लेकिन लंबे समय तक बना तनाव मानसिक और शारीरिक सेहत बिगाड़ सकता है। नियमित व्यायाम, अच्छी नींद, संतुलित भोजन, अपनों से बातचीत और सांस लेने के अभ्यास से इसे नियंत्रित करने में मदद मिलती है।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "काम और परिवार का दबाव बढ़ा रहा है स्ट्रेस? इन तरीकों से पा सकते हैं आराम",
+          "summary": "लंबे समय तक बना तनाव सेहत बिगाड़ सकता है। नियमित व्यायाम, अच्छी नींद और संतुलित भोजन से इसे नियंत्रित किया जा सकता है। अपनों से बातचीत और सांस लेने के अभ्यास भी मददगार हैं। स्ट्रेस जीवन की सामान्य प्रतिक्रिया है, लेकिन लंबे समय तक बना तनाव मानसिक और शारीरिक सेहत बिगाड़ सकता है। नियमित व्यायाम, अच्छी नींद, संतुलित भोजन, अपनों से बातचीत और सांस लेने के अभ्यास से इसे नियंत्रित करने में मदद मिलती है।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "'डरो मत, शादी करके बच्चे ज्यादा से ज्यादा पैदा करो', जेडी वेंस अमेरिकियों को दे रहे मोहन भागवत वाला",
+      "url": "https://hindi.news18.com/world/america-go-marry-and-have-more-kids-us-vice-president-j-d-vance-urges-youth-of-country-11068567.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-19T02:53:18+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/07/jd-vance-2026-07-de16c5bc8ba849e20415f43f4c470671-1200x800.jpg",
+      "summary": "अमेरिका के उपराष्ट्रपति जेडी वेंस ने युवाओं को सलाह दी है। उन्होंने कहा कि सही उम्र पर शादी करके अधिक बच्चे पैदा किए जाएं। वेंस स्वयं चार बच्चों के पिता हैं। JD Vance Appeal for Marriage and Kids: अमेरिका के उपराष्ट्रपति जेडी वेंस ने अपने देश के युवाओं को एक दिलचस्प सलाह दी है. चार बच्चों के पिता वेंस ने अमेरिका ने युवाओं को सलाह दी है कि कि वे सही उम्र पर शादी करके ज्यादा से ज्यादा बच्चे पैदा करें और इससे डरें बिल्कुल नहीं.",
       "region": "Americas",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे",
-          "summary": "अमेरिका में बर्फीले तूफान ने 12 हजार घरों की बिजली काट दी। गिरे पेड़ों ने यातायात को बाधित किया। स्थानीय प्रशासन ने राहत कार्य शुरू किए। बिजली आपूर्ति बहाल होने में समय लगेगा। अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे हालात?",
+          "title": "'डरो मत, शादी करके बच्चे ज्यादा से ज्यादा पैदा करो', जेडी वेंस अमेरिकियों को दे रहे मोहन भागवत वाला",
+          "summary": "अमेरिका के उपराष्ट्रपति जेडी वेंस ने युवाओं को सलाह दी है। उन्होंने कहा कि सही उम्र पर शादी करके अधिक बच्चे पैदा किए जाएं। वेंस स्वयं चार बच्चों के पिता हैं। JD Vance Appeal for Marriage and Kids: अमेरिका के उपराष्ट्रपति जेडी वेंस ने अपने देश के युवाओं को एक दिलचस्प सलाह दी है. चार बच्चों के पिता वेंस ने अमेरिका ने युवाओं को सलाह दी है कि कि वे सही उम्र पर शादी करके ज्यादा से ज्यादा बच्चे पैदा करें और इससे डरें बिल्कुल नहीं.",
           "region": "अमेरिका"
         }
       }
     },
     {
-      "title": "भाजपा की राष्ट्रीय कार्यकारिणी के लिए यमुनापार तैयार, पार्टी ने झोंकी ताकत; व्यापक यातायात प्रबंध",
-      "url": "https://www.amarujala.com/delhi-ncr/trans-yamuna-area-ready-for-bjp-national-executive-meeting-extensive-traffic-arrangements-2026-12-19",
+      "title": "'ड्यून 3' को पछाड़ 'डूम्सडे' ने पार किया 200 करोड़ का आंकड़ा, 'ईठा' ने कमाए 100 करोड़",
+      "url": "https://www.amarujala.com/entertainment/box-office-collection-avengers-doomsday-day-2-dune-3-ramayana-maatrubhumi-eetha-report-2026-12-19",
       "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-18T20:28:17+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/1_1591e8ec8690d4ef303bc4df12f32aaf.jpeg?w=1200&dpr=1.0",
-      "summary": "दिल्ली प्रदेश भाजपा ने यमुनापार में बैठक की तैयारियां पूरी कीं। व्यापक यातायात प्रबंधन का इंतजाम किया गया। पार्टी ने सुरक्षा और लॉजिस्टिक्स में ताकत लगाई। दो दिवसीय बैठक सुचारू रूप से चलेगी। भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी की बैठक के लिए दिल्ली प्रदेश भाजपा ने यमुनापार में तैयारियों को अंतिम रूप दे दिया है। भाजपा की राष्ट्रीय कार्यकारिणी के लिए यमुनापार तैयार, पार्टी ने झोंकी ताकत; व्यापक यातायात प्रबंध।",
+      "published_at": "2026-12-19T02:50:44+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/dayana-parata-thara-oura-evajarasa-damasada_2efc72c45b82f64c2dea39c94bd20123.jpeg?w=1200&dpr=1.0",
+      "summary": "'एवेंजर्स डूम्सडे' ने भारत में 200 करोड़ का आंकड़ा पार कर लिया है। 'ड्यून 3' की शुरुआत धीमी रही है। श्रद्धा कपूर की 'ईठा' ने 15 दिनों में 109 करोड़ कमाए हैं। हॉलीवुड फिल्म 'एवेंजर्स डूम्सडे' भारत में अच्छा कलेक्शन कर रही है। वहीं, 'ड्यून 3' ने पहले दिन भारतीय बॉक्स ऑफिस पर बेहद धीमी शुरुआत की। इनके अलावा श्रद्धा कपूर की 'ईठा' ने 15 दिनों में 109 करोड़ कमा लिए हैं।",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "भाजपा की राष्ट्रीय कार्यकारिणी के लिए यमुनापार तैयार, पार्टी ने झोंकी ताकत; व्यापक यातायात प्रबंध",
-          "summary": "दिल्ली प्रदेश भाजपा ने यमुनापार में बैठक की तैयारियां पूरी कीं। व्यापक यातायात प्रबंधन का इंतजाम किया गया। पार्टी ने सुरक्षा और लॉजिस्टिक्स में ताकत लगाई। दो दिवसीय बैठक सुचारू रूप से चलेगी। भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी की बैठक के लिए दिल्ली प्रदेश भाजपा ने यमुनापार में तैयारियों को अंतिम रूप दे दिया है। भाजपा की राष्ट्रीय कार्यकारिणी के लिए यमुनापार तैयार, पार्टी ने झोंकी ताकत; व्यापक यातायात प्रबंध।",
+          "title": "'ड्यून 3' को पछाड़ 'डूम्सडे' ने पार किया 200 करोड़ का आंकड़ा, 'ईठा' ने कमाए 100 करोड़",
+          "summary": "'एवेंजर्स डूम्सडे' ने भारत में 200 करोड़ का आंकड़ा पार कर लिया है। 'ड्यून 3' की शुरुआत धीमी रही है। श्रद्धा कपूर की 'ईठा' ने 15 दिनों में 109 करोड़ कमाए हैं। हॉलीवुड फिल्म 'एवेंजर्स डूम्सडे' भारत में अच्छा कलेक्शन कर रही है। वहीं, 'ड्यून 3' ने पहले दिन भारतीय बॉक्स ऑफिस पर बेहद धीमी शुरुआत की। इनके अलावा श्रद्धा कपूर की 'ईठा' ने 15 दिनों में 109 करोड़ कमा लिए हैं।",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "शेख हसीना, राजनीतिक हिंसा और गारमेंट उद्योग… बांग्लादेश की BNP सरकार क्यों घिरी?",
-      "url": "https://www.patrika.com/world-news/bangladesh-bnp-government-political-crisis-garment-industry-shift-india-21246721",
-      "source": "Patrika (World)",
+      "title": "आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया",
+      "url": "https://www.amarujala.com/world/war-objective-to-dismantle-hamas-islamic-jihad-not-yet-achieved-israeli-pm-eisenkot-idf-struck-suspects-2026-12-19",
+      "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-18T20:22:02+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/11/sheikh-hasina_.webp",
-      "summary": "बांग्लादेश की बीएनपी सरकार शेख हसीना की भारत से वापसी और गारमेंट सेक्टर में जारी अशांति के कारण घिरी है। यह स्थिति देश की प्रशासनिक क्षमता और आर्थिक प्राथमिकताओं पर गहरा प्रभाव डाल रही है। Bangladesh: बांग्लादेश की BNP सरकार एक साथ दो बड़े संकटों का सामना कर रही है। पूर्व प्रधानमंत्री शेख हसीना की भारत से संभावित वापसी को लेकर राजनीतिक तनाव बढ़ रहा है, वहीं देश के गारमेंट सेक्टर में कई हफ्तों से जारी अशांति ने आर्थिक मुश्किलें बढ़ा दी हैं।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शेख हसीना, राजनीतिक हिंसा और गारमेंट उद्योग… बांग्लादेश की BNP सरकार क्यों घिरी?",
-          "summary": "बांग्लादेश की बीएनपी सरकार शेख हसीना की भारत से वापसी और गारमेंट सेक्टर में जारी अशांति के कारण घिरी है। यह स्थिति देश की प्रशासनिक क्षमता और आर्थिक प्राथमिकताओं पर गहरा प्रभाव डाल रही है। Bangladesh: बांग्लादेश की BNP सरकार एक साथ दो बड़े संकटों का सामना कर रही है। पूर्व प्रधानमंत्री शेख हसीना की भारत से संभावित वापसी को लेकर राजनीतिक तनाव बढ़ रहा है, वहीं देश के गारमेंट सेक्टर में कई हफ्तों से जारी अशांति ने आर्थिक मुश्किलें बढ़ा दी हैं।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "एपस्टीन मामले में पारदर्शिता की मांग का हवाला देकर ईरान ने अमेरिका को घेरा, मिनाब हमले की जांच की",
-      "url": "https://www.patrika.com/world-news/iran-demands-us-war-crimes-probe-minab-lamerd-epstein-files-21247302",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-18T20:20:24+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Iran-US-war.webp",
-      "summary": "ईरान ने अमेरिका पर दोहरे मानदंड अपनाने का आरोप लगाया है। विदेश मंत्रालय प्रवक्ता इस्माइल बकाई ने एपस्टीन दस्तावेजों के हवाले से मिनाब और लामेरद में हुए हमलों की जांच की मांग की है। Iran US war: ईरान ने अमेरिका पर जवाबदेही के मामले में दोहरे मानदंड अपनाने का आरोप लगाया है। ईरानी विदेश मंत्रालय के प्रवक्ता इस्माइल बकाई ने अमेरिकी कांग्रेस में जेफ्री एपस्टीन से जुड़े दस्तावेज सार्वजनिक करने के लिए हुई कार्रवाई का हवाला देते हुए ईरान के मिनाब और लामेरद शहरों में हुए कथित हमलों की भी जांच कराने की मांग की है।",
+      "published_at": "2026-12-19T02:47:23+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/war-objective-to-dismantle-hamas-islamic-jihad-not-yet-achieved-israeli-pm-eisenkot-idf-says-tr_23bb490a29cf7318bca97dfe7faf46aa.jpeg?w=1200&dpr=1.0",
+      "summary": "इज़राइल के प्रधानमंत्री ने कहा कि हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं हुआ है। आईडीएफ ने संदिग्ध लक्ष्यों पर हमला किया है। आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया।",
       "region": "Middle East & Africa",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "एपस्टीन मामले में पारदर्शिता की मांग का हवाला देकर ईरान ने अमेरिका को घेरा, मिनाब हमले की जांच की",
-          "summary": "ईरान ने अमेरिका पर दोहरे मानदंड अपनाने का आरोप लगाया है। विदेश मंत्रालय प्रवक्ता इस्माइल बकाई ने एपस्टीन दस्तावेजों के हवाले से मिनाब और लामेरद में हुए हमलों की जांच की मांग की है। Iran US war: ईरान ने अमेरिका पर जवाबदेही के मामले में दोहरे मानदंड अपनाने का आरोप लगाया है। ईरानी विदेश मंत्रालय के प्रवक्ता इस्माइल बकाई ने अमेरिकी कांग्रेस में जेफ्री एपस्टीन से जुड़े दस्तावेज सार्वजनिक करने के लिए हुई कार्रवाई का हवाला देते हुए ईरान के मिनाब और लामेरद शहरों में हुए कथित हमलों की भी जांच कराने की मांग की है।",
+          "title": "आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया",
+          "summary": "इज़राइल के प्रधानमंत्री ने कहा कि हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं हुआ है। आईडीएफ ने संदिग्ध लक्ष्यों पर हमला किया है। आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया।",
           "region": "मध्य पूर्व और अफ्रीका"
         }
       }
     },
     {
-      "title": "जापान में बड़े भूकंप की चेतावनी: इन प्रांतों में जारी किया गया अलर्ट, आठ तीव्रता के झटके का खतरा 10",
-      "url": "https://www.amarujala.com/world/japan-warns-of-possible-major-earthquake-after-magnitude-7-2-quake-off-hokkaido-news-in-hindi-2026-12-19",
+      "title": "गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?",
+      "url": "https://www.amarujala.com/world/un-security-council-agrees-to-senior-un-official-as-caretaker-after-failing-to-pick-new-leader-2026-12-19",
       "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-18T20:20:11+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido_0d302534928cf2c233e6d5532b545bc4.jpeg?w=1200&dpr=1.0",
-      "summary": "होकाइडो के समुद्र में 7.2 तीव्रता के भूकंप के बाद जापान ने बड़े भूकंप की चेतावनी जारी की है। कई प्रांतों में अलर्ट जारी कर आठ तीव्रता के झटके के खतरे को दस गुना बढ़ा दिया गया है। जापान में बड़े भूकंप की चेतावनी: इन प्रांतों में जारी किया गया अलर्ट, आठ तीव्रता के झटके का खतरा 10।",
+      "published_at": "2026-12-19T02:40:24+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/sayakata-rashhatara_9b9935865d00637807d4518766bb7011.jpeg?w=1200&dpr=1.0",
+      "summary": "संयुक्त राष्ट्र सुरक्षा परिषद ने नए महासचिव पर सहमति नहीं बना पाई। एक वरिष्ठ अधिकारी को अंतरिम प्रमुख के रूप में नियुक्त किया गया है। कौन संभालेगा यूएन की कमान?: गुतारेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख? गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?",
+      "region": "Global / Multilateral",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?",
+          "summary": "संयुक्त राष्ट्र सुरक्षा परिषद ने नए महासचिव पर सहमति नहीं बना पाई। एक वरिष्ठ अधिकारी को अंतरिम प्रमुख के रूप में नियुक्त किया गया है। कौन संभालेगा यूएन की कमान?: गुतारेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख? गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?",
+          "region": "वैश्विक / बहुपक्षीय"
+        }
+      }
+    },
+    {
+      "title": "'व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?",
+      "url": "https://www.amarujala.com/world/donald-trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-on-trade-deal-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-19T02:37:07+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/donald-trump-south-korea_6470e1f3ea4cce8ca148a8fe7dfc61d3.jpeg?w=1200&dpr=1.0",
+      "summary": "ट्रंप ने चेतावनी दी है कि व्यापार समझौता न होने पर अमेरिका दक्षिण कोरिया से सैनिक हटा लेगा। यह बयान व्यापार वार्ता के संदर्भ में दिया गया है। ट्रेड डील: व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक? ट्रंप ने दी चेतावनी। 'व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "जापान में बड़े भूकंप की चेतावनी: इन प्रांतों में जारी किया गया अलर्ट, आठ तीव्रता के झटके का खतरा 10",
-          "summary": "होकाइडो के समुद्र में 7.2 तीव्रता के भूकंप के बाद जापान ने बड़े भूकंप की चेतावनी जारी की है। कई प्रांतों में अलर्ट जारी कर आठ तीव्रता के झटके के खतरे को दस गुना बढ़ा दिया गया है। जापान में बड़े भूकंप की चेतावनी: इन प्रांतों में जारी किया गया अलर्ट, आठ तीव्रता के झटके का खतरा 10।",
+          "title": "'व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?",
+          "summary": "ट्रंप ने चेतावनी दी है कि व्यापार समझौता न होने पर अमेरिका दक्षिण कोरिया से सैनिक हटा लेगा। यह बयान व्यापार वार्ता के संदर्भ में दिया गया है। ट्रेड डील: व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक? ट्रंप ने दी चेतावनी। 'व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "असम में विकास कार्यों की बदहाल तस्वीर: अधूरे निर्माण, ठेकों में अनियमितता; सीएजी रिपोर्ट में क्या",
-      "url": "https://www.amarujala.com/india-news/cag-flags-systemic-lapses-unfruitful-spending-across-assam-govt-departments-2026-12-19",
-      "source": "Amar Ujala Breaking",
+      "title": "नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+      "url": "https://www.amarujala.com/world/fired-college-football-coaches-to-earn-433-crore-rupees-without-working-after-getting-buyout-payouts-2026-12-19",
+      "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-18T20:00:44+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/bharata-ka-nayataraka-eva-mahalkha-parakashhaka_d2932a5980009f1ae8d15ebea94feb3c.jpeg?w=1200&dpr=1.0",
-      "summary": "सीएजी रिपोर्ट ने असम में विकास कार्यों की बदहाल स्थिति उजागर की है। रिपोर्ट में अधूरे निर्माण और ठेकों में अनियमितता के गंभीर खुलासे हुए हैं। असम में विकास कार्यों की बदहाल तस्वीर: अधूरे निर्माण, ठेकों में अनियमितता; सीएजी रिपोर्ट में क्या खुलासे हुए?",
+      "published_at": "2026-12-19T02:33:59+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/kail-vahatagahama_4b4aba56df5cc9bf0ef0ecea391466aa.jpeg?w=1200&dpr=1.0",
+      "summary": "अमेरिका में एक फुटबॉल कोच को नौकरी से निकाला गया। फिर भी वह बिना काम किए 433 करोड़ रुपये कमाने वाला है। अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+          "summary": "अमेरिका में एक फुटबॉल कोच को नौकरी से निकाला गया। फिर भी वह बिना काम किए 433 करोड़ रुपये कमाने वाला है। अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "'करियर अब शुरू हुआ है, अब तक तो इंटर्नशिप थी', इंडस्ट्री के अनुभव पर मानुषी छिल्लर ने क्या कहा?",
+      "url": "https://www.amarujala.com/entertainment/amar-ujala-haryana-samwad-2026-miss-world-2017-and-actress-manushi-chhillar-talks-about-her-bollywood-journey-2026-12-18",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-19T02:30:03+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/18/manashha-chhallra_3bb23bb06c85c99cfee1b775edc47640.jpeg?w=1200&dpr=1.0",
+      "summary": "मानुषी छिल्लर ने चंडीगढ़ में आयोजित संवाद कार्यक्रम में हिस्सा लिया। उन्होंने कहा कि उनका करियर अब शुरू हुआ है, पहले तो इंटर्नशिप थी। मिस वर्ल्ड 2017 और अभिनेत्री मानुषी छिल्लर ने चंडीगढ़ में आयोजित संवाद कार्यक्रम में शिरकत की। अमर उजाला के वैचारिक इवेंट में मानुषी ने अपने फिल्मी सफर और अनुभवों पर बातें कीं। 'करियर अब शुरू हुआ है, अब तक तो इंटर्नशिप थी', इंडस्ट्री के अनुभव पर मानुषी छिल्लर ने क्या कहा?",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "असम में विकास कार्यों की बदहाल तस्वीर: अधूरे निर्माण, ठेकों में अनियमितता; सीएजी रिपोर्ट में क्या",
-          "summary": "सीएजी रिपोर्ट ने असम में विकास कार्यों की बदहाल स्थिति उजागर की है। रिपोर्ट में अधूरे निर्माण और ठेकों में अनियमितता के गंभीर खुलासे हुए हैं। असम में विकास कार्यों की बदहाल तस्वीर: अधूरे निर्माण, ठेकों में अनियमितता; सीएजी रिपोर्ट में क्या खुलासे हुए?",
+          "title": "'करियर अब शुरू हुआ है, अब तक तो इंटर्नशिप थी', इंडस्ट्री के अनुभव पर मानुषी छिल्लर ने क्या कहा?",
+          "summary": "मानुषी छिल्लर ने चंडीगढ़ में आयोजित संवाद कार्यक्रम में हिस्सा लिया। उन्होंने कहा कि उनका करियर अब शुरू हुआ है, पहले तो इंटर्नशिप थी। मिस वर्ल्ड 2017 और अभिनेत्री मानुषी छिल्लर ने चंडीगढ़ में आयोजित संवाद कार्यक्रम में शिरकत की। अमर उजाला के वैचारिक इवेंट में मानुषी ने अपने फिल्मी सफर और अनुभवों पर बातें कीं। 'करियर अब शुरू हुआ है, अब तक तो इंटर्नशिप थी', इंडस्ट्री के अनुभव पर मानुषी छिल्लर ने क्या कहा?",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "नेपाली विदेश मंत्री दल के साथ सीरिया और इस्राइल रवाना, हमले की जगह का करेंगे मुआयना",
-      "url": "https://www.amarujala.com/world/nepal-s-fm-khanal-led-delegation-leaves-for-syria-and-israel-to-inspect-site-of-attack-on-un-peacekeepers-2026-12-19",
+      "title": "11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा",
+      "url": "https://www.amarujala.com/world/how-nvidia-decision-flip-in-11-days-jensen-huang-returns-as-ceo-following-talks-with-trump-administration-2026-12-19",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-19T02:28:38+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/enavadaya-ka-saiio-janasana-haaaga_01e7c4e5870b7726910bb2072d253705.jpeg?w=1200&dpr=1.0",
+      "summary": "जेन्सन ह्वैंग ने ट्रंप प्रशासन से बातचीत के बाद एनवीडिया के सीईओ पद पर वापसी की। यह फैसला 11 दिनों में पलटा। कंपनी ने इस बदलाव की पुष्टि की। अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा।",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा",
+          "summary": "जेन्सन ह्वैंग ने ट्रंप प्रशासन से बातचीत के बाद एनवीडिया के सीईओ पद पर वापसी की। यह फैसला 11 दिनों में पलटा। कंपनी ने इस बदलाव की पुष्टि की। अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा।",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार",
+      "url": "https://www.amarujala.com/world/us-news-unitedhealthcare-ceo-brian-thompson-murder-luigi-mangione-gets-35-years-in-prison-2026-12-19",
       "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-18T19:31:51+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/nepals-fm-khanal-led-delegation-leaves-for-syria-and-israel-to-inspect-site-of-attack-on-un-peaceke_5c19faf48472bba5bd62be2fe330ddaf.jpeg?w=1200&dpr=1.0",
-      "summary": "नेपाल के विदेश मंत्री प्रदीप ज्ञवाली ने सीरिया और इस्राइल के लिए रवाना होने से पहले संयुक्त राष्ट्र शांति सैनिकों पर हमले की जांच का ऐलान किया। उनका दल हमले के स्थल का निरीक्षण करेगा और घटना की गहराई से पड़ताल करेगा। नेपाली विदेश मंत्री दल के साथ सीरिया और इस्राइल रवाना, हमले की जगह का करेंगे मुआयना।",
-      "region": "Middle East & Africa",
+      "published_at": "2026-12-19T02:10:31+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/luigi-mangione-brian-thompson-murder-case_8be51a16a6391f3399021b417c042e9d.jpeg?w=1200&dpr=1.0",
+      "summary": "संघीय अदालत ने ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने की सजा सुनाई। अदालत में परिवार भावुक हो गया। अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने जेल की सजा सुनाई है। जानें सुनवाई के दौरान कोर्ट में क्या हुआ।",
+      "region": "Americas",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "नेपाली विदेश मंत्री दल के साथ सीरिया और इस्राइल रवाना, हमले की जगह का करेंगे मुआयना",
-          "summary": "नेपाल के विदेश मंत्री प्रदीप ज्ञवाली ने सीरिया और इस्राइल के लिए रवाना होने से पहले संयुक्त राष्ट्र शांति सैनिकों पर हमले की जांच का ऐलान किया। उनका दल हमले के स्थल का निरीक्षण करेगा और घटना की गहराई से पड़ताल करेगा। नेपाली विदेश मंत्री दल के साथ सीरिया और इस्राइल रवाना, हमले की जगह का करेंगे मुआयना।",
-          "region": "मध्य पूर्व और अफ्रीका"
+          "title": "बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार",
+          "summary": "संघीय अदालत ने ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने की सजा सुनाई। अदालत में परिवार भावुक हो गया। अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने जेल की सजा सुनाई है। जानें सुनवाई के दौरान कोर्ट में क्या हुआ।",
+          "region": "अमेरिका"
         }
       }
     },
     {
-      "title": "चीनी रिएक्टर ने मचाई सनसनी! 1 करोड़ डिग्री तापमान पर 5.5 घंटे प्लाज्मा टिकाने का दावा",
-      "url": "https://hindi.news18.com/world/china-china-energy-singularity-hh70-fusion-record-19835-seconds-ws-n-11068159.html",
-      "source": "News18 Hindi (World)",
+      "title": "एआई पर भरोसा करें तो कैसे?: विशेषज्ञों की तरह काम करना और जानकारी देना ही काफी नहीं, प्रमाणिकता भी",
+      "url": "https://www.amarujala.com/columns/blog/how-can-trust-ai-its-not-enough-to-function-or-provide-information-like-an-expert-authenticity-is-essential-2026-12-19",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-18T17:35:07+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/China-Plasma-Record2-2026-12-f9cde7599259a99e57a13df67c64d805-1200x800.jpg",
-      "summary": "चीनी कंपनी ने एचएच70 टोकामक रिएक्टर से 19,835 सेकंड तक सुपरहॉट प्लाज्मा संभाले रखने का दावा किया है। यह रिकॉर्ड सफल हो तो 2003 का जापानी रिकॉर्ड टूटेगा। तीन दिन पहले इसी रिएक्टर ने तीन घंटे का आंकड़ा पार किया था। China Fusion Record: एक चीनी कंपनी ने न्यूक्लियर फ्यूजन में नया वर्ल्ड रिकॉर्ड बनाने का दावा किया है. कंपनी के मुताबिक एचएच70 टोकामक रिएक्टर ने 10,699वें प्रयोग में 19,835 सेकंड यानी करीब साढ़े पांच घंटे तक सुपरहॉट प्लाज्मा को संभाले रखा.",
-      "region": "Asia-Pacific",
+      "published_at": "2026-12-19T02:10:06+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/how-can-trust-ai-its-not-enough-to-function-or-provide-information-like-an-expert-authenticity-is_5940d58c557e03cb4c5c08cc36b5c130.jpeg?w=1200&dpr=1.0",
+      "summary": "विशेषज्ञों की तरह काम करना एआई पर भरोसे के लिए पर्याप्त नहीं है। प्रमाणिकता और सच्चाई भी आवश्यक शर्तें हैं। एआई पर भरोसा करें तो कैसे?: विशेषज्ञों की तरह काम करना और जानकारी देना ही काफी नहीं, प्रमाणिकता भी।",
+      "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "चीनी रिएक्टर ने मचाई सनसनी! 1 करोड़ डिग्री तापमान पर 5.5 घंटे प्लाज्मा टिकाने का दावा",
-          "summary": "चीनी कंपनी ने एचएच70 टोकामक रिएक्टर से 19,835 सेकंड तक सुपरहॉट प्लाज्मा संभाले रखने का दावा किया है। यह रिकॉर्ड सफल हो तो 2003 का जापानी रिकॉर्ड टूटेगा। तीन दिन पहले इसी रिएक्टर ने तीन घंटे का आंकड़ा पार किया था। China Fusion Record: एक चीनी कंपनी ने न्यूक्लियर फ्यूजन में नया वर्ल्ड रिकॉर्ड बनाने का दावा किया है. कंपनी के मुताबिक एचएच70 टोकामक रिएक्टर ने 10,699वें प्रयोग में 19,835 सेकंड यानी करीब साढ़े पांच घंटे तक सुपरहॉट प्लाज्मा को संभाले रखा.",
-          "region": "एशिया-प्रशांत"
+          "title": "एआई पर भरोसा करें तो कैसे?: विशेषज्ञों की तरह काम करना और जानकारी देना ही काफी नहीं, प्रमाणिकता भी",
+          "summary": "विशेषज्ञों की तरह काम करना एआई पर भरोसे के लिए पर्याप्त नहीं है। प्रमाणिकता और सच्चाई भी आवश्यक शर्तें हैं। एआई पर भरोसा करें तो कैसे?: विशेषज्ञों की तरह काम करना और जानकारी देना ही काफी नहीं, प्रमाणिकता भी।",
+          "region": "दुनिया"
         }
       }
     },
     {
-      "title": "भारत-EU नौसैनिक सहयोग से हिंद महासागर में बढ़ेगी सुरक्षा, जापान को भी साथ लाने की तैयारी",
-      "url": "https://www.patrika.com/world-news/india-eu-japan-naval-cooperation-maritime-security-atalanta-21246712",
-      "source": "Patrika (World)",
+      "title": "बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
+      "url": "https://www.amarujala.com/world/us-school-kept-childs-gender-identity-secret-from-mother-after-long-legal-battle-she-wins-1-80-crore-2026-12-19",
+      "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-18T17:32:18+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/India-EU-Naval-Cooperation.webp",
-      "summary": "यूरोपीय संघ हिंद महासागर में समुद्री सुरक्षा बढ़ाने के लिए भारत और जापान के साथ नौसैनिक सहयोग बढ़ा रहा है। इसका उद्देश्य मध्य पूर्व और हिंद महासागर में नौवहन की स्वतंत्रता सुनिश्चित करना और साझा सुरक्षा चुनौतियों का समाधान निकालना है। India EU Naval Cooperation: यूरोपीय संघ (EU) समुद्री सुरक्षा मजबूत करने के लिए भारत और जापान के साथ नौसैनिक सहयोग बढ़ाने की दिशा में काम कर रहा है।",
+      "published_at": "2026-12-19T02:09:29+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/janafara-vatasakasaka_287272a36005c895533b3a494cd6087c.jpeg?w=1200&dpr=1.0",
+      "summary": "स्कूल ने बच्चे की जानकारी छिपाई, जिससे मां ने लंबी कानूनी लड़ाई लड़ी। अदालत ने उसे 1.80 करोड़ रुपये का मुआवजा दिया। अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये।",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
+          "summary": "स्कूल ने बच्चे की जानकारी छिपाई, जिससे मां ने लंबी कानूनी लड़ाई लड़ी। अदालत ने उसे 1.80 करोड़ रुपये का मुआवजा दिया। अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये।",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "सीईटी इंटर स्तरीय परीक्षा की उत्तर कुंजी जारी, जानें डाउनलोड करने का तरीका और मार्किंग स्कीम",
+      "url": "https://www.amarujala.com/jobs/government-jobs/rajasthan-cet-12th-level-answer-key-2026-released-check-marking-scheme-and-objection-process-2026-12-19",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-19T02:04:47+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/05/01/answer-key-bpsc_680be0cb6ec72856960cbf906e6ba507.jpeg?w=1200&dpr=1.0",
+      "summary": "राजस्थान सीईटी 12वीं स्तर की प्रोविजनल उत्तर कुंजी जारी हो गई। उम्मीदवार अपनी परीक्षा की तारीख और पाली के अनुसार जवाबों का मिलान कर सकते हैं। राजस्थान सीईटी 12वीं स्तर की प्रोविजनल उत्तर कुंजी जारी कर दी गई है। सीईटी इंटर स्तरीय परीक्षा की उत्तर कुंजी जारी, जानें डाउनलोड करने का तरीका और मार्किंग स्कीम।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "सीईटी इंटर स्तरीय परीक्षा की उत्तर कुंजी जारी, जानें डाउनलोड करने का तरीका और मार्किंग स्कीम",
+          "summary": "राजस्थान सीईटी 12वीं स्तर की प्रोविजनल उत्तर कुंजी जारी हो गई। उम्मीदवार अपनी परीक्षा की तारीख और पाली के अनुसार जवाबों का मिलान कर सकते हैं। राजस्थान सीईटी 12वीं स्तर की प्रोविजनल उत्तर कुंजी जारी कर दी गई है। सीईटी इंटर स्तरीय परीक्षा की उत्तर कुंजी जारी, जानें डाउनलोड करने का तरीका और मार्किंग स्कीम।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "क्या आज शनिवार को बैंक बंद हैं या खुले हैं? एक क्लिक में यहां करें चेक",
+      "url": "https://www.amarujala.com/photo-gallery/utility/are-the-banks-closed-or-open-today-saturday-ko-bank-khule-hain-ya-band-hain-2026-12-19",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-19T02:01:17+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/aaja-bka-btha-ha-ya-naha_96731cd33c9a38dd156b925eda9ff943.jpeg?w=1200&dpr=1.0",
+      "summary": "भारतीय रिज़र्व बैंक के निर्देशानुसार महीने के दूसरे और चौथे शनिवार को बैंक बंद रहते हैं। इस दिन ग्राहकों को बैंकिंग सेवाओं की उपलब्धता नहीं मिलती। बैंकों की कब छुट्टी रहेगी और कब नहीं, ये आरबीआई द्वारा तय किया जाता है महीने के दूसरे और चौथे शनिवार को बैंक बंद रहते हैं। क्या आज शनिवार को बैंक बंद हैं या खुले हैं?",
       "region": "Europe & Russia",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "भारत-EU नौसैनिक सहयोग से हिंद महासागर में बढ़ेगी सुरक्षा, जापान को भी साथ लाने की तैयारी",
-          "summary": "यूरोपीय संघ हिंद महासागर में समुद्री सुरक्षा बढ़ाने के लिए भारत और जापान के साथ नौसैनिक सहयोग बढ़ा रहा है। इसका उद्देश्य मध्य पूर्व और हिंद महासागर में नौवहन की स्वतंत्रता सुनिश्चित करना और साझा सुरक्षा चुनौतियों का समाधान निकालना है। India EU Naval Cooperation: यूरोपीय संघ (EU) समुद्री सुरक्षा मजबूत करने के लिए भारत और जापान के साथ नौसैनिक सहयोग बढ़ाने की दिशा में काम कर रहा है।",
+          "title": "क्या आज शनिवार को बैंक बंद हैं या खुले हैं? एक क्लिक में यहां करें चेक",
+          "summary": "भारतीय रिज़र्व बैंक के निर्देशानुसार महीने के दूसरे और चौथे शनिवार को बैंक बंद रहते हैं। इस दिन ग्राहकों को बैंकिंग सेवाओं की उपलब्धता नहीं मिलती। बैंकों की कब छुट्टी रहेगी और कब नहीं, ये आरबीआई द्वारा तय किया जाता है महीने के दूसरे और चौथे शनिवार को बैंक बंद रहते हैं। क्या आज शनिवार को बैंक बंद हैं या खुले हैं?",
           "region": "यूरोप और रूस"
         }
       }
     },
     {
-      "title": "चीन ने अंतरिक्ष में तैनात किया सबसे बड़ा छाता वाला सैटेलाइट, रात हो या बादल, सब देखेगा ताइजिंग-6",
-      "url": "https://hindi.news18.com/world/china-taijing-6-radar-satellite-launch-sar-technology-night-cloud-surveillance-11067910.html",
-      "source": "News18 Hindi (World)",
+      "title": "कई बार इच्छित परिणाम नहीं मिलते, आविष्कार में धैर्य सबसे जरूरी",
+      "url": "https://www.amarujala.com/columns/blog/every-experiment-teaches-something-patience-is-essential-quality-in-invention-2026-12-19",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-18T16:32:43+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/china-17-2026-12-edb5eff425d8826a3b290415e3324eb6-1200x800.jpg",
-      "summary": "चीन ने ताइजिंग-6 रडार सैटेलाइट लॉन्च किया है। इसमें 30 वर्ग मीटर से बड़ा एंटीना है। यह SAR तकनीक से रात और बादलों में भी तस्वीरें ले सकता है। चीन इसे आपदा प्रबंधन के लिए उपयोगी बता रहा है। चीन ने ताइजिंग-6 नाम का नया रडार सैटेलाइट लॉन्च किया है. इसमें 30 वर्ग मीटर से बड़ा छाते जैसा एंटीना लगा है.",
-      "region": "Asia-Pacific",
+      "published_at": "2026-12-19T01:59:10+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2025/03/22/russian-sleep-experiment-know-shocking-story-jaane-russia-ka-khatarnak-manviya-prayog-details_9b097a36f63e039165292f58215f7a02.jpeg?w=1200&dpr=1.0",
+      "summary": "आविष्कार की प्रक्रिया में धैर्य सबसे जरूरी गुण माना जाता है। कई बार प्रयोगों से इच्छित परिणाम नहीं मिलते, लेकिन हर प्रयास नई सीख देता है। कई बार इच्छित परिणाम नहीं मिलते, आविष्कार में धैर्य सबसे जरूरी।",
+      "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "चीन ने अंतरिक्ष में तैनात किया सबसे बड़ा छाता वाला सैटेलाइट, रात हो या बादल, सब देखेगा ताइजिंग-6",
-          "summary": "चीन ने ताइजिंग-6 रडार सैटेलाइट लॉन्च किया है। इसमें 30 वर्ग मीटर से बड़ा एंटीना है। यह SAR तकनीक से रात और बादलों में भी तस्वीरें ले सकता है। चीन इसे आपदा प्रबंधन के लिए उपयोगी बता रहा है। चीन ने ताइजिंग-6 नाम का नया रडार सैटेलाइट लॉन्च किया है. इसमें 30 वर्ग मीटर से बड़ा छाते जैसा एंटीना लगा है.",
-          "region": "एशिया-प्रशांत"
+          "title": "कई बार इच्छित परिणाम नहीं मिलते, आविष्कार में धैर्य सबसे जरूरी",
+          "summary": "आविष्कार की प्रक्रिया में धैर्य सबसे जरूरी गुण माना जाता है। कई बार प्रयोगों से इच्छित परिणाम नहीं मिलते, लेकिन हर प्रयास नई सीख देता है। कई बार इच्छित परिणाम नहीं मिलते, आविष्कार में धैर्य सबसे जरूरी।",
+          "region": "दुनिया"
         }
       }
     },
     {
-      "title": "हिंद महासागर में भारतीय नौसेना का एक्शन, 540 करोड़ की ड्रग्स पकड़ी, 4 पाकिस्तानी गिरफ्तार",
-      "url": "https://hindi.news18.com/world/rest-of-world-indian-navy-mauritius-joint-operation-indian-ocean-360-kg-crystal-meth-drugs-4-pakistani-five-iranian-arrested-11067848.html",
-      "source": "News18 Hindi (World)",
+      "title": "आवेदन जल्द होंगे शुरू, तैयार रखें आधार कार्ड से लेकर 10वीं की मार्कशीट तक ये दस्तावेज",
+      "url": "https://www.amarujala.com/education/cuet-pg-2027-registration-documents-required-aadhaar-update-and-digilocker-re-kyc-details-2026-12-19",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-18T14:28:40+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/indiannavy-ship-2026-12-bb51c4ae7575b7c19baaa3c5f160ae1d-1200x800.jpg",
-      "summary": "भारतीय नौसेना और मॉरीशस कोस्ट गार्ड ने हिंद महासागर में 360 किलो क्रिस्टल मेथ बरामद की है। इसकी कीमत 540 करोड़ रुपये है। जहाज पर सवार नौ लोगों को हिरासत में लिया गया। इनमें चार पाकिस्तानी और पाँच ईरानी नागरिक शामिल हैं। भारतीय नौसेना और मॉरीशस नेशनल कोस्ट गार्ड ने हिंद महासागर में संयुक्त ऑपरेशन कर 360 किलो संदिग्ध क्रिस्टल मेथ बरामद की है.",
-      "region": "Middle East & Africa",
+      "published_at": "2026-12-19T01:56:46+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/15/sayaiita-paja-2027_5a92a4a534f056f58ca60b6eb9fed823.jpeg?w=1200&dpr=1.0",
+      "summary": "राष्ट्रीय परीक्षा एजेंसी ने सीयूईटी पीजी 2027 के लिए आवेदन प्रक्रिया शुरू होने की घोषणा की है। उम्मीदवारों को आधार कार्ड और दसवीं की मार्कशीट जैसी दस्तावेज तैयार रखने की सलाह दी गई है। सीयूईटी पीजी 2027 के लिए आवेदन प्रक्रिया जल्द शुरू होने वाली है। इससे पहले राष्ट्रीय परीक्षा एजेंसी ने उम्मीदवारों को जरूरी दस्तावेज तैयार रखने की सलाह दी है।",
+      "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "हिंद महासागर में भारतीय नौसेना का एक्शन, 540 करोड़ की ड्रग्स पकड़ी, 4 पाकिस्तानी गिरफ्तार",
-          "summary": "भारतीय नौसेना और मॉरीशस कोस्ट गार्ड ने हिंद महासागर में 360 किलो क्रिस्टल मेथ बरामद की है। इसकी कीमत 540 करोड़ रुपये है। जहाज पर सवार नौ लोगों को हिरासत में लिया गया। इनमें चार पाकिस्तानी और पाँच ईरानी नागरिक शामिल हैं। भारतीय नौसेना और मॉरीशस नेशनल कोस्ट गार्ड ने हिंद महासागर में संयुक्त ऑपरेशन कर 360 किलो संदिग्ध क्रिस्टल मेथ बरामद की है.",
-          "region": "मध्य पूर्व और अफ्रीका"
+          "title": "आवेदन जल्द होंगे शुरू, तैयार रखें आधार कार्ड से लेकर 10वीं की मार्कशीट तक ये दस्तावेज",
+          "summary": "राष्ट्रीय परीक्षा एजेंसी ने सीयूईटी पीजी 2027 के लिए आवेदन प्रक्रिया शुरू होने की घोषणा की है। उम्मीदवारों को आधार कार्ड और दसवीं की मार्कशीट जैसी दस्तावेज तैयार रखने की सलाह दी गई है। सीयूईटी पीजी 2027 के लिए आवेदन प्रक्रिया जल्द शुरू होने वाली है। इससे पहले राष्ट्रीय परीक्षा एजेंसी ने उम्मीदवारों को जरूरी दस्तावेज तैयार रखने की सलाह दी है।",
+          "region": "दुनिया"
         }
       }
     },
     {
-      "title": "रूस के पास समंदर में 7.2 तीव्रता का भूकंप, दूर-दूर तक कांपी धरती, जापान तक लगे झटके",
-      "url": "https://hindi.news18.com/world/rest-of-world-russia-earthquake-magnitude-7-2-near-shikotan-island-usgs-earthquake-december-18-11067726.html",
+      "title": "रूस-यूक्रेन के बीच 3 चरणों में सीजफायर, जेलेंस्की ने बताई तारीखें, पुतिन के जवाब का इंतजार",
+      "url": "https://hindi.news18.com/world/europe-russia-ukraine-president-3-step-ceasefire-outlined-by-zelensky-in-talks-with-trump-ws-l-11068425.html",
       "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-18T13:46:48+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/russia-earthquake-1-2026-12-f8e0a313ac42750f52399f3ed7627460-1200x800.jpg",
-      "summary": "रूस के शिकोतान द्वीप के पास 18 दिसंबर को 7.2 तीव्रता का भूकंप आया। USGS के अनुसार केंद्र द्वीप से 78 किलोमीटर पूर्व में था। गहराई 65 किलोमीटर थी। भारतीय समय के अनुसार यह शाम 6:24 बजे आया। रूस के शिकोतान द्वीप के पास शुक्रवार, 18 दिसंबर को 7.2 तीव्रता का शक्तिशाली भूकंप आया. अमेरिकी भूवैज्ञानिक सर्वेक्षण (USGS) के शुरुआती आंकड़ों के मुताबिक, भूकंप का केंद्र द्वीप से करीब 78 किलोमीटर पूर्व में और जमीन से 65 किलोमीटर की गहराई में था.",
+      "published_at": "2026-12-19T01:46:44+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/07/Zelenskyy-2026-07-3ac09d3246f1cf76c09c8999d58b8a4a-1200x800.jpg",
+      "summary": "यूक्रेन के राष्ट्रपति जेलेंस्की ने रूस-यूक्रेन युद्ध में तीन चरणों के सीजफायर का प्रस्ताव रखा है। उन्होंने इस प्रक्रिया के लिए विशिष्ट तारीखें बताईं, लेकिन रूस के रुख को लेकर अनिश्चितता जताई। Russia-Ukraine Ceasefire: यूक्रेन के राष्ट्रपति ने करीब चार साल से चल रहे रूस-यूक्रेन युद्ध को लेकर तीन स्तर के सीजफायर की बात रखी है. उन्होंने इसके लिए बाकायदा तारीखें भी बताई हैं, साथ ही जेलेंस्की ने ये भी कहा कि उन्हें रूस के रुख को लेकर अनिश्चितता है.",
       "region": "Europe & Russia",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "रूस के पास समंदर में 7.2 तीव्रता का भूकंप, दूर-दूर तक कांपी धरती, जापान तक लगे झटके",
-          "summary": "रूस के शिकोतान द्वीप के पास 18 दिसंबर को 7.2 तीव्रता का भूकंप आया। USGS के अनुसार केंद्र द्वीप से 78 किलोमीटर पूर्व में था। गहराई 65 किलोमीटर थी। भारतीय समय के अनुसार यह शाम 6:24 बजे आया। रूस के शिकोतान द्वीप के पास शुक्रवार, 18 दिसंबर को 7.2 तीव्रता का शक्तिशाली भूकंप आया. अमेरिकी भूवैज्ञानिक सर्वेक्षण (USGS) के शुरुआती आंकड़ों के मुताबिक, भूकंप का केंद्र द्वीप से करीब 78 किलोमीटर पूर्व में और जमीन से 65 किलोमीटर की गहराई में था.",
+          "title": "रूस-यूक्रेन के बीच 3 चरणों में सीजफायर, जेलेंस्की ने बताई तारीखें, पुतिन के जवाब का इंतजार",
+          "summary": "यूक्रेन के राष्ट्रपति जेलेंस्की ने रूस-यूक्रेन युद्ध में तीन चरणों के सीजफायर का प्रस्ताव रखा है। उन्होंने इस प्रक्रिया के लिए विशिष्ट तारीखें बताईं, लेकिन रूस के रुख को लेकर अनिश्चितता जताई। Russia-Ukraine Ceasefire: यूक्रेन के राष्ट्रपति ने करीब चार साल से चल रहे रूस-यूक्रेन युद्ध को लेकर तीन स्तर के सीजफायर की बात रखी है. उन्होंने इसके लिए बाकायदा तारीखें भी बताई हैं, साथ ही जेलेंस्की ने ये भी कहा कि उन्हें रूस के रुख को लेकर अनिश्चितता है.",
           "region": "यूरोप और रूस"
         }
       }
     },
     {
-      "title": "लैम्पेडुसा के पास चट्टानों से टकराई प्रवासियों की नाव, 6 बच्चों समेत 15 की मौत",
-      "url": "https://www.patrika.com/world-news/lampedusa-migrant-boat-sinks-15-dead-6-children-21246020",
-      "source": "Patrika (World)",
+      "title": "एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा?",
+      "url": "https://www.amarujala.com/world/trump-administration-gears-up-for-legal-fight-over-new-epstein-files-law-2026-12-19",
+      "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-18T13:39:49+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Italy-migrant-boat-capsized.webp",
-      "summary": "इटली के लैम्पेडुसा द्वीप के पास प्रवासियों की रबर नाव चट्टानों से टकराकर डूब गई। अंधेरे में हुई इस दुर्घटना में कम से कम 15 लोगों की मौत हो गई। मृतकों में छह बच्चे शामिल हैं। लगभग पचास प्रवासियों को तट पर ले जाया गया। Lampedusa Boat Tragedy: इटली के लैम्पेडुसा द्वीप के पास बीती रात अंधेरे में प्रवासियों की एक नाव चट्टानों से टकरा गई, जिससे नाव में सवार 6 बच्चों समेमत कम से कम 15 प्रवासियों की डूबने से मौत हो गई।",
-      "region": "Europe & Russia",
+      "published_at": "2026-12-19T01:37:39+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/19/nae-kanana-ka-athalta-ma-canata-thana-ka-tayara-ma-tarapa-parashasana_e3a1d4db8f4c574404fcc19418505f4b.jpeg?w=1200&dpr=1.0",
+      "summary": "ट्रंप प्रशासन एपस्टीन मामले से जुड़े नए कानून को चुनौती देने की तैयारी में है। प्रशासन इस कानूनी बहस के लिए अपनी रणनीति तैयार कर रहा है। अमेरिका: एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा?",
+      "region": "Americas",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "लैम्पेडुसा के पास चट्टानों से टकराई प्रवासियों की नाव, 6 बच्चों समेत 15 की मौत",
-          "summary": "इटली के लैम्पेडुसा द्वीप के पास प्रवासियों की रबर नाव चट्टानों से टकराकर डूब गई। अंधेरे में हुई इस दुर्घटना में कम से कम 15 लोगों की मौत हो गई। मृतकों में छह बच्चे शामिल हैं। लगभग पचास प्रवासियों को तट पर ले जाया गया। Lampedusa Boat Tragedy: इटली के लैम्पेडुसा द्वीप के पास बीती रात अंधेरे में प्रवासियों की एक नाव चट्टानों से टकरा गई, जिससे नाव में सवार 6 बच्चों समेमत कम से कम 15 प्रवासियों की डूबने से मौत हो गई।",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "'रक्षा-व्यापार करेंगे मजूबत', इजरायल के नए प्रधानमंत्री आइजनकोट ने पीएम मोदी को किया फोन",
-      "url": "https://www.abplive.com/news/india/pm-modi-phone-call-israel-new-pm-gadi-eisenkot-india-israel-ties-3228899",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-18T13:13:26+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/18/dae7c8bf07c0f6ff5bed37e4f2b3586a1797600006259425_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "प्रधानमंत्री नरेंद्र मोदी ने इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की। मोदी ने उन्हें पद पर चुने जाने की बधाई दी। आइसेनकोट ने भारत के साथ रिश्तों को मजबूत करने की इच्छा जताई। उन्होंने युद्ध के दौरान समर्थन के लिए भी धन्यवाद दिया। प्रधानमंत्री नरेंद्र मोदी ने शुक्रवार को इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'रक्षा-व्यापार करेंगे मजूबत', इजरायल के नए प्रधानमंत्री आइजनकोट ने पीएम मोदी को किया फोन",
-          "summary": "प्रधानमंत्री नरेंद्र मोदी ने इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की। मोदी ने उन्हें पद पर चुने जाने की बधाई दी। आइसेनकोट ने भारत के साथ रिश्तों को मजबूत करने की इच्छा जताई। उन्होंने युद्ध के दौरान समर्थन के लिए भी धन्यवाद दिया। प्रधानमंत्री नरेंद्र मोदी ने शुक्रवार को इजरायल के नए प्रधानमंत्री गादी आइसेनकोट से फोन पर बात की.",
-          "region": "मध्य पूर्व और अफ्रीका"
+          "title": "एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा?",
+          "summary": "ट्रंप प्रशासन एपस्टीन मामले से जुड़े नए कानून को चुनौती देने की तैयारी में है। प्रशासन इस कानूनी बहस के लिए अपनी रणनीति तैयार कर रहा है। अमेरिका: एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा?",
+          "region": "अमेरिका"
         }
       }
     }
