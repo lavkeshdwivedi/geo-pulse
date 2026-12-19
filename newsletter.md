@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 19, 2026 20:45 IST
+**Updated:** December 20, 2026 00:54 IST
 
 ---
 
@@ -12,7 +12,13 @@
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
 
-### [Rio beaches zero-tolerance operation ’targeting Black and poor people’](https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people)
+### [Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers](https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece)
+*The Hindu (International)* - Dec 19, 21:31 IST (iso: 2026-12-19T16:01:02+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/p5j9hc/article71836011.ece/alternates/LANDSCAPE_1200/Nepal_Israel_UN_Peackeepers_87859.jpg -->
+
+Syria and Nepal requested an independent United Nations investigation into Israeli fire that killed four peacekeepers. The attack marked the worst incident for the UN Disengagement Observer Force in decades. International pressure mounted on Israel to halt operations in southern Syria and withdraw from the buffer zone. The killings ​were the deadliest incident for the UN Disengagement ⁠Observer Force in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone.
+
+### [Rio beaches’ zero-tolerance operation ’targeting Black and poor people’](https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people)
 *The Guardian* - Dec 19, 16:30 IST (iso: 2026-12-19T11:00:36+00:00)
 <!-- image: https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54 -->
 
@@ -23,6 +29,18 @@ Rio de Janeiro prosecutors and activists claim beach checkpoints target Black an
 <!-- image: https://gdb.rferl.org/47586546-09f8-4a77-f176-08df5c400b87_w1200_h630.jpg -->
 
 Families of victims from Iran’s January protest crackdown are challenging official death tolls. Foreign Minister Abbas Araqchi claimed all names were published. Families say many victims are missing from the government list. They are paying tribute to those excluded from the official record. Families of victims of Iran's crackdown on January protests are challenging Iranian Foreign Minister Abbas Araqchi's assertion that authorities have published the names of everyone killed.
+
+### [Newborn dies from extreme cold as storms batter displacement sites in Gaza](https://news.un.org/feed/view/en/story/2026/12/1169035)
+*UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/18-12-2026-UNFPA-Gaza-flood.jpg/image770x420cropped.jpg -->
+
+An 11-day-old baby died from extreme cold in Gaza on 10 December. The United Nations Office for the Coordination of Humanitarian Affairs reported the death on Friday. It marked the second infant death from exposure this winter as storms hit displacement sites. The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.
+
+### [Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave](https://news.un.org/feed/view/en/story/2026/12/1169034)
+*UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/13-05-2026-UNIFIL-Lebanon.jpg/image770x420cropped.jpg -->
+
+The Security Council voted on Friday to shape the final phase of the United Nations Interim Force in Lebanon mission. Peacekeepers will continue clearing explosives and supporting the Navy while leaving southern Lebanon over the coming year. Lebanon warned of a vacuum it must avoid. UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.
 
 ### [Iran war drone losses drive costly MQ-9 reboot amid Taiwan shift](https://asiatimes.com/2026/12/iran-war-drone-losses-drive-costly-mq-9-reboot-amid-taiwan-shift/)
 *Asia Times* - Dec 17, 18:03 IST (iso: 2026-12-17T12:33:17+00:00)
@@ -41,24 +59,6 @@ The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg -->
 
 The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.
-
-### [Private Jets, A Russian Oligarch, And A Kremlin-Backed Sanctions Evasion Scheme](https://www.rferl.org/a/russia-georgia-abramovich-ivanishvili-jets-sanctions/33922605.html)
-*Radio Free Europe / Liberty* - Dec 17, 16:56 IST (iso: 2026-12-17T11:26:01+00:00)
-<!-- image: https://gdb.rferl.org/089d0000-0a00-0242-bfa0-08da125a14fa_cx3_cy8_cw86_w1200_h630.jpg -->
-
-RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned Europe, the Caucasus, and the Gulf. The pattern suggests a Kremlin-backed sanctions evasion scheme. The aircraft moved assets and people across multiple jurisdictions. RFE/RL tracked a number of Gulfstream private jets flying around Europe, the Caucasus, and the Gulf region over the past several years. One in particular appears to be closely tied to Russian oligarch and Putin confidant Roman Abramovich.
-
-### [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
-*The Guardian* - Dec 15, 10:30 IST (iso: 2026-12-15T05:00:12+00:00)
-<!-- image: https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b -->
-
-Over 90,000 sexual violence cases were recorded in the Democratic Republic of Congo in 2025. Physicians for Human Rights reported that armed groups are targeting medical clinics. Survivors face severe barriers to accessing necessary care and support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.
-
-### [Israel’s New Government: A Sigh of Relief and Then What?](https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what)
-*International Crisis Group* - Dec 12, 02:14 IST (iso: 2026-12-11T20:44:00+00:00)
-<!-- image: https://images.pexels.com/photos/41727981/pexels-photo-41727981.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-The incoming Israeli government faces immediate pressure from outside powers to reset policy toward Palestinians. International actors are urged to define expectations clearly before the new administration settles in. They should specify consequences if Israel refuses to alter its current approach. The incoming Israeli government will hope for breathing room as it assumes office. As outside powers welcome it, they should not wait before pressing it to reset Israeli policy toward the Palestinians.
 
 ---
 
@@ -120,13 +120,17 @@ AI data centers are moving from Singapore, Tokyo, and Seoul to secondary cities.
 
 ---
 
+## World
+
+### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
+*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
+
+A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
+
+---
+
 ## Americas
-
-### [‘Something very dramatic and positive will happen in Cuba’: Trump](https://www.thehindu.com/news/international/something-very-dramatic-and-positive-will-happen-in-cuba-trump/article71834096.ece)
-*The Hindu (International)* - Dec 19, 10:40 IST (iso: 2026-12-19T05:10:07+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/cd6ghu/article71834127.ece/alternates/LANDSCAPE_1200/AP12_19_2026_000001A.jpg -->
-
-Donald Trump stated that a dramatic positive shift will occur in Cuba. He warned that certain regimes will be forced to fall. He declined to specify which governments face this outcome. “I don't want to keep talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple,” said Mr.
 
 ### [Canada’s top court cites racial profiling in forbidding arbitrary police stops](https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police)
 *The Guardian* - Dec 18, 22:48 IST (iso: 2026-12-18T17:18:16+00:00)
@@ -152,7 +156,7 @@ Secretary-General António Guterres urged Member States to sustain United Nation
 
 ### [Over 30,000 displaced in two weeks as violence grips the capital](https://news.un.org/feed/view/en/story/2026/12/1169018)
 *UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg -->
 
 Over 30,000 people fled Port-au-Prince violence since 30 November. Gangs and security forces drove the displacement. An anti-gang operation in Carrefour killed nearly 300 people in nine days, stranding thousands more in the area. More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.
 
