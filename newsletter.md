@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 19, 2026 15:13 IST
+**Updated:** December 19, 2026 20:45 IST
 
 ---
 
@@ -12,11 +12,11 @@
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
 
-### [United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon](https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece)
-*The Hindu (International)* - Dec 19, 02:12 IST (iso: 2026-12-18T20:42:47+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/6gfyfx/article71830194.ece/alternates/LANDSCAPE_1200/Lebanon_Peacekeeping_Force_91663.jpg -->
+### [Rio beaches zero-tolerance operation ’targeting Black and poor people’](https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people)
+*The Guardian* - Dec 19, 16:30 IST (iso: 2026-12-19T11:00:36+00:00)
+<!-- image: https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54 -->
 
-The United Nations will vote to begin drawing down the UN Interim Force in Lebanon on December 31. The resolution allows the force to escort humanitarian convoys and assist Lebanese armed forces during the transition period. The resolution would enable the peacekeeping force, known as the UN Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the drawdown that is set to begin Dec.
+Rio de Janeiro prosecutors and activists claim beach checkpoints target Black and poor residents. The zero-tolerance operations restrict freedom of movement under the guise of crime prevention. Footage shows residents complaining about the presence of marginalized groups on Copacabana. Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movementThe grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro.“They’re filthy people, people whose faces you look at and want to run away,” she said.
 
 ### [Families Challenge Iran's Official Death Toll From Protest Crackdown](https://www.rferl.org/a/families-challenge-iran-s-official-death-toll-from-protest-crackdown/33923598.html)
 *Radio Free Europe / Liberty* - Dec 18, 21:45 IST (iso: 2026-12-18T16:15:46+00:00)
@@ -54,37 +54,21 @@ RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned E
 
 Over 90,000 sexual violence cases were recorded in the Democratic Republic of Congo in 2025. Physicians for Human Rights reported that armed groups are targeting medical clinics. Survivors face severe barriers to accessing necessary care and support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.
 
----
+### [Israel’s New Government: A Sigh of Relief and Then What?](https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what)
+*International Crisis Group* - Dec 12, 02:14 IST (iso: 2026-12-11T20:44:00+00:00)
+<!-- image: https://images.pexels.com/photos/41727981/pexels-photo-41727981.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-## Americas
-
-### [‘Something very dramatic and positive will happen in Cuba’: Trump](https://www.thehindu.com/news/international/something-very-dramatic-and-positive-will-happen-in-cuba-trump/article71834096.ece)
-*The Hindu (International)* - Dec 19, 10:40 IST (iso: 2026-12-19T05:10:07+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/cd6ghu/article71834127.ece/alternates/LANDSCAPE_1200/AP12_19_2026_000001A.jpg -->
-
-Donald Trump stated that a dramatic positive shift will occur in Cuba. He warned that certain regimes will be forced to fall. He declined to specify which governments face this outcome. “I don't want to keep talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple,” said Mr.
-
-### [Canada’s top court cites racial profiling in forbidding arbitrary police stops](https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police)
-*The Guardian* - Dec 18, 22:48 IST (iso: 2026-12-18T17:18:16+00:00)
-<!-- image: https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb -->
-
-Canada’s Supreme Court ruled that arbitrary police stops violate rights. The decision targeted Quebec’s highway safety code. The court found the law disproportionately led to racial profiling. Police no longer have wide latitude to pull over drivers without cause. Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: o.
-
-### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
-*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
-
-The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
-
-### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
-*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
-
-Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
+The incoming Israeli government faces immediate pressure from outside powers to reset policy toward Palestinians. International actors are urged to define expectations clearly before the new administration settles in. They should specify consequences if Israel refuses to alter its current approach. The incoming Israeli government will hope for breathing room as it assumes office. As outside powers welcome it, they should not wait before pressing it to reset Israeli policy toward the Palestinians.
 
 ---
 
 ## Asia-Pacific
+
+### [Why some of Singapore’s skate parks fall short of users' needs](https://www.channelnewsasia.com/cna-insider/ground-up/skate-parks-maintenance-design-community-space-6722581)
+*Channel News Asia* - Dec 19, 19:00 IST (iso: 2026-12-19T13:30:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--C3-reEKt--/c_crop,h_1125,w_2000,x_0,y_316/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/_wal3374_01.jpg?itok=3Ff4TA6h -->
+
+Singaporean skaters report that local skate parks fail to meet user needs due to poor design and maintenance. These spaces serve as community hubs, but structural flaws limit their utility. Skaters argue the current infrastructure does not support safe or effective practice. For many skaters, skate parks are more than just places to hone their skills – they are community spaces where all are welcome.
 
 ### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
 *The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
@@ -136,6 +120,28 @@ AI data centers are moving from Singapore, Tokyo, and Seoul to secondary cities.
 
 ---
 
+## Americas
+
+### [‘Something very dramatic and positive will happen in Cuba’: Trump](https://www.thehindu.com/news/international/something-very-dramatic-and-positive-will-happen-in-cuba-trump/article71834096.ece)
+*The Hindu (International)* - Dec 19, 10:40 IST (iso: 2026-12-19T05:10:07+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/cd6ghu/article71834127.ece/alternates/LANDSCAPE_1200/AP12_19_2026_000001A.jpg -->
+
+Donald Trump stated that a dramatic positive shift will occur in Cuba. He warned that certain regimes will be forced to fall. He declined to specify which governments face this outcome. “I don't want to keep talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple,” said Mr.
+
+### [Canada’s top court cites racial profiling in forbidding arbitrary police stops](https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police)
+*The Guardian* - Dec 18, 22:48 IST (iso: 2026-12-18T17:18:16+00:00)
+<!-- image: https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb -->
+
+Canada’s Supreme Court ruled that arbitrary police stops violate rights. The decision targeted Quebec’s highway safety code. The court found the law disproportionately led to racial profiling. Police no longer have wide latitude to pull over drivers without cause. Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: o.
+
+### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
+*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
+
+The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
+
+---
+
 ## Global / Multilateral
 
 ### [Guterres urges continued UN reform as he presents final UN80 progress report](https://news.un.org/feed/view/en/story/2026/12/1169031)
@@ -159,12 +165,6 @@ Over 30,000 people fled Port-au-Prince violence since 30 November. Gangs and sec
 <!-- image: https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg -->
 
 Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.
-
-### ['Will I Make It?' For Zaporizhzhya Residents, Public Transport Now Carries Risk Of Russian Strikes](https://www.rferl.org/a/ukraine-war-zaporizhzhya-transport-bus-russian-strikes/33922581.html)
-*Radio Free Europe / Liberty* - Dec 17, 16:24 IST (iso: 2026-12-17T10:54:03+00:00)
-<!-- image: https://gdb.rferl.org/018f7096-47cb-4b74-2e9d-08df3ee80755_cx3_cy3_cw96_w1200_h630.jpg -->
-
-Russian strikes on Zaporizhzhya public transport killed 27 people this month. Two bus attacks in a single day forced residents to weigh daily commutes against the risk of death. The city’s transit network now operates under constant threat from Russian military targets. Residents of Zaporizhzhya are trying to keep up their daily routines as Russian attacks threaten bridges and public transport.
 
 ### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
 *UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
