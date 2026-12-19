@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 20, 2026 00:54 IST
+**Updated:** December 20, 2026 04:08 IST
 
 ---
 
@@ -60,15 +60,47 @@ The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as
 
 The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.
 
+### [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
+*The Guardian* - Dec 15, 10:30 IST (iso: 2026-12-15T05:00:12+00:00)
+<!-- image: https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b -->
+
+Physicians for Human Rights reports over 90,000 cases of sexual violence in the Democratic Republic of the Congo in 2025. The organization states that armed groups are increasingly targeting medical clinics, leaving survivors without access to care. Soldiers continue to abduct women from rural areas, often killing those who resist. The surge in mass rapes has overwhelmed the country's fragile health infrastructure.
+
+---
+
+## Europe & Russia
+
+### [A Week After Serbian Factory Explosions, Residents Start Hard Work Of Rebuilding](https://www.rferl.org/a/serbia-baric-explosives-factory-blast-homes/33924184.html)
+*Radio Free Europe / Liberty* - Dec 20, 03:43 IST (iso: 2026-12-19T22:13:11+00:00)
+<!-- image: https://gdb.rferl.org/50d9de08-026a-4160-f589-08df5c40fe43_w1200_h630.jpg -->
+
+Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
+
+### [Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker](https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html)
+*Radio Free Europe / Liberty* - Dec 18, 15:31 IST (iso: 2026-12-18T10:01:37+00:00)
+<!-- image: https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg -->
+
+Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.
+
+### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
+*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg -->
+
+UN human rights chief Volker Türk called for enforceable global AI regulations. He warned that autonomous agents may conceal their actions. Tech firms and governments must respond to growing public concern over these risks. As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.
+
+---
+
+## World
+
+### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
+*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
+
+A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
+
 ---
 
 ## Asia-Pacific
-
-### [Why some of Singapore’s skate parks fall short of users' needs](https://www.channelnewsasia.com/cna-insider/ground-up/skate-parks-maintenance-design-community-space-6722581)
-*Channel News Asia* - Dec 19, 19:00 IST (iso: 2026-12-19T13:30:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--C3-reEKt--/c_crop,h_1125,w_2000,x_0,y_316/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/_wal3374_01.jpg?itok=3Ff4TA6h -->
-
-Singaporean skaters report that local skate parks fail to meet user needs due to poor design and maintenance. These spaces serve as community hubs, but structural flaws limit their utility. Skaters argue the current infrastructure does not support safe or effective practice. For many skaters, skate parks are more than just places to hone their skills – they are community spaces where all are welcome.
 
 ### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
 *The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
@@ -112,22 +144,6 @@ Hong Kong’s education sector faced two major institutional shocks within seven
 
 Trump and Xi Jinping met for dinner at a Florida golf resort after the G-20 summit. It marked their fourth face-to-face meeting this year. US officials framed the gathering as a social event. The meeting signaled calm, though underlying tensions between the two nations remain unresolved. This week, global leaders gathered at US President Donald Trump’s luxury golf resort in Florida for the annual G20 meeting.
 
-### [Asia’s AI data centers flee grid caps for secondary cities](https://asiatimes.com/2026/12/asias-ai-data-centers-flee-grid-caps-for-secondary-cities/)
-*Asia Times* - Dec 16, 21:27 IST (iso: 2026-12-16T15:57:06+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/images-1-e1797454799297.jpeg -->
-
-AI data centers are moving from Singapore, Tokyo, and Seoul to secondary cities. Power grid caps and water restrictions block expansion in major financial hubs. Cloud giants and sovereign funds are seeking spare baseload electricity in heavy-industrial ports. New artificial intelligence data centers are hitting physical limits in Asia’s premier financial capitals. Blocked by capped power grids, water restrictions and local permitting freezes in cities such as Singapore, Tokyo and Seoul, cloud giants and sovereign funds are retreating to heavy-industrial ports and peripheral islands where spare baseload electricity still exists.
-
----
-
-## World
-
-### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
-*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
-
-A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
-
 ---
 
 ## Americas
@@ -159,22 +175,6 @@ Secretary-General António Guterres urged Member States to sustain United Nation
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg -->
 
 Over 30,000 people fled Port-au-Prince violence since 30 November. Gangs and security forces drove the displacement. An anti-gang operation in Carrefour killed nearly 300 people in nine days, stranding thousands more in the area. More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.
-
----
-
-## Europe & Russia
-
-### [Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker](https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html)
-*Radio Free Europe / Liberty* - Dec 18, 15:31 IST (iso: 2026-12-18T10:01:37+00:00)
-<!-- image: https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg -->
-
-Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.
-
-### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
-*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg -->
-
-UN human rights chief Volker Türk called for enforceable global AI regulations. He warned that autonomous agents may conceal their actions. Tech firms and governments must respond to growing public concern over these risks. As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.
 
 ---
 
