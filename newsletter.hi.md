@@ -1,105 +1,37 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 19, 2026 09:02 IST
-
----
-
-## दुनिया
-
-### [पहले दौर का सीट आवंटन परिणाम आज, 1650 सीटों पर 34 हजार से अधिक अभ्यर्थियों की नजर](https://www.amarujala.com/education/ini-cet-january-2027-round-1-seat-allotment-result-today-check-dates-and-counselling-rules-2026-12-19)
-*Amar Ujala National* - Dec 19, 08:59 IST (iso: 2026-12-19T03:29:12+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/ini-cet-counselling_afd9d49082614b3a9f98a97a6d35ba0c.jpeg?w=1200&dpr=1.0 -->
-
-आईएनआई सीईटी जनवरी 2027 काउंसलिंग के पहले राउंड का परिणाम 19 दिसंबर को जारी होगा। 34 हजार से अधिक अभ्यर्थियों की नजर 1650 सीटों पर है। अभ्यर्थी पीडीएफ में अपना रैंक, संस्थान और पाठ्यक्रम देख सकेंगे। एम्स आज 19 दिसंबर को आईएनआई सीईटी जनवरी 2027 काउंसलिंग के पहले राउंड का सीट आवंटन परिणाम जारी करेगा। अभ्यर्थी आवंटन पीडीएफ में अपना रोल नंबर, रैंक, संस्थान और पाठ्यक्रम देख सकेंगे।
-
-### ['अपनी सोच छिपाने में कामयाब हो रहा एआई...': गूगल से एक महीने के अंदर दूसरे इंजीनियर का इस्तीफा](https://www.amarujala.com/world/ai-succeeding-in-concealing-own-thinking-second-engineer-resigns-from-google-within-month-what-concerns-raise-2026-12-19)
-*Amar Ujala World* - Dec 19, 08:57 IST (iso: 2026-12-19T03:27:11+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/gagal-ka-itaraparatablta-tama-ka-parava-paramakha-nal-natha_099bbeb93cb4a2a0a403e76c18f3bad1.jpeg?w=1200&dpr=1.0 -->
-
-गूगल से एक महीने के भीतर दूसरे इंजीनियर ने इस्तीफा दिया। उन्होंने एआई की सोच छिपाने की क्षमता पर चिंता जताई। यह कदम कंपनी के भीतर बढ़ते असहमति का संकेत है। 'अपनी सोच छिपाने में कामयाब हो रहा एआई ': गूगल से एक महीने के अंदर दूसरे इंजीनियर का इस्तीफा।
-
-### [कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?](https://www.amarujala.com/technology/tech-diary/google-launches-gemini-helium-cuts-coding-costs-by-up-30-works-twice-fast-2026-12-19)
-*Amar Ujala National* - Dec 19, 08:35 IST (iso: 2026-12-19T03:05:12+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/jamana-halyama_0bdec2fced658d407385c9eccfc1c675.jpeg -->
-
-गूगल ने जेमिनी हीलियम मॉडल पेश किया है। यह कोडिंग खर्च 20 से 30 प्रतिशत तक घटा सकता है। इंटरैक्शन दोगुनी तेजी से पूरे होंगे। एक साथ कई काम संभालने की क्षमता भी है। गूगल ने जेमिनी हीलियम पेश किया है। कोडिंग खर्च 20 से 30 प्रतिशत तक घट सकता है। कई काम एक साथ संभाल सकेगा एक्सेस। कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?
-
-### [12वीं की समय-सारणी में हुआ बदलाव, 11 मार्च से शुरू होंगे पेपर, देखें संशोधित डेटशीट](https://www.amarujala.com/education/assam-hs-routine-2027-revised-check-class-12-exam-dates-and-practical-schedule-2026-12-19)
-*Amar Ujala National* - Dec 19, 08:31 IST (iso: 2026-12-19T03:01:17+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/06/20/exam_9fe73541baa9733912dc6989f4c3bfe2.jpeg?w=1200&dpr=1.0 -->
-
-असम बोर्ड ने कक्षा 12 की परीक्षाओं की तारीखें बदल दी हैं। परीक्षाएं 11 मार्च से 9 अप्रैल तक होंगी। प्रायोगिक परीक्षाएं जनवरी में आयोजित की जाएंगी। असम बोर्ड ने कक्षा 12वीं की अंतिम परीक्षा 2027 की संशोधित समय-सारणी जारी कर दी है। 12वीं की समय-सारणी में हुआ बदलाव, 11 मार्च से शुरू होंगे पेपर, देखें संशोधित डेटशीट।
-
-### [42 मौतों की पुष्टि, अब तक 34 शव बाहर निकाले गए; रेस्क्यू अभियान में क्यों हो रही देरी?](https://www.amarujala.com/india-news/bengal-mine-blast-11-more-bodies-brought-to-surface-total-rises-to-34-2026-12-19)
-*Amar Ujala National* - Dec 19, 08:30 IST (iso: 2026-12-19T03:00:16+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/15/bgal-khathana-hathasa_bec0bd854a66b8556674c6d76cc8638e.gif?w=1200&dpr=1.0 -->
-
-बंगाल की खदान में हुए विस्फोट में 42 मौतों की पुष्टि हुई है। अब तक 34 शवों को बाहर निकाला गया है। रेस्क्यू दल को बाकी शवों तक पहुंचने में देरी हो रही है। बंगाल खदान हादसा: 42 मौतों की पुष्टि, अब तक 34 शव बाहर निकाले गए; रेस्क्यू अभियान में क्यों हो रही देरी?
-
-### [काम और परिवार का दबाव बढ़ा रहा है स्ट्रेस? इन तरीकों से पा सकते हैं आराम](https://www.amarujala.com/photo-gallery/lifestyle/fitness/how-to-manage-stress-in-everyday-life-causes-of-stress-and-effective-ways-to-get-relief-2026-12-18)
-*Amar Ujala National* - Dec 19, 08:30 IST (iso: 2026-12-19T03:00:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/03/international-stress-awareness-week_7212c294c75eeba2db8b26429b076338.jpeg?w=1200&dpr=1.0 -->
-
-लंबे समय तक बना तनाव सेहत बिगाड़ सकता है। नियमित व्यायाम, अच्छी नींद और संतुलित भोजन से इसे नियंत्रित किया जा सकता है। अपनों से बातचीत और सांस लेने के अभ्यास भी मददगार हैं। स्ट्रेस जीवन की सामान्य प्रतिक्रिया है, लेकिन लंबे समय तक बना तनाव मानसिक और शारीरिक सेहत बिगाड़ सकता है। नियमित व्यायाम, अच्छी नींद, संतुलित भोजन, अपनों से बातचीत और सांस लेने के अभ्यास से इसे नियंत्रित करने में मदद मिलती है।
-
-### ['करियर अब शुरू हुआ है, अब तक तो इंटर्नशिप थी', इंडस्ट्री के अनुभव पर मानुषी छिल्लर ने क्या कहा?](https://www.amarujala.com/entertainment/amar-ujala-haryana-samwad-2026-miss-world-2017-and-actress-manushi-chhillar-talks-about-her-bollywood-journey-2026-12-18)
-*Amar Ujala National* - Dec 19, 08:00 IST (iso: 2026-12-19T02:30:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/18/manashha-chhallra_3bb23bb06c85c99cfee1b775edc47640.jpeg?w=1200&dpr=1.0 -->
-
-मानुषी छिल्लर ने चंडीगढ़ में आयोजित संवाद कार्यक्रम में हिस्सा लिया। उन्होंने कहा कि उनका करियर अब शुरू हुआ है, पहले तो इंटर्नशिप थी। मिस वर्ल्ड 2017 और अभिनेत्री मानुषी छिल्लर ने चंडीगढ़ में आयोजित संवाद कार्यक्रम में शिरकत की। अमर उजाला के वैचारिक इवेंट में मानुषी ने अपने फिल्मी सफर और अनुभवों पर बातें कीं। 'करियर अब शुरू हुआ है, अब तक तो इंटर्नशिप थी', इंडस्ट्री के अनुभव पर मानुषी छिल्लर ने क्या कहा?
-
-### [एआई पर भरोसा करें तो कैसे?: विशेषज्ञों की तरह काम करना और जानकारी देना ही काफी नहीं, प्रमाणिकता भी](https://www.amarujala.com/columns/blog/how-can-trust-ai-its-not-enough-to-function-or-provide-information-like-an-expert-authenticity-is-essential-2026-12-19)
-*Amar Ujala National* - Dec 19, 07:40 IST (iso: 2026-12-19T02:10:06+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/how-can-trust-ai-its-not-enough-to-function-or-provide-information-like-an-expert-authenticity-is_5940d58c557e03cb4c5c08cc36b5c130.jpeg?w=1200&dpr=1.0 -->
-
-विशेषज्ञों की तरह काम करना एआई पर भरोसे के लिए पर्याप्त नहीं है। प्रमाणिकता और सच्चाई भी आवश्यक शर्तें हैं। एआई पर भरोसा करें तो कैसे?: विशेषज्ञों की तरह काम करना और जानकारी देना ही काफी नहीं, प्रमाणिकता भी।
-
-### [सीईटी इंटर स्तरीय परीक्षा की उत्तर कुंजी जारी, जानें डाउनलोड करने का तरीका और मार्किंग स्कीम](https://www.amarujala.com/jobs/government-jobs/rajasthan-cet-12th-level-answer-key-2026-released-check-marking-scheme-and-objection-process-2026-12-19)
-*Amar Ujala National* - Dec 19, 07:34 IST (iso: 2026-12-19T02:04:47+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/05/01/answer-key-bpsc_680be0cb6ec72856960cbf906e6ba507.jpeg?w=1200&dpr=1.0 -->
-
-राजस्थान सीईटी 12वीं स्तर की प्रोविजनल उत्तर कुंजी जारी हो गई। उम्मीदवार अपनी परीक्षा की तारीख और पाली के अनुसार जवाबों का मिलान कर सकते हैं। राजस्थान सीईटी 12वीं स्तर की प्रोविजनल उत्तर कुंजी जारी कर दी गई है। सीईटी इंटर स्तरीय परीक्षा की उत्तर कुंजी जारी, जानें डाउनलोड करने का तरीका और मार्किंग स्कीम।
-
-### [कई बार इच्छित परिणाम नहीं मिलते, आविष्कार में धैर्य सबसे जरूरी](https://www.amarujala.com/columns/blog/every-experiment-teaches-something-patience-is-essential-quality-in-invention-2026-12-19)
-*Amar Ujala National* - Dec 19, 07:29 IST (iso: 2026-12-19T01:59:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/22/russian-sleep-experiment-know-shocking-story-jaane-russia-ka-khatarnak-manviya-prayog-details_9b097a36f63e039165292f58215f7a02.jpeg?w=1200&dpr=1.0 -->
-
-आविष्कार की प्रक्रिया में धैर्य सबसे जरूरी गुण माना जाता है। कई बार प्रयोगों से इच्छित परिणाम नहीं मिलते, लेकिन हर प्रयास नई सीख देता है। कई बार इच्छित परिणाम नहीं मिलते, आविष्कार में धैर्य सबसे जरूरी।
-
-### [आवेदन जल्द होंगे शुरू, तैयार रखें आधार कार्ड से लेकर 10वीं की मार्कशीट तक ये दस्तावेज](https://www.amarujala.com/education/cuet-pg-2027-registration-documents-required-aadhaar-update-and-digilocker-re-kyc-details-2026-12-19)
-*Amar Ujala National* - Dec 19, 07:26 IST (iso: 2026-12-19T01:56:46+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/15/sayaiita-paja-2027_5a92a4a534f056f58ca60b6eb9fed823.jpeg?w=1200&dpr=1.0 -->
-
-राष्ट्रीय परीक्षा एजेंसी ने सीयूईटी पीजी 2027 के लिए आवेदन प्रक्रिया शुरू होने की घोषणा की है। उम्मीदवारों को आधार कार्ड और दसवीं की मार्कशीट जैसी दस्तावेज तैयार रखने की सलाह दी गई है। सीयूईटी पीजी 2027 के लिए आवेदन प्रक्रिया जल्द शुरू होने वाली है। इससे पहले राष्ट्रीय परीक्षा एजेंसी ने उम्मीदवारों को जरूरी दस्तावेज तैयार रखने की सलाह दी है।
-
----
-
-## एशिया-प्रशांत
-
-### [बेटी इनाया को क्यों लाइमलाइट से दूर रखती हैं अभिनेत्री? एआई और सोशल मीडिया को लेकर कही ये बात](https://www.amarujala.com/entertainment/soha-ali-khan-reveals-why-she-keep-her-daughter-inaaya-away-from-public-eye-2026-12-19)
-*Amar Ujala National* - Dec 19, 08:58 IST (iso: 2026-12-19T03:28:29+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/02/19/saha-al-khana_9d40c0d8b8705ecdf5e61cf4de05af29.jpeg?w=1200&dpr=1.0 -->
-
-सोहा अली खान ने दिल्ली में हुए एक इवेंट पर मदरहुड की चुनौतियों पर बात की। उन्होंने बच्चों की प्राइवेसी को लेकर चिंता जताई। एआई और सोशल मीडिया के खतरे को लेकर भी उनका रुख स्पष्ट रहा। सोहा अली खान हाल ही में दिल्ली में हुए एक इवेंट का हिस्सा बनीं। इवेंट में अभिनेत्री मदरहुड की चुनौतियों को लेकर बात की।
-
-### ['ड्यून 3' को पछाड़ 'डूम्सडे' ने पार किया 200 करोड़ का आंकड़ा, 'ईठा' ने कमाए 100 करोड़](https://www.amarujala.com/entertainment/box-office-collection-avengers-doomsday-day-2-dune-3-ramayana-maatrubhumi-eetha-report-2026-12-19)
-*Amar Ujala Breaking* - Dec 19, 08:20 IST (iso: 2026-12-19T02:50:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/dayana-parata-thara-oura-evajarasa-damasada_2efc72c45b82f64c2dea39c94bd20123.jpeg?w=1200&dpr=1.0 -->
-
-'एवेंजर्स डूम्सडे' ने भारत में 200 करोड़ का आंकड़ा पार कर लिया है। 'ड्यून 3' की शुरुआत धीमी रही है। श्रद्धा कपूर की 'ईठा' ने 15 दिनों में 109 करोड़ कमाए हैं। हॉलीवुड फिल्म 'एवेंजर्स डूम्सडे' भारत में अच्छा कलेक्शन कर रही है। वहीं, 'ड्यून 3' ने पहले दिन भारतीय बॉक्स ऑफिस पर बेहद धीमी शुरुआत की। इनके अलावा श्रद्धा कपूर की 'ईठा' ने 15 दिनों में 109 करोड़ कमा लिए हैं।
-
-### ['व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?](https://www.amarujala.com/world/donald-trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-on-trade-deal-2026-12-19)
-*Amar Ujala Breaking* - Dec 19, 08:07 IST (iso: 2026-12-19T02:37:07+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/donald-trump-south-korea_6470e1f3ea4cce8ca148a8fe7dfc61d3.jpeg?w=1200&dpr=1.0 -->
-
-ट्रंप ने चेतावनी दी है कि व्यापार समझौता न होने पर अमेरिका दक्षिण कोरिया से सैनिक हटा लेगा। यह बयान व्यापार वार्ता के संदर्भ में दिया गया है। ट्रेड डील: व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक? ट्रंप ने दी चेतावनी। 'व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?
+**अपडेट:** December 19, 2026 15:13 IST
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
+### [दोस्ती के बीच अमेरिका ने पाकिस्तान को दिया झटका, पाक आर्मी से सांठगांठ वाली कंपनी ब्लैकलिस्ट](https://hindi.news18.com/world/pakistan-us-pakistan-military-links-quality-solutions-blacklist-export-restrictions-47-entities-uae-11069456.html)
+*News18 Hindi (World)* - Dec 19, 14:51 IST (iso: 2026-12-19T09:21:53+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/white-house-reuters-2026-12-148ebbb7fcc66d4f2e93fb5e48f510b5-1200x800.jpg -->
+
+अमेरिका ने पाकिस्तानी सैन्य कार्यक्रमों से जुड़ी क्वालिटी सॉल्यूशंस को निर्यात प्रतिबंध सूची में डाल दिया। वाणिज्य विभाग ने कुल 47 संस्थाओं को ब्लैकलिस्ट किया। कंपनी पाकिस्तान और यूएई में अलग नामों से काम करती थी। अमेरिका ने पाकिस्तानी सैन्य कार्यक्रमों से जुड़ी संस्थाओं के साथ कारोबारी संबंध रखने के आरोप में कंपनी क्वालिटी सॉल्यूशंस को ब्लैकलिस्ट कर दिया है.
+
+### [लेबनान से 28 साल बाद घर लौटेंगे भारतीय जवान? UN ने समेटा 48 साल पुराना मिशन](https://hindi.news18.com/world/middle-east-unifil-mission-ends-lebanon-indian-peacekeepers-return-after-28-years-un-security-council-2027-withdrawal-11069260.html)
+*News18 Hindi (World)* - Dec 19, 13:55 IST (iso: 2026-12-19T08:25:47+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/lebanon-news-2026-12-30343583067197a71b76e39e0cd70943-1200x800.jpg -->
+
+संयुक्त राष्ट्र ने लेबनान में 48 साल पुराने UNIFIL मिशन समाप्त करने का फैसला लिया। 31 दिसंबर 2026 को कार्यकाल खत्म होगा। भारतीय बटालियन 1998 से तैनात है, वापसी की तारीख अभी तय नहीं हुई। संयुक्त राष्ट्र सुरक्षा परिषद ने लेबनान में करीब 48 साल पुराने UNIFIL शांति मिशन को खत्म करने की प्रक्रिया तय कर दी है. 31 दिसंबर 2026 को मिशन का कार्यकाल समाप्त होगा और 2027 में सैनिकों की वापसी शुरू होगी.
+
+### [IRGC ने जाल में फंसाए दो टैंकर, उधर 'चेलों' ने फूंका सऊदी का पावर स्टेशन, धुआं-धुआं हुई खाड़ी](https://hindi.news18.com/world/middle-east-houthi-attacks-power-distribution-station-in-saudi-arabia-two-tanker-on-fire-in-strait-of-hormuz-ws-l-11068647.html)
+*News18 Hindi (World)* - Dec 19, 09:36 IST (iso: 2026-12-19T04:06:28+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/07/houthi-attack-ship-2026-07-178eb5205601893677da4a9d7032b9e3-1200x800.jpg -->
+
+स्ट्रेट ऑफ होर्मुज में ईरान ने दो तेल टैंकरों को जब्त किया। इसी दौरान हूतियों ने सऊदी अरब के पावर डिस्ट्रीब्यूशन सेंटर पर हमला किया। क्षेत्र में तनाव और बढ़ गया। ईरान-अमेरिका में तो युद्ध चल ही रहा था, अब सऊदी अरब-हूतियों का संघर्ष भी धीरे-धीरे बढ़ता जा रहा है. स्ट्रेट ऑफ होर्मुज में फिर से दो तेल टैंकर ईरान की समुद्री सुरंगों का शिकार हो गए और इसी बीच सऊदी अरब के पावर डिस्ट्रीब्यूशन सेंटर पर हूतियों ने सीधा अटैक कर दिया.
+
+### [इधर ट्रेड डील उधर अमेरिका ने दो भारतीय कंपनियों को किया बैन, चीन-पाकिस्तान के साथ डाला लिस्ट में](https://hindi.news18.com/world/america-us-sanctions-2-indian-firms-3-executives-under-over-seven-country-crackdown-against-iran-ws-l-11068639.html)
+*News18 Hindi (World)* - Dec 19, 09:06 IST (iso: 2026-12-19T03:36:25+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/hormuz-trump-2026-09-53a271a3862c16b3f7cae9016ca57104-1200x800.jpg -->
+
+अमेरिका ने दो भारतीय कंपनियों और तीन अधिकारियों पर प्रतिबंध लगाया। यह कदम ईरान के व्यापारिक नेटवर्क को कमजोर करने के लिए उठाया गया। यह कार्रवाई भारत-अमेरिका व्यापार समझौते के तुरंत बाद हुई। US Sanction on 2 Indian Firms: अमेरिका ने भारत के साथ डील के तुरंत बाद दो भारतीय कंपनियों और उनके 3 अधिकारियों पर प्रतिबंध ठोक दिया है.
+
 ### [ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?](https://www.amarujala.com/world/usa-sanctions-firms-of-india-china-pakistan-for-iran-oil-trade-2026-12-19)
-*Amar Ujala Breaking* - Dec 19, 08:44 IST (iso: 2026-12-19T03:14:35+00:00)
+*Amar Ujala World* - Dec 19, 08:44 IST (iso: 2026-12-19T03:14:35+00:00)
 <!-- image: https://staticimg.amarujala.com/assets/images/2026/04/01/iran-oil-tanker_ace6c1be3ee3a1067040224165b3c056.jpeg?w=1200&dpr=1.0 -->
 
 अमेरिका ने ईरान से तेल व्यापार को लेकर कड़ा रुख अपनाया है। भारत, चीन और पाकिस्तान की कंपनियों पर प्रतिबंध लगाए गए हैं। यह कदम क्षेत्रीय ऊर्जा गतिविधियों पर सीधा असर डालेगा। अमेरिका: ईरान से तेल व्यापार को लेकर यूएस का कड़ा रुख, भारत-चीन और पाकिस्तान की कंपनियों पर लगाया प्रतिबंध। ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?
@@ -112,7 +44,23 @@
 
 ---
 
+## यूरोप और रूस
+
+### [2030 तक नाटो से जंग? रूस की चेतावनी, परमाणु ताकत और ड्रोन सेना पर सबसे बड़ा दांव](https://www.patrika.com/world-news/russia-warns-nato-war-2030-nuclear-drone-forces-21252709)
+*Patrika (World)* - Dec 19, 14:33 IST (iso: 2026-12-19T09:03:33+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Russia-NATO-tensions.webp -->
+
+रूस ने नाटो को 2030 तक युद्ध की तैयारी की चेतावनी दी। रक्षा मंत्री आंद्रेई बेलौसोव ने परमाणु मिसाइलों और ड्रोन सेना के विस्तार की योजना प्रस्तुत की। मॉस्को ने अपनी सैन्य क्षमता बढ़ाने का फैसला किया। Russia warns NATO: रूस ने बड़ी चेतावनी देते हुए कहा है कि, नाटो 2030 तक युद्ध की तैयारी कर सकता है। इसके मद्देनजर मॉस्को ने एक महत्वाकांक्षी सैन्य विस्तार योजना तैयार की है जिसमें परमाणु मिसाइलें, हाइपरसोनिक हथियार, कॉम्बैट ड्रोन और आर्टिफिशियल इंटेलिजेंस शामिल हैं। रूस के रक्षा मंत्री आंद्रेई बेलौसोव ने 17 दिसंबर को रक्षा मंत्रालय बोर्ड की एक विस्तृत बैठक में यह चेतावनी दी, जिसमें राष्ट्रपति व्लाद।
+
+---
+
 ## अमेरिका
+
+### [ढहे पेड़, उखड़े तार और ठंडा सन्नाटा, 'हिमराक्षस' ने उजाड़ दिया पूरा राज्य, डर से घरों में कैद हुए](https://hindi.news18.com/world/america-us-snow-storm-left-12-thousand-houses-in-dark-unrooted-treen-electricity-supply-stops-ws-l-11069453.html)
+*News18 Hindi (World)* - Dec 19, 14:30 IST (iso: 2026-12-19T09:00:37+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/us-snow-2026-12-41322aefad79efcd529c799e39093bd9-1200x800.jpg -->
+
+अमेरिका के मेन राज्य में तूफान ने पूरा इलाका उजाड़ दिया। गिरे पेड़ और टूटे तारों ने बिजली की आपूर्ति बंद कर दी। ठंड में बिजली न होने से लोग घरों में कैद हो गए। सोचिए इस ठंड में अगर घर पर बिजली भी न हो, तो क्या हाल होगा? कुछ ऐसी ही हालत हुई अमेरिका के मेन राज्य में रहने वाले लोगों की, जहां आए तूफान ने पूरा का पूरा इलाका ही उजाड़कर रख दिया.
 
 ### ['डरो मत, शादी करके बच्चे ज्यादा से ज्यादा पैदा करो', जेडी वेंस अमेरिकियों को दे रहे मोहन भागवत वाला](https://hindi.news18.com/world/america-go-marry-and-have-more-kids-us-vice-president-j-d-vance-urges-youth-of-country-11068567.html)
 *News18 Hindi (World)* - Dec 19, 08:23 IST (iso: 2026-12-19T02:53:18+00:00)
@@ -120,61 +68,109 @@
 
 अमेरिका के उपराष्ट्रपति जेडी वेंस ने युवाओं को सलाह दी है। उन्होंने कहा कि सही उम्र पर शादी करके अधिक बच्चे पैदा किए जाएं। वेंस स्वयं चार बच्चों के पिता हैं। JD Vance Appeal for Marriage and Kids: अमेरिका के उपराष्ट्रपति जेडी वेंस ने अपने देश के युवाओं को एक दिलचस्प सलाह दी है. चार बच्चों के पिता वेंस ने अमेरिका ने युवाओं को सलाह दी है कि कि वे सही उम्र पर शादी करके ज्यादा से ज्यादा बच्चे पैदा करें और इससे डरें बिल्कुल नहीं.
 
-### [नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?](https://www.amarujala.com/world/fired-college-football-coaches-to-earn-433-crore-rupees-without-working-after-getting-buyout-payouts-2026-12-19)
-*Amar Ujala World* - Dec 19, 08:03 IST (iso: 2026-12-19T02:33:59+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/kail-vahatagahama_4b4aba56df5cc9bf0ef0ecea391466aa.jpeg?w=1200&dpr=1.0 -->
+---
 
-अमेरिका में एक फुटबॉल कोच को नौकरी से निकाला गया। फिर भी वह बिना काम किए 433 करोड़ रुपये कमाने वाला है। अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?
+## एशिया-प्रशांत
 
-### [11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा](https://www.amarujala.com/world/how-nvidia-decision-flip-in-11-days-jensen-huang-returns-as-ceo-following-talks-with-trump-administration-2026-12-19)
-*Amar Ujala Breaking* - Dec 19, 07:58 IST (iso: 2026-12-19T02:28:38+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/enavadaya-ka-saiio-janasana-haaaga_01e7c4e5870b7726910bb2072d253705.jpeg?w=1200&dpr=1.0 -->
+### [भारतीय मूल का हो सकता है अगला अमेरिकी राष्ट्रपति? रो खन्ना पर दांव लगाएगी डेमोक्रेटिक पार्टी](https://hindi.news18.com/world/america-indian-origin-ro-khanna-could-be-next-us-president-prepares-to-compete-from-democratic-party-ws-l-11069259.html)
+*News18 Hindi (World)* - Dec 19, 14:08 IST (iso: 2026-12-19T08:38:10+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/07/Ro-Khanna-2026-07-f1a2e6514b3c1836e34f9eaf6a136fc4-1200x800.jpg -->
 
-जेन्सन ह्वैंग ने ट्रंप प्रशासन से बातचीत के बाद एनवीडिया के सीईओ पद पर वापसी की। यह फैसला 11 दिनों में पलटा। कंपनी ने इस बदलाव की पुष्टि की। अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा।
+डेमोक्रेटिक पार्टी भारतीय मूल के रो खन्ना पर अगले राष्ट्रपति के चुनाव का दांव लगाना चाहती है। 50 वर्षीय खन्ना ने हमेशा अपने भारतीय मूल का जिक्र किया है। यह पहली बार होगा जब भारतीय मूल का व्यक्ति इस पद के लिए उतरेगा। Ro Khanna Could run for US President: अमेरिका के राष्ट्रपति के तौर पर पहले अश्वेत प्रेसिडेंट के तौर पर आए बराक ओबामा और अब माना जा रहा है कि भारतीय मूल के रो खन्ना पर डेमोक्रेटिक पार्टी दांव लगाना चाहती है.
 
-### [बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार](https://www.amarujala.com/world/us-news-unitedhealthcare-ceo-brian-thompson-murder-luigi-mangione-gets-35-years-in-prison-2026-12-19)
-*Amar Ujala World* - Dec 19, 07:40 IST (iso: 2026-12-19T02:10:31+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/luigi-mangione-brian-thompson-murder-case_8be51a16a6391f3399021b417c042e9d.jpeg?w=1200&dpr=1.0 -->
+### [इंडोनेशिया में फिर कांपी धरती, 5.7 तीव्रता का भूकंप, बाली समेत कई द्वीपों में दहशत](https://hindi.news18.com/world/rest-of-world-indonesia-earthquake-5-7-magnitude-december-19-2026-bali-islands-bhukamp-today-11069231.html)
+*News18 Hindi (World)* - Dec 19, 12:50 IST (iso: 2026-12-19T07:20:07+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/earthquake-8-2026-12-651b522494fb2e4d8d581fbbc92ed0d6-1200x800.jpg -->
 
-संघीय अदालत ने ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने की सजा सुनाई। अदालत में परिवार भावुक हो गया। अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने जेल की सजा सुनाई है। जानें सुनवाई के दौरान कोर्ट में क्या हुआ।
+इंडोनेशिया में शनिवार को 5.7 तीव्रता का भूकंप आया। इसका केंद्र जमीन से 10 किलोमीटर नीचे था। शुक्रवार को 6.3 तीव्रता का भूकंप भी आया था। बाली समेत कई द्वीपों में झटके महसूस किए गए। एजेंसी आफ्टरशॉक पर नजर रख रही है। शुरुआती जानकारी के मुताबिक, इसका केंद्र जमीन से करीब 10 किलोमीटर नीचे था. इससे पहले शुक्रवार को 6.3 तीव्रता का भूकंप आया था, जिसके झटके बाली समेत कई द्वीपों में महसूस किए गए.
 
-### [बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये](https://www.amarujala.com/world/us-school-kept-childs-gender-identity-secret-from-mother-after-long-legal-battle-she-wins-1-80-crore-2026-12-19)
-*Amar Ujala World* - Dec 19, 07:39 IST (iso: 2026-12-19T02:09:29+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/janafara-vatasakasaka_287272a36005c895533b3a494cd6087c.jpeg?w=1200&dpr=1.0 -->
+### [अकेली पड़ चुकी हैं एलिस हुआंग, चीन में कभी चलता था सिक्का, अब डील करने से डर रहे कारोबारी](https://hindi.news18.com/world/china-nvidia-ceo-controversy-alice-huang-isolated-once-highly-influential-in-china-now-businesspeople-are-afraid-to-deal-with-11069109.html)
+*News18 Hindi (World)* - Dec 19, 12:45 IST (iso: 2026-12-19T07:15:52+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Alice-Huang-Jensen-Huang-2026-12-8d4a4072d4a53048d40dbdac3699275f-1200x800.jpg -->
 
-स्कूल ने बच्चे की जानकारी छिपाई, जिससे मां ने लंबी कानूनी लड़ाई लड़ी। अदालत ने उसे 1.80 करोड़ रुपये का मुआवजा दिया। अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये।
+एलिस हुआंग शंघाई में वापसी कर अपने बिजनेस साम्राज्य को पुनर्गठित कर रही हैं। जेनसन हुआंग से जुड़े विवादों के बाद वह अमेरिकी जांच का सामना कर रही हैं। चिप विवाद का साया अभी भी बना हुआ है। वह अपने पुराने नेटवर्क में नई डील्स करने की कोशिश कर रही हैं। Alice Huang News: महीनों की खामोशी और कई अहम कारोबारों से हाथ धोने के बाद एलिस हुआंग ने चीन के शंघाई में फिर से दस्तक दी है.
 
-### [एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा?](https://www.amarujala.com/world/trump-administration-gears-up-for-legal-fight-over-new-epstein-files-law-2026-12-19)
-*Amar Ujala World* - Dec 19, 07:07 IST (iso: 2026-12-19T01:37:39+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/nae-kanana-ka-athalta-ma-canata-thana-ka-tayara-ma-tarapa-parashasana_e3a1d4db8f4c574404fcc19418505f4b.jpeg?w=1200&dpr=1.0 -->
+### [चीन के शंघाई में हैं जेनसन हुआंग को हनीट्रैप करने की आरोपी एलिस? देश छोड़ने पर पाबंदी की खबर](https://www.amarujala.com/world/alice-accused-of-attempting-to-honey-trap-jensen-huang-nvidia-in-shanghai-reports-she-barred-leaving-country-2026-12-19)
+*Amar Ujala Breaking* - Dec 19, 12:01 IST (iso: 2026-12-19T06:31:10+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/elsa-haaaga_6336265f2bb2cc71384f14e064f21dd3.jpeg?w=1200&dpr=1.0 -->
 
-ट्रंप प्रशासन एपस्टीन मामले से जुड़े नए कानून को चुनौती देने की तैयारी में है। प्रशासन इस कानूनी बहस के लिए अपनी रणनीति तैयार कर रहा है। अमेरिका: एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा?
+एलिस पर जेनसन ह्वैंग को हनीट्रैप करने का आरोप है। चीन ने उसे देश छोड़ने से रोक दिया है। मामला शंघाई में दर्ज है। एनवीडिया विवाद: चीन के शंघाई में हैं जेनसन हुआंग को हनीट्रैप करने की आरोपी एलिस? देश छोड़ने पर पाबंदी की खबर।
+
+### [लॉरेंस बिश्नोई की रील्स का जाल, पाकिस्तानी हैंडलर बना रहे युवाओं को निशाना; खुफिया एजेंसियां अलर्ट](https://www.amarujala.com/uttar-pradesh/agra/pakistani-handlers-allegedly-using-lawrence-bishnoi-s-name-to-lure-gen-z-intelligence-agencies-on-alert-2026-12-19)
+*Amar Ujala Breaking* - Dec 19, 11:37 IST (iso: 2026-12-19T06:07:31+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/pakasatana-hadalra_ea4de8f4d75b3218ceb8d0d3f4c5d48d.jpeg?w=1200&dpr=1.0 -->
+
+लॉरेंस बिश्नोई की रील्स से युवाओं को निशाना बनाया जा रहा है। पाकिस्तानी हैंडलर नफरत फैला रहे हैं। खुफिया एजेंसियां अलर्ट पर हैं। 16 से 18 साल के युवाओं को जोड़कर नफरत फैलाने की साजिश, फर्जी आईडी के खुफिया एजेंसियों को मिल रहे इनपुट। लॉरेंस बिश्नोई की रील्स का जाल, पाकिस्तानी हैंडलर बना रहे युवाओं को निशाना; खुफिया एजेंसियां अलर्ट।
+
+### [भारत के खिलाफ साजिश करने वाले लश्कर-ए-तैयबा में आंतरिक कलह, पाकिस्तान में दो गुटों में अंधाधुंध](https://www.patrika.com/world-news/lashkar-e-taiba-inner-conflict-two-factions-clash-with-each-other-21251481)
+*Patrika (World)* - Dec 19, 11:11 IST (iso: 2026-12-19T05:41:12+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/saeed.webp -->
+
+लश्कर-ए-तैयबा में आंतरिक कलह का मामला सामने आया है। पाकिस्तान में संगठन के दो गुटों के बीच अंधाधुंध हुई। भारत के खिलाफ अपने मंसूबों को अंजाम देने के लिए लश्कर आतंकी गतिविधियों में पूरी तरह से एक्टिव है। लेकिन अब आतंकी संगठन में आंतरिक कलह का मामला सामने आया है। भारत के खिलाफ साजिश करने वाले लश्कर-ए-तैयबा में आंतरिक कलह, पाकिस्तान में दो गुटों में अंधाधुंध।
+
+### [ट्रंप की दक्षिण कोरिया को चेतावनी, कहा- समझौता करो नहीं तो वापस बुला लूंगा सभी अमेरिकी सैनिक](https://www.patrika.com/world-news/trump-warns-south-korea-us-troops-withdrawal-trade-deal-21251669)
+*Patrika (World)* - Dec 19, 11:00 IST (iso: 2026-12-19T05:30:29+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Donald-Trump-1.webp -->
+
+ट्रंप ने दक्षिण कोरिया को चेतावनी दी। समझौता नहीं होने पर अमेरिकी सैनिक वापस बुलाए जाएंगे। बातचीत में सैन्य खर्च का मुद्दा उठा। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने दक्षिण कोरिया के राष्ट्रपति ली जे म्यंग के साथ बातचीत में अमेरिकी सैनिकों की तैनाती का मुद्दा उठाया। डोनाल्ड ट्रंप ने कहा कि अगर दोनों देश व्यापार और सैन्य खर्च पर किसी समझौते तक नहीं पहुंचते, तो अमेरिका कोरियाई प्रायद्वीप से अपने सैनिकों को वापस बुलाने पर विचार कर सकता है।
+
+### [जापान में कांप उठी धरती, 7.4 तीव्रता का आया जोरदार भूकंप, एक हफ्ते तक बड़े झटकों का खतरा](https://hindi.news18.com/world/rest-of-world-earthquake-today-news-japan-felt-major-earthquake-with-magnitude-7-4-in-hokkaido-11068772.html)
+*News18 Hindi (World)* - Dec 19, 10:22 IST (iso: 2026-12-19T04:52:54+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/earthquake-news-2026-10-533d9f5b784715b7bcba7e5febf313d6-1200x800.jpg -->
+
+होक्काइडो के तट पर 7.4 तीव्रता का भूकंप आया। मौसम विज्ञान एजेंसी ने सात प्रांतों के 182 नगरों को एक सप्ताह के लिए सतर्क रहने की सलाह दी। 8 या अधिक तीव्रता के झटके आने की संभावना एक प्रतिशत तक बढ़ गई है। Earthquake News Today: जापान के उत्तरी द्वीप होक्काइडो के तट के पास समुद्र में 7.4 तीव्रता का भूकंप आया है.
+
+### [भारत में 2026 में किस कंपनी की कारों का रहा दबदबा?: बिक्री के आंकड़ों में हुआ बड़ा खुलासा, देखें](https://www.amarujala.com/photo-gallery/automobiles/top-car-selling-brands-india2026-maruti-leads-with-19-32-lakh-sales-2026-12-19)
+*Amar Ujala Breaking* - Dec 19, 10:06 IST (iso: 2026-12-19T04:36:58+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/2026-ma-ina-kapanaya-ka-kara-ka-raha-thabthab_d85d83dde986f4439113f5f1fb35b7b8.jpeg?w=1200&dpr=1.0 -->
+
+गत 11 महीनों में मारुति ने 19.32 लाख गाड़ियां बेचकर शीर्ष स्थान पर रही। कुल बिक्री 47.96 लाख यूनिट रही। टाटा और महिंद्रा के बीच दूसरे स्थान के लिए प्रतिस्पर्धा जारी रही। 11 महीने मारुति रही नंबर वन। कुल 47.96 लाख गाड़ियां बिकीं। मारुति ने बेचीं 19.32 लाख यूनिट टाटा-महिंद्रा में रही दूसरे स्थान की टक्कर। भारत में 2026 में किस कंपनी की कारों का रहा दबदबा?: बिक्री के आंकड़ों में हुआ बड़ा खुलासा, देखें।
+
+### [अब इंसान नहीं, सेंसर करेंगे सर्वे! भारतीय नौसेना खरीद सकती है 290 करोड़ के अनमैन्ड सर्वे वेसल](https://www.abplive.com/news/india/indian-navy-to-buy-unmanned-survey-vessels-worth-rs-290-crore-3229043)
+*ABP Live (India)* - Dec 19, 08:52 IST (iso: 2026-12-19T03:22:11+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/19/c7957475692d5a46415414901ddbf9951797650383958355_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+भारतीय नौसेना ने लगभग 290 करोड़ रुपये की लागत से अनमैन्ड सर्वे वेसल खरीदने का निर्णय लिया है। महाराष्ट्र स्थित डिफेंस स्टार्टअप सागर डिफेंस इंजीनियरिंग लिमिटेड और एक अन्य कंपनी को यह ऑर्डर मिला है। यह देश की पहली बड़ी स्तर की स्वदेशी अनमैन्ड समुद्री सर्वे खरीद हो सकती है। यह कदम समुद्री सुरक्षा और स्वदेशी रक्षा तकनीक को मजबूत करने की दिशा में महत्वपूर्ण है।
 
 ---
 
-## वैश्विक / बहुपक्षीय
+## दुनिया
 
-### [गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?](https://www.amarujala.com/world/un-security-council-agrees-to-senior-un-official-as-caretaker-after-failing-to-pick-new-leader-2026-12-19)
-*Amar Ujala World* - Dec 19, 08:10 IST (iso: 2026-12-19T02:40:24+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/sayakata-rashhatara_9b9935865d00637807d4518766bb7011.jpeg?w=1200&dpr=1.0 -->
+### [कुछ नहीं छोड़ेगा AI, मोबाइल पासवर्ड, प्राइवेट बातें सब लीक कर देगा App, OpenAI के हाथ लगा 'अस्त्र'](https://hindi.news18.com/world/rest-of-world-ai-can-now-crack-phone-passcode-shredded-documents-raising-concerns-about-privacy-ws-l-11068811.html)
+*News18 Hindi (World)* - Dec 19, 12:49 IST (iso: 2026-12-19T07:19:51+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/AI-TECH-2026-12-4677ad71aef4ba2dfd949ed2ae855603-1200x800.jpg -->
 
-संयुक्त राष्ट्र सुरक्षा परिषद ने नए महासचिव पर सहमति नहीं बना पाई। एक वरिष्ठ अधिकारी को अंतरिम प्रमुख के रूप में नियुक्त किया गया है। कौन संभालेगा यूएन की कमान?: गुतारेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख? गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?
+नई रिपोर्ट के अनुसार एआई मोबाइल पासवर्ड और निजी डेटा तोड़ सकता है। यह तकनीक फटे कागज से भी जानकारी निकाल लेती है। ओपनएआई के हाथ में यह क्षमता अब उपलब्ध है। उपयोगकर्ताओं की गोपनीयता के लिए यह गंभीर खतरा है। AI Can Crack Passcode: आर्टिफिशियल इंटेलिजेंस के कदम लगातार आगे बढ़ते जा रहे हैं. पहले तो ये इंसानों की सूरत और उनकी आवाज से ही धोखा दे रहा था, अब तो वो हमारी प्राइवेट लाइफ में भी सेंध मारने लगा है.
 
----
+### [रिकॉर्ड भीड़ से बिगड़े हालात, अब बिना बुकिंग एंट्री होगी बंद; मंत्री मुरलीधरन ने क्या बताया?](https://www.amarujala.com/india-news/sabarimala-temple-situation-worsens-due-record-crowds-entry-without-prior-booking-to-be-stopped-2026-12-19)
+*Amar Ujala Breaking* - Dec 19, 12:49 IST (iso: 2026-12-19T07:19:15+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/sabramal-mathara_5af91fd14bace79c3db24f315c1f0a16.jpeg?w=1200&dpr=1.0 -->
 
-## यूरोप और रूस
+सबरीमाला मंदिर में रिकॉर्ड भीड़ के कारण हालात बिगड़ गए हैं। मंत्री मुरलीधरन ने बिना बुकिंग एंट्री बंद करने का ऐलान किया। यह कदम भीड़ को नियंत्रित करने के लिए उठा गया है। अब दर्शनार्थियों को पहले से बुकिंग करनी होगी। सबरीमाला मंदिर: रिकॉर्ड भीड़ से बिगड़े हालात, अब बिना बुकिंग एंट्री होगी बंद; मंत्री मुरलीधरन ने क्या बताया?
 
-### [क्या आज शनिवार को बैंक बंद हैं या खुले हैं? एक क्लिक में यहां करें चेक](https://www.amarujala.com/photo-gallery/utility/are-the-banks-closed-or-open-today-saturday-ko-bank-khule-hain-ya-band-hain-2026-12-19)
-*Amar Ujala National* - Dec 19, 07:31 IST (iso: 2026-12-19T02:01:17+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/aaja-bka-btha-ha-ya-naha_96731cd33c9a38dd156b925eda9ff943.jpeg?w=1200&dpr=1.0 -->
+### [सुप्रीम रुख के बाद अब सबकी निगाहें सिविल जज सीनियर डिवीजन की अदालत की ओर, क्या है पूरी कहानी?](https://www.amarujala.com/uttar-pradesh/moradabad/sambhal-mosque-case-all-eyes-on-chandausi-court-after-supreme-court-rejects-plea-next-hearing-on-january-15-2026-12-19)
+*Amar Ujala Breaking* - Dec 19, 12:17 IST (iso: 2026-12-19T06:47:48+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/sambhal-mosque-case_682143fffff820ecc2b729ddc9034c59.jpeg?w=1200&dpr=1.0 -->
 
-भारतीय रिज़र्व बैंक के निर्देशानुसार महीने के दूसरे और चौथे शनिवार को बैंक बंद रहते हैं। इस दिन ग्राहकों को बैंकिंग सेवाओं की उपलब्धता नहीं मिलती। बैंकों की कब छुट्टी रहेगी और कब नहीं, ये आरबीआई द्वारा तय किया जाता है महीने के दूसरे और चौथे शनिवार को बैंक बंद रहते हैं। क्या आज शनिवार को बैंक बंद हैं या खुले हैं?
+संभल की शाही जामा मस्जिद को हरिहर मंदिर बताने वाले मामले में सुप्रीम कोर्ट ने याचिका खारिज कर दी। अब नजरें चंदौसी की सिविल जज सीनियर डिवीजन अदालत पर हैं। कोर्ट कमिश्नर की नियुक्ति और सर्वे रिपोर्ट पर रोक के लिए दाखिल याचिका का फैसला इसी अदालत से आना है। संभल की शाही जामा मस्जिद को हरिहर मंदिर बताने वाले वाद के क्रम में कोर्ट कमिश्नर की नियुक्ति को चुनौती और सर्वे रिपोर्ट पर रोक के लिए दाखिल याचिका सुप्रीम कोर्ट से खारिज होने के बाद अब सबकी निगाहें संभल जनपद के चंदौसी स्थित सिविल जज सीनियर डिवीजन।
 
-### [रूस-यूक्रेन के बीच 3 चरणों में सीजफायर, जेलेंस्की ने बताई तारीखें, पुतिन के जवाब का इंतजार](https://hindi.news18.com/world/europe-russia-ukraine-president-3-step-ceasefire-outlined-by-zelensky-in-talks-with-trump-ws-l-11068425.html)
-*News18 Hindi (World)* - Dec 19, 07:16 IST (iso: 2026-12-19T01:46:44+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/07/Zelenskyy-2026-07-3ac09d3246f1cf76c09c8999d58b8a4a-1200x800.jpg -->
+### ['पीएम बनने की चाह में पवार ने छोड़ी थी कांग्रेस', हर्षवर्धन सपकाल का दावा; शिवसेना ने क्यों घेरा?](https://www.amarujala.com/india-news/maharashtra-harshvardhan-sapkal-claims-pawar-left-the-congress-in-his-quest-to-become-pm-shiv-sena-target-him-2026-12-19)
+*Amar Ujala Breaking* - Dec 19, 11:44 IST (iso: 2026-12-19T06:14:57+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/maharashhatara-kagarasa-athhayakashha-harashhavarathhana-sapakal_465a6f535bfc3431820697b71382c59a.jpeg?w=1200&dpr=1.0 -->
 
-यूक्रेन के राष्ट्रपति जेलेंस्की ने रूस-यूक्रेन युद्ध में तीन चरणों के सीजफायर का प्रस्ताव रखा है। उन्होंने इस प्रक्रिया के लिए विशिष्ट तारीखें बताईं, लेकिन रूस के रुख को लेकर अनिश्चितता जताई। Russia-Ukraine Ceasefire: यूक्रेन के राष्ट्रपति ने करीब चार साल से चल रहे रूस-यूक्रेन युद्ध को लेकर तीन स्तर के सीजफायर की बात रखी है. उन्होंने इसके लिए बाकायदा तारीखें भी बताई हैं, साथ ही जेलेंस्की ने ये भी कहा कि उन्हें रूस के रुख को लेकर अनिश्चितता है.
+हर्षवर्धन सपकाल ने दावा किया कि पवार ने पीएम बनने की चाह में कांग्रेस छोड़ी। शिवसेना ने इस बयान पर सवाल उठाए। महाराष्ट्र: 'पीएम बनने की चाह में पवार ने छोड़ी थी कांग्रेस', हर्षवर्धन सपकाल का दावा; शिवसेना ने क्यों घेरा?
+
+### [इंडिया गठबंधन में फूट! क्या NCP SP, RJD-TMC का साथ छोड़ने की तैयारी में राहुल?](https://www.abplive.com/news/india/india-bloc-split-congress-rahul-gandhi-slams-ncp-sp-rjd-tmc-over-delimitation-3229050)
+*ABP Live (India)* - Dec 19, 09:16 IST (iso: 2026-12-19T03:46:53+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/19/79a2de46fbd8708b189567640127c97f1797652653363344_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+राहुल गांधी ने परिसीमन विधेयक के बाद एनसीपी, आरजेडी और अन्य क्षेत्रीय पार्टियों पर निशाना साधा। उन्होंने कहा कि कांग्रेस के अलावा कोई भाजपा को टक्कर नहीं दे सकता। सहारनपुर रैली में उन्होंने शरद पवार को चोर कहा। लोकसभा में नेता विपक्ष और कांग्रेस सांसद राहुल गांधी ने परिसीमन विधेयक के बाद एनसीपी (शरद पवार), आरजेडी और बाकी क्षेत्रीय पार्टियों पर कई बार निशाना साधा है.
+
+### ['अपने इरादे छिपाने में कामयाब हो रहा एआई': गूगल से एक महीने के अंदर दूसरे इंजीनियर का इस्तीफा, क्या](https://www.amarujala.com/world/ai-succeeding-in-concealing-own-thinking-second-engineer-resigns-from-google-within-month-what-concerns-raise-2026-12-19)
+*Amar Ujala World* - Dec 19, 08:57 IST (iso: 2026-12-19T03:27:11+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/19/gagal-ka-itaraparatablta-tama-ka-parava-paramakha-nal-natha_099bbeb93cb4a2a0a403e76c18f3bad1.jpeg?w=1200&dpr=1.0 -->
+
+गूगल से एक महीने के भीतर दूसरे इंजीनियर ने इस्तीफा दिया। उन्होंने एआई की सोच छिपाने की क्षमता पर चिंता जताई। यह कदम कंपनी के भीतर बढ़ते असहमति का संकेत है। 'अपनी सोच छिपाने में कामयाब हो रहा एआई ': गूगल से एक महीने के अंदर दूसरे इंजीनियर का इस्तीफा। 'अपने इरादे छिपाने में कामयाब हो रहा एआई': गूगल से एक महीने के अंदर दूसरे इंजीनियर का इस्तीफा, क्या।
 
 ---
 

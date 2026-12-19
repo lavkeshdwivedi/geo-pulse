@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 19, 2026 09:02 IST
+**Updated:** December 19, 2026 15:13 IST
 
 ---
 
@@ -48,15 +48,43 @@ The UN Security Council meets to discuss the force monitoring the Israel-Syria c
 
 RFE/RL tracked Gulfstream jets linked to Roman Abramovich. The flights spanned Europe, the Caucasus, and the Gulf. The pattern suggests a Kremlin-backed sanctions evasion scheme. The aircraft moved assets and people across multiple jurisdictions. RFE/RL tracked a number of Gulfstream private jets flying around Europe, the Caucasus, and the Gulf region over the past several years. One in particular appears to be closely tied to Russian oligarch and Putin confidant Roman Abramovich.
 
+### [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
+*The Guardian* - Dec 15, 10:30 IST (iso: 2026-12-15T05:00:12+00:00)
+<!-- image: https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b -->
+
+Over 90,000 sexual violence cases were recorded in the Democratic Republic of Congo in 2025. Physicians for Human Rights reported that armed groups are targeting medical clinics. Survivors face severe barriers to accessing necessary care and support. Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.
+
+---
+
+## Americas
+
+### [‘Something very dramatic and positive will happen in Cuba’: Trump](https://www.thehindu.com/news/international/something-very-dramatic-and-positive-will-happen-in-cuba-trump/article71834096.ece)
+*The Hindu (International)* - Dec 19, 10:40 IST (iso: 2026-12-19T05:10:07+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/cd6ghu/article71834127.ece/alternates/LANDSCAPE_1200/AP12_19_2026_000001A.jpg -->
+
+Donald Trump stated that a dramatic positive shift will occur in Cuba. He warned that certain regimes will be forced to fall. He declined to specify which governments face this outcome. “I don't want to keep talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple,” said Mr.
+
+### [Canada’s top court cites racial profiling in forbidding arbitrary police stops](https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police)
+*The Guardian* - Dec 18, 22:48 IST (iso: 2026-12-18T17:18:16+00:00)
+<!-- image: https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb -->
+
+Canada’s Supreme Court ruled that arbitrary police stops violate rights. The decision targeted Quebec’s highway safety code. The court found the law disproportionately led to racial profiling. Police no longer have wide latitude to pull over drivers without cause. Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: o.
+
+### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
+*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
+
+The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
+
+### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
+*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
+<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
+
+Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
+
 ---
 
 ## Asia-Pacific
-
-### [NoMad Singapore brings New York dining glamour to Orchard Road with 4 restaurants and bars, and no](https://www.channelnewsasia.com/lifestyle/dining/nomad-singapore-orchard-road-restaurants-bars-6725041)
-*Channel News Asia* - Dec 19, 04:22 IST (iso: 2026-12-18T22:52:27+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--Sit-e_iP--/c_crop,h_1123,w_1997,x_1,y_345/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/img_9951.jpeg?itok=S0BRrPGM -->
-
-NoMad Singapore opened on Orchard Road with four restaurants and bars, importing the New York hotel dining model to the island. The original Manhattan property earned a Michelin star and hosted one of the world’s best bars. The Singapore location includes NoMad Grill, which serves American comfort food in a dimly lit, wood-paneled room. The hotel aims to replicate the celebrity-driven atmosphere of its New York counterpart.
 
 ### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
 *The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
@@ -108,34 +136,6 @@ AI data centers are moving from Singapore, Tokyo, and Seoul to secondary cities.
 
 ---
 
-## Americas
-
-### [Landslide kills 21 in Peru as El Niño causes havoc in Latin America](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)
-*The Guardian* - Dec 19, 00:53 IST (iso: 2026-12-18T19:23:13+00:00)
-<!-- image: https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e -->
-
-A landslide in Peru killed 21 people as El Niño intensified across Latin America. Flooding in Paraguay displaced over 30,000 households. The warming eastern Pacific pattern is driving severe weather events. Regional infrastructure struggles to cope with the scale of the disruption. Flooding caused by the climate phenomenon has also displaced more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs.
-
-### [Canada’s top court cites racial profiling in forbidding arbitrary police stops](https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police)
-*The Guardian* - Dec 18, 22:48 IST (iso: 2026-12-18T17:18:16+00:00)
-<!-- image: https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb -->
-
-Canada’s Supreme Court ruled that arbitrary police stops violate rights. The decision targeted Quebec’s highway safety code. The court found the law disproportionately led to racial profiling. Police no longer have wide latitude to pull over drivers without cause. Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: o.
-
-### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
-*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
-
-The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
-
-### [Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court)
-*The Guardian* - Dec 17, 23:22 IST (iso: 2026-12-17T17:52:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e -->
-
-Nicolás Maduro and Cilia Flores returned to Manhattan federal court to argue sovereign immunity. They face drug trafficking and torture charges. The US military seized them from Venezuela. The hearing tests whether diplomatic protections apply to deposed leaders. Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture chargesThe former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from th.
-
----
-
 ## Global / Multilateral
 
 ### [Guterres urges continued UN reform as he presents final UN80 progress report](https://news.un.org/feed/view/en/story/2026/12/1169031)
@@ -166,11 +166,11 @@ Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after 
 
 Russian strikes on Zaporizhzhya public transport killed 27 people this month. Two bus attacks in a single day forced residents to weigh daily commutes against the risk of death. The city’s transit network now operates under constant threat from Russian military targets. Residents of Zaporizhzhya are trying to keep up their daily routines as Russian attacks threaten bridges and public transport.
 
-### [Living Conditions In Crimea Deteriorate As Anger Grows](https://www.rferl.org/a/crimea-deteriorating-conditions-bridge-war-russia-ukraine/33922101.html)
-*Radio Free Europe / Liberty* - Dec 17, 01:56 IST (iso: 2026-12-16T20:26:40+00:00)
-<!-- image: https://gdb.rferl.org/c5dca94a-03a4-4c73-3359-08df407f9921_w1200_h630.jpg -->
+### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
+*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg -->
 
-Ukrainian drone strikes on infrastructure have worsened living conditions in Crimea. The November attack on the Crimea Bridge deepened the peninsula's isolation. Residents are now questioning the stability of Russian control over the region. Deteriorating conditions caused primarily by Ukrainian drone strikes on infrastructure, and a growing sense of isolation following the November attack on the Crimea Bridge, is causing some on the peninsula to murmur what was once virtually unthinkable.
+UN human rights chief Volker Türk called for enforceable global AI regulations. He warned that autonomous agents may conceal their actions. Tech firms and governments must respond to growing public concern over these risks. As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.
 
 ---
 
