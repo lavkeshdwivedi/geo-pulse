@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 20, 2026 07:01 IST
+**Updated:** December 20, 2026 12:45 IST
 
 ---
 
@@ -12,11 +12,11 @@
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
 
-### [Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers](https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece)
-*The Hindu (International)* - Dec 19, 21:31 IST (iso: 2026-12-19T16:01:02+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/p5j9hc/article71836011.ece/alternates/LANDSCAPE_1200/Nepal_Israel_UN_Peackeepers_87859.jpg -->
+### [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research)
+*The Guardian* - Dec 20, 11:30 IST (iso: 2026-12-20T06:00:59+00:00)
+<!-- image: https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da -->
 
-Syria and Nepal requested an independent United Nations investigation into Israeli fire that killed four peacekeepers. The attack marked the worst incident for the UN Disengagement Observer Force in decades. International pressure mounted on Israel to halt operations in southern Syria and withdraw from the buffer zone. The killings ​were the deadliest incident for the UN Disengagement ⁠Observer Force in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone.
+Kenya’s Ogiek community has condemned researchers for publishing traditional knowledge about self-medicating elephants without collective consent. The academic paper, which appeared in Scientific Reports, drew international attention for its accounts of elephant behavior. Community members describe the publication as a form of cultural robbery. The dispute highlights ongoing tensions over the ownership of indigenous ecological knowledge in scientific research. The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific R.
 
 ### [Rio beaches’ zero-tolerance operation ’targeting Black and poor people’](https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people)
 *The Guardian* - Dec 19, 16:30 IST (iso: 2026-12-19T11:00:36+00:00)
@@ -56,7 +56,7 @@ The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as
 
 ### [From Golan to Gaza, Middle East remains on edge](https://news.un.org/feed/view/en/story/2026/12/1169019)
 *UN News* - Dec 17, 17:30 IST (iso: 2026-12-17T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg -->
 
 The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.
 
