@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T18:01:33.912293+00:00",
+  "generated_at": "2026-12-20T21:11:02.067442+00:00",
   "article_count": 50,
   "total_unique_count": 267,
   "digest": {
-    "en": "The Crimea Bridge took another direct hit as Russian forces struck Ukrainian regions. Meanwhile, families in Iran are challenging the official death toll from the recent protest crackdown. These two fronts show how state narratives are fraying under the weight of physical and digital evidence.",
-    "hi": "Sheikh Hasina’s government faces deadly accusations over protests in Gopalganj and Madaripur. Simultaneously, Israel’s Yair Golan blames Netanyahu for overnight unrest."
+    "en": "The Crimea Bridge took another direct hit as Russian forces struck Ukrainian regions. Meanwhile, Indonesia, Japan, and the Philippines face rising borrowing costs from a hawkish Federal Reserve.",
+    "hi": "इज़राइल में सरकार विरोधी प्रदर्शन हिंसक हो गया और 68 लोग घायल हुए। इसी बीच बैंक ऑफ महाराष्ट्र के साइबर ठगी केस में 9 करोड़ रुपये फ्रीज किए गए। वरिष्ठ पत्रकार अच्युतानंद मिश्र का 90 वर्ष की उम्र में निधन हो गया।"
   },
   "articles": [
     {
@@ -15,6 +15,18 @@
       "published_at": "Jueves, Diciembre 3, 2026 - 15:58",
       "image_url": "https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
       "summary": "Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Iranian Girl Goes Viral For Dash Onto Soccer Field Lauded As Act Of Protest",
+      "url": "https://www.rferl.org/a/iran-soccer-women-girls-fans-protest/33924570.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-20T20:36:02+00:00",
+      "image_url": "https://gdb.rferl.org/3f5868f2-c76a-40c3-f5a0-08df5c40fe43_w1200_h630.jpg",
+      "summary": "A thirteen-year-old girl ran onto the pitch during a men's soccer match in Tehran, Iran. She hugged her favorite player before security officials removed her from the field. The incident sparked widespread discussion on social media. Many observers framed the act as a direct challenge to gender segregation norms. The video quickly circulated across Iranian platforms. Authorities have not issued a public statement regarding the specific incident. The event highlights ongoing tensions around women's access to public spaces.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -224,18 +236,6 @@
       "translations": {}
     },
     {
-      "title": "Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker",
-      "url": "https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-12-18T10:01:37+00:00",
-      "image_url": "https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg",
-      "summary": "Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Hong Kong twin education shocks reveal region-wide tech-risk gap",
       "url": "https://asiatimes.com/2026/12/hong-kong-twin-education-shocks-reveal-region-wide-tech-risk-gap/",
       "source": "Asia Times",
@@ -284,18 +284,6 @@
       "translations": {}
     },
     {
-      "title": "Trump-Xi meal signals calm but US‑China tensions haven’t gone away",
-      "url": "https://asiatimes.com/2026/12/trump-xi-meal-signals-calm-but-us-china-tensions-havent-gone-away/",
-      "source": "Asia Times",
-      "sources": [],
-      "published_at": "2026-12-16T16:20:55+00:00",
-      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/maxresdefault-e1797439599621.jpg",
-      "summary": "Trump and Xi Jinping met for dinner at a Florida golf resort after the G-20 summit. It marked their fourth face-to-face meeting this year. US officials framed the gathering as a social event. The meeting signaled calm, though underlying tensions between the two nations remain unresolved. This week, global leaders gathered at US President Donald Trump’s luxury golf resort in Florida for the annual G20 meeting.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Over 30,000 displaced in two weeks as violence grips the capital",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
       "source": "UN News",
@@ -306,6 +294,252 @@
       "region": "Global / Multilateral",
       "language": "en",
       "translations": {}
+    },
+    {
+      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg",
+      "summary": "UN human rights chief Volker Türk called for enforceable global rules to govern artificial intelligence agents in Geneva. He argued that current systems allow these tools to obscure their actions, creating accountability gaps. Türk stated that tech companies and governments must respond to growing public pressure from protests and litigation. The forum highlighted the urgent need for legal frameworks that prevent AI from evading oversight.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "कभी घर आते थे कर्जदार, फिर तय किया अर्श से फर्श तक का सफर; पढ़ें बिग बॉस 20 विनर की कहानी",
+      "url": "https://www.amarujala.com/entertainment/who-is-yungdsa-bigg-boss-20-youngest-winner-and-rapper-beating-qazi-touqeer-and-scout-op-2026-12-21",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-21T07:18:26+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/21/yaga-daesae-salmana-khana_90729c224cfe8cec7708b8b496270072.jpeg?w=1200&dpr=1.0",
+      "summary": "यंग डीएसए ने बिग बॉस 20 जीतकर सबसे कम उम्र के विजेता का रिकॉर्ड बनाया। उन्होंने ट्रॉफी जीती और अपनी मां के लिए खास जगह बनाई। ‘बिग बॉस 20’ के विनर की घोषणा के साथ ही आज यंग डीएसए की जीत से एक नया इतिहास बना। वह बिग बॉस की ट्रॉफी जीतने वाले सबसे कम उम्र के प्रतिभागी बने। पढ़िए जबरदस्त फैन फॉलोइंग और मां के लिए खास जगह रखने वाले यंग डीएसए के बारे में सबकुछ।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "कभी घर आते थे कर्जदार, फिर तय किया अर्श से फर्श तक का सफर; पढ़ें बिग बॉस 20 विनर की कहानी",
+          "summary": "यंग डीएसए ने बिग बॉस 20 जीतकर सबसे कम उम्र के विजेता का रिकॉर्ड बनाया। उन्होंने ट्रॉफी जीती और अपनी मां के लिए खास जगह बनाई। ‘बिग बॉस 20’ के विनर की घोषणा के साथ ही आज यंग डीएसए की जीत से एक नया इतिहास बना। वह बिग बॉस की ट्रॉफी जीतने वाले सबसे कम उम्र के प्रतिभागी बने। पढ़िए जबरदस्त फैन फॉलोइंग और मां के लिए खास जगह रखने वाले यंग डीएसए के बारे में सबकुछ।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "वरिष्ठ पत्रकार अच्युतानंद मिश्र का निधन: 90 साल की उम्र में ली अंतिम सांस, प्रधानमंत्री मोदी ने",
+      "url": "https://www.amarujala.com/india-news/senior-journalist-achyutanand-mishra-passes-away-pm-modi-condoles-death-2026-12-21",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-21T07:00:32+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/21/varashhatha-patarakara-acayatanatha-mashara-ka-nathhana_0a7b3762ce7c9551e28035800866f474.jpeg?w=1200&dpr=1.0",
+      "summary": "वरिष्ठ पत्रकार अच्युतानंद मिश्र का 90 वर्ष की आयु में निधन हो गया। प्रधानमंत्री नरेंद्र मोदी ने इस घटना पर दुख जताया। वरिष्ठ पत्रकार अच्युतानंद मिश्र का निधन: 90 साल की उम्र में ली अंतिम सांस, प्रधानमंत्री मोदी ने जताया दुख।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "वरिष्ठ पत्रकार अच्युतानंद मिश्र का निधन: 90 साल की उम्र में ली अंतिम सांस, प्रधानमंत्री मोदी ने",
+          "summary": "वरिष्ठ पत्रकार अच्युतानंद मिश्र का 90 वर्ष की आयु में निधन हो गया। प्रधानमंत्री नरेंद्र मोदी ने इस घटना पर दुख जताया। वरिष्ठ पत्रकार अच्युतानंद मिश्र का निधन: 90 साल की उम्र में ली अंतिम सांस, प्रधानमंत्री मोदी ने जताया दुख।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "आज-कल में लग सकती है मुहर, 403 सीटों पर सपा और कांग्रेस ने बनाई यह रणनीति",
+      "url": "https://www.amarujala.com/lucknow/up-election-2027-congress-sp-seat-sharing-akhilesh-yadav-formula-2026-12-20",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-21T06:53:59+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/20/sapa-kagarasa-gathabthhana_507f1ae49858ce36d4729291c9518953.jpeg?w=1200&dpr=1.0",
+      "summary": "उत्तर प्रदेश में 2027 विधानसभा चुनाव के लिए सपा और कांग्रेस का सीट बंटवारा अगले दो दिनों में अंतिम हो सकता है। दोनों दलों ने 403 सीटों पर रणनीति तय की है। उत्तर प्रदेश में 2027 के विधानसभा चुनावों के लिए कांग्रेस और समाजवादी पार्टी (सपा) के बीच सीट बंटवारे पर समझौता अगले दो दिनों में अंतिम रूप ले सकता है।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "आज-कल में लग सकती है मुहर, 403 सीटों पर सपा और कांग्रेस ने बनाई यह रणनीति",
+          "summary": "उत्तर प्रदेश में 2027 विधानसभा चुनाव के लिए सपा और कांग्रेस का सीट बंटवारा अगले दो दिनों में अंतिम हो सकता है। दोनों दलों ने 403 सीटों पर रणनीति तय की है। उत्तर प्रदेश में 2027 के विधानसभा चुनावों के लिए कांग्रेस और समाजवादी पार्टी (सपा) के बीच सीट बंटवारे पर समझौता अगले दो दिनों में अंतिम रूप ले सकता है।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "शो के सबसे युवा विजेता बने यंग डीएसए, काजी रहे रनरअप; किस बात पर मां से भिड़े स्काउट?",
+      "url": "https://www.amarujala.com/live/entertainment/bigg-boss-20-grand-finale-live-updates-winner-runner-up-finalists-photos-video-news-in-hindi-2026-12-20",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-21T06:48:09+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/21/yaga-daesae-urafa-harashha-macara-ka-vajata-tarafa-thamata-salmana-khana_3368d78b779c9ba388a99d2b35d6bd95.jpeg?w=1200&dpr=1.0",
+      "summary": "Bigg Boss 20 grand finale has begun. Kaji Tauqir, Scout OP, Young DSA, and Gullu compete for the trophy. Arishfa was evicted, leaving Gullu homeless in the house. ‘बिग बॉस 20’ का ग्रैंड फिनाले शुरू हो चुका है। ट्रॉफी जीतने की होड़ में काजी तौकीर, स्काउट ओपी, यंग डीएसए और गुल्लू आमने-सामने हैं। यहां पढ़े इस 20वें सीजन के फिनाले से जुड़ी पल-पल की अपडेट।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "शो के सबसे युवा विजेता बने यंग डीएसए, काजी रहे रनरअप; किस बात पर मां से भिड़े स्काउट?",
+          "summary": "Bigg Boss 20 grand finale has begun. Kaji Tauqir, Scout OP, Young DSA, and Gullu compete for the trophy. Arishfa was evicted, leaving Gullu homeless in the house. ‘बिग बॉस 20’ का ग्रैंड फिनाले शुरू हो चुका है। ट्रॉफी जीतने की होड़ में काजी तौकीर, स्काउट ओपी, यंग डीएसए और गुल्लू आमने-सामने हैं। यहां पढ़े इस 20वें सीजन के फिनाले से जुड़ी पल-पल की अपडेट।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "बैंक ऑफ महाराष्ट्र साइबर ठगी केस: ₹9 करोड़ फ्रीज, 2.5 करोड़ खातों में लौटे; कैसे निकाले गए थे 92.54",
+      "url": "https://www.amarujala.com/india-news/rs-92-54-cr-bom-cyber-fraud-rs-9-cr-traced-frozen-rs-2-5-cr-back-into-original-accounts-2026-12-21",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-21T06:41:25+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/04/27/cyber-crime_93a29357ccbf1df32e4581e08aed2bce.jpeg?w=1200&dpr=1.0",
+      "summary": "बैंक ऑफ महाराष्ट्र साइबर ठगी में 92.54 करोड़ रुपये चोरी हुए थे। अब 9 करोड़ रुपये फ्रीज किए गए हैं और 2.5 करोड़ रुपये मूल खातों में वापस भेज दिए गए हैं। बैंक ऑफ महाराष्ट्र साइबर ठगी केस: ₹9 करोड़ फ्रीज, 2.5 करोड़ खातों में लौटे; कैसे निकाले गए थे 92.54।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बैंक ऑफ महाराष्ट्र साइबर ठगी केस: ₹9 करोड़ फ्रीज, 2.5 करोड़ खातों में लौटे; कैसे निकाले गए थे 92.54",
+          "summary": "बैंक ऑफ महाराष्ट्र साइबर ठगी में 92.54 करोड़ रुपये चोरी हुए थे। अब 9 करोड़ रुपये फ्रीज किए गए हैं और 2.5 करोड़ रुपये मूल खातों में वापस भेज दिए गए हैं। बैंक ऑफ महाराष्ट्र साइबर ठगी केस: ₹9 करोड़ फ्रीज, 2.5 करोड़ खातों में लौटे; कैसे निकाले गए थे 92.54।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "पार्टी ने मोदी सरकार में मांगे तीन-चार मंत्री पद, काकोली घोष बोलीं- ऐसी कोई चर्चा नहीं हुई",
+      "url": "https://www.amarujala.com/india-news/sudip-seeks-3-4-ministerial-berths-for-ncpi-in-modi-govt-kakoli-says-no-such-demand-discussed-2026-12-21",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-21T06:35:22+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/05/15/kakoli-ghosh-dastidar_68693d03c07d02e89815a7d6c69e1ac9.jpeg?w=1200&dpr=1.0",
+      "summary": "एनसीपीआई ने मोदी सरकार में तीन से चार मंत्री पदों की मांग की है। प्रवक्ता काकोली घोष ने कहा कि ऐसी कोई चर्चा नहीं हुई है। एनसीपीआई: पार्टी ने मोदी सरकार में मांगे तीन-चार मंत्री पद, काकोली घोष बोलीं- ऐसी कोई चर्चा नहीं हुई।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पार्टी ने मोदी सरकार में मांगे तीन-चार मंत्री पद, काकोली घोष बोलीं- ऐसी कोई चर्चा नहीं हुई",
+          "summary": "एनसीपीआई ने मोदी सरकार में तीन से चार मंत्री पदों की मांग की है। प्रवक्ता काकोली घोष ने कहा कि ऐसी कोई चर्चा नहीं हुई है। एनसीपीआई: पार्टी ने मोदी सरकार में मांगे तीन-चार मंत्री पद, काकोली घोष बोलीं- ऐसी कोई चर्चा नहीं हुई।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "पीएम मोदी ने बचाव कार्यों की जानकारी ली, पार्टी नेताओं को हूटर-सायरन न बजाने की सलाह",
+      "url": "https://www.amarujala.com/india-news/pm-modi-reviews-asansol-mine-tragedy-rescue-operations-advises-bjp-leaders-against-use-of-hooters-and-sirens-2026-12-21",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-20T20:43:40+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/11/05/pm-narendra-modi-asian-para-games-2026-india-medal-tally-indian-para-athletes-sumit-antil-simra_6e2eac2fbc8507507ec4a93555e56cd8.jpeg?w=1200&dpr=1.0",
+      "summary": "प्रधानमंत्री मोदी ने आसनसोल खदान हादसे की बचाव कार्यों की जानकारी ली। उन्होंने पार्टी नेताओं को घटनास्थल पर हूटर या सायरन न बजाने की सलाह दी। आसनसोल खदान हादसा: पीएम मोदी ने बचाव कार्यों की जानकारी ली, पार्टी नेताओं को हूटर-सायरन न बजाने की सलाह।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पीएम मोदी ने बचाव कार्यों की जानकारी ली, पार्टी नेताओं को हूटर-सायरन न बजाने की सलाह",
+          "summary": "प्रधानमंत्री मोदी ने आसनसोल खदान हादसे की बचाव कार्यों की जानकारी ली। उन्होंने पार्टी नेताओं को घटनास्थल पर हूटर या सायरन न बजाने की सलाह दी। आसनसोल खदान हादसा: पीएम मोदी ने बचाव कार्यों की जानकारी ली, पार्टी नेताओं को हूटर-सायरन न बजाने की सलाह।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "इस्राइल में सरकार विरोधी प्रदर्शन हुआ हिंसक: आइजेनकोट ने की निंदा, नेतन्याहू पर लगा आरोप; 68 घायल",
+      "url": "https://www.amarujala.com/photo-gallery/world/israel-s-prime-minister-gadi-eisenkot-condemns-anti-government-protest-that-turned-violent-2026-12-21",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-20T20:41:39+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/21/israels-prime-minister-gadi-eisenkot-condemns-anti-government-protest-that-turned-violent_42f8b94bb83f07365dd1664dc76e4039.gif?w=1200&dpr=1.0",
+      "summary": "इस्राइल में सरकार विरोधी प्रदर्शन हिंसक हो गया। 68 लोग घायल और 45 गिरफ्तार हुए। गैडी आइजेनकोट ने हिंसा की निंदा की और नेतन्याहू पर आरोप लगाया। इस्राइल में सरकार विरोधी प्रदर्शन हुआ हिंसक: आइजेनकोट ने की निंदा, नेतन्याहू पर लगा आरोप; 68 घायल।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "इस्राइल में सरकार विरोधी प्रदर्शन हुआ हिंसक: आइजेनकोट ने की निंदा, नेतन्याहू पर लगा आरोप; 68 घायल",
+          "summary": "इस्राइल में सरकार विरोधी प्रदर्शन हिंसक हो गया। 68 लोग घायल और 45 गिरफ्तार हुए। गैडी आइजेनकोट ने हिंसा की निंदा की और नेतन्याहू पर आरोप लगाया। इस्राइल में सरकार विरोधी प्रदर्शन हुआ हिंसक: आइजेनकोट ने की निंदा, नेतन्याहू पर लगा आरोप; 68 घायल।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "पार्किंग विवाद के बाद भाजपा नेता पर हमला, चार लोग हिरासत में लिए गए; हत्या की कोशिश का केस दर्ज",
+      "url": "https://www.amarujala.com/india-news/karnataka-bjp-leader-attacked-following-a-parking-dispute-4-detained-case-of-attempted-murder-registered-2026-12-21",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-20T20:17:44+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2025/04/14/aparathha-sakataka-tasavara_cbf5496b7e9147e0086b6af1e5ae8ff4.jpeg?w=1200&dpr=1.0",
+      "summary": "कर्नाटक में पार्किंग विवाद के बाद भाजपा नेता पर हमला हुआ। पुलिस ने चार लोगों को हिरासत में लिया। हत्या की कोशिश का केस दर्ज किया गया। पार्किंग विवाद के बाद भाजपा नेता पर हमला, चार लोग हिरासत में लिए गए; हत्या की कोशिश का केस दर्ज।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पार्किंग विवाद के बाद भाजपा नेता पर हमला, चार लोग हिरासत में लिए गए; हत्या की कोशिश का केस दर्ज",
+          "summary": "कर्नाटक में पार्किंग विवाद के बाद भाजपा नेता पर हमला हुआ। पुलिस ने चार लोगों को हिरासत में लिया। हत्या की कोशिश का केस दर्ज किया गया। पार्किंग विवाद के बाद भाजपा नेता पर हमला, चार लोग हिरासत में लिए गए; हत्या की कोशिश का केस दर्ज।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "ओडिशा की कॉफी ने गिनीज वर्ल्ड रिकॉर्ड में बनाई जगह: मुख्यमंत्री मोहन चरण माझी ने दी बधाई; कैसे रचा",
+      "url": "https://www.amarujala.com/india-news/odisha-s-koraput-coffee-enters-guinness-world-records-for-largest-coffee-bean-sentence-2026-12-21",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-20T19:54:02+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/21/matara-natayanatha-gada-na-ganaja-varalda-rakarada-ka-paramanaepatara-parapata-kaya_82db1355c8fef3867d9caabc6320c0b9.jpeg?w=1200&dpr=1.0",
+      "summary": "ओडिशा की कॉफी ने गिनीज वर्ल्ड रिकॉर्ड में जगह बनाई। मुख्यमंत्री मोहन चरण माझी ने इस उपलब्धि पर बधाई दी। ओडिशा की कॉफी ने गिनीज वर्ल्ड रिकॉर्ड में बनाई जगह: मुख्यमंत्री मोहन चरण माझी ने दी बधाई; कैसे रचा इतिहास?",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ओडिशा की कॉफी ने गिनीज वर्ल्ड रिकॉर्ड में बनाई जगह: मुख्यमंत्री मोहन चरण माझी ने दी बधाई; कैसे रचा",
+          "summary": "ओडिशा की कॉफी ने गिनीज वर्ल्ड रिकॉर्ड में जगह बनाई। मुख्यमंत्री मोहन चरण माझी ने इस उपलब्धि पर बधाई दी। ओडिशा की कॉफी ने गिनीज वर्ल्ड रिकॉर्ड में बनाई जगह: मुख्यमंत्री मोहन चरण माझी ने दी बधाई; कैसे रचा इतिहास?",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "गंगोह-करनाल हाईवे पर अज्ञात वाहन से टकराई बाइक, दो युवकों की मौत; एक की शिनाख्त... दूसरे का प्रयास",
+      "url": "https://www.amarujala.com/uttar-pradesh/meerut/up-motorcycle-collides-with-an-unidentified-vehicle-on-the-gangoh-karnal-highway-two-youths-died-2026-12-21",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-20T19:38:04+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/21/1_aaf13726e6dd19e8589d79f3437ba16c.jpeg?w=1200&dpr=1.0",
+      "summary": "गंगोह-करनाल हाईवे पर यमुना पुल के पास बाइक और अज्ञात वाहन टकराए। दो युवकों की मौत हो गई। एक की शिनाख्त हो चुकी है, दूसरे की पहचान जारी है। गंगोह-करनाल हाईवे पर अज्ञात वाहन से टकराई बाइक, दो युवकों की मौत; एक की शिनाख्त दूसरे का प्रयास।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "गंगोह-करनाल हाईवे पर अज्ञात वाहन से टकराई बाइक, दो युवकों की मौत; एक की शिनाख्त... दूसरे का प्रयास",
+          "summary": "गंगोह-करनाल हाईवे पर यमुना पुल के पास बाइक और अज्ञात वाहन टकराए। दो युवकों की मौत हो गई। एक की शिनाख्त हो चुकी है, दूसरे की पहचान जारी है। गंगोह-करनाल हाईवे पर अज्ञात वाहन से टकराई बाइक, दो युवकों की मौत; एक की शिनाख्त दूसरे का प्रयास।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "दुनिया का सबसे लंबा पुल! 164KM के रास्ते पर धड़ाधड़ दौड़ती है बुलेट ट्रेन, 10 हजार मजदूरों ने कैसे",
+      "url": "https://hindi.news18.com/world/china-world-longest-bridge-inside-china-164-km-danyang-kunshan-high-speed-rail-marvel-guinness-world-record-and-engineering-facts-11072668.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-20T18:33:39+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/China-Danyang-Kunshan-Grand-Bridge-2026-12-a0d426957b47a6081667b0e563c08477-1200x800.jpg",
+      "summary": "चीन के जियांग्सू प्रांत में 164 किलोमीटर लंबा डैनयांग-कुनशान ग्रैंड ब्रिज तैयार हो गया। यह दुनिया का सबसे लंबा पुल है और इस पर हाई-स्पीड ट्रेनें चलती हैं। निर्माण में 10 हजार मजदूरों ने काम किया और कुल लागत 8.5 अरब डॉलर आई। चीन के जियांग्सू प्रांत में 164 किलोमीटर लंबा डैनयांग-कुनशान ग्रैंड ब्रिज बना है. ये दुनिया का सबसे लंबा पुल है और गिनीज वर्ल्ड रिकॉर्ड में भी इसका नाम दर्ज है.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "दुनिया का सबसे लंबा पुल! 164KM के रास्ते पर धड़ाधड़ दौड़ती है बुलेट ट्रेन, 10 हजार मजदूरों ने कैसे",
+          "summary": "चीन के जियांग्सू प्रांत में 164 किलोमीटर लंबा डैनयांग-कुनशान ग्रैंड ब्रिज तैयार हो गया। यह दुनिया का सबसे लंबा पुल है और इस पर हाई-स्पीड ट्रेनें चलती हैं। निर्माण में 10 हजार मजदूरों ने काम किया और कुल लागत 8.5 अरब डॉलर आई। चीन के जियांग्सू प्रांत में 164 किलोमीटर लंबा डैनयांग-कुनशान ग्रैंड ब्रिज बना है. ये दुनिया का सबसे लंबा पुल है और गिनीज वर्ल्ड रिकॉर्ड में भी इसका नाम दर्ज है.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "बलूचिस्तान में उखड़ गए पाकिस्तान के पांव, कैसे कटकर अलग हो रहा सबसे बड़ा प्रांत?",
+      "url": "https://hindi.news18.com/world/pakistan-balochistan-crisis-pakistan-losing-control-over-gwadar-port-reko-diq-and-its-largest-province-chinese-exit-signals-and-separatist-fears-11072663.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-20T18:07:01+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Pakistan-Balochistan-Crisis-2026-12-a208dd2e7b23816f0b56d28eee5a7310-1200x800.jpg",
+      "summary": "पाकिस्तान के बलूचिस्तान में बढ़ती बगावत ने सुरक्षा स्थिति को बिगाड़ दिया है। इसलामाबाद की पकड़ कमजोर होती दिख रही है और रेको दिक प्रोजेक्ट में रुकावट आई है। ग्वादर पोर्ट के काम को कराची शिफ्ट करने की खबरों ने स्थिति को और जटिल बना दिया है। बलूचिस्तान में बगावत बढ़ रही है, सिक्योरिटी चैलेंज भी तगड़ा होता जा रहा है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बलूचिस्तान में उखड़ गए पाकिस्तान के पांव, कैसे कटकर अलग हो रहा सबसे बड़ा प्रांत?",
+          "summary": "पाकिस्तान के बलूचिस्तान में बढ़ती बगावत ने सुरक्षा स्थिति को बिगाड़ दिया है। इसलामाबाद की पकड़ कमजोर होती दिख रही है और रेको दिक प्रोजेक्ट में रुकावट आई है। ग्वादर पोर्ट के काम को कराची शिफ्ट करने की खबरों ने स्थिति को और जटिल बना दिया है। बलूचिस्तान में बगावत बढ़ रही है, सिक्योरिटी चैलेंज भी तगड़ा होता जा रहा है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
     },
     {
       "title": "‘बच्चों से खुदवाई अपनी ही कब्र, 100 अधेड़ पाकिस्तानियों ने किया गैंगरेप’, ब्रिटेन ग्रूमिंग गैंग",
@@ -322,6 +556,24 @@
           "title": "‘बच्चों से खुदवाई अपनी ही कब्र, 100 अधेड़ पाकिस्तानियों ने किया गैंगरेप’, ब्रिटेन ग्रूमिंग गैंग",
           "summary": "ब्रिटेन के रोचडेल ग्रूमिंग गैंग केस में व्हिसलब्लोअर जेन सीनियर ने 427 संदिग्धों के नाम पुलिस को सौंपे थे। इनमें 80 प्रतिशत पाकिस्तानी मूल के थे। इसी गैंग के सरगना शब्बीर अहमद की रिहाई हो गई है। ब्रिटेन के ग्रूमिंग गैंग कांड की जांच में बड़े खुलासे हुए हैं. व्हिसलब्लोअर जेन सीनियर ने दावा किया है कि केयर होम्स के बच्चों को कैसे टॉर्चर किया गया.",
           "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "दोस्त की आंखों की रोशनी जाने पर भारतीय छात्र ने बनाया स्मार्ट चश्मा, बिना आवाज कंपन से बताएगा",
+      "url": "https://www.patrika.com/world-news/indian-student-kartik-kapoor-ecopath-smart-glasses-for-visually-impaired-21262324",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-20T17:40:32+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/AI-Smart-Glasses.webp",
+      "summary": "सिलिकॉन वैली में पढ़ रहे भारतीय छात्र कार्तिक गौरव कपूर ने दृष्टिबाधितों के लिए स्मार्ट चश्मा बनाया है। दोस्त की नज़रें जाने के बाद उन्होंने यह प्रोजेक्ट शुरू किया। 'इकोपाथ' नाम का यह चश्मा बाधाओं को पहचानकर कंपन के जरिए रास्ता दिखाता है। AI Smart Glasses: किसी अपने की परेशानी कई बार ऐसी खोज की वजह बन जाती है, जो हजारों लोगों की जिंदगी आसान कर सकती है।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "दोस्त की आंखों की रोशनी जाने पर भारतीय छात्र ने बनाया स्मार्ट चश्मा, बिना आवाज कंपन से बताएगा",
+          "summary": "सिलिकॉन वैली में पढ़ रहे भारतीय छात्र कार्तिक गौरव कपूर ने दृष्टिबाधितों के लिए स्मार्ट चश्मा बनाया है। दोस्त की नज़रें जाने के बाद उन्होंने यह प्रोजेक्ट शुरू किया। 'इकोपाथ' नाम का यह चश्मा बाधाओं को पहचानकर कंपन के जरिए रास्ता दिखाता है। AI Smart Glasses: किसी अपने की परेशानी कई बार ऐसी खोज की वजह बन जाती है, जो हजारों लोगों की जिंदगी आसान कर सकती है।",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
@@ -502,258 +754,6 @@
           "title": "पब्लिक के सामने जेडी वेंस की हुई घनघोर बेइज्जती, भीड़ से आती रही हूटिंग की आवाजें, झुंझलाकर मंच से",
           "summary": "अमेरिकाफेस्ट इवेंट में उपराष्ट्रपति जेडी वेंस को भीड़ ने हूटिंग की। प्रदर्शनकारियों ने 'नेवर वेंस' के नारे लगाए। वेंस ने एक व्यक्ति को स्टेज पर आकर बहस करने की चुनौती दी। 'अमेरिकाफेस्ट' इवेंट के दौरान उपराष्ट्रपति जेडी वेंस को भारी हूटिंग झेलनी पड़ी. भीड़ ने उनके खिलाफ 'नेवर वेंस' और 'नो मोर वॉर्स' के नारे लगाए, इससे वेंस भड़क गए.",
           "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "इजरायल में रातभर बवाल पर बोले मंत्री यायर गोलेन- यह सब नेतन्याहू की वजह से हुआ",
-      "url": "https://www.patrika.com/world-news/israel-tel-aviv-protest-riot-43-police-injured-netanyahu-golan-21260472",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-20T08:47:42+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Netanyahu.webp",
-      "summary": "इजरायल के मंत्री यायर गोलन ने नेतन्याहू को पुलिस पर हिंसा का जिम्मेदार ठहराया। शनिवार रात तेल अवीव में प्रदर्शन दंगे में बदल गया। इसमें 43 पुलिस अधिकारी घायल हो गए। इजरायल के लोक सुरक्षा मंत्री यायर गोलन ने विपक्ष के नेता बेंजामिन नेतन्याहू को पुलिसकर्मियों पर हुई हिंसा का जिम्मेदार ठहराया है। शनिवार रात तेल अवीव में दक्षिणपंथी प्रदर्शन दंगे में बदल गया था, जिसमें 43 पुलिस अधिकारी घायल हो गए।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "इजरायल में रातभर बवाल पर बोले मंत्री यायर गोलेन- यह सब नेतन्याहू की वजह से हुआ",
-          "summary": "इजरायल के मंत्री यायर गोलन ने नेतन्याहू को पुलिस पर हिंसा का जिम्मेदार ठहराया। शनिवार रात तेल अवीव में प्रदर्शन दंगे में बदल गया। इसमें 43 पुलिस अधिकारी घायल हो गए। इजरायल के लोक सुरक्षा मंत्री यायर गोलन ने विपक्ष के नेता बेंजामिन नेतन्याहू को पुलिसकर्मियों पर हुई हिंसा का जिम्मेदार ठहराया है। शनिवार रात तेल अवीव में दक्षिणपंथी प्रदर्शन दंगे में बदल गया था, जिसमें 43 पुलिस अधिकारी घायल हो गए।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "भारत ने पाकिस्तान राजदूत को किया तलब, BSF पर हमले को लेकर लगाई फटकार!",
-      "url": "https://www.abplive.com/news/india/india-summoned-pakistani-diplomat-intruder-crossed-international-border-punjab-attacked-bsf-patrol-3229528",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-20T08:39:34+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/20/65117ab36b10e067d011b42d0533757917977567314571200_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "भारत ने BSF पर हमले को लेकर पाकिस्तान के राजदूत को तलब किया। भारतीय अधिकारियों ने इस घटना पर पाकिस्तान को कड़ी फटकार लगाई। भारत ने पाकिस्तान राजदूत को किया तलब, BSF पर हमले को लेकर लगाई फटकार!",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भारत ने पाकिस्तान राजदूत को किया तलब, BSF पर हमले को लेकर लगाई फटकार!",
-          "summary": "भारत ने BSF पर हमले को लेकर पाकिस्तान के राजदूत को तलब किया। भारतीय अधिकारियों ने इस घटना पर पाकिस्तान को कड़ी फटकार लगाई। भारत ने पाकिस्तान राजदूत को किया तलब, BSF पर हमले को लेकर लगाई फटकार!",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "400 यूनिट फ्री बिजली, महिला को ₹2100 का महीना, पंजाब चुनाव से पहले कांग्रेस के 5 बड़े वादे",
-      "url": "https://www.abplive.com/news/india/mallikarjun-kharge-punjab-congress-5-guarantees-before-assembly-election-2026-3229524",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-20T08:36:38+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/20/601443e17bc1891e40fe5f973c1e6a471797755445674708_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे ने पंजाब के लिए पांच गारंटी की घोषणा की। इसमें 400 यूनिट मुफ्त बिजली और युवाओं को ब्याज मुफ्त लोन शामिल है। कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे ने पंजाब के लिए 5 गारंटी की घोषणा की है. कांग्रेस युवाओं को ब्याज मुफ्त लोन, 400 यूनिट फ्री बिजली समेत पांच वादे किए हैं. इस दौरान उन्होंने राज्य की कानून व्यवस्था पर सवाल उठाते हुए कहा कि हम कमल किशोर के परिवार को न्याय दिलाने के लिए किसी भी हद तक जाएंगे.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "400 यूनिट फ्री बिजली, महिला को ₹2100 का महीना, पंजाब चुनाव से पहले कांग्रेस के 5 बड़े वादे",
-          "summary": "कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे ने पंजाब के लिए पांच गारंटी की घोषणा की। इसमें 400 यूनिट मुफ्त बिजली और युवाओं को ब्याज मुफ्त लोन शामिल है। कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे ने पंजाब के लिए 5 गारंटी की घोषणा की है. कांग्रेस युवाओं को ब्याज मुफ्त लोन, 400 यूनिट फ्री बिजली समेत पांच वादे किए हैं. इस दौरान उन्होंने राज्य की कानून व्यवस्था पर सवाल उठाते हुए कहा कि हम कमल किशोर के परिवार को न्याय दिलाने के लिए किसी भी हद तक जाएंगे.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "धरती हिली, लोग भागे, साहब सूप पीते रहे, तुर्की के भूकंप का गजब वीडियो वायरल",
-      "url": "https://hindi.news18.com/world/rest-of-world-turkey-5-7-magnitude-earthquake-restaurant-man-casually-eating-soup-headphones-video-viral-11071482.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-20T08:28:49+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/earthquake-8-2026-12-a9d91bc0679855096e19d6b333b351df-1200x800.jpg",
-      "summary": "तुर्की के वान प्रांत में 5.7 तीव्रता का भूकंप आया। 39 आकंठ झटके दर्ज हुए। एक वीडियो में रेस्तरां से लोग भागते दिखते हैं। वहीं एक व्यक्ति हेडफोन लगाकर सूप पीता रहा। तुर्की के पूर्वी वान प्रांत में रविवार आधी रात के बाद 5.7 तीव्रता का भूकंप आया. झटके आसपास के कई इलाकों में भी महसूस किए गए. भूकंप के बाद 39 और झटके दर्ज किए गए.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "धरती हिली, लोग भागे, साहब सूप पीते रहे, तुर्की के भूकंप का गजब वीडियो वायरल",
-          "summary": "तुर्की के वान प्रांत में 5.7 तीव्रता का भूकंप आया। 39 आकंठ झटके दर्ज हुए। एक वीडियो में रेस्तरां से लोग भागते दिखते हैं। वहीं एक व्यक्ति हेडफोन लगाकर सूप पीता रहा। तुर्की के पूर्वी वान प्रांत में रविवार आधी रात के बाद 5.7 तीव्रता का भूकंप आया. झटके आसपास के कई इलाकों में भी महसूस किए गए. भूकंप के बाद 39 और झटके दर्ज किए गए.",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "संसद सत्र से पहले विपक्षी दलों ने की बड़ी मांग, EVM-SIR पर क्या बोली TMC",
-      "url": "https://www.abplive.com/news/india/tmc-seeks-parliament-debate-on-bengal-evm-fires-sir-chinakuri-mine-tragedy-3229514",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-20T08:15:02+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/20/dcdc22de222a5d66948c168cd732867f1797753927438708_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "तृणमूल कांग्रेस ने संसद के शीतकालीन सत्र से पहले बंगाल में EVM आग और कोयला खदान हादसे पर चर्चा की मांग की। कल्याण बनर्जी ने कहा कि विपक्ष के नोटिस स्वीकार नहीं किए जा रहे हैं। संसद के शीतकालीन सत्र से पहले हुई सर्वदलीय बैठक में तृणमूल कांग्रेस (ममता बनर्जी) ने बंगाल में ईवीएम में आग लगने की घटनाओं, एसआईआर और कोयला खदान हादसे पर चर्चा की मांग की.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "संसद सत्र से पहले विपक्षी दलों ने की बड़ी मांग, EVM-SIR पर क्या बोली TMC",
-          "summary": "तृणमूल कांग्रेस ने संसद के शीतकालीन सत्र से पहले बंगाल में EVM आग और कोयला खदान हादसे पर चर्चा की मांग की। कल्याण बनर्जी ने कहा कि विपक्ष के नोटिस स्वीकार नहीं किए जा रहे हैं। संसद के शीतकालीन सत्र से पहले हुई सर्वदलीय बैठक में तृणमूल कांग्रेस (ममता बनर्जी) ने बंगाल में ईवीएम में आग लगने की घटनाओं, एसआईआर और कोयला खदान हादसे पर चर्चा की मांग की.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "घुसपैठिए की मौत पर बौखलाया पाकिस्तान तो भारत ने भी दिया मुंहतोड़ जवाब, राजनयिक तलब",
-      "url": "https://hindi.news18.com/world/pakistan-pakistan-summons-indian-deputy-high-commissioner-after-infiltrator-killed-in-firozpur-11071369.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-20T08:12:08+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/bsf-si-2026-11-485b42f46560b18f836fe71a779392fc-1200x800.jpg",
-      "summary": "फिरोजपुर सीमा पर BSF ने एक पाकिस्तानी घुसपैठिए को मार गिराया। वह सीमा पार कर 180 मीटर अंदर आ गया था। चेतावनी न मानने पर जवानों ने फायरिंग की। पाकिस्तान ने भारतीय उप-उच्चायुक्त को तलब किया है। पंजाब के फिरोजपुर में भारत-पाकिस्तान सीमा पर एक हथियारबंद पाकिस्तानी घुसपैठिए को BSF ने मार गिराया. सरकारी सूत्रों के मुताबिक, घुसपैठिया अंतरराष्ट्रीय सीमा पार कर भारतीय क्षेत्र में करीब 180 मीटर अंदर तक आ गया था.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "घुसपैठिए की मौत पर बौखलाया पाकिस्तान तो भारत ने भी दिया मुंहतोड़ जवाब, राजनयिक तलब",
-          "summary": "फिरोजपुर सीमा पर BSF ने एक पाकिस्तानी घुसपैठिए को मार गिराया। वह सीमा पार कर 180 मीटर अंदर आ गया था। चेतावनी न मानने पर जवानों ने फायरिंग की। पाकिस्तान ने भारतीय उप-उच्चायुक्त को तलब किया है। पंजाब के फिरोजपुर में भारत-पाकिस्तान सीमा पर एक हथियारबंद पाकिस्तानी घुसपैठिए को BSF ने मार गिराया. सरकारी सूत्रों के मुताबिक, घुसपैठिया अंतरराष्ट्रीय सीमा पार कर भारतीय क्षेत्र में करीब 180 मीटर अंदर तक आ गया था.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "सोनिया गांधी पर FIR को लेकर भड़की DMK, कहा- 'क्या बकवास है'",
-      "url": "https://www.abplive.com/news/india/tamil-nadu-dmk-tks-elangovan-on-fir-against-sonia-gandhi-target-bjp-3229482",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-20T07:16:45+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/20/74789636758e796898cd102e779cbee317977497361761200_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "DMK spokesperson TKS Ilangoovan criticized the BJP on 20 December. He called the FIR against Sonia Gandhi over voter lists absurd. He noted she holds Indian citizenship and served as an MP multiple times. कांग्रेस संसदीय दल (CPP) की अध्यक्ष एवं वरिष्ठ नेता सोनिया गांधी के खिलाफ वोटर लिस्ट से जुड़े मामले में एफआईआर को लेकर इंडिया ब्लॉक की पूर्व सहयोगी द्रविड़ मुन्नेत्र कड़गम (DMK) भड़क गई है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सोनिया गांधी पर FIR को लेकर भड़की DMK, कहा- 'क्या बकवास है'",
-          "summary": "DMK spokesperson TKS Ilangoovan criticized the BJP on 20 December. He called the FIR against Sonia Gandhi over voter lists absurd. He noted she holds Indian citizenship and served as an MP multiple times. कांग्रेस संसदीय दल (CPP) की अध्यक्ष एवं वरिष्ठ नेता सोनिया गांधी के खिलाफ वोटर लिस्ट से जुड़े मामले में एफआईआर को लेकर इंडिया ब्लॉक की पूर्व सहयोगी द्रविड़ मुन्नेत्र कड़गम (DMK) भड़क गई है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "क्रिसमस से पहले फ्रांस की सड़कों पर महसंग्राम, महंगाई के खिलाफ प्रदर्शन, 660 गिरफ्तार, 70 हजार",
-      "url": "https://hindi.news18.com/world/europe-france-inflation-protests-violent-clashes-paris-tear-gas-police-660-arrests-70000-security-forces-photogallery-11071202.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-20T07:13:53+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/france-protest-4-2026-12-0fd78e8bcd097c1f7fe83d15b31bc818-1200x800.jpg",
-      "summary": "फ्रांस में शनिवार को पेरिस समेत कई शहरों में महंगाई विरोधी प्रदर्शन हिंसका। पुलिस ने आंसू गैس और लाठियाँ चलाई। 660 से अधिक लोगों को गिरफ्तार किया गया। सरकार ने 70 हजार पुलिसकर्मी तैनात किए थे। फ्रांस में महंगाई के खिलाफ चल रहे प्रदर्शन शनिवार को हिंसक हो गए. पेरिस समेत कई शहरों में पुलिस और प्रदर्शनकारियों के बीच झड़प हुई.",
-      "region": "Europe & Russia",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "क्रिसमस से पहले फ्रांस की सड़कों पर महसंग्राम, महंगाई के खिलाफ प्रदर्शन, 660 गिरफ्तार, 70 हजार",
-          "summary": "फ्रांस में शनिवार को पेरिस समेत कई शहरों में महंगाई विरोधी प्रदर्शन हिंसका। पुलिस ने आंसू गैس और लाठियाँ चलाई। 660 से अधिक लोगों को गिरफ्तार किया गया। सरकार ने 70 हजार पुलिसकर्मी तैनात किए थे। फ्रांस में महंगाई के खिलाफ चल रहे प्रदर्शन शनिवार को हिंसक हो गए. पेरिस समेत कई शहरों में पुलिस और प्रदर्शनकारियों के बीच झड़प हुई.",
-          "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "ऑपरेशन सिंदूर में तबाह हुए मरकज को फिर बना रहा पाक, खड़े किए जा रहे पिलर",
-      "url": "https://www.abplive.com/news/world/pakistan-rebuilding-markaz-e-taiba-destroyed-during-operation-sindoor-india-3229487",
-      "source": "ABP Live (World)",
-      "sources": [],
-      "published_at": "2026-12-20T07:12:30+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/20/54fcf9d8b1d1a6c0c7d23f5fab6ddc581797750548495344_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "Pakistan is rebuilding the Lashkar-e-Taiba headquarters in Muridke. The structure was destroyed during Operation Sindur. The Indian Air Force struck the site on 7 May to retaliate for the Pahalgam attack. भारतीय वायुसेना ने ऑपरेशन सिंदूर के दौरान पाकिस्तान में भारी तबाही मचाई थी. उसने पिछले साल 7 मई को आधी रात 1 बज कर 05 मिनट और 22 सेकंड पर पहलगाम आतंकी हमले के बदला लेने के लिए पाक पर अटैक कर दिया था.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "ऑपरेशन सिंदूर में तबाह हुए मरकज को फिर बना रहा पाक, खड़े किए जा रहे पिलर",
-          "summary": "Pakistan is rebuilding the Lashkar-e-Taiba headquarters in Muridke. The structure was destroyed during Operation Sindur. The Indian Air Force struck the site on 7 May to retaliate for the Pahalgam attack. भारतीय वायुसेना ने ऑपरेशन सिंदूर के दौरान पाकिस्तान में भारी तबाही मचाई थी. उसने पिछले साल 7 मई को आधी रात 1 बज कर 05 मिनट और 22 सेकंड पर पहलगाम आतंकी हमले के बदला लेने के लिए पाक पर अटैक कर दिया था.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "USA के सिएटल में धूमधाम से मना UP दिवस: CM योगी ने दिया वीडियो संदेश, ODOP और बनारसी साड़ी की रही",
-      "url": "https://hindi.news18.com/world/america-uttar-pradesh-diwas-celebrated-seattle-yogi-adityanath-message-odop-banarasi-saree-11071033.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-20T07:11:21+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Uttar-Pradesh-Diwas-Seattle-main-2026-12-9d509da6457ed0f2482dab78d370f73b-1200x800.jpg",
-      "summary": "सिएटل में 18 दिसंबर को उत्तर प्रदेश दिविस मनाया गया। योगी आदित्यनाथ ने वीडियो संदेश भेजा। ODOP प्रदर्शनी और बनारसी साड़ी लोगों का ध्यान खींची। USA के सिएटल में उत्तर प्रदेश दिवस धूमधाम से मनाया गया. 18 दिसंबर को हुए इस आयोजन में मुख्यमंत्री योगी आदित्यनाथ ने वीडियो संदेश के जरिए भारतीय प्रवासियों को शुभकामनाएं दीं और यूपी के विकास में योगदान देने की अपील की.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "USA के सिएटल में धूमधाम से मना UP दिवस: CM योगी ने दिया वीडियो संदेश, ODOP और बनारसी साड़ी की रही",
-          "summary": "सिएटل में 18 दिसंबर को उत्तर प्रदेश दिविस मनाया गया। योगी आदित्यनाथ ने वीडियो संदेश भेजा। ODOP प्रदर्शनी और बनारसी साड़ी लोगों का ध्यान खींची। USA के सिएटल में उत्तर प्रदेश दिवस धूमधाम से मनाया गया. 18 दिसंबर को हुए इस आयोजन में मुख्यमंत्री योगी आदित्यनाथ ने वीडियो संदेश के जरिए भारतीय प्रवासियों को शुभकामनाएं दीं और यूपी के विकास में योगदान देने की अपील की.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "'राहुल को बोलने नहीं दिया, कोई उम्मीद...', सर्वदलीय बैठक के बाद गौरव गोगोई का BJP पर हमला",
-      "url": "https://www.abplive.com/news/india/parliament-winter-session-2026-gaurav-gogoi-says-congress-raise-sir-voter-list-issue-3229475",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-20T06:24:15+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/20/67dc9e38de08c4cf9b523afc00952a9b1797746006260708_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "Congress deputy leader Gaurav Gogoi criticized the BJP after a party meeting. He stated Rahul Gandhi was not allowed to speak. He demanded a specific debate on Chhattisgarh issues in Parliament. संसद के शीतकालीन सत्र के दौरान कांग्रेस एसआईआर, वोटर लिस्ट और छत्तीसगढ़ के मुद्दे पर सरकार को घेरने की तैयारी में है. सर्वदलीय बैठक के बाद लोकसभा में कांग्रेस के उपनेता गौरव गोगोई ने कहा कि उन्होंने पीएम मोदी को भेजे लेटर में नेता प्रतिपक्ष मल्लिकार्जुन खरगे और राहुल गांधी की मांग को फिर दोहराया है कि सबसे पहले छत्तीसगढ़ के मुद्दे पर खास चर्चा हो.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'राहुल को बोलने नहीं दिया, कोई उम्मीद...', सर्वदलीय बैठक के बाद गौरव गोगोई का BJP पर हमला",
-          "summary": "Congress deputy leader Gaurav Gogoi criticized the BJP after a party meeting. He stated Rahul Gandhi was not allowed to speak. He demanded a specific debate on Chhattisgarh issues in Parliament. संसद के शीतकालीन सत्र के दौरान कांग्रेस एसआईआर, वोटर लिस्ट और छत्तीसगढ़ के मुद्दे पर सरकार को घेरने की तैयारी में है. सर्वदलीय बैठक के बाद लोकसभा में कांग्रेस के उपनेता गौरव गोगोई ने कहा कि उन्होंने पीएम मोदी को भेजे लेटर में नेता प्रतिपक्ष मल्लिकार्जुन खरगे और राहुल गांधी की मांग को फिर दोहराया है कि सबसे पहले छत्तीसगढ़ के मुद्दे पर खास चर्चा हो.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "11 बार चोरी में पकड़ा गया, फिर भी देश से नहीं निकाल पा रहा ब्रिटेन, पत्नी-बेटी की दलील से जीता केस",
-      "url": "https://hindi.news18.com/world/britain-algerian-serial-thief-boussad-chanai-11-theft-convictions-deportation-appeal-human-rights-law-11070970.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-20T06:22:22+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/uk-news-2026-12-340849c4faf406792916e188678c0ce7-1200x800.jpg",
-      "summary": "ब्रिटेन में 11 चोरी के मामलों में दोषी ठहराए अल्जीरियाई नागरिक बौसाद चनाई को देश से नहीं निकाला जाएगा। इमिग्रेशन ट्रिब्यून ने पत्नी की सेहत और बेटी की स्थिति को देखते हुए अपील स्वीकार की। ब्रिटेन में 11 बार चोरी के मामलों में दोषी ठहराए गए 54 वर्षीय अल्जीरियाई नागरिक बौसाद चनाई को देश से नहीं निकाला जाएगा. इमिग्रेशन ट्रिब्यूनल ने पत्नी की स्वास्थ्य समस्याओं और बेटी की स्थिति को देखते हुए उसकी अपील मंजूर कर ली.",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "11 बार चोरी में पकड़ा गया, फिर भी देश से नहीं निकाल पा रहा ब्रिटेन, पत्नी-बेटी की दलील से जीता केस",
-          "summary": "ब्रिटेन में 11 चोरी के मामलों में दोषी ठहराए अल्जीरियाई नागरिक बौसाद चनाई को देश से नहीं निकाला जाएगा। इमिग्रेशन ट्रिब्यून ने पत्नी की सेहत और बेटी की स्थिति को देखते हुए अपील स्वीकार की। ब्रिटेन में 11 बार चोरी के मामलों में दोषी ठहराए गए 54 वर्षीय अल्जीरियाई नागरिक बौसाद चनाई को देश से नहीं निकाला जाएगा. इमिग्रेशन ट्रिब्यूनल ने पत्नी की स्वास्थ्य समस्याओं और बेटी की स्थिति को देखते हुए उसकी अपील मंजूर कर ली.",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "सोनिया गांधी पर FIR के बाद अब क्या होगा? अभिषेक मनु सिंघवी ने बताया सबकुछ",
-      "url": "https://www.abplive.com/news/india/abhishek-singhvi-says-on-what-next-after-sonia-gandhi-fir-voter-roll-3229465",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-20T06:02:29+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/20/b8658d67cc1ffaec9cf1dbd5706dc7481797746528768708_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "Congress MP Abhishek Manu Singhvi attacked the government over the FIR against Sonia Gandhi. He claimed the ruling party raises 46-year-old disputes. He argued they lack answers to current issues. कांग्रेस की पूर्व अध्यक्ष सोनिया गांधी के खिलाफ एफआईआर दर्ज होने को लेकर पार्टी ने बीजेपी पर निशाना साधा है. कांग्रेस सासंद अभिषेक मनु सिंघवी ने कहा कि सरकार के पास मुद्दे नहीं होते हैं तो 46 साल पहले के मुद्दे लाते हैं.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सोनिया गांधी पर FIR के बाद अब क्या होगा? अभिषेक मनु सिंघवी ने बताया सबकुछ",
-          "summary": "Congress MP Abhishek Manu Singhvi attacked the government over the FIR against Sonia Gandhi. He claimed the ruling party raises 46-year-old disputes. He argued they lack answers to current issues. कांग्रेस की पूर्व अध्यक्ष सोनिया गांधी के खिलाफ एफआईआर दर्ज होने को लेकर पार्टी ने बीजेपी पर निशाना साधा है. कांग्रेस सासंद अभिषेक मनु सिंघवी ने कहा कि सरकार के पास मुद्दे नहीं होते हैं तो 46 साल पहले के मुद्दे लाते हैं.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "अरिशफा के बाद बेघर हुए गुल्लू, टॉप 3 में पहुंचे स्काउट-यंग और काजी",
-      "url": "https://www.amarujala.com/live/entertainment/bigg-boss-20-grand-finale-live-updates-winner-runner-up-finalists-photos-video-news-in-hindi-2026-12-20",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-20T05:51:41+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/20/bga-bsa-20-liva-apadata_9d9160e7aa07bd8e1c5fc554013e0e17.jpeg?w=1200&dpr=1.0",
-      "summary": "Bigg Boss 20 grand finale has begun. Kaji Tauqir, Scout OP, Young DSA, and Gullu compete for the trophy. Arishfa was evicted, leaving Gullu homeless in the house. ‘बिग बॉस 20’ का ग्रैंड फिनाले शुरू हो चुका है। ट्रॉफी जीतने की होड़ में काजी तौकीर, स्काउट ओपी, यंग डीएसए और गुल्लू आमने-सामने हैं। यहां पढ़े इस 20वें सीजन के फिनाले से जुड़ी पल-पल की अपडेट।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "अरिशफा के बाद बेघर हुए गुल्लू, टॉप 3 में पहुंचे स्काउट-यंग और काजी",
-          "summary": "Bigg Boss 20 grand finale has begun. Kaji Tauqir, Scout OP, Young DSA, and Gullu compete for the trophy. Arishfa was evicted, leaving Gullu homeless in the house. ‘बिग बॉस 20’ का ग्रैंड फिनाले शुरू हो चुका है। ट्रॉफी जीतने की होड़ में काजी तौकीर, स्काउट ओपी, यंग डीएसए और गुल्लू आमने-सामने हैं। यहां पढ़े इस 20वें सीजन के फिनाले से जुड़ी पल-पल की अपडेट।",
-          "region": "दुनिया"
         }
       }
     }

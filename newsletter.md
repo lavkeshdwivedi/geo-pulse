@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 20, 2026 23:31 IST
+**Updated:** December 21, 2026 02:41 IST
 
 ---
 
@@ -11,6 +11,12 @@
 <!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
+
+### [Iranian Girl Goes Viral For Dash Onto Soccer Field Lauded As Act Of Protest](https://www.rferl.org/a/iran-soccer-women-girls-fans-protest/33924570.html)
+*Radio Free Europe / Liberty* - Dec 21, 02:06 IST (iso: 2026-12-20T20:36:02+00:00)
+<!-- image: https://gdb.rferl.org/3f5868f2-c76a-40c3-f5a0-08df5c40fe43_w1200_h630.jpg -->
+
+A thirteen-year-old girl ran onto the pitch during a men's soccer match in Tehran, Iran. She hugged her favorite player before security officials removed her from the field. The incident sparked widespread discussion on social media. Many observers framed the act as a direct challenge to gender segregation norms. The video quickly circulated across Iranian platforms. Authorities have not issued a public statement regarding the specific incident. The event highlights ongoing tensions around women's access to public spaces.
 
 ### [Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured](https://www.thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece)
 *The Hindu (International)* - Dec 20, 19:16 IST (iso: 2026-12-20T13:46:08+00:00)
@@ -98,11 +104,11 @@ Ukrainian strikes hit the Crimean Bridge, suspending rail traffic. President Zel
 
 Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
 
-### [Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker](https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html)
-*Radio Free Europe / Liberty* - Dec 18, 15:31 IST (iso: 2026-12-18T10:01:37+00:00)
-<!-- image: https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg -->
+### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
+*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg -->
 
-Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.
+UN human rights chief Volker Türk called for enforceable global rules to govern artificial intelligence agents in Geneva. He argued that current systems allow these tools to obscure their actions, creating accountability gaps. Türk stated that tech companies and governments must respond to growing public pressure from protests and litigation. The forum highlighted the urgent need for legal frameworks that prevent AI from evading oversight.
 
 ---
 
@@ -153,12 +159,6 @@ RFK Jr. visited Samoa in 2019 for vaccine research. Senate investigators are rev
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/41dce50e-fb00-4718-af1f-73696f4fd3cd_4dd72603-copy-scaled.jpg -->
 
 Hong Kong’s education sector faced two major institutional shocks within seventy-two hours. A cyberattack exposed student records across roughly 50 schools on the eClass platform. Simultaneously, the city’s leading university had to account for significant financial irregularities. Both incidents highlight a systemic gap in regional tech risk management. In the span of seventy-two hours this week, Hong Kong’s education sector was subjected to two separate institutional shocks that point to the same underlying systemic defect.
-
-### [Trump-Xi meal signals calm but US‑China tensions haven’t gone away](https://asiatimes.com/2026/12/trump-xi-meal-signals-calm-but-us-china-tensions-havent-gone-away/)
-*Asia Times* - Dec 16, 21:50 IST (iso: 2026-12-16T16:20:55+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/maxresdefault-e1797439599621.jpg -->
-
-Trump and Xi Jinping met for dinner at a Florida golf resort after the G-20 summit. It marked their fourth face-to-face meeting this year. US officials framed the gathering as a social event. The meeting signaled calm, though underlying tensions between the two nations remain unresolved. This week, global leaders gathered at US President Donald Trump’s luxury golf resort in Florida for the annual G20 meeting.
 
 ---
 
