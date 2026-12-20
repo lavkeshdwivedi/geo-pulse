@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 20, 2026 19:23 IST
+**Updated:** December 20, 2026 23:31 IST
 
 ---
 
@@ -70,8 +70,8 @@ The UN Security Council meets to discuss the force monitoring the Israel-Syria c
 
 ## Americas
 
-### [How did a doctor banned from practicing medicine in Canada get board certified in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)
-*The Guardian* - Dec 20, 18:30 IST (iso: 2026-12-20T13:00:06+00:00)
+### [How did a doctor banned from practicing medicine in Canada get licensed in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)
+*The Guardian* - Dec 20, 19:39 IST (iso: 2026-12-20T14:09:17+00:00)
 <!-- image: https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443 -->
 
 Viliam Makis lost his Canadian medical license in 2019. He now holds an active Florida license despite being banned from using the title in Alberta. Florida Surgeon General Joseph Ladapo publicly supports his research. Makis recommends industrial bleach for treating diseases. And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta.
