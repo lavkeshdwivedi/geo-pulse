@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 20, 2026 12:45 IST
+**Updated:** December 20, 2026 19:23 IST
 
 ---
 
@@ -11,6 +11,12 @@
 <!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
+
+### [Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured](https://www.thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece)
+*The Hindu (International)* - Dec 20, 19:16 IST (iso: 2026-12-20T13:46:08+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/dfgswn/article71838349.ece/alternates/LANDSCAPE_1200/2026-12-20T081103Z_1279641340_RC2KBPAHMTEI_RTRMADP_3_ISRAEL-EISENKOT-CABINET.JPG -->
+
+Israeli Prime Minister Eisenkot condemned street violence used to advance political agendas. He warned that such actions are dangerous and vowed to prevent them. The statement followed clashes that left 43 police officers injured. Without taking Benjamin Netanyahu’s name, the PM said: “Whoever pushes for violence and wants to see violence in the streets in order to advance a political agenda is doing something very dangerous.
 
 ### [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research)
 *The Guardian* - Dec 20, 11:30 IST (iso: 2026-12-20T06:00:59+00:00)
@@ -56,19 +62,61 @@ The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as
 
 ### [From Golan to Gaza, Middle East remains on edge](https://news.un.org/feed/view/en/story/2026/12/1169019)
 *UN News* - Dec 17, 17:30 IST (iso: 2026-12-17T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg -->
 
 The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.
 
 ---
 
+## Americas
+
+### [How did a doctor banned from practicing medicine in Canada get board certified in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)
+*The Guardian* - Dec 20, 18:30 IST (iso: 2026-12-20T13:00:06+00:00)
+<!-- image: https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443 -->
+
+Viliam Makis lost his Canadian medical license in 2019. He now holds an active Florida license despite being banned from using the title in Alberta. Florida Surgeon General Joseph Ladapo publicly supports his research. Makis recommends industrial bleach for treating diseases. And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta.
+
+### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
+*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
+
+The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
+
+---
+
+## Europe & Russia
+
+### [Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions](https://www.rferl.org/a/ukraine-crimea-bridge-russia-strikes/33924407.html)
+*Radio Free Europe / Liberty* - Dec 20, 16:42 IST (iso: 2026-12-20T11:12:44+00:00)
+<!-- image: https://gdb.rferl.org/2a10d3be-9265-44b8-93b9-4ce9661e045a_w1200_h630.jpg -->
+
+Ukrainian strikes hit the Crimean Bridge, suspending rail traffic. President Zelenskyy reported that Russian missile and drone attacks killed four people. Sixty-five others were injured across Ukrainian regions in the past 24 hours. Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia as Ukrainian President Volodymyr Zelenskyy said Russian missile and drones strikes killed four people and injured 65 others in the past 24 hours.
+
+### [A Week After Serbian Factory Explosions, Residents Start Hard Work Of Rebuilding](https://www.rferl.org/a/serbia-baric-explosives-factory-blast-homes/33924184.html)
+*Radio Free Europe / Liberty* - Dec 20, 03:43 IST (iso: 2026-12-19T22:13:11+00:00)
+<!-- image: https://gdb.rferl.org/50d9de08-026a-4160-f589-08df5c40fe43_w1200_h630.jpg -->
+
+Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
+
+### [Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker](https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html)
+*Radio Free Europe / Liberty* - Dec 18, 15:31 IST (iso: 2026-12-18T10:01:37+00:00)
+<!-- image: https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg -->
+
+Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.
+
+---
+
+## World
+
+### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
+*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
+
+A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
+
+---
+
 ## Asia-Pacific
-
-### [One building, one cocktail at a time: The Singaporean father and son taking their creativity abroad](https://www.channelnewsasia.com/luxury/people/sim-boon-yang-aidan-sim-architect-bartender-6719746)
-*Channel News Asia* - Dec 20, 04:30 IST (iso: 2026-12-19T23:00:02+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--YO5gXJb_--/c_crop,h_843,w_1500,x_0,y_267/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/16/boonaidan-1.jpg?itok=JbEBYHs1 -->
-
-Architect Sim Boon Yang and his son Aidan Sim operate in distinct fields but share a creative philosophy. Aidan manages the bar at Prada’s Mi Shang in Shanghai, while his father designs buildings. Both men argue that constraints fuel innovation rather than stifling it. Their work spans architecture and hospitality, yet both prioritize navigating limitations to produce original results. This shared approach defines their professional identities across different industries.
 
 ### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
 *The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
@@ -111,54 +159,6 @@ Hong Kong’s education sector faced two major institutional shocks within seven
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/maxresdefault-e1797439599621.jpg -->
 
 Trump and Xi Jinping met for dinner at a Florida golf resort after the G-20 summit. It marked their fourth face-to-face meeting this year. US officials framed the gathering as a social event. The meeting signaled calm, though underlying tensions between the two nations remain unresolved. This week, global leaders gathered at US President Donald Trump’s luxury golf resort in Florida for the annual G20 meeting.
-
----
-
-## Europe & Russia
-
-### [A Week After Serbian Factory Explosions, Residents Start Hard Work Of Rebuilding](https://www.rferl.org/a/serbia-baric-explosives-factory-blast-homes/33924184.html)
-*Radio Free Europe / Liberty* - Dec 20, 03:43 IST (iso: 2026-12-19T22:13:11+00:00)
-<!-- image: https://gdb.rferl.org/50d9de08-026a-4160-f589-08df5c40fe43_w1200_h630.jpg -->
-
-Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
-
-### [Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker](https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html)
-*Radio Free Europe / Liberty* - Dec 18, 15:31 IST (iso: 2026-12-18T10:01:37+00:00)
-<!-- image: https://gdb.rferl.org/e0dfbbc2-51b8-4f3a-f503-08df5c40fe43_w1200_h630.jpg -->
-
-Former Kosovo Prime Minister Ramush Haradinaj was arrested on December 17 after slapping a ruling party politician in parliament. His detention triggered violent protests outside the police station where he was held. The incident escalated quickly into public unrest. Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17.
-
-### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
-*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg -->
-
-UN human rights chief Volker Türk called for enforceable global AI regulations. He warned that autonomous agents may conceal their actions. Tech firms and governments must respond to growing public concern over these risks. As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.
-
----
-
-## World
-
-### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
-*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
-
-A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
-
----
-
-## Americas
-
-### [Canada’s top court cites racial profiling in forbidding arbitrary police stops](https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police)
-*The Guardian* - Dec 18, 22:48 IST (iso: 2026-12-18T17:18:16+00:00)
-<!-- image: https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb -->
-
-Canada’s Supreme Court ruled that arbitrary police stops violate rights. The decision targeted Quebec’s highway safety code. The court found the law disproportionately led to racial profiling. Police no longer have wide latitude to pull over drivers without cause. Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stoppedCanada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: o.
-
-### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
-*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
-
-The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
 
 ---
 

@@ -1,6 +1,154 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 20, 2026 12:45 IST
+**अपडेट:** December 20, 2026 19:23 IST
+
+---
+
+## अमेरिका
+
+### [मैदान के किनारे दबी थी 6800 साल पुरानी नायाब चीज, फुटबॉल उसपर गिरी तो आई ढब-ढब की आवाज, अब](https://hindi.news18.com/world/rest-of-world-6800-year-old-mummy-panchita-found-near-football-ground-lima-peru-radiocarbon-dating-mystery-dhab-dhav-sound-11072173.html)
+*News18 Hindi (World)* - Dec 20, 19:05 IST (iso: 2026-12-20T13:35:42+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Football-2026-12-894eb49cefe77dc3ea225595a72e5c92-1200x800.jpg -->
+
+पेरू के लीमा में फुटबॉल मैदान के किनारे 6800 साल पुरानी ममी मिली। इस 15 से 18 साल की युवती के सिर को बचपन में चौड़ा किया गया था। शव कई कपड़ों की परतों में लिपटा हुआ था। पेरू के लीमा में फुटबॉल ग्राउंड के किनारे मिली ममी की शोधकर्ता जांच कर रहे हैं. पंचिता नाम की यह ममी 6,800 साल पुरानी बताई जा रही है.
+
+### [पब्लिक के सामने जेडी वेंस की हुई घनघोर बेइज्जती, भीड़ से आती रही हूटिंग की आवाजें, झुंझलाकर मंच से](https://hindi.news18.com/world/america-jd-vance-heckled-at-americafest-2026-midterm-fallout-us-gop-divide-and-viral-stage-clash-11071722.html)
+*News18 Hindi (World)* - Dec 20, 16:51 IST (iso: 2026-12-20T11:21:52+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/JD-Vance-Insulted-2026-12-72647156d8aacbd06cc546f80f2ae49f-1200x800.jpg -->
+
+अमेरिकाफेस्ट इवेंट में उपराष्ट्रपति जेडी वेंस को भीड़ ने हूटिंग की। प्रदर्शनकारियों ने 'नेवर वेंस' के नारे लगाए। वेंस ने एक व्यक्ति को स्टेज पर आकर बहस करने की चुनौती दी। 'अमेरिकाफेस्ट' इवेंट के दौरान उपराष्ट्रपति जेडी वेंस को भारी हूटिंग झेलनी पड़ी. भीड़ ने उनके खिलाफ 'नेवर वेंस' और 'नो मोर वॉर्स' के नारे लगाए, इससे वेंस भड़क गए.
+
+### [अमेरिका में हिंदू मंदिरों-गुरुद्वारों की सुरक्षा का रास्ता साफ, कांग्रेस ने पास किया प्रे सेफ एक्ट](https://hindi.news18.com/world/america-us-congress-passes-pray-safe-act-hindu-temples-sikh-gurdwaras-churches-mosques-religious-worship-places-security-11070841.html)
+*News18 Hindi (World)* - Dec 20, 09:37 IST (iso: 2026-12-20T04:07:21+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/baps-hindu-mandir-new-jersy-2026-12-891eb85a2204c4d072a972c2098fc65e-1200x800.jpg -->
+
+अमेरिकी कांग्रेस ने प्रेस सेफ एक्ट पारित किया। सीनेट ने इसे सर्वसम्मति से मंजूरी दी। यह कानून हिंदू मंदिरों और गुरुद्वारों की सुरक्षा सुनिश्चित करेगा। गृह सुरक्षा विभाग एक केंद्रीय पोर्टल बनाएगा। अमेरिकी कांग्रेस ने हिंदू मंदिरों, सिख गुरुद्वारों, चर्चों, मस्जिदों और अन्य धार्मिक स्थलों की सुरक्षा के लिए प्रेस सेफ एक्ट पारित कर दिया है. कानून के तहत गृह सुरक्षा विभाग एक केंद्रीय ऑनलाइन पोर्टल बनाएगा, जहां धार्मिक संस्थानों को संघीय सुरक्षा अनुदान, ट्रेनिंग और आपात स्थिति से निपटने के संसाधनों की जानकारी मि।
+
+---
+
+## एशिया-प्रशांत
+
+### [बांग्लादेश में 'जलियांवाला बाग कांड', हिंसा देखकर दहाड़ पड़ीं शेख हसीना, लॉकडाउन डे-1 पर क्या-क्या](https://hindi.news18.com/world/south-asia-sheikh-hasina-compares-bangladesh-violence-to-jallianwala-bagh-as-5-day-awami-league-lockdown-hits-gopalganj-11072136.html)
+*News18 Hindi (World)* - Dec 20, 18:59 IST (iso: 2026-12-20T13:29:15+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-On-Bangladesh-Violence-2026-12-b6a7077f0fba6191fbd5ef0c986ca900-1200x800.jpg -->
+
+बांग्लादेश में शेख हसीना ने गोपालगंज और मादारीपुर की हिंसा को जलियांवाला बाग कांड से तुलना की। उन्होंने मौजूदा सरकार और पीएम तारिक रहमान को घेरा। अवामी लीग ने 20 से 24 दिसंबर तक लॉकडाउन बुलाया। शेख हसीना की वापसी से बांग्लादेश में बवाल बढ़ गया है. हसीना ने इस घटना को जलियांवाला बाग जैसा बताया और पलटवार की चेतावनी दी है.
+
+### [घुसपैठिए की मौत पर बौखलाया पाकिस्तान तो भारत ने भी दिया मुंहतोड़ जवाब, राजनयिक तलब](https://hindi.news18.com/world/pakistan-pakistan-summons-indian-deputy-high-commissioner-after-infiltrator-killed-in-firozpur-11071369.html)
+*News18 Hindi (World)* - Dec 20, 13:42 IST (iso: 2026-12-20T08:12:08+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/bsf-si-2026-11-485b42f46560b18f836fe71a779392fc-1200x800.jpg -->
+
+फिरोजपुर सीमा पर BSF ने एक पाकिस्तानी घुसपैठिए को मार गिराया। वह सीमा पार कर 180 मीटर अंदर आ गया था। चेतावनी न मानने पर जवानों ने फायरिंग की। पाकिस्तान ने भारतीय उप-उच्चायुक्त को तलब किया है। पंजाब के फिरोजपुर में भारत-पाकिस्तान सीमा पर एक हथियारबंद पाकिस्तानी घुसपैठिए को BSF ने मार गिराया. सरकारी सूत्रों के मुताबिक, घुसपैठिया अंतरराष्ट्रीय सीमा पार कर भारतीय क्षेत्र में करीब 180 मीटर अंदर तक आ गया था.
+
+### [USA के सिएटल में धूमधाम से मना UP दिवस: CM योगी ने दिया वीडियो संदेश, ODOP और बनारसी साड़ी की रही](https://hindi.news18.com/world/america-uttar-pradesh-diwas-celebrated-seattle-yogi-adityanath-message-odop-banarasi-saree-11071033.html)
+*News18 Hindi (World)* - Dec 20, 12:41 IST (iso: 2026-12-20T07:11:21+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Uttar-Pradesh-Diwas-Seattle-main-2026-12-9d509da6457ed0f2482dab78d370f73b-1200x800.jpg -->
+
+सिएटل में 18 दिसंबर को उत्तर प्रदेश दिविस मनाया गया। योगी आदित्यनाथ ने वीडियो संदेश भेजा। ODOP प्रदर्शनी और बनारसी साड़ी लोगों का ध्यान खींची। USA के सिएटल में उत्तर प्रदेश दिवस धूमधाम से मनाया गया. 18 दिसंबर को हुए इस आयोजन में मुख्यमंत्री योगी आदित्यनाथ ने वीडियो संदेश के जरिए भारतीय प्रवासियों को शुभकामनाएं दीं और यूपी के विकास में योगदान देने की अपील की.
+
+### [सुरक्षा बलों से भिड़े हसीना के समर्थक, सात की मौत; 61 घायल, आवामी लीग ने क्या आरोप लगाया?](https://www.amarujala.com/world/sheikh-hasina-supporters-clash-with-bangladesh-security-forces-seven-dead-61-injured-2026-12-20)
+*Amar Ujala World* - Dec 20, 10:37 IST (iso: 2026-12-20T05:07:27+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/shakha-hasana-parava-parathhanamatara-bgalthasha_18513ae8377084cdc81d7a14981958cd.jpeg?w=1200&dpr=1.0 -->
+
+बांग्लादेश में हसीना समर्थकों और सुरक्षा बलों के बीच भिड़ंत हुई। इसमें सात लोगों की मौत हो गई और 61 लोग घायल हुए। आवामी लीग ने इस घटना पर आरोप लगाए। सुरक्षा बलों से भिड़े हसीना के समर्थक, सात की मौत; 61 घायल, आवामी लीग ने क्या आरोप लगाया?
+
+### [नेपाल ने भारत से मांगे मुफ्त हथियार, स्नाइपर राइफल से रॉकेट लॉन्चर तक चाहते हैं बालेन शाह, थमाई](https://hindi.news18.com/world/south-asia-nepal-pm-balen-shah-india-free-military-weapons-grant-request-sniper-rifles-drones-machine-guns-multi-barrel-rocket-launchers-11070909.html)
+*News18 Hindi (World)* - Dec 20, 10:09 IST (iso: 2026-12-20T04:39:26+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/balen-shah-6-2026-11-1afde054971e98d060cf97742da1b0c3-1200x800.jpg -->
+
+नेपाल ने भारत से स्नाइपर राइफल और रॉकेट लॉन्चर समेत हथियार मुफ्त मांगे। बालेन शाह की यात्रा के बाद यह प्रस्ताव आया। भारत ने इस पर सकारात्मक रुख अपनाया है। नेपाल ने भारत से स्नाइपर राइफल, मशीनगन, ड्रोन, सैन्य गाड़ियां और मल्टी-बैरल रॉकेट लॉन्चर समेत कई तरह के हथियार मुफ्त अनुदान पर मांगे हैं. भारत ने इस मांग पर सकारात्मक रुख दिखाया है.
+
+### [बांग्लादेश में शेख हसीना की वापसी से पहले फिर भड़की हिंसा! 7 की मौत; 80 से ज्यादा घायल](https://www.patrika.com/world-news/bangladesh-political-violence-sheikh-hasina-return-awami-league-clashes-7-killed-21258532)
+*Patrika (World)* - Dec 20, 09:33 IST (iso: 2026-12-20T04:03:06+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Bangladesh-political-violence.webp -->
+
+बांग्लादेश में शेख हसीना की वापसी से पहले हिंसा भड़की। आवामी लीग समर्थकों और सुरक्षा बलों के बीच झड़पें हुईं। दो जिलों में यह घटनाएं दर्ज हुईं। सात लोगों की मौत हुई और 80 से अधिक घायल हुए। Bangladesh Political Violence: बांग्लादेश में पूर्व पीएम शेख हसीना की वापसी से पहले एक बार फिर से राजनीतिक हिंसा भड़क उठी। हसीना की पार्टी आवामी लीग के समर्थकों के सड़क पर उतरने के बाद सुरक्षा बलों के साथ उनकी हिंसक झड़पें हुईं।
+
+### [अब कोलकाता में ही सीख सकेंगे चीनी भाषा: भारतीय छात्रों को मिलेगी राहत, विशेष पहल पर क्या बोले चीन](https://www.amarujala.com/world/chinese-language-now-learned-in-kolkata-relief-for-indian-students-what-chinese-diplomat-say-about-initiative-2026-12-20)
+*Amar Ujala World* - Dec 20, 08:06 IST (iso: 2026-12-20T02:36:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/cana-ka-mahavanaejaya-thata-sha-vaii_ba2a8ab49db2854eda64756370823572.jpeg?w=1200&dpr=1.0 -->
+
+कोलकाता में भारतीय छात्र अब चीनी भाषा सीख सकेंगे। यह विशेष पहल विदेशी यात्रा की ज़रूरत को कम करेगी। चीन के राजनयिक ने इस पहल पर अपनी प्रतिक्रिया दी है। अब कोलकाता में ही सीख सकेंगे चीनी भाषा: भारतीय छात्रों को मिलेगी राहत, विशेष पहल पर क्या बोले चीन।
+
+---
+
+## दुनिया
+
+### [मौत के बाद 'घूमते दरवाजे' पर पहुंचता है हर इंसान, पुनर्जन्म पर रिसर्च में सामने आए चौंकाने वाले 5 सच](https://hindi.news18.com/news/ajab-gajab/viral-reincarnation-study-5-shocking-truths-from-university-of-virginia-60-year-research-on-past-lives-and-birthmarks-11071984.html)
+*News18 Hindi (World)* - Dec 20, 17:49 IST (iso: 2026-12-20T12:19:26+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Reincarnation-2026-12-c60a3fb9458bedb8c181406d314f5602-1200x800.jpg -->
+
+वर्जीनिया विश्वविद्यालय ने पुनर्जन्म पर 60 साल की शोध का दावा किया। रिपोर्ट में जन्म के निशान और डर के मामले शामिल हैं। इसमें स्टीफन हॉकिंग और आइंस्टीन के विचारों का भी उल्लेख किया गया है। यूनिवर्सिटी ऑफ वर्जीनिया के स्कूल ऑफ मेडिसिन ने पुनर्जन्म को लेकर एक 60 साल लंबी रिसर्च की है. जिसमें मौत के बाद दूसरे जन्म को लेकर 5 चौंकाने वाली दावे सामने आए हैं.
+
+### [चार वाहनों में जोरदार टक्कर, दुकान में घुसे बस-ट्रक, सिलिंडर फटने से बने आग का गोला; दो की मौत, 26](https://www.amarujala.com/uttar-pradesh/baghpat/up-a-moving-bus-turned-into-a-fireball-in-baghpat-a-17-year-old-boy-burned-to-death-2026-12-20)
+*Amar Ujala Breaking* - Dec 20, 09:39 IST (iso: 2026-12-20T04:09:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/thha-thha-kara-jalta-bsa-mataka-galda-ka-fail-fata_fcec4896193231c7b8e3241ebe69cbdd.jpeg?w=1200&dpr=1.0 -->
+
+यूपी-हरियाणा बॉर्डर पर बस और ट्रक की आमने-सामने टक्कर हुई। टेंपो और बाइक भी चपेट में आ गईं। दुकानों में वाहन घुस गए। सिलिंडर फटने से आग की लपटें फैलीं। दो लोगों की मौत हुई और 26 घायल हुए। सोनीपत-मेरठ नेशनल हाईवे पर यूपी-हरियाणा बॉर्डर पर रविवार सुबह हादसा हो गया। बड़ौत डिपो से सवारी लेकर सोनीपत जा रही बस और कबाड़ के ट्रक में आमने-सामने की भिड़ंत होने पर टेंपो और बाइक चपेट में आ गए।
+
+### [रिक्टर पैमाने पर 5.7 तीव्रता, 26 आफ्टरशॉक से पांच प्रांतों में अफरा-तफरी; कितनी जनहानि?](https://www.amarujala.com/world/earthquake-of-magnitude-5-7-strikes-turkiye-s-van-province-tremors-felt-in-five-provinces-news-in-hindi-2026-12-20)
+*Amar Ujala World* - Dec 20, 07:27 IST (iso: 2026-12-20T01:57:51+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/04/03/earthquake-bhakapa_d3fe9f8dee64c71c33dcebdca85e219f.jpeg?w=1200&dpr=1.0 -->
+
+तुर्की के वान प्रांत में 5.7 तीव्रता का भूकंप आया। 26 आफ्टरशॉक से पांच प्रांतों में अफरा-तफरी मच गई। अभी तक जनहानि की कोई पुष्टि नहीं मिली है। रिक्टर पैमाने पर 5.7 तीव्रता, 26 आफ्टरशॉक से पांच प्रांतों में अफरा-तफरी; कितनी जनहानि?
+
+### [ठंड के मौसम में चुपचाप शरीर में हो सकती है पानी की कमी, इन गलतियों से बढ़ जाता है डिहाइड्रेशन का](https://www.amarujala.com/photo-gallery/lifestyle/fitness/why-dehydration-risk-increases-during-winter-know-winter-dehydration-kyu-hota-hai-2026-12-20)
+*Amar Ujala National* - Dec 20, 07:20 IST (iso: 2026-12-20T01:50:02+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/09/symptoms-of-dehydration-in-winters_af887182416a6e3a884c72ae79c331d9.jpeg?w=1200&dpr=1.0 -->
+
+सर्दियों में प्यास कम लगने पर लोग पानी पीना घटा देते हैं। शरीर से पेशाब के जरिए तरल पदार्थ बाहर निकलता रहता है। पर्याप्त पानी न पीने से डिहाइड्रेशन का खतरा बढ़ जाता है। सर्दियों में प्यास कम लगने के कारण लोग अक्सर पानी पीना कम कर देते हैं। ठंड में शरीर से पेशाब के जरिए भी तरल पदार्थ बाहर निकलता रहता है।
+
+### [नीलामी के दौरान लगातार एमएस धोनी के संपर्क में थी सीएसके, जहीर खान ने बताया कितना मिला मार्गदर्शन](https://www.amarujala.com/cricket/csk-stayed-in-constant-touch-with-ms-dhoni-during-ipl-2027-auction-reveals-zaheer-khan-2026-12-20)
+*Amar Ujala National* - Dec 20, 07:15 IST (iso: 2026-12-20T01:45:57+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/21/jahara-khana-thhana_505a4603bcf0e827a193d436736364cb.jpeg?w=1200&dpr=1.0 -->
+
+जहीर खान ने बताया कि आईपीएल 2027 नीलामी के दौरान सीएसके लगातार एमएस धोनी के संपर्क में थी। धोनी ने टीम को मार्गदर्शन प्रदान किया। स्रोत में अन्य विवरण उपलब्ध नहीं है। आईपीएल 2027: नीलामी के दौरान लगातार एमएस धोनी के संपर्क में थी सीएसके, जहीर खान ने बताया कितना मिला मार्गदर्शन।
+
+### [अखिलेश यादव बोले- किसानों को आलू की लागत भी नहीं दिलवा पाई सरकार, भाजपा ने जनता का भरोसा खोया](https://www.amarujala.com/lucknow/up-akhilesh-said-government-could-not-even-provide-the-cost-of-potatoes-to-the-farmers-bjp-lost-the-trust-2026-12-20)
+*Amar Ujala Breaking* - Dec 20, 07:09 IST (iso: 2026-12-20T01:39:57+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/15/akhalsha-yathava_68ebb8f28b0e2b50dbec70a9cb5d6f17.jpeg?w=1200&dpr=1.0 -->
+
+अखिलेश यादव ने भाजपा सरकार पर किसानों की अनदेखी का आरोप लगाया। उन्होंने कहा कि किसानों को आलू की लागत भी नहीं मिल रही है। यादव ने महंगाई, बेरोजगारी और भ्रष्टाचार पर भी निशाना साधा। अखिलेश यादव ने भाजपा सरकार पर किसानों की अनदेखी, महंगाई, बेरोजगारी और भ्रष्टाचार के आरोप लगाए। उन्होंने कहा कि आलू किसानों को लागत तक नहीं मिल रही है।
+
+### [सर्दियों में रूम हीटर चलाने से मना कर रहा मकान मालिक? जानें किराएदारों के कानूनी अधिकार](https://www.amarujala.com/photo-gallery/utility/can-landlords-ban-room-heaters-tenant-rights-explained-in-hindi-2026-12-20)
+*Amar Ujala National* - Dec 20, 07:05 IST (iso: 2026-12-20T01:35:31+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/karaethara-ka-athhakara_a78d34500078f0a2c8b66e9c4d02e0ed.jpeg?w=1200&dpr=1.0 -->
+
+भीषण ठंड में कई किराएदारों को रूम हीटर चलाने की आवश्यकता होती है। मकान मालिक अक्सर हीटर चलाने से रोकते हैं। कानूनी अधिकारों के तहत किराएदारों की स्थिति स्पष्ट है। भीषण ठंड के मौसम में इन दिनों बहुत से लोगों को रूम हीटर चालाने की जरूरत पड़ रही है। बहुत से किराएदार को मकान मालिक हीटर चलाने से रोकते हैं।
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [इजरायल में रातभर बवाल पर बोले मंत्री यायर गोलेन- यह सब नेतन्याहू की वजह से हुआ](https://www.patrika.com/world-news/israel-tel-aviv-protest-riot-43-police-injured-netanyahu-golan-21260472)
+*Patrika (World)* - Dec 20, 14:17 IST (iso: 2026-12-20T08:47:42+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Netanyahu.webp -->
+
+इजरायल के मंत्री यायर गोलन ने नेतन्याहू को पुलिस पर हिंसा का जिम्मेदार ठहराया। शनिवार रात तेल अवीव में प्रदर्शन दंगे में बदल गया। इसमें 43 पुलिस अधिकारी घायल हो गए। इजरायल के लोक सुरक्षा मंत्री यायर गोलन ने विपक्ष के नेता बेंजामिन नेतन्याहू को पुलिसकर्मियों पर हुई हिंसा का जिम्मेदार ठहराया है। शनिवार रात तेल अवीव में दक्षिणपंथी प्रदर्शन दंगे में बदल गया था, जिसमें 43 पुलिस अधिकारी घायल हो गए।
+
+### [धरती हिली, लोग भागे, साहब सूप पीते रहे, तुर्की के भूकंप का गजब वीडियो वायरल](https://hindi.news18.com/world/rest-of-world-turkey-5-7-magnitude-earthquake-restaurant-man-casually-eating-soup-headphones-video-viral-11071482.html)
+*News18 Hindi (World)* - Dec 20, 13:58 IST (iso: 2026-12-20T08:28:49+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/earthquake-8-2026-12-a9d91bc0679855096e19d6b333b351df-1200x800.jpg -->
+
+तुर्की के वान प्रांत में 5.7 तीव्रता का भूकंप आया। 39 आकंठ झटके दर्ज हुए। एक वीडियो में रेस्तरां से लोग भागते दिखते हैं। वहीं एक व्यक्ति हेडफोन लगाकर सूप पीता रहा। तुर्की के पूर्वी वान प्रांत में रविवार आधी रात के बाद 5.7 तीव्रता का भूकंप आया. झटके आसपास के कई इलाकों में भी महसूस किए गए. भूकंप के बाद 39 और झटके दर्ज किए गए.
+
+### [11 बार चोरी में पकड़ा गया, फिर भी देश से नहीं निकाल पा रहा ब्रिटेन, पत्नी-बेटी की दलील से जीता केस](https://hindi.news18.com/world/britain-algerian-serial-thief-boussad-chanai-11-theft-convictions-deportation-appeal-human-rights-law-11070970.html)
+*News18 Hindi (World)* - Dec 20, 11:52 IST (iso: 2026-12-20T06:22:22+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/uk-news-2026-12-340849c4faf406792916e188678c0ce7-1200x800.jpg -->
+
+ब्रिटेन में 11 चोरी के मामलों में दोषी ठहराए अल्जीरियाई नागरिक बौसाद चनाई को देश से नहीं निकाला जाएगा। इमिग्रेशन ट्रिब्यून ने पत्नी की सेहत और बेटी की स्थिति को देखते हुए अपील स्वीकार की। ब्रिटेन में 11 बार चोरी के मामलों में दोषी ठहराए गए 54 वर्षीय अल्जीरियाई नागरिक बौसाद चनाई को देश से नहीं निकाला जाएगा. इमिग्रेशन ट्रिब्यूनल ने पत्नी की स्वास्थ्य समस्याओं और बेटी की स्थिति को देखते हुए उसकी अपील मंजूर कर ली.
+
+### [तेल अवीव में नेतन्याहू की रैली के बाद हिंसा: 20 से ज्यादा गिरफ्तार, 29 पुलिसकर्मी घायल, बोले- सरकार](https://www.patrika.com/world-news/netanyahu-protest-tel-aviv-riots-eisenkot-government-21258230)
+*Patrika (World)* - Dec 20, 09:12 IST (iso: 2026-12-20T03:42:05+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Netanyahu.webp -->
+
+तेल अवीव में नेतन्याहू समर्थकों की हिंसक रैली के बाद पुलिस ने 20 से अधिक लोगों को गिरफ्तार किया। इस दौरान 29 पुलिसकर्मी घायल हुए। विपक्ष ने आइजनकोट सरकार के खिलाफ आंदोलन जारी रखने का ऐलान किया। Israel Anti-Government Protest: इस्राइल में विपक्ष के नेता बेंजामिन नेतन्याहू ने प्रधानमंत्री गादी आइजनकोट की नई सरकार के खिलाफ आंदोलन जारी रखने का ऐलान किया है।
+
+### [PM की कुर्सी छिनी तो सड़क पर उतरे नेतन्याहू, बोले- सरकार गिरने तक मत रुको, तेल अवीव में आगजनी](https://hindi.news18.com/world/middle-east-israel-benjamin-netanyahu-supporters-protest-tel-aviv-violence-highway-fire-six-police-injured-gadi-eisenkot-11070604.html)
+*News18 Hindi (World)* - Dec 20, 07:10 IST (iso: 2026-12-20T01:40:53+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/israel-12-2026-12-4e9fb95bb7f5fd78de136372e904a24d-1200x800.jpg -->
+
+तेल अवीव में नेतन्याहू समर्थकों ने नई सरकार के खिलाफ हिंसक प्रदर्शन किया। प्रदर्शनकारियों ने हाईवे पर आग लगाई और पुलिस पर पत्थर फेंके। छह पुलिसकर्मी घायल हुए। नेतन्याहू ने वीडियो में आंदोलन जारी रखने की अपील की। इजराइल में पूर्व प्रधानमंत्री बेंजामिन नेतन्याहू के समर्थकों ने नई सरकार के खिलाफ तेल अवीव में हिंसक प्रदर्शन किया. पुलिस ने पानी की बौछारों से भीड़ को हटाया.
 
 ---
 
@@ -12,165 +160,17 @@
 
 फ्रांस में शनिवार को पेरिस समेत कई शहरों में महंगाई विरोधी प्रदर्शन हिंसका। पुलिस ने आंसू गैس और लाठियाँ चलाई। 660 से अधिक लोगों को गिरफ्तार किया गया। सरकार ने 70 हजार पुलिसकर्मी तैनात किए थे। फ्रांस में महंगाई के खिलाफ चल रहे प्रदर्शन शनिवार को हिंसक हो गए. पेरिस समेत कई शहरों में पुलिस और प्रदर्शनकारियों के बीच झड़प हुई.
 
-### [शाहरुख खान संग पहली फिल्म में रोमांस छोड़ जयदीप अहलावत ने क्यों चुना एक्शन? बताई दिलचस्प वजह](https://www.amarujala.com/entertainment/jaideep-ahlawat-reveals-why-he-preferring-action-over-romance-in-king-with-shah-rukh-khan-abhishek-bachchan-su-2026-12-20)
-*Amar Ujala National* - Dec 20, 12:20 IST (iso: 2026-12-20T06:50:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/jayathapa-ahalvata_cd108e67e33e3d85903e6df6400899d0.jpeg?w=1200&dpr=1.0 -->
+### [पुतिन की सबसे नई पनडुब्बी पहुंची नाटो की चौखट पर, नार्वे बॉर्डर के पास पानी से बाहर निकली](https://hindi.news18.com/world/europe-russia-k572-perm-nuclear-submarine-norway-border-60-km-nato-zircon-hypersonic-cruise-missile-11070674.html)
+*News18 Hindi (World)* - Dec 20, 08:35 IST (iso: 2026-12-20T03:05:05+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/russia-news-14-2026-12-78c9709106d415e39dd145758b0c61ba-1200x800.jpg -->
 
-जयदीप अहलावत ने शाहरुख खान के साथ रोमांस की जगह एक्शन चुना। फिल्म 'किंग' 24 दिसंबर को रिलीज होगी। इसमें अभिषेक बच्चन विलेन की भूमिका में हैं। फिल्म 'किंग' 24 दिसंबर को सिनेमाघरों में रिलीज होने वाली है। इसमें शाहरुख खान और सुहाना लीड रोल में नजर आएंगे। वहीं, फिल्म में अभिषेक बच्चन विलेन का किरदार निभाते हुए नजर आएंगे।
+रूस की पहली यासेन-M श्रेणी की पनडुब्बी K-572 पर्म नार्वे की सीमा से 60 किलोमीटर दूर पहुंची। इसमें जिरकॉन हाइपरसोनिक मिसाइलों के लिए लॉन्च सिस्टम लगा है। इसे 2027 में प्रशांत महासागर भेजा जाएगा। Russia Nuclear Submarine: रूस की नई परमाणु पनडुब्बी K-572 पर्म नॉर्वे की सीमा से करीब 60 किलोमीटर दूर नौसैनिक अड्डे पर पहुंच गई है. यह पहली यासेन-M श्रेणी की पनडुब्बी है, जिसके लॉन्च सिस्टम को जिरकॉन हाइपरसोनिक मिसाइलों के लिए बदला गया है.
 
----
+### [महंगाई के खिलाफ सड़कों पर उतरे हजारों लोग, सैकड़ों गिरफ्तार; 70 हजार सुरक्षाकर्मी तैनात](https://www.amarujala.com/world/france-riots-over-inflation-police-fire-tear-gas-arrest-hundreds-as-over-thousands-protest-pm-warning-2026-12-20)
+*Amar Ujala World* - Dec 20, 08:21 IST (iso: 2026-12-20T02:51:35+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/france-protest_8c462b4be8b153caf58e05e3e6508442.jpeg?w=1200&dpr=1.0 -->
 
-## एशिया-प्रशांत
-
-### [USA के सिएटल में धूमधाम से मना UP दिवस: CM योगी ने दिया वीडियो संदेश, ODOP और बनारसी साड़ी की रही](https://hindi.news18.com/world/america-uttar-pradesh-diwas-celebrated-seattle-yogi-adityanath-message-odop-banarasi-saree-11071033.html)
-*News18 Hindi (World)* - Dec 20, 12:41 IST (iso: 2026-12-20T07:11:21+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Uttar-Pradesh-Diwas-Seattle-main-2026-12-9d509da6457ed0f2482dab78d370f73b-1200x800.jpg -->
-
-सिएटل में 18 दिसंबर को उत्तर प्रदेश दिविस मनाया गया। योगी आदित्यनाथ ने वीडियो संदेश भेजा। ODOP प्रदर्शनी और बनारसी साड़ी लोगों का ध्यान खींची। USA के सिएटल में उत्तर प्रदेश दिवस धूमधाम से मनाया गया. 18 दिसंबर को हुए इस आयोजन में मुख्यमंत्री योगी आदित्यनाथ ने वीडियो संदेश के जरिए भारतीय प्रवासियों को शुभकामनाएं दीं और यूपी के विकास में योगदान देने की अपील की.
-
-### [सोनिया गांधी वोट मामले पर सिब्बल ने सरकार से पूछ डाले ये दो सवाल?](https://www.amarujala.com/video/india-news/sibal-poses-these-two-questions-to-the-government-regarding-the-sonia-gandhi-vote-issue-2026-12-20)
-*Amar Ujala National* - Dec 20, 12:33 IST (iso: 2026-12-20T07:03:21+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/sanaya-gathha-vata-mamal-para-sabbl-na-sarakara-sa-pachha-dal-ya-tha-saval_14e051a50d2fcc5e5a7d95819b90d85f.jpeg?w=1200&dpr=1.0 -->
-
-सोनिया गांधी के वोटर आईडी मामले में राउज एवेन्यू कोर्ट ने एफआईआर दर्ज करने का आदेश दिया। सोनिया गांधी के वोटर आईडी मामले में दिल्ली की राउज एवेन्यू कोर्ट ने एफआईआर दर्ज करने का आदेश दिया है। सोनिया गांधी वोट मामले पर सिब्बल ने सरकार से पूछ डाले ये दो सवाल?
-
-### [श्रीलंका के खिलाफ सीरीज में खूब गरजा बल्ला, अब कब मैदान पर दिखेगी ये जोड़ी?](https://www.amarujala.com/photo-gallery/cricket/rohit-sharma-and-virat-kohli-in-spectacular-form-against-sri-lanka-when-will-this-duo-on-the-field-next-2026-12-20)
-*Amar Ujala Breaking* - Dec 20, 11:48 IST (iso: 2026-12-20T06:18:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/ind_17c8922449a4068db039901a1a43c44c.jpeg?w=1200&dpr=1.0 -->
-
-रोहित शर्मा और विराट कोली ने श्रीलाका के खिलाफ तीन वनडे मैचों में शानदार प्रदर्शन किया। दोनों ने इस सीरीज में दो-दो शतकांक हांसिल किए। रोहित शर्मा और विराट कोहली ने इस साल का अंत शानदार तरीके से किया है। इन दोनों की जोड़ी ने श्रीलंका के खिलाफ तीन मैचों की वनडे सीरीज में दमदार प्रदर्शन किया। रोहित-कोहली के बल्ले से इस सीरीज में दो-दो शतक निकले।
-
-### [सुरक्षा बलों से भिड़े हसीना के समर्थक, सात की मौत; 61 घायल, आवामी लीग ने क्या आरोप लगाया?](https://www.amarujala.com/world/sheikh-hasina-supporters-clash-with-bangladesh-security-forces-seven-dead-61-injured-2026-12-20)
-*Amar Ujala World* - Dec 20, 10:37 IST (iso: 2026-12-20T05:07:27+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/shakha-hasana-parava-parathhanamatara-bgalthasha_18513ae8377084cdc81d7a14981958cd.jpeg?w=1200&dpr=1.0 -->
-
-बांग्लादेश में हसीना समर्थकों और सुरक्षा बलों के बीच भिड़ंत हुई। इसमें सात लोगों की मौत हो गई और 61 लोग घायल हुए। आवामी लीग ने इस घटना पर आरोप लगाए। सुरक्षा बलों से भिड़े हसीना के समर्थक, सात की मौत; 61 घायल, आवामी लीग ने क्या आरोप लगाया?
-
-### [कोहली के नाम एक और ऐतिहासिक उपलब्धि, यह मुकाम हासिल करने वाले बने दुनिया के पहले बल्लेबाज](https://www.amarujala.com/photo-gallery/cricket/india-vs-sri-lanka-3rd-odi-virat-kohli-stats-and-records-first-batter-to-hit-50-century-at-number-3-2026-12-20)
-*Amar Ujala Breaking* - Dec 20, 10:30 IST (iso: 2026-12-20T05:00:49+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/ind_04e46b789760a3d1cebc3b773c4a32e3.jpeg?w=1200&dpr=1.0 -->
-
-विराट कोहली ने श्रीलंका के खिलाफ तीसरे वनडे में शतक जड़ा। उन्होंने शुभमन गिल के साथ 270 रनों की अविजित साझेदारी निभाई। इससे उन्हें एक ऐतिहासिक उपलब्धि हासिल हुई। भारतीय टीम के स्टार बल्लेबाज विराट कोहली ने श्रीलंका के खिलाफ तीसरे वनडे मैच में शानदार प्रदर्शन किया। कोहली ने शतकीय पारी खेली और कप्तान शुभमन गिल के साथ मिलकर 270+ रनों की अविजित साझेदारी निभाई।
-
-### [नेपाल ने भारत से मांगे मुफ्त हथियार, स्नाइपर राइफल से रॉकेट लॉन्चर तक चाहते हैं बालेन शाह, थमाई](https://hindi.news18.com/world/south-asia-nepal-pm-balen-shah-india-free-military-weapons-grant-request-sniper-rifles-drones-machine-guns-multi-barrel-rocket-launchers-11070909.html)
-*News18 Hindi (World)* - Dec 20, 10:09 IST (iso: 2026-12-20T04:39:26+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/balen-shah-6-2026-11-1afde054971e98d060cf97742da1b0c3-1200x800.jpg -->
-
-नेपाल ने भारत से स्नाइपर राइफल और रॉकेट लॉन्चर समेत हथियार मुफ्त मांगे। बालेन शाह की यात्रा के बाद यह प्रस्ताव आया। भारत ने इस पर सकारात्मक रुख अपनाया है। नेपाल ने भारत से स्नाइपर राइफल, मशीनगन, ड्रोन, सैन्य गाड़ियां और मल्टी-बैरल रॉकेट लॉन्चर समेत कई तरह के हथियार मुफ्त अनुदान पर मांगे हैं. भारत ने इस मांग पर सकारात्मक रुख दिखाया है.
-
----
-
-## दुनिया
-
-### [पेपर हल करने में समय बचाने के लिए अपनाएं ये 5 तरीके, अच्छे अंक लाने में मिलेगी मदद](https://www.amarujala.com/education/board-exam-tips-5-effective-ways-to-save-time-during-exams-and-score-better-marks-2026-12-20)
-*Amar Ujala National* - Dec 20, 12:33 IST (iso: 2026-12-20T07:03:42+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/board-exam-tips_941a7fa4ae415143aae11120450cfeb2.jpeg?w=1200&dpr=1.0 -->
-
-बोर्ड परीक्षा में समय बचाने के लिए छात्रों को सही रणनीति अपनानी चाहिए। कई बार पूरा पेपर पूरा नहीं हो पाता। बोर्ड परीक्षाओं में अच्छी तैयारी के साथ समय का सही इस्तेमाल करना भी जरूरी है। कई बार छात्र सवालों को हल करने में ज्यादा समय लगा देते हैं और पूरा पेपर नहीं कर पाते। ऐसे में कुछ आसान तरीके।
-
-### [पुजारियों से वसूली पर हाईकोर्ट का आदेश- जांच के बाद सीलबंद लिफाफे में सौंपें रिपोर्ट; मामला क्या?](https://www.amarujala.com/india-news/kerala-high-court-orders-probe-alleged-extortion-sabarimala-priests-report-submitted-in-sealed-envelope-2026-12-20)
-*Amar Ujala National* - Dec 20, 12:32 IST (iso: 2026-12-20T07:02:46+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/sabramal-mathara_cc6f3fad3752a4a62a394cff6761c41b.jpeg?w=1200&dpr=1.0 -->
-
-केराला हाईकोर्ट ने सबरीमाला पुजारियों से वसीली की जांच के आदेश दिए। रिपोर्ट सील्ड लिफाफे में सौंपनी होगी। पुजारियों से वसूली पर हाईकोर्ट का आदेश- जांच के बाद सीलबंद लिफाफे में सौंपें रिपोर्ट; मामला क्या?
-
-### [जरांगे की हुंकार- सत्ता बदलनी तय; मराठा समुदाय के साथ नाइंसाफी के आरोप लगाए, भाजपा को कैसे घेरा?](https://www.amarujala.com/india-news/jarange-s-bold-declaration-a-change-in-power-is-inevitable-he-alleges-injustice-against-the-maratha-community-2026-12-20)
-*Amar Ujala National* - Dec 20, 12:27 IST (iso: 2026-12-20T06:57:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/manaja-jaraga-patal-nata-maratha-aarakashhanae-aathalna_1d7251959c0d3a029aa821885162ff01.jpeg?w=1200&dpr=1.0 -->
-
-महाराष्ट्र में जरांगे ने भाजपा पर मराठा समुदाय के साथ अन्याय का आरोप लगाया। उन्होंने सत्ता परिवर्तन की घोषणा की। यह बयान राजनीतिक माहौल को तनावपूर्ण बना रहा है। महाराष्ट्र: जरांगे की हुंकार- सत्ता बदलनी तय; मराठा समुदाय के साथ नाइंसाफी के आरोप लगाए, भाजपा को कैसे घेरा?
-
-### [दिसंबर में इस दिन आएगी CM कमल योजना की पहली किस्त, बड़ा अपडेट](https://www.amarujala.com/video/utility/first-installment-of-cm-kamal-yojana-to-be-released-on-this-day-in-december-major-update-2026-12-20)
-*Amar Ujala National* - Dec 20, 12:25 IST (iso: 2026-12-20T06:55:11+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/cm-kamal-yojana_957bd026dd7a283d793e2c0fe3abd2e0.jpeg?w=1200&dpr=1.0 -->
-
-सीएम कमल योजना की पहली किस्त दिसंबर में जारी होगी। सरकार ने इस योजना के तहत लाभार्थियों को राहत देने का फैसला किया है। यह अपडेट किसानों के लिए महत्वपूर्ण है। दिसंबर में इस दिन आएगी CM कमल योजना की पहली किस्त, बड़ा अपडेट।
-
-### [फिल्म के फर्स्ट लुक में छाए अजित कुमार, आग और धुएं के बीच दिखा खतरनाक अंदाज; कब होगी रिलीज?](https://www.amarujala.com/entertainment/south-cinema/ajith-kumar-dare-devil-first-look-unveiled-action-film-starring-shiva-rajkumar-set-for-october-2027-release-2026-12-20)
-*Amar Ujala National* - Dec 20, 12:21 IST (iso: 2026-12-20T06:51:05+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/ajata-kamara_b92d90dd388f2276b7fbc299215d0bbb.jpeg?w=1200&dpr=1.0 -->
-
-अजित कुमार की फिल्म 'डेयर डेविल' का फर्स्ट लुक पोस्टर रिलीज हुआ है। पोस्टर में आग और धुएं के बीच उनका खतरनाक अंदाज दिखाया गया है। फिल्म जल्द ही सिनेमाघरों में रिलीज होगी। साउथ सुपरस्टार अजित कुमार एक बार फिर बड़े पर्दे पर धमाका करने के लिए तैयार हैं। उनकी आगामी फिल्म 'डेयर डेविल' का नया पोस्टर सामने आ गया है।
-
-### [मोक्षदा एकादशी पर क्यों मनाई जाती है गीता जयंती, जानें दोनों पर्वों का धार्मिक महत्व](https://www.amarujala.com/spirituality/festivals/mokshada-ekadashi-and-gita-jayanti-connection-learn-about-the-religious-significance-of-both-festivals-2026-12-17)
-*Amar Ujala National* - Dec 20, 12:01 IST (iso: 2026-12-20T06:31:31+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/17/makashhatha-ekathasha-oura-gata-jayata-ka-thharamaka-sabthha_606c38abc42bf0a90e05b2d29f556bd3.jpeg?w=1200&dpr=1.0 -->
-
-मोक्षदा एकादशी और गीता जयंती का धार्मिक महत्व समझने के लिए यह लेख दोनों पर्वों के पीछे के ऐतिहासिक और आध्यात्मिक कारणों पर प्रकाश डालता है। मोक्षदा एकादशी पर क्यों मनाई जाती है गीता जयंती, जानें दोनों पर्वों का धार्मिक महत्व।
-
-### [तमिलनाडु में नई पार्टी बनाने की घोषणा, पूर्व भाजपा अध्यक्ष की योजना क्या?](https://www.amarujala.com/india-news/tamil-nadu-annamalai-new-political-party-plan-former-bjp-state-president-and-ips-politics-after-pongal-news-2026-12-20)
-*Amar Ujala National* - Dec 20, 11:59 IST (iso: 2026-12-20T06:29:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/06/08/k-annamalai_2de5cd97e6252fe40926929300701b81.jpeg?w=1200&dpr=1.0 -->
-
-तमिलनाडु में नई राजनीतिक पार्टी बनाने की घोषणा पूर्व भाजपा अध्यक्ष अन्नामलाई ने की है। यह कदम राज्य की राजनीतिक समीकरणों को बदलने की दिशा में महत्वपूर्ण माना जा रहा है। अन्नामलाई बनाएंगे नया राजनीतिक दल: तमिलनाडु में नई पार्टी बनाने की घोषणा, पूर्व भाजपा अध्यक्ष की योजना क्या?
-
-### [आदिवासी अधिकारों पर चर्चा चाहता है विपक्ष, कांग्रेस ने सरकार के सामने क्या मुद्दे उठाए?](https://www.amarujala.com/india-news/congress-seeks-special-discussion-on-chhattisgarh-tribal-issue-in-parliament-2026-12-20)
-*Amar Ujala National* - Dec 20, 11:59 IST (iso: 2026-12-20T06:29:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/kagarasa-nata-garava-gagaii_28a814f237092376ff7cbb298fc9fec7.jpeg?w=1200&dpr=1.0 -->
-
-संसद के शीतकालीन सत्र में विपक्ष आदिवासी अधिकारों पर विशेष चर्चा की मांग कर रहा है। कांग्रेस ने छत्तीसगढ़ के आदिवासी मुद्दे को सरकार के सामने उठाया है। संसद का शीतकालीन सत्र: आदिवासी अधिकारों पर चर्चा चाहता है विपक्ष, कांग्रेस ने सरकार के सामने क्या मुद्दे उठाए?
-
-### [आपका नाम पुकारते ही आईफोन देगा अलर्ट, जानें सेटअप करने का आसान तरीका](https://www.amarujala.com/photo-gallery/technology/tip-of-the-day/iphone-name-recognition-feature-ios-26-how-to-enable-multiple-names-setup-2026-12-20)
-*Amar Ujala National* - Dec 20, 11:57 IST (iso: 2026-12-20T06:27:34+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/iphone-name-recognition_ccab43ddf0b71da3cc66869bc51478c2.jpeg -->
-
-आईओएस 26 में नया नाम पहचान फीचर आया है। इससे फोन आपके नाम पुकारते ही अलर्ट देगा। सेटअप करने का आसान तरीका जानें। आपका नाम पुकारते ही आईफोन देगा अलर्ट, जानें सेटअप करने का आसान तरीका।
-
-### [एमबीए में दाखिले के लिए आवेदन की अंतिम तिथि आज, 11 फरवरी को होगी परीक्षा; जानें पूरी प्रक्रिया](https://www.amarujala.com/education/cmat-2027-registration-begins-apply-online-by-december-20-exam-on-february-11-2026-12-19)
-*Amar Ujala National* - Dec 20, 11:57 IST (iso: 2026-12-20T06:27:21+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/cmat-2027_9893589dba7e70fd0b1790848379c350.jpeg?w=1200&dpr=1.0 -->
-
-सीमैट 2027 के लिए आवेदन की अंतिम तिथि 20 दिसंबर है। उम्मीदवार रात 11:50 बजे तक ऑनलाइन फॉर्म भर सकते हैं। परीक्षा 11 फरवरी को होगी। राष्ट्रीय परीक्षा एजेंसी ने कॉमन मैनेजमेंट एडमिशन टेस्ट यानी सीमैट 2027 के लिए आवेदन की अंतिम तिथि कल यानी 20 दिसंबर को है। एमबीए और मैनेजमेंट से जुड़े पाठ्यक्रमों में दाखिला लेने के इच्छुक उम्मीदवार कल रात 11:50 बजे तक ऑनलाइन फॉर्म भर सकते हैं।
-
-### [मेट्रो निर्माण पर आधी रात बवाल, कांग्रेस विधायक हिरासत में; कब्रिस्तान के बाहर दो हजार पुलिसकर्मी](https://www.amarujala.com/madhya-pradesh/bhopal/bhopal-metro-construction-shahi-kabristan-congress-mla-atif-aqeel-detained-2026-12-20)
-*Amar Ujala Breaking* - Dec 20, 11:56 IST (iso: 2026-12-20T06:26:02+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/bhapal-ma-kabrasatana-ka-naca-matara-tanal-para-takarava_c16741cb81101f290e4289f3c3e5202f.jpeg?w=1200&dpr=1.0 -->
-
-भोपाल के बड़े बाग में मेट्रो टनेल के विरोध में कांग्रेस विधायकी आतिफ अकीम को पुलिस ने हिरासात में लिया। कब्रिस्तान के बाहर दो हज़ार पुलिसकर्म तैनात थे। भोपाल के बड़े बाग स्थित शाही कब्रिस्तान में मेट्रो की अंडरग्राउंड टनल बनाने की तैयारी के बीच शनिवार देर रात हंगामा हुआ। निर्माण का विरोध करने पहुंचे कांग्रेस विधायक आतिफ अकील को पुलिस ने हिरासत में लेकर नजरबंद कर दिया।
-
-### ['वे देश की राजमाता, इतना त्याग किसी ने नहीं किया', सोनिया गांधी के खिलाफ एफआईआर पर भड़के मुख्यमंत्री](https://www.amarujala.com/india-news/karnataka-cm-dk-shivakumar-angry-on-fir-against-sonia-gandhi-called-her-rajmata-2026-12-20)
-*Amar Ujala Breaking* - Dec 20, 11:55 IST (iso: 2026-12-20T06:25:04+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/dk-shivakumarsonia-gandhi_70d2bf36e28a7565735090735b1f05ab.jpeg?w=1200&dpr=1.0 -->
-
-कर्नाटक के मुख्यमंत्री डीके शिवकुमार ने सोनिया गांधी के खिलाफ एफआईआर पर प्रतिक्रिया दी। उन्होंने कहा कि वह देश की राजमाता हैं और इतना त्याग किसी ने नहीं किया। कर्नाटक: 'वे देश की राजमाता, किसी ने इतना त्याग नहीं किया', सोनिया गांधी के खिलाफ एफआईआर पर भड़के डीके शिवकुमार। 'वे देश की राजमाता, इतना त्याग किसी ने नहीं किया', सोनिया गांधी के खिलाफ एफआईआर पर भड़के मुख्यमंत्री।
-
-### [द्वारका एक्सप्रेसवे पर सड़क हादसे में तीन की मौत, बलेनो के उड़ गए परखच्चे](https://www.amarujala.com/delhi-ncr/gurgaon/three-occupants-of-car-killed-in-road-accident-on-dwarka-expressway-in-gurugram-2026-12-20)
-*Amar Ujala Breaking* - Dec 20, 11:41 IST (iso: 2026-12-20T06:11:18+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/thavaraka-ekasaparasava-para-bhashhanae-hathasa_564ec15242795c33b79449932f326fb5.jpeg?w=1200&dpr=1.0 -->
-
-गुरुग्राम के द्वारका एक्सप्रेस्वे पर सड़द हादसे में कार में सवार तीन लोगों की मौत हो गई। गुरुग्राम में द्वारका एक्सप्रेसवे पर सड़क हादसे में कार में सवार तीन लोगों की मौत हो गई। द्वारका एक्सप्रेसवे पर सड़क हादसे में तीन की मौत, बलेनो के उड़ गए परखच्चे।
-
-### [कुल्हाड़ी से काटकर पत्नी की हत्या, मासूम बेटे को किया घायल, आरोपी पति ने फंदा लगाकर दी जान](https://www.amarujala.com/uttar-pradesh/bareilly/husband-killed-wife-with-axe-and-suicide-in-bareilly-2026-12-20)
-*Amar Ujala Breaking* - Dec 20, 11:02 IST (iso: 2026-12-20T05:32:45+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/police_7ab38fd0501d35580cbec19be7b7a486.jpeg?w=1200&dpr=1.0 -->
-
-बरेली में एक पति ने कुल्हाड़ी से पत्नी की हत्या कर दी। उसने अपने मासूम बेटे को भी घायल कर दिया। घटना के बाद आरोपी ने फंदा लगाकर आत्महत्या कर ली। बरेली में दिल दहला देने वाली घटना, मां की हत्या और पिता की आत्महत्या का गवाह बना मासूम। कुल्हाड़ी से काटकर पत्नी की हत्या, मासूम बेटे को किया घायल, आरोपी पति ने फंदा लगाकर दी जान।
-
----
-
-## वैश्विक / बहुपक्षीय
-
-### [विराट चोट को कैसे देते हैं मात? आईसीसी अध्यक्ष जय शाह ने बताया; पंत की तारीफ में क्या कहा?](https://www.amarujala.com/cricket/how-does-virat-kohli-overcome-injuries-icc-chairman-jay-shah-big-reveal-on-star-batter-fitness-2026-12-20)
-*Amar Ujala Breaking* - Dec 20, 12:26 IST (iso: 2026-12-20T06:56:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/ind_edfb6529f12acb9e698cf77e8c3d7aa6.jpeg?w=1200&dpr=1.0 -->
-
-आईसीसी अध्यक्ष जय शाह ने विराट कोहली की फिटनेस की तारीफ की। उन्होंने बताया कि कोहली कैसे चोटों को मात देते हैं। शाह ने युवा खिलाड़ी पंत की भी सराहना की। विराट कोहली अपने खेल के साथ-साथ फिटनेस को लेकर भी काफी चर्चा में रहते हैं। कोहली की गिनती दुनिया के फिट खिलाड़ियों में होती है। कोहली की फिटनेस देखकर आईसीसी अध्यक्ष जय शाह भी प्रभावित हैं।
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [11 बार चोरी में पकड़ा गया, फिर भी देश से नहीं निकाल पा रहा ब्रिटेन, पत्नी-बेटी की दलील से जीता केस](https://hindi.news18.com/world/britain-algerian-serial-thief-boussad-chanai-11-theft-convictions-deportation-appeal-human-rights-law-11070970.html)
-*News18 Hindi (World)* - Dec 20, 11:52 IST (iso: 2026-12-20T06:22:22+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/uk-news-2026-12-340849c4faf406792916e188678c0ce7-1200x800.jpg -->
-
-ब्रिटेन में 11 चोरी के मामलों में दोषी ठहराए अल्जीरियाई नागरिक बौसाद चनाई को देश से नहीं निकाला जाएगा। इमिग्रेशन ट्रिब्यून ने पत्नी की सेहत और बेटी की स्थिति को देखते हुए अपील स्वीकार की। ब्रिटेन में 11 बार चोरी के मामलों में दोषी ठहराए गए 54 वर्षीय अल्जीरियाई नागरिक बौसाद चनाई को देश से नहीं निकाला जाएगा. इमिग्रेशन ट्रिब्यूनल ने पत्नी की स्वास्थ्य समस्याओं और बेटी की स्थिति को देखते हुए उसकी अपील मंजूर कर ली.
-
-### [जाह्नवी को दुबई में बसाने की थी तैयारी, भारत लौटने का नहीं था इरादा; हर पल बदल रही थी सिम](https://www.amarujala.com/photo-gallery/uttar-pradesh/meerut/rohtak-four-murder-case-jhanvi-was-to-settle-in-dubai-changed-sim-cards-to-evade-police-2026-12-20)
-*Amar Ujala Breaking* - Dec 20, 11:14 IST (iso: 2026-12-20T05:44:08+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/20/rohtak-murder_a48f9681cc9b489bd859b597f2230132.jpeg?w=1200&dpr=1.0 -->
-
-रोहतक के मिलन ढाबा हत्याकांड की जांच में जाह्नवी मलिक की गिरफ्तारी हुई। पुलिस के अनुसार उसकी दुबई में बसने की तैयारी थी। भारत लौटने का कोई इरादा नहीं था। रोहतक के मिलन ढाबा के चौहरे हत्याकांड के बाद शामली के बहावड़ी गांव निवासी जाह्नवी मलिक की गिरफ्तारी के बाद पुलिस की जांच में कई अहम जानकारियां हाथ लगी हैं।
+फ्रांस में महंगाई के विरोध में हजारों लोग सड़कों पर उतरे। पुलिस ने सैकड़ों लोगों को गिरफ्तार किया और कई जगह आगजनी हुई। स्थिति नियंत्रित करने के लिए 70 हजार सुरक्षाकर्मी तैनात किए गए। फ्रांस में फिर बवाल-आगजनी: महंगाई के खिलाफ सड़कों पर उतरे हजारों लोग, सैकड़ों गिरफ्तार; 70 हजार सुरक्षाकर्मी तैनात।
 
 ---
 
