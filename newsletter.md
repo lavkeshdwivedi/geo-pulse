@@ -1,16 +1,28 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 21, 2026 12:03 IST
+**Updated:** December 21, 2026 21:53 IST
 
 ---
 
 ## Middle East & Africa
 
-### [Diez años después, una Colombia dividida reflexiona sobre la paz con las FARC](https://www.crisisgroup.org/es/qna/latin-america-caribbean/colombia/decade-divided-colombia-reflects-peace-farc)
-*International Crisis Group* - Jueves, Diciembr (iso: Jueves, Diciembre 3, 2026 - 15:58)
-<!-- image: https://images.pexels.com/photos/12203156/pexels-photo-12203156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+### [Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast](https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece)
+*The Hindu (International)* - Dec 21, 21:39 IST (iso: 2026-12-21T16:09:18+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/o2r3ir/article71842487.ece/alternates/LANDSCAPE_1200/Lebanon_Port_Blast_Probe_194_7.jpg -->
 
-Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreement aimed to fix structural inequalities that fueled the conflict. The review highlights a divided nation still grappling with the legacy of the FARC deal. El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país.
+Lebanese authorities arrested the former army chief and senior officers linked to the 2020 Beirut port explosion. No one faced punishment for the disaster until now. The blast originated from a fire in a warehouse storing ammonium nitrate. Officials had warned about the hazardous storage conditions for years. No one has yet been punished for the disaster, which authorities say was sparked by a fire in a warehouse where tonnes of ammonium nitrate fertiliser had been stored haphazardly for years, despite warnings to senior official.
+
+### [Iran Presses UAE Over Ex-Commander's Air Raid Claims](https://www.rferl.org/a/iran-uae-attack-tehran-us-war/33924960.html)
+*Radio Free Europe / Liberty* - Dec 21, 16:42 IST (iso: 2026-12-21T11:12:04+00:00)
+<!-- image: https://gdb.rferl.org/DBD08D84-3989-4ECE-9A7C-5FA2B6FA8A1F.jpg -->
+
+Iran demanded the United Arab Emirates address claims by a former air force commander. The ex-commander stated the UAE conducted air operations inside Iran. These alleged strikes occurred during the peak of the conflict involving the United States and Israel. Tehran is pressing for an official response. Iran has called on the United Arab Emirates to answer for a former Emirati air force commander's claim that the country carried out air operations inside Iran at the height of the war with the United States and Israel.
+
+### [Storm Diane batters Spain with 20-metre waves](https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods)
+*The Guardian* - Dec 21, 14:58 IST (iso: 2026-12-21T09:28:17+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7d2d5795eeab76e1e69e4aeb3a686599001d9685/195_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fd151f801ec9c6ee31db4ed9ee211a02 -->
+
+Storm Diane battered the western coastlines of Spain and Portugal with red weather warnings. Galicia recorded winds reaching 100 miles per hour. The storm generated waves up to 20 metres high off the coast. Such wave sizes are rarely measured in the Atlantic region. Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditionsMuch of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves.
 
 ### [Iranian Girl Goes Viral For Dash Onto Soccer Field Lauded As Act Of Protest](https://www.rferl.org/a/iran-soccer-women-girls-fans-protest/33924570.html)
 *Radio Free Europe / Liberty* - Dec 21, 02:06 IST (iso: 2026-12-20T20:36:02+00:00)
@@ -18,23 +30,41 @@ Crisis Group assessed the 2016 Colombia peace accord ten years later. The agreem
 
 A thirteen-year-old girl ran onto the pitch during a men's soccer match in Tehran, Iran. She hugged her favorite player before security officials removed her from the field. The incident sparked widespread discussion on social media. Many observers framed the act as a direct challenge to gender segregation norms. The video quickly circulated across Iranian platforms. Authorities have not issued a public statement regarding the specific incident. The event highlights ongoing tensions around women's access to public spaces.
 
+### [‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo](https://news.un.org/feed/view/en/story/2026/12/1169037)
+*UN News* - Dec 20, 17:30 IST (iso: 2026-12-20T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image770x420cropped.jpg -->
+
+The WHO chief warned that violence in eastern DR Congo is hindering Ebola containment efforts. Fighting prevents health workers from reaching affected communities. He called for an immediate halt to hostilities to protect lives and allow medical teams to operate safely. Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.
+
 ### [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research)
 *The Guardian* - Dec 20, 11:30 IST (iso: 2026-12-20T06:00:59+00:00)
 <!-- image: https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da -->
 
 Kenya’s Ogiek community has condemned researchers for publishing traditional knowledge about self-medicating elephants without collective consent. The academic paper, which appeared in Scientific Reports, drew international attention for its accounts of elephant behavior. Community members describe the publication as a form of cultural robbery. The dispute highlights ongoing tensions over the ownership of indigenous ecological knowledge in scientific research. The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific R.
 
-### [Rio beaches’ zero-tolerance operation ’targeting Black and poor people’](https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people)
-*The Guardian* - Dec 19, 16:30 IST (iso: 2026-12-19T11:00:36+00:00)
-<!-- image: https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54 -->
+### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
+*International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
+<!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-Rio de Janeiro prosecutors and activists claim beach checkpoints target Black and poor residents. The zero-tolerance operations restrict freedom of movement under the guise of crime prevention. Footage shows residents complaining about the presence of marginalized groups on Copacabana. Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movementThe grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro.“They’re filthy people, people whose faces you look at and want to run away,” she said.
+The Houthis have tightened their siege on Taiz, the primary front in Yemen’s conflict. Their tactics disproportionately harm civilians in the south-central city. The group should loosen its chokehold. All parties must open humanitarian corridors to alleviate suffering. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion. The Houthis are using tactics that primarily hurt civilians.
+
+### [What’s Next for Peace Efforts in Sudan?](https://www.crisisgroup.org/qna/africa/sudan-united-arab-emirates/after-quad-whats-next-peace-efforts-sudan)
+*International Crisis Group* - Dec 18, 22:36 IST (iso: 2026-12-18T17:06:00+00:00)
+<!-- image: https://images.pexels.com/photos/5802888/pexels-photo-5802888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+The United Arab Emirates has exited the Quad, a US-convened group aimed at ending Sudan’s civil war. Crisis Group experts analyzed the decision and its impact on peacemaking. The withdrawal complicates diplomatic efforts to resolve the ongoing conflict in the region. The United Arab Emirates has exited the Quad, a group of countries that the U. S. convened to find a way to end Sudan’s civil war.
 
 ### [Families Challenge Iran's Official Death Toll From Protest Crackdown](https://www.rferl.org/a/families-challenge-iran-s-official-death-toll-from-protest-crackdown/33923598.html)
 *Radio Free Europe / Liberty* - Dec 18, 21:45 IST (iso: 2026-12-18T16:15:46+00:00)
 <!-- image: https://gdb.rferl.org/47586546-09f8-4a77-f176-08df5c400b87_w1200_h630.jpg -->
 
 Families of victims from Iran’s January protest crackdown are challenging official death tolls. Foreign Minister Abbas Araqchi claimed all names were published. Families say many victims are missing from the government list. They are paying tribute to those excluded from the official record. Families of victims of Iran's crackdown on January protests are challenging Iranian Foreign Minister Abbas Araqchi's assertion that authorities have published the names of everyone killed.
+
+### [What’s at Stake as Uganda Expands Its Mission in DR Congo?](https://www.crisisgroup.org/vid/africa/uganda/whats-stake-uganda-expands-its-mission-dr-congo)
+*International Crisis Group* - Dec 18, 19:31 IST (iso: 2026-12-18T14:01:00+00:00)
+<!-- image: https://images.pexels.com/photos/39200281/pexels-photo-39200281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Uganda is expanding its military mission in eastern DR Congo. The move is driven by security concerns, economic interests, and regional ambitions. Crisis Group argues that clear limits on the intervention are necessary. Without them, the deployment risks causing further instability in the Great Lakes region. In this video, Richard Moncrieff, Crisis Group Project Director for the Great Lakes, explains how Uganda’s security concerns, economic interests and regional ambitions are shaping its role in eastern Congo, and why clear limits on its intervention are needed to prevent further instability.
 
 ### [Newborn dies from extreme cold as storms batter displacement sites in Gaza](https://news.un.org/feed/view/en/story/2026/12/1169035)
 *UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
@@ -48,87 +78,21 @@ An 11-day-old baby died from extreme cold in Gaza on 10 December. The United Nat
 
 The Security Council voted on Friday to shape the final phase of the United Nations Interim Force in Lebanon mission. Peacekeepers will continue clearing explosives and supporting the Navy while leaving southern Lebanon over the coming year. Lebanon warned of a vacuum it must avoid. UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.
 
-### [Iran war drone losses drive costly MQ-9 reboot amid Taiwan shift](https://asiatimes.com/2026/12/iran-war-drone-losses-drive-costly-mq-9-reboot-amid-taiwan-shift/)
-*Asia Times* - Dec 17, 18:03 IST (iso: 2026-12-17T12:33:17+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-02.00.45.jpeg -->
+### [Curbing the Risk of Ugandan Mission Creep in DR Congo](https://www.crisisgroup.org/rpt/africa/uganda-democratic-republic-congo/324-curbing-risk-ugandan-mission-creep-dr-congo)
+*International Crisis Group* - Dec 18, 16:38 IST (iso: 2026-12-18T11:08:00+00:00)
+<!-- image: https://images.pexels.com/photos/19348206/pexels-photo-19348206.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-General Atomics restarted MQ-9A Reaper production in San Diego. Heavy losses in the Iran conflict exposed a critical gap. The US now races to replenish vulnerable aircraft. This pivot complicates the shift toward cheaper drones for a potential Taiwan conflict. General Atomics is reviving its dormant MQ-9A Reaper production line after heavy Iran war losses, exposing a strategic bind as the US races to replenish a vulnerable workhorse while pivoting toward cheaper, mass-produced drones for a potential Taiwan conflict.
-
-### [UN peacekeeping chief presses for aid access as $1.9 billion appeal launches](https://news.un.org/feed/view/en/story/2026/12/1169023)
-*UN News* - Dec 17, 17:30 IST (iso: 2026-12-17T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/14-12-2026-UNMISS-Jean-Pierre-Lacroix.jpg/image560x340cropped.jpg -->
-
-The UN peacekeeping chief urged South Sudan to allow safe humanitarian access as the organization launched a $1.9 billion appeal for 2027. New data indicates a sharp rise in violence against civilians. The request emphasizes unimpeded aid delivery to affected populations. The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.
-
-### [From Golan to Gaza, Middle East remains on edge](https://news.un.org/feed/view/en/story/2026/12/1169019)
-*UN News* - Dec 17, 17:30 IST (iso: 2026-12-17T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-03.jpg/image560x340cropped.jpg -->
-
-The UN Security Council meets to discuss the force monitoring the Israel-Syria ceasefire. The session follows an Israeli strike that killed four peacekeepers in the Golan. Members will also address Israel’s occupation of Palestinian territory. Families in Gaza currently shelter in flooded tents while settler violence continues in the West Bank. A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974.
-
-### [Israel’s New Government: A Sigh of Relief and Then What?](https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what)
-*International Crisis Group* - Dec 12, 02:14 IST (iso: 2026-12-11T20:44:00+00:00)
-<!-- image: https://images.pexels.com/photos/41727981/pexels-photo-41727981.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-The incoming Israeli government faces pressure to reset policy toward Palestinians. Outside powers should define their expectations clearly. They must state consequences if Israel refuses to change course. This approach aims to prevent further escalation in the region. The incoming Israeli government will hope for breathing room as it assumes office. As outside powers welcome it, they should not wait before pressing it to reset Israeli policy toward the Palestinians.
-
-### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
-*International Crisis Group* - Dec 11, 05:30 IST (iso: 2026-12-11T00:00:00+00:00)
-<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Crisis Group’s On Our Radar highlights global conflicts and crises. Field experts explain why specific hotspots matter. The weekly scan covers under-reported trends and major developments. It provides context on what should be done in each situation. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
-
----
-
-## Americas
-
-### [How did a doctor banned from practicing medicine in Canada get licensed in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)
-*The Guardian* - Dec 20, 19:39 IST (iso: 2026-12-20T14:09:17+00:00)
-<!-- image: https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443 -->
-
-Viliam Makis lost his Canadian medical license in 2019. He now holds an active Florida license despite being banned from using the title in Alberta. Florida Surgeon General Joseph Ladapo publicly supports his research. Makis recommends industrial bleach for treating diseases. And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta.
-
-### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
-*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
-
-The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
-
----
-
-## Europe & Russia
-
-### [Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions](https://www.rferl.org/a/ukraine-crimea-bridge-russia-strikes/33924407.html)
-*Radio Free Europe / Liberty* - Dec 20, 16:42 IST (iso: 2026-12-20T11:12:44+00:00)
-<!-- image: https://gdb.rferl.org/2a10d3be-9265-44b8-93b9-4ce9661e045a_w1200_h630.jpg -->
-
-Ukrainian strikes hit the Crimean Bridge, suspending rail traffic. President Zelenskyy reported that Russian missile and drone attacks killed four people. Sixty-five others were injured across Ukrainian regions in the past 24 hours. Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia as Ukrainian President Volodymyr Zelenskyy said Russian missile and drones strikes killed four people and injured 65 others in the past 24 hours.
-
-### [A Week After Serbian Factory Explosions, Residents Start Hard Work Of Rebuilding](https://www.rferl.org/a/serbia-baric-explosives-factory-blast-homes/33924184.html)
-*Radio Free Europe / Liberty* - Dec 20, 03:43 IST (iso: 2026-12-19T22:13:11+00:00)
-<!-- image: https://gdb.rferl.org/50d9de08-026a-4160-f589-08df5c40fe43_w1200_h630.jpg -->
-
-Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
-
-### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
-*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg -->
-
-UN human rights chief Volker Türk urged enforceable global rules for AI agents in Geneva. He stated that tech companies and governments must respond to citizen concerns. Citizens are increasingly using protests and litigation to address AI risks. Türk emphasized the duty of institutions to listen and act. As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.
-
----
-
-## World
-
-### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
-*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
-
-A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
+Ugandan forces cleared jihadist fighters from eastern Democratic Republic of Congo last week. Their advance Ugandan troops have ousted jihadists from parts of the eastern Democratic Republic of Congo. But their expedition may be overstepping its bounds. Working with Kinshasa and UN peacekeepers, Kampala should refocus on finding ways out of a war it likely cannot win by force alone.
 
 ---
 
 ## Asia-Pacific
+
+### [8 weeks' jail for hotpot waiter who repeatedly filmed women in toilet at Bugis mall](https://www.channelnewsasia.com/singapore/8-weeks-jail-hotpot-waiter-who-repeatedly-filmed-women-in-toilet-bugis-mall-6729996)
+*Channel News Asia* - Dec 21, 19:36 IST (iso: 2026-12-21T14:06:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--ksH5tiBX--/c_crop,h_720,w_1280,x_0,y_13/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/tdy/image/2024/07/04/20200506_ili_state_courts.jpeg?itok=g_ZxQEbA -->
+
+Soh Guan Wei received an eight-week jail sentence for filming women in a Bugis mall toilet. The 34-year-old waiter claimed he used the female facility because the male one was dirty. A cleaner had previously permitted his access after midnight if he checked for occupants first. Soh Guan Wei, 34, said he used the female toilet because the male toilet was dirty.
 
 ### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
 *The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
@@ -148,17 +112,59 @@ Bank Indonesia raised interest rates for the second consecutive month to defend 
 
 UNICEF warned on 18 December that funding cuts will close health centres across Afghanistan, increasing child mortality. The agency said a record one million children received treatment for acute malnutrition this year, but the closures will reverse gains and leave many without care. More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.
 
-### [Hong Kong twin education shocks reveal region-wide tech-risk gap](https://asiatimes.com/2026/12/hong-kong-twin-education-shocks-reveal-region-wide-tech-risk-gap/)
-*Asia Times* - Dec 17, 19:34 IST (iso: 2026-12-17T14:04:48+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/41dce50e-fb00-4718-af1f-73696f4fd3cd_4dd72603-copy-scaled.jpg -->
+---
 
-Hong Kong’s education sector faced two major institutional shocks within seventy-two hours. A cyberattack exposed student records across roughly 50 schools on the eClass platform. Simultaneously, the city’s leading university had to account for significant financial irregularities. Both incidents highlight a systemic gap in regional tech risk management. In the span of seventy-two hours this week, Hong Kong’s education sector was subjected to two separate institutional shocks that point to the same underlying systemic defect.
+## Europe & Russia
 
-### [Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback](https://www.crisisgroup.org/cmt/asia-pacific/bangladesh/steering-bangladesh-collision-course-sheikh-hasina-seeks-comeback)
-*International Crisis Group* - Dec 11, 05:30 IST (iso: 2026-12-11T00:00:00+00:00)
-<!-- image: https://images.pexels.com/photos/5371147/pexels-photo-5371147.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+### [Azerbaijani Journalist Natiq Cavadli Dies In Jail](https://www.rferl.org/a/azerbaijani-journalist-dies-in-prison/33924995.html)
+*Radio Free Europe / Liberty* - Dec 21, 17:52 IST (iso: 2026-12-21T12:22:05+00:00)
+<!-- image: https://gdb.rferl.org/03570000-0aff-0242-d61c-08dabe64c674_cx0_cy8_cw0_w1200_h630.jpg -->
 
-Sheikh Hasina vowed to return to Bangladesh from exile. Her pledge is mobilising supporters and sparking violence. Analysts suggest her party should cancel the campaign. The government should restore order without resorting to mass arrests. Former premier Sheikh Hasina has vowed to return to Bangladesh from exile. Her party should call off its ill-advised campaign, and the government should restore order while avoiding mass arrests.
+Azerbaijani journalist Natiq Cavadli died on December 21 at the Baku Pretrial Detention Center. His defense team confirmed the death. Cavadli was detained in connection with the Meydan TV case. The media outlet was known for its critical coverage of government policies in the region. Azerbaijani journalist Natiq Cavadli, detained in connection with the case of Meydan TV, a media outlet known for its critical coverage of government policies, died on December 21 at the Baku Pretrial Detention Center, according to his defense team.
+
+### [Zelenskyy Announces New Western Support As Ukraine Hits Putin's Crimea Bridge Again](https://www.rferl.org/a/ukraine-zelenskyy-iras-germany-eu-canada-defense-funds/33924580.html)
+*Radio Free Europe / Liberty* - Dec 21, 04:32 IST (iso: 2026-12-20T23:02:20+00:00)
+<!-- image: https://gdb.rferl.org/9f71941a-c739-4f68-8990-2ebf4a86666e_w1200_h630.jpg -->
+
+Ukrainian missiles damaged the Crimea Bridge, disrupting rail links between the occupied peninsula and mainland Russia. Repair crews struggled to restore service before a planned Christmas cease-fire. The strike complicates logistics for Russian forces in the region. Russian crews struggled to restore rail service to the Crimea Bridge linking the occupied Black Sea peninsula directly to mainland Russia, after Ukrainian missiles damaged the span days before a Christmas cease-fire is set to take hold.
+
+### [Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions](https://www.rferl.org/a/ukraine-crimea-bridge-russia-strikes/33924407.html)
+*Radio Free Europe / Liberty* - Dec 20, 16:42 IST (iso: 2026-12-20T11:12:44+00:00)
+<!-- image: https://gdb.rferl.org/2a10d3be-9265-44b8-93b9-4ce9661e045a_w1200_h630.jpg -->
+
+Ukrainian strikes hit the Crimean Bridge, suspending rail traffic. President Zelenskyy reported that Russian missile and drone attacks killed four people. Sixty-five others were injured across Ukrainian regions in the past 24 hours. Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia as Ukrainian President Volodymyr Zelenskyy said Russian missile and drones strikes killed four people and injured 65 others in the past 24 hours.
+
+### [A Week After Serbian Factory Explosions, Residents Start Hard Work Of Rebuilding](https://www.rferl.org/a/serbia-baric-explosives-factory-blast-homes/33924184.html)
+*Radio Free Europe / Liberty* - Dec 20, 03:43 IST (iso: 2026-12-19T22:13:11+00:00)
+<!-- image: https://gdb.rferl.org/50d9de08-026a-4160-f589-08df5c40fe43_w1200_h630.jpg -->
+
+Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
+
+---
+
+## Americas
+
+### [How did a doctor banned from practicing medicine in Canada get licensed in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)
+*The Guardian* - Dec 20, 19:39 IST (iso: 2026-12-20T14:09:17+00:00)
+<!-- image: https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443 -->
+
+Viliam Makis lost his Canadian medical license in 2019. He now holds an active Florida license despite being banned from using the title in Alberta. Florida Surgeon General Joseph Ladapo publicly supports his research. Makis recommends industrial bleach for treating diseases. And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta.
+
+### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
+*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
+
+The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
+
+---
+
+## World
+
+### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
+*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
+
+A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
 
 ---
 
@@ -169,12 +175,6 @@ Sheikh Hasina vowed to return to Bangladesh from exile. Her pledge is mobilising
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image770x420cropped.jpg -->
 
 Secretary-General António Guterres urged Member States to sustain United Nations reform efforts. He warned that the organization cannot allow successive crises to dictate its future as he presents his final progress report. As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.
-
-### [Over 30,000 displaced in two weeks as violence grips the capital](https://news.un.org/feed/view/en/story/2026/12/1169018)
-*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg -->
-
-Gang violence and security operations in Port-au-Prince displaced over 30,000 people since 30 November. UN figures show thousands remain stranded in Carrefour. An anti-gang campaign there killed nearly 300 people in nine days. The crisis continues to escalate across the capital region. More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.
 
 ---
 
