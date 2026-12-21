@@ -1,10 +1,120 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 21, 2026 21:53 IST
+**अपडेट:** December 22, 2026 04:50 IST
+
+---
+
+## दुनिया
+
+### ['बेटा फिर से खेल पाएगा, इसी आस में हैं': बस हादसे ने उजाड़े सपने-परिवार, 8 की मौत 36 घायल; हिरासत](https://www.amarujala.com/delhi/delhi-sangam-vihar-bus-accident-shatters-dreams-and-families-8-dead-36-injured-driver-in-custody-2026-12-22)
+*Amar Ujala Breaking* - Dec 22, 12:52 IST (iso: 2026-12-22T07:22:01+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/sagama-vahara-bsa-hathasa_61ffe7b2a8aaddacf8fc7aac7e04fb34.jpeg?w=1200&dpr=1.0 -->
+
+संगम विहार में डीटीसी बस की टक्कर से 14 वर्षीय मोहम्मद वारिस गंभीर रूप से घायल हुआ। उसका फुटबॉल खेलने का सपना टूट गया। परिवार अब उसकी रिकवरी की उम्मीद में है। संगम विहार में सोमवार दोपहर को हुई एक भीषण सड़क दुर्घटना में 14 वर्षीय मोहम्मद वारिस गंभीर रूप से घायल हो गया है, जो फुटबॉल खिलाड़ी बनने का सपना देखता था।
+
+### [लक्षद्वीप में खाने-पीने के सामान की कमी, सरकार पर साधा निशाना; प्रशासन ने क्या कहा?](https://www.amarujala.com/india-news/rahul-seeks-immediate-withdrawal-of-cargo-restrictions-in-lakshadweep-2026-12-22)
+*Amar Ujala Breaking* - Dec 22, 12:11 IST (iso: 2026-12-22T06:41:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/16/rahal-gathha_6874ae6d9a9ebc6878ecdbcfb8aecfd7.jpeg?w=1200&dpr=1.0 -->
+
+राहुल गांधी ने लक्षद्वीप में खाद्य पदार्थों की कमी का आरोप लगाया। उन्होंने केंद्र सरकार पर निशाना साधा। प्रशासन ने इस दावे पर जवाब दिया। राहुल गांधी का दावा: लक्षद्वीप में खाने-पीने के सामान की कमी, सरकार पर साधा निशाना; प्रशासन ने क्या कहा?
+
+### [77 वर्ष की उम्र में 3,000 मीटर से की स्काई डाइविंग, सेना प्रमुख ने किया सम्मानित](https://www.amarujala.com/india-news/indian-army-chief-awarded-opn-kalyan-for-sky-diving-from-3000-meter-at-77-years-age-2026-12-22)
+*Amar Ujala National* - Dec 22, 03:59 IST (iso: 2026-12-21T22:29:29+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/indian-army_76806c5e0d066b8f7160d05e17ef4661.jpeg?w=1200&dpr=1.0 -->
+
+77 वर्षीय व्यक्ति ने 3,000 मीटर की ऊंचाई से स्काई डाइविंग की। सेना प्रमुख ने इस उपलब्धि के लिए उन्हें सम्मानित किया। जज्बे की मिसाल: 77 वर्ष की उम्र में 3,000 मीटर से की स्काई डाइविंग, सेना प्रमुख ने किया सम्मानित।
+
+### [जस्टिस अश्वनी मिश्रा और जस्टिस केएम नटराज आज लेंगे शपथ, सुप्रीम कोर्ट में हो जाएंगे 38 जज](https://www.amarujala.com/india-news/today-news-updates-supreme-court-judges-oath-pm-modi-politics-2026-12-22)
+*Amar Ujala National* - Dec 22, 03:54 IST (iso: 2026-12-21T22:24:39+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/news-updates_ca1de28b7fdaaf42869b1b4c85518d48.jpeg?w=1200&dpr=1.0 -->
+
+जस्टिस अश्वनी मिश्रा और जस्टिस केएम नटराज ने आज शपथ ली। सुप्रीम कोर्ट में जजों की संख्या 38 हो गई। यह नियुक्ति न्यायिक क्षमता को बढ़ाती है। न्यूज अपडेट्स: जस्टिस अश्वनी मिश्रा और जस्टिस केएम नटराज आज लेंगे शपथ, सुप्रीम कोर्ट में हो जाएंगे 38 जज।
+
+### [सुप्रीम कोर्ट ने कहा- तीन माह में सड़क सुरक्षा नियम बनाएं, लागू नहीं तो मुख्य सचिव होंगे तलब](https://www.amarujala.com/india-news/supreme-court-sets-3-month-deadline-for-road-safety-rules-warns-chief-secretaries-over-non-compliance-2026-12-22)
+*Amar Ujala National* - Dec 22, 03:48 IST (iso: 2026-12-21T22:18:08+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/17/supreme-court_3224cf4a0f06aabfbf5ad89ff4906d93.jpeg?w=1200&dpr=1.0 -->
+
+सुप्रीम कोर्ट ने तीन माह में सड़क सुरक्षा नियम बनाने का आदेश दिया। असफलता पर मुख्य सचिव को तलब किया जाएगा। देश में रोजाना 506 लोग सड़क हादसों में मरते हैं। हर रोज 506 मौतें: सुप्रीम कोर्ट ने कहा- तीन माह में सड़क सुरक्षा नियम बनाएं, लागू नहीं तो मुख्य सचिव होंगे तलब।
+
+### [गुजरात से 48 वर्षीय आरोपी गिरफ्तार, 36 शव अस्पताल भेजे गए; खदान के अंदर अब भी तलाश जारी](https://www.amarujala.com/india-news/asansol-mine-accident-accused-naveen-tulsian-arrested-in-gujarat-s-navsari-2026-12-22)
+*Amar Ujala Breaking* - Dec 22, 02:32 IST (iso: 2026-12-21T21:02:29+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/naveen-tulsian_7dec0f8f6e4b5e957c6adfc8ae63119e.jpeg?w=1200&dpr=1.0 -->
+
+आसनसोल खदान हादसे में 36 शव अस्पताल भेजे गए। गुजरात से 48 वर्षीय आरोपी को गिरफ्तार किया गया। खदान के अंदर तलाश जारी है। आसनसोल हादसा: गुजरात से 48 वर्षीय आरोपी गिरफ्तार, 36 शव अस्पताल भेजे गए; खदान के अंदर अब भी तलाश जारी।
+
+### [कन्नड़ पहचान को मिलेगी कानूनी सुरक्षा, विधानसभा पर फहराएगा राज्य का झंडा](https://www.amarujala.com/india-news/karnataka-legislature-passes-two-bills-to-protect-kannada-identity-cultural-symbols-2026-12-22)
+*Amar Ujala National* - Dec 22, 01:45 IST (iso: 2026-12-21T20:15:19+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/08/21/karnataka-legislative-assembly-cm-siddaramaiah-karnataka-deputy-cm-dk-shivakumar-home-minister-g_d291bafaa93050b2b9df9012c50efa93.jpeg?w=1200&dpr=1.0 -->
+
+कर्नाटक विधानसभा ने कन्नड़ पहचान की कानूनी सुरक्षा और विधानसभा पर राज्य झंडे के लिए दो विधेयक पारित किए। इससे भाषाई पहचान को संवैधानिक स्तर की गारंटी मिलेगी। राज्य प्रतीकों का प्रदर्शन अब कानूनी रूप से अनिवार्य होगा। कर्नाटक में दो विधेयक पारित: कन्नड़ पहचान को मिलेगी कानूनी सुरक्षा, विधानसभा पर फहराएगा राज्य का झंडा।
+
+### [अलगाववादी परिवारों की महिलाएं मुख्यधारा से जुड़ें, कश्मीरी पंडितों से भी सुलह की वकालत](https://www.amarujala.com/jammu-and-kashmir/srinagar/mehbooba-mufti-appeal-women-from-separatist-families-should-join-mainstream-also-advocates-for-reconciliation-2026-12-22)
+*Amar Ujala Breaking* - Dec 22, 01:33 IST (iso: 2026-12-21T20:03:24+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/mahabb-mafata-padapa-paramakha_8f4ba9f165d0e3d96a606fed87487627.jpeg?w=1200&dpr=1.0 -->
+
+महबूबा मुफ्ती ने पूर्व अलगाववादी नेताओं के परिवारों को मुख्यधारा में लौटने की सलाह दी। उन्होंने कश्मीरी पंडितों से सुलह की भी वकालत की। गिलानी परिवार के विधायक रहने के बावजूद झेलने वाले कष्ट का जिक्र किया गया। महबूबा ने पूर्व अलगाववादी नेता सैयद अली शाह गिलानी और अन्य नेताओं के परिवारों का जिक्र करते हुए कहा कि लंबे समय तक विधानसभा में रहने के बावजूद गिलानी के परिवार को भी काफी कष्ट झेलना पड़ा।
+
+### [कैसे टूटेगा संसद में बना गतिरोध? सरकार जल्द बुला सकती है सभी दलों के फ्लोर लीडर्स के साथ बैठक](https://www.abplive.com/news/india/government-may-call-all-party-floor-leaders-meeting-to-break-deadlock-in-parliament-3230045)
+*ABP Live (India)* - Dec 21, 18:04 IST (iso: 2026-12-21T12:34:21+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/394b983c18c12e436b98ab25cfd9dc061797856330555120_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+संसद के शीतकालीन सत्र में बने गतिरोध को दूर करने के लिए सरकार पहल कर रही है। सरकार जल्द सभी दलों के फ्लोर लीडर्स के साथ बैठक बुला सकती है। विपक्ष आदिवासी अधिकार, एसआईआर और आसनसोल कोल ब्लॉक हादसे पर चर्चा चाहता है। सरकार इन मुद्दों पर संसद में चर्चा के लिए तैयार है। शीतकालीन सत्र के दौरान संसद में बने गतिरोध को दूर करने के लिए सरकार पहल करने जा रही है.
+
+---
+
+## एशिया-प्रशांत
+
+### [भारत की पाकिस्तान को दो टूक: 'अपनी नाकामी का दोष दूसरों पर मढ़ना बंद करें', बलूचिस्तान पर भी घेरा](https://www.amarujala.com/india-news/mea-statement-on-baseless-allegations-made-by-pakistan-2026-12-22)
+*Amar Ujala Breaking* - Dec 22, 12:33 IST (iso: 2026-12-22T07:03:27+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/07/17/randhir-jaiswal_24fbe3b819276a50401d613f09cc74c6.jpeg?w=1200&dpr=1.0 -->
+
+भारत ने पाकिस्तान से अपनी नाकामी का दोष दूसरों पर डालना बंद करने को कहा। बलूचिस्तान के मुद्दे पर भी नई दिल्ली ने कड़ी प्रतिक्रिया दी। भारत की पाकिस्तान को दो टूक: 'अपनी नाकामी का दोष दूसरों पर मढ़ना बंद करें', बलूचिस्तान पर भी घेरा; क्या कहा?
+
+### [मुंबई में मछली विक्रेताओं का प्रदर्शन: पुलिस ने हिरासत में लिए प्रदर्शनकारी, आदित्य ठाकरे का सरकार](https://www.amarujala.com/india-news/mumbai-police-detain-fish-vendors-protesting-bmc-relocation-order-at-chhatrapati-shivaji-maharaj-market-2026-12-22)
+*Amar Ujala National* - Dec 22, 03:22 IST (iso: 2026-12-21T21:52:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/aathataya-thakara_3925f2c68cea5eecac2147d89c0b1689.jpeg?w=1200&dpr=1.0 -->
+
+मुंबई में मछली विक्रेताओं के प्रदर्शन के दौरान पुलिस ने कई लोगों को हिरासत में लिया। आदित्य ठाकरे ने सरकार पर हमला किया। यह घटना स्थानीय राजनीति को प्रभावित करती है। मुंबई में मछली विक्रेताओं का प्रदर्शन: पुलिस ने हिरासत में लिए प्रदर्शनकारी, आदित्य ठाकरे का सरकार पर हमला।
+
+### [चीन का समर्थन और अमेरिका को बदनाम करने का आरोप, नौ अधिकारियों पर ट्रंप प्रशासन ने क्या कार्रवाई की?](https://www.amarujala.com/world/us-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests-2026-12-22)
+*Amar Ujala World* - Dec 22, 01:56 IST (iso: 2026-12-21T20:26:31+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/01/04/marco-rubio-says-us-wont-govern-venezuela-but-will-press-for-changes-through-oil-blockade_8e8d72524450eb0da6c29361a9c51ac7.jpeg?w=1200&dpr=1.0 -->
+
+ट्रंप प्रशासन ने नौ अधिकारियों पर कार्रवाई की। उन्हें चीन का समर्थन करने का आरोप लगाया गया। अमेरिका की छवि को बदनाम करने का भी आरोप है। यूएसए: चीन का समर्थन और अमेरिका को बदनाम करने का आरोप, ट्रंप प्रशासन ने क्या कार्रवाई की? चीन का समर्थन और अमेरिका को बदनाम करने का आरोप, नौ अधिकारियों पर ट्रंप प्रशासन ने क्या कार्रवाई की?
+
+### [‘शेख हसीना से कहीं ज्यादा अहम भारत के साथ रिश्ते’, अचानक बदले बांग्लादेश के सुर, तारिक रहमान के](https://hindi.news18.com/world/south-asia-bangladesh-says-ties-with-india-bigger-than-sheikh-hasina-ahead-of-tarique-rahman-visit-buzz-11075163.html)
+*News18 Hindi (World)* - Dec 22, 00:00 IST (iso: 2026-12-21T18:30:07+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/India-Bangladesh-relations-2026-12-5687c3ccddaf80e1313ca4421798fd07-1200x800.jpg -->
+
+बांग्लादेश की विदेश राज्य मंत्री शमा ओबैद इस्लाम ने कहा कि भारत के साथ रिश्ते किसी एक नेता से नहीं बंधे। तारिक रहमान के भारत दौरे की तारीख अभी तय नहीं हुई है। 1996 के गंगा जल समझौते की मियाद खत्म होने पर नई बातचीत चल रही है। बांग्लादेश की विदेश राज्य मंत्री शमा ओबैद इस्लाम ने साफ कह दिया है कि भारत के साथ रिश्ते शेख हसीना या अवामी लीग से कहीं बड़े हैं.
+
+### [कौन है ये महिया माही जिससे डर गए तारिक रहमान, शेख हसीना से है खास कनेक्शन, हुईं गिरफ्तार](https://hindi.news18.com/world/south-asia-bangladeshi-actress-mahiya-mahi-arrested-in-dhaka-amid-sheikh-hasina-return-row-and-tarique-rahman-tensions-photogallery-11074838.html)
+*News18 Hindi (World)* - Dec 21, 20:23 IST (iso: 2026-12-21T14:53:06+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Bangladeshi-Actress-Mahiya-Mahi-2026-12-1a40a7ebe5b26db40631b1a7f6224104-1200x800.jpg -->
+
+बांग्लादेश में अवामी लीग से जुड़ी एक्ट्रेस माहिया माही को ढाका से गिरफ्तार किया गया। उन्हें खुफिया इनपुट पर पकड़ा गया। सरकार का डर है कि उनके समर्थक सड़कों पर बड़ा आंदोलन छेड़ सकते हैं। बांग्लादेश की मशहूर एक्ट्रेस और अवामी लीग से जुड़ी नेता माहिया माही हिरासत में ली गई हैं. उन्हें खुफिया इनपुट पर ढाका के उत्तरा से पकड़ा गया.
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
+
+### [ब्रिटेन में धोखाधड़ी में तीन भारतीयों को सजा; अबू धाबी के मंदिर पहुंचे कैप्टन स्मित मच्छार](https://www.amarujala.com/world/today-world-news-donald-trump-usa-online-fraud-britain-2026-12-22)
+*Amar Ujala World* - Dec 22, 04:20 IST (iso: 2026-12-21T22:50:40+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+
+ब्रिटेन में धोखाधड़ी के मामले में तीन भारतीय नागरिकों को सजा सुनाई गई। इसी दौरान स्मित मच्छार अबू धाबी के मंदिर पहुंचे। दुनिया की खबरें: ब्रिटेन में धोखाधड़ी में तीन भारतीयों को सजा; अबू धाबी के मंदिर पहुंचे कैप्टन स्मित मच्छार।
+
+### [‘अपनी फौज को रोको वरना...’, चीन ने अमेरिका को दी धमकी, क्यूबा को बचाने जंग में कूदा!](https://hindi.news18.com/world/america-china-warns-america-over-cuba-after-trump-hints-at-dramatic-move-before-3-january-on-havana-11075064.html)
+*News18 Hindi (World)* - Dec 21, 23:05 IST (iso: 2026-12-21T17:35:36+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/China-Warns-America-Over-Cuba-2026-12-c3b6e20ae8bcdc14b73e2027036a218e-1200x800.jpg -->
+
+चीन ने अमेरिका को क्यूबा के खिलाफ सैन्य कार्रवाई, नाकेबंदी या दखल को तुरंत रोकने की सख्त चेतावनी दी। हवाना ने हमलावरों को धरती पर नर्क की धमकी दी। 2026 की शुरुआत से क्यूबा पर प्रतिबंध लग चुके हैं। ईरान जंग के बीच अब अमेरिका के निशाने पर क्यूबा दिख रहा है. 3 जनवरी से पहले किसी बड़े अटैक का डर है.
+
+### [UAE में भयानक सड़क हादसा, बस-ट्रक की टक्कर में बिछ गई 12 लाशें, मरने वालों में कई भारतीय](https://hindi.news18.com/world/middle-east-sharjah-bus-truck-accident-12-killed-31-injured-on-emirates-road-indian-workers-among-dead-in-uae-3rd-crash-in-40-days-11075030.html)
+*News18 Hindi (World)* - Dec 21, 22:09 IST (iso: 2026-12-21T16:39:27+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/UAE-Accident-2026-12-87f554f9e6a3ce99f056be747efffa73-1200x800.jpg -->
+
+शारजाह के एमिरेट्स रोड पर ट्रक और बस की टक्कर में 12 लोगों की मौत हो गई। दुबई के भारतीय दूतावास ने मृतकों में कई भारतीय कामगारों की पुष्टि की। पिछले 40 दिनों में यूनिक में यह तीसरा बड़ा हादसा है। UAE के शारजाह में एक बड़ा सड़क हादसा हो गया, एमिरेट्स रोड पर एक ट्रक अपनी लेन से भटककर बस से जा भिड़ा.
 
 ### [5.4 तीव्रता के भूकंप से हिली धरती, तुर्की में खड़ी कारें डोलने लगीं, तगड़े आफ्टर शॉक के बाद सड़कों](https://hindi.news18.com/world/middle-east-5-point-7-magnitude-earthquake-strikes-turkey-van-province-cars-sway-panic-on-streets-as-tremor-aftershocks-hit-11074896.html)
 *News18 Hindi (World)* - Dec 21, 21:47 IST (iso: 2026-12-21T16:17:26+00:00)
@@ -48,70 +158,6 @@
 
 पूर्व रक्षा मंत्री इजरायल काट्ज ने नए प्रधानमंत्री गादी आइजेनकोट को चेतावनी दी। काट्ज ने कहा कि ईरान के खिलाफ कड़ा रुख न अपनाने पर अमेरिका-ईरान के बीच खराब समझौता हो सकता है। यह समझौता इजरायल के अस्तित्व के लिए बड़ा खतरा बनेगा। यह टिप्पणी ट्रंप के साथ बैठक से पहले आई। US Israel Iran War: डोनाल्ड ट्रंप के साथ होने वाली अहम बैठक से पहले इजरायल में अंदरूनी सियासी घमासान तेज हो गया है.
 
-### [30 मिनट की फोन कॉल के बाद ट्रंप और आइजनकोट का आमना-सामना, मिडिल-ईस्ट में बदल जाएगी अमेरिका-इजरायल](https://hindi.news18.com/world/middle-east-first-time-gadi-eisenkot-donald-trump-face-to-face-meeting-us-israel-strategy-change-in-middle-east-11074490.html)
-*News18 Hindi (World)* - Dec 21, 17:36 IST (iso: 2026-12-21T12:06:04+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Gadi-Eisenkot-Donald-Trump-2026-12-2a9aaf6a3f175fc02070edc624b2cd08-1200x800.jpg -->
-
-इजरायल के नए प्रधानमंत्री गादी आइजनकोट 22 दिसंबर को फ्लोरिडा में डोनाल्ड ट्रंप से मिलेंगे। व्हाइट हाउस शेड्यूल के अनुसार यह बैठक शाम पांच बजे होगी और आइजनकोट उसी रात लौट आएंगे। Israel PM Meet Donald Trump: इजरायल के नए पीएम गादी आइजनकोट 22 दिसंबर को फ्लोरिडा के मार-ए-लागो रिसॉर्ट में अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप से मुलाकात करेंगे. व्हाइट हाउस द्वारा जारी शेड्यूल के मुताबिक, यह अहम बैठक स्थानीय समयानुसार शाम 5 बजे तय की गई है.
-
----
-
-## एशिया-प्रशांत
-
-### [कौन है ये महिया माही जिससे डर गए तारिक रहमान, शेख हसीना से है खास कनेक्शन, हुईं गिरफ्तार](https://hindi.news18.com/world/south-asia-bangladeshi-actress-mahiya-mahi-arrested-in-dhaka-amid-sheikh-hasina-return-row-and-tarique-rahman-tensions-photogallery-11074838.html)
-*News18 Hindi (World)* - Dec 21, 20:23 IST (iso: 2026-12-21T14:53:06+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Bangladeshi-Actress-Mahiya-Mahi-2026-12-1a40a7ebe5b26db40631b1a7f6224104-1200x800.jpg -->
-
-बांग्लादेश में अवामी लीग से जुड़ी एक्ट्रेस माहिया माही को ढाका से गिरफ्तार किया गया। उन्हें खुफिया इनपुट पर पकड़ा गया। सरकार का डर है कि उनके समर्थक सड़कों पर बड़ा आंदोलन छेड़ सकते हैं। बांग्लादेश की मशहूर एक्ट्रेस और अवामी लीग से जुड़ी नेता माहिया माही हिरासत में ली गई हैं. उन्हें खुफिया इनपुट पर ढाका के उत्तरा से पकड़ा गया.
-
-### [गुजरात में गुरुद्वारा गिरने की धमक पंजाब तक! सिख दबाव से कैसे झुकी BJP सरकार?](https://www.abplive.com/news/india/gujarat-gurudwara-demolition-political-fire-in-punjab-election-pm-modi-aap-akal-takht-explained-3230042)
-*ABP Live (India)* - Dec 21, 17:50 IST (iso: 2026-12-21T12:20:43+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/71a5365dfbdf45787aac1161a5dc4f7517978555075571317_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-गुजरात सरकार ने विसनगर में 50 साल पुराने गुरुद्वारे को बुलडोजर से गिराने के बाद पंजाब की राजनीतिक दबाव में माफी मांगी। 8 दिसंबर को हुई यह घटना राष्ट्रीय राजनीति को प्रभावित करती दिखी। 2011 की जनगणना के मुताबिक, गुजरात में सिखों की आबादी करीब 58 हजार यानी 0.10% है. हालांकि, 8 दिसंबर 2026 को मेहसाणा जिले के विसनगर में करीब 50 साल पुराने गुरुद्वारे को बुलडोजर से गिराए जाने के बाद जो हुआ, उसने दिखा दिया कि भारत में किसी धार्मिक स्थल का अपमान सिर्फ उस इलाके की नहीं, पूरे देश की राजनीति की दिशा बदल सकता है.
-
-### [अब बलूचिस्तान से भागेगी कनाडाई कंपनी! 'फोर्स मेजर' नोटिस जारी, पाकिस्तान का ‘कंगाली में आटा गीला’](https://hindi.news18.com/world/pakistan-barrick-mining-invokes-force-majeure-at-pakistan-reko-diq-mine-after-attack-escalating-balochistan-crisis-and-afghan-clashes-11074392.html)
-*News18 Hindi (World)* - Dec 21, 17:48 IST (iso: 2026-12-21T12:18:53+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Canada-Company-Issue-Force-Measures-In-Baloochistan-Pakistan-2026-12-08993e034b7f1b8ad0fcc1162e40e9b9-1200x800.jpg -->
-
-बलूचिस्तान में 4 दिसंबर के आतंकी हमले के बाद कनाडा की बैरिक माइनिंग ने रेको डिक पर काम रोक दिया। कंपनी ने फोर्स मेजर नोटिस जारी कर पाकिस्तान के विदेशी निवेश को झटका दिया। बलूचिस्तान में 4 दिसंबर को एक बड़ा आतंकी हमला हुआ था, इसमें तीन विदेशियों समेत आठ लोगों की जान चली गई थी. इसके बाद कनाडा की कंपनी बैरिक माइनिंग ने रेको डिक प्रोजेक्ट पर काम रोक दिया है.
-
-### [‘सच कहूं तो…,’ जयशंकर ने ट्रेड डील को बताया ऐतिहासिक हैट्रिक तो बोले थरूर- अहम सवाल पर चुप क्यों?](https://www.abplive.com/news/india/jaishankar-trade-deal-historic-hattrick-shashi-tharoor-questions-india-us-deal-3230040)
-*ABP Live (India)* - Dec 21, 17:46 IST (iso: 2026-12-21T12:16:27+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/a3a225c8c2c56c2de83cb88d6875b7db1797855378490425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-विदेश मंत्री जयशंकर ने लोकसभा में भारत के हालिया व्यापार समझौतों को ऐतिहासिक हैट्रिक बताया। उन्होंने देश को वैश्विक केंद्र के रूप में उभरते हुए प्रस्तुत किया, जिस पर कांग्रेस ने सवाल उठाए। लोकसभा के शीतकालीन सत्र में विदेश मंत्री एस जयशंकर ने प्रधानमंत्री नरेंद्र मोदी की विदेश यात्राओं और भारत के दूसरे देशों के साथ हुए व्यापारिक समझौतों का ब्योरा दिया.
-
-### [3 साल में निपाह का एक भी मरीज नहीं बच पाया, बांग्लादेश से आई रिपोर्ट ने दुनिया भर के वैज्ञानिकों को](https://hindi.news18.com/world/south-asia-every-nipah-patient-dead-bangladesh-report-stunned-scientists-worldwide-11074370.html)
-*News18 Hindi (World)* - Dec 21, 17:16 IST (iso: 2026-12-21T11:46:33+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Nipah-Virus-2026-12-effe6fd04ffe0fbe128810170a118827-1200x800.jpg -->
-
-बांग्लादेश में निपाह वायरस का खतरा दुनिया में सबसे अधिक है। आईईडीसीआर के आंकड़ों के अनुसार, कुल 758 मामलों में से 348 केस यानी 46 फीसदी बांग्लादेश में दर्ज हुए हैं। इनमें 250 लोगों की मौत हो चुकी है। पिछले तीन वर्षों में देश में निपाह से संक्रमित किसी भी मरीज की जान बचाने में सफलता नहीं मिली है। Bangladesh Nipah Virus: बांग्लादेश पर अब निपाह वायरस का सबसे बड़ा खतरा मंडरा रहा है.
-
-### [शेख हसीना के गृह जिले में हालात बेहद खराब, 9 की मौत के बाद ढाका में भी बमबाजी; सरकार ने सेना को दी](https://www.patrika.com/world-news/bangladesh-violence-dhaka-bomb-attack-sheikh-hasina-home-district-21269377)
-*Patrika (World)* - Dec 21, 16:57 IST (iso: 2026-12-21T11:27:30+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Bangladesh-political-violence.webp -->
-
-बांग्लादेश में राजनीतिक हिंसा बढ़ गई है। शेख हसीना के गृह जिले गोपालगंज में हुई झड़पों में नौ लोगों की मौत और सौ से अधिक लोग घायल हुए। राजधानी ढाका में भी क्रूड और पेट्रोल बम फेंके गए। सरकार ने स्थिति को नियंत्रित करने के लिए सेना को तैनात करने का आदेश दिया है। Bangladesh Violence: बांग्लादेश में राजनीतिक तनाव अब हिंसक झड़पों में बदलता जा रहा है।
-
-### [पटौदी, कैफ, श्रीसंत... चुनावी मैदान में क्लीन बोल्ड हुए कई दिग्गज क्रिकेटर](https://www.abplive.com/news/india/mohammed-shami-rld-joining-up-assembly-elections-2027-cricketers-election-record-list-3229996)
-*ABP Live (India)* - Dec 21, 16:44 IST (iso: 2026-12-21T11:14:41+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/e97b07b03a15a05c2496f4d02bf0f1f01797851647937425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-भारतीय तेज गेंदबाज मोहम्मद शमी 23 दिसंबर को राष्ट्रीय लोकदल में शामिल हो सकते हैं। जयंत चौधरी उन्हें पश्चिमी उत्तर प्रदेश की किसी विधानसभा सीट से उम्मीदवार बना सकते हैं। अमरोहा से चुनाव लड़ने की भी चर्चा है। न शमी और न ही पार्टी ने इसकी आधिकारिक पुष्टि की है। भारतीय तेज गेंदबाज मोहम्मद शमी 23 दिसंबर को राष्ट्रीय लोकदल (RLD) में शामिल हो सकते हैं.
-
-### [एक ही अस्पताल में भर्ती थे 2 मरीज, फिर भी नहीं मिला संक्रमण का सुराग; चीन में मर्स वायरस की वापसी](https://www.patrika.com/world-news/china-mers-virus-cases-who-investigation-death-21269124)
-*Patrika (World)* - Dec 21, 15:59 IST (iso: 2026-12-21T10:29:17+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/MERS-Virus-China.webp -->
-
-चीन के शिनजियांग क्षेत्र में 11 वर्षों बाद MERS वायरस के तीन नए मामले सामने आए हैं। इनमें से एक 79 वर्षीय महिला की मौत हो चुकी है। तीनों मरीजों के बीच सीधा संक्रमण संबंध नहीं पाया गया। स्वास्थ्य अधिकारी अब स्रोत की तलाश में हैं। MERS Virus China: चीन में एक वायरस करीब 11 साल बाद फिर से अपने पैर पसारने की कोशिश कर रहा है।
-
-### [पाकिस्तानी क्रिकेटरों की देश में फजीहत, विदेशी खिलाड़ियों पर बरस रहा पैसा, कोच टिम पेन ने दी चेतावनी](https://hindi.news18.com/cricket/tim-paine-warns-about-heavy-salaries-of-foreign-players-in-psl-while-pakistani-cricketers-are-not-paid-enough-ws-l-11074242.html)
-*News18 Hindi (World)* - Dec 21, 15:48 IST (iso: 2026-12-21T10:18:19+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/pakistan-2026-11-e0ca9ef1694103bc20dd904fe610bff1-1200x800.jpg -->
-
-पाकिस्तान सुपर लीग में विदेशी खिलाड़ियों को मिलने वाली भारी रकम से स्थानीय क्रिकेटरों में असंतोष बढ़ रहा है। मुल्तान सुल्तांस के कोच टिम पेन ने इस वेतन अंतर पर चेतावनी दी है। उन्होंने कहा कि स्थानीय खिलाड़ी अब इस सवाल को उठा रहे हैं। पीएसएल में विदेशी खिलाड़ियों को मिलने वाली भारी रकम से पाकिस्तानी क्रिकेटरों में असंतोष बढ़ रहा है.
-
 ---
 
 ## अमेरिका
@@ -121,56 +167,6 @@
 <!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/c560a1b3ac148bda02d4ad34cca0eae61797859169589425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
 कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे ने प्रधानमंत्री नरेंद्र मोदी के 'नाराज फूफा' वाले बयान पर पलटवार किया। खरगे ने कहा कि मोदी का स्वभाव ही ऐसा है कि वे दूसरों पर तंज कसते हैं। उन्होंने आरोप लगाया कि विपक्ष ट्रेड डील पर जानकारी सुनने के लिए तैयार था, लेकिन मोदी ने इन मुद्दों पर चर्चा नहीं होने दी। प्रधानमंत्री नरेंद्र मोदी के 'नाराज फूफा' वाले बयान पर कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे ने पलटवार किया है.
-
-### [72 घंटों में तबाही मचाने आ रहे 3 तूफान, बाहर निकलना होगा खतरनाक, टॉर्च लाइट का इंतजाम कर लें](https://hindi.news18.com/world/america-72-hours-weather-alert-3-deadly-storms-blizzard-tornadoes-and-flash-floods-in-us-power-outages-expected-in-christmas-11074254.html)
-*News18 Hindi (World)* - Dec 21, 16:24 IST (iso: 2026-12-21T10:54:39+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/3-Storm-in-US-in-Christmas-Eve-2026-12-848227a55b0e66ceb45262044f1b2b7e-1200x800.jpg -->
-
-अमेरिका में अगले 72 घंटों में तीन अलग तूफानों का प्रकोप होने का अनुमान है। मिडवेस्ट में बर्फबारी, दक्षिण में टॉरनेडो और ईस्ट कोस्ट पर बाढ़ का खतरा बना हुआ है। वेस्ट कोस्ट पर पहले से ही लाखों घरों में बिजली की आपूर्ति बाधित है। 72 Hours Weather Alert: क्रिसमस पर घूमने-फिरने निकले लाखों लोगों के लिए अगले 72 घंटे बहुत भारी पड़ने वाले हैं.
-
----
-
-## दुनिया
-
-### [कैसे टूटेगा संसद में बना गतिरोध? सरकार जल्द बुला सकती है सभी दलों के फ्लोर लीडर्स के साथ बैठक](https://www.abplive.com/news/india/government-may-call-all-party-floor-leaders-meeting-to-break-deadlock-in-parliament-3230045)
-*ABP Live (India)* - Dec 21, 18:04 IST (iso: 2026-12-21T12:34:21+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/394b983c18c12e436b98ab25cfd9dc061797856330555120_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-संसद के शीतकालीन सत्र में बने गतिरोध को दूर करने के लिए सरकार पहल कर रही है। सरकार जल्द सभी दलों के फ्लोर लीडर्स के साथ बैठक बुला सकती है। विपक्ष आदिवासी अधिकार, एसआईआर और आसनसोल कोल ब्लॉक हादसे पर चर्चा चाहता है। सरकार इन मुद्दों पर संसद में चर्चा के लिए तैयार है। शीतकालीन सत्र के दौरान संसद में बने गतिरोध को दूर करने के लिए सरकार पहल करने जा रही है.
-
-### ['50 हजार जुर्माना, 6 महीने जेल...' राज्य के ध्वज का किया अपमान तो कर्नाटक में अब नहीं खैर](https://www.abplive.com/news/india/karnataka-assembly-passed-bill-providing-legal-recognition-protection-to-state-flag-emblem-and-song-3230030)
-*ABP Live (India)* - Dec 21, 17:32 IST (iso: 2026-12-21T12:02:37+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/b5551bb00f262884bcd658b10e2a1e4617978545102401368_original.png?impolicy=abp_cdn&imwidth=1200 -->
-
-कर्नाटक विधानसभा ने राज्य के झंडे और प्रतीकों की सुरक्षा के लिए बिल सर्वसम्मति से पास किया। अनुचित उपयोग पर 50 हजार रुपये जुर्माना और छह महीने तक जेल की सजा का प्रावधान है। कर्नाटक विधानसभा ने सोमवार को सर्वसम्मति से एक बिल पास किया है. जो राज्य के झंडे, आधिकारिक प्रतीक चिह्न और राज्य गान को कानूनी मान्यता और सुरक्षा प्रदान करता है.
-
-### ['आदिवासी के मुद्दे सुनने को तैयार नहीं सरकार', खरगे बोले- 'वे भीख नहीं मांग रहे'](https://www.abplive.com/news/india/mallikarjun-kharge-says-govt-not-want-to-listen-tribal-issues-parliament-winter-session-2026-3230032)
-*ABP Live (India)* - Dec 21, 17:32 IST (iso: 2026-12-21T12:02:32+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/006f56b496383bf5e8d3aa6c126432441797853973794708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे ने संसद में आदिवासी मुद्दों पर चर्चा की मांग को लेकर केंद्र पर निशाना साधा। उन्होंने कहा कि आदिवासी स्कूलों में शिक्षकों की कमी है और छात्रवृत्ि समय पर नहीं मिल रही। खरगे का कहना है कि आदिवासी समुदाय भीख नहीं मांग रहा, बल्कि अपनी मूलभूत समस्याओं का समाधान चाहता है। संसद के शीतकालीन सत्र के दौरान आदिवासी समुदाय से जुड़े मुद्दों पर चर्चा की मांग को लेकर कांग्रेस के राष्ट्रीय अध्यक्ष मल्लिकार्जुन खरगे ने केंद्र सरकार पर निशाना साधा.
-
-### ['...तो LoP को नहीं बोलने देंगे', राज्यसभा में जोरदार हंगामे के बीच गुस्से में जेपी नड्डा](https://www.abplive.com/news/india/parliament-winter-session-2026-jp-nadda-fire-lop-mallikarjun-kharge-will-not-be-allowed-to-speak-3230007)
-*ABP Live (India)* - Dec 21, 16:51 IST (iso: 2026-12-21T11:21:41+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/f967a33c80ee288c77afcd0a0023ceb31797851591237708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-कांग्रेस ने दावा किया कि केंद्रीय मंत्री जेपी नड्डा ने राज्यसभा में विपक्ष के नेता मल्लिकार्जुन खरगे को बोलने से रोकने की कोशिश की। नड्डा ने कहा कि खरगे या तो चुपचाप बैठकर बयान सुनें या उन्हें बोलने नहीं दिया जाएगा। कांग्रेस ने इस वीडियो को शेयर कर सरकार पर सदन में शोरगुल मचाने का आरोप लगाया। कांग्रेस ने राज्यसभा का एक क्लिप शेयर किया है, जिसमें पार्टी ने दावा किया कि केंद्रीय मंत्री जेपी नड्डा ने विपक्ष के नेता मल्लिकार्जुन खरगे को बोलने से रोकने की कोशिश की.
-
-### [यूसुफ पठान और कल्याण बनर्जी में लोकसभा में हुआ झगड़ा, TMC सांसद बोले- मेरी सीट बदल दो](https://www.abplive.com/news/india/kalyan-banerjee-yusuf-pathan-misbehaved-in-lok-sabha-3229981)
-*ABP Live (India)* - Dec 21, 16:09 IST (iso: 2026-12-21T10:39:15+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/660c5d9ceb602c402b6951b0bd7ee5cf1797849208245124_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-लोकसभा में तृणमूल कांग्रेस के सांसद कल्याण बनर्जी और यूसुफ पठान के बीच तीव्र बहस हुई। दोनों ने स्पीकर ओम बिरला से शिकायत दर्ज कराई। अन्य सांसदों को बीच बचाव के लिए आना पड़ा। पठान ने अपशब्दों का आरोप लगाया। तृणमूल कांग्रेस (टीएमसी) के सांसद कल्याण बनर्जी और पार्टी के बागी नेता यूसुफ पठान के बीच लोकसभा में सोमवार को जोरदार बहस हो गई.
-
----
-
-## यूरोप और रूस
-
-### [चीन में फिर MERS वायरस का कहर, एक की मौत, WHO ने क्या बताया?](https://www.abplive.com/news/world/china-mers-virus-outbreak-three-cases-one-death-who-investigation-3229942)
-*ABP Live (World)* - Dec 21, 15:10 IST (iso: 2026-12-21T09:40:58+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/320a69191121be188c0591023cfd4d561797847070750425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-चीन के शिनजियांग में MERS वायरस के तीन मामलों की पुष्टि हुई है। एक 79 वर्षीय महिला की मौत हो गई। विश्व स्वास्थ्य संगठन संक्रमण के फैलने के कारणों का आकलन कर रहा है। यह 11 वर्षों बाद चीन में इस वायरस की वापसी है। चीन के शिनजियांग क्षेत्र में मिडिल ईस्ट रेस्पिरेटरी सिंड्रोम (MERS) के तीन मामलों की पुष्टि हुई है.
 
 ---
 

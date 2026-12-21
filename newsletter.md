@@ -1,10 +1,56 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 21, 2026 21:53 IST
+**Updated:** December 22, 2026 04:50 IST
+
+---
+
+## Europe & Russia
+
+### [Greenland leader feared Venezuela-style Trump-ordered kidnapping](https://asiatimes.com/2026/12/greenland-leader-feared-venezuela-style-trump-ordered-kidnapping/)
+*Asia Times* - Dec 22, 00:00 IST (iso: 2026-12-21T18:30:46+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/P20260922DT-2103-copy-scaled.jpg -->
+
+Greenland's Prime Minister Jens-Frederik Nielsen stated his government feared a US-ordered kidnapping. This concern followed the January abduction of Venezuelan President Nicolás Maduro. Nielsen confirmed the administration developed specific contingency plans. The remarks appeared in a Danish Broadcasting Corporation interview. Greenland Prime Minister Jens-Frederik Nielsen revealed that his government seriously feared that US President Donald Trump would order his kidnapping in the wake of the US military’s abduction of Venezuelan President Nicolás Maduro in January.
+
+### [Azerbaijani Journalist Natiq Cavadli Dies In Jail](https://www.rferl.org/a/azerbaijani-journalist-dies-in-prison/33924995.html)
+*Radio Free Europe / Liberty* - Dec 21, 17:52 IST (iso: 2026-12-21T12:22:05+00:00)
+<!-- image: https://gdb.rferl.org/03570000-0aff-0242-d61c-08dabe64c674_cx0_cy8_cw0_w1200_h630.jpg -->
+
+Azerbaijani journalist Natiq Cavadli died on December 21 at the Baku Pretrial Detention Center. His defense team confirmed the death. Cavadli was detained in connection with the Meydan TV case. The media outlet was known for its critical coverage of government policies in the region. Azerbaijani journalist Natiq Cavadli, detained in connection with the case of Meydan TV, a media outlet known for its critical coverage of government policies, died on December 21 at the Baku Pretrial Detention Center, according to his defense team.
+
+### [Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China](https://news.un.org/feed/view/en/story/2026/12/1169043)
+*UN News* - Dec 21, 17:30 IST (iso: 2026-12-21T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image770x420cropped.jpg -->
+
+More than 10 people died in attacks on Zaporizhzhia over three days. Over 70 others were injured in the southeastern Ukrainian city. The UN aid coordination office reported the casualties on Monday. The strikes represent a significant escalation in local violence. More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.
+
+### [Zelenskyy Announces New Western Support As Ukraine Hits Putin's Crimea Bridge Again](https://www.rferl.org/a/ukraine-zelenskyy-iras-germany-eu-canada-defense-funds/33924580.html)
+*Radio Free Europe / Liberty* - Dec 21, 04:32 IST (iso: 2026-12-20T23:02:20+00:00)
+<!-- image: https://gdb.rferl.org/9f71941a-c739-4f68-8990-2ebf4a86666e_w1200_h630.jpg -->
+
+Ukrainian missiles damaged the Crimea Bridge, disrupting rail links between the occupied peninsula and mainland Russia. Repair crews struggled to restore service before a planned Christmas cease-fire. The strike complicates logistics for Russian forces in the region. Russian crews struggled to restore rail service to the Crimea Bridge linking the occupied Black Sea peninsula directly to mainland Russia, after Ukrainian missiles damaged the span days before a Christmas cease-fire is set to take hold.
+
+### [Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions](https://www.rferl.org/a/ukraine-crimea-bridge-russia-strikes/33924407.html)
+*Radio Free Europe / Liberty* - Dec 20, 16:42 IST (iso: 2026-12-20T11:12:44+00:00)
+<!-- image: https://gdb.rferl.org/2a10d3be-9265-44b8-93b9-4ce9661e045a_w1200_h630.jpg -->
+
+Ukrainian strikes hit the Crimean Bridge, suspending rail traffic. President Zelenskyy reported that Russian missile and drone attacks killed four people. Sixty-five others were injured across Ukrainian regions in the past 24 hours. Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia as Ukrainian President Volodymyr Zelenskyy said Russian missile and drones strikes killed four people and injured 65 others in the past 24 hours.
+
+### [A Week After Serbian Factory Explosions, Residents Start Hard Work Of Rebuilding](https://www.rferl.org/a/serbia-baric-explosives-factory-blast-homes/33924184.html)
+*Radio Free Europe / Liberty* - Dec 20, 03:43 IST (iso: 2026-12-19T22:13:11+00:00)
+<!-- image: https://gdb.rferl.org/50d9de08-026a-4160-f589-08df5c40fe43_w1200_h630.jpg -->
+
+Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
 
 ---
 
 ## Middle East & Africa
+
+### [Anglo American mine’s toxic spill into Chilean river creates environmental crisis](https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile)
+*The Guardian* - Dec 21, 22:02 IST (iso: 2026-12-21T16:32:03+00:00)
+<!-- image: https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba -->
+
+Anglo American halted discharges into a Chilean river after a toxic spill. The copper miner blamed high Andes snowmelt for the contamination. Engineers are working to stop further leaks into the waterway. The incident has created a growing environmental crisis in the region. Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterwayThe copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges fro.
 
 ### [Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast](https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece)
 *The Hindu (International)* - Dec 21, 21:39 IST (iso: 2026-12-21T16:09:18+00:00)
@@ -74,25 +120,19 @@ An 11-day-old baby died from extreme cold in Gaza on 10 December. The United Nat
 
 ### [Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave](https://news.un.org/feed/view/en/story/2026/12/1169034)
 *UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/13-05-2026-UNIFIL-Lebanon.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/13-05-2026-UNIFIL-Lebanon.jpg/image560x340cropped.jpg -->
 
 The Security Council voted on Friday to shape the final phase of the United Nations Interim Force in Lebanon mission. Peacekeepers will continue clearing explosives and supporting the Navy while leaving southern Lebanon over the coming year. Lebanon warned of a vacuum it must avoid. UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.
-
-### [Curbing the Risk of Ugandan Mission Creep in DR Congo](https://www.crisisgroup.org/rpt/africa/uganda-democratic-republic-congo/324-curbing-risk-ugandan-mission-creep-dr-congo)
-*International Crisis Group* - Dec 18, 16:38 IST (iso: 2026-12-18T11:08:00+00:00)
-<!-- image: https://images.pexels.com/photos/19348206/pexels-photo-19348206.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Ugandan forces cleared jihadist fighters from eastern Democratic Republic of Congo last week. Their advance Ugandan troops have ousted jihadists from parts of the eastern Democratic Republic of Congo. But their expedition may be overstepping its bounds. Working with Kinshasa and UN peacekeepers, Kampala should refocus on finding ways out of a war it likely cannot win by force alone.
 
 ---
 
 ## Asia-Pacific
 
-### [8 weeks' jail for hotpot waiter who repeatedly filmed women in toilet at Bugis mall](https://www.channelnewsasia.com/singapore/8-weeks-jail-hotpot-waiter-who-repeatedly-filmed-women-in-toilet-bugis-mall-6729996)
-*Channel News Asia* - Dec 21, 19:36 IST (iso: 2026-12-21T14:06:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--ksH5tiBX--/c_crop,h_720,w_1280,x_0,y_13/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/tdy/image/2024/07/04/20200506_ili_state_courts.jpeg?itok=g_ZxQEbA -->
+### [China’s Malan drone surge tests bid to offset US crewed air power](https://asiatimes.com/2026/12/chinas-malan-drone-surge-tests-bid-to-offset-us-crewed-air-power/)
+*Asia Times* - Dec 21, 19:27 IST (iso: 2026-12-21T13:57:29+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-15.27.09.jpeg -->
 
-Soh Guan Wei received an eight-week jail sentence for filming women in a Bugis mall toilet. The 34-year-old waiter claimed he used the female facility because the male one was dirty. A cleaner had previously permitted his access after midnight if he checked for occupants first. Soh Guan Wei, 34, said he used the female toilet because the male toilet was dirty.
+China is converting a 65-year-old airfield near Lop Nur into a drone testing site. Satellite imagery shows a 40-hectare expansion at the facility. The project aims to offset US crewed air power. The Wall Street Journal documented the development using recent satellite data. Satellite imagery from the edge of Xinjiang’s Taklamakan Desert shows China turning a 65-year-old airfield near Lop Nur into a sprawling proving ground for unmanned warfare, The Wall Street Journal (WSJ) reported this month.
 
 ### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
 *The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
@@ -105,40 +145,6 @@ The Guardian published US government records detailing RFK Jr’s 2019 trip to S
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/US-Federal-Reserve-US-Fed-US-Flag.jpg -->
 
 Bank Indonesia raised interest rates for the second consecutive month to defend the rupiah. The Federal Reserve’s hawkish stance strengthened the dollar, pushing the Indonesian currency to record lows. TOKYO – Bank Indonesia just raised rates for the second month running, and inflation isn’t the reason. The pressure is coming from Washington. The Federal Reserve’s hawkish turn has strengthened the dollar and squeezed emerging-market currencies, pushing the rupiah to record lows.
-
-### [‘More and more children are going to die’ as clinics close](https://news.un.org/feed/view/en/story/2026/12/1169027)
-*UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg -->
-
-UNICEF warned on 18 December that funding cuts will close health centres across Afghanistan, increasing child mortality. The agency said a record one million children received treatment for acute malnutrition this year, but the closures will reverse gains and leave many without care. More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.
-
----
-
-## Europe & Russia
-
-### [Azerbaijani Journalist Natiq Cavadli Dies In Jail](https://www.rferl.org/a/azerbaijani-journalist-dies-in-prison/33924995.html)
-*Radio Free Europe / Liberty* - Dec 21, 17:52 IST (iso: 2026-12-21T12:22:05+00:00)
-<!-- image: https://gdb.rferl.org/03570000-0aff-0242-d61c-08dabe64c674_cx0_cy8_cw0_w1200_h630.jpg -->
-
-Azerbaijani journalist Natiq Cavadli died on December 21 at the Baku Pretrial Detention Center. His defense team confirmed the death. Cavadli was detained in connection with the Meydan TV case. The media outlet was known for its critical coverage of government policies in the region. Azerbaijani journalist Natiq Cavadli, detained in connection with the case of Meydan TV, a media outlet known for its critical coverage of government policies, died on December 21 at the Baku Pretrial Detention Center, according to his defense team.
-
-### [Zelenskyy Announces New Western Support As Ukraine Hits Putin's Crimea Bridge Again](https://www.rferl.org/a/ukraine-zelenskyy-iras-germany-eu-canada-defense-funds/33924580.html)
-*Radio Free Europe / Liberty* - Dec 21, 04:32 IST (iso: 2026-12-20T23:02:20+00:00)
-<!-- image: https://gdb.rferl.org/9f71941a-c739-4f68-8990-2ebf4a86666e_w1200_h630.jpg -->
-
-Ukrainian missiles damaged the Crimea Bridge, disrupting rail links between the occupied peninsula and mainland Russia. Repair crews struggled to restore service before a planned Christmas cease-fire. The strike complicates logistics for Russian forces in the region. Russian crews struggled to restore rail service to the Crimea Bridge linking the occupied Black Sea peninsula directly to mainland Russia, after Ukrainian missiles damaged the span days before a Christmas cease-fire is set to take hold.
-
-### [Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions](https://www.rferl.org/a/ukraine-crimea-bridge-russia-strikes/33924407.html)
-*Radio Free Europe / Liberty* - Dec 20, 16:42 IST (iso: 2026-12-20T11:12:44+00:00)
-<!-- image: https://gdb.rferl.org/2a10d3be-9265-44b8-93b9-4ce9661e045a_w1200_h630.jpg -->
-
-Ukrainian strikes hit the Crimean Bridge, suspending rail traffic. President Zelenskyy reported that Russian missile and drone attacks killed four people. Sixty-five others were injured across Ukrainian regions in the past 24 hours. Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia as Ukrainian President Volodymyr Zelenskyy said Russian missile and drones strikes killed four people and injured 65 others in the past 24 hours.
-
-### [A Week After Serbian Factory Explosions, Residents Start Hard Work Of Rebuilding](https://www.rferl.org/a/serbia-baric-explosives-factory-blast-homes/33924184.html)
-*Radio Free Europe / Liberty* - Dec 20, 03:43 IST (iso: 2026-12-19T22:13:11+00:00)
-<!-- image: https://gdb.rferl.org/50d9de08-026a-4160-f589-08df5c40fe43_w1200_h630.jpg -->
-
-Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
 
 ---
 
@@ -165,16 +171,6 @@ The US Air Force cleared the Sentinel ICBM program to resume development. Costs 
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
 
 A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
-
----
-
-## Global / Multilateral
-
-### [Guterres urges continued UN reform as he presents final UN80 progress report](https://news.un.org/feed/view/en/story/2026/12/1169031)
-*UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image770x420cropped.jpg -->
-
-Secretary-General António Guterres urged Member States to sustain United Nations reform efforts. He warned that the organization cannot allow successive crises to dictate its future as he presents his final progress report. As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.
 
 ---
 
