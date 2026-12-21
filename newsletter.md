@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 21, 2026 02:41 IST
+**Updated:** December 21, 2026 06:19 IST
 
 ---
 
@@ -74,6 +74,58 @@ The UN Security Council meets to discuss the force monitoring the Israel-Syria c
 
 ---
 
+## Asia-Pacific
+
+### [From hospitals to kindergartens, these Japanese women perform live music for free to spread joy and](https://www.channelnewsasia.com/lifestyle/women/japanese-women-free-live-music-singapore-6604521)
+*Channel News Asia* - Dec 21, 04:46 IST (iso: 2026-12-20T23:16:37+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--r4744glf--/c_crop,h_720,w_1280,x_0,y_104/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/04/ensemble-kanon-classical-music-trio.jpg?itok=Ec7ZO8ce -->
+
+Three Japanese women formed Ensemble Kanon to perform free live music in hospitals and kindergartens. The trio aims to bring concert experiences to audiences who rarely access them. Their work began as a personal wish to share music with their children. Music helped Michiko Yamaguchi, Rie Misawa and Kyoko Mizuguchi through the pandemic and inspired them to share its joy with others.
+
+### [PM Anwar ends gruelling political year with a much-needed reprieve](https://www.channelnewsasia.com/commentary/commentary-pm-anwar-ends-gruelling-political-year-much-needed-reprieve-6727326)
+*Channel News Asia* - Dec 21, 03:30 IST (iso: 2026-12-20T22:00:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--Mr_hn1z4--/c_crop,h_449,w_799,x_1,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T072651Z_2_LYNXNPEMBH0K7_RTROPTP_3_THAILAND-MALAYSIA.JPG?itok=OtzdPogO -->
+
+Malaysian Prime Minister Anwar Ibrahim kept his unity government intact after a difficult political year. Analysts say he must use this stability to prepare for the next general election. The government avoided a collapse that seemed likely earlier in the year. Malaysian Prime Minister Anwar Ibrahim has avoided the collapse of his unity government. He needs to put the time he bought to good use before GE16, says Ariel Tan from the S Rajaratnam School of International Studies.
+
+### [Can Vietnam's new mega airport compete with Southeast Asia's aviation hubs?](https://www.channelnewsasia.com/asia/vietnam-new-airport-long-thanh-opening-ambitions-6716936)
+*Channel News Asia* - Dec 21, 03:30 IST (iso: 2026-12-20T22:00:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--iBjR3C-t--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/17/download.png?itok=3jGP0NSq -->
+
+Vietnam is building Long Thanh International Airport near Ho Chi Minh City to expand its aviation sector. The project aims to compete with established regional hubs. Analysts warn that reaching that status could take years or may not happen at all. Long Thanh International Airport, near Ho Chi Minh City, is expected to boost Vietnam’s growing aviation sector. But analysts caution that ambitions to rival established regional hubs could take years to materialise - if at all.
+
+### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
+*The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e -->
+
+The Guardian published US government records detailing RFK Jr’s 2019 trip to Samoa. He was then leading Children’s Health Defense. Kennedy claimed the visit had nothing to do with vaccines. His testimony is now under Senate inquiry regarding his actions during that period. Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiryRFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit itRobert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense.
+
+### [Indonesia, Japan, Philippines paying price for hawkish Fed turn](https://asiatimes.com/2026/12/indonesia-not-alone-in-paying-the-price-for-the-hawkish-fed-turn/)
+*Asia Times* - Dec 18, 20:50 IST (iso: 2026-12-18T15:20:19+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/US-Federal-Reserve-US-Fed-US-Flag.jpg -->
+
+Bank Indonesia raised interest rates for the second consecutive month to defend the rupiah. The Federal Reserve’s hawkish stance strengthened the dollar, pushing the Indonesian currency to record lows. TOKYO – Bank Indonesia just raised rates for the second month running, and inflation isn’t the reason. The pressure is coming from Washington. The Federal Reserve’s hawkish turn has strengthened the dollar and squeezed emerging-market currencies, pushing the rupiah to record lows.
+
+### [‘More and more children are going to die’ as clinics close](https://news.un.org/feed/view/en/story/2026/12/1169027)
+*UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg -->
+
+UNICEF warned on 18 December that funding cuts will close health centres across Afghanistan, increasing child mortality. The agency said a record one million children received treatment for acute malnutrition this year, but the closures will reverse gains and leave many without care. More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.
+
+### [Record rainfall in Florida and snowfall in China after earthquake cause chaos](https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake)
+*The Guardian* - Dec 18, 16:47 IST (iso: 2026-12-18T11:17:06+00:00)
+<!-- image: https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=97d6bb4d7b5a90ec95e6c08a75a71644 -->
+
+Tornadoes and heavy rain hit Florida. Gansu province in China faced blizzards after an earthquake. Displaced residents struggled with severe weather. The National Weather Service issued multiple severe thunderstorm and tornado warnings across the state. Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced peopleA big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly aff.
+
+### [Hong Kong twin education shocks reveal region-wide tech-risk gap](https://asiatimes.com/2026/12/hong-kong-twin-education-shocks-reveal-region-wide-tech-risk-gap/)
+*Asia Times* - Dec 17, 19:34 IST (iso: 2026-12-17T14:04:48+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/41dce50e-fb00-4718-af1f-73696f4fd3cd_4dd72603-copy-scaled.jpg -->
+
+Hong Kong’s education sector faced two major institutional shocks within seventy-two hours. A cyberattack exposed student records across roughly 50 schools on the eClass platform. Simultaneously, the city’s leading university had to account for significant financial irregularities. Both incidents highlight a systemic gap in regional tech risk management. In the span of seventy-two hours this week, Hong Kong’s education sector was subjected to two separate institutional shocks that point to the same underlying systemic defect.
+
+---
+
 ## Americas
 
 ### [How did a doctor banned from practicing medicine in Canada get licensed in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)
@@ -104,12 +156,6 @@ Ukrainian strikes hit the Crimean Bridge, suspending rail traffic. President Zel
 
 Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
 
-### [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
-*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Adobe-Stock-cyber-crime.jpg/image560x340cropped.jpg -->
-
-UN human rights chief Volker Türk called for enforceable global rules to govern artificial intelligence agents in Geneva. He argued that current systems allow these tools to obscure their actions, creating accountability gaps. Türk stated that tech companies and governments must respond to growing public pressure from protests and litigation. The forum highlighted the urgent need for legal frameworks that prevent AI from evading oversight.
-
 ---
 
 ## World
@@ -122,46 +168,6 @@ A schoolgirl appeared in a sexually explicit photograph she never took. Parents 
 
 ---
 
-## Asia-Pacific
-
-### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
-*The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e -->
-
-The Guardian published US government records detailing RFK Jr’s 2019 trip to Samoa. He was then leading Children’s Health Defense. Kennedy claimed the visit had nothing to do with vaccines. His testimony is now under Senate inquiry regarding his actions during that period. Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiryRFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit itRobert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense.
-
-### [Indonesia, Japan, Philippines paying price for hawkish Fed turn](https://asiatimes.com/2026/12/indonesia-not-alone-in-paying-the-price-for-the-hawkish-fed-turn/)
-*Asia Times* - Dec 18, 20:50 IST (iso: 2026-12-18T15:20:19+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/US-Federal-Reserve-US-Fed-US-Flag.jpg -->
-
-Bank Indonesia raised interest rates for the second consecutive month to defend the rupiah. The Federal Reserve’s hawkish stance strengthened the dollar, pushing the Indonesian currency to record lows. TOKYO – Bank Indonesia just raised rates for the second month running, and inflation isn’t the reason. The pressure is coming from Washington. The Federal Reserve’s hawkish turn has strengthened the dollar and squeezed emerging-market currencies, pushing the rupiah to record lows.
-
-### [‘More and more children are going to die’ as clinics close](https://news.un.org/feed/view/en/story/2026/12/1169027)
-*UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_UNICEF_Afghanistan.jpg/image770x420cropped.jpg -->
-
-UNICEF warned on 18 December that funding cuts will close health centres across Afghanistan, increasing child mortality. The agency said a record one million children received treatment for acute malnutrition this year, but the closures will reverse gains and leave many without care. More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.
-
-### [Record rainfall in Florida and snowfall in China after earthquake cause chaos](https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake)
-*The Guardian* - Dec 18, 16:47 IST (iso: 2026-12-18T11:17:06+00:00)
-<!-- image: https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=97d6bb4d7b5a90ec95e6c08a75a71644 -->
-
-Tornadoes and heavy rain hit Florida. Gansu province in China faced blizzards after an earthquake. Displaced residents struggled with severe weather. The National Weather Service issued multiple severe thunderstorm and tornado warnings across the state. Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced peopleA big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly aff.
-
-### [RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles)
-*The Guardian* - Dec 18, 16:30 IST (iso: 2026-12-18T11:00:06+00:00)
-<!-- image: https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=47af7a24c369f5a67c6540e1e041bfa5 -->
-
-RFK Jr. visited Samoa in 2019 for vaccine research. Senate investigators are reviewing his testimony. Records show he framed a local tragedy as a natural experiment. The trip involved questionable scientific methods. His actions are under formal scrutiny. Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went thereRobert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with sc.
-
-### [Hong Kong twin education shocks reveal region-wide tech-risk gap](https://asiatimes.com/2026/12/hong-kong-twin-education-shocks-reveal-region-wide-tech-risk-gap/)
-*Asia Times* - Dec 17, 19:34 IST (iso: 2026-12-17T14:04:48+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/41dce50e-fb00-4718-af1f-73696f4fd3cd_4dd72603-copy-scaled.jpg -->
-
-Hong Kong’s education sector faced two major institutional shocks within seventy-two hours. A cyberattack exposed student records across roughly 50 schools on the eClass platform. Simultaneously, the city’s leading university had to account for significant financial irregularities. Both incidents highlight a systemic gap in regional tech risk management. In the span of seventy-two hours this week, Hong Kong’s education sector was subjected to two separate institutional shocks that point to the same underlying systemic defect.
-
----
-
 ## Global / Multilateral
 
 ### [Guterres urges continued UN reform as he presents final UN80 progress report](https://news.un.org/feed/view/en/story/2026/12/1169031)
@@ -169,12 +175,6 @@ Hong Kong’s education sector faced two major institutional shocks within seven
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image770x420cropped.jpg -->
 
 Secretary-General António Guterres urged Member States to sustain United Nations reform efforts. He warned that the organization cannot allow successive crises to dictate its future as he presents his final progress report. As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.
-
-### [Over 30,000 displaced in two weeks as violence grips the capital](https://news.un.org/feed/view/en/story/2026/12/1169018)
-*UN News* - Dec 16, 17:30 IST (iso: 2026-12-16T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg -->
-
-Over 30,000 people fled Port-au-Prince violence since 30 November. Gangs and security forces drove the displacement. An anti-gang operation in Carrefour killed nearly 300 people in nine days, stranding thousands more in the area. More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.
 
 ---
 
