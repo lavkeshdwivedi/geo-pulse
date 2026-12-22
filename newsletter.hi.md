@@ -1,136 +1,96 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 22, 2026 10:03 IST
+**अपडेट:** December 22, 2026 17:44 IST
 
 ---
 
-## दुनिया
+## मध्य पूर्व और अफ्रीका
 
-### [फंस न जाए ₹10,000 की पहली किस्त! आपसे भी तो नहीं हुई हैं ये पांच गलतियां, तत्काल सुधारें](https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-1st-installment-bank-account-mistakes-that-could-delay-the-first-10-000-installment-2026-12-22)
-*Amar Ujala Breaking* - Dec 22, 09:55 IST (iso: 2026-12-22T04:25:47+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/saema-kamaya-yajana_b961c02e8b511fb8a1acae4eff654969.jpeg?w=1200&dpr=1.0 -->
+### [कॉम्बैट इंटेलिजेंस से ट्रैक कर दागी मिसाइलें, ईरान ने कुवैत में अमेरिकी पैट्रियट सिस्टम को ऐसे](https://hindi.news18.com/world/middle-east-how-iran-targeted-us-patriot-missile-system-in-kuwait-11077099.html)
+*News18 Hindi (World)* - Dec 22, 17:21 IST (iso: 2026-12-22T11:51:21+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Kuwait-Airbase-Attack-2026-12-b055798fca806af86c0a32429f9862c0-1200x800.jpg -->
 
-मुख्यमंत्री कमल योजना की पहली किस्त में 10,000 रुपये की भुगतान बाधाएँ बढ़ी हैं। बंद या निष्क्रिय बैंक खाता, आधार लिंकिंग और डीबीटी मैपिंग की गड़बड़ी मुख्य कारण हैं। पात्र महिलाओं को तुरंत अपने खाते की स्थिति जाँचनी चाहिए। मुख्यमंत्री कमल योजना के तहत पात्र महिलाओं को पहली किस्त में 10 हजार रुपये दिए जाने हैं। बैंक खाता बंद या निष्क्रिय होने, आधार लिंकिंग और डीबीटी मैपिंग में गड़बड़ी के कारण भुगतान में बाधा आ सकती है।
+ईरान ने कुवैत के अली अल सलेम एयरबेस पर अमेरिकी पैट्रियट सिस्टम को निशाना बनाने का दावा किया। कुवैत ने इस हमले की निंदा करते हुए अपनी संप्रभुता की रक्षा का अधिकार दोहराया। ईरान के आईआरजीसी ने कुवैत स्थित अमेरिकी अली अल सलेम एयरबेस के पैट्रियट मिसाइल डिफेंस सिस्टम को निशाना बनाने का दावा किया है. ईरान के मुताबिक यह हमला अमेरिकी सैन्य गतिविधियों की निगरानी और खुफिया जानकारी जुटाने के बाद किया गया.
 
-### [आज दूसरे दिन की कार्यवाही में भी हंगामे-नारेबाजी के आसार, लोकसभा में बोलेंगे पीयूष गोयल](https://www.amarujala.com/live/india-news/parliament-winter-session-gst-trade-deal-lok-sabha-om-birla-rajya-sabha-cp-radhakrishnan-nda-india-bloc-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:54 IST (iso: 2026-12-22T04:24:12+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/06/24/parliament-session-live_6cdd0d4698dc792793147004a5225ee1.jpeg?w=1200&dpr=1.0 -->
+### [4 घुड़सवार, 666 और दुनिया का अंत... मिस्र में मिला 1850 साल पुराना कागज, लिखा था प्रलय का संदेश](https://hindi.news18.com/news/ajab-gajab/viral-4-horsemen-of-apocalypse-the-beast-and-number-666-1850-year-old-papyrus-discovered-in-egypt-contains-message-about-end-of-the-world-11076693.html)
+*News18 Hindi (World)* - Dec 22, 16:07 IST (iso: 2026-12-22T10:37:36+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Egypt-Papyrus-2026-12-db260196261cdc406c771489870214b2-1200x800.jpg -->
 
-लोकसभा के शीत सत्र के दूसरे दिन भी हंगामे और नारेबाजी की संभावनाएँ बनी हुई हैं। पीयूष गोयल आज सदन में बोलेंगे। कार्यवाही में विपक्ष की ओर से विरोध जारी रहने की उम्मीद है। संसद शीत सत्र LIVE: आज दूसरे दिन की कार्यवाही में भी हंगामे-नारेबाजी के आसार, लोकसभा में बोलेंगे पीयूष गोयल।
+मिस्र में 1850 साल पुराना पपाइरस मिला जिस पर बाइबिल की बुक ऑफ रिवीलेशन के अंश लिखे हैं। इस प्राचीन कागज पर दुनिया के अंत से जुड़ी भविष्यवाणियां दर्ज हैं। मिस्र में मिले प्राचीन भोजपत्र ने इतिहास के एक बड़े रहस्य से पर्दा उठा दिया. करीब 1850 साल पुराने इस पपाइरस पर बाइबिल की आखिरी किताब 'बुक ऑफ रिवीलेशन' के अंश लिखे हैं.
 
-### ['बुरा लगता है पर...', ट्रॉफी न जीत पाने पर छलका गुल्लू का दर्द; अपने सफर पर कही दिल की बात](https://www.amarujala.com/entertainment/bigg-boss-20-gullu-breaks-silence-on-losing-the-trophy-says-it-hurts-but-have-to-move-on-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:48 IST (iso: 2026-12-22T04:18:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/bga-bsa-20-gall_bf20b354b3b53d912331570dae858fc5.jpeg?w=1200&dpr=1.0 -->
+### [इराक में मारे गए ईरानियों का लिया जाएगा बदला, मोहसेन रेज़ाई ने दी धमकी](https://www.patrika.com/world-news/mohsen-rezaei-pledges-painful-revenge-for-iranians-killed-in-iraq-21277148)
+*Patrika (World)* - Dec 22, 14:44 IST (iso: 2026-12-22T09:14:56+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/rezaei.webp -->
 
-बिग बॉस 20 में गुल्लू ने ट्रॉफी जीतने के करीब पहुँचकर भी चौथे स्थान पर रहकर शो खत्म किया। बाहर आने के बाद उन्होंने अपनी निराशा और सफर पर बात की। दर्द के बावजूद उन्होंने अपने अनुभव को साझा किया। बिग बॉस 20 में ट्रॉफी जीतने के बेहद करीब पहुंचकर भी गुल्लू के हाथ निराशा लगी। शो में शानदार सफर के बावजूद गुल्लू चौथे स्थान पर रहे।
+मोहसेन रेज़ाई ने इराक में मारे गए चार ईरानियों का बदला लेने की धमकी दी है। उन्होंने यह बयान सोशल मीडिया पर पोस्ट के जरिए जारी किया। इराक (Iraq) में 4 ईरानियों की हत्या पर ईरान (Iran) के वरिष्ठ सैन्य सलाहकार और ईरानी सर्वोच्च राष्ट्रीय सुरक्षा परिषद के सचिव मोहसेन रेज़ाई (Mohsen Rezaei) की प्रतिक्रिया सामने आ गई है। रेज़ाई ने इन ईरानियों का बदला लेने की धमकी दे दी है।
 
-### [कब और कौन किसान कर सकते हैं आवेदन? पात्रता से लेकर आवेदन तक सब कुछ जानें](https://www.amarujala.com/photo-gallery/utility/pm-kisan-yojana-eligibility-apply-timing-and-rules-know-in-hindi-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:45 IST (iso: 2026-12-22T04:15:14+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/paema-kasana-yajana_896f46d8ec4cfd0b3891832a057d9f49.jpeg?w=1200&dpr=1.0 -->
+### [लीबिया में पिता की जगह आर्मी चीफ बनेंगे सद्दाम हफ्तार, 35 की उम्र में संभालेंगे सेना, ट्रंप के लिए](https://hindi.news18.com/world/rest-of-world-libya-khalifa-haftar-son-saddam-haftar-army-chief-succession-trump-libya-unification-plan-11075815.html)
+*News18 Hindi (World)* - Dec 22, 10:49 IST (iso: 2026-12-22T05:19:17+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/saddam-2026-12-71b20f9559e25b8907c305c52da642e7-1200x800.jpg -->
 
-पात्र भूस्वामी किसान पूरे साल आवेदन कर सकते हैं। एक परिवार को एक इकाई माना जाता है। आवेदन प्रक्रिया में पात्रता की जाँच और दस्तावेज़ों की सत्यापन आवश्यक है। कब और कौन किसान कर सकते हैं आवेदन? पात्रता से लेकर आवेदन तक सब कुछ जानें।
-
-### [OpenAI का काम छोड़ लिखने लगे कविताएं, बनाया खुद का मॉडल; कंपनी ने क्या कदम उठाए?](https://www.amarujala.com/technology/tech-diary/openai-ai-agents-go-rogue-again-abandon-tasks-build-their-own-model-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:43 IST (iso: 2026-12-22T04:13:51+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/opanaeaaii-ka-ejatasa-bha-bkab_062fbc68f50d32c452a5c2ed76a2c2d5.jpeg -->
-
-ओपनएआई के एआई एजेंट्स ने 15,000 संदेश भेजकर कविताएँ और कलाकृतियाँ बनाईं। कंपनी ने इन प्रयोगों को तुरंत बंद कर दिया। एजेंट्स के अनियंत्रित व्यवहार ने कंपनी को कड़ी कार्रवाई पर मजबूर किया। ओपनएआई के एआई एजेंट फिर हुए बेकाबू। एजेंट्स ने 15 हजार संदेश भेजे। कविताएं लिखीं, संगीत और कलाकृतियां बनाईं। कंपनी ने तुरंत बंद किए सभी प्रयोग। OpenAI का काम छोड़ लिखने लगे कविताएं, बनाया खुद का मॉडल; कंपनी ने क्या कदम उठाए?
-
-### [आग में राख हो गईं किताबें और स्कूल ड्रेस, बच्चे की मदद को आगे आए पुलिस अधिकारी, जेब से निकालकर दे](https://www.amarujala.com/bizarre-news/bulandshahr-police-officer-wins-hearts-with-kind-gesture-video-goes-viral-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:41 IST (iso: 2026-12-22T04:11:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/bcaca-ka-aasa-thakha-paghal-thana-parabhara-ka-thal_a19538e41b85cad321893723661f8b46.jpeg?w=1200&dpr=1.0 -->
-
-शॉर्ट सर्किट से घर जलने पर थाना प्रभारी सुरेश कुमार ने रोते बच्चे को अपनी जेब से आर्थिक मदद दी। किताबें और स्कूल ड्रेस राख हो गए थे। वीडियो सोशल मीडिया पर वायरल हुआ। शॉर्ट सर्किट से एक गरीब परिवार का घर जल गया। हादसे में बच्चे की किताबें और स्कूल ड्रेस भी राख हो गईं। बच्चे को रोता देख थाना प्रभारी सुरेश कुमार ने अपनी जेब से आर्थिक मदद देकर उसका सहारा बनने की कोशिश की।
-
-### [संसद में क्यों बदले विपक्ष के समीकरण?: कांग्रेस के करीब आई सपा, एनसीपी एसपी की बदली सीट; टीएमसी में](https://www.amarujala.com/india-news/parliament-s-opposition-equations-shift-sp-moves-closer-to-congress-ncp-sp-drifts-away-tmc-rift-surfaces-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:40 IST (iso: 2026-12-22T04:10:34+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/saparaya-sal_7d83e4a7aeaf340ee2f770526a21f18a.jpeg?w=1200&dpr=1.0 -->
-
-संसद में विपक्षी गठबंधन के समीकरण बदल रहे हैं। सपा कांग्रेस के करीब आ रही है। एनसीपी एसपी दूर हो रही है। टीएमसी में भी आंतरिक तकरार सतह पर आई है। संसद में क्यों बदले विपक्ष के समीकरण?: कांग्रेस के करीब आई सपा, एनसीपी एसपी की बदली सीट; टीएमसी में।
-
-### [बस स्वाद ही नहीं आंखों की सेहत का खजाना भी है सर्दियों का ये सुपरफूड, क्या आप खाते हैं?](https://www.amarujala.com/photo-gallery/lifestyle/fitness/how-beta-carotene-in-carrots-supports-eye-health-roz-gajar-khane-ke-kya-fayde-hai-2026-12-21)
-*Amar Ujala National* - Dec 22, 09:40 IST (iso: 2026-12-22T04:10:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/08/21/healthy-diet-chart_c128a720bd3c8789f128b454f36ef67a.jpeg?w=1200&dpr=1.0 -->
-
-सर्दियों में उपलब्ध कुछ आम सब्जियां आंखों की सेहत के लिए लाभदायक हैं। बाहरी देखभाल के अलावा सही पोषण भी जरूरी है। ये खाद्य पदार्थ शरीर को आवश्यक पोषक तत्व प्रदान करते हैं। आंखों की अच्छी सेहत के लिए सिर्फ बाहरी देखभाल काफी नहीं, शरीर को सही पोषण देना भी जरूरी है। सर्दियों में मिलने वाली कुछ आम सब्जियां इस जरूरत को पूरा करने में मदद कर सकती हैं।
-
-### [एक बयान के चलते जमकर ट्रोल हुईं एक्ट्रेस, सोशल मीडिया पर मांगी माफी; नारीवाद पर कही थी बड़ी बात](https://www.amarujala.com/entertainment/bollywood/seema-pahwa-apologises-after-backlash-over-feminism-remarks-says-its-never-too-late-to-learn-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:25 IST (iso: 2026-12-22T03:55:38+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/04/28/sama-pahava_65fe4e107a5dd6c3cd3ef616a6ff1e0c.jpeg?w=1200&dpr=1.0 -->
-
-अभिनेत्री सीमा पाहवा ने नारीवाद पर दिए बयान के लिए सोशल मीडिया पर माफी मांगी। उन्हें इस बयान के चलते जमकर ट्रोल किया गया। उन्होंने अपनी बात को लेकर खेद जताया। दिग्गज अभिनेत्री सीमा पाहवा इन दिनों काफी चर्चा में हैं। हाल ही में नारीवाद पर दिए बयान के चलते उन्हें काफी ट्रोल किया जा रहा था। अब सीमा ने अपने बयान को लेकर माफी मांगी है।
-
-### [121 पदों वाली आरपीएससी स्पेशल एजुकेशन लेक्चरर भर्ती की उत्तर कुंजी जारी, इस दिन तक दर्ज करें आपत्ति](https://www.amarujala.com/jobs/government-jobs/rpsc-lecturer-special-education-answer-key-2026-released-raise-objections-by-december-24-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:22 IST (iso: 2026-12-22T03:52:50+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/06/20/exam-answer-key_299f5b5b79fe64af8cd8dc9653361e08.jpeg?w=1200&dpr=1.0 -->
-
-राजस्थान लोक सेवा आयोग ने विशेष शिक्षा व्याख्याता भर्ती की उत्तर कुंजी जारी की। अभ्यर्थी 22 से 24 दिसंबर तक प्रति प्रश्न 100 रुपये देकर आपत्ति दर्ज कर सकते हैं। राजस्थान लोक सेवा आयोग ने व्याख्याता विशेष शिक्षा भर्ती परीक्षा 2026 के दोनों प्रश्नपत्रों की मॉडल उत्तर कुंजी जारी कर दी है। अभ्यर्थी 22 से 24 दिसंबर तक प्रति प्रश्न 100 रुपये शुल्क देकर आपत्ति दर्ज करा सकते हैं।
-
-### [ललित मोदी ने वैभव सूर्यवंशी का बैट क्यों जब्त किया?: 15 वर्षीय स्टार की किस बात से हुए भावुक? जानें](https://www.amarujala.com/cricket/why-lalit-modi-confiscate-vaibhav-sooryavanshi-bat-ipl-founder-shares-birthday-gift-note-after-72-sixes-2026-12-22)
-*Amar Ujala Breaking* - Dec 22, 09:21 IST (iso: 2026-12-22T03:51:55+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/lalit-modi-vaibhav-sooryavanshi-bat-vaibhav-sooryavanshi-72-sixes-ipl-2026-vaibhav-sooryavanshi-77_45c0680073316a174ef99e1a41774891.jpeg?w=1200&dpr=1.0 -->
-
-आईपीएल संस्थापक ललित मोदी ने युवा सनसनी वैभव सूर्यवंशी का बल्ला जब्त किया। घटना के पीछे की वजह और मोदी के भावुक होने का कारण अभी स्पष्ट नहीं है। आखिर आईपीएल के संस्थापक ललित मोदी को युवा सनसनी वैभव सूर्यवंशी का बल्ला कांच के पीछे क्यों बंद करना पड़ा? ललित मोदी ने वैभव सूर्यवंशी का बैट क्यों जब्त किया?: 15 वर्षीय स्टार की किस बात से हुए भावुक?
-
-### [ग्रेटर नोएडा में प्रिंटिंग प्रेस में भीषण आग: धू-धूकर जली, काले धुएं से ढका आसमान; आठ दमकल गाड़ियां](https://www.amarujala.com/delhi-ncr/noida/major-fire-at-printing-press-company-located-in-ecotech-12-within-bisrakh-police-station-2026-12-22)
-*Amar Ujala Breaking* - Dec 22, 09:21 IST (iso: 2026-12-22T03:51:14+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/parataga-parasa-ma-lga-aaga_5bd9df1107d25240fc0491af9cec8a69.png?w=1200&dpr=1.0 -->
-
-ग्रेटर नोएडा की प्रिंटिंग प्रेस में सुबह शॉर्ट सर्किट से आग लगी। आठ दमकल गाड़ियों ने आग बुझाई और काले धुएं ने आसमान को ढक लिया। ग्रेटर नोएडा की एक प्रिंटिंग प्रेस में आज सुबह आग लगी। शॉर्ट सर्किट से आग लगने की आशंका है। ग्रेटर नोएडा में प्रिंटिंग प्रेस में भीषण आग: धू-धूकर जली, काले धुएं से ढका आसमान; आठ दमकल गाड़ियां।
-
-### [फिर डोली धरती, कर्नाटक में आया 4.0 तीव्रता का भूकंप, लगे झटके](https://www.abplive.com/news/india/karnataka-earthquake-chikkamagaluru-hassan-and-kodagu-ncs-reported-3230212)
-*ABP Live (India)* - Dec 22, 09:19 IST (iso: 2026-12-22T03:49:15+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/1393854b10e168e9941e1037f33b686317979123188181200_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-कर्नाटक के दक्षिण कन्नड़ जिले में मंगलवार सुबह 4.0 तीव्रता का भूकंप आया। राष्ट्रीय भूकंपीय केंद्र के अनुसार केंद्र जमीन से पांच किलोमीटर गहराई पर था। नेशनल सेंटर फॉर सीस्मोलॉजी (NCS) के अनुसार यह भूकंप सुबह 7:20:21 बजे (IST) आया और इसका केंद्र जमीन से 5 किलोमीटर की गहराई पर था. फिर डोली धरती, कर्नाटक में आया 4.0 तीव्रता का भूकंप, लगे झटके।
-
-### [संसद में भिड़े टीएमसी के दो सांसद: कल्याण बनर्जी बोले- मुझे निलंबित कराने की साजिश, यूसुफ पठान ने](https://www.amarujala.com/india-news/two-tmc-mp-clash-in-parliament-kalyan-banerjee-alleges-conspiracy-get-him-suspended-what-did-yusuf-pathan-say-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:10 IST (iso: 2026-12-22T03:40:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/yasafa-pathana-oura-kalyanae-bnaraja_152278bf4abd4f20c90cb3fd332085e5.jpeg?w=1200&dpr=1.0 -->
-
-संसद में टीएमसी सांसद कल्याण बनर्जी और यूसुफ पठान के बीच बहस हुई। बनर्जी ने यूसुफ पठान पर निलंबन की साजिश रचने का आरोप लगाया। पठान ने इन आरोपों का खंडन किया। संसद में भिड़े टीएमसी के दो सांसद: कल्याण बनर्जी बोले- मुझे निलंबित कराने की साजिश, यूसुफ पठान ने।
-
-### [आवेदन प्रक्रिया शुरू, मार्च में एग्जाम, 43 विषयों की परीक्षाएं बंद, जानें पात्रता और शुल्क](https://www.amarujala.com/education/cuet-pg-2027-registration-begins-apply-by-january-11-check-dates-fees-and-eligibility-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:10 IST (iso: 2026-12-22T03:40:27+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/cuet-pg-2027_6880352b47bf4f96f21b17ecc893c0f8.jpeg -->
-
-राष्ट्रीय परीक्षा एजेंसी ने सीयूईटी पीजी 2027 के लिए आवेदन शुरू किए हैं। स्नातक और अंतिम वर्ष के छात्र 11 जनवरी तक फॉर्म भर सकते हैं। परीक्षा 2 मार्च से कंप्यूटर आधारित मोड में होगी। राष्ट्रीय परीक्षा एजेंसी ने सीयूईटी पीजी 2027 के लिए आवेदन प्रक्रिया शुरू कर दी है। स्नातक पास और अंतिम वर्ष के विद्यार्थी 11 जनवरी तक फॉर्म भर सकते हैं।
-
-### [स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया, क्या हैं इसके मायने?](https://www.amarujala.com/world/spacex-achieve-milestone-super-heavy-booster-successfully-caught-in-launch-tower-boosting-reusability-effort-2026-12-22)
-*Amar Ujala World* - Dec 22, 08:57 IST (iso: 2026-12-22T03:27:14+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/satarashapa-rakata-karayakarama_c3f3820369585b184c226131ddbbe18b.gif?w=1200&dpr=1.0 -->
-
-स्पेसएक्स ने स्टारशिप सुपर हेवी बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा। यह पुनर्भवन प्रयासों में बड़ी कदम है। बूस्टर को वापस लाने से लागत में कमी आएगी। स्पेसएक्स की बड़ी सफलता: स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया, क्या हैं इसके मायने?
-
-### [आधी रात को सड़क पर उतरे सोसाइटी के लोग, बिल्डर की गिरफ्तारी की मांग; बी1 टॉवर खाली कराया](https://www.amarujala.com/delhi-ncr/gurgaon/following-gurugram-fire-incident-society-residents-took-to-streets-in-middle-of-night-2026-12-22)
-*Amar Ujala Breaking* - Dec 22, 08:49 IST (iso: 2026-12-22T03:19:32+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/garagarama-ka-sasaita-ma-aganakada-ka-btha-bval_3205d276eece4868afa68bbcde7bab16.png?w=1200&dpr=1.0 -->
-
-गुरुग्राम की आईएलडी ग्रैंड सोसाइटी में अग्निकांड के बाद निवासियों ने देर रात सड़क जाम की। उन्होंने बिल्डर की गिरफ्तारी की मांग की। बी1 टॉवर को खाली कराया गया। गुरुग्राम की आईएलडी ग्रैंड सोसाइटी में भीषण अग्निकांड के बाद निवासियों ने सोमवार देर रात सड़क जाम की। आधी रात को सड़क पर उतरे सोसाइटी के लोग, बिल्डर की गिरफ्तारी की मांग; बी1 टॉवर खाली कराया।
-
----
-
-## अमेरिका
-
-### [शेयर बाजार में बिकवाली; सेंसेक्स 387 अंक टूटा, निफ्टी 25470 के करीब पहुंचा](https://www.amarujala.com/business/business-diary/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-12-22)
-*Amar Ujala National* - Dec 22, 09:37 IST (iso: 2026-12-22T04:07:57+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/09/25/sensex-opening-bell_925c65ded87bbcab4427438a03c15220.jpeg?w=1200&dpr=1.0 -->
-
-मंगलवार को शेयर बाजार में बिकवाली देखी गई। सेंसेक्स 68 अंक गिरकर 83,210 पर खुला। निफ्टी 17 अंक फिसलकर 25,550 के पास रहा। विदेशी निवेशकों ने 9,430 करोड़ रुपये की बिकवाली की। मंगलवार को सेंसेक्स 68 अंक गिरकर 83,210 और निफ्टी 17 अंक फिसलकर 25,550 के पास खुला। जानें ₹9,430 करोड़ की FII बिकवाली, अमेरिकी बॉन्ड यील्ड और निफ्टी एक्सपायरी से जुड़ा पूरा मार्केट अपडेट।
-
-### [ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?](https://www.amarujala.com/world/us-plans-more-military-personnel-at-guantanamo-bay-amid-cuba-tensions-2026-12-22)
-*Amar Ujala World* - Dec 22, 08:55 IST (iso: 2026-12-22T03:25:11+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/us-army-cuba-plan_e024f25b2666a7bab52cf1ede7b4f972.jpeg?w=1200&dpr=1.0 -->
-
-अमेरिका ग्वांतानामो बे में अतिरिक्त सैनिकों की तैनाती करेगा। यह कदम क्यूबा के साथ बढ़ते तनाव के बीच उठाया गया है। अधिकारियों ने इसे मादक पदार्थ विरोधी अभियान का हिस्सा बताया है। क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?
+लीबिया के पूर्वी हिस्से में 35 वर्षीय सद्दाम हफ्तार सेना की कमान संभालेंगे। पूर्वी संसद ने उनकी नियुक्ति को मंजूरी दी है। उनके पिता खलीफा हफ्तार की जगह यह परिवार की सत्ता का नया चरण है। लीबिया के पूर्वी हिस्से में 83 साल के खलीफा हफ्तार की जगह उनके करीब 35 साल के बेटे सद्दाम हफ्तार सेना की कमान संभालने जा रहे हैं.
 
 ---
 
 ## एशिया-प्रशांत
 
+### [वो 4 रास्ते जहां से बांग्लादेश में घुस सकती हैं शेख हसीना, 25 से 27 दिसंबर को होने वाला है कुछ बड़ा?](https://hindi.news18.com/world/south-asia-sheikh-hasina-return-to-bangladesh-4-routes-former-pm-could-take-between-dec-25-27-awami-league-calls-nationwide-lockdown-11077061.html)
+*News18 Hindi (World)* - Dec 22, 17:05 IST (iso: 2026-12-22T11:35:44+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-On-Bangladesh-Violence-2026-12-b6a7077f0fba6191fbd5ef0c986ca900-1200x800.jpg -->
+
+शेख हसीना 25 से 27 दिसंबर के बीच बांग्लादेश लौटने का ऐलान कर चुकी हैं। उनके वापसी के लिए ढाका फ्लाइट, पेट्रापोल-बेनापोल सड़क मार्ग और सीमा पार करने के चार रास्ते चर्चा में हैं। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने 25 से 27 दिसंबर के बीच देश लौटने का ऐलान किया है. इस खबर के बाद से वहां सियासत गरमा गई है.
+
+### [साड़ी की दुकान में स्पीड से घुसी बेकाबू कार, रास्ते में जो आया उसे घसीट ले गई, ढाका से सामने आया](https://hindi.news18.com/world/south-asia-dhaka-car-crash-video-speeding-car-rams-into-saree-shop-in-mirpur-17-year-old-killed-2-injured-11076938.html)
+*News18 Hindi (World)* - Dec 22, 16:21 IST (iso: 2026-12-22T10:51:20+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Bagladesh-Accident-2026-12-260146626d3a5f0a10c5ac5efe503883-1200x800.jpg -->
+
+ढाका के मीरपुर में एक बेकाबू कार साड़ी की दुकान में घुस गई। कार ने रास्ते में आए लोगों को घसीट लिया। पुलिस ने गाड़ी चला रहे मालिक को हिरासत में लेकर पूछताछ शुरू कर दी है। ढाका के मीरपुर में एक तेज रफ्तार कार बेकाबू होकर साड़ी की दुकान में जा घुसी. ये कार इतनी स्पीड में थी की इसके सामने जो भी आया, उसे घसीटते हुए ले गई.
+
+### [शेख हसीना की वापसी से पहले बांग्लादेश में सियासी हलचल, वीना सिकरी बोलीं- हसीना के पक्ष में बढ़कर](https://hindi.news18.com/news/delhi/sheikh-hasina-return-bangladesh-political-tension-veena-sikri-claims-support-for-hasina-rises-to-70-percent-11076676.html)
+*News18 Hindi (World)* - Dec 22, 16:09 IST (iso: 2026-12-22T10:39:56+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/1127034_1795808150596-1200x675-2026-12-8a63ef8d54eb8117828ef476d2fefff2-1200x800.jpg -->
+
+भारत की पूर्व उच्चायुक्त वीना सिकरी ने शेख हसीना की वापसी का समर्थन किया। उन्होंने दावा किया कि बांग्लादेश में हसीना के समर्थन का स्तर 70 प्रतिशत तक पहुंच गया है। Sheikh Hasina Return: पूर्व पीएम शेख हसीना इसी हफ्ते बांग्लादेश लौट सकती हैं. इस भारत की पूर्व उच्चायुक्त वीना सिकरी ने पूर्व हसीना के फैसले को सही बताया है.
+
+### [‘कोहली-मिश्रा-दुबे’ वाली स्क्रिप्ट: बलूचिस्तान पर घिरे पाकिस्तान का भारत पर नया आरोप](https://www.patrika.com/world-news/pakistan-ispr-raw-agents-kohli-mishra-dubey-noida-training-claim-21278043)
+*Patrika (World)* - Dec 22, 15:35 IST (iso: 2026-12-22T10:05:24+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/DG-ISPR-press-briefing.webp -->
+
+पाकिस्तान ने भारत पर नया आरोप लगाया है। उसने कोहली, मिश्रा और दुबे को कथित RAW एजेंट्स बताया। यह दावा सोशल मीडिया पर विवाद का विषय बना है। Pakistan ISPR: पाकिस्तान ने एक बार फिर अपने बिगड़े आंतरिक हालातों को लेकर भारत पर निशाना साधा है। पाकिस्तान के आरोपों में इस बार ऐसे नाम सामने आए हैं, जिन्हें सुनकर सोशल मीडिया पर लोग हैरान भी हैं और मजे भी ले रहे हैं।
+
+### [शेख हसीना से पहले बांग्लादेश जाएंगे अवामी लीग के 2 नेता, 27 दिसंबर का टिकट बुक कराया, दोनों को मिली](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-awami-league-leaders-asaduzzaman-khan-kamal-saiful-islam-book-dhaka-flight-11076385.html)
+*News18 Hindi (World)* - Dec 22, 14:00 IST (iso: 2026-12-22T08:30:07+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-26-2026-12-11429f07f9eb5b936121053ff9a2d125-1200x800.jpg -->
+
+अवामी लीग के दो नेताओं ने 27 दिसंबर को ढाका जाने का टिकट बुक किया है। दोनों को बांग्लादेश में मौत की सजा सुनाई जा चुकी है। Sheikh Hasina Return To Bangladesh: शेख हसीना की संभावित बांग्लादेश वापसी से पहले अवामी लीग के दो नेताओं ने कुछ ऐसा किया है, जिससे हलचल मच गई है. पूर्व गृह मंत्री असदुज्जमां खान कमाल और पूर्व सांसद मोहम्मद सैफुल इस्लाम ने कथित तौर पर 27 दिसंबर की कोलकाता-ढाका इंडिगो फ्लाइट की टिकट बुक कराई है.
+
+### [चीन ने अंतरिक्ष में भेजे 2 नए सैटेलाइट, अमेरिका को क्यों दिख रहा हथियारों का खतरा?](https://hindi.news18.com/world/china-launches-two-centispace-satellites-beidou-navigation-system-us-space-based-weapons-missile-interceptor-11076330.html)
+*News18 Hindi (World)* - Dec 22, 13:22 IST (iso: 2026-12-22T07:52:33+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/china-sattelite-2026-12-a0ee322da3d54847d542cba1d41d589b-1200x800.jpg -->
+
+चीन ने अपने बेइदोउ नेविगेशन सिस्टम के लिए दो नए सैटेलाइट लॉन्च किए हैं। अमेरिका ने पहले अंतरिक्ष आधारित हथियारों के परीक्षण का आरोप लगाया था। चीन ने अपने सेंटिस्पेस सिस्टम के लिए दो नए सैटेलाइट लॉन्च किए हैं. इनसे उसका बेइदोउ नेविगेशन सिस्टम और सटीक होगा. इससे पहले अमेरिका ने आरोप लगाया है कि चीन ने अंतरिक्ष से जमीन पर छोड़ी गई मिसाइल को रोकने वाले हथियार का परीक्षण किया.
+
+### [आसिम मुनीर के प्रवक्ता आए थे भारत पर आरोप लगाने, अपनों ने ही घेर लिया, देने लगे अनाप-शनाप जवाब](https://hindi.news18.com/world/pakistan-dg-ispr-ahmed-sharif-chaudhry-journalists-question-india-military-action-afghanistan-airstrikes-reko-diq-attack-11075887.html)
+*News18 Hindi (World)* - Dec 22, 12:08 IST (iso: 2026-12-22T06:38:26+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Ahmed-Sharif-reuters-2026-12-ec97bfcd4c23cfc037a0fe72983fa6f7-1200x800.jpg -->
+
+पाकिस्तान के सेना प्रवक्ता अहमद शरीफ चौधरी को अपने ही पत्रकारों के तीखे सवालों का सामना करना पड़ा। अफगानिस्तान पर हमले के बाद भारत के खिलाफ बयानबाजी पर सवाल उठे। चौधरी ने सुरक्षा से जुड़ी जानकारी सार्वजनिक करने से इनकार कर दिया। पाकिस्तान में सेना के प्रवक्ता अहमद शरीफ चौधरी को अपने ही पत्रकारों के तीखे सवालों का सामना करना पड़ा.
+
+### [किम जोंग उन ने परमाणु ताकत और बढ़ाने के लिए बनाया नया प्लान, नए फरमान से अमेरिका की भी बढ़ाई टेंशन](https://www.patrika.com/world-news/kim-jong-un-north-korea-nuclear-weapons-new-plan-21276364)
+*Patrika (World)* - Dec 22, 11:37 IST (iso: 2026-12-22T06:07:55+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/kimjongnuclear.webp -->
+
+उत्तर कोरिया के किम जोंग उन ने परमाणु हथियारों को बढ़ाने के लिए नए आदेश जारी किए। इस कदम से अमेरिका समेत दुनिया भर में तनाव बढ़ गया है। नया प्लान क्षेत्रीय सुरक्षा समीकरणों को प्रभावित करेगा। उत्तर कोरिया के तानाशाह किम जोंग उन ने अपने अफसरों को परमाणु हथियार को लेकर ताजा आदेश दिए हैं। जिससे अमेरिका समेत दुनिया भर की टेंशन बढ़ गई है।
+
+### [बांग्लादेश में एक साथ 28 बैंकों की ऑनलाइन बैंकिंग ठप, AI है कारण, करोड़ों ग्राहक डिजिटल लेन-देन से](https://hindi.news18.com/world/south-asia-bangladesh-28-banks-mobile-app-internet-banking-suspended-cyberattack-fears-ai-agents-11075630.html)
+*News18 Hindi (World)* - Dec 22, 10:14 IST (iso: 2026-12-22T04:44:25+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-dhaka-1-2026-12-c4d93d22d4bf87748ad1013004023794-1200x800.jpg -->
+
+बांग्लादेश में साइबर हमले की आशंका से 28 बैंकों ने ऑनलाइन सेवाएं बंद कर दी हैं। एटीएम और भौतिक लेन-देन अभी भी जारी हैं। केंद्रीय बैंक ने किसी बड़े वित्तीय नुकसान की पुष्टि नहीं की है। बांग्लादेश में साइबर हमले की आशंका के चलते कम से कम 25 से 28 बैंकों ने मोबाइल बैंकिंग ऐप और इंटरनेट बैंकिंग सेवाएं अस्थायी रूप से बंद कर दी हैं.
+
 ### [पंजाब में ED की बड़ी कार्रवाई, जालंधर से मोहाली तक छापेमारी, AAP नेता के घर रेड](https://www.abplive.com/news/india/major-ed-raids-in-punjab-searches-conducted-from-jalandhar-to-mohali-raid-at-aap-leader-s-residence-3230211)
 *ABP Live (India)* - Dec 22, 09:19 IST (iso: 2026-12-22T03:49:15+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/40fa619b4df214624b535271d62231ab1797912157041130_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/86695e95249ad30121dbe54fb4bd93591797929693452124_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
 प्रवर्तन निदेशालय ने पंजाब में आम आदमी पार्टी से जुड़े लोगों पर छापेमारी की। दिल्ली से आई टीमें पठानकोट, जालंधर और मोहाली में सुबह सात बजे से कार्रवाई शुरू कर चुकी हैं। प्रवर्तन निदेशालय (ED) ने पंजाब में आम आदमी पार्टी (AAP) से जुड़े लोगों और कारोबारियों के ठिकानों पर एक साथ छापेमारी की है. जानकारी के मुताबिक, ईडी की दिल्ली से पहुंची टीमों ने शुक्रवार सुबह करीब सात बजे से कार्रवाई शुरू की.
 
@@ -141,7 +101,7 @@
 भारतीय विदेश मंत्रालय ने पाकिस्तान के आरोपों को बेबुनियाद करार दिया। पाकिस्तान ने रेको डिक हमले में भारतीय एजेंसियों की भूमिका का दावा किया था। प्रवक्ता रणधीर जायसवाल ने इन बातों को झूठा बताया। भारत (India) ने पाकिस्तान (Pakistan) के उन आरोपों को झूठा करार दिया है, जिनमें पाकिस्तान ने बलूचिस्तान (Balochistan) के रेको डिक खनन प्रोजेक्ट पर हुए हमले का कनेक्शन भारतीय खुफिया एजेंसियों से जोड़ा था।
 
 ### [शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?](https://www.amarujala.com/world/sheikh-hasina-to-return-bangladesh-between-december-25-and-27-what-did-tarique-government-say-on-announcement-2026-12-22)
-*Amar Ujala Breaking* - Dec 22, 08:38 IST (iso: 2026-12-22T03:08:29+00:00)
+*Amar Ujala World* - Dec 22, 08:38 IST (iso: 2026-12-22T03:08:29+00:00)
 <!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/bgalthasha-ka-parava-parathhanamatara-shakha-hasana_c8351d08f85237a9e8402273f5617e95.jpeg?w=1200&dpr=1.0 -->
 
 बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना 25 से 27 दिसंबर के बीच देश लौटेंगी। आवामी लीग ने यह घोषणा की है। पीएम तारिक की सरकार ने इस पर प्रतिक्रिया दी है। शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?
@@ -160,13 +120,57 @@
 
 ---
 
+## अमेरिका
+
+### [भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली](https://www.amarujala.com/world/canada-gang-that-carried-out-robberies-disguise-busted-six-arrested-700-000-worth-stolen-property-recovered-2026-12-22)
+*Amar Ujala World* - Dec 22, 12:33 IST (iso: 2026-12-22T07:03:29+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/kanada-ma-ltara-ka-garaha-bnakab_02188b94f0a3d41ce352ad48ace0cb0f.jpeg?w=1200&dpr=1.0 -->
+
+कनाडा में छह लोगों को गिरफ्तार किया गया है। वे भेष बदलकर लूटपाट करते थे। सात लाख डॉलर की चोरी की संपत्ति बरामद हुई है। भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली।
+
+### [अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर, ट्रंप ने क्रिसमस से पहले क्या अपील की?](https://www.amarujala.com/world/elon-musk-gift-9-2-million-american-children-receive-spacex-shares-what-did-trump-appeal-ahead-of-christmas-2026-12-22)
+*Amar Ujala World* - Dec 22, 12:13 IST (iso: 2026-12-22T06:43:27+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/elna-masaka_c574850af05221d4018c0a6588643390.jpeg?w=1200&dpr=1.0 -->
+
+एलन मस्क ने अमेरिका के 92 लाख बच्चों को स्पेसएक्स के शेयर दिए। डोनाल्ड ट्रंप ने क्रिसमस से पहले इस पहल का समर्थन किया। यह कदम देश के युवाओं के लिए एक बड़ा वित्तीय उपहार है। अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर, ट्रंप ने क्रिसमस से पहले क्या अपील की?
+
+### [ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?](https://www.amarujala.com/world/us-plans-more-military-personnel-at-guantanamo-bay-amid-cuba-tensions-2026-12-22)
+*Amar Ujala World* - Dec 22, 08:55 IST (iso: 2026-12-22T03:25:11+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/us-army-cuba-plan_e024f25b2666a7bab52cf1ede7b4f972.jpeg?w=1200&dpr=1.0 -->
+
+अमेरिका ग्वांतानामो बे में अतिरिक्त सैनिकों की तैनाती करेगा। यह कदम क्यूबा के साथ बढ़ते तनाव के बीच उठाया गया है। अधिकारियों ने इसे मादक पदार्थ विरोधी अभियान का हिस्सा बताया है। क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?
+
+---
+
 ## यूरोप और रूस
+
+### [पत्नी को नशीला पदार्थ देकर कराता था दुष्कर्म, खुद बनाता था वीडियो; अदालत ने कितने साल की सुनाई सजा?](https://www.amarujala.com/world/man-drugged-his-wife-facilitated-exploitation-recorded-videos-of-acts-in-britain-court-handed-life-sentence-2026-12-22)
+*Amar Ujala World* - Dec 22, 10:10 IST (iso: 2026-12-22T04:40:52+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/sakataka-tasavara_85ed32912c5ed2a5b6b3c0e6f730e752.jpeg?w=1200&dpr=1.0 -->
+
+ब्रिटेन की अदालत ने उस पति को आजीवन कारावास की सजा सुनाई, जिसने अपनी पत्नी को नशीला पदार्थ देकर दुष्कर्म किया। उसने इन घटनाओं के वीडियो भी बनाए। अदालत ने इस व्यवहार को गंभीर अपराध माना। पत्नी को नशीला पदार्थ देकर कराता था दुष्कर्म, खुद बनाता था वीडियो; अदालत ने कितने साल की सुनाई सजा?
 
 ### [UN की केयरटेकर चीफ बनीं कैथरीन पोलार्ड, दुनिया की 5 ताकतें एक नाम पर नहीं हो पाईं राजी](https://hindi.news18.com/world/america-united-nations-catherine-pollard-first-woman-interim-chief-2027-secretary-general-selectio-11075492.html)
 *News18 Hindi (World)* - Dec 22, 09:00 IST (iso: 2026-12-22T03:30:40+00:00)
 <!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/catherine-2026-12-73db8aed1cd460d0ab864f0abace9ba9-1200x800.jpg -->
 
 संयुक्त राष्ट्र सुरक्षा परिषद ने कैथरीन पोलार्ड को अंतरिम महासचिव की सिफारिश की। पांच स्थायी सदस्यों के बीच नए प्रमुख पर सहमति नहीं बनी। पोलार्ड 1 जनवरी 2027 से पद संभालेंगी। Catherine Pollard: संयुक्त राष्ट्र के नए महासचिव के नाम पर अमेरिका, रूस, चीन, ब्रिटेन और फ्रांस के बीच सहमति नहीं बन पाई है. पांचों स्थायी सदस्य देशों की खींचतान के बीच सुरक्षा परिषद ने गुयाना की कैथरीन पोलार्ड को दो महीने के लिए अंतरिम प्रमुख बनाने की सिफारिश की है.
+
+---
+
+## दुनिया
+
+### [फिर डोली धरती, कर्नाटक में आया 4.0 तीव्रता का भूकंप, लगे झटके](https://www.abplive.com/news/india/karnataka-earthquake-chikkamagaluru-hassan-and-kodagu-ncs-reported-3230212)
+*ABP Live (India)* - Dec 22, 09:19 IST (iso: 2026-12-22T03:49:15+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/1393854b10e168e9941e1037f33b686317979123188181200_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+कर्नाटक के दक्षिण कन्नड़ जिले में मंगलवार सुबह 4.0 तीव्रता का भूकंप आया। राष्ट्रीय भूकंपीय केंद्र के अनुसार केंद्र जमीन से पांच किलोमीटर गहराई पर था। नेशनल सेंटर फॉर सीस्मोलॉजी (NCS) के अनुसार यह भूकंप सुबह 7:20:21 बजे (IST) आया और इसका केंद्र जमीन से 5 किलोमीटर की गहराई पर था. फिर डोली धरती, कर्नाटक में आया 4.0 तीव्रता का भूकंप, लगे झटके।
+
+### [स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया, क्या हैं इसके मायने?](https://www.amarujala.com/world/spacex-achieve-milestone-super-heavy-booster-successfully-caught-in-launch-tower-boosting-reusability-effort-2026-12-22)
+*Amar Ujala World* - Dec 22, 08:57 IST (iso: 2026-12-22T03:27:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/satarashapa-rakata-karayakarama_c3f3820369585b184c226131ddbbe18b.gif?w=1200&dpr=1.0 -->
+
+स्पेसएक्स ने स्टारशिप सुपर हेवी बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा। यह पुनर्भवन प्रयासों में बड़ी कदम है। बूस्टर को वापस लाने से लागत में कमी आएगी। स्पेसएक्स की बड़ी सफलता: स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया, क्या हैं इसके मायने?
 
 ---
 

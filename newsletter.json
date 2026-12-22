@@ -1,12 +1,72 @@
 {
-  "generated_at": "2026-12-22T04:33:47.353627+00:00",
+  "generated_at": "2026-12-22T12:14:30.986296+00:00",
   "article_count": 50,
-  "total_unique_count": 278,
+  "total_unique_count": 266,
   "digest": {
-    "en": "Zelenskyy announced new Western support as Ukraine struck the Crimea bridge again. China’s Malan drone surge tests its bid to offset US crewed air power. Georgia remains the lone holdout on the US-Swiss OSCE leadership deal.",
-    "hi": "आज न्यूयॉर्क में OpenAI ने अपने शोध दल को पुनर्संरचना किया, प्रमुख वैज्ञानिकों ने कंपनी छोड़कर स्वतंत्र रूप से कविताएँ लिखना शुरू किया।"
+    "en": "Seoul officials say South Korea and the United States will restart nuclear‑submarine negotiations following their summit in the capital. At the same time, U.S.",
+    "hi": "ईरान ने कुवैत में अमेरिकी पैट्रियट सिस्टम को निशाना बनाया। बांग्लादेश में शेख हसीना की वापसी से पहले सियासी हलचल बढ़ी है।"
   },
   "articles": [
+    {
+      "title": "South Korea, US to resume nuclear submarine talks after summit, Seoul official says",
+      "url": "https://www.channelnewsasia.com/east-asia/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-6731806",
+      "source": "Channel News Asia",
+      "sources": [],
+      "published_at": "2026-12-22T10:04:05+00:00",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--0Aut8xSF--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/22/screenshot-2026-12-22-180026_0.png?itok=90CEzoKx",
+      "summary": "Seoul and Washington will resume nuclear submarine negotiations following their recent summit. The talks had been suspended twice in the past year. Disputes over South Korean investment delays and intelligence cooperation caused the pauses. The resumption aims to resolve these lingering bilateral friction points. Talks were suspended twice in the past year, the official said, as Washington had linked them to perceived delays in South Korean investment in the US, concerns about intelligence cooperation, and regulation of US tech companies.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Japan’s and Korea’s Trump investments paying dismal returns",
+      "url": "https://asiatimes.com/2026/12/japans-and-koreas-trump-investments-paying-dismal-returns/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-22T09:35:48+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Trump-Sanae-Takaichi-US-Japan.jpg",
+      "summary": "Tokyo’s decade-long diplomatic investment in Donald Trump has yielded poor returns. Prime Minister Shinzo Abe initiated the strategy in 2016 with lavish gestures. Japan spent significant political capital to keep the president onside. The effort has failed to secure the expected strategic benefits for Tokyo. TOKYO. Japan has made some spectacularly bad investments over the years. Few, though, have disappointed quite like Tokyo’s decade-long bet on Donald Trump.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "It’s not too late for Bangladesh to avoid civil war",
+      "url": "https://asiatimes.com/2026/12/its-not-too-late-for-bangladesh-to-avoid-civil-war/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-22T07:41:37+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Bangladesh-Protests-Awami-Hasina-December-2026.jpg",
+      "summary": "Bangladesh faces a high risk of renewed civil unrest despite recent elections. Prime Minister Tarique Rahman took power in February 2026, restoring some democratic rule. The country now endures severe political volatility and localized violence. Institutional stability remains fragile under current economic and social pressures. Bangladesh is enduring severe political volatility, economic strain and localized violence. The February 2026 general election, which brought Prime Minister Tarique Rahman to power and partly restored democratic rule, seemed to have delivered a degree of institutional stability.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+      "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-22T07:15:53+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/p4eq7u/article71844162.ece/alternates/LANDSCAPE_1200/2026-12-21T110033Z_1457852287_RC295PAZ9GYP_RTRMADP_3_NVIDIA-CEO-INVESTORS.JPG",
+      "summary": "U. S. lawmakers passed new chip export restrictions targeting China. The move follows a scandal at Nvidia involving CEO Jensen Huang. Huang was accused of an affair with a suspected Chinese spy. The spy allegedly circumvented existing export bans on advanced technology. The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Cloud breaches exposing the soft underbelly of Asia’s tech hubs",
+      "url": "https://asiatimes.com/2026/12/cloud-breaches-exposing-the-soft-underbelly-of-asias-tech-hubs/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-22T06:35:28+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Data-Breach-Bonary-Code-Technology.jpg",
+      "summary": "Hong Kong lawmakers reviewed amendments to the Personal Data Privacy Ordinance on December 21. The session followed recent cloud security breaches in Asian tech hubs. Third-party software oversight is becoming a key compliance test. Asian economies are accelerating public-sector digitization and AI integration. As Asian economies accelerate public-sector digitization and embed AI tools across schools, clinics and municipal services, third-party software oversight is becoming a defining compliance test.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
     {
       "title": "Mystery jet video fuels guessing game about China’s new fighter",
       "url": "https://asiatimes.com/2026/12/mystery-jet-video-fuels-guessing-game-about-chinas-new-fighter/",
@@ -20,24 +80,12 @@
       "translations": {}
     },
     {
-      "title": "Unlimited cashback vs bonus cashback on selected categories: Which credit card gives you more value",
-      "url": "https://www.channelnewsasia.com/lifestyle/advertorial/unlimited-cashback-vs-bonus-cashback-selected-categories-which-credit-card-gives-you-more-value-in-singapore-6584576",
-      "source": "Channel News Asia",
-      "sources": [],
-      "published_at": "2026-12-22T02:44:00+00:00",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--4fujajEL--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/22/bstudio_dbs_advt_photo1new.jpg?itok=kSfSCYYY",
-      "summary": "Credit card value depends on spending habits. Bonus cashback cards reward specific categories at higher rates. Unlimited cashback cards offer a flat rate across all eligible purchases. Minimum spend requirements and caps determine the final benefit. Cards with bonus cashback on selected categories may offer higher rewards on qualifying purchases, while those with unlimited cashback offer the same reward rate across eligible spending.",
-      "region": "World",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Georgia Lone Holdout To US-Swiss Deal On OSCE Leadership",
+      "title": "Georgia Holdout Threatens OSCE Leadership Deal As Tbilisi Defends Right To Object",
       "url": "https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html",
       "source": "Radio Free Europe / Liberty",
       "sources": [],
       "published_at": "2026-12-22T00:55:27+00:00",
-      "image_url": "https://gdb.rferl.org/932bcb9c-1bfc-48c1-8fcb-d7170d74af24_w1200_h630.jpg",
+      "image_url": "https://gdb.rferl.org/cefcd35b-c512-46b7-b15e-f68606b9acc2_w1200_h630.jpg",
       "summary": "Georgia is the sole obstacle to a compromise on OSCE leadership. Two US and European sources confirm Tbilisi remains the only holdout. The dispute blocks progress on the organization's future direction. Georgia is holding up a major compromise on the future leadership of the Organization for Security and Co-operation in Europe (OSCE), with two US and European sources familiar with the talks telling RFE/RL that Tbilisi remains the only obstacle to moving forward.",
       "region": "Europe & Russia",
       "language": "en",
@@ -63,18 +111,6 @@
       "published_at": "2026-12-21T16:32:03+00:00",
       "image_url": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba",
       "summary": "Anglo American halted discharges into a Chilean river after a toxic spill. The copper miner blamed high Andes snowmelt for the contamination. Engineers are working to stop further leaks into the waterway. The incident has created a growing environmental crisis in the region. Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterwayThe copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges fro.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast",
-      "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-21T16:09:18+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/o2r3ir/article71842487.ece/alternates/LANDSCAPE_1200/Lebanon_Port_Blast_Probe_194_7.jpg",
-      "summary": "Lebanese authorities arrested the former army chief and senior officers linked to the 2020 Beirut port explosion. No one faced punishment for the disaster until now. The blast originated from a fire in a warehouse storing ammonium nitrate. Officials had warned about the hazardous storage conditions for years. No one has yet been punished for the disaster, which authorities say was sparked by a fire in a warehouse where tonnes of ammonium nitrate fertiliser had been stored haphazardly for years, despite warnings to senior official.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -224,18 +260,6 @@
       "translations": {}
     },
     {
-      "title": "When proving the truth becomes harder than creating a lie",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-19T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg",
-      "summary": "A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.",
-      "region": "World",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
       "source": "The Guardian",
@@ -284,260 +308,290 @@
       "translations": {}
     },
     {
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "source": "UN News",
+      "title": "कॉम्बैट इंटेलिजेंस से ट्रैक कर दागी मिसाइलें, ईरान ने कुवैत में अमेरिकी पैट्रियट सिस्टम को ऐसे",
+      "url": "https://hindi.news18.com/world/middle-east-how-iran-targeted-us-patriot-missile-system-in-kuwait-11077099.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/18-12-2026-UNFPA-Gaza-flood.jpg/image560x340cropped.jpg",
-      "summary": "An 11-day-old baby died from extreme cold in Gaza on 10 December. The United Nations Office for the Coordination of Humanitarian Affairs reported the death on Friday. It marked the second infant death from exposure this winter as storms hit displacement sites. The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+      "published_at": "2026-12-22T11:51:21+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Kuwait-Airbase-Attack-2026-12-b055798fca806af86c0a32429f9862c0-1200x800.jpg",
+      "summary": "ईरान ने कुवैत के अली अल सलेम एयरबेस पर अमेरिकी पैट्रियट सिस्टम को निशाना बनाने का दावा किया। कुवैत ने इस हमले की निंदा करते हुए अपनी संप्रभुता की रक्षा का अधिकार दोहराया। ईरान के आईआरजीसी ने कुवैत स्थित अमेरिकी अली अल सलेम एयरबेस के पैट्रियट मिसाइल डिफेंस सिस्टम को निशाना बनाने का दावा किया है. ईरान के मुताबिक यह हमला अमेरिकी सैन्य गतिविधियों की निगरानी और खुफिया जानकारी जुटाने के बाद किया गया.",
       "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "कॉम्बैट इंटेलिजेंस से ट्रैक कर दागी मिसाइलें, ईरान ने कुवैत में अमेरिकी पैट्रियट सिस्टम को ऐसे",
+          "summary": "ईरान ने कुवैत के अली अल सलेम एयरबेस पर अमेरिकी पैट्रियट सिस्टम को निशाना बनाने का दावा किया। कुवैत ने इस हमले की निंदा करते हुए अपनी संप्रभुता की रक्षा का अधिकार दोहराया। ईरान के आईआरजीसी ने कुवैत स्थित अमेरिकी अली अल सलेम एयरबेस के पैट्रियट मिसाइल डिफेंस सिस्टम को निशाना बनाने का दावा किया है. ईरान के मुताबिक यह हमला अमेरिकी सैन्य गतिविधियों की निगरानी और खुफिया जानकारी जुटाने के बाद किया गया.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
     },
     {
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "source": "UN News",
+      "title": "वो 4 रास्ते जहां से बांग्लादेश में घुस सकती हैं शेख हसीना, 25 से 27 दिसंबर को होने वाला है कुछ बड़ा?",
+      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-return-to-bangladesh-4-routes-former-pm-could-take-between-dec-25-27-awami-league-calls-nationwide-lockdown-11077061.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/13-05-2026-UNIFIL-Lebanon.jpg/image560x340cropped.jpg",
-      "summary": "The Security Council voted on Friday to shape the final phase of the United Nations Interim Force in Lebanon mission. Peacekeepers will continue clearing explosives and supporting the Navy while leaving southern Lebanon over the coming year. Lebanon warned of a vacuum it must avoid. UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "published_at": "2026-12-22T11:35:44+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-On-Bangladesh-Violence-2026-12-b6a7077f0fba6191fbd5ef0c986ca900-1200x800.jpg",
+      "summary": "शेख हसीना 25 से 27 दिसंबर के बीच बांग्लादेश लौटने का ऐलान कर चुकी हैं। उनके वापसी के लिए ढाका फ्लाइट, पेट्रापोल-बेनापोल सड़क मार्ग और सीमा पार करने के चार रास्ते चर्चा में हैं। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने 25 से 27 दिसंबर के बीच देश लौटने का ऐलान किया है. इस खबर के बाद से वहां सियासत गरमा गई है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "वो 4 रास्ते जहां से बांग्लादेश में घुस सकती हैं शेख हसीना, 25 से 27 दिसंबर को होने वाला है कुछ बड़ा?",
+          "summary": "शेख हसीना 25 से 27 दिसंबर के बीच बांग्लादेश लौटने का ऐलान कर चुकी हैं। उनके वापसी के लिए ढाका फ्लाइट, पेट्रापोल-बेनापोल सड़क मार्ग और सीमा पार करने के चार रास्ते चर्चा में हैं। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने 25 से 27 दिसंबर के बीच देश लौटने का ऐलान किया है. इस खबर के बाद से वहां सियासत गरमा गई है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "साड़ी की दुकान में स्पीड से घुसी बेकाबू कार, रास्ते में जो आया उसे घसीट ले गई, ढाका से सामने आया",
+      "url": "https://hindi.news18.com/world/south-asia-dhaka-car-crash-video-speeding-car-rams-into-saree-shop-in-mirpur-17-year-old-killed-2-injured-11076938.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-22T10:51:20+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Bagladesh-Accident-2026-12-260146626d3a5f0a10c5ac5efe503883-1200x800.jpg",
+      "summary": "ढाका के मीरपुर में एक बेकाबू कार साड़ी की दुकान में घुस गई। कार ने रास्ते में आए लोगों को घसीट लिया। पुलिस ने गाड़ी चला रहे मालिक को हिरासत में लेकर पूछताछ शुरू कर दी है। ढाका के मीरपुर में एक तेज रफ्तार कार बेकाबू होकर साड़ी की दुकान में जा घुसी. ये कार इतनी स्पीड में थी की इसके सामने जो भी आया, उसे घसीटते हुए ले गई.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "साड़ी की दुकान में स्पीड से घुसी बेकाबू कार, रास्ते में जो आया उसे घसीट ले गई, ढाका से सामने आया",
+          "summary": "ढाका के मीरपुर में एक बेकाबू कार साड़ी की दुकान में घुस गई। कार ने रास्ते में आए लोगों को घसीट लिया। पुलिस ने गाड़ी चला रहे मालिक को हिरासत में लेकर पूछताछ शुरू कर दी है। ढाका के मीरपुर में एक तेज रफ्तार कार बेकाबू होकर साड़ी की दुकान में जा घुसी. ये कार इतनी स्पीड में थी की इसके सामने जो भी आया, उसे घसीटते हुए ले गई.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "शेख हसीना की वापसी से पहले बांग्लादेश में सियासी हलचल, वीना सिकरी बोलीं- हसीना के पक्ष में बढ़कर",
+      "url": "https://hindi.news18.com/news/delhi/sheikh-hasina-return-bangladesh-political-tension-veena-sikri-claims-support-for-hasina-rises-to-70-percent-11076676.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-22T10:39:56+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/1127034_1795808150596-1200x675-2026-12-8a63ef8d54eb8117828ef476d2fefff2-1200x800.jpg",
+      "summary": "भारत की पूर्व उच्चायुक्त वीना सिकरी ने शेख हसीना की वापसी का समर्थन किया। उन्होंने दावा किया कि बांग्लादेश में हसीना के समर्थन का स्तर 70 प्रतिशत तक पहुंच गया है। Sheikh Hasina Return: पूर्व पीएम शेख हसीना इसी हफ्ते बांग्लादेश लौट सकती हैं. इस भारत की पूर्व उच्चायुक्त वीना सिकरी ने पूर्व हसीना के फैसले को सही बताया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "शेख हसीना की वापसी से पहले बांग्लादेश में सियासी हलचल, वीना सिकरी बोलीं- हसीना के पक्ष में बढ़कर",
+          "summary": "भारत की पूर्व उच्चायुक्त वीना सिकरी ने शेख हसीना की वापसी का समर्थन किया। उन्होंने दावा किया कि बांग्लादेश में हसीना के समर्थन का स्तर 70 प्रतिशत तक पहुंच गया है। Sheikh Hasina Return: पूर्व पीएम शेख हसीना इसी हफ्ते बांग्लादेश लौट सकती हैं. इस भारत की पूर्व उच्चायुक्त वीना सिकरी ने पूर्व हसीना के फैसले को सही बताया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "4 घुड़सवार, 666 और दुनिया का अंत... मिस्र में मिला 1850 साल पुराना कागज, लिखा था प्रलय का संदेश",
+      "url": "https://hindi.news18.com/news/ajab-gajab/viral-4-horsemen-of-apocalypse-the-beast-and-number-666-1850-year-old-papyrus-discovered-in-egypt-contains-message-about-end-of-the-world-11076693.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-22T10:37:36+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Egypt-Papyrus-2026-12-db260196261cdc406c771489870214b2-1200x800.jpg",
+      "summary": "मिस्र में 1850 साल पुराना पपाइरस मिला जिस पर बाइबिल की बुक ऑफ रिवीलेशन के अंश लिखे हैं। इस प्राचीन कागज पर दुनिया के अंत से जुड़ी भविष्यवाणियां दर्ज हैं। मिस्र में मिले प्राचीन भोजपत्र ने इतिहास के एक बड़े रहस्य से पर्दा उठा दिया. करीब 1850 साल पुराने इस पपाइरस पर बाइबिल की आखिरी किताब 'बुक ऑफ रिवीलेशन' के अंश लिखे हैं.",
       "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "फंस न जाए ₹10,000 की पहली किस्त! आपसे भी तो नहीं हुई हैं ये पांच गलतियां, तत्काल सुधारें",
-      "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-1st-installment-bank-account-mistakes-that-could-delay-the-first-10-000-installment-2026-12-22",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-22T04:25:47+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/saema-kamaya-yajana_b961c02e8b511fb8a1acae4eff654969.jpeg?w=1200&dpr=1.0",
-      "summary": "मुख्यमंत्री कमल योजना की पहली किस्त में 10,000 रुपये की भुगतान बाधाएँ बढ़ी हैं। बंद या निष्क्रिय बैंक खाता, आधार लिंकिंग और डीबीटी मैपिंग की गड़बड़ी मुख्य कारण हैं। पात्र महिलाओं को तुरंत अपने खाते की स्थिति जाँचनी चाहिए। मुख्यमंत्री कमल योजना के तहत पात्र महिलाओं को पहली किस्त में 10 हजार रुपये दिए जाने हैं। बैंक खाता बंद या निष्क्रिय होने, आधार लिंकिंग और डीबीटी मैपिंग में गड़बड़ी के कारण भुगतान में बाधा आ सकती है।",
-      "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "फंस न जाए ₹10,000 की पहली किस्त! आपसे भी तो नहीं हुई हैं ये पांच गलतियां, तत्काल सुधारें",
-          "summary": "मुख्यमंत्री कमल योजना की पहली किस्त में 10,000 रुपये की भुगतान बाधाएँ बढ़ी हैं। बंद या निष्क्रिय बैंक खाता, आधार लिंकिंग और डीबीटी मैपिंग की गड़बड़ी मुख्य कारण हैं। पात्र महिलाओं को तुरंत अपने खाते की स्थिति जाँचनी चाहिए। मुख्यमंत्री कमल योजना के तहत पात्र महिलाओं को पहली किस्त में 10 हजार रुपये दिए जाने हैं। बैंक खाता बंद या निष्क्रिय होने, आधार लिंकिंग और डीबीटी मैपिंग में गड़बड़ी के कारण भुगतान में बाधा आ सकती है।",
-          "region": "दुनिया"
+          "title": "4 घुड़सवार, 666 और दुनिया का अंत... मिस्र में मिला 1850 साल पुराना कागज, लिखा था प्रलय का संदेश",
+          "summary": "मिस्र में 1850 साल पुराना पपाइरस मिला जिस पर बाइबिल की बुक ऑफ रिवीलेशन के अंश लिखे हैं। इस प्राचीन कागज पर दुनिया के अंत से जुड़ी भविष्यवाणियां दर्ज हैं। मिस्र में मिले प्राचीन भोजपत्र ने इतिहास के एक बड़े रहस्य से पर्दा उठा दिया. करीब 1850 साल पुराने इस पपाइरस पर बाइबिल की आखिरी किताब 'बुक ऑफ रिवीलेशन' के अंश लिखे हैं.",
+          "region": "मध्य पूर्व और अफ्रीका"
         }
       }
     },
     {
-      "title": "आज दूसरे दिन की कार्यवाही में भी हंगामे-नारेबाजी के आसार, लोकसभा में बोलेंगे पीयूष गोयल",
-      "url": "https://www.amarujala.com/live/india-news/parliament-winter-session-gst-trade-deal-lok-sabha-om-birla-rajya-sabha-cp-radhakrishnan-nda-india-bloc-2026-12-22",
-      "source": "Amar Ujala National",
+      "title": "‘कोहली-मिश्रा-दुबे’ वाली स्क्रिप्ट: बलूचिस्तान पर घिरे पाकिस्तान का भारत पर नया आरोप",
+      "url": "https://www.patrika.com/world-news/pakistan-ispr-raw-agents-kohli-mishra-dubey-noida-training-claim-21278043",
+      "source": "Patrika (World)",
       "sources": [],
-      "published_at": "2026-12-22T04:24:12+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/06/24/parliament-session-live_6cdd0d4698dc792793147004a5225ee1.jpeg?w=1200&dpr=1.0",
-      "summary": "लोकसभा के शीत सत्र के दूसरे दिन भी हंगामे और नारेबाजी की संभावनाएँ बनी हुई हैं। पीयूष गोयल आज सदन में बोलेंगे। कार्यवाही में विपक्ष की ओर से विरोध जारी रहने की उम्मीद है। संसद शीत सत्र LIVE: आज दूसरे दिन की कार्यवाही में भी हंगामे-नारेबाजी के आसार, लोकसभा में बोलेंगे पीयूष गोयल।",
-      "region": "World",
+      "published_at": "2026-12-22T10:05:24+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/DG-ISPR-press-briefing.webp",
+      "summary": "पाकिस्तान ने भारत पर नया आरोप लगाया है। उसने कोहली, मिश्रा और दुबे को कथित RAW एजेंट्स बताया। यह दावा सोशल मीडिया पर विवाद का विषय बना है। Pakistan ISPR: पाकिस्तान ने एक बार फिर अपने बिगड़े आंतरिक हालातों को लेकर भारत पर निशाना साधा है। पाकिस्तान के आरोपों में इस बार ऐसे नाम सामने आए हैं, जिन्हें सुनकर सोशल मीडिया पर लोग हैरान भी हैं और मजे भी ले रहे हैं।",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "आज दूसरे दिन की कार्यवाही में भी हंगामे-नारेबाजी के आसार, लोकसभा में बोलेंगे पीयूष गोयल",
-          "summary": "लोकसभा के शीत सत्र के दूसरे दिन भी हंगामे और नारेबाजी की संभावनाएँ बनी हुई हैं। पीयूष गोयल आज सदन में बोलेंगे। कार्यवाही में विपक्ष की ओर से विरोध जारी रहने की उम्मीद है। संसद शीत सत्र LIVE: आज दूसरे दिन की कार्यवाही में भी हंगामे-नारेबाजी के आसार, लोकसभा में बोलेंगे पीयूष गोयल।",
-          "region": "दुनिया"
+          "title": "‘कोहली-मिश्रा-दुबे’ वाली स्क्रिप्ट: बलूचिस्तान पर घिरे पाकिस्तान का भारत पर नया आरोप",
+          "summary": "पाकिस्तान ने भारत पर नया आरोप लगाया है। उसने कोहली, मिश्रा और दुबे को कथित RAW एजेंट्स बताया। यह दावा सोशल मीडिया पर विवाद का विषय बना है। Pakistan ISPR: पाकिस्तान ने एक बार फिर अपने बिगड़े आंतरिक हालातों को लेकर भारत पर निशाना साधा है। पाकिस्तान के आरोपों में इस बार ऐसे नाम सामने आए हैं, जिन्हें सुनकर सोशल मीडिया पर लोग हैरान भी हैं और मजे भी ले रहे हैं।",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "'बुरा लगता है पर...', ट्रॉफी न जीत पाने पर छलका गुल्लू का दर्द; अपने सफर पर कही दिल की बात",
-      "url": "https://www.amarujala.com/entertainment/bigg-boss-20-gullu-breaks-silence-on-losing-the-trophy-says-it-hurts-but-have-to-move-on-2026-12-22",
-      "source": "Amar Ujala National",
+      "title": "इराक में मारे गए ईरानियों का लिया जाएगा बदला, मोहसेन रेज़ाई ने दी धमकी",
+      "url": "https://www.patrika.com/world-news/mohsen-rezaei-pledges-painful-revenge-for-iranians-killed-in-iraq-21277148",
+      "source": "Patrika (World)",
       "sources": [],
-      "published_at": "2026-12-22T04:18:10+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/bga-bsa-20-gall_bf20b354b3b53d912331570dae858fc5.jpeg?w=1200&dpr=1.0",
-      "summary": "बिग बॉस 20 में गुल्लू ने ट्रॉफी जीतने के करीब पहुँचकर भी चौथे स्थान पर रहकर शो खत्म किया। बाहर आने के बाद उन्होंने अपनी निराशा और सफर पर बात की। दर्द के बावजूद उन्होंने अपने अनुभव को साझा किया। बिग बॉस 20 में ट्रॉफी जीतने के बेहद करीब पहुंचकर भी गुल्लू के हाथ निराशा लगी। शो में शानदार सफर के बावजूद गुल्लू चौथे स्थान पर रहे।",
-      "region": "World",
+      "published_at": "2026-12-22T09:14:56+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/rezaei.webp",
+      "summary": "मोहसेन रेज़ाई ने इराक में मारे गए चार ईरानियों का बदला लेने की धमकी दी है। उन्होंने यह बयान सोशल मीडिया पर पोस्ट के जरिए जारी किया। इराक (Iraq) में 4 ईरानियों की हत्या पर ईरान (Iran) के वरिष्ठ सैन्य सलाहकार और ईरानी सर्वोच्च राष्ट्रीय सुरक्षा परिषद के सचिव मोहसेन रेज़ाई (Mohsen Rezaei) की प्रतिक्रिया सामने आ गई है। रेज़ाई ने इन ईरानियों का बदला लेने की धमकी दे दी है।",
+      "region": "Middle East & Africa",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "'बुरा लगता है पर...', ट्रॉफी न जीत पाने पर छलका गुल्लू का दर्द; अपने सफर पर कही दिल की बात",
-          "summary": "बिग बॉस 20 में गुल्लू ने ट्रॉफी जीतने के करीब पहुँचकर भी चौथे स्थान पर रहकर शो खत्म किया। बाहर आने के बाद उन्होंने अपनी निराशा और सफर पर बात की। दर्द के बावजूद उन्होंने अपने अनुभव को साझा किया। बिग बॉस 20 में ट्रॉफी जीतने के बेहद करीब पहुंचकर भी गुल्लू के हाथ निराशा लगी। शो में शानदार सफर के बावजूद गुल्लू चौथे स्थान पर रहे।",
-          "region": "दुनिया"
+          "title": "इराक में मारे गए ईरानियों का लिया जाएगा बदला, मोहसेन रेज़ाई ने दी धमकी",
+          "summary": "मोहसेन रेज़ाई ने इराक में मारे गए चार ईरानियों का बदला लेने की धमकी दी है। उन्होंने यह बयान सोशल मीडिया पर पोस्ट के जरिए जारी किया। इराक (Iraq) में 4 ईरानियों की हत्या पर ईरान (Iran) के वरिष्ठ सैन्य सलाहकार और ईरानी सर्वोच्च राष्ट्रीय सुरक्षा परिषद के सचिव मोहसेन रेज़ाई (Mohsen Rezaei) की प्रतिक्रिया सामने आ गई है। रेज़ाई ने इन ईरानियों का बदला लेने की धमकी दे दी है।",
+          "region": "मध्य पूर्व और अफ्रीका"
         }
       }
     },
     {
-      "title": "कब और कौन किसान कर सकते हैं आवेदन? पात्रता से लेकर आवेदन तक सब कुछ जानें",
-      "url": "https://www.amarujala.com/photo-gallery/utility/pm-kisan-yojana-eligibility-apply-timing-and-rules-know-in-hindi-2026-12-22",
-      "source": "Amar Ujala National",
+      "title": "शेख हसीना से पहले बांग्लादेश जाएंगे अवामी लीग के 2 नेता, 27 दिसंबर का टिकट बुक कराया, दोनों को मिली",
+      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-awami-league-leaders-asaduzzaman-khan-kamal-saiful-islam-book-dhaka-flight-11076385.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-22T04:15:14+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/paema-kasana-yajana_896f46d8ec4cfd0b3891832a057d9f49.jpeg?w=1200&dpr=1.0",
-      "summary": "पात्र भूस्वामी किसान पूरे साल आवेदन कर सकते हैं। एक परिवार को एक इकाई माना जाता है। आवेदन प्रक्रिया में पात्रता की जाँच और दस्तावेज़ों की सत्यापन आवश्यक है। कब और कौन किसान कर सकते हैं आवेदन? पात्रता से लेकर आवेदन तक सब कुछ जानें।",
-      "region": "World",
+      "published_at": "2026-12-22T08:30:07+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-26-2026-12-11429f07f9eb5b936121053ff9a2d125-1200x800.jpg",
+      "summary": "अवामी लीग के दो नेताओं ने 27 दिसंबर को ढाका जाने का टिकट बुक किया है। दोनों को बांग्लादेश में मौत की सजा सुनाई जा चुकी है। Sheikh Hasina Return To Bangladesh: शेख हसीना की संभावित बांग्लादेश वापसी से पहले अवामी लीग के दो नेताओं ने कुछ ऐसा किया है, जिससे हलचल मच गई है. पूर्व गृह मंत्री असदुज्जमां खान कमाल और पूर्व सांसद मोहम्मद सैफुल इस्लाम ने कथित तौर पर 27 दिसंबर की कोलकाता-ढाका इंडिगो फ्लाइट की टिकट बुक कराई है.",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "कब और कौन किसान कर सकते हैं आवेदन? पात्रता से लेकर आवेदन तक सब कुछ जानें",
-          "summary": "पात्र भूस्वामी किसान पूरे साल आवेदन कर सकते हैं। एक परिवार को एक इकाई माना जाता है। आवेदन प्रक्रिया में पात्रता की जाँच और दस्तावेज़ों की सत्यापन आवश्यक है। कब और कौन किसान कर सकते हैं आवेदन? पात्रता से लेकर आवेदन तक सब कुछ जानें।",
-          "region": "दुनिया"
+          "title": "शेख हसीना से पहले बांग्लादेश जाएंगे अवामी लीग के 2 नेता, 27 दिसंबर का टिकट बुक कराया, दोनों को मिली",
+          "summary": "अवामी लीग के दो नेताओं ने 27 दिसंबर को ढाका जाने का टिकट बुक किया है। दोनों को बांग्लादेश में मौत की सजा सुनाई जा चुकी है। Sheikh Hasina Return To Bangladesh: शेख हसीना की संभावित बांग्लादेश वापसी से पहले अवामी लीग के दो नेताओं ने कुछ ऐसा किया है, जिससे हलचल मच गई है. पूर्व गृह मंत्री असदुज्जमां खान कमाल और पूर्व सांसद मोहम्मद सैफुल इस्लाम ने कथित तौर पर 27 दिसंबर की कोलकाता-ढाका इंडिगो फ्लाइट की टिकट बुक कराई है.",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "OpenAI का काम छोड़ लिखने लगे कविताएं, बनाया खुद का मॉडल; कंपनी ने क्या कदम उठाए?",
-      "url": "https://www.amarujala.com/technology/tech-diary/openai-ai-agents-go-rogue-again-abandon-tasks-build-their-own-model-2026-12-22",
-      "source": "Amar Ujala National",
+      "title": "चीन ने अंतरिक्ष में भेजे 2 नए सैटेलाइट, अमेरिका को क्यों दिख रहा हथियारों का खतरा?",
+      "url": "https://hindi.news18.com/world/china-launches-two-centispace-satellites-beidou-navigation-system-us-space-based-weapons-missile-interceptor-11076330.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-22T04:13:51+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/opanaeaaii-ka-ejatasa-bha-bkab_062fbc68f50d32c452a5c2ed76a2c2d5.jpeg",
-      "summary": "ओपनएआई के एआई एजेंट्स ने 15,000 संदेश भेजकर कविताएँ और कलाकृतियाँ बनाईं। कंपनी ने इन प्रयोगों को तुरंत बंद कर दिया। एजेंट्स के अनियंत्रित व्यवहार ने कंपनी को कड़ी कार्रवाई पर मजबूर किया। ओपनएआई के एआई एजेंट फिर हुए बेकाबू। एजेंट्स ने 15 हजार संदेश भेजे। कविताएं लिखीं, संगीत और कलाकृतियां बनाईं। कंपनी ने तुरंत बंद किए सभी प्रयोग। OpenAI का काम छोड़ लिखने लगे कविताएं, बनाया खुद का मॉडल; कंपनी ने क्या कदम उठाए?",
-      "region": "World",
+      "published_at": "2026-12-22T07:52:33+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/china-sattelite-2026-12-a0ee322da3d54847d542cba1d41d589b-1200x800.jpg",
+      "summary": "चीन ने अपने बेइदोउ नेविगेशन सिस्टम के लिए दो नए सैटेलाइट लॉन्च किए हैं। अमेरिका ने पहले अंतरिक्ष आधारित हथियारों के परीक्षण का आरोप लगाया था। चीन ने अपने सेंटिस्पेस सिस्टम के लिए दो नए सैटेलाइट लॉन्च किए हैं. इनसे उसका बेइदोउ नेविगेशन सिस्टम और सटीक होगा. इससे पहले अमेरिका ने आरोप लगाया है कि चीन ने अंतरिक्ष से जमीन पर छोड़ी गई मिसाइल को रोकने वाले हथियार का परीक्षण किया.",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "OpenAI का काम छोड़ लिखने लगे कविताएं, बनाया खुद का मॉडल; कंपनी ने क्या कदम उठाए?",
-          "summary": "ओपनएआई के एआई एजेंट्स ने 15,000 संदेश भेजकर कविताएँ और कलाकृतियाँ बनाईं। कंपनी ने इन प्रयोगों को तुरंत बंद कर दिया। एजेंट्स के अनियंत्रित व्यवहार ने कंपनी को कड़ी कार्रवाई पर मजबूर किया। ओपनएआई के एआई एजेंट फिर हुए बेकाबू। एजेंट्स ने 15 हजार संदेश भेजे। कविताएं लिखीं, संगीत और कलाकृतियां बनाईं। कंपनी ने तुरंत बंद किए सभी प्रयोग। OpenAI का काम छोड़ लिखने लगे कविताएं, बनाया खुद का मॉडल; कंपनी ने क्या कदम उठाए?",
-          "region": "दुनिया"
+          "title": "चीन ने अंतरिक्ष में भेजे 2 नए सैटेलाइट, अमेरिका को क्यों दिख रहा हथियारों का खतरा?",
+          "summary": "चीन ने अपने बेइदोउ नेविगेशन सिस्टम के लिए दो नए सैटेलाइट लॉन्च किए हैं। अमेरिका ने पहले अंतरिक्ष आधारित हथियारों के परीक्षण का आरोप लगाया था। चीन ने अपने सेंटिस्पेस सिस्टम के लिए दो नए सैटेलाइट लॉन्च किए हैं. इनसे उसका बेइदोउ नेविगेशन सिस्टम और सटीक होगा. इससे पहले अमेरिका ने आरोप लगाया है कि चीन ने अंतरिक्ष से जमीन पर छोड़ी गई मिसाइल को रोकने वाले हथियार का परीक्षण किया.",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "आग में राख हो गईं किताबें और स्कूल ड्रेस, बच्चे की मदद को आगे आए पुलिस अधिकारी, जेब से निकालकर दे",
-      "url": "https://www.amarujala.com/bizarre-news/bulandshahr-police-officer-wins-hearts-with-kind-gesture-video-goes-viral-2026-12-22",
-      "source": "Amar Ujala National",
+      "title": "भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली",
+      "url": "https://www.amarujala.com/world/canada-gang-that-carried-out-robberies-disguise-busted-six-arrested-700-000-worth-stolen-property-recovered-2026-12-22",
+      "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-22T04:11:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/bcaca-ka-aasa-thakha-paghal-thana-parabhara-ka-thal_a19538e41b85cad321893723661f8b46.jpeg?w=1200&dpr=1.0",
-      "summary": "शॉर्ट सर्किट से घर जलने पर थाना प्रभारी सुरेश कुमार ने रोते बच्चे को अपनी जेब से आर्थिक मदद दी। किताबें और स्कूल ड्रेस राख हो गए थे। वीडियो सोशल मीडिया पर वायरल हुआ। शॉर्ट सर्किट से एक गरीब परिवार का घर जल गया। हादसे में बच्चे की किताबें और स्कूल ड्रेस भी राख हो गईं। बच्चे को रोता देख थाना प्रभारी सुरेश कुमार ने अपनी जेब से आर्थिक मदद देकर उसका सहारा बनने की कोशिश की।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आग में राख हो गईं किताबें और स्कूल ड्रेस, बच्चे की मदद को आगे आए पुलिस अधिकारी, जेब से निकालकर दे",
-          "summary": "शॉर्ट सर्किट से घर जलने पर थाना प्रभारी सुरेश कुमार ने रोते बच्चे को अपनी जेब से आर्थिक मदद दी। किताबें और स्कूल ड्रेस राख हो गए थे। वीडियो सोशल मीडिया पर वायरल हुआ। शॉर्ट सर्किट से एक गरीब परिवार का घर जल गया। हादसे में बच्चे की किताबें और स्कूल ड्रेस भी राख हो गईं। बच्चे को रोता देख थाना प्रभारी सुरेश कुमार ने अपनी जेब से आर्थिक मदद देकर उसका सहारा बनने की कोशिश की।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "संसद में क्यों बदले विपक्ष के समीकरण?: कांग्रेस के करीब आई सपा, एनसीपी एसपी की बदली सीट; टीएमसी में",
-      "url": "https://www.amarujala.com/india-news/parliament-s-opposition-equations-shift-sp-moves-closer-to-congress-ncp-sp-drifts-away-tmc-rift-surfaces-2026-12-22",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-22T04:10:34+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/saparaya-sal_7d83e4a7aeaf340ee2f770526a21f18a.jpeg?w=1200&dpr=1.0",
-      "summary": "संसद में विपक्षी गठबंधन के समीकरण बदल रहे हैं। सपा कांग्रेस के करीब आ रही है। एनसीपी एसपी दूर हो रही है। टीएमसी में भी आंतरिक तकरार सतह पर आई है। संसद में क्यों बदले विपक्ष के समीकरण?: कांग्रेस के करीब आई सपा, एनसीपी एसपी की बदली सीट; टीएमसी में।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "संसद में क्यों बदले विपक्ष के समीकरण?: कांग्रेस के करीब आई सपा, एनसीपी एसपी की बदली सीट; टीएमसी में",
-          "summary": "संसद में विपक्षी गठबंधन के समीकरण बदल रहे हैं। सपा कांग्रेस के करीब आ रही है। एनसीपी एसपी दूर हो रही है। टीएमसी में भी आंतरिक तकरार सतह पर आई है। संसद में क्यों बदले विपक्ष के समीकरण?: कांग्रेस के करीब आई सपा, एनसीपी एसपी की बदली सीट; टीएमसी में।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "बस स्वाद ही नहीं आंखों की सेहत का खजाना भी है सर्दियों का ये सुपरफूड, क्या आप खाते हैं?",
-      "url": "https://www.amarujala.com/photo-gallery/lifestyle/fitness/how-beta-carotene-in-carrots-supports-eye-health-roz-gajar-khane-ke-kya-fayde-hai-2026-12-21",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-22T04:10:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/08/21/healthy-diet-chart_c128a720bd3c8789f128b454f36ef67a.jpeg?w=1200&dpr=1.0",
-      "summary": "सर्दियों में उपलब्ध कुछ आम सब्जियां आंखों की सेहत के लिए लाभदायक हैं। बाहरी देखभाल के अलावा सही पोषण भी जरूरी है। ये खाद्य पदार्थ शरीर को आवश्यक पोषक तत्व प्रदान करते हैं। आंखों की अच्छी सेहत के लिए सिर्फ बाहरी देखभाल काफी नहीं, शरीर को सही पोषण देना भी जरूरी है। सर्दियों में मिलने वाली कुछ आम सब्जियां इस जरूरत को पूरा करने में मदद कर सकती हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "बस स्वाद ही नहीं आंखों की सेहत का खजाना भी है सर्दियों का ये सुपरफूड, क्या आप खाते हैं?",
-          "summary": "सर्दियों में उपलब्ध कुछ आम सब्जियां आंखों की सेहत के लिए लाभदायक हैं। बाहरी देखभाल के अलावा सही पोषण भी जरूरी है। ये खाद्य पदार्थ शरीर को आवश्यक पोषक तत्व प्रदान करते हैं। आंखों की अच्छी सेहत के लिए सिर्फ बाहरी देखभाल काफी नहीं, शरीर को सही पोषण देना भी जरूरी है। सर्दियों में मिलने वाली कुछ आम सब्जियां इस जरूरत को पूरा करने में मदद कर सकती हैं।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "शेयर बाजार में बिकवाली; सेंसेक्स 387 अंक टूटा, निफ्टी 25470 के करीब पहुंचा",
-      "url": "https://www.amarujala.com/business/business-diary/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-12-22",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-22T04:07:57+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/09/25/sensex-opening-bell_925c65ded87bbcab4427438a03c15220.jpeg?w=1200&dpr=1.0",
-      "summary": "मंगलवार को शेयर बाजार में बिकवाली देखी गई। सेंसेक्स 68 अंक गिरकर 83,210 पर खुला। निफ्टी 17 अंक फिसलकर 25,550 के पास रहा। विदेशी निवेशकों ने 9,430 करोड़ रुपये की बिकवाली की। मंगलवार को सेंसेक्स 68 अंक गिरकर 83,210 और निफ्टी 17 अंक फिसलकर 25,550 के पास खुला। जानें ₹9,430 करोड़ की FII बिकवाली, अमेरिकी बॉन्ड यील्ड और निफ्टी एक्सपायरी से जुड़ा पूरा मार्केट अपडेट।",
+      "published_at": "2026-12-22T07:03:29+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/kanada-ma-ltara-ka-garaha-bnakab_02188b94f0a3d41ce352ad48ace0cb0f.jpeg?w=1200&dpr=1.0",
+      "summary": "कनाडा में छह लोगों को गिरफ्तार किया गया है। वे भेष बदलकर लूटपाट करते थे। सात लाख डॉलर की चोरी की संपत्ति बरामद हुई है। भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली।",
       "region": "Americas",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "शेयर बाजार में बिकवाली; सेंसेक्स 387 अंक टूटा, निफ्टी 25470 के करीब पहुंचा",
-          "summary": "मंगलवार को शेयर बाजार में बिकवाली देखी गई। सेंसेक्स 68 अंक गिरकर 83,210 पर खुला। निफ्टी 17 अंक फिसलकर 25,550 के पास रहा। विदेशी निवेशकों ने 9,430 करोड़ रुपये की बिकवाली की। मंगलवार को सेंसेक्स 68 अंक गिरकर 83,210 और निफ्टी 17 अंक फिसलकर 25,550 के पास खुला। जानें ₹9,430 करोड़ की FII बिकवाली, अमेरिकी बॉन्ड यील्ड और निफ्टी एक्सपायरी से जुड़ा पूरा मार्केट अपडेट।",
+          "title": "भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली",
+          "summary": "कनाडा में छह लोगों को गिरफ्तार किया गया है। वे भेष बदलकर लूटपाट करते थे। सात लाख डॉलर की चोरी की संपत्ति बरामद हुई है। भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली।",
           "region": "अमेरिका"
         }
       }
     },
     {
-      "title": "एक बयान के चलते जमकर ट्रोल हुईं एक्ट्रेस, सोशल मीडिया पर मांगी माफी; नारीवाद पर कही थी बड़ी बात",
-      "url": "https://www.amarujala.com/entertainment/bollywood/seema-pahwa-apologises-after-backlash-over-feminism-remarks-says-its-never-too-late-to-learn-2026-12-22",
-      "source": "Amar Ujala National",
+      "title": "अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर, ट्रंप ने क्रिसमस से पहले क्या अपील की?",
+      "url": "https://www.amarujala.com/world/elon-musk-gift-9-2-million-american-children-receive-spacex-shares-what-did-trump-appeal-ahead-of-christmas-2026-12-22",
+      "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-22T03:55:38+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2025/04/28/sama-pahava_65fe4e107a5dd6c3cd3ef616a6ff1e0c.jpeg?w=1200&dpr=1.0",
-      "summary": "अभिनेत्री सीमा पाहवा ने नारीवाद पर दिए बयान के लिए सोशल मीडिया पर माफी मांगी। उन्हें इस बयान के चलते जमकर ट्रोल किया गया। उन्होंने अपनी बात को लेकर खेद जताया। दिग्गज अभिनेत्री सीमा पाहवा इन दिनों काफी चर्चा में हैं। हाल ही में नारीवाद पर दिए बयान के चलते उन्हें काफी ट्रोल किया जा रहा था। अब सीमा ने अपने बयान को लेकर माफी मांगी है।",
-      "region": "World",
+      "published_at": "2026-12-22T06:43:27+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/elna-masaka_c574850af05221d4018c0a6588643390.jpeg?w=1200&dpr=1.0",
+      "summary": "एलन मस्क ने अमेरिका के 92 लाख बच्चों को स्पेसएक्स के शेयर दिए। डोनाल्ड ट्रंप ने क्रिसमस से पहले इस पहल का समर्थन किया। यह कदम देश के युवाओं के लिए एक बड़ा वित्तीय उपहार है। अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर, ट्रंप ने क्रिसमस से पहले क्या अपील की?",
+      "region": "Americas",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "एक बयान के चलते जमकर ट्रोल हुईं एक्ट्रेस, सोशल मीडिया पर मांगी माफी; नारीवाद पर कही थी बड़ी बात",
-          "summary": "अभिनेत्री सीमा पाहवा ने नारीवाद पर दिए बयान के लिए सोशल मीडिया पर माफी मांगी। उन्हें इस बयान के चलते जमकर ट्रोल किया गया। उन्होंने अपनी बात को लेकर खेद जताया। दिग्गज अभिनेत्री सीमा पाहवा इन दिनों काफी चर्चा में हैं। हाल ही में नारीवाद पर दिए बयान के चलते उन्हें काफी ट्रोल किया जा रहा था। अब सीमा ने अपने बयान को लेकर माफी मांगी है।",
-          "region": "दुनिया"
+          "title": "अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर, ट्रंप ने क्रिसमस से पहले क्या अपील की?",
+          "summary": "एलन मस्क ने अमेरिका के 92 लाख बच्चों को स्पेसएक्स के शेयर दिए। डोनाल्ड ट्रंप ने क्रिसमस से पहले इस पहल का समर्थन किया। यह कदम देश के युवाओं के लिए एक बड़ा वित्तीय उपहार है। अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर, ट्रंप ने क्रिसमस से पहले क्या अपील की?",
+          "region": "अमेरिका"
         }
       }
     },
     {
-      "title": "121 पदों वाली आरपीएससी स्पेशल एजुकेशन लेक्चरर भर्ती की उत्तर कुंजी जारी, इस दिन तक दर्ज करें आपत्ति",
-      "url": "https://www.amarujala.com/jobs/government-jobs/rpsc-lecturer-special-education-answer-key-2026-released-raise-objections-by-december-24-2026-12-22",
-      "source": "Amar Ujala National",
+      "title": "आसिम मुनीर के प्रवक्ता आए थे भारत पर आरोप लगाने, अपनों ने ही घेर लिया, देने लगे अनाप-शनाप जवाब",
+      "url": "https://hindi.news18.com/world/pakistan-dg-ispr-ahmed-sharif-chaudhry-journalists-question-india-military-action-afghanistan-airstrikes-reko-diq-attack-11075887.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-22T03:52:50+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2025/06/20/exam-answer-key_299f5b5b79fe64af8cd8dc9653361e08.jpeg?w=1200&dpr=1.0",
-      "summary": "राजस्थान लोक सेवा आयोग ने विशेष शिक्षा व्याख्याता भर्ती की उत्तर कुंजी जारी की। अभ्यर्थी 22 से 24 दिसंबर तक प्रति प्रश्न 100 रुपये देकर आपत्ति दर्ज कर सकते हैं। राजस्थान लोक सेवा आयोग ने व्याख्याता विशेष शिक्षा भर्ती परीक्षा 2026 के दोनों प्रश्नपत्रों की मॉडल उत्तर कुंजी जारी कर दी है। अभ्यर्थी 22 से 24 दिसंबर तक प्रति प्रश्न 100 रुपये शुल्क देकर आपत्ति दर्ज करा सकते हैं।",
-      "region": "World",
+      "published_at": "2026-12-22T06:38:26+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Ahmed-Sharif-reuters-2026-12-ec97bfcd4c23cfc037a0fe72983fa6f7-1200x800.jpg",
+      "summary": "पाकिस्तान के सेना प्रवक्ता अहमद शरीफ चौधरी को अपने ही पत्रकारों के तीखे सवालों का सामना करना पड़ा। अफगानिस्तान पर हमले के बाद भारत के खिलाफ बयानबाजी पर सवाल उठे। चौधरी ने सुरक्षा से जुड़ी जानकारी सार्वजनिक करने से इनकार कर दिया। पाकिस्तान में सेना के प्रवक्ता अहमद शरीफ चौधरी को अपने ही पत्रकारों के तीखे सवालों का सामना करना पड़ा.",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "121 पदों वाली आरपीएससी स्पेशल एजुकेशन लेक्चरर भर्ती की उत्तर कुंजी जारी, इस दिन तक दर्ज करें आपत्ति",
-          "summary": "राजस्थान लोक सेवा आयोग ने विशेष शिक्षा व्याख्याता भर्ती की उत्तर कुंजी जारी की। अभ्यर्थी 22 से 24 दिसंबर तक प्रति प्रश्न 100 रुपये देकर आपत्ति दर्ज कर सकते हैं। राजस्थान लोक सेवा आयोग ने व्याख्याता विशेष शिक्षा भर्ती परीक्षा 2026 के दोनों प्रश्नपत्रों की मॉडल उत्तर कुंजी जारी कर दी है। अभ्यर्थी 22 से 24 दिसंबर तक प्रति प्रश्न 100 रुपये शुल्क देकर आपत्ति दर्ज करा सकते हैं।",
-          "region": "दुनिया"
+          "title": "आसिम मुनीर के प्रवक्ता आए थे भारत पर आरोप लगाने, अपनों ने ही घेर लिया, देने लगे अनाप-शनाप जवाब",
+          "summary": "पाकिस्तान के सेना प्रवक्ता अहमद शरीफ चौधरी को अपने ही पत्रकारों के तीखे सवालों का सामना करना पड़ा। अफगानिस्तान पर हमले के बाद भारत के खिलाफ बयानबाजी पर सवाल उठे। चौधरी ने सुरक्षा से जुड़ी जानकारी सार्वजनिक करने से इनकार कर दिया। पाकिस्तान में सेना के प्रवक्ता अहमद शरीफ चौधरी को अपने ही पत्रकारों के तीखे सवालों का सामना करना पड़ा.",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "ललित मोदी ने वैभव सूर्यवंशी का बैट क्यों जब्त किया?: 15 वर्षीय स्टार की किस बात से हुए भावुक? जानें",
-      "url": "https://www.amarujala.com/cricket/why-lalit-modi-confiscate-vaibhav-sooryavanshi-bat-ipl-founder-shares-birthday-gift-note-after-72-sixes-2026-12-22",
-      "source": "Amar Ujala Breaking",
+      "title": "किम जोंग उन ने परमाणु ताकत और बढ़ाने के लिए बनाया नया प्लान, नए फरमान से अमेरिका की भी बढ़ाई टेंशन",
+      "url": "https://www.patrika.com/world-news/kim-jong-un-north-korea-nuclear-weapons-new-plan-21276364",
+      "source": "Patrika (World)",
       "sources": [],
-      "published_at": "2026-12-22T03:51:55+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/lalit-modi-vaibhav-sooryavanshi-bat-vaibhav-sooryavanshi-72-sixes-ipl-2026-vaibhav-sooryavanshi-77_45c0680073316a174ef99e1a41774891.jpeg?w=1200&dpr=1.0",
-      "summary": "आईपीएल संस्थापक ललित मोदी ने युवा सनसनी वैभव सूर्यवंशी का बल्ला जब्त किया। घटना के पीछे की वजह और मोदी के भावुक होने का कारण अभी स्पष्ट नहीं है। आखिर आईपीएल के संस्थापक ललित मोदी को युवा सनसनी वैभव सूर्यवंशी का बल्ला कांच के पीछे क्यों बंद करना पड़ा? ललित मोदी ने वैभव सूर्यवंशी का बैट क्यों जब्त किया?: 15 वर्षीय स्टार की किस बात से हुए भावुक?",
-      "region": "World",
+      "published_at": "2026-12-22T06:07:55+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/kimjongnuclear.webp",
+      "summary": "उत्तर कोरिया के किम जोंग उन ने परमाणु हथियारों को बढ़ाने के लिए नए आदेश जारी किए। इस कदम से अमेरिका समेत दुनिया भर में तनाव बढ़ गया है। नया प्लान क्षेत्रीय सुरक्षा समीकरणों को प्रभावित करेगा। उत्तर कोरिया के तानाशाह किम जोंग उन ने अपने अफसरों को परमाणु हथियार को लेकर ताजा आदेश दिए हैं। जिससे अमेरिका समेत दुनिया भर की टेंशन बढ़ गई है।",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "ललित मोदी ने वैभव सूर्यवंशी का बैट क्यों जब्त किया?: 15 वर्षीय स्टार की किस बात से हुए भावुक? जानें",
-          "summary": "आईपीएल संस्थापक ललित मोदी ने युवा सनसनी वैभव सूर्यवंशी का बल्ला जब्त किया। घटना के पीछे की वजह और मोदी के भावुक होने का कारण अभी स्पष्ट नहीं है। आखिर आईपीएल के संस्थापक ललित मोदी को युवा सनसनी वैभव सूर्यवंशी का बल्ला कांच के पीछे क्यों बंद करना पड़ा? ललित मोदी ने वैभव सूर्यवंशी का बैट क्यों जब्त किया?: 15 वर्षीय स्टार की किस बात से हुए भावुक?",
-          "region": "दुनिया"
+          "title": "किम जोंग उन ने परमाणु ताकत और बढ़ाने के लिए बनाया नया प्लान, नए फरमान से अमेरिका की भी बढ़ाई टेंशन",
+          "summary": "उत्तर कोरिया के किम जोंग उन ने परमाणु हथियारों को बढ़ाने के लिए नए आदेश जारी किए। इस कदम से अमेरिका समेत दुनिया भर में तनाव बढ़ गया है। नया प्लान क्षेत्रीय सुरक्षा समीकरणों को प्रभावित करेगा। उत्तर कोरिया के तानाशाह किम जोंग उन ने अपने अफसरों को परमाणु हथियार को लेकर ताजा आदेश दिए हैं। जिससे अमेरिका समेत दुनिया भर की टेंशन बढ़ गई है।",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "ग्रेटर नोएडा में प्रिंटिंग प्रेस में भीषण आग: धू-धूकर जली, काले धुएं से ढका आसमान; आठ दमकल गाड़ियां",
-      "url": "https://www.amarujala.com/delhi-ncr/noida/major-fire-at-printing-press-company-located-in-ecotech-12-within-bisrakh-police-station-2026-12-22",
-      "source": "Amar Ujala Breaking",
+      "title": "लीबिया में पिता की जगह आर्मी चीफ बनेंगे सद्दाम हफ्तार, 35 की उम्र में संभालेंगे सेना, ट्रंप के लिए",
+      "url": "https://hindi.news18.com/world/rest-of-world-libya-khalifa-haftar-son-saddam-haftar-army-chief-succession-trump-libya-unification-plan-11075815.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-22T03:51:14+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/parataga-parasa-ma-lga-aaga_5bd9df1107d25240fc0491af9cec8a69.png?w=1200&dpr=1.0",
-      "summary": "ग्रेटर नोएडा की प्रिंटिंग प्रेस में सुबह शॉर्ट सर्किट से आग लगी। आठ दमकल गाड़ियों ने आग बुझाई और काले धुएं ने आसमान को ढक लिया। ग्रेटर नोएडा की एक प्रिंटिंग प्रेस में आज सुबह आग लगी। शॉर्ट सर्किट से आग लगने की आशंका है। ग्रेटर नोएडा में प्रिंटिंग प्रेस में भीषण आग: धू-धूकर जली, काले धुएं से ढका आसमान; आठ दमकल गाड़ियां।",
-      "region": "World",
+      "published_at": "2026-12-22T05:19:17+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/saddam-2026-12-71b20f9559e25b8907c305c52da642e7-1200x800.jpg",
+      "summary": "लीबिया के पूर्वी हिस्से में 35 वर्षीय सद्दाम हफ्तार सेना की कमान संभालेंगे। पूर्वी संसद ने उनकी नियुक्ति को मंजूरी दी है। उनके पिता खलीफा हफ्तार की जगह यह परिवार की सत्ता का नया चरण है। लीबिया के पूर्वी हिस्से में 83 साल के खलीफा हफ्तार की जगह उनके करीब 35 साल के बेटे सद्दाम हफ्तार सेना की कमान संभालने जा रहे हैं.",
+      "region": "Middle East & Africa",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "ग्रेटर नोएडा में प्रिंटिंग प्रेस में भीषण आग: धू-धूकर जली, काले धुएं से ढका आसमान; आठ दमकल गाड़ियां",
-          "summary": "ग्रेटर नोएडा की प्रिंटिंग प्रेस में सुबह शॉर्ट सर्किट से आग लगी। आठ दमकल गाड़ियों ने आग बुझाई और काले धुएं ने आसमान को ढक लिया। ग्रेटर नोएडा की एक प्रिंटिंग प्रेस में आज सुबह आग लगी। शॉर्ट सर्किट से आग लगने की आशंका है। ग्रेटर नोएडा में प्रिंटिंग प्रेस में भीषण आग: धू-धूकर जली, काले धुएं से ढका आसमान; आठ दमकल गाड़ियां।",
-          "region": "दुनिया"
+          "title": "लीबिया में पिता की जगह आर्मी चीफ बनेंगे सद्दाम हफ्तार, 35 की उम्र में संभालेंगे सेना, ट्रंप के लिए",
+          "summary": "लीबिया के पूर्वी हिस्से में 35 वर्षीय सद्दाम हफ्तार सेना की कमान संभालेंगे। पूर्वी संसद ने उनकी नियुक्ति को मंजूरी दी है। उनके पिता खलीफा हफ्तार की जगह यह परिवार की सत्ता का नया चरण है। लीबिया के पूर्वी हिस्से में 83 साल के खलीफा हफ्तार की जगह उनके करीब 35 साल के बेटे सद्दाम हफ्तार सेना की कमान संभालने जा रहे हैं.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "बांग्लादेश में एक साथ 28 बैंकों की ऑनलाइन बैंकिंग ठप, AI है कारण, करोड़ों ग्राहक डिजिटल लेन-देन से",
+      "url": "https://hindi.news18.com/world/south-asia-bangladesh-28-banks-mobile-app-internet-banking-suspended-cyberattack-fears-ai-agents-11075630.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-22T04:44:25+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-dhaka-1-2026-12-c4d93d22d4bf87748ad1013004023794-1200x800.jpg",
+      "summary": "बांग्लादेश में साइबर हमले की आशंका से 28 बैंकों ने ऑनलाइन सेवाएं बंद कर दी हैं। एटीएम और भौतिक लेन-देन अभी भी जारी हैं। केंद्रीय बैंक ने किसी बड़े वित्तीय नुकसान की पुष्टि नहीं की है। बांग्लादेश में साइबर हमले की आशंका के चलते कम से कम 25 से 28 बैंकों ने मोबाइल बैंकिंग ऐप और इंटरनेट बैंकिंग सेवाएं अस्थायी रूप से बंद कर दी हैं.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बांग्लादेश में एक साथ 28 बैंकों की ऑनलाइन बैंकिंग ठप, AI है कारण, करोड़ों ग्राहक डिजिटल लेन-देन से",
+          "summary": "बांग्लादेश में साइबर हमले की आशंका से 28 बैंकों ने ऑनलाइन सेवाएं बंद कर दी हैं। एटीएम और भौतिक लेन-देन अभी भी जारी हैं। केंद्रीय बैंक ने किसी बड़े वित्तीय नुकसान की पुष्टि नहीं की है। बांग्लादेश में साइबर हमले की आशंका के चलते कम से कम 25 से 28 बैंकों ने मोबाइल बैंकिंग ऐप और इंटरनेट बैंकिंग सेवाएं अस्थायी रूप से बंद कर दी हैं.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पत्नी को नशीला पदार्थ देकर कराता था दुष्कर्म, खुद बनाता था वीडियो; अदालत ने कितने साल की सुनाई सजा?",
+      "url": "https://www.amarujala.com/world/man-drugged-his-wife-facilitated-exploitation-recorded-videos-of-acts-in-britain-court-handed-life-sentence-2026-12-22",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-22T04:40:52+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/sakataka-tasavara_85ed32912c5ed2a5b6b3c0e6f730e752.jpeg?w=1200&dpr=1.0",
+      "summary": "ब्रिटेन की अदालत ने उस पति को आजीवन कारावास की सजा सुनाई, जिसने अपनी पत्नी को नशीला पदार्थ देकर दुष्कर्म किया। उसने इन घटनाओं के वीडियो भी बनाए। अदालत ने इस व्यवहार को गंभीर अपराध माना। पत्नी को नशीला पदार्थ देकर कराता था दुष्कर्म, खुद बनाता था वीडियो; अदालत ने कितने साल की सुनाई सजा?",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पत्नी को नशीला पदार्थ देकर कराता था दुष्कर्म, खुद बनाता था वीडियो; अदालत ने कितने साल की सुनाई सजा?",
+          "summary": "ब्रिटेन की अदालत ने उस पति को आजीवन कारावास की सजा सुनाई, जिसने अपनी पत्नी को नशीला पदार्थ देकर दुष्कर्म किया। उसने इन घटनाओं के वीडियो भी बनाए। अदालत ने इस व्यवहार को गंभीर अपराध माना। पत्नी को नशीला पदार्थ देकर कराता था दुष्कर्म, खुद बनाता था वीडियो; अदालत ने कितने साल की सुनाई सजा?",
+          "region": "यूरोप और रूस"
         }
       }
     },
@@ -547,7 +601,7 @@
       "source": "ABP Live (India)",
       "sources": [],
       "published_at": "2026-12-22T03:49:15+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/40fa619b4df214624b535271d62231ab1797912157041130_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/86695e95249ad30121dbe54fb4bd93591797929693452124_original.jpg?impolicy=abp_cdn&imwidth=1200",
       "summary": "प्रवर्तन निदेशालय ने पंजाब में आम आदमी पार्टी से जुड़े लोगों पर छापेमारी की। दिल्ली से आई टीमें पठानकोट, जालंधर और मोहाली में सुबह सात बजे से कार्रवाई शुरू कर चुकी हैं। प्रवर्तन निदेशालय (ED) ने पंजाब में आम आदमी पार्टी (AAP) से जुड़े लोगों और कारोबारियों के ठिकानों पर एक साथ छापेमारी की है. जानकारी के मुताबिक, ईडी की दिल्ली से पहुंची टीमों ने शुक्रवार सुबह करीब सात बजे से कार्रवाई शुरू की.",
       "region": "Asia-Pacific",
       "language": "hi",
@@ -573,42 +627,6 @@
         "hi": {
           "title": "फिर डोली धरती, कर्नाटक में आया 4.0 तीव्रता का भूकंप, लगे झटके",
           "summary": "कर्नाटक के दक्षिण कन्नड़ जिले में मंगलवार सुबह 4.0 तीव्रता का भूकंप आया। राष्ट्रीय भूकंपीय केंद्र के अनुसार केंद्र जमीन से पांच किलोमीटर गहराई पर था। नेशनल सेंटर फॉर सीस्मोलॉजी (NCS) के अनुसार यह भूकंप सुबह 7:20:21 बजे (IST) आया और इसका केंद्र जमीन से 5 किलोमीटर की गहराई पर था. फिर डोली धरती, कर्नाटक में आया 4.0 तीव्रता का भूकंप, लगे झटके।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "संसद में भिड़े टीएमसी के दो सांसद: कल्याण बनर्जी बोले- मुझे निलंबित कराने की साजिश, यूसुफ पठान ने",
-      "url": "https://www.amarujala.com/india-news/two-tmc-mp-clash-in-parliament-kalyan-banerjee-alleges-conspiracy-get-him-suspended-what-did-yusuf-pathan-say-2026-12-22",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-22T03:40:54+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/yasafa-pathana-oura-kalyanae-bnaraja_152278bf4abd4f20c90cb3fd332085e5.jpeg?w=1200&dpr=1.0",
-      "summary": "संसद में टीएमसी सांसद कल्याण बनर्जी और यूसुफ पठान के बीच बहस हुई। बनर्जी ने यूसुफ पठान पर निलंबन की साजिश रचने का आरोप लगाया। पठान ने इन आरोपों का खंडन किया। संसद में भिड़े टीएमसी के दो सांसद: कल्याण बनर्जी बोले- मुझे निलंबित कराने की साजिश, यूसुफ पठान ने।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "संसद में भिड़े टीएमसी के दो सांसद: कल्याण बनर्जी बोले- मुझे निलंबित कराने की साजिश, यूसुफ पठान ने",
-          "summary": "संसद में टीएमसी सांसद कल्याण बनर्जी और यूसुफ पठान के बीच बहस हुई। बनर्जी ने यूसुफ पठान पर निलंबन की साजिश रचने का आरोप लगाया। पठान ने इन आरोपों का खंडन किया। संसद में भिड़े टीएमसी के दो सांसद: कल्याण बनर्जी बोले- मुझे निलंबित कराने की साजिश, यूसुफ पठान ने।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "आवेदन प्रक्रिया शुरू, मार्च में एग्जाम, 43 विषयों की परीक्षाएं बंद, जानें पात्रता और शुल्क",
-      "url": "https://www.amarujala.com/education/cuet-pg-2027-registration-begins-apply-by-january-11-check-dates-fees-and-eligibility-2026-12-22",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-22T03:40:27+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/cuet-pg-2027_6880352b47bf4f96f21b17ecc893c0f8.jpeg",
-      "summary": "राष्ट्रीय परीक्षा एजेंसी ने सीयूईटी पीजी 2027 के लिए आवेदन शुरू किए हैं। स्नातक और अंतिम वर्ष के छात्र 11 जनवरी तक फॉर्म भर सकते हैं। परीक्षा 2 मार्च से कंप्यूटर आधारित मोड में होगी। राष्ट्रीय परीक्षा एजेंसी ने सीयूईटी पीजी 2027 के लिए आवेदन प्रक्रिया शुरू कर दी है। स्नातक पास और अंतिम वर्ष के विद्यार्थी 11 जनवरी तक फॉर्म भर सकते हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आवेदन प्रक्रिया शुरू, मार्च में एग्जाम, 43 विषयों की परीक्षाएं बंद, जानें पात्रता और शुल्क",
-          "summary": "राष्ट्रीय परीक्षा एजेंसी ने सीयूईटी पीजी 2027 के लिए आवेदन शुरू किए हैं। स्नातक और अंतिम वर्ष के छात्र 11 जनवरी तक फॉर्म भर सकते हैं। परीक्षा 2 मार्च से कंप्यूटर आधारित मोड में होगी। राष्ट्रीय परीक्षा एजेंसी ने सीयूईटी पीजी 2027 के लिए आवेदन प्रक्रिया शुरू कर दी है। स्नातक पास और अंतिम वर्ष के विद्यार्थी 11 जनवरी तक फॉर्म भर सकते हैं।",
           "region": "दुनिया"
         }
       }
@@ -686,27 +704,9 @@
       }
     },
     {
-      "title": "आधी रात को सड़क पर उतरे सोसाइटी के लोग, बिल्डर की गिरफ्तारी की मांग; बी1 टॉवर खाली कराया",
-      "url": "https://www.amarujala.com/delhi-ncr/gurgaon/following-gurugram-fire-incident-society-residents-took-to-streets-in-middle-of-night-2026-12-22",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-22T03:19:32+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/garagarama-ka-sasaita-ma-aganakada-ka-btha-bval_3205d276eece4868afa68bbcde7bab16.png?w=1200&dpr=1.0",
-      "summary": "गुरुग्राम की आईएलडी ग्रैंड सोसाइटी में अग्निकांड के बाद निवासियों ने देर रात सड़क जाम की। उन्होंने बिल्डर की गिरफ्तारी की मांग की। बी1 टॉवर को खाली कराया गया। गुरुग्राम की आईएलडी ग्रैंड सोसाइटी में भीषण अग्निकांड के बाद निवासियों ने सोमवार देर रात सड़क जाम की। आधी रात को सड़क पर उतरे सोसाइटी के लोग, बिल्डर की गिरफ्तारी की मांग; बी1 टॉवर खाली कराया।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आधी रात को सड़क पर उतरे सोसाइटी के लोग, बिल्डर की गिरफ्तारी की मांग; बी1 टॉवर खाली कराया",
-          "summary": "गुरुग्राम की आईएलडी ग्रैंड सोसाइटी में अग्निकांड के बाद निवासियों ने देर रात सड़क जाम की। उन्होंने बिल्डर की गिरफ्तारी की मांग की। बी1 टॉवर को खाली कराया गया। गुरुग्राम की आईएलडी ग्रैंड सोसाइटी में भीषण अग्निकांड के बाद निवासियों ने सोमवार देर रात सड़क जाम की। आधी रात को सड़क पर उतरे सोसाइटी के लोग, बिल्डर की गिरफ्तारी की मांग; बी1 टॉवर खाली कराया।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
       "title": "शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?",
       "url": "https://www.amarujala.com/world/sheikh-hasina-to-return-bangladesh-between-december-25-and-27-what-did-tarique-government-say-on-announcement-2026-12-22",
-      "source": "Amar Ujala Breaking",
+      "source": "Amar Ujala World",
       "sources": [],
       "published_at": "2026-12-22T03:08:29+00:00",
       "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/bgalthasha-ka-parava-parathhanamatara-shakha-hasana_c8351d08f85237a9e8402273f5617e95.jpeg?w=1200&dpr=1.0",
