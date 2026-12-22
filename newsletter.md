@@ -1,10 +1,54 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 22, 2026 04:50 IST
+**Updated:** December 22, 2026 10:03 IST
+
+---
+
+## Asia-Pacific
+
+### [Mystery jet video fuels guessing game about China’s new fighter](https://asiatimes.com/2026/12/mystery-jet-video-fuels-guessing-game-about-chinas-new-fighter/)
+*Asia Times* - Dec 22, 09:16 IST (iso: 2026-12-22T03:46:30+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/China-Mystery-Fighter.jpeg -->
+
+A grainy video of an unidentified single-engine jet over Guizhou province has sparked debate in China. Analysts question if it is a short-takeoff fighter for Type 076 ships. Others argue drones and full-size carriers remain the primary focus for naval aviation. An unverified, grainy video circulating on Chinese social media this month. apparently showing a previously unseen single-engine fighter jet flying over southwestern China’s Guizhou province.
+
+### [China’s Malan drone surge tests bid to offset US crewed air power](https://asiatimes.com/2026/12/chinas-malan-drone-surge-tests-bid-to-offset-us-crewed-air-power/)
+*Asia Times* - Dec 21, 19:27 IST (iso: 2026-12-21T13:57:29+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-15.27.09.jpeg -->
+
+China is converting a 65-year-old airfield near Lop Nur into a drone testing site. Satellite imagery shows a 40-hectare expansion at the facility. The project aims to offset US crewed air power. The Wall Street Journal documented the development using recent satellite data. Satellite imagery from the edge of Xinjiang’s Taklamakan Desert shows China turning a 65-year-old airfield near Lop Nur into a sprawling proving ground for unmanned warfare, The Wall Street Journal (WSJ) reported this month.
+
+### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
+*The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e -->
+
+The Guardian published US government records detailing RFK Jr’s 2019 trip to Samoa. He was then leading Children’s Health Defense. Kennedy claimed the visit had nothing to do with vaccines. His testimony is now under Senate inquiry regarding his actions during that period. Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiryRFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit itRobert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense.
+
+---
+
+## World
+
+### [Unlimited cashback vs bonus cashback on selected categories: Which credit card gives you more value](https://www.channelnewsasia.com/lifestyle/advertorial/unlimited-cashback-vs-bonus-cashback-selected-categories-which-credit-card-gives-you-more-value-in-singapore-6584576)
+*Channel News Asia* - Dec 22, 08:14 IST (iso: 2026-12-22T02:44:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--4fujajEL--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/22/bstudio_dbs_advt_photo1new.jpg?itok=kSfSCYYY -->
+
+Credit card value depends on spending habits. Bonus cashback cards reward specific categories at higher rates. Unlimited cashback cards offer a flat rate across all eligible purchases. Minimum spend requirements and caps determine the final benefit. Cards with bonus cashback on selected categories may offer higher rewards on qualifying purchases, while those with unlimited cashback offer the same reward rate across eligible spending.
+
+### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
+*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
+
+A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
 
 ---
 
 ## Europe & Russia
+
+### [Georgia Lone Holdout To US-Swiss Deal On OSCE Leadership](https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html)
+*Radio Free Europe / Liberty* - Dec 22, 06:25 IST (iso: 2026-12-22T00:55:27+00:00)
+<!-- image: https://gdb.rferl.org/932bcb9c-1bfc-48c1-8fcb-d7170d74af24_w1200_h630.jpg -->
+
+Georgia is the sole obstacle to a compromise on OSCE leadership. Two US and European sources confirm Tbilisi remains the only holdout. The dispute blocks progress on the organization's future direction. Georgia is holding up a major compromise on the future leadership of the Organization for Security and Co-operation in Europe (OSCE), with two US and European sources familiar with the talks telling RFE/RL that Tbilisi remains the only obstacle to moving forward.
 
 ### [Greenland leader feared Venezuela-style Trump-ordered kidnapping](https://asiatimes.com/2026/12/greenland-leader-feared-venezuela-style-trump-ordered-kidnapping/)
 *Asia Times* - Dec 22, 00:00 IST (iso: 2026-12-21T18:30:46+00:00)
@@ -100,12 +144,6 @@ The Houthis have tightened their siege on Taiz, the primary front in Yemen’s c
 
 The United Arab Emirates has exited the Quad, a US-convened group aimed at ending Sudan’s civil war. Crisis Group experts analyzed the decision and its impact on peacemaking. The withdrawal complicates diplomatic efforts to resolve the ongoing conflict in the region. The United Arab Emirates has exited the Quad, a group of countries that the U. S. convened to find a way to end Sudan’s civil war.
 
-### [Families Challenge Iran's Official Death Toll From Protest Crackdown](https://www.rferl.org/a/families-challenge-iran-s-official-death-toll-from-protest-crackdown/33923598.html)
-*Radio Free Europe / Liberty* - Dec 18, 21:45 IST (iso: 2026-12-18T16:15:46+00:00)
-<!-- image: https://gdb.rferl.org/47586546-09f8-4a77-f176-08df5c400b87_w1200_h630.jpg -->
-
-Families of victims from Iran’s January protest crackdown are challenging official death tolls. Foreign Minister Abbas Araqchi claimed all names were published. Families say many victims are missing from the government list. They are paying tribute to those excluded from the official record. Families of victims of Iran's crackdown on January protests are challenging Iranian Foreign Minister Abbas Araqchi's assertion that authorities have published the names of everyone killed.
-
 ### [What’s at Stake as Uganda Expands Its Mission in DR Congo?](https://www.crisisgroup.org/vid/africa/uganda/whats-stake-uganda-expands-its-mission-dr-congo)
 *International Crisis Group* - Dec 18, 19:31 IST (iso: 2026-12-18T14:01:00+00:00)
 <!-- image: https://images.pexels.com/photos/39200281/pexels-photo-39200281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
@@ -114,7 +152,7 @@ Uganda is expanding its military mission in eastern DR Congo. The move is driven
 
 ### [Newborn dies from extreme cold as storms batter displacement sites in Gaza](https://news.un.org/feed/view/en/story/2026/12/1169035)
 *UN News* - Dec 18, 17:30 IST (iso: 2026-12-18T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/18-12-2026-UNFPA-Gaza-flood.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/18-12-2026-UNFPA-Gaza-flood.jpg/image560x340cropped.jpg -->
 
 An 11-day-old baby died from extreme cold in Gaza on 10 December. The United Nations Office for the Coordination of Humanitarian Affairs reported the death on Friday. It marked the second infant death from exposure this winter as storms hit displacement sites. The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.
 
@@ -126,28 +164,6 @@ The Security Council voted on Friday to shape the final phase of the United Nati
 
 ---
 
-## Asia-Pacific
-
-### [China’s Malan drone surge tests bid to offset US crewed air power](https://asiatimes.com/2026/12/chinas-malan-drone-surge-tests-bid-to-offset-us-crewed-air-power/)
-*Asia Times* - Dec 21, 19:27 IST (iso: 2026-12-21T13:57:29+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-15.27.09.jpeg -->
-
-China is converting a 65-year-old airfield near Lop Nur into a drone testing site. Satellite imagery shows a 40-hectare expansion at the facility. The project aims to offset US crewed air power. The Wall Street Journal documented the development using recent satellite data. Satellite imagery from the edge of Xinjiang’s Taklamakan Desert shows China turning a 65-year-old airfield near Lop Nur into a sprawling proving ground for unmanned warfare, The Wall Street Journal (WSJ) reported this month.
-
-### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
-*The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e -->
-
-The Guardian published US government records detailing RFK Jr’s 2019 trip to Samoa. He was then leading Children’s Health Defense. Kennedy claimed the visit had nothing to do with vaccines. His testimony is now under Senate inquiry regarding his actions during that period. Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiryRFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit itRobert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense.
-
-### [Indonesia, Japan, Philippines paying price for hawkish Fed turn](https://asiatimes.com/2026/12/indonesia-not-alone-in-paying-the-price-for-the-hawkish-fed-turn/)
-*Asia Times* - Dec 18, 20:50 IST (iso: 2026-12-18T15:20:19+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/US-Federal-Reserve-US-Fed-US-Flag.jpg -->
-
-Bank Indonesia raised interest rates for the second consecutive month to defend the rupiah. The Federal Reserve’s hawkish stance strengthened the dollar, pushing the Indonesian currency to record lows. TOKYO – Bank Indonesia just raised rates for the second month running, and inflation isn’t the reason. The pressure is coming from Washington. The Federal Reserve’s hawkish turn has strengthened the dollar and squeezed emerging-market currencies, pushing the rupiah to record lows.
-
----
-
 ## Americas
 
 ### [How did a doctor banned from practicing medicine in Canada get licensed in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)
@@ -155,22 +171,6 @@ Bank Indonesia raised interest rates for the second consecutive month to defend 
 <!-- image: https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443 -->
 
 Viliam Makis lost his Canadian medical license in 2019. He now holds an active Florida license despite being banned from using the title in Alberta. Florida Surgeon General Joseph Ladapo publicly supports his research. Makis recommends industrial bleach for treating diseases. And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta.
-
-### [Sentinel ICBM cost surge tests deterrence in tripolar nuclear era](https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclear-era/)
-*Asia Times* - Dec 18, 20:42 IST (iso: 2026-12-18T15:12:43+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-20.27.43.jpeg -->
-
-The US Air Force cleared the Sentinel ICBM program to resume development. Costs for replacing Minuteman III missiles have more than doubled. The baseline cost surge tests deterrence strategies. This shift occurs in a tripolar nuclear era with rising financial pressures. This month, multiple media outlets reported that the US Air Force cleared its restructured Sentinel intercontinental ballistic missile (ICBM) program to resume development after a review showed the cost of replacing aging Minuteman III missiles with Sentinels has more than doubled.
-
----
-
-## World
-
-### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
-*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image770x420cropped.jpg -->
-
-A schoolgirl appeared in a sexually explicit photograph she never took. Parents watched a video of a fake abduction. A foreign minister supposedly spoke words he never said. Deepfakes now make visual and audio evidence unreliable. Proving the truth has become harder than creating a lie. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
 
 ---
 
