@@ -1,62 +1,28 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 22, 2026 17:44 IST
-
----
-
-## Asia-Pacific
-
-### [South Korea, US to resume nuclear submarine talks after summit, Seoul official says](https://www.channelnewsasia.com/east-asia/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-6731806)
-*Channel News Asia* - Dec 22, 15:34 IST (iso: 2026-12-22T10:04:05+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--0Aut8xSF--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/22/screenshot-2026-12-22-180026_0.png?itok=90CEzoKx -->
-
-Seoul and Washington will resume nuclear submarine negotiations following their recent summit. The talks had been suspended twice in the past year. Disputes over South Korean investment delays and intelligence cooperation caused the pauses. The resumption aims to resolve these lingering bilateral friction points. Talks were suspended twice in the past year, the official said, as Washington had linked them to perceived delays in South Korean investment in the US, concerns about intelligence cooperation, and regulation of US tech companies.
-
-### [Japan’s and Korea’s Trump investments paying dismal returns](https://asiatimes.com/2026/12/japans-and-koreas-trump-investments-paying-dismal-returns/)
-*Asia Times* - Dec 22, 15:05 IST (iso: 2026-12-22T09:35:48+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Trump-Sanae-Takaichi-US-Japan.jpg -->
-
-Tokyo’s decade-long diplomatic investment in Donald Trump has yielded poor returns. Prime Minister Shinzo Abe initiated the strategy in 2016 with lavish gestures. Japan spent significant political capital to keep the president onside. The effort has failed to secure the expected strategic benefits for Tokyo. TOKYO. Japan has made some spectacularly bad investments over the years. Few, though, have disappointed quite like Tokyo’s decade-long bet on Donald Trump.
-
-### [It’s not too late for Bangladesh to avoid civil war](https://asiatimes.com/2026/12/its-not-too-late-for-bangladesh-to-avoid-civil-war/)
-*Asia Times* - Dec 22, 13:11 IST (iso: 2026-12-22T07:41:37+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Bangladesh-Protests-Awami-Hasina-December-2026.jpg -->
-
-Bangladesh faces a high risk of renewed civil unrest despite recent elections. Prime Minister Tarique Rahman took power in February 2026, restoring some democratic rule. The country now endures severe political volatility and localized violence. Institutional stability remains fragile under current economic and social pressures. Bangladesh is enduring severe political volatility, economic strain and localized violence. The February 2026 general election, which brought Prime Minister Tarique Rahman to power and partly restored democratic rule, seemed to have delivered a degree of institutional stability.
-
-### [Cloud breaches exposing the soft underbelly of Asia’s tech hubs](https://asiatimes.com/2026/12/cloud-breaches-exposing-the-soft-underbelly-of-asias-tech-hubs/)
-*Asia Times* - Dec 22, 12:05 IST (iso: 2026-12-22T06:35:28+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Data-Breach-Bonary-Code-Technology.jpg -->
-
-Hong Kong lawmakers reviewed amendments to the Personal Data Privacy Ordinance on December 21. The session followed recent cloud security breaches in Asian tech hubs. Third-party software oversight is becoming a key compliance test. Asian economies are accelerating public-sector digitization and AI integration. As Asian economies accelerate public-sector digitization and embed AI tools across schools, clinics and municipal services, third-party software oversight is becoming a defining compliance test.
-
-### [Mystery jet video fuels guessing game about China’s new fighter](https://asiatimes.com/2026/12/mystery-jet-video-fuels-guessing-game-about-chinas-new-fighter/)
-*Asia Times* - Dec 22, 09:16 IST (iso: 2026-12-22T03:46:30+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/China-Mystery-Fighter.jpeg -->
-
-A grainy video of an unidentified single-engine jet over Guizhou province has sparked debate in China. Analysts question if it is a short-takeoff fighter for Type 076 ships. Others argue drones and full-size carriers remain the primary focus for naval aviation. An unverified, grainy video circulating on Chinese social media this month. apparently showing a previously unseen single-engine fighter jet flying over southwestern China’s Guizhou province.
-
-### [China’s Malan drone surge tests bid to offset US crewed air power](https://asiatimes.com/2026/12/chinas-malan-drone-surge-tests-bid-to-offset-us-crewed-air-power/)
-*Asia Times* - Dec 21, 19:27 IST (iso: 2026-12-21T13:57:29+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-15.27.09.jpeg -->
-
-China is converting a 65-year-old airfield near Lop Nur into a drone testing site. Satellite imagery shows a 40-hectare expansion at the facility. The project aims to offset US crewed air power. The Wall Street Journal documented the development using recent satellite data. Satellite imagery from the edge of Xinjiang’s Taklamakan Desert shows China turning a 65-year-old airfield near Lop Nur into a sprawling proving ground for unmanned warfare, The Wall Street Journal (WSJ) reported this month.
-
-### [Guardian publishes US government records on RFK Jr’s trip to Samoa](https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip)
-*The Guardian* - Dec 18, 23:28 IST (iso: 2026-12-18T17:58:54+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e -->
-
-The Guardian published US government records detailing RFK Jr’s 2019 trip to Samoa. He was then leading Children’s Health Defense. Kennedy claimed the visit had nothing to do with vaccines. His testimony is now under Senate inquiry regarding his actions during that period. Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiryRFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit itRobert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense.
+**Updated:** December 23, 2026 01:13 IST
 
 ---
 
 ## Middle East & Africa
 
-### [U.S. lawmakers pass chip export restrictions aimed at China](https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece)
-*The Hindu (International)* - Dec 22, 12:45 IST (iso: 2026-12-22T07:15:53+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/p4eq7u/article71844162.ece/alternates/LANDSCAPE_1200/2026-12-21T110033Z_1457852287_RC295PAZ9GYP_RTRMADP_3_NVIDIA-CEO-INVESTORS.JPG -->
+### [Moscow Warns Bucharest Over Bid To Reclaim Bolshevik Loot](https://www.rferl.org/a/russia-romania-brussels-gold-jewels-treasure-bolshevik-tensions-eu/33925825.html)
+*Radio Free Europe / Liberty* - Dec 23, 00:31 IST (iso: 2026-12-22T19:01:32+00:00)
+<!-- image: https://gdb.rferl.org/80EBB075-C4F4-4421-84FF-A0849B2C6EA4.jpg -->
 
-U. S. lawmakers passed new chip export restrictions targeting China. The move follows a scandal at Nvidia involving CEO Jensen Huang. Huang was accused of an affair with a suspected Chinese spy. The spy allegedly circumvented existing export bans on advanced technology. The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans.
+Romania is pressing the Council of Europe to help recover gold and cash sent to tsarist Russia in 1916. The Bolsheviks seized the assets after taking power. Bucharest has pursued the claim for 110 years. The international body now backs the bid. In 1916, Romania sent gold, treasure, and cash to tsarist Russia for safekeeping amid World War I. Then, the Bolsheviks seized power, as well as the Romanian treasure.
+
+### [U.S. approves possible defence package sale to Saudi Arabia](https://www.thehindu.com/news/international/us-approves-possible-defence-package-sale-to-saudi-arabia/article71846142.ece)
+*The Hindu (International)* - Dec 22, 21:12 IST (iso: 2026-12-22T15:42:31+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/xr8rtl/article71846198.ece/alternates/LANDSCAPE_1200/2026-12-22T150016Z_1626460478_RC22DPA7LEYO_RTRMADP_3_USA-TRUMP-RED-CROSS.JPG -->
+
+The United States approved a potential defense package sale to Saudi Arabia. The decision follows rising tensions with Iran. Fighting has intensified between the kingdom and Iran-allied Houthis in Yemen. The arms transfer aims to bolster regional security. The move comes as tensions with Iran rise, and the Arabian Peninsula sees a surge in fighting between the kingdom of Crown Prince Mohammed bin Salman and Iran-allied Houthis, who control vast swaths of Yemen.
+
+### [Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN](https://news.un.org/feed/view/en/story/2026/12/1169046)
+*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image770x420cropped.jpg -->
+
+The United Nations estimates that Gaza and the West Bank require 4.6 billion dollars in humanitarian aid for 2027. Acting Special Coordinator Ramiz Alakbarov presented the needs assessment in Geneva. He warned that conditions in the region are deteriorating rapidly. Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.
 
 ### [Anglo American mine’s toxic spill into Chilean river creates environmental crisis](https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile)
 *The Guardian* - Dec 21, 22:02 IST (iso: 2026-12-21T16:32:03+00:00)
@@ -76,23 +42,11 @@ Iran demanded the United Arab Emirates address claims by a former air force comm
 
 Storm Diane battered the western coastlines of Spain and Portugal with red weather warnings. Galicia recorded winds reaching 100 miles per hour. The storm generated waves up to 20 metres high off the coast. Such wave sizes are rarely measured in the Atlantic region. Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditionsMuch of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves.
 
-### [Iranian Girl Goes Viral For Dash Onto Soccer Field Lauded As Act Of Protest](https://www.rferl.org/a/iran-soccer-women-girls-fans-protest/33924570.html)
-*Radio Free Europe / Liberty* - Dec 21, 02:06 IST (iso: 2026-12-20T20:36:02+00:00)
-<!-- image: https://gdb.rferl.org/3f5868f2-c76a-40c3-f5a0-08df5c40fe43_w1200_h630.jpg -->
-
-A thirteen-year-old girl ran onto the pitch during a men's soccer match in Tehran, Iran. She hugged her favorite player before security officials removed her from the field. The incident sparked widespread discussion on social media. Many observers framed the act as a direct challenge to gender segregation norms. The video quickly circulated across Iranian platforms. Authorities have not issued a public statement regarding the specific incident. The event highlights ongoing tensions around women's access to public spaces.
-
 ### [‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo](https://news.un.org/feed/view/en/story/2026/12/1169037)
 *UN News* - Dec 20, 17:30 IST (iso: 2026-12-20T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image770x420cropped.jpg -->
 
 The WHO chief warned that violence in eastern DR Congo is hindering Ebola containment efforts. Fighting prevents health workers from reaching affected communities. He called for an immediate halt to hostilities to protect lives and allow medical teams to operate safely. Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.
-
-### [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research)
-*The Guardian* - Dec 20, 11:30 IST (iso: 2026-12-20T06:00:59+00:00)
-<!-- image: https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da -->
-
-Kenya’s Ogiek community has condemned researchers for publishing traditional knowledge about self-medicating elephants without collective consent. The academic paper, which appeared in Scientific Reports, drew international attention for its accounts of elephant behavior. Community members describe the publication as a form of cultural robbery. The dispute highlights ongoing tensions over the ownership of indigenous ecological knowledge in scientific research. The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific R.
 
 ### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
 *International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
@@ -106,15 +60,21 @@ The Houthis have tightened their siege on Taiz, the primary front in Yemen’s c
 
 The United Arab Emirates has exited the Quad, a US-convened group aimed at ending Sudan’s civil war. Crisis Group experts analyzed the decision and its impact on peacemaking. The withdrawal complicates diplomatic efforts to resolve the ongoing conflict in the region. The United Arab Emirates has exited the Quad, a group of countries that the U. S. convened to find a way to end Sudan’s civil war.
 
-### [What’s at Stake as Uganda Expands Its Mission in DR Congo?](https://www.crisisgroup.org/vid/africa/uganda/whats-stake-uganda-expands-its-mission-dr-congo)
-*International Crisis Group* - Dec 18, 19:31 IST (iso: 2026-12-18T14:01:00+00:00)
-<!-- image: https://images.pexels.com/photos/39200281/pexels-photo-39200281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Uganda is expanding its military mission in eastern DR Congo. The move is driven by security concerns, economic interests, and regional ambitions. Crisis Group argues that clear limits on the intervention are necessary. Without them, the deployment risks causing further instability in the Great Lakes region. In this video, Richard Moncrieff, Crisis Group Project Director for the Great Lakes, explains how Uganda’s security concerns, economic interests and regional ambitions are shaping its role in eastern Congo, and why clear limits on its intervention are needed to prevent further instability.
-
 ---
 
 ## Europe & Russia
+
+### [Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands](https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands)
+*The Guardian* - Dec 22, 20:30 IST (iso: 2026-12-22T15:00:06+00:00)
+<!-- image: https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=140&quality=85&auto=format&fit=max&s=932d767ea0c78a40e4d24aad0f858b97 -->
+
+Britain is considering vetoing Argentina’s bid to join a Pacific trade deal. The move responds to economic pressure on the Falkland Islands. The UK is already a member of the partnership. Officials cite threats to the islands’ economy and people. Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and peopleBritain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands. The use of a British veto over Argentina’s application is being considered by.
+
+### [Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital](https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital)
+*The Guardian* - Dec 22, 19:41 IST (iso: 2026-12-22T14:11:48+00:00)
+<!-- image: https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=140&quality=85&auto=format&fit=max&s=1692aab5cd863ebbb6ed5fb9c15eefd0 -->
+
+Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The Hong Kong media tycoon is serving a 20-year sentence. He turned 79 in prison two weeks ago. Supporters fear for his life due to his health condition. Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentenceCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago.
 
 ### [Georgia Holdout Threatens OSCE Leadership Deal As Tbilisi Defends Right To Object](https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html)
 *Radio Free Europe / Liberty* - Dec 22, 06:25 IST (iso: 2026-12-22T00:55:27+00:00)
@@ -162,11 +122,55 @@ Residents of Baric, Serbia, began clearing debris from homes damaged in the Dece
 
 ## Americas
 
-### [How did a doctor banned from practicing medicine in Canada get licensed in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)
-*The Guardian* - Dec 20, 19:39 IST (iso: 2026-12-20T14:09:17+00:00)
-<!-- image: https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443 -->
+### [El Nino to peak in January but remain very strong through March](https://www.channelnewsasia.com/world/el-nino-climate-change-predictions-peak-2027-un-weather-agency-6732226)
+*Channel News Asia* - Dec 22, 19:31 IST (iso: 2026-12-22T14:01:18+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--A5Sqrbjr--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-03T105911Z_2_LYNXMPEMB20GN_RTROPTP_3_GLOBAL-WEATHER-ELNINO-UN.JPG?itok=RNlQ0gtH -->
 
-Viliam Makis lost his Canadian medical license in 2019. He now holds an active Florida license despite being banned from using the title in Alberta. Florida Surgeon General Joseph Ladapo publicly supports his research. Makis recommends industrial bleach for treating diseases. And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta.
+The United Nations weather agency said the current El Nino will peak in January. It is the strongest since records began in 1950. The phenomenon will remain very strong through March. It will gradually weaken after reaching maximum intensity. The current El Nino climate phenomenon is the strongest since modern records began in 1950, and is likely to reach “maximum intensity” in January before gradually weakening, the United Nations’ weather and climate agency said on Tuesday (Dec 22).
+
+---
+
+## Asia-Pacific
+
+### [Japan’s and Korea’s Trump investments paying dismal returns](https://asiatimes.com/2026/12/japans-and-koreas-trump-investments-paying-dismal-returns/)
+*Asia Times* - Dec 22, 15:05 IST (iso: 2026-12-22T09:35:48+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Trump-Sanae-Takaichi-US-Japan.jpg -->
+
+Tokyo’s decade-long diplomatic investment in Donald Trump has yielded poor returns. Prime Minister Shinzo Abe initiated the strategy in 2016 with lavish gestures. Japan spent significant political capital to keep the president onside. The effort has failed to secure the expected strategic benefits for Tokyo. TOKYO. Japan has made some spectacularly bad investments over the years. Few, though, have disappointed quite like Tokyo’s decade-long bet on Donald Trump.
+
+### [It’s not too late for Bangladesh to avoid civil war](https://asiatimes.com/2026/12/its-not-too-late-for-bangladesh-to-avoid-civil-war/)
+*Asia Times* - Dec 22, 13:11 IST (iso: 2026-12-22T07:41:37+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Bangladesh-Protests-Awami-Hasina-December-2026.jpg -->
+
+Bangladesh faces a high risk of renewed civil unrest despite recent elections. Prime Minister Tarique Rahman took power in February 2026, restoring some democratic rule. The country now endures severe political volatility and localized violence. Institutional stability remains fragile under current economic and social pressures. Bangladesh is enduring severe political volatility, economic strain and localized violence. The February 2026 general election, which brought Prime Minister Tarique Rahman to power and partly restored democratic rule, seemed to have delivered a degree of institutional stability.
+
+### [Cloud breaches exposing the soft underbelly of Asia’s tech hubs](https://asiatimes.com/2026/12/cloud-breaches-exposing-the-soft-underbelly-of-asias-tech-hubs/)
+*Asia Times* - Dec 22, 12:05 IST (iso: 2026-12-22T06:35:28+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Data-Breach-Bonary-Code-Technology.jpg -->
+
+Hong Kong lawmakers reviewed amendments to the Personal Data Privacy Ordinance on December 21. The session followed recent cloud security breaches in Asian tech hubs. Third-party software oversight is becoming a key compliance test. Asian economies are accelerating public-sector digitization and AI integration. As Asian economies accelerate public-sector digitization and embed AI tools across schools, clinics and municipal services, third-party software oversight is becoming a defining compliance test.
+
+### [Mystery jet video fuels guessing game about China’s new fighter](https://asiatimes.com/2026/12/mystery-jet-video-fuels-guessing-game-about-chinas-new-fighter/)
+*Asia Times* - Dec 22, 09:16 IST (iso: 2026-12-22T03:46:30+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/China-Mystery-Fighter.jpeg -->
+
+A grainy video of an unidentified single-engine jet over Guizhou province has sparked debate in China. Analysts question if it is a short-takeoff fighter for Type 076 ships. Others argue drones and full-size carriers remain the primary focus for naval aviation. An unverified, grainy video circulating on Chinese social media this month. apparently showing a previously unseen single-engine fighter jet flying over southwestern China’s Guizhou province.
+
+### [China’s Malan drone surge tests bid to offset US crewed air power](https://asiatimes.com/2026/12/chinas-malan-drone-surge-tests-bid-to-offset-us-crewed-air-power/)
+*Asia Times* - Dec 21, 19:27 IST (iso: 2026-12-21T13:57:29+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-15.27.09.jpeg -->
+
+China is converting a 65-year-old airfield near Lop Nur into a drone testing site. Satellite imagery shows a 40-hectare expansion at the facility. The project aims to offset US crewed air power. The Wall Street Journal documented the development using recent satellite data. Satellite imagery from the edge of Xinjiang’s Taklamakan Desert shows China turning a 65-year-old airfield near Lop Nur into a sprawling proving ground for unmanned warfare, The Wall Street Journal (WSJ) reported this month.
+
+---
+
+## World
+
+### [When proving the truth becomes harder than creating a lie](https://news.un.org/feed/view/en/story/2026/12/1169022)
+*UN News* - Dec 19, 17:30 IST (iso: 2026-12-19T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image560x340cropped.jpg -->
+
+Deepfakes are making it increasingly difficult to verify visual and audio evidence. The technology creates convincing fake images of schoolgirls and fabricated videos of kidnappings. It also generates false statements from foreign ministers. This erosion of trust challenges how people verify reality. A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened.
 
 ---
 
