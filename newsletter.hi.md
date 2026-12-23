@@ -1,10 +1,148 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 23, 2026 23:49 IST
+**अपडेट:** December 24, 2026 05:06 IST
+
+---
+
+## एशिया-प्रशांत
+
+### [पत्थर कारोबारी तुलु मंडल दिल्ली से गिरफ्तार, रिश्तेदार के घर से मिले 28.5 करोड़ रुपये और 15 किलो](https://www.amarujala.com/india-news/west-bengal-birbhum-stone-trader-tulu-mondal-arrested-in-delhi-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 12:38 IST (iso: 2026-12-24T07:08:26+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/01/27/kolkata-police-west-bengal_b0cc8a4aacfc4fe7505d8dfd65514681.jpeg?w=1200&dpr=1.0 -->
+
+दिल्ली पुलिस ने पत्थर कारोबारी तुलु मंडल को गिरफ्तार किया। उनके रिश्तेदार के घर से 28.5 करोड़ रुपये और 15 किलो सोना बरामद हुआ। यह पकड़ दिल्ली में हुई। बंगाल: पत्थर कारोबारी तुलु मंडल दिल्ली से गिरफ्तार, रिश्तेदार के घर से मिले थे 28.5 करोड़ रुपये और 15 किलो सोना। पत्थर कारोबारी तुलु मंडल दिल्ली से गिरफ्तार, रिश्तेदार के घर से मिले 28.5 करोड़ रुपये और 15 किलो।
+
+### [पाकिस्तान में खेल की आड़ में विदेश भेजने की साजिश, 25-25 लाख रुपये में सौदा](https://www.amarujala.com/world/pakistan-sports-fedration-conspiracy-to-send-people-abroad-deal-in-lakhs-2026-12-24)
+*Amar Ujala World* - Dec 24, 04:09 IST (iso: 2026-12-23T22:39:40+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/08/19/bharata-bnama-pakasatana_65bb2a2d3bb929407dd839a3b33ccb66.jpeg?w=1200&dpr=1.0 -->
+
+पाकिस्तान में खेल टूर्नामेंट की आड़ में खिलाड़ियों को भेजने की साजिश पकड़ी गई। इसमें 25 से 25 लाख पाकिस्तानी रुपये का सौदा हुआ। टूर्नामेंट असली था, लेकिन खिलाड़ी फर्जी थे। टूर्नामेंट असली, खिलाड़ी फर्जी: पाकिस्तान में खेल की आड़ में विदेश भेजने की साजिश, 25-25 लाख पाकिस्तानी रुपये में सौदा। पाकिस्तान में खेल की आड़ में विदेश भेजने की साजिश, 25-25 लाख रुपये में सौदा।
+
+### [अस्त्र और रुद्रम मिसाइलों से होंगे लैस, कौन सी भारतीय कंपनी करेगी निर्माण?](https://www.amarujala.com/india-news/rafale-jets-to-be-manufactured-in-hyderabad-will-equipped-with-indigenous-weaponry-tata-group-2026-12-24)
+*Amar Ujala National* - Dec 24, 03:43 IST (iso: 2026-12-23T22:13:05+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/06/25/safran-rafale-mro-hyderabad_dc335714b429b60e646dc33c61630d88.jpeg?w=1200&dpr=1.0 -->
+
+हैदराबाद में राफेल विमानों का निर्माण होगा। ये विमान अस्त्र और रुद्रम मिसाइलों से लैस होंगे। भारतीय कंपनी निर्माण करेगी। बातचीत अब निर्णायक दौर में है। हैदराबाद में बनेंगे राफेल: अस्त्र और रुद्रम मिसाइलों से होंगे लैस, बातचीत निर्णायक दौर में। अस्त्र और रुद्रम मिसाइलों से होंगे लैस, कौन सी भारतीय कंपनी करेगी निर्माण?
+
+### [नवंबर में भारतीय बाजार में 1.65 लाख करोड़ रुपये का निवेश, शेयरों में रिकॉर्ड खरीदारी](https://www.amarujala.com/business/business-diary/strong-comeback-by-fpis-1-65-lakh-crore-invested-in-the-indian-market-in-november-2026-12-24)
+*Amar Ujala National* - Dec 24, 03:32 IST (iso: 2026-12-23T22:02:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/bharataya-bjara_14480a003481f78ab27ddfdbff157ef2.png?w=1200&dpr=1.0 -->
+
+नवंबर में विदेशी निवेशकों ने भारतीय बाजार में 1.65 लाख करोड़ रुपये लगाए। शेयरों में रिकॉर्ड खरीदारी हुई। FPI की यह जोरदार वापसी थी। नवंबर में भारतीय बाजार में 1.65 लाख करोड़ रुपये का निवेश, शेयरों में रिकॉर्ड खरीदारी।
+
+### [उत्तर भारत पर ठंड की दोहरी मार, बर्फ से ढके पहाड़; दिल्ली-एनसीआर समेत घने कोहरे में घिरे मैदान](https://www.amarujala.com/delhi-ncr/weather-update-north-india-faces-a-double-whammy-of-weather-conditions-fog-in-delhi-ncr-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 03:11 IST (iso: 2026-12-23T21:41:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/1_65e6ed1dbae2bfb8f9897d1af233b943.jpeg?w=1200&dpr=1.0 -->
+
+उत्तर भारत में ठंड दो रूपों में प्रकट हुई। पहाड़ों पर बर्फबारी हुई। दिल्ली-एनसीआर समेत मैदानी इलाकों में घना कोहरा छाया। मौसम विभाग ने चेतावनी जारी की है। उत्तर भारत में सर्दी का असर अब दो अलग-अलग रूपों में दिखाई दे रहा है। उत्तर भारत पर ठंड की दोहरी मार, बर्फ से ढके पहाड़; दिल्ली-एनसीआर समेत घने कोहरे में घिरे मैदान।
+
+### [तीन वर्ष में नहीं बने सुधार गृह, हाईकोर्ट की पीठ ने जताई नाराजगी; कहा-अफसरों के घरों में रखो बच्चे](https://www.amarujala.com/delhi-ncr/delhi-juvenile-homes-not-built-in-three-years-high-court-says-keep-the-children-in-the-homes-of-officials-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 02:58 IST (iso: 2026-12-23T21:28:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/1_7c44d890b8fe0fce6d3badf908fdca22.jpeg?w=1200&dpr=1.0 -->
+
+दिल्ली हाईकोर्ट ने बाल देखभाल गृह निर्माण में देरी पर नाराजगी जताई। तीन वर्ष से कार्य शुरू नहीं हुआ। न्यायाधीशों ने अधिकारियों को कड़ी सलाह दी। बच्चों की सुरक्षा का प्रश्न उठा। दिल्ली में कानून का उल्लंघन करने वाले बच्चों को रखने के लिए प्रस्तावित बाल देखभाल गृह का निर्माण तीन साल से अधिक समय बीतने के बावजूद शुरू नहीं होने पर दिल्ली हाईकोर्ट ने कड़ी नाराजगी जताई है।
+
+### [चीन के सस्ते मोबाइल कवर पर सरकार का बड़ा एक्शन, क्यों और कितना लगाया शुल्क?](https://www.amarujala.com/india-news/government-put-anti-dumping-duty-on-china-imports-of-mobile-covers-know-why-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 01:28 IST (iso: 2026-12-23T19:58:54+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/4cplus/2026/10/04/mabil-kavara-pasatha-karata-yavataya-savatha_f12438e177cac6cab400b26c32493e11.jpeg?w=1200&dpr=1.0 -->
+
+सरकार ने सस्ते चीनी मोबाइल कवर पर एंटी-डंपिंग शुल्क लगाया। इससे आयात पर प्रतिबंध लगता है। घरेलू उत्पादकों की रक्षा का उद्देश्य है। शुल्क की दर निर्धारित की गई। एंटी-डंपिंग ड्यूटी: सस्ते चीनी मोबाइल कवर पर सरकार का बड़ा एक्शन, सरकार ने लगाया कितना शुल्क? चीन के सस्ते मोबाइल कवर पर सरकार का बड़ा एक्शन, क्यों और कितना लगाया शुल्क?
+
+---
+
+## दुनिया
+
+### [33 उड़ानें रद्द, 167 में देरी, आईजीआई एयरपोर्ट पर विमानों का परिचालन प्रभावित](https://www.amarujala.com/delhi-ncr/33-flights-cancelled-167-delayed-in-delhi-due-to-fog-2026-12-23)
+*Amar Ujala Breaking* - Dec 24, 12:30 IST (iso: 2026-12-24T07:00:43+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/thall-ma-kahara-ka-kahara_a26ffcbaf91e9be1b678a42225997b32.gif?w=1200&dpr=1.0 -->
+
+आईजीआई एयरपोर्ट पर घने कोहरे ने हवाई यातायात को प्रभावित किया। 33 उड़ानें रद्द हुईं। 167 उड़ानों में देरी हुई। परिचालन बाधित रहा। राजधानी में सर्दी के साथ घने कोहरे ने हवाई यातायात की रफ्तार पर ब्रेक लगा दिया है। 33 उड़ानें रद्द, 167 में देरी, आईजीआई एयरपोर्ट पर विमानों का परिचालन प्रभावित।
+
+### [मुस्लिम वर्ल्ड लीग प्रमुख से मिले प्रधानमंत्री मोदी, किन मुद्दों पर हुई बात?](https://www.amarujala.com/india-news/today-news-updates-pm-modi-meeting-with-muslim-world-league-chief-2026-12-24)
+*Amar Ujala National* - Dec 24, 04:53 IST (iso: 2026-12-23T23:23:48+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/news-updates_ca1de28b7fdaaf42869b1b4c85518d48.jpeg?w=1200&dpr=1.0 -->
+
+प्रधानमंत्री मोदी ने मुस्लिम वर्ल्ड लीग के प्रमुख से मुलाकात की। दोनों ने विभिन्न मुद्दों पर चर्चा की। बातचीत में क्षेत्रीय और अंतरराष्ट्रीय मुद्दे शामिल थे। न्यूज अपडेट्स: मुस्लिम वर्ल्ड लीग प्रमुख से मिले प्रधानमंत्री मोदी, किन मुद्दों पर हुई बात?
+
+### [239 करोड़ के घोटाले का आरोपी ऋषि लेवी फिलीपीन से प्रत्यर्पित, 16 साल से था फरार](https://www.amarujala.com/india-news/rishi-levi-accused-in-crore-scam-extradited-from-the-philippines-by-cbi-absconding-for-16-years-2026-12-24)
+*Amar Ujala National* - Dec 24, 04:48 IST (iso: 2026-12-23T23:18:13+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/cbi-rishi-levi_f3f198ce31882de65b9fc5c45107b310.jpeg?w=1200&dpr=1.0 -->
+
+सीबीआई ने 239 करोड़ रुपये के घोटाले में फरार ऋषि लेवी को फिलीपीन से प्रत्यर्पित कर लिया। वह पिछले 16 वर्षों से देश से भागा हुआ था। सीबीआई: 239 करोड़ के घोटाले का आरोपी ऋषि लेवी फिलीपीन से प्रत्यर्पित, 16 साल से था फरार।
+
+### [वीबीजीरामजी में दिहाड़ी 400 रुपये हो, 21,995 करोड़ कर्ज को चुकाओ](https://www.amarujala.com/india-news/parliament-committee-audit-report-on-vb-g-ram-g-on-daily-wages-2026-12-24)
+*Amar Ujala National* - Dec 24, 04:35 IST (iso: 2026-12-23T23:05:27+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/vb-g-ram-g-scheme_d4c12b281c258bed9a266d71479cfedf.jpeg?w=1200&dpr=1.0 -->
+
+संसदीय समिति ने वीबीजीरामजी में दिहाड़ी 400 रुपये करने की सिफारिश की। साथ ही 21,995 करोड़ रुपये के कर्ज चुकाने का भी निर्देश दिया। संसदीय सीमित की रिपोर्ट: वीबीजीरामजी में दिहाड़ी 400 रुपये हो, 21,995 करोड़ कर्ज को चुकाओ।
+
+### [अनिश्चितकाल तक लंबित नहीं रखे जा सकते सुधार, चंद्रमौली समिति की सिफारिशों पर सरकार से जवाब](https://www.amarujala.com/india-news/parliament-committee-civil-services-examination-reforms-cannot-kept-pending-indefinitely-chandramouli-committe-2026-12-24)
+*Amar Ujala National* - Dec 24, 04:25 IST (iso: 2026-12-23T22:55:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/04/21/civil-service-day_1a928d10d528150aee19adc968e4cd95.jpeg?w=1200&dpr=1.0 -->
+
+सरकार से चंद्रमौली समिति की सिफारिशों पर जवाब मांगा गया। समिति ने कहा कि सुधारों को अनिश्चितकाल तक लंबित नहीं रखा जा सकता। सिविल सेवा परीक्षा: अनिश्चितकाल तक लंबित नहीं रखे जा सकते सुधार, चंद्रमौली समिति की सिफारिशों पर सरकार से जवाब तलब।
+
+### [पुरानी कार-बाइक बेचने के नियम बदले, अगले साल से लागू होंगे नए नियम; मालिकों को क्या होगा फायदा?](https://www.amarujala.com/business/bonus/used-vehicle-rules-changed-new-ownership-transfer-process-10-day-cooling-off-period-explained-2026-12-24)
+*Amar Ujala National* - Dec 24, 04:06 IST (iso: 2026-12-23T22:36:16+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/katharaya-matara-vahana-nayama-2026_17e12f7191f778221bd3e50c7270eb3a.png?w=1200&dpr=1.0 -->
+
+भारत में पुरानी वाहन बेचने के नियम बदल रहे हैं। अगले साल से नया मालिकाना हक हस्तांतरण प्रक्रिया लागू होगी। इसमें 10 दिन का कोलिंग-ऑफ पीरियड शामिल है। मालिकों को इससे फायदा होगा। एक्सप्लेनर: पुरानी कार-बाइक बेचने के नियम बदले, अगले साल से लागू होंगे नए नियम; मालिकों को क्या होगा फायदा?
+
+### [15% तक घटेगी सामान्य खाद की जरूरत, पांच साल में कितना कम होगा रासायनिक उर्वरकों का इस्तेमाल?](https://www.amarujala.com/business/business-diary/nano-fertilizers-may-reduce-conventional-fertilizer-demand-by-up-to-15-in-4-5-years-iffco-md-2026-12-24)
+*Amar Ujala National* - Dec 24, 03:50 IST (iso: 2026-12-23T22:20:40+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/03/08/fertiliser-stock_b8fe566c38e3b9b57497830a72d905e9.jpeg?w=1200&dpr=1.0 -->
+
+IFFCO के MD के अनुसार नैनो खाद से रासायनिक उर्वरकों की मांग 15% तक घटेगी। यह कमी पांच साल के भीतर देखी जाएगी। इससे सामान्य खाद की जरूरत कम होगी। नैनो फर्टिलाइजर: 15% तक घटेगी सामान्य खाद की जरूरत, पांच साल में कितना कम होगा रासायनिक उर्वरकों का इस्तेमाल?
+
+### ['हमने कभी शरद पवार के पोस्टर पर कालिख नहीं पोती', सीएम का कांग्रेस पर तंज; यूबीटी पर क्या कहा?](https://www.amarujala.com/india-news/maharashtra-we-never-smeared-ink-on-sharad-pawar-s-posters-cm-take-dig-at-congress-he-say-about-the-ubt-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 01:36 IST (iso: 2026-12-23T20:06:36+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/thavathara-fadanaevasa-makhayamatara-maharashhatara_1fdd3e920dbee673b560e8cc93084fb4.jpeg?w=1200&dpr=1.0 -->
+
+महाराष्ट्र के मुख्यमंत्री ने कांग्रेस पर निशाना साधा। उन्होंने कहा कि शरद पवार के पोस्टर पर कालिख नहीं पोती। यूबीटी पर भी अपनी बात रखी। राजनीतिक तकरार तीव्र हुई। महाराष्ट्र: 'हमने कभी शरद पवार के पोस्टर पर कालिख नहीं पोती', सीएम का कांग्रेस पर तंज; यूबीटी पर क्या कहा?
+
+### [गोमती रिवर फ्रंट पर आज से 'संस्कृतियों का संगम', पारंपरिक व्यंजनों के साथ लोककलाओं का साक्षी बनेगा](https://www.amarujala.com/lucknow/lucknow-will-witness-a-confluence-of-cultures-on-december-24-and-25-2026-12-23)
+*Amar Ujala Breaking* - Dec 24, 01:11 IST (iso: 2026-12-23T19:41:02+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/amara-ujal-sagama_e0686e6190b07c69938da47906ce8de5.jpeg?w=1200&dpr=1.0 -->
+
+गोमती रिवर फ्रंट पर 'संस्कृतियों का संगम' समारोह शुरू हुआ। मुख्य अतिथि जयवीर सिंह ने दीप प्रज्वलित किया। पारंपरिक व्यंजन और लोककलाओं का प्रदर्शन होगा। सांस्कृतिक विविधता को प्रदर्शित किया जाएगा। आज सुबह 10:30 बजे मंत्रोच्चार के बीच मुख्य अतिथि संस्कृति एवं पर्यटन मंत्री जयवीर सिंह दीप प्रज्ज्वलित कर समारोह का शुभारंभ करेंगे। गोमती रिवर फ्रंट पर आज से 'संस्कृतियों का संगम', पारंपरिक व्यंजनों के साथ लोककलाओं का साक्षी बनेगा।
+
+### [‘इन बेशर्म गद्दारों की इतनी हिम्मत...’, सुदीप बंद्योपाध्याय पर भड़का महुआ मोइत्रा का गुस्सा](https://www.abplive.com/news/india/mahua-moitra-fierced-at-sudip-bandyopadhyay-over-his-name-followed-by-aitc-trinamool-congress-3231038)
+*ABP Live (India)* - Dec 24, 01:05 IST (iso: 2026-12-23T19:35:23+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/dec4acd9eafe4cfe329853a4c77fb36317980498975341126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+तृणमूल कांग्रेस सांसद महुआ मोइत्रा ने पार्टी के बागी सांसद सुदीप बंद्योपाध्याय पर तीखा हमला किया। उन्होंने उन्हें गद्दार कहते हुए AITC लिखने पर नाराजगी जताई। मोइत्रा ने कहा कि उनके नाम के आगे नेशनलिस्ट चोर पार्टी क्यों नहीं लिखा जाता। ममता बनर्जी की नेतृत्व वाली तृणमूल कांग्रेस (MAITC) की सांसद महुआ मोइत्रा ने पार्टी के बागी सांसद सुदीप बंद्योपाध्याय पर तीखा हमला किया.
+
+### [जाटलैंड से अयोध्या तक, मोदी-शाह की नई बिसात, क्या मोहम्मद शमी पलटेंगे मुस्लिम वोट का गणित?](https://www.abplive.com/news/india/pm-modi-amit-shah-up-election-2027-mohammed-shami-muslim-jaat-vote-3231035)
+*ABP Live (India)* - Dec 23, 23:23 IST (iso: 2026-12-23T17:53:21+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/941b19ce03fb5381660fb21863eebb7a1798048152893708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+प्रधानमंत्री नरेंद्र मोदी ने उत्तर प्रदेश चुनाव के लिए हापुड़ से मिशन पश्चिम लॉन्च किया। गृह मंत्री अमित शाह ने अयोध्या में राम मंदिर दर्शन किए। शाह ने हुतात्मा स्मारक का लोकार्पण भी किया। दोनों ने किसान और महिला वोटों को साधने पर जोर दिया। प्रधानमंत्री नरेंद्र मोदी और गृह मंत्री अमित शाह उत्तर प्रदेश चुनाव को लेकर पूरी तरह चुनावी मोड में आ चुका है.
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [ईरानी ड्रोन में मिले एनवीडिया के चिप: प्रतिबंध के बावजूद तेहरान कैसे पहुंच रही अमेरिकी तकनीक, क्या](https://www.amarujala.com/world/nvidia-chips-found-in-iranian-drones-how-is-tehran-getting-us-high-tech-technology-despite-sanctions-2026-12-24)
+*Amar Ujala World* - Dec 24, 05:00 IST (iso: 2026-12-23T23:30:12+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/29/mq9-reaper-drone_35cd675824e35716447d6c44c54d46f7.jpeg?w=1200&dpr=1.0 -->
+
+ईरानी ड्रोन में एनवीडिया के चिप मिले। प्रतिबंधों के बावजूद अमेरिकी तकनीक तेहरान तक पहुंच रही है। यह नेटवर्क कैसे काम करता है, यह सवाल उठ रहा है। ईरानी ड्रोन में मिले एनवीडिया के चिप: प्रतिबंध के बावजूद तेहरान कैसे पहुंच रही अमेरिकी तकनीक, क्या है नेटवर्क?
+
+### [ईरान को इजरायल के नए पीएम ने बचा लिया? अमेरिका के साथ वो मिशन रोक दिया, पूर्व रक्षा मंत्री का बड़ा](https://hindi.news18.com/world/middle-east-israel-ex-defense-minister-katz-accuses-pm-gadi-eisenkot-of-halting-us-israel-strike-on-iran-blames-coalition-ties-11080534.html)
+*News18 Hindi (World)* - Dec 23, 23:52 IST (iso: 2026-12-23T18:22:57+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/gadi-eisenkot-2026-12-aaf85183e7b47f8c1953339ccb199c84-1200x800.jpg -->
+
+इजरायल के पूर्व रक्षा मंत्री इजरायल काट्ज ने नए प्रधानमंत्री गादी आइजेनकोट पर आरोप लगाया। उन्होंने दावा किया कि आइजेनकोट ने अमेरिका के साथ तैयार ईरान पर हमले का मिशन रोक दिया। काट्ज का कहना है कि इससे ईरान के परमाणु खतरे पर लगाम लगाने का मौका छूट गया। इजरायल के पूर्व रक्षा मंत्री इजरायल काट्ज ने नए प्रधानमंत्री गादी आइजेनकोट पर बड़ा आरोप लगाया है.
 
 ---
 
 ## यूरोप और रूस
+
+### [रूस का यूक्रेन पर बड़ा हमला, मिसाइल हमले में 17 लोगों की मौत](https://www.amarujala.com/world/world-news-updates-russia-attack-ukraine-killed-many-donald-trump-putin-2026-12-24)
+*Amar Ujala World* - Dec 24, 04:58 IST (iso: 2026-12-23T23:28:51+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+
+रूस ने यूक्रेन पर बड़ा मिसाइल हमला किया। हमले में 17 लोगों की मौत हुई। यह हमला यूक्रेन के विभिन्न हिस्सों पर हुआ। वर्ल्ड अपडेट्स: रूस का यूक्रेन पर बड़ा हमला, मिसाइल हमले में 17 लोगों की मौत।
 
 ### [एक ‘गद्दार’, एक हैकर और टारगेट पर 9 सांसद...चीन की सबसे खौफनाक जासूसी साजिश का खुलासा!](https://hindi.news18.com/world/britain-china-russia-spy-plot-exposed-uk-businessman-jailed-hacker-orlin-roussev-linked-to-zero-day-hack-on-9-british-mps-mi5-briefing-shock-11080443.html)
 *News18 Hindi (World)* - Dec 23, 23:31 IST (iso: 2026-12-23T18:01:35+00:00)
@@ -12,165 +150,31 @@
 
 ब्रिटेन में एक कारोबारी ने चीनी अधिकारियों के लिए नौ सांसदों के डिवाइस हैक करने की कोशिश की। इस साजिश में रूसी एक्सपर्ट ओरलिन रूसेव शामिल था। यह घटना दोनों देशों के जासूसी नेटवर्क की गंभीरता को दर्शाती है। ब्रिटेन में चीन और रूस के कथित जासूसी नेटवर्क से हड़कंप मच गया है. दावा किया जा रहा है कि एक ‘गद्दा’ ब्रिटिश कारोबारी ने चीनी हैंडलर्स के कहने पर काम किया.
 
-### [फिर डराने लगा कोरोना! इस देश में 899 मरीज अस्पताल में भर्ती, ICU के बाहर लगी लाइन](https://hindi.news18.com/world/europe-covid19-scare-returns-in-italy-899-patients-in-hospital-icu-pressure-rises-during-winter-surge-lungs-infection-weak-immunity-11080090.html)
-*News18 Hindi (World)* - Dec 23, 19:58 IST (iso: 2026-12-23T14:28:14+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Covid-Cases-2026-12-f90ad467f062a1defb5a90621e81cc3b-1200x800.jpg -->
+### [घने कोहरे के चलते विमानों पर ब्रेक और कई डायवर्ट, IMD का अलर्ट, एयर इंडिया ने कहा- कल भी रहेगा असर](https://www.abplive.com/news/india/delhi-ncr-weather-update-imd-red-alert-dense-fog-flights-disrupted-air-india-advisory-3231034)
+*ABP Live (India)* - Dec 23, 23:20 IST (iso: 2026-12-23T17:50:22+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/f98f453259277e945d21bd1c2f9a5f771798048192908425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
-इटली में PJ.2.1 वेरिएंट के प्रकोप से एक सप्ताह में कोविड मामलों में 123 प्रतिशत वृद्धि हुई। देश में 899 मरीज अस्पतालों में भर्ती हैं, जिनमें 25 आईसीयू में हैं। लोम्बार्डी क्षेत्र सबसे अधिक प्रभावित हुआ, जहां नए मामलों का 75 प्रतिशत हिस्सा आया। इटली में नए PJ.2.1 वेरिएंट के चलते कोरोना मामलों में एक हफ्ते में 123 फीसदी का उछाल आया है.
-
-### [बस कुछ घंटे बचे! सात समंदर पार एक साथ आ रहे बवंडर-तूफान, इन इलाकों में 3 दिनों तक तबाही मचाएगी बरसात](https://hindi.news18.com/world/america-flash-flood-storm-alert-3-day-tornado-hail-threat-disrupts-christmas-eve-travel-across-south-and-east-america-heavy-rain-warning-11079909.html)
-*News18 Hindi (World)* - Dec 23, 17:47 IST (iso: 2026-12-23T12:17:40+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Heavy-Rain-Alert-America-2026-12-a44133357ed6bb269ff8bb894fd9f858-1200x800.jpg -->
-
-अमेरिका के दक्षिण, मिडवेस्ट और पूर्व तट पर तीन दिनों का खतरनाक मौसम अलर्ट जारी है। टेक्सास में बवंडर और 90 मील प्रति घंटे की हवाएं चलीं। बुधवार को लुइसियाना, जॉर्जिया और फ्लोरिडा पर सबसे ज्यादा असर पड़ सकता है। छह इंच तक बारिश से बाढ़ का खतरा बना हुआ है। अमेरिका के साउथ, मिडवेस्ट और ईस्ट कोस्ट में हड़कंप मचा है.
-
-### [‘हम नहीं तेरे दुश्मनों में...’, भारत-EU डील पर चीन क्यों गा रहा ये गाना? जिनपिंग के बाद अब वांग यी](https://hindi.news18.com/world/china-india-eu-fta-shock-after-xi-jinping-wang-yi-urge-eu-to-see-china-as-partner-not-rival-diversifyeu-match-act-pressure-beijing-11079587.html)
-*News18 Hindi (World)* - Dec 23, 16:59 IST (iso: 2026-12-23T11:29:41+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/China-Reaction-On-India-EU-Deal-2026-12-3a22cf9a1bf2b2cff575ee0b3f8c7381-1200x800.jpg -->
-
-चीन के विदेश मंत्री वांग यी ने यूरोप को अपना साझेदार बताया। भारत और यूरोपीय संघ के बीच नई व्यापार सौदे ने चीन को चिंतित किया है। ब्रसेल्स अपनी निर्भरता कम करने के लिए सख्त कदम उठा रहा है। चीन की यह नरमी उसकी चिंता को दर्शाती है। भारत और यूरोपीय संघ के बीच बड़ी ट्रेड डील से ट्रेड समीकरण बदलने लगे हैं और चीन की टेंशन बढ़ गई है.
-
-### [क्रिसमस सीजफायर से कुछ घंटे पहले यूक्रेन पर रूस का बड़ा हमला, 7 लोगों की मौत](https://www.patrika.com/world-news/russia-attacks-kyiv-zaporizhzhia-hours-before-christmas-truce-21284847)
-*Patrika (World)* - Dec 23, 12:29 IST (iso: 2026-12-23T06:59:57+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Kyiv-missile-attack.webp -->
-
-रूस ने क्रिसमस सीजफायर से पहले यूक्रेन पर हमला किया। कीव समेत कई शहरों में सात लोगों की मौत हुई। बिजली, पानी और हीटिंग की आपूर्ति बाधित हो गई। Christmas Truce 2026: क्रिसमस पर बंदूकें शांत होने से ठीक पहले यूक्रेन के दो बड़े शहर धमाकों से दहल गए। रूस के हमलों में कम से कम सात लोगों की जान चली गई है।
-
-### [मां बिहार से, पिता पंजाब से, अब बेटी बनी कैम्ब्रिज यूनियन की अध्यक्ष, कौन हैं अनुषा सल्हान?](https://hindi.news18.com/news/career/education-who-is-anusha-salhan-cambridge-union-president-family-from-bihar-munger-cambridge-university-indian-student-success-story-11078821.html)
-*News18 Hindi (World)* - Dec 23, 12:00 IST (iso: 2026-12-23T06:30:53+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/NEET-PAPER-LEAK-2026-12-23T115924.745-2026-12-71a6ae3adf85109d0b6647b4c2ab2326-1200x800.jpg -->
-
-अनुषा सल्हान को कैम्ब्रिज यूनियन की अध्यक्ष चुना गया। वह इस पद पर चुनी जाने वाली पहली भारतीय मूल की महिला हैं। उनके माता-पिता क्रमशः बिहार और पंजाब से हैं। अब इसी भारतीय विरासत से जुड़ी अनुषा सल्हान ब्रिटेन की एक ऐतिहासिक संस्था का नेतृत्व करने जा रही हैं. कैम्ब्रिज यूनिवर्सिटी की छात्रा अनुषा को दुनिया की सबसे पुरानी डिबेटिंग सोसाइटी में शामिल कैम्ब्रिज यूनियन का अगला अध्यक्ष चुना गया है.
-
----
-
-## एशिया-प्रशांत
-
-### [‘मैं 26 को आ रही हूं, वहां भीड़ लगा दो’, शेख हसीना ने किया बड़ा ऐलान, बांग्लादेश-भारत बॉर्डर के पास](https://hindi.news18.com/world/south-asia-sheikh-hasina-dec-26-bangladesh-return-call-crowd-at-petrapole-benapole-border-jessore-tungipara-tarique-rahman-on-alert-11080391.html)
-*News18 Hindi (World)* - Dec 23, 23:02 IST (iso: 2026-12-23T17:32:44+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Bangladesh-High-Alert-Before-Sheikh-Hasina-Return-2026-12-ca023d81de292852973738670493ba32-1200x800.jpg -->
-
-शेख हसीना ने 26 दिसंबर को वापसी के दौरान सीमा पर समर्थकों की भीड़ जुटाने का ऐलान किया। इससे पेट्रापोल और यशोर सीमा पर तनाव बढ़ गया। पीएम तारिक रहमान ने सुरक्षा इंतजामों को कड़ा करने का निर्देश दिया है। शेख हसीना की 26 दिसंबर को वापसी के ऑडियो ने हलचल तेज कर दी है. उन्होंने भारत-बांग्लादेश बॉर्डर के पास 3 जगहों पर समर्थकों भी भीड़ जुटाने का ऐलान किया है.
-
-### [‘शेख हसीना खुद लौट रही हैं तो हथकड़ी क्यों’? बेटे साजिब वाजेद ने बांग्लादेश से पूछे सवाल, तारिक](https://hindi.news18.com/world/south-asia-sheikh-hasina-return-row-sajeeb-wazed-slams-tarique-rahman-over-handcuffs-talk-as-bgb-tightens-border-11080366.html)
-*News18 Hindi (World)* - Dec 23, 21:59 IST (iso: 2026-12-23T16:29:33+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-Son-On-Tarique-Rahman-2026-12-6484cad21da2f50b0afe66a60deae1f6-1200x800.jpg -->
-
-साजिब वाजेद ने शेख हसीना की वापसी के बीच गिरफ्तारी की खबरों को दोगलापन बताया। उन्होंने सरकार पर प्रत्यर्पण के शोर का आरोप लगाया। सीमा पर बीजीबी की तैनाती और सख्ती बढ़ा दी गई है। शेख हसीना की संभावित वापसी पर सस्पेंस बना हुआ है. इसी बीच उनके बेटे साजिब वाजेद ने सरकार और पीएम तारिक रहमान पर बड़ा हमला बोला है.
-
-### [भारत-बांग्लादेश के पेट्रापोल बॉर्डर पर सबसे ज्यादा पैनिक क्यों है, समझें NH-112 से बेनापोल लिंक तक](https://hindi.news18.com/world/south-asia-india-bangladesh-petrapole-border-panic-sheikh-hasina-return-claims-spark-row-nh-112-to-benapole-trade-link-explained-11080239.html)
-*News18 Hindi (World)* - Dec 23, 21:21 IST (iso: 2026-12-23T15:51:58+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/India-Bangladesh-Petrapole-Border-2026-12-a4c405a52f08e8db849d2b3c13615b7b-1200x800.jpg -->
-
-पेट्रापोल-बेनापोल सीमा पर शेख हसीना की वापसी की खबरों से तनाव बढ़ा है। भारत ने इन दावों को खारिज कर दिया है। यह कॉरिडोर दोनों देशों के जमीनी व्यापार की रीढ़ है। शेख हसीना के बॉर्डर पार करने के दावों से पेट्रापोल-बेनापोल सीमा पर तनाव बढ़ा है. 25 से 27 दिसंबर के बीच उनकी वापसी की खबरों ने भी हलचल तेज की है.
-
-### [भारत-बांग्लादेश और वियतनाम सब आगे निकल गए, IMF ने पाकिस्तान को मारा ताना, दिए सुधरने के 3 गुरुमंत्र](https://hindi.news18.com/world/pakistan-imf-slams-pakistan-economy-over-growth-gap-with-india-bangladesh-and-vietnam-suggested-3-structural-reforms-11080174.html)
-*News18 Hindi (World)* - Dec 23, 19:26 IST (iso: 2026-12-23T13:56:56+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/IMF-On-Pakistan-Economic-Crisis-2026-12-7b40b3e931865dcd4a0ab2531b27e6c9-1200x800.jpg -->
-
-अंतर्राष्ट्रीय मुद्रा कोष ने पाकिस्तान की आर्थिक प्रगति पर चिंता जताई है। पिछले दो दशकों में भारत, बांग्लादेश और वियतनाम की तुलना में पाकिस्तान की प्रति व्यक्ति जीडीपी वृद्धि कम रही। खेती पर निर्भरता और कमजोर निर्यात मुख्य कारण हैं। सुधार के लिए गवर्नेंस और व्यापार नीतियों में बदलाव की सलाह दी गई। IMF ने अपनी ताजा रिपोर्ट में पाकिस्तान की धीमी आर्थिक रफ्तार पर चिंता जताई है.
-
-### [ट्रेन के बाहर से आई टन-टन की आवाज, ड्राइवर ने तुरंत मारा इमरजेंसी ब्रेक, हलक में अटक गई 130](https://hindi.news18.com/world/rest-of-world-tokyo-train-derailment-driver-hits-emergency-brake-carrying-130-passengers-on-keisei-oshiage-line-5-injured-narita-airport-services-hit-11079938.html)
-*News18 Hindi (World)* - Dec 23, 18:39 IST (iso: 2026-12-23T13:09:12+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Japan-Train-Accident-2026-12-e6d1949add5826361376076ebfb90e1c-1200x800.jpg -->
-
-टोक्यो में केसेई इलेक्ट्रिक रेलवे की ओशियागे लाइन पर एक ट्रेन में अचानक झटका लगा। ड्राइवर ने तुरंत इमरजेंसी ब्रेक लगाया, जिससे तीसरा और चौथा डिब्बा पटरी से उतर गया। ट्रेन में सवार 130 यात्रियों के बीच हड़कंप मच गया। घटना की जांच जारी है। जापान की राजधानी टोक्यो में बुधवार सुबह बड़ा रेल हादसा टल गया. केसेई इलेक्ट्रिक रेलवे की ओशियागे लाइन पर एक ट्रेन में अचानक झटका लगा, उसमें 130 यात्री सवार थे.
-
-### [भारत से श्रीलंका तक समंदर पर बनेगा पुल? 30 KM लंबे ब्रिज का प्रस्ताव, संसदीय समिति ने की सिफारिश](https://hindi.news18.com/world/south-asia-india-sri-lanka-30-km-sea-bridge-proposal-rameswaram-dhanushkodi-talaimannar-colombo-trincomalee-hambantota-china-11079338.html)
-*News18 Hindi (World)* - Dec 23, 15:09 IST (iso: 2026-12-23T09:39:39+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/india-sri-lanka-2026-12-de1516b29b2c3d5c12a60951c89267d6-1200x800.jpg -->
-
-संसदीय समिति ने भारत और श्रीलंका के बीच 30 किलोमीटर लंबे समुद्री पुल की सिफारिश की। शशि थरूर की अध्यक्षता वाली समिति ने केंद्र से बातचीत आगे बढ़ाने को कहा। पुल से व्यापार और पर्यटन को बढ़ावा मिलेगा। श्रीलंका की सरकार ने अभी सहमति नहीं दी है। भारत और श्रीलंका के बीच करीब 30 किलोमीटर लंबे समुद्री पुल का प्रस्ताव फिर चर्चा में है.
-
-### [इस आदमी में जरा भी अक्ल नहीं...भारतीय मेजर गौरव आर्या ने पाकिस्तान के डीजी अहमद शरीफ चौधरी को बुरी](https://hindi.news18.com/world/pakistan-major-gaurav-arya-lambasts-pakistani-general-ahmed-sharif-chaudhary-on-blaming-indias-connection-on-balochistan-attack-ws-l-11079434.html)
-*News18 Hindi (World)* - Dec 23, 14:53 IST (iso: 2026-12-23T09:23:51+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/gaurav-arya-to-ahmed-sharif-2026-12-5e6ca13b0ee41bab87c890f6b59efda0-1200x800.jpg -->
-
-भारतीय मेजर गौरव आर्या ने पाकिस्तान के डीजी अहमद शरीफ चौधरी के दावों को खारिज किया। आर्या ने कहा कि पाकिस्तान ने यूट्यूब के एडिटेड वीडियो को सबूत के तौर पर पेश किया। उन्होंने बलूचिस्तान हमले में भारत की भूमिका के दावे को गलत बताया। भारतीय मेजर गौरव आर्या ने पाकिस्तान के डीजी अहमद शरीफ चौधरी को जमकर धोया है.
-
-### [भारत में जान की कीमत कितनी सस्ती? घर में आग, सड़क पर मौत और हवा में जहर! आखिर जाएं किधर](https://www.abplive.com/news/india/india-living-become-difficult-dtc-accident-pollution-building-fire-bengal-mine-odisha-generator-fume-explained-3230811)
-*ABP Live (India)* - Dec 23, 13:50 IST (iso: 2026-12-23T08:20:53+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/bb730e825eb2dde5d5b37e361f8a7f4d17980133241991317_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-गुरुग्राम हाईराइज हादसे ने भारत में निवास सुरक्षा के प्रश्न को उजागर किया। सड़क हादसे, प्रदूषण और घरों में आग जैसे मुद्दों पर सोशल मीडिया में चर्चा तेज है। मौजूदा कानूनों की कार्रवाई पर सवाल उठ रहे हैं। सोशल मीडिया पर इन दिनों एक बहस जोरों पर है कि भारत में जीना कितना मुश्किल हो गया है? कहीं घर में आग लग रही है, तो कहीं सड़क पर बेकाबू बसें लोगों को कुचल रही हैं.
-
-### [‘बांग्लादेश में हिंसा भड़काने के लिए बार-बार वापसी की बात कर रही हैं शेख हसीना’, तारिक रहमान की](https://www.patrika.com/world-news/sheikh-hasina-keeps-talking-about-returing-to-bangladesh-to-incite-violence-bnp-alleges-21285776)
-*Patrika (World)* - Dec 23, 13:30 IST (iso: 2026-12-23T08:00:15+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-2.webp -->
-
-बांग्लादेश के प्रधानमंत्री तारिक रहमान ने पूर्व प्रधानमंत्री शेख हसीना पर हिंसा भड़काने का आरोप लगाया। हसीना ने 25 से 27 दिसंबर के बीच वापसी की संभावना जताई थी। गृह मंत्री सलाहुद्दीन अहमद ने इन बयानों को गंभीरता से नहीं लिया। बांग्लादेश (Bangladesh) की पूर्व पीएम शेख हसीना (Sheikh Hasina) ने हाल ही में बताया कि वह 25 दिसंबर से 27 दिसंबर के बीच किसी भी दिन अपने देश वापस जा सकती हैं।
-
-### [चीन की नदी सूखी तो निकला 1300 साल पुराना खजाना, लूटने पहुंच गया पूरा शहर, सरकार ने दे दिया झटका](https://hindi.news18.com/world/china-nadi-me-khajana-mila-chengdu-jin-river-1300-year-old-tang-dynasty-ancient-copper-coins-found-11079057.html)
-*News18 Hindi (World)* - Dec 23, 13:12 IST (iso: 2026-12-23T07:42:43+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/river-china-2026-12-1b80d96fd8cb9d131ae66625e8cc6665-1200x800.jpg -->
-
-चीन के चेंगदू में सूखी नदी से 1300 साल पुराने तांग राजवंश के तांबे के सिक्के मिले। स्थानीय लोगों ने कीचड़ में सिक्के खोजने शुरू कर दिए। प्रशासन ने प्रवेश पर रोक लगाई और 31 दिसंबर तक सिक्के लौटाने का आदेश दिया। चीन के चेंगदू शहर में जिन नदी की खुदाई के दौरान तांग राजवंश के करीब 1300 साल पुराने तांबे के सिक्के मिले हैं.
-
-### [नया साल भारत के लिए कैसा होगा, 88 फीसदी इंडियंस को किस बात पर यकीन? सर्वे में खुलासा](https://www.abplive.com/news/india/ipsos-predictions-2027-global-economy-survey-88-percent-indians-optimistic-about-economy-3230728)
-*ABP Live (India)* - Dec 23, 11:59 IST (iso: 2026-12-23T06:29:19+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/68882ab605955ca3edf06baed43b845a17980068494571115_original.png?impolicy=abp_cdn&imwidth=1200 -->
-
-इप्सोस सर्वे के अनुसार 88 फीसदी भारतीय आर्थिक स्थिति को चिंता का विषय मानते हैं। केवल 36 फीसदी लोगों ने देश की अर्थव्यवस्था को अच्छा बताया। अंतरराष्ट्रीय सर्वे एजेंसी इप्सोस की What Worries the World रिपोर्ट दुनिया के 30 देशों के करीब 20 हजार लोगों की राय पर आधारित है. अप्रैल 2026 की रिपोर्ट के मुताबिक, दुनिया के सामने आर्थिक और सामाजिक चुनौतियां सबसे बड़ी चिंता बनी हुई हैं.
-
----
-
-## दुनिया
-
-### [धरती से 2,500 प्रकाश वर्ष दूर अंतरिक्ष में दिखा क्रिसमस ट्री, नासा ने शेयर की चमकते तारों की तस्वीर](https://hindi.news18.com/world/america-nasa-shares-christmas-tree-in-space-photo-ngc-2264-2500-light-years-away-from-earth-11080234.html)
-*News18 Hindi (World)* - Dec 23, 20:12 IST (iso: 2026-12-23T14:42:00+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/space-christmas-tree-2026-12-451c01b4ab3fa72e87bbcabb9f0e21dd-1200x800.jpg -->
-
-नासा ने मिल्की वे में एनजीसी 2264 तारों के समूह की तस्वीर साझा की। यह समूह धरती से 2,500 प्रकाश वर्ष दूर है। इन तारों की उम्र 10 लाख से 50 लाख साल है। Christmas Tree in Space: नासा ने क्रिसमस से पहले अंतरिक्ष की एक खास तस्वीर शेयर की है. इसमें युवा तारों का समूह चमकते क्रिसमस ट्री जैसा दिखता है.
-
-### [पीएम मोदी ने चौधरी चरण सिंह की प्रतिमा का किया अनावरण, थोड़ी देर में जनसभा को करेंगे संबोधित](https://www.abplive.com/news/india/pm-modi-unveils-statue-of-chaudhary-charan-singh-mohammed-shami-in-hapur-rld-rally-3230822)
-*ABP Live (India)* - Dec 23, 14:19 IST (iso: 2026-12-23T08:49:53+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/a473f9ff813bc1fe11d206667ba7bf8d1798019923014124_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-प्रधानमंत्री नरेंद्र मोदी ने हापुड़ में चौधरी चरण सिंह की प्रतिमा का अनावरण किया। वे जल्द वहां की जनसभा को संबोधित करेंगे। क्रिकेटर मोहम्मद शमी भी मंच पर मौजूद हैं। शमी आरएलडी के टिकट पर अमरोहा से चुनाव लड़ सकते हैं। प्रधानमंत्री नरेंद्र मोदी ने उत्तर प्रदेश के हापुड़ में पूर्व पीएम चौधरी चरण सिंह के गांव में उनकी प्रतिमा का अनावरण किया.
-
-### [मुस्लिम वर्ल्ड लीग के चीफ अब्दुल करीम अल-इस्सा ने पीएम मोदी से की मुलाकात, क्या हुई बात?](https://www.abplive.com/news/india/pm-modi-meets-muslim-world-league-chief-mohammed-bin-abdulkarim-al-issa-3230795)
-*ABP Live (India)* - Dec 23, 13:44 IST (iso: 2026-12-23T08:14:04+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/cd5d7cf9204641747d745aa3f07f8f6a17980127324821115_original.png?impolicy=abp_cdn&imwidth=1200 -->
-
-प्रधानमंत्री नरेंद्र मोदी ने 23 दिसंबर 2026 को मुस्लिम वर्ल्ड लीग के महासचिव डॉ. मोहम्मद बिन अब्दुलकरीम अल-इस्सा से मुलाकात की। दोनों ने विश्व शांति और सांस्कृतिक आदान-प्रदान पर चर्चा की। मोदी ने इस बातचीत को सार्थक बताया। नरेंद्र मोदी ने अपने एक्स पोस्ट में इस बातचीत को सार्थक बताया और कहा कि इसमें विश्व शांति और सांस्कृतिक आदान-प्रदान पर चर्चा हुई.
-
-### [राहुल गांधी के काफिले को बंगाल पुलिस ने रोका, खदान हादसे के पीड़ितों से मुलाकात का है प्लान](https://www.abplive.com/news/india/rahul-gandhi-convoy-stopped-by-bengal-police-in-chinakuri-coal-mine-case-3230798)
-*ABP Live (India)* - Dec 23, 13:29 IST (iso: 2026-12-23T07:59:23+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/0c8f8b4d453613c596812f2c8f6ced2e1798013892157124_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-पश्चिम बंगाल पुलिस ने बर्धमान जिले में राहुल गांधी के काफिले को नियामतपुर पर रोक दिया। वे चिनाकुड़ी कोयला खदान हादसे के पीड़ितों से मिलने जा रहे थे। पुलिस ने उनके अकेले जाने की मांग को भी ठुकरा दिया। पश्चिम बंगाल में बर्धमान जिले के चिनाकुड़ी कोयला खदान हादसे के पीड़ितों से मुलाकात के लिए जा रहे नेता प्रतिपक्ष राहुल गांधी को पुलिस ने नियामतपुर में रोक दिया.
-
-### [राम मंदिर निर्माण के बाद पहली बार अयोध्या पहुंचे अमित शाह, रामलला के किए दर्शन](https://www.abplive.com/news/india/amit-shah-visits-ayodhya-for-the-first-time-since-ram-temple-construction-offers-prayers-to-ram-lalla-3230760)
-*ABP Live (India)* - Dec 23, 12:20 IST (iso: 2026-12-23T06:50:35+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/29a99b2f6d5ca0f198ffe644f393870a1798012464183130_original.jpeg?impolicy=abp_cdn&imwidth=1200 -->
-
-अमित शाह ने राम मंदिर निर्माण के बाद पहली बार अयोध्या में रामलला के दर्शन किए। उन्होंने साष्टांग प्रणाम किया और शौर्य स्तंभ का लोकार्पण किया। राम मंदिर निर्माण के बाद पहली बार अयोध्या पहुंचे केंद्रीय गृह मंत्री अमित शाह ने रामलला के दर्शन किए. इस दौरान उन्होंने साष्टांग प्रणाम किया. इसके बाद शाह ने रामभक्तों की स्मृति में बने शौर्य स्तंभ का लोकार्पण किया.
-
-### [पंजाब के सीएम भगवंत मान के साले के घर ED की रेड, करीबियों पर भी एक्शन](https://www.abplive.com/news/india/ed-raids-punjab-cm-bhagwant-mann-brother-in-law-house-3230759)
-*ABP Live (India)* - Dec 23, 12:18 IST (iso: 2026-12-23T06:48:19+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/bfe401e72a5747c4c0c80ba717e0fa3c1798008430823124_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-ईडी ने पंजाब के मुख्यमंत्री भगवंत मान के साले साहिब चीमा के मोहाली स्थित घर पर रेड की। जांच चुनाव फंडिंग से जुड़ी है। AAP ने बीजेपी पर निशाना साधा। पंजाब के मुख्यमंत्री भगवंत मान के ससुराल में केंद्रीय जांच एजेंसी ED ने रेड की है. मान के मोहाली स्थित साले साहिब चीमा के घर पर ईडी की टीम पहुंची है.
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [नेतन्याहू के जाने के बाद इजराइल ने बदली एक और रणनीति, उधर यूरोपीय संघ ने भी रिश्ते सुधारने के लिए](https://www.patrika.com/world-news/eu-israel-relations-reset-gaza-peace-roadmap-21288602)
-*Patrika (World)* - Dec 23, 19:22 IST (iso: 2026-12-23T13:52:53+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/israelnetanyahu.webp -->
-
-बेंजामिन नेतन्याहू के प्रधानमंत्री पद से हटने के बाद इजराइल की विदेश नीति में बदलाव आया है। अब इजराइल और यूरोपीय संघ के बीच लंबे समय से चल रही तनावपूर्ण स्थिति में सुधार दिखाई दे रहा है। दोनों पक्षों के बीच संबंधों को सामान्य करने की दिशा में प्रयास तेज हुए हैं। पूर्व पीएम बेंजामिन नेतन्याहू के सत्ता से जाने के बाद इजराइल में बहुत कुछ बदल गया है।
+दिल्ली-एनसीआर में घने कोहरे के चलते कई विमानों को ब्रेक और डायवर्ट करना पड़ा। भारतीय मौसम विज्ञान विभाग ने रेड अलर्ट जारी किया। यह अलर्ट गुरुवार सुबह 3:15 बजे तक प्रभावी रहेगा। एयर इंडिया ने कहा कि कल भी असर रहेगा। दिल्ली-NCR में ठंड के साथ घने कोहरे ने मुश्किलें बढ़ा दी हैं. भारतीय मौसम विज्ञान विभाग (IMD) ने दिल्ली के कुछ हिस्सों में बेहद घने कोहरे को लेकर रेड अलर्ट जारी किया है.
 
 ---
 
 ## अमेरिका
 
-### [20 मिनट में आए तूफान ने सबकुछ तहस-नहस किया, ट्रेन तक पलटी, एक की मौत, 150 घर तबाह](https://hindi.news18.com/world/america-texas-tornado-jasper-county-buna-evadale-storm-destruction-one-dead-homes-damaged-train-cars-overturned-11079250.html)
-*News18 Hindi (World)* - Dec 23, 14:02 IST (iso: 2026-12-23T08:32:12+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/tornado-2026-12-aadc3aa6d15b6c0b1b192d69f79a962a-1200x800.jpg -->
+### [कभी बेचे क्रिसमस कार्ड, दो बार हुए बेघर; आज 25,000 करोड़ की संपत्ति के मालिक; कौन हैं जॉन डीजोरिया?](https://www.amarujala.com/world/sold-christmas-cards-experienced-homelessness-twice-the-owner-of-a-fortune-worth-25-000-cr-john-paul-dejoria-2026-12-24)
+*Amar Ujala World* - Dec 24, 04:42 IST (iso: 2026-12-23T23:12:42+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/jana-pal-dajaraya_22c6f0b0e832e48af1dc7a74aa42c017.jpeg?w=1200&dpr=1.0 -->
 
-टेक्सस के जैस्पर काउंटी में टॉरनेडो ने भारी तबाही मचाई। एक व्यक्ति की मौत हुई और कई लोग घायल हुए। 100 से 150 घरों को नुकसान पहुंचा। तेज हवाओं से पेड़ उखड़ गए और रेल के डिब्बे पलट गए। Texas Weather News: अमेरिका के टेक्सस में मंगलवार शाम आए भीषण टॉरनेडो ने जैस्पर काउंटी के कई इलाकों में भारी तबाही मचाई.
+जॉन पॉल डीजोरिया ने क्रिसमस कार्ड बेचकर शुरुआत की और दो बार बेघर हुए। आज उनकी संपत्ति 25,000 करोड़ रुपये की है। न्यूयॉर्क: कभी बेचे क्रिसमस कार्ड, दो बार हुए बेघर; आज 25,000 करोड़ की संपत्ति के मालिक; कौन हैं जॉन डीजोरिया?
+
+---
+
+## वैश्विक / बहुपक्षीय
+
+### [मोहन भागवत ने बताया धर्म के चार स्तंभ, बोले- ऐसे लोगों के प्रति जताएं कृतज्ञता; क्यों की ये अपील?](https://www.amarujala.com/india-news/mohan-bhagwat-outlines-the-4-pillars-dharma-and-urge-people-to-express-gratitude-toward-those-who-uphold-them-2026-12-24)
+*Amar Ujala National* - Dec 24, 04:22 IST (iso: 2026-12-23T22:52:43+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/23/hindi-news_1f53cf9622d94567af2a1850bbca310c.jpeg?w=1200&dpr=1.0 -->
+
+मोहन भागवत ने नागपुर में धर्म के चार स्तंभ बताए। उन्होंने उन लोगों के प्रति कृतज्ञता जताने की अपील की जो इन मूल्यों का पालन करते हैं। नागपुर: मोहन भागवत ने बताया धर्म के चार स्तंभ, बोले- ऐसे लोगों के प्रति जताएं कृतज्ञता; क्यों की ये अपील?
 
 ---
 
