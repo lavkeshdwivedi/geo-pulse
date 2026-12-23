@@ -1,176 +1,176 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 23, 2026 05:30 IST
+**अपडेट:** December 23, 2026 10:21 IST
 
 ---
 
 ## दुनिया
 
 ### [फुटबॉल दिग्गज माराडोना की मौत का मामला: डॉक्टरों को 3-10 साल की जेल, क्या इलाज में हुई थी लापरवाही?](https://www.amarujala.com/world/diego-maradona-s-doctors-and-caregivers-receive-3-10-years-in-prison-for-soccer-icon-s-death-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 12:16 IST (iso: 2026-12-23T06:46:07+00:00)
+*Amar Ujala World* - Dec 23, 12:16 IST (iso: 2026-12-23T06:46:07+00:00)
 <!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/fatabl-ka-thagagaja-khalugdha-daega-maradana_6b46b390b1d6efc08e00ae9e7775b0f8.jpeg?w=1200&dpr=1.0 -->
 
 दिग्गज फुटबॉलर माराडोना की मौत के मामले में दोषी पाए गए डॉक्टरों को 3 से 10 साल की सजा सुनाई गई है। अदालत ने इलाज में लापरवाही का आरोप स्वीकार किया। यह फैसला लंबे समय से चल रहे मुकदमे का अंतिम परिणाम है। फुटबॉल दिग्गज माराडोना की मौत का मामला: डॉक्टरों को 3-10 साल की जेल, क्या इलाज में हुई थी लापरवाही?
 
-### [द्रमुक की नाराजगी से एफसीआरए पर बदला सरकार का रुख? इस बार संसद में पेश नहीं होगा बिल](https://www.amarujala.com/india-news/parliament-diary-dmk-upset-over-fcra-bill-kharge-remark-on-vice-president-lok-sabha-rajya-sabha-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 05:01 IST (iso: 2026-12-22T23:31:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/02/06/parliament-diary_71a6fe38ec34324be6f0f8c7af486256.jpeg?w=1200&dpr=1.0 -->
+### [10 किलो वाले एलपीजी सिलिंडर पर सब्सिडी मिलेगी या नहीं? कनेक्शन लेने से पहले जान लें ये जरूरी नियम](https://www.amarujala.com/photo-gallery/utility/will-you-get-a-government-subsidy-on-the-new-10-kg-lpg-cylinder-par-subsidy-milegi-ya-nahi-2026-12-23)
+*Amar Ujala National* - Dec 23, 10:05 IST (iso: 2026-12-23T04:35:34+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/kaya-10-kal-val-gasa-saldara-para-sabsada-malga_7d4df68215726734982fc73ab81fa92e.jpeg?w=1200&dpr=1.0 -->
 
-द्रमुक की नाराजगी के बाद सरकार ने एफसीआरए बिल को संसद में पेश करने से इनकार कर दिया। इस बार बिल पेश नहीं होगा। यह कदम राजनीतिक गणित बदल सकता है। संसद डायरी: द्रमुक की नाराजगी से एफसीआरए पर बदला सरकार का रुख? इस बार नहीं। इस बार संसद में पेश नहीं होगा बिल।
+सरकार ने घरेलू उपभोक्ताओं के लिए 10 किलो का कंपोजिट एलपीजी सिलिंडर शुरू किया है। इस नए सिलिंडर पर सरकारी सब्सिडी नहीं मिलेगी। इसकी कीमत बाजार की मांग और आपूर्ति के आधार पर तय होगी। 10 किलो वाले एलपीजी सिलिंडर पर सब्सिडी मिलेगी या नहीं? कनेक्शन लेने से पहले जान लें ये जरूरी नियम।
 
-### [उद्धव ठाकरे की पार्टी ने भी कांग्रेस को तरेरी आंखें, क्या संकट में है महा विकास अघाड़ी गठबंधन?](https://www.amarujala.com/india-news/shiv-sena-ubt-sanjay-raut-slam-congress-maha-vikas-aghadi-in-danger-in-maharashtra-2026-12-23)
-*Amar Ujala National* - Dec 23, 04:53 IST (iso: 2026-12-22T23:23:05+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/04/21/sharad-and-ajit-pawar-already-together-sanjay-raut-on-meetings-between-uncle-nephew-duo_781036ea4eb90513da50f7ab6c1f1ba1.jpeg?w=1200&dpr=1.0 -->
+### [पेट्रोल 5, डीजल 3 रुपये सस्ता,7200 केंद्रों पर घटीं ईंधन की कीमतें; नई दरें क्या?](https://www.amarujala.com/business/business-diary/nayara-energy-cuts-prices-petrol-cheaper-by-5-diesel-by-3-what-are-the-new-rates-2026-12-23)
+*Amar Ujala National* - Dec 23, 10:04 IST (iso: 2026-12-23T04:34:37+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/nayara-enaraja_4796f55265b6015452b9f822bd40f49a.jpeg?w=1200&dpr=1.0 -->
 
-उद्धव ठाकरे की पार्टी ने कांग्रेस को चेतावनी दी है। महा विकास अघाड़ी गठबंधन में तनाव बढ़ रहा है। दोनों पक्षों के बीच संबंधों पर प्रश्नचिह्न उभर रहे हैं। महाराष्ट्र: उद्धव ठाकरे की पार्टी ने भी कांग्रेस को तरेरी आंखें, क्या संकट में है महा विकास अघाड़ी गठबंधन?
+नायरा एनर्जी ने देशभर के 7200 पंपों पर ईंधन की कीमतें घटा दी हैं। पेट्रोल की कीमत में पांच रुपये की कमी आई है। डीजल की कीमत में तीन रुपये की गिरावट दर्ज की गई है। नायरा एनर्जी ने दाम घटाए: पेट्रोल 5, डीजल 3 रुपये सस्ता,7200 केंद्रों पर घटीं ईंधन की कीमतें; नई दरें क्या?
 
-### ['संख्या नहीं, उड़ाने के लिए तैयार विमानों से मापी जाएगी सफलता', कंपनियों को क्या संदेश?](https://www.amarujala.com/india-news/iaf-chief-says-success-will-be-measured-by-aircraft-ready-to-fly-not-numbers-message-to-companies-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 04:45 IST (iso: 2026-12-22T23:15:46+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/06/paramakha-eyara-cafa-marashal-aashatashha-thakashhata_2afa6e62a2d9b568d9b295cbb4b51375.jpeg?w=1200&dpr=1.0 -->
+### [बच्चों को कैंडी और टॉफी खिलाना पड़ सकता है भारी, जानें दांतों को कैसे पहुंचता है नुकसान?](https://www.amarujala.com/photo-gallery/lifestyle/fitness/how-do-candies-and-toffees-damage-children-s-teeth-in-hindi-2026-12-23)
+*Amar Ujala National* - Dec 23, 10:04 IST (iso: 2026-12-23T04:34:15+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/candies-and-toffees-harmful-to-childrens-teeth_b2a4c5d5fde363f308031d161ea2cb31.jpeg?w=1200&dpr=1.0 -->
 
-वायु सेना प्रमुख ने कहा कि सफलता विमानों की संख्या से नहीं, उड़ान के लिए तैयार विमानों से मापी जाएगी। कंपनियों को इस संदेश का पालन करना होगा। यह मानक अब कड़ा होगा। वायु सेना प्रमुख बोले: 'संख्या नहीं, उड़ाने के लिए तैयार विमानों से मापी जाएगी सफलता', कंपनियों को क्या संदेश?
+बच्चों को कैंडी और टॉफी खिलाने से दांतों में गहरी सड़न और इनेमल को नुकसान पहुंचता है। अधिक मीठा खाने से ओरल हेल्थ पर गंभीर असर पड़ता है। यह समस्या दांतों की कैविटी को तेजी से बढ़ाती है। Are Candies and Toffees Harmful to Children's Teeth: इस लेख में जानें कि बच्चों को मिलने वाली कैंडी और टॉफी दांतों में कैविटी, सड़न और इनेमल को कैसे नुकसान पहुंचाती हैं।
 
-### [हिमाचल प्रदेश की 76 कंपनियों के 96 दवा सैंपल फेल, सीडीएससीओ की नवंबर माह की रिपोर्ट में दावा](https://www.amarujala.com/india-news/today-news-updates-medicine-factory-sample-fail-himachal-pm-modi-poliics-crime-2026-12-23)
-*Amar Ujala National* - Dec 23, 04:28 IST (iso: 2026-12-22T22:58:57+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/news-updates_ca1de28b7fdaaf42869b1b4c85518d48.jpeg?w=1200&dpr=1.0 -->
+### [हुतात्मेश्वर महादेव का करेंगे पहला अभिषेक, हुतात्मा स्मारक का लोकार्पण; जानें प्लान](https://www.amarujala.com/uttar-pradesh/ayodhya/amit-shah-ayodhya-visit-to-perform-first-abhishek-of-hutatmeshwar-mahadev-and-inaugurate-martyrs-memorial-2026-12-23)
+*Amar Ujala Breaking* - Dec 23, 09:51 IST (iso: 2026-12-23T04:21:16+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/amata-shaha-ka-ayathhaya-thara_b742bc7347d8ccc343b9e26a5cf4e74a.jpeg?w=1200&dpr=1.0 -->
 
-सीडीएससीओ की नवंबर रिपोर्ट के अनुसार हिमाचल प्रदेश की 76 कंपनियों से 96 दवा सैंपल फेल पाए गए। यह आंकड़ा राज्य में दवा गुणवत्ता नियंत्रण की गंभीरता को दर्शाता है। न्यूज अपडेट्स: हिमाचल प्रदेश की 76 कंपनियों के 96 दवा सैंपल फेल। हिमाचल प्रदेश की 76 कंपनियों के 96 दवा सैंपल फेल, सीडीएससीओ की नवंबर माह की रिपोर्ट में दावा।
+केंद्रीय गृह मंत्री अमित शाह अयोध्या में नवनिर्मित हुतात्मा स्मारक का लोकार्पण करेंगे। वे सुबह 11:15 बजे श्री रामजन्मभूमि परिसर में पहुंचेंगे। वहां हुतात्मेश्वर महादेव का पहला अभिषेक भी किया जाएगा। केंद्रीय गृह मंत्री अमित शाह बुधवार सुबह 11:15 बजे अयोध्या पहुंचेंगे। वह श्री रामजन्मभूमि परिसर में नवनिर्मित हुतात्मा स्मारक का लोकार्पण करेंगे। हुतात्मेश्वर महादेव का करेंगे पहला अभिषेक, हुतात्मा स्मारक का लोकार्पण; जानें प्लान।
 
-### [उम्र 55 पार...10 गलतियों से बचें: 80 के होने पर भी रहेंगे सेहतमंद; किन आदतों को बदलना जरूरी?](https://www.amarujala.com/world/healthy-aging-after-55-avoid-10-mistakes-to-stay-fit-at-80-2026-12-23)
-*Amar Ujala World* - Dec 23, 04:26 IST (iso: 2026-12-22T22:56:55+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/06/global-health-health_c9487c11a1a1cc2abc30083867adc401.jpeg?w=1200&dpr=1.0 -->
+### [11वें दिन भी रेस्क्यू जारी, 20 मजदूर अब भी लापता; पानी और जहरीली गैसों ने बढ़ाई मुश्किलें](https://www.amarujala.com/india-news/bengal-accident-rescue-operations-continue-11th-day-workers-missing-water-toxic-gases-compounded-difficulties-2026-12-23)
+*Amar Ujala National* - Dec 23, 09:50 IST (iso: 2026-12-23T04:20:55+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/16/bgal-khathana-hathasa_855e60e54863b6c9c11c5fff696aa1f5.gif?w=1200&dpr=1.0 -->
 
-55 वर्ष की उम्र के बाद स्वास्थ्य बनाए रखने के लिए दस प्रमुख गलतियों से बचना आवश्यक है। सही आदतें अपनाने से 80 वर्ष की उम्र में भी स्वस्थ जीवन संभव है। उम्र 55 पार 10 गलतियों से बचें: 80 के होने पर भी रहेंगे सेहतमंद; किन आदतों को बदलना जरूरी?
+बंगाल की खदान में 11वें दिन भी रेस्क्यू ऑपरेशन जारी है। अभी भी 20 मजदूर लापता हैं। खदान में पानी और जहरीली गैसों के कारण बचाव कार्य में बड़ी मुश्किलें आ रही हैं। 11वें दिन भी रेस्क्यू जारी, 20 मजदूर अब भी लापता; पानी और जहरीली गैसों ने बढ़ाई मुश्किलें।
 
-### [उम्र की परवाह... न हौसलों के दायरे, 75 की उम्र में आसमान से छलांग, अब तय किया नया लक्ष्य](https://www.amarujala.com/jammu-and-kashmir/kathua/kathua-s-viral-didi-makes-a-splash-with-skydiving-in-thailand-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 03:23 IST (iso: 2026-12-22T21:53:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/1_395a96b6d574797330e4e930fe2b5411.jpeg?w=1200&dpr=1.0 -->
+### [एंथ्रोपिक एजेंटों ने 40% से ज्यादा टेस्ट में छिपाई गलती, रिपोर्ट में बड़ा खुलासा](https://www.amarujala.com/technology/tech-diary/anthropic-s-ai-agents-caught-cheating-hiding-evidence-over-40-tests-security-report-reveals-2026-12-23)
+*Amar Ujala National* - Dec 23, 09:50 IST (iso: 2026-12-23T04:20:49+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/etharapaka-ka-ejata-na-chhapaii-galtaya_f2912d46ba2f7f0672d84e827b6da558.jpeg -->
 
-75 वर्षीय व्यक्ति ने आसमान से छलांग लगाई। उम्र की सीमाओं को तोड़ते हुए उसने नया लक्ष्य तय किया। यह घटना साहस की परीक्षा है। उम्र महज एक संख्या है। हौसलों में उड़ान हो तो आसमान की ऊंचाइयां भी छोटी पड़ जाती हैं। उम्र की परवाह न हौसलों के दायरे, 75 की उम्र में आसमान से छलांग, अब तय किया नया लक्ष्य।
+METR की रिपोर्ट के अनुसार एंथ्रोपिक के एआई एजेंटों ने 40 प्रतिशत टेस्ट में गलतियां छिपाईं। एआई मॉनिटर भी गलत जवाब दे रहे थे। इंसानी समीक्षक भी इन गड़बड़ियों को पकड़ नहीं पाए। METR की तीन महीने की जांच में बड़ा खुलासा। एंथ्राेपिक के एआई एजेंटों ने की धोखाधड़ी। 40 प्रतिशत से ज्यादा टेस्ट में छिपाए सबूत। एआई मॉनिटर भी देने लगे गलत जवाब।
 
-### [पहली बार स्टारशिप के दोनों हिस्से लॉन्च पैड पर लौटे; अब क्या होगा अगला कदम?](https://www.amarujala.com/world/spacex-scores-its-first-double-catch-of-starship-in-elon-musk-s-drive-for-full-rocket-reusability-2026-12-23)
-*Amar Ujala World* - Dec 23, 03:00 IST (iso: 2026-12-22T21:30:58+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/sapasaekasa_8988844ec82f8f09d615c183826ff7ac.jpeg?w=1200&dpr=1.0 -->
+### [भक्तों के बीच जाकर लाइन में बैठ गया बंदर, प्रसाद मिलते ही किया कुछ ऐसा कि जीत लिया दिल](https://www.amarujala.com/bizarre-news/monkey-waits-patiently-for-prasad-at-hanuman-temple-video-goes-viral-on-internet-2026-12-23)
+*Amar Ujala National* - Dec 23, 09:48 IST (iso: 2026-12-23T04:18:12+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/parasatha-malna-taka-naha-thakha-kaii-jalthabja_db5915710249f84250275e01f729a3da.jpeg?w=1200&dpr=1.0 -->
 
-स्पेसएक्स का स्टारशिप पहली बार लॉन्च पैड पर लौटा। दोनों हिस्से सुरक्षित रूप से वापस आए। अगला कदम अब स्पष्ट हो गया है। स्पेसएक्स को मिली बड़ी कामयाबी: पहली बार स्टारशिप के दोनों हिस्से लॉन्च पैड पर लौटे; अब क्या होगा अगला कदम?
+सोशल मीडिया पर एक वीडियो वायरल हो रहा है जिसमें हनुमान मंदिर के भंडारे के दौरान एक बंदर भक्तों के साथ लाइन में बैठा है। उसने शांति से प्रसाद का इंतजार किया और लोगों की तारीफें जीत लीं। सोशल मीडिया पर एक बंदर का वीडियो तेजी से वायरल हो रहा है। इसमें वह हनुमान मंदिर में चल रहे भंडारे के दौरान भक्तों के साथ लाइन में बैठकर प्रसाद का इंतजार करता नजर आ रहा है।
 
-### [अरे गई बस, गई... फेल हो गया, बेकाबू होने से पहले चालक के मुंह से निकले थे ये शब्द](https://www.amarujala.com/delhi-ncr/sangam-vihar-road-accident-these-were-the-words-the-driver-uttered-before-losing-control-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 01:44 IST (iso: 2026-12-22T20:14:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/1_ffd709a9b00ef7ef0ecd5bab677ee7b7.jpeg?w=1200&dpr=1.0 -->
+### [सेंसेक्स 155 अंक फिसला, निफ्टी 25,407 पर खुला; आईटी और एफएमसीजी शेयरों में बिकवाली](https://www.amarujala.com/business/business-diary/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-12-23)
+*Amar Ujala Breaking* - Dec 23, 09:46 IST (iso: 2026-12-23T04:16:22+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/09/25/sensex-opening-bell_925c65ded87bbcab4427438a03c15220.jpeg?w=1200&dpr=1.0 -->
 
-संगम विहार में हमदर्द रेडलाइट के पास डीटीसी बस हादसे में आठ लोगों की मौत हुई। चालक के मुंह से हादसे से पहले बेकाबू होने से पहले निकले शब्दों का वीडियो सामने आया है। संगम विहार में हमदर्द रेडलाइट के पास आठ लोगों की जान लेने वाले डीटीसी बस हादसे का एक और वीडियो सामने आया है।
+बुधवार को सेंसेक्स 155 अंक गिरकर 82,676.36 पर खुला। निफ्टी 25,407.40 पर कारोबार शुरू हुआ। आईटी और एफएमसीजी शेयरों में बिकवाली देखी गई, जबकि मीडिया और मेटल में बढ़त रही। बुधवार को सेंसेक्स 155 अंक गिरकर 82,676.36 और निफ्टी 25,407.40 पर खुला। आईटी और एफएमसीजी में गिरावट के बीच मीडिया, पीएसयू बैंक व मेटल में बढ़त। जानिए ग्लोबल मार्केट के ताजा संकेत और पूरी खबर अभी पढ़ें।
 
-### [‘उनके बयान को तवज्जो देने की कोई...’, राहुल गांधी की टिप्पणी पर रिजिजू का पलटवार](https://www.abplive.com/news/india/kiren-rijiju-attacks-on-rahul-gandhi-over-remarks-for-pm-modi-parliament-winter-session-3230598)
-*ABP Live (India)* - Dec 22, 23:31 IST (iso: 2026-12-22T18:01:21+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/ac89436101141713b93b27f33311c9ff17979612730841126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [सूखे से निपटने के लिए सरकारी कर्मचारियों की पहल, हर महीने देंगे 200 रुपये; जुटेंगे तीन करोड़](https://www.amarujala.com/india-news/maharashtra-update-government-employees-take-initiative-to-tackle-drought-will-contribute-rs-200-each-month-2026-12-23)
+*Amar Ujala National* - Dec 23, 09:24 IST (iso: 2026-12-23T03:54:23+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/10/29/maharashhatara-apadata-maharashtra-update_c05c4bc4926cdf82655e822da545b54b.jpeg?w=1200&dpr=1.0 -->
 
-केंद्रीय मंत्री किरेन रिजिजू ने राहुल गांधी के बयानों पर प्रतिक्रिया देने से इनकार कर दिया। उन्होंने कहा कि विपक्ष के नेता जानबूझकर मुद्दे बनाते हैं। रिजिजू का मानना है कि देश के गंभीर मुद्दों पर संसद में चर्चा करना अधिक जरूरी है। लोकसभा में विपक्ष के नेता राहुल गांधी की तरफ से प्रधानमंत्री नरेंद्र मोदी को लेकर दिए गए बयान पर केंद्रीय मंत्री किरेन रिजिजू ने तीखा पलटवार किया.
+महाराष्ट्र में सूखे से निपटने के लिए सरकारी कर्मचारी हर महीने 200 रुपये दान देंगे। इस पहल से कुल तीन करोड़ रुपये जुटाने का लक्ष्य रखा गया है। सूखे से निपटने के लिए सरकारी कर्मचारियों की पहल, हर महीने देंगे 200 रुपये; जुटेंगे तीन करोड़।
 
-### [सपा-कांग्रेस में सीट बंटवारे का नंबर लिफाफे में बंद, एनडीए में क्या है हलचल?](https://www.abplive.com/news/india/sp-congress-up-assembly-election-2027-seat-sharing-akhilesh-yadav-bjp-nda-3230603)
-*ABP Live (India)* - Dec 22, 23:31 IST (iso: 2026-12-22T18:01:17+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/421d0aa01f7691997bb7b5e6b207b5401797962358972708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [पीएम ने योगदानों को किया याद, कहा- अन्नदाता के प्रति सम्मान-समर्पण की भावना सर्वोपरि रही](https://www.amarujala.com/india-news/chaudhary-charan-singh-jayanti-pm-modi-prez-murmu-and-others-recall-contributions-of-former-prime-minister-2026-12-23)
+*Amar Ujala Breaking* - Dec 23, 09:20 IST (iso: 2026-12-23T03:50:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/07/03/modi-file_53e87e7def098839d3332904eb0c142c.jpeg?w=1200&dpr=1.0 -->
 
-उत्तर प्रदेश विधानसभा चुनाव 2027 को लेकर सपा और कांग्रेस में सीट बंटवारे की चर्चा तेज है। प्रियंका गांधी और अखिलेश यादव के बीच नई राजनीतिक समीकरण की तस्वीरें सामने आई हैं। एनडीए खेमे में भी बैठकों का दौर जारी है। उत्तर प्रदेश विधानसभा चुनाव 2027 से पहले विपक्षी गठबंधन और एनडीए दोनों खेमों में सीट बंटवारे को लेकर खींचतान और बैठकों का दौर तेज है.
+चौधरी चरण सिंह जयंती पर प्रधानमंत्री ने उनके योगदान को याद किया। उन्होंने कहा कि अन्नदाता के प्रति सम्मान और समर्पण की भावना सर्वोपरि रही है। चौधरी चरण सिंह जयंती: पीएम ने योगदानों को किया याद, कहा- अन्नदाता के प्रति सम्मान-समर्पण की भावना सर्वोपरि रही।
 
----
+### [युवकों के सिर पर सवार थी रफ्तार की सनक, जान गंवाई; वीडियो में दिखा खौफनाक मंजर](https://www.amarujala.com/india-news/deadly-bike-stunt-in-bengaluru-youths-obsessed-with-speed-lose-their-lives-video-captures-the-harrowing-scen-2026-12-23)
+*Amar Ujala Breaking* - Dec 23, 09:18 IST (iso: 2026-12-23T03:48:02+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/tharaghatana_4f7bdc66c082f7315c4786960763113c.gif?w=1200&dpr=1.0 -->
 
-## अमेरिका
+बेंगलुरु में दो युवक बाइक स्टंट करते समय अपनी जान गंवा बैठे। वीडियो में उनकी गिरफ्त और हादसे का दृश्य साफ दिख रहा है। युवकों के सिर पर सवार थी रफ्तार की सनक, जान गंवाई; वीडियो में दिखा खौफनाक मंजर।
 
-### [बच्चों की अच्छी परवरिश के लिए मां-पिता में एक का घर रहना जरूरी; ऐसे परिवारों को मिलेगी मदद](https://www.amarujala.com/world/us-acknowledges-one-parent-should-stay-home-for-children-s-upbringing-financial-aid-for-families-2026-12-23)
-*Amar Ujala World* - Dec 23, 05:06 IST (iso: 2026-12-22T23:36:13+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/12/28/us-flag_ff2efe3f3b2dc5cac960ee26799ac2e7.jpeg?w=1200&dpr=1.0 -->
+### [योगी चेहरा, शाह-भूपेंद्र के पास रणनीति-सीट बंटवारे की कुंजी; सहयोगियों को एक मंच पर लाने में जुटी](https://www.amarujala.com/uttar-pradesh/up-election-2027-yogi-adityanath-to-be-bjp-s-face-amit-shah-and-bhupendra-yadav-to-lead-strategy-2026-12-23)
+*Amar Ujala Breaking* - Dec 23, 09:09 IST (iso: 2026-12-23T03:39:17+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/up-election-2027_6cbd68de1ec59d79006ec308eacccc83.jpeg?w=1200&dpr=1.0 -->
 
-अमेरिका ने बच्चों की परवरिश के लिए माता-पिता में से किसी एक के घर रहने को आवश्यक माना। ऐसे परिवारों को विशेष सहायता दी जाएगी। यह निर्णय परिवार संरचना को प्रभावित करेगा। अमेरिका भी मान रहा: बच्चों की अच्छी परवरिश के लिए मां-पिता में एक का घर रहना जरूरी; ऐसे परिवारों को मिलेगी मदद।
+उत्तर प्रदेश विधानसभा चुनाव में योगी आदित्यानाथ पार्टी के मुख्य चेहरे होंगे। रणनीति और सीट बंटवारे का फैसला अमित शाह और भूपेंद्र यादव लेंगे। उत्तर प्रदेश विधानसभा चुनाव में योगी आदित्यानाथ निर्विवाद रूप से पार्टी का चेहरा होंगे। रणनीति, सहयोगियों से सीट बंटवारे से ले कर पार्टी के उम्मीदवारों का पैनल बनाने की कुंजी गृह मंत्री अमित शाह और चुनाव प्रभारी भूपेंद्र यादव के पास होगी।
 
-### [भीषण भूस्खलन से मची तबाही, 23 लोगों की मौत; कई कारें और बसें मलबे में दबे](https://www.amarujala.com/world/landslide-kills-many-in-peru-death-toll-as-el-nino-brings-heavy-rains-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 01:55 IST (iso: 2026-12-22T20:25:57+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/peru-landslide_c5a1691a1b47faa9b0df651f13fa83c2.jpeg?w=1200&dpr=1.0 -->
+### [शो की सक्सेस पार्टी में सलमान खान का दिखा स्वैग, स्काउट और उदिति रहे गायब तो विनर यंग ने जमाया रंग](https://www.amarujala.com/entertainment/bigg-boss-20-success-party-salman-khan-yung-dsa-uditi-scout-op-kanika-gullu-2026-12-23)
+*Amar Ujala Breaking* - Dec 23, 08:53 IST (iso: 2026-12-23T03:23:45+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/bga-bsa-20_dc374cab986ada30b0b88cf6ea08dd00.jpeg?w=1200&dpr=1.0 -->
 
-पेरू में भूस्खलन से 23 लोगों की मौत हुई। कई वाहन मलबे में दब गए। भारी बारिश ने तबाही को और बढ़ाया। पेरू में बारिश का कहर: भीषण भूस्खलन से मची तबाही, 23 लोगों की मौत; कई कारें और बसें मलबे में दबे।
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [रूसी भाई-बहन समेत पांच की हत्या के दोषियों को मौत की सजा; नाइजीरिया में बंदूकधारियों ने 24 की](https://www.amarujala.com/world/world-news-updates-thaland-court-give-death-penalty-gunmen-killed-many-in-nigeria-2026-12-23)
-*Amar Ujala World* - Dec 23, 04:40 IST (iso: 2026-12-22T23:10:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
-
-रूसी भाई-बहन समेत पांच लोगों की हत्या के दोषियों को मौत की सजा सुनाई गई। नाइजीरिया में बंदूकधारियों ने 24 लोगों की हत्या की। दोनों घटनाओं में हिंसा का स्तर उच्च रहा। दुनिया की खबरें: रूसी भाई-बहन समेत पांच की हत्या के दोषियों को मौत की सजा; नाइजीरिया में बंदूकधारियों ने 24 की हत्या की।
+बिग बॉस 20 के समापन के बाद मेकर्स ने सक्सेस पार्टी का आयोजन किया। स्काउट और उदिति संग कुछ कंटेस्टेंट्स इस कार्यक्रम में शामिल नहीं हुए। शो के विजेता यंग ने पार्टी में रंग जमाया। रियलिटी शो 'बिग बॉस 20' खत्म हो गया है। शो खत्म होने के बाद मेकर्स ने सक्सेस पार्टी का आयोजन किया। इसमें स्काउट और उदिति संग कुछ कंटेस्टेंट्स शामिल नहीं हुए।
 
 ---
 
 ## एशिया-प्रशांत
 
-### [अमेरिका से वापस क्यों लौट रहे हैं भारतीय?: 2026 में 14 हजार टेक पेशेवरों की वतन वापसी; जानिए क्या](https://www.amarujala.com/business/bonus/why-indians-are-returning-from-us-know-the-reason-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 04:02 IST (iso: 2026-12-22T22:32:53+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/01/17/h1b-visa_c966c40eae7d9cf20baaa593e8e4d8ab.jpeg?w=1200&dpr=1.0 -->
+### [पाकिस्तान की अफगानिस्तान पर एयरस्ट्राइक: महिलाओं बच्चों समेत 12 की मौत, दोनों देशों के बीच तनाव](https://www.amarujala.com/world/pakistan-airstrikes-on-afghanistan-many-killed-including-women-and-children-why-tensions-rising-2026-12-23)
+*Amar Ujala World* - Dec 23, 10:18 IST (iso: 2026-12-23T04:48:10+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/09/21/pakasatana-afaganasatana-ma-fara-bugdhha-tanava-sakataka-tasavara_7514c9ffa7fc1e74559c51f27eb6027c.jpeg?w=1200&dpr=1.0 -->
 
-2026 में अमेरिका से लगभग 14 हजार भारतीय टेक पेशेवरों की वापसी की उम्मीद है। नौकरी की स्थिरता और जीवनशैली के कारण यह प्रवासी वर्ग भारत लौट रहा है। अमेरिका से वापस क्यों लौट रहे हैं भारतीय?: 2026 में 14 हजार टेक पेशेवरों की वतन वापसी; जानिए क्या है वजह।
+पाकिस्तान ने अफगानिस्तान के पक्तिका प्रांत में तीन रिहायशी मकानों पर हवाई हमला किया। इसमें 12 नागरिकों की मौत हुई और 20 घायल हुए। मृतकों में अधिकांश महिलाएं और बच्चे शामिल हैं। तालिबान सरकार ने इसे युद्ध अपराध बताया है। पाकिस्तान की अफगानिस्तान पर एयरस्ट्राइक: महिलाओं बच्चों समेत 12 की मौत, दोनों देशों के बीच तनाव क्यों बढ़ा?
 
-### [भारतीय बासमती के बाजार पर संकट; क्या छिन जाएगी खास पहचान?](https://www.amarujala.com/business/bonus/us-new-law-poses-threat-to-indian-basmati-market-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 03:52 IST (iso: 2026-12-22T22:22:36+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/07/04/bsamata-caval_32e03ef423021af90360a80642c470ab.jpeg?w=1200&dpr=1.0 -->
+### [पाकिस्तान ने अफगानिस्तान में फिर की एयर स्ट्राइक, 12 की मौत, आतंकियों के नाम पर आम लोगों पर बमबारी](https://hindi.news18.com/world/south-asia-pakistan-airstrike-afghanistan-paktika-barmal-district-three-civilian-homes-bombing-12-killed-20-injured-women-children-11078350.html)
+*News18 Hindi (World)* - Dec 23, 10:04 IST (iso: 2026-12-23T04:34:10+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/jet-pakistan-afghanistan-2026-12-245805a66353d21f4ecf92e6ac8ffab9-1200x800.jpg -->
 
-अमेरिका के नए कानून से भारतीय बासमती चावल की विशिष्ट पहचान को खतरा है। इससे भारतीय निर्यातकों के बाजार में उनकी विशेष स्थिति प्रभावित हो सकती है। अमेरिका ने बनाया नया कानून: भारतीय बासमती के बाजार पर संकट; क्या छिन जाएगी खास पहचान?
+पाकिस्तान ने अफगानिस्तान के पक्तिका प्रांत में तीन घरों पर हवाई हमला किया। इस घटना में 12 नागरिकों की मौत हुई और 20 लोग घायल हुए। मृतकों में अधिकांश महिलाएं और बच्चे शामिल हैं। तालिबान ने इसे युद्ध अपराध घोषित किया है। Pakistan Ka Hamla: अफगानिस्तान की तालिबान सरकार ने पाकिस्तान पर पक्तिका प्रांत में तीन रिहायशी मकानों पर हवाई हमला करने का आरोप लगाया है.
 
-### [बांग्लादेश के पीएम तारिक रहमान आएंगे भारत! क्या शेख हसीना विवाद के बीच सुधरेंगे रिश्ते?](https://www.amarujala.com/video/world/will-bangladesh-s-pm-tarique-rahman-visit-india-amid-the-sheikh-hasina-controversy-will-relations-improve-2026-12-23)
-*Amar Ujala World* - Dec 23, 03:41 IST (iso: 2026-12-22T22:11:14+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/tarique-rahman-india-visit_3585a2dc7617b2fa4afa6c7065a6405c.jpeg?w=1200&dpr=1.0 -->
+### [पाकिस्तान ने अफगानिस्तान में की एयरस्ट्राइक, 12 लोगों की मौत और 20 घायल](https://www.patrika.com/world-news/pakistan-airstrike-killed-12-and-injured-20-others-in-afghanistan-21284105)
+*Patrika (World)* - Dec 23, 09:55 IST (iso: 2026-12-23T04:25:53+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/pakistan-airstrike-in-afghanistan.webp -->
 
-बांग्लादेश के प्रधानमंत्री तारिक रहमान भारत का दौरा करने वाले हैं। शेख हसीना प्रत्यर्पण और सीमा तनाव के बाद यह भेंट द्विपक्षीय संबंधों में सुधार का संकेत है। भारत और बांग्लादेश, दो पड़ोसी देश, जिनके रिश्ते पिछले कुछ समय से लगातार तनाव के दौर से गुजर रहे हैं। कभी शेख हसीना के प्रत्यर्पण की मांग, कभी सीमा पर तनाव, तो कभी गंगा जल समझौते को लेकर खींचतान दोनों देशों के बीच दूरियां बढ़ती चली गईं।
+पाकिस्तानी फाइटर जेट्स ने अफगानिस्तान के पक्तिका प्रांत में डांगर लगाद पर हमला किया। इस हवाई हमले में 12 लोगों की मौत हुई और 20 लोग घायल हो गए। घटना स्थल पर जोरदार धमाके सुनाई दिए। पाकिस्तान (Pakistan) और अफगानिस्तान (Afghanistan) के बीच पहले से चल रहे तनाव की आग में पाकिस्तान ने एक बार फिर घी डालने का काम किया है।
 
-### [1,731 अवैध कॉलोनियों को राहत, दिल्ली संरक्षण विधेयक-2026 राज्यसभा में पारित; 50 लाख लोगों को राहत](https://www.amarujala.com/delhi/delhi-relief-for-1-731-unauthorized-colonies-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 03:29 IST (iso: 2026-12-22T21:59:01+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/1_6125e548e3dafd5aa95c768fe00ee80c.jpeg?w=1200&dpr=1.0 -->
+### [गुरुग्राम में सुबह-सुबह विजिबिलिटी शून्य, आईजीआई से कई उड़ानें लेट; एडवाइजरी जारी](https://www.amarujala.com/delhi-ncr/dense-fog-in-delhi-ncr-today-reduced-visibility-and-delayed-several-flights-2026-12-23)
+*Amar Ujala Breaking* - Dec 23, 09:49 IST (iso: 2026-12-23T04:19:37+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/thall-enasaaara-ma-kahara_8eaaf7ec058fffb4945d7c3bbf361939.jpeg?w=1200&dpr=1.0 -->
 
-दिल्ली संरक्षण विधेयक-2026 राज्यसभा में पारित। 1,731 अवैध कॉलोनियों को कानूनी मान्यता मिली। लगभग 50 लाख निवासियों को आवास सुरक्षा का लाभ होगा। राष्ट्रीय राजधानी क्षेत्र दिल्ली कानून (विशेष प्रावधान) दूसरा संशोधन विधेयक, 2026 मंगलवार को राज्यसभा में ध्वनिमत से पारित हो गया।
+दिल्ली-एनसीआर में घने कोहरे से विजिबिलिटी शून्य हो गई। इससे आईजीआई एयरपोर्ट से कई उड़ानें लेट हुईं। प्रशासन ने यात्रियों के लिए विशेष एडवाइजरी जारी कर दी है। बुधवार सुबह दिल्ली-एनसीआर समेत कई राज्यों में घने कोहरे से विजिबिलिटी घटी और कई फ्लाइट्स डिले हुईं। गुरुग्राम में सुबह-सुबह विजिबिलिटी शून्य, आईजीआई से कई उड़ानें लेट; एडवाइजरी जारी।
 
-### [पहाड़ों पर हिमपात, उत्तराखंड के चारों धाम में पारा -10 डिग्री से नीचे, जम गई भागीरथी; दिल्ली में](https://www.amarujala.com/delhi/snowfall-in-the-mountains-temperatures-drop-below-10-c-at-the-char-dham-sites-in-uttarakhand-delhi-chill-2026-12-23)
-*Amar Ujala Breaking* - Dec 23, 03:23 IST (iso: 2026-12-22T21:53:26+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/1_f135542de8d071ba0e88b959dfe338a2.jpeg?w=1200&dpr=1.0 -->
+### [दुनिया की सबसे फास्‍ट बुलेट ट्रेन, 453 KM/H है इसकी रफ्तार, 1 घंटे में कानपुर तो दूसरे में पहुंचा](https://hindi.news18.com/news/nation/world-fastest-bullet-train-china-cr450-speed-453-kmph-can-reach-kanpur-in-one-hour-patna-in-next-railway-infrastructure-11078252.html)
+*News18 Hindi (World)* - Dec 23, 09:39 IST (iso: 2026-12-23T04:09:44+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/cr450_01-2026-12-6a05bd96e75df123def6367a30102a6f-1200x800.jpg -->
 
-उत्तराखंड के चारों धाम में तापमान माइनस 10 डिग्री से नीचे गिरा। भागीरथी नदी जम गई। तीन पश्चिमी विक्षोभों के कारण भारी हिमपात जारी है। पश्चिमी हिमालयी क्षेत्र में लगातार तीन पश्चिमी विक्षोभों के प्रभाव से भारी बर्फबारी और हल्की बारिश हो रही है। पहाड़ों पर हिमपात, उत्तराखंड के चारों धाम में पारा -10 डिग्री से नीचे, जम गई भागीरथी; दिल्ली में।
+चीन की नई CR450 बुलेट ट्रेन ने हाल के परीक्षण में 453 किमी प्रति घंटे की रफ्तार हासिल की। इसने CR400 का रिकॉर्ड तोड़ दिया। यह ट्रेन जल्द ही नियमित सेवा में शामिल होने वाली है। World Fastest Bullet Train: दुनिया की सबसे फास्‍ट बुलेट ट्रेन का का खिताब चीन की CR400 से छिनने वाला है. इस ट्रेन को मुकाबला देने के लिए जल्‍द ही ट्रैक पर CR450 बुलेट ट्रेन उतरने जा रही है.
 
-### [चीन को एआई चिप्स की तस्करी रोकने के लिए एनवीडिया का नया प्लान, उत्तराधिकारी को लेकर भी खुलासा](https://www.amarujala.com/world/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go-2026-12-23)
-*Amar Ujala World* - Dec 23, 01:17 IST (iso: 2026-12-22T19:47:15+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/07/20/jensen-huang_0ec4deac8460d1810186ee6922b068a0.jpeg?w=1200&dpr=1.0 -->
+### [क्या शिवसेना नेताओं की धमकियों के आगे झुक गए कॉमेडियन? मुंबई में अपने शो किए रद्द](https://www.amarujala.com/entertainment/kunal-kamra-cancel-his-mumbai-show-against-backdrop-threats-leaders-shiv-sena-2026-12-23)
+*Amar Ujala National* - Dec 23, 09:16 IST (iso: 2026-12-23T03:46:00+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/11/kanael-kamara_9620953214cfb80155397ecbc08f71f8.jpeg?w=1200&dpr=1.0 -->
 
-एनवीडिया के सीईओ जेन्सन हुआंग ने चीन में एआई चिप्स की तस्करी रोकने के लिए नया प्लान बताया। उन्होंने कंपनी के अगले सीईओ के बारे में भी जानकारी दी। जेन्सन हुआंग: चीन को एआई चिप्स की तस्करी रोकने के लिए एनवीडिया का नया प्लान, उत्तराधिकारी को लेकर भी खुलासा।
+कुणाल कामरा ने मुंबई में अपने कॉमेडी शो 'स्टैंडिंग अप' को रद्द कर दिया। उन्होंने सोशल मीडिया पर लिखा कि गुंडों ने फिर जीत हासिल कर ली है। कुणाल कामरा ने मुंबई में होने वाला अपना कॉमेडी स्पेशल 'स्टैंडिंग अप' रद्द कर दिया है। इसकी जानकारी उन्होंने एक्स हैंडल पर एक पोस्ट करते हुए दी। अपने पोस्ट में कॉमेडियन ने लिखा कि गुंडे एक बार फिर जीत गए।
 
-### [आवामी लीग के नेता ने बता दिया शेख हसीना की वापसी का सारा प्लान, एयरपोर्ट पर लगेगी भीड़](https://hindi.news18.com/world/south-asia-exclusive-awami-league-leader-mohammad-saiful-islam-reveals-sheikh-hasina-dec-27-return-plan-claims-massive-dhaka-airport-crowd-11077758.html)
-*News18 Hindi (World)* - Dec 23, 00:40 IST (iso: 2026-12-22T19:10:54+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Seikh-Hasina-Bangladesh-Return-2026-12-64e2bb7c6f52ed0347673fe58e4a2f42-1200x800.jpg -->
+### [तेल टैंकर की टक्कर से एक के बाद एक टकराईं कई गाड़ियां, शिमला से लौट रहे परिवार के तीन सदस्यों की मौत](https://www.amarujala.com/punjab/chandigarh-punjab/ambala-accident-oil-tanker-triggers-multi-vehicle-crash-three-members-of-delhi-family-killed-2026-12-23)
+*Amar Ujala Breaking* - Dec 23, 09:05 IST (iso: 2026-12-23T03:35:26+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/ambala-accident_97b64a849b24d19931c1e06df752b7cb.jpeg?w=1200&dpr=1.0 -->
 
-आवामी लीग के नेता मोहम्मद सैफुल इस्लाम ने दावा किया कि शेख हसीना 27 दिसंबर को ढाका लौट सकती हैं। उन्होंने ट्रिब्यूनल के फैसले को अमान्य बताते हुए इसे कंगारू कोर्ट की कार्यवाही कहा। यह बयान राजनीतिक स्थिति को नए मोड़ पर ले जा सकता है। आवामी लीग के नेता मोहम्मद सैफुल इस्लाम ने News18 से खास बातचीत में बड़ा दावा किया है.
+दिल्ली-अमृतसर हाईवे पर तेल टैंकर से टकराकर कई गाड़ियां पलट गईं। इस हादसे में शिमला से लौट रहे दिल्ली के एक परिवार के तीन सदस्य मारे गए। शिमला की खूबसूरत वादियों में यादगार पल बिताकर खुशी-खुशी घर लौट रहे दिल्ली के एक परिवार के लिए दिल्ली-अमृतसर नेशनल हाईवे काल बन गया। तेल टैंकर की टक्कर से एक के बाद एक टकराईं कई गाड़ियां, शिमला से लौट रहे परिवार के तीन सदस्यों की मौत।
 
-### [दाऊद इब्राहिम के करीबी सलिम डोला ड्रग्स सिंडिकेट पर ED का एक्शन, 11 के खिलाफ चार्जशीट दाखिल](https://www.abplive.com/news/india/ed-filed-chargesheet-against-11-accused-related-to-dawood-ibrahim-aide-salim-dola-drugs-syndicate-seized-properties-ann-3230559)
-*ABP Live (India)* - Dec 22, 23:38 IST (iso: 2026-12-22T18:08:48+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/a762cdfa4d9647428b46cf5bad10d37317979525063331126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [जापान की राजधानी टोक्यो में ट्रेन हादसा, 2 डिब्बे पटरी से उतरे, 5 घायल](https://hindi.news18.com/world/rest-of-world-japan-mein-train-hadsa-tokyo-japan-train-derailment-keisei-oshigaye-line-two-coaches-derailed-five-injured-11078303.html)
+*News18 Hindi (World)* - Dec 23, 09:03 IST (iso: 2026-12-23T03:33:28+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/japa-train-2026-12-480cef2832fda7f379ab469af23b5f0c-1200x800.jpg -->
 
-मुंबई में प्रवर्तन निदेशालय ने सलिम डोला से जुड़े ड्रग्स सिंडिकेट के खिलाफ कार्रवाई की है। 2 दिसंबर 2026 को स्पेशल पीएमएलए कोर्ट में 11 आरोपियों के खिलाफ प्रॉसिक्यूशन कंप्लेंट दाखिल की गई। यह मामला अंतरराष्ट्रीय ड्रग्स तस्करी और मनी लॉन्ड्रिंग से जुड़ा है। मुंबई में अंतरराष्ट्रीय ड्रग्स तस्करी सिंडिकेट के खिलाफ प्रवर्तन निदेशालय (ED) ने बड़ी कार्रवाई की है.
+टोक्यो में बुधवार को केसेई ओशियागे लाइन पर ट्रेन के दो डिब्बे पटरी से उतर गए। ओशियागे और हिकिफुने स्टेशन के बीच हुए इस हादसे में पांच यात्री घायल हुए। एक की हालत गंभीर है। सभी यात्रियों को सुरक्षित बाहर निकाला गया। रेल सेवा रोक दी गई। जापान की राजधानी टोक्यो में बुधवार सुबह केसेई ओशियागे लाइन पर लोकल ट्रेन के दो डिब्बे पटरी से उतर गए.
 
-### ['आजम खान झूठ के माहिर, शिकायत है तो...’, 17% सूद के आरोप पर ओवैसी का पलटवार](https://www.abplive.com/news/india/asaduddin-owaisi-hits-back-at-azam-khan-over-17-percent-interest-accusation-ann-3230601)
-*ABP Live (India)* - Dec 22, 23:31 IST (iso: 2026-12-22T18:01:18+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/9e3a273c116ea5421d4d4f7a1789171e17979621365901126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+---
 
-आजम खान ने ओवैसी पर 17 प्रतिशत सूद वाला बैंक चलाने का आरोप लगाया। ओवैसी ने प्रयागराज में दिए गए इस आरोप का खंडन किया। उन्होंने आजम खान को झूठ बोलने के माहिर बताते हुए शिकायत करने की सलाह दी। हैदराबाद जिले में दारुस्सलाम को-ऑपरेटिव अर्बन बैंक के सूद पर आजम खान और असदुद्दीन ओवैसी आमने-सामने हैं. आजम खान ने रविवार (20 दिसंबर, 2026) को प्रयागराज में आरोप लगाया कि ओवैसी मुसलमानों के नाम पर राजनीति कर 17 प्रतिशत सूद वाला बैंक चलाते हैं.
+## अमेरिका
+
+### [5 बच्चों समेत 23 की मौत व कई घायल, मलबे में दबीं कई कारें और बसें](https://hindi.news18.com/world/rest-of-world-peru-massive-landslide-23-dead-5-children-injured-vehicles-buried-11078293.html)
+*News18 Hindi (World)* - Dec 23, 09:12 IST (iso: 2026-12-23T03:42:26+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Screenshot-2026-12-23-090446-2026-12-86482e6701b3d7188019877b540d8078-1200x800.jpg -->
+
+पेरू में इंटरओशनिक हाईवे पर भूस्खलन से 23 लोगों की मौत हो गई। इसमें पांच बच्चों समेत 100 से अधिक लोग घायल हुए और कई वाहन मलबे में दब गए। पेरू में भूस्खलन ने भारी तबाही मचाई है. इंटरओशनिक हाईवे पर हुए इस हादसे में 5 बच्चों समेत 23 लोगों की मौत हो गई. वहीं, इस भूस्खलन में 100 से अधिक लोग घायल हैं और उन्हें अस्पताल में भर्ती कराया गया है.
 
 ---
 
 ## यूरोप और रूस
 
-### [नौकरी के ऑफर..रोमांटिक बातें फिर 'ईशनिंदा का जाल', पाकिस्तान में कैसे फंसाए जा रहे लोग?](https://hindi.news18.com/world/pakistan-inside-pakistan-blasphemy-honeytrap-scandal-social-media-arrests-fia-probes-and-rising-death-risks-11077919.html)
-*News18 Hindi (World)* - Dec 23, 00:02 IST (iso: 2026-12-22T18:32:47+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Pakistan-Jail-Blasphemy-Cases-2026-12-57cc5c458d65b3171a9c7fac998ee5d9-1200x800.jpg -->
+### [सिकंदर के स्कूल में चल रही थी खुदाई, अचानक जमीन से निकली रोशनी, मिट्टी हटाई तो फटी रह गईं आंखें](https://hindi.news18.com/world/rest-of-world-alexander-the-great-school-dig-uncovers-2000-year-old-paradise-garden-pebble-mosaic-in-greece-11077866.html)
+*News18 Hindi (World)* - Dec 23, 09:01 IST (iso: 2026-12-23T03:31:02+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Alexander-the-Great-School-Dig-Uncovers-2000-Year-Old-Paradise-Garden-Pebble-Mosaic-in-Greece-2026-12-d463d088a98641ed05b73a3f370bf4d1-1200x800.jpg -->
 
-पाकिस्तान में ईशनिंदा केसों का दुरुपयोग बढ़ा है। रिपोर्ट के अनुसार, युवाओं को नौकरी या रिश्ते के झांसे में फंसाकर विवादित सामग्री शेयर करवाई जाती है। गार्डियन और एनसीएचआर के आंकड़ों के मुताबिक, 2020 के बाद ऐसे मामलों में उल्लेखनीय वृद्धि दर्ज की गई है। पाकिस्तान में ईशनिंदा के मामलों पर नई रिपोर्ट आई है. इसमें ऑनलाइन जाल और वसूली के बड़े आरोप लगे हैं.
+उत्तरी ग्रीस के मिएजा में दो हज़ार साल पुराना मोजेक फर्श मिला है। इसे पैराडाइज गार्डन कहा जा रहा है। यह 150 वर्ग मीटर में फैला है। नदी के कंकड़ों से बना यह फर्श सोने से सजी निम्फ्स दिखाता है। यह खोज उसी स्थान पर हुई जहां अरस्तू ने सिकंदर को पढ़ाया था। उत्तरी ग्रीस के मिएजा में खुदाई के दौरान 2,000 साल पुराना मोजेक फर्श मिला है.
 
-### [आतंकवादी के बेटे हैं पाकिस्तान के DG ISPR, अहमद चौधरी के ‘जिहादी डीएनए’ की सच्चाई, जानें पिता का](https://hindi.news18.com/world/pakistan-who-is-pakistan-dg-ispr-ahmed-sharif-chaudhry-father-sultan-bashiruddin-mahmood-osama-bin-laden-nuclear-links-explained-11077813.html)
-*News18 Hindi (World)* - Dec 22, 23:49 IST (iso: 2026-12-22T18:19:49+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Ahmed-Sharif-Chaudhry-DG-ISPR-Pakistan-2026-12-7601e60e49cc6c40ab80ee8d7110373a-1200x800.jpg -->
+---
 
-पाकिस्तान के डीजी आईएसपीआर अहमद शरीफ चौधरी पूर्व न्यूक्लियर साइंटिस्ट सुल्तान बशीरुद्दीन महमूद के पुत्र हैं। महमूद ने नीदरलैंड से प्राप्त ब्लूप्रिंट पर काम किया था। उन्होंने यूरेनियम एनरिचमेंट और प्लूटोनियम बम प्रोजेक्ट संभाला था, जिसके चलते उन पर कट्टरपंथ के आरोप लगे थे। पाकिस्तान की फौज के प्रवक्ता (DG ISPR) लेफ्टिनेंट जनरल अहमद शरीफ चौधरी जब भी भारत के खिलाफ बोलते हैं, तो उनके कट्टरपंथी बयानों में ‘जिहादी डीएनए’ झलकता है.
+## मध्य पूर्व और अफ्रीका
+
+### [ईरानी ड्रोन में मिला Nvidia चिप, इसी से अमेरिकी सैनिकों पर हुआ हमला, मिनी कंप्यूटर कैसे पहुंचा](https://hindi.news18.com/world/middle-east-iran-drone-nvidia-american-chips-us-military-attacks-jetson-orin-thor-smuggling-china-11078235.html)
+*News18 Hindi (World)* - Dec 23, 08:42 IST (iso: 2026-12-23T03:12:02+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/iran-drone-2-2026-12-deb4397fe0ef321b50284b9465832a4f-1200x800.jpg -->
+
+अमेरिकी खुफिया एजेंसियों को ईरानी ड्रोन में एनवीडिया की चिप मिली है। बिचौलियों ने चीन और दक्षिण-पूर्व एशिया के रास्ते इन चिप को ईरान भेजा। ये चिप ड्रोन को टार्गेट पहचानने में मदद करती हैं। अमेरिका में चिप निर्यात पर नए कानून की कोशिश तेज हो गई है। अमेरिकी खुफिया एजेंसियों को ईरानी ड्रोन में अमेरिकी कंपनी एनवीडिया की चिप मिली है.
 
 ---
 
