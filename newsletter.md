@@ -1,6 +1,40 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 23, 2026 01:13 IST
+**Updated:** December 23, 2026 05:30 IST
+
+---
+
+## Asia-Pacific
+
+### [Can China tighten party discipline without leaving officials afraid to act?](https://www.channelnewsasia.com/east-asia/china-party-discipline-leadership-take-initiative-6729261)
+*Channel News Asia* - Dec 23, 03:30 IST (iso: 2026-12-22T22:00:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--0rBMNVC_--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-07-01T054726Z_1_LYNXMPEM6025H_RTROPTP_3_CHINA-POLITICS-ANNIVERSARY.JPG?itok=SObBEEwh -->
+
+Beijing urges officials to act with more initiative, but years of strict party discipline have left many wary of risk. Uncertainty over whether honest mistakes will be tolerated keeps local leaders playing it safe. Less room for independent decision-making reinforces this caution across the bureaucracy. Beijing wants officials to take more initiative but analysts say years of tightening party discipline have made them wary of taking risks.
+
+### [Japan’s and Korea’s Trump investments paying dismal returns](https://asiatimes.com/2026/12/japans-and-koreas-trump-investments-paying-dismal-returns/)
+*Asia Times* - Dec 22, 15:05 IST (iso: 2026-12-22T09:35:48+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Trump-Sanae-Takaichi-US-Japan.jpg -->
+
+Tokyo’s decade-long diplomatic investment in Donald Trump has yielded poor returns. Prime Minister Shinzo Abe initiated the strategy in 2016 with lavish gestures. Japan spent significant political capital to keep the president onside. The effort has failed to secure the expected strategic benefits for Tokyo. TOKYO. Japan has made some spectacularly bad investments over the years. Few, though, have disappointed quite like Tokyo’s decade-long bet on Donald Trump.
+
+### [It’s not too late for Bangladesh to avoid civil war](https://asiatimes.com/2026/12/its-not-too-late-for-bangladesh-to-avoid-civil-war/)
+*Asia Times* - Dec 22, 13:11 IST (iso: 2026-12-22T07:41:37+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Bangladesh-Protests-Awami-Hasina-December-2026.jpg -->
+
+Bangladesh faces a high risk of renewed civil unrest despite recent elections. Prime Minister Tarique Rahman took power in February 2026, restoring some democratic rule. The country now endures severe political volatility and localized violence. Institutional stability remains fragile under current economic and social pressures. Bangladesh is enduring severe political volatility, economic strain and localized violence. The February 2026 general election, which brought Prime Minister Tarique Rahman to power and partly restored democratic rule, seemed to have delivered a degree of institutional stability.
+
+### [Cloud breaches exposing the soft underbelly of Asia’s tech hubs](https://asiatimes.com/2026/12/cloud-breaches-exposing-the-soft-underbelly-of-asias-tech-hubs/)
+*Asia Times* - Dec 22, 12:05 IST (iso: 2026-12-22T06:35:28+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Data-Breach-Bonary-Code-Technology.jpg -->
+
+Hong Kong lawmakers reviewed amendments to the Personal Data Privacy Ordinance on December 21. The session followed recent cloud security breaches in Asian tech hubs. Third-party software oversight is becoming a key compliance test. Asian economies are accelerating public-sector digitization and AI integration. As Asian economies accelerate public-sector digitization and embed AI tools across schools, clinics and municipal services, third-party software oversight is becoming a defining compliance test.
+
+### [Mystery jet video fuels guessing game about China’s new fighter](https://asiatimes.com/2026/12/mystery-jet-video-fuels-guessing-game-about-chinas-new-fighter/)
+*Asia Times* - Dec 22, 09:16 IST (iso: 2026-12-22T03:46:30+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/China-Mystery-Fighter.jpeg -->
+
+A grainy video of an unidentified single-engine jet over Guizhou province has sparked debate in China. Analysts question if it is a short-takeoff fighter for Type 076 ships. Others argue drones and full-size carriers remain the primary focus for naval aviation. An unverified, grainy video circulating on Chinese social media this month. apparently showing a previously unseen single-engine fighter jet flying over southwestern China’s Guizhou province.
 
 ---
 
@@ -24,6 +58,12 @@ The United States approved a potential defense package sale to Saudi Arabia. The
 
 The United Nations estimates that Gaza and the West Bank require 4.6 billion dollars in humanitarian aid for 2027. Acting Special Coordinator Ramiz Alakbarov presented the needs assessment in Geneva. He warned that conditions in the region are deteriorating rapidly. Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.
 
+### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
+*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image770x420cropped.jpg -->
+
+The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
+
 ### [Anglo American mine’s toxic spill into Chilean river creates environmental crisis](https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile)
 *The Guardian* - Dec 21, 22:02 IST (iso: 2026-12-21T16:32:03+00:00)
 <!-- image: https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba -->
@@ -44,21 +84,15 @@ Storm Diane battered the western coastlines of Spain and Portugal with red weath
 
 ### [‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo](https://news.un.org/feed/view/en/story/2026/12/1169037)
 *UN News* - Dec 20, 17:30 IST (iso: 2026-12-20T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg -->
 
 The WHO chief warned that violence in eastern DR Congo is hindering Ebola containment efforts. Fighting prevents health workers from reaching affected communities. He called for an immediate halt to hostilities to protect lives and allow medical teams to operate safely. Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.
 
-### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
-*International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
-<!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+### [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research)
+*The Guardian* - Dec 20, 11:30 IST (iso: 2026-12-20T06:00:59+00:00)
+<!-- image: https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da -->
 
-The Houthis have tightened their siege on Taiz, the primary front in Yemen’s conflict. Their tactics disproportionately harm civilians in the south-central city. The group should loosen its chokehold. All parties must open humanitarian corridors to alleviate suffering. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion. The Houthis are using tactics that primarily hurt civilians.
-
-### [What’s Next for Peace Efforts in Sudan?](https://www.crisisgroup.org/qna/africa/sudan-united-arab-emirates/after-quad-whats-next-peace-efforts-sudan)
-*International Crisis Group* - Dec 18, 22:36 IST (iso: 2026-12-18T17:06:00+00:00)
-<!-- image: https://images.pexels.com/photos/5802888/pexels-photo-5802888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-The United Arab Emirates has exited the Quad, a US-convened group aimed at ending Sudan’s civil war. Crisis Group experts analyzed the decision and its impact on peacemaking. The withdrawal complicates diplomatic efforts to resolve the ongoing conflict in the region. The United Arab Emirates has exited the Quad, a group of countries that the U. S. convened to find a way to end Sudan’s civil war.
+Kenya’s Ogiek people accuse scientists of stealing their traditional knowledge. Researchers published a study on self-medicating elephants without the group’s collective consent. The Indigenous minority condemned the academic paper for using their cultural practices without permission or proper acknowledgment. The Indigenous minority has condemned researchers for publishing traditional knowledge without consentAn academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific R.
 
 ---
 
@@ -75,6 +109,12 @@ Britain is considering vetoing Argentina’s bid to join a Pacific trade deal. T
 <!-- image: https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=140&quality=85&auto=format&fit=max&s=1692aab5cd863ebbb6ed5fb9c15eefd0 -->
 
 Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The Hong Kong media tycoon is serving a 20-year sentence. He turned 79 in prison two weeks ago. Supporters fear for his life due to his health condition. Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentenceCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago.
+
+### [Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears](https://news.un.org/feed/view/en/story/2026/12/1169054)
+*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image770x420cropped.jpg -->
+
+Hundreds of thousands of Ukrainian children now spend more time underground due to relentless attacks. UNICEF warns they learn, sleep, and sometimes undergo surgery in these shelters. This marks the fifth Christmas of full-scale war, pushing childhood into basements and bunkers. Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.
 
 ### [Georgia Holdout Threatens OSCE Leadership Deal As Tbilisi Defends Right To Object](https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html)
 *Radio Free Europe / Liberty* - Dec 22, 06:25 IST (iso: 2026-12-22T00:55:27+00:00)
@@ -117,50 +157,6 @@ Ukrainian strikes hit the Crimean Bridge, suspending rail traffic. President Zel
 <!-- image: https://gdb.rferl.org/50d9de08-026a-4160-f589-08df5c40fe43_w1200_h630.jpg -->
 
 Residents of Baric, Serbia, began clearing debris from homes damaged in the December 12 explosions at a nearby factory. Emergency crews assist the recovery effort while authorities keep parts of the town cordoned off. The blasts killed several people and destroyed structures across the neighborhood. Investigators continue to determine the cause of the disaster. Residents of the town of Baric are working to rebuild homes that were badly damaged in deadly blasts at a nearby explosives factory on December 12.
-
----
-
-## Americas
-
-### [El Nino to peak in January but remain very strong through March](https://www.channelnewsasia.com/world/el-nino-climate-change-predictions-peak-2027-un-weather-agency-6732226)
-*Channel News Asia* - Dec 22, 19:31 IST (iso: 2026-12-22T14:01:18+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--A5Sqrbjr--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-03T105911Z_2_LYNXMPEMB20GN_RTROPTP_3_GLOBAL-WEATHER-ELNINO-UN.JPG?itok=RNlQ0gtH -->
-
-The United Nations weather agency said the current El Nino will peak in January. It is the strongest since records began in 1950. The phenomenon will remain very strong through March. It will gradually weaken after reaching maximum intensity. The current El Nino climate phenomenon is the strongest since modern records began in 1950, and is likely to reach “maximum intensity” in January before gradually weakening, the United Nations’ weather and climate agency said on Tuesday (Dec 22).
-
----
-
-## Asia-Pacific
-
-### [Japan’s and Korea’s Trump investments paying dismal returns](https://asiatimes.com/2026/12/japans-and-koreas-trump-investments-paying-dismal-returns/)
-*Asia Times* - Dec 22, 15:05 IST (iso: 2026-12-22T09:35:48+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Trump-Sanae-Takaichi-US-Japan.jpg -->
-
-Tokyo’s decade-long diplomatic investment in Donald Trump has yielded poor returns. Prime Minister Shinzo Abe initiated the strategy in 2016 with lavish gestures. Japan spent significant political capital to keep the president onside. The effort has failed to secure the expected strategic benefits for Tokyo. TOKYO. Japan has made some spectacularly bad investments over the years. Few, though, have disappointed quite like Tokyo’s decade-long bet on Donald Trump.
-
-### [It’s not too late for Bangladesh to avoid civil war](https://asiatimes.com/2026/12/its-not-too-late-for-bangladesh-to-avoid-civil-war/)
-*Asia Times* - Dec 22, 13:11 IST (iso: 2026-12-22T07:41:37+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Bangladesh-Protests-Awami-Hasina-December-2026.jpg -->
-
-Bangladesh faces a high risk of renewed civil unrest despite recent elections. Prime Minister Tarique Rahman took power in February 2026, restoring some democratic rule. The country now endures severe political volatility and localized violence. Institutional stability remains fragile under current economic and social pressures. Bangladesh is enduring severe political volatility, economic strain and localized violence. The February 2026 general election, which brought Prime Minister Tarique Rahman to power and partly restored democratic rule, seemed to have delivered a degree of institutional stability.
-
-### [Cloud breaches exposing the soft underbelly of Asia’s tech hubs](https://asiatimes.com/2026/12/cloud-breaches-exposing-the-soft-underbelly-of-asias-tech-hubs/)
-*Asia Times* - Dec 22, 12:05 IST (iso: 2026-12-22T06:35:28+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Data-Breach-Bonary-Code-Technology.jpg -->
-
-Hong Kong lawmakers reviewed amendments to the Personal Data Privacy Ordinance on December 21. The session followed recent cloud security breaches in Asian tech hubs. Third-party software oversight is becoming a key compliance test. Asian economies are accelerating public-sector digitization and AI integration. As Asian economies accelerate public-sector digitization and embed AI tools across schools, clinics and municipal services, third-party software oversight is becoming a defining compliance test.
-
-### [Mystery jet video fuels guessing game about China’s new fighter](https://asiatimes.com/2026/12/mystery-jet-video-fuels-guessing-game-about-chinas-new-fighter/)
-*Asia Times* - Dec 22, 09:16 IST (iso: 2026-12-22T03:46:30+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/China-Mystery-Fighter.jpeg -->
-
-A grainy video of an unidentified single-engine jet over Guizhou province has sparked debate in China. Analysts question if it is a short-takeoff fighter for Type 076 ships. Others argue drones and full-size carriers remain the primary focus for naval aviation. An unverified, grainy video circulating on Chinese social media this month. apparently showing a previously unseen single-engine fighter jet flying over southwestern China’s Guizhou province.
-
-### [China’s Malan drone surge tests bid to offset US crewed air power](https://asiatimes.com/2026/12/chinas-malan-drone-surge-tests-bid-to-offset-us-crewed-air-power/)
-*Asia Times* - Dec 21, 19:27 IST (iso: 2026-12-21T13:57:29+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-15.27.09.jpeg -->
-
-China is converting a 65-year-old airfield near Lop Nur into a drone testing site. Satellite imagery shows a 40-hectare expansion at the facility. The project aims to offset US crewed air power. The Wall Street Journal documented the development using recent satellite data. Satellite imagery from the edge of Xinjiang’s Taklamakan Desert shows China turning a 65-year-old airfield near Lop Nur into a sprawling proving ground for unmanned warfare, The Wall Street Journal (WSJ) reported this month.
 
 ---
 
