@@ -1,180 +1,172 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 24, 2026 05:06 IST
+**अपडेट:** December 24, 2026 09:21 IST
 
 ---
 
 ## एशिया-प्रशांत
 
-### [पत्थर कारोबारी तुलु मंडल दिल्ली से गिरफ्तार, रिश्तेदार के घर से मिले 28.5 करोड़ रुपये और 15 किलो](https://www.amarujala.com/india-news/west-bengal-birbhum-stone-trader-tulu-mondal-arrested-in-delhi-2026-12-24)
-*Amar Ujala Breaking* - Dec 24, 12:38 IST (iso: 2026-12-24T07:08:26+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/01/27/kolkata-police-west-bengal_b0cc8a4aacfc4fe7505d8dfd65514681.jpeg?w=1200&dpr=1.0 -->
+### [पुलिस ने दो घंटे पीछा कर गोली मारी, गाड़ी से टक्कर में 21 घायल; मंत्री क्या बोले?](https://www.amarujala.com/world/death-of-indian-in-singapore-police-shot-after-two-hour-chase-vehicle-collision-many-injured-what-minister-say-2026-12-24)
+*Amar Ujala World* - Dec 24, 09:19 IST (iso: 2026-12-24T03:49:29+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/05/11/bugdha-khabra_af450dd548718eca5aa7d1d9015a22fd.jpeg?w=1200&dpr=1.0 -->
 
-दिल्ली पुलिस ने पत्थर कारोबारी तुलु मंडल को गिरफ्तार किया। उनके रिश्तेदार के घर से 28.5 करोड़ रुपये और 15 किलो सोना बरामद हुआ। यह पकड़ दिल्ली में हुई। बंगाल: पत्थर कारोबारी तुलु मंडल दिल्ली से गिरफ्तार, रिश्तेदार के घर से मिले थे 28.5 करोड़ रुपये और 15 किलो सोना। पत्थर कारोबारी तुलु मंडल दिल्ली से गिरफ्तार, रिश्तेदार के घर से मिले 28.5 करोड़ रुपये और 15 किलो।
+सिंगापुर में भारतीय नागरिक की पुलिस के दो घंटे के पीछा के बाद गोली मारने से मौत हो गई। टक्कर में 21 लोग घायल हुए। मंत्री ने घटना पर प्रतिक्रिया दी। सिंगापुर में भारतीय की मौत: पुलिस ने दो घंटे पीछा कर गोली मारी, गाड़ी से टक्कर में 21 घायल; मंत्री क्या बोले?
 
-### [पाकिस्तान में खेल की आड़ में विदेश भेजने की साजिश, 25-25 लाख रुपये में सौदा](https://www.amarujala.com/world/pakistan-sports-fedration-conspiracy-to-send-people-abroad-deal-in-lakhs-2026-12-24)
-*Amar Ujala World* - Dec 24, 04:09 IST (iso: 2026-12-23T22:39:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/08/19/bharata-bnama-pakasatana_65bb2a2d3bb929407dd839a3b33ccb66.jpeg?w=1200&dpr=1.0 -->
+### [विजिबिलिटी लगभग शून्य, 35 उड़ानें रद्द, 60+ ट्रेनें लेट; मौसम विभाग का रेड अलर्ट](https://www.amarujala.com/india-news/dense-fog-disrupts-delhi-ncr-many-flights-cancelled-trains-delayed-cold-intensifies-amid-red-alert-2026-12-24)
+*Amar Ujala National* - Dec 24, 09:02 IST (iso: 2026-12-24T03:32:53+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/kahara-ka-kahara_59e330a003a9efe9e55e25b280163637.gif?w=1200&dpr=1.0 -->
 
-पाकिस्तान में खेल टूर्नामेंट की आड़ में खिलाड़ियों को भेजने की साजिश पकड़ी गई। इसमें 25 से 25 लाख पाकिस्तानी रुपये का सौदा हुआ। टूर्नामेंट असली था, लेकिन खिलाड़ी फर्जी थे। टूर्नामेंट असली, खिलाड़ी फर्जी: पाकिस्तान में खेल की आड़ में विदेश भेजने की साजिश, 25-25 लाख पाकिस्तानी रुपये में सौदा। पाकिस्तान में खेल की आड़ में विदेश भेजने की साजिश, 25-25 लाख रुपये में सौदा।
+दिल्ली-एनसीआर में घने कोहरे ने 35 उड़ानें रद्द कर दीं। 67 से अधिक ट्रेनें देरी से चलें। मौसम विभाग ने रेड अलर्ट जारी किया है। दिल्ली-एनसीआर में घने कोहरे का कहर: 35 उड़ानें रद्द, 67 से ज्यादा ट्रेनें लेट; रेड अलर्ट के बीच बढ़ी ठिठुरन। विजिबिलिटी लगभग शून्य, 35 उड़ानें रद्द, 60+ ट्रेनें लेट; मौसम विभाग का रेड अलर्ट।
 
-### [अस्त्र और रुद्रम मिसाइलों से होंगे लैस, कौन सी भारतीय कंपनी करेगी निर्माण?](https://www.amarujala.com/india-news/rafale-jets-to-be-manufactured-in-hyderabad-will-equipped-with-indigenous-weaponry-tata-group-2026-12-24)
-*Amar Ujala National* - Dec 24, 03:43 IST (iso: 2026-12-23T22:13:05+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/06/25/safran-rafale-mro-hyderabad_dc335714b429b60e646dc33c61630d88.jpeg?w=1200&dpr=1.0 -->
+### [मॉर्निंग शो देखने मुंबई के गेयटी थिएटर में उमड़े शाहरुख खान के फैंस, दिखी उत्सव जैसी उमंग](https://www.amarujala.com/entertainment/crowd-of-shah-rukh-khan-fans-at-iconic-gaiety-galaxy-theatre-to-catch-king-movie-first-morning-shows-2026-12-24)
+*Amar Ujala National* - Dec 24, 08:55 IST (iso: 2026-12-24T03:25:13+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/kaga-ka-le-karaja-hae-fasa_f6bae9cff96871a5ed3c06bd23a81f4b.jpeg?w=1200&dpr=1.0 -->
 
-हैदराबाद में राफेल विमानों का निर्माण होगा। ये विमान अस्त्र और रुद्रम मिसाइलों से लैस होंगे। भारतीय कंपनी निर्माण करेगी। बातचीत अब निर्णायक दौर में है। हैदराबाद में बनेंगे राफेल: अस्त्र और रुद्रम मिसाइलों से होंगे लैस, बातचीत निर्णायक दौर में। अस्त्र और रुद्रम मिसाइलों से होंगे लैस, कौन सी भारतीय कंपनी करेगी निर्माण?
+शाहरुख खान की फिल्म 'किंग' 24 दिसंबर को रिलीज हुई। मुंबई के गेयटी थिएटर में सुबह के शो के लिए दर्शकों की भीड़ उमड़ी। अभिनेता शाहरुख खान की फिल्म 'किंग' ने आज 24 दिसंबर को दस्तक दे दी है। दर्शकों के बीच फिल्म का जबर्दस्त उत्साह देखने को मिल रही है। सुबह जल्दी का शो देखने के लिए किंग खान के फैंस मुंबई के आइकॉनिक गेयटी थिएटर में जुटे।
 
-### [नवंबर में भारतीय बाजार में 1.65 लाख करोड़ रुपये का निवेश, शेयरों में रिकॉर्ड खरीदारी](https://www.amarujala.com/business/business-diary/strong-comeback-by-fpis-1-65-lakh-crore-invested-in-the-indian-market-in-november-2026-12-24)
-*Amar Ujala National* - Dec 24, 03:32 IST (iso: 2026-12-23T22:02:14+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/bharataya-bjara_14480a003481f78ab27ddfdbff157ef2.png?w=1200&dpr=1.0 -->
+### [चीन के केमिकल प्लांट में जोरदार धमाका, 2 की मौत, 5 लापता, आसमान में उठा आग का गोला](https://hindi.news18.com/world/china-shanxi-yuncheng-dexin-chemical-plant-explosion-two-dead-five-workers-missing-11080979.html)
+*News18 Hindi (World)* - Dec 24, 08:47 IST (iso: 2026-12-24T03:17:00+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/china-18-2026-12-00908e67bae58aa8c383d19dd57c5f17-1200x800.jpg -->
 
-नवंबर में विदेशी निवेशकों ने भारतीय बाजार में 1.65 लाख करोड़ रुपये लगाए। शेयरों में रिकॉर्ड खरीदारी हुई। FPI की यह जोरदार वापसी थी। नवंबर में भारतीय बाजार में 1.65 लाख करोड़ रुपये का निवेश, शेयरों में रिकॉर्ड खरीदारी।
+चीन के शान्शी प्रांत में केमिकल प्लांट में धमाका हुआ। दो लोगों की मौत हुई और पांच लापता हैं। नौ कर्मचारियों को सुरक्षित बचाया गया। चीन के शान्शी प्रांत में बुधवार रात डेक्सिन केमिकल प्लांट में जोरदार धमाका हुआ. हादसे के समय 15 कर्मचारी ड्यूटी पर थे. सरकारी मीडिया के मुताबिक, 9 मजदूरों को बचा लिया गया, जबकि पांच लोग लापता हैं.
 
-### [उत्तर भारत पर ठंड की दोहरी मार, बर्फ से ढके पहाड़; दिल्ली-एनसीआर समेत घने कोहरे में घिरे मैदान](https://www.amarujala.com/delhi-ncr/weather-update-north-india-faces-a-double-whammy-of-weather-conditions-fog-in-delhi-ncr-2026-12-24)
-*Amar Ujala Breaking* - Dec 24, 03:11 IST (iso: 2026-12-23T21:41:25+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/1_65e6ed1dbae2bfb8f9897d1af233b943.jpeg?w=1200&dpr=1.0 -->
+### [स्कूबा डाइविंग करने गई भारतीय महिला लापता, तीन दिन बाद भी कुछ पता नहीं, अब पैरामोटर से होगी तलाश?](https://www.amarujala.com/world/thailand-indian-woman-goes-missing-during-scuba-diving-no-trace-after-three-days-will-search-expand-paramotors-2026-12-24)
+*Amar Ujala World* - Dec 24, 08:39 IST (iso: 2026-12-24T03:09:32+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/thaiilda-ma-bharataya-mahal-lpata_91beef6f5f914f261845d7282e5cdd2c.jpeg?w=1200&dpr=1.0 -->
 
-उत्तर भारत में ठंड दो रूपों में प्रकट हुई। पहाड़ों पर बर्फबारी हुई। दिल्ली-एनसीआर समेत मैदानी इलाकों में घना कोहरा छाया। मौसम विभाग ने चेतावनी जारी की है। उत्तर भारत में सर्दी का असर अब दो अलग-अलग रूपों में दिखाई दे रहा है। उत्तर भारत पर ठंड की दोहरी मार, बर्फ से ढके पहाड़; दिल्ली-एनसीआर समेत घने कोहरे में घिरे मैदान।
+थाईलैंड में स्कूबा डाइविंग के दौरान लापता हुई भारतीय महिला की तलाश जारी है। तीन दिन बाद भी कोई सुराग नहीं मिला। अब पैरामोटर की मदद से खोज अभियान चलाया जाएगा। स्थानीय प्रशासन ने परिवार को सूचित किया है। थाईलैंड: स्कूबा डाइविंग करने गई भारतीय महिला लापता, तीन दिन बाद भी कुछ पता नहीं, अब पैरामोटर से होगी तलाश?
 
-### [तीन वर्ष में नहीं बने सुधार गृह, हाईकोर्ट की पीठ ने जताई नाराजगी; कहा-अफसरों के घरों में रखो बच्चे](https://www.amarujala.com/delhi-ncr/delhi-juvenile-homes-not-built-in-three-years-high-court-says-keep-the-children-in-the-homes-of-officials-2026-12-24)
-*Amar Ujala Breaking* - Dec 24, 02:58 IST (iso: 2026-12-23T21:28:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/1_7c44d890b8fe0fce6d3badf908fdca22.jpeg?w=1200&dpr=1.0 -->
+### [चीन ने किया न्यूक्लियर टेस्ट, अंतरिक्ष यात्रियों ने गलती से खींच ली फोटो, 100000 किमी दूर तक दिखी](https://hindi.news18.com/world/america-nasa-apollo-8-1968-photographs-china-hydrogen-bomb-nuclear-test-mysterious-flash-ai-discovery-58-years-later-11080817.html)
+*News18 Hindi (World)* - Dec 24, 08:38 IST (iso: 2026-12-24T03:08:44+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/nasa-nuclear-2026-12-cf6f8c205f3a1ea5b4b222cea23c6264-1200x800.jpg -->
 
-दिल्ली हाईकोर्ट ने बाल देखभाल गृह निर्माण में देरी पर नाराजगी जताई। तीन वर्ष से कार्य शुरू नहीं हुआ। न्यायाधीशों ने अधिकारियों को कड़ी सलाह दी। बच्चों की सुरक्षा का प्रश्न उठा। दिल्ली में कानून का उल्लंघन करने वाले बच्चों को रखने के लिए प्रस्तावित बाल देखभाल गृह का निर्माण तीन साल से अधिक समय बीतने के बावजूद शुरू नहीं होने पर दिल्ली हाईकोर्ट ने कड़ी नाराजगी जताई है।
+नासा की अपोलो-8 तस्वीरों में चीन के हाइड्रोजन बम परीक्षण की रोशनी मिली है। यह घटना 27 दिसंबर 1968 की है। AI ने तीन तस्वीरों में चमक की पहचान की। वैज्ञानिकों ने इसे दिलचस्प बताया, पर पुष्टि बाकी है। Nuclear Test Visible From Space: नासा के अपोलो-8 मिशन की 58 साल पुरानी तस्वीरों में एक रहस्यमयी चमक मिली है. माना जा रहा है कि यह 27 दिसंबर 1968 को चीन के हाइड्रोजन बम परीक्षण के धमाके की रोशनी हो सकती है.
 
-### [चीन के सस्ते मोबाइल कवर पर सरकार का बड़ा एक्शन, क्यों और कितना लगाया शुल्क?](https://www.amarujala.com/india-news/government-put-anti-dumping-duty-on-china-imports-of-mobile-covers-know-why-2026-12-24)
-*Amar Ujala Breaking* - Dec 24, 01:28 IST (iso: 2026-12-23T19:58:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/4cplus/2026/10/04/mabil-kavara-pasatha-karata-yavataya-savatha_f12438e177cac6cab400b26c32493e11.jpeg?w=1200&dpr=1.0 -->
+### [बोइंग विमान खरीदने के लिए डोनाल्ड ट्रंप ने भारत को दिया धन्यवाद, मुंबई-न्यूयॉर्क रूट पर भरेंगे उड़ान](https://www.patrika.com/world-news/donald-trump-thanks-india-for-buying-boeing-aircraft-21291998)
+*Patrika (World)* - Dec 24, 08:30 IST (iso: 2026-12-24T03:00:26+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/trump-_468f3a.webp -->
 
-सरकार ने सस्ते चीनी मोबाइल कवर पर एंटी-डंपिंग शुल्क लगाया। इससे आयात पर प्रतिबंध लगता है। घरेलू उत्पादकों की रक्षा का उद्देश्य है। शुल्क की दर निर्धारित की गई। एंटी-डंपिंग ड्यूटी: सस्ते चीनी मोबाइल कवर पर सरकार का बड़ा एक्शन, सरकार ने लगाया कितना शुल्क? चीन के सस्ते मोबाइल कवर पर सरकार का बड़ा एक्शन, क्यों और कितना लगाया शुल्क?
+भारत और अमेरिका के बीच अंतरिम ट्रेड डील पर हस्ताक्षर हुए हैं। पीएम मोदी और ट्रंप ने G20 शिखर सम्मेलन में समझौता किया। भारत बोइंग विमान खरीदेगा। मुंबई-न्यूयॉर्क रूट पर उड़ानें शुरू होंगी। जी20 शिखर सम्मेलन (G20 Summit) के दौरान भारतीय प्रधानमंत्री नरेंद्र मोदी (Prime Minister Narendra Modi) और अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप (Donald Trump) ने इस डील पर मुहर लगा दी।
+
+### [11 हजार भारतीयों को देश छोड़ने का नोटिस, तय समय से ज्यादा रुकने वालों पर क्या होगी कार्रवाई?](https://www.amarujala.com/world/canada-tightens-immigration-rules-11000-indians-face-removal-what-action-will-be-taken-against-overstayers-2026-12-24)
+*Amar Ujala World* - Dec 24, 08:22 IST (iso: 2026-12-24T02:52:20+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/kanada-ma-bharataya-ka-mashakal-bugdhha_1a1440576d6dc7dc3da4564c66d88cb0.jpeg?w=1200&dpr=1.0 -->
+
+कनाडा ने 11 हजार भारतीय नागरिकों को देश छोड़ने का नोटिस भेजा है। ये लोग तय समय से ज्यादा रहे हैं। प्रशासन ने कानूनी कार्रवाई की चेतावनी दी है। वीजा नियमों का पालन करना अनिवार्य है। कनाडा में सख्ती: 11 हजार भारतीयों को देश छोड़ने का नोटिस, तय समय से ज्यादा रुकने वालों पर क्या होगी कार्रवाई?
+
+### [शेख हसीना का नया ऑडियो क्लिप जारी, भारत-बांग्लादेश सीमा के पास प्रमुख स्थानों पर इकट्ठा होने की](https://www.patrika.com/world-news/sheikh-hasina-return-bangladesh-26-december-benapole-petrapole-21292206)
+*Patrika (World)* - Dec 24, 08:10 IST (iso: 2026-12-24T02:40:02+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-2.webp -->
+
+शेख हसीना 26 दिसंबर को बेनापोल सीमा से बांग्लादेश लौट रही हैं। उनके सहयोगी ने सड़क मार्ग से वापसी की पुष्टि की है। पार्टी ने उनके स्वागत की तैयारी शुरू कर दी है। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना शनिवार, 26 दिसंबर को भारत से अपने देश लौटने की योजना बना रही हैं। उनके सहयोगी अबू ओबैदा अरिन ने बुधवार को समाचार एजेंसी AFP को बताया कि वह बेनापोल-पेट्रापोल सीमा से सड़क के रास्ते लौटेंगी।
+
+### [मुंबई पुलिस ने एनकाउंटर किया, भागने की कोशिश में तुषार खोखरिया के पैर में लगी गोली](https://www.amarujala.com/india-news/ekta-kapoor-office-shootout-balaji-telefilms-firing-mumbai-police-encounter-tushar-khokhriya-gunshot-news-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 08:09 IST (iso: 2026-12-24T02:39:43+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/tashhara-khakharaya-oura-mabii-palsa-ka-bca-bthhavara-thara-rata-enakautara-sakataka_13e65493919cf482cf8800628743a35b.gif?w=1200&dpr=1.0 -->
+
+मुंबई पुलिस ने एकता कपूर ऑफिस शूटआउट में एनकाउंटर किया। भागने की कोशिश में तुषार खोखरिया के पैर में गोली लगी है। घटना स्थल पर पुलिस ने नियंत्रण बनाए रखा है। एकता कपूर ऑफिस शूटआउट: मुंबई पुलिस ने एनकाउंटर किया, भागने की कोशिश में तुषार खोखरिया के पैर में लगी गोली।
+
+### [कैथरीन पोलार्ड बनीं यूएन की पहली महिला प्रमुख: दो महीने के लिए संभालेंगी कमान; नए महासचिव पर कहां](https://www.amarujala.com/world/catherine-pollard-becomes-first-female-un-head-she-take-charge-for-two-months-what-is-sticking-point-new-chief-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 07:58 IST (iso: 2026-12-24T02:28:45+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/katharana-palrada_2586bcdf2b04a6bcc9d6d297c6d6a7ba.jpeg?w=1200&dpr=1.0 -->
+
+कैथरीन पोलार्ड संयुक्त राष्ट्र की पहली महिला प्रमुख बनीं। वे अगले दो महीने तक कमान संभालेंगी। नए स्थायी महासचिव के चयन में अभी बाधाएं बनी हुई हैं। कैथरीन पोलार्ड बनीं यूएन की पहली महिला प्रमुख: दो महीने के लिए संभालेंगी कमान; नए महासचिव पर कहां।
+
+### [अफगानिस्तान ने लिया पाकिस्तान से बदला, एयरस्ट्राइक के जवाब में खैबर पख्तूनख्वा में किया हमला](https://www.patrika.com/world-news/afghanistan-takes-revenge-from-pakistan-for-airstrike-21291433)
+*Patrika (World)* - Dec 24, 07:54 IST (iso: 2026-12-24T02:24:01+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/taliban-terrorists.webp -->
+
+अफगानिस्तान ने पाकिस्तान के जवाबी हमले में खैबर पख्तूनख्वा पर हमला किया। इससे पहले पाकिस्तानी एयरस्ट्राइक में 12 लोग मारे गए थे। तालिबान ने बदले में सीधी कार्रवाई की। पाकिस्तान (Pakistan) और अफगानिस्तान (Afghanistan) के बीच तनाव एक बार फिर बढ़ गया है। अफगानिस्तान के पक्तिका प्रांत के बरमल जिले के डांगर लगाद इलाके में घरों पर पाकिस्तानी एयरस्ट्राइक में 12 लोग मारे गए और 20 घायल हो गए, जिनमें ज़्यादातर महिलाएं और बच्चे थे।
+
+### [अमेरिका-चीन व्यापार समझौता छह महीने तक बढ़ा, एआई चिप पर क्यों फंस गया पेंच?](https://www.amarujala.com/world/trump-xi-jinping-reach-agreement-us-china-trade-truce-extended-by-six-months-why-are-ai-chips-a-sticking-point-2026-12-24)
+*Amar Ujala World* - Dec 24, 07:49 IST (iso: 2026-12-24T02:19:06+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/tarapa-parashasana-na-samajhata-bugdhhana-ka-kaya-vajaha-btaii_76c99b7173d3186cb527460be8929091.jpeg?w=1200&dpr=1.0 -->
+
+अमेरिका और चीन ने व्यापार समझौते को छह महीने के लिए बढ़ाया। ट्रंप और जिनपिंग के बीच इस पर सहमति बनी। एआई चिप आपूर्ति पर बनी बाधा मुख्य मुद्दा रही। ट्रंप-जिनपिंग के बीच बनी सहमति: अमेरिका-चीन व्यापार समझौता छह महीने तक बढ़ा, एआई चिप पर क्यों फंस गया पेंच?
+
+### [चीन नहीं, अमेरिका की सबसे बड़ी मुसीबत फेडरल रिजर्व! ब्याज दरों को लेकर ट्रंप ने फिर साधा निशाना](https://www.patrika.com/world-news/donald-trump-attacks-federal-reserve-over-interest-rate-hike-us-economy-2027-21291432)
+*Patrika (World)* - Dec 24, 07:45 IST (iso: 2026-12-24T02:15:33+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Donald-Trump-3.webp -->
+
+ट्रंप ने फेडरल रिजर्व को अमेरिका की सबसे बड़ी समस्या बताया। उन्होंने ब्याज दरों की बढ़ोतरी पर निशाना साधा। ट्रंप का मानना है कि कम ब्याज दरें कर्ज का बोझ कम करेंगी। Donald Trump Attacks Federal Reserve: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने केंद्रीय बैंक फेडरल रिजर्व पर एक बार फिर से हमला बोला है। उन्होंने अमेरिका की सबसे बड़ी समस्या चीन को नहीं, बल्कि फेडरल रिजर्व और उसकी ओर से ब्याज दरों में की जा रही बढ़ोतरी को बताया है।
 
 ---
 
 ## दुनिया
 
-### [33 उड़ानें रद्द, 167 में देरी, आईजीआई एयरपोर्ट पर विमानों का परिचालन प्रभावित](https://www.amarujala.com/delhi-ncr/33-flights-cancelled-167-delayed-in-delhi-due-to-fog-2026-12-23)
-*Amar Ujala Breaking* - Dec 24, 12:30 IST (iso: 2026-12-24T07:00:43+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/thall-ma-kahara-ka-kahara_a26ffcbaf91e9be1b678a42225997b32.gif?w=1200&dpr=1.0 -->
+### [एलओसी पर निगरानी होगी और सख्त: जैमिंग-फर्जी सिग्नल पहचानने वाले 36 ड्रोन खरीदेगी सेना, सामान छोड़ने](https://www.amarujala.com/jammu/surveillance-along-loc-to-be-further-tightened-army-to-procure-36-drones-capable-of-jamming-and-detecting-fake-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 09:14 IST (iso: 2026-12-24T03:44:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/bharataya-sana-kharathaga-darana_a45da493fb64cca686ea4d726ecfd15b.jpeg?w=1200&dpr=1.0 -->
 
-आईजीआई एयरपोर्ट पर घने कोहरे ने हवाई यातायात को प्रभावित किया। 33 उड़ानें रद्द हुईं। 167 उड़ानों में देरी हुई। परिचालन बाधित रहा। राजधानी में सर्दी के साथ घने कोहरे ने हवाई यातायात की रफ्तार पर ब्रेक लगा दिया है। 33 उड़ानें रद्द, 167 में देरी, आईजीआई एयरपोर्ट पर विमानों का परिचालन प्रभावित।
+भारतीय सेना एलओसी पर निगरानी के लिए 36 ड्रोन खरीदेगी। इनमें जैमिंग और फर्जी सिग्नल पहचानने की क्षमता होगी। ड्रोन में 4के कैमरा और 30 गुना जूम लगेगा। खरीदे जाने वाले ड्रोन में दिन और रात की सटीक निगरानी के लिए आधुनिक कैमरे लगे होंगे। इनमें आठ मेगापिक्सल का डे कैमरा होगा जो 4के गुणवत्ता में वीडियो रिकॉर्डिंग करेगा। दूर की वस्तुओं को देखने के लिए इसमें 30 गुना डिजिटल जूम की सुविधा होगी।
 
-### [मुस्लिम वर्ल्ड लीग प्रमुख से मिले प्रधानमंत्री मोदी, किन मुद्दों पर हुई बात?](https://www.amarujala.com/india-news/today-news-updates-pm-modi-meeting-with-muslim-world-league-chief-2026-12-24)
-*Amar Ujala National* - Dec 24, 04:53 IST (iso: 2026-12-23T23:23:48+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/news-updates_ca1de28b7fdaaf42869b1b4c85518d48.jpeg?w=1200&dpr=1.0 -->
+### [इंसानों से ज्यादा स्मार्ट हो रहा AI: इसकी ताकत तय करने के लिए एजेंसी चाहते हैं सैम ऑल्टमैन, क्या](https://www.amarujala.com/technology/tech-diary/sam-altman-wants-new-us-agency-keep-powerful-ai-in-check-2026-12-24)
+*Amar Ujala National* - Dec 24, 09:10 IST (iso: 2026-12-24T03:40:51+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/sama-oiltamana-na-amaraka-sarakara-ka-thaya-naya-sajhava_63678a86852c6fc6b4f8a7e2c6d48692.jpeg -->
 
-प्रधानमंत्री मोदी ने मुस्लिम वर्ल्ड लीग के प्रमुख से मुलाकात की। दोनों ने विभिन्न मुद्दों पर चर्चा की। बातचीत में क्षेत्रीय और अंतरराष्ट्रीय मुद्दे शामिल थे। न्यूज अपडेट्स: मुस्लिम वर्ल्ड लीग प्रमुख से मिले प्रधानमंत्री मोदी, किन मुद्दों पर हुई बात?
+सैम ऑल्टमैन ने नई एजेंसी का प्रस्ताव रखा है। यह एजेंसी शक्तिशाली एआई लैब्स पर निगरानी रखेगी। सरकार एआई सुरक्षा पर ध्यान केंद्रित कर रही है। सैम ऑल्टमैन ने नई एजेंसी सुझाई। एआई सुरक्षा पर सरकार का ध्यान। एजेंसी शक्तिशाली एआई लैब्स पर रखेगी नजर। सीमाएं बढ़ाने के लिए सुरक्षा शर्तें जरूरी। इंसानों से ज्यादा स्मार्ट हो रहा AI: इसकी ताकत तय करने के लिए एजेंसी चाहते हैं सैम ऑल्टमैन, क्या।
 
-### [239 करोड़ के घोटाले का आरोपी ऋषि लेवी फिलीपीन से प्रत्यर्पित, 16 साल से था फरार](https://www.amarujala.com/india-news/rishi-levi-accused-in-crore-scam-extradited-from-the-philippines-by-cbi-absconding-for-16-years-2026-12-24)
-*Amar Ujala National* - Dec 24, 04:48 IST (iso: 2026-12-23T23:18:13+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/cbi-rishi-levi_f3f198ce31882de65b9fc5c45107b310.jpeg?w=1200&dpr=1.0 -->
+### ['डूम्सडे' ने पार किया ग्रॉस 500 करोड़ का आंकड़ा, छठे दिन स्थिर रही 'ड्यून 3' की कमाई](https://www.amarujala.com/entertainment/box-office-collection-avengers-doomsday-and-dune-part-3-earning-one-week-report-2026-12-24)
+*Amar Ujala National* - Dec 24, 09:10 IST (iso: 2026-12-24T03:40:36+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/22/evajarasa-damasada-dayana-3_fce0cc2b4fd1a95e87e6ee273f364590.jpeg?w=1200&dpr=1.0 -->
 
-सीबीआई ने 239 करोड़ रुपये के घोटाले में फरार ऋषि लेवी को फिलीपीन से प्रत्यर्पित कर लिया। वह पिछले 16 वर्षों से देश से भागा हुआ था। सीबीआई: 239 करोड़ के घोटाले का आरोपी ऋषि लेवी फिलीपीन से प्रत्यर्पित, 16 साल से था फरार।
+हॉलीवुड फिल्म 'डूम्सडे' ने छठे दिन 500 करोड़ का ग्रॉस पार किया। 'ड्यून 3' की कमाई स्थिर रही। 'मातृभूमि' भी बॉक्स ऑफिस पर चल रही है। सिनेमाघरों में इन दिनों चार फिल्में लगी हुई है। हॉलीवुड मूवी 'डूम्सडे' सबसे ज्यादा बिजनेस कर रही है। वहीं, 'ड्यून 3' और 'मातृभूमि' कमाई के लिए संघर्ष कर रही हैं। 'डूम्सडे' ने पार किया ग्रॉस 500 करोड़ का आंकड़ा, छठे दिन स्थिर रही 'ड्यून 3' की कमाई।
 
-### [वीबीजीरामजी में दिहाड़ी 400 रुपये हो, 21,995 करोड़ कर्ज को चुकाओ](https://www.amarujala.com/india-news/parliament-committee-audit-report-on-vb-g-ram-g-on-daily-wages-2026-12-24)
-*Amar Ujala National* - Dec 24, 04:35 IST (iso: 2026-12-23T23:05:27+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/vb-g-ram-g-scheme_d4c12b281c258bed9a266d71479cfedf.jpeg?w=1200&dpr=1.0 -->
+### [गोमती नगर रिवर फ्रंट पर संगम महोत्सव आज से, सांस्कृतिक कार्यक्रमों के साथ मस्ती करने-व्यंजन चखने का](https://www.amarujala.com/lucknow/lucknow-sangam-mahotsav-begins-today-at-the-gomti-nagar-riverfront-features-cultural-programs-entertainme-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 09:03 IST (iso: 2026-12-24T03:33:06+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/sagama-mahatasava-aaja-sa_aa9ad36d9398a0a13da923be8ab2f490.jpeg?w=1200&dpr=1.0 -->
 
-संसदीय समिति ने वीबीजीरामजी में दिहाड़ी 400 रुपये करने की सिफारिश की। साथ ही 21,995 करोड़ रुपये के कर्ज चुकाने का भी निर्देश दिया। संसदीय सीमित की रिपोर्ट: वीबीजीरामजी में दिहाड़ी 400 रुपये हो, 21,995 करोड़ कर्ज को चुकाओ।
+गोमती नगर रिवर फ्रंट पर अमर उजाला संगम महोत्सव आज शुरू हो रहा है। आयोजन दो दिन तक चलेगा। सांस्कृतिक कार्यक्रम और व्यंजन उपलब्ध होंगे। Amar Ujala Sangam: अमर उजाला का दो दिवसीय संगम महोत्सव आज से शुरू हो रहा है। गोमती नगर रिवर फ्रंट पर यह आयोजन सुबह से लेकर रात तक होंगे। गोमती नगर रिवर फ्रंट पर संगम महोत्सव आज से, सांस्कृतिक कार्यक्रमों के साथ मस्ती करने-व्यंजन चखने का।
 
-### [अनिश्चितकाल तक लंबित नहीं रखे जा सकते सुधार, चंद्रमौली समिति की सिफारिशों पर सरकार से जवाब](https://www.amarujala.com/india-news/parliament-committee-civil-services-examination-reforms-cannot-kept-pending-indefinitely-chandramouli-committe-2026-12-24)
-*Amar Ujala National* - Dec 24, 04:25 IST (iso: 2026-12-23T22:55:14+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/04/21/civil-service-day_1a928d10d528150aee19adc968e4cd95.jpeg?w=1200&dpr=1.0 -->
+### [आईबीपीएस क्लर्क भर्ती की नई लिस्ट जारी, यूपी समेत इन राज्यों में सबसे ज्यादा पद; यहां देखें पूरा](https://www.amarujala.com/jobs/ibps-clerk-vacancy-2026-increased-to-14353-state-wise-and-bank-wise-list-released-2026-12-24)
+*Amar Ujala National* - Dec 24, 09:02 IST (iso: 2026-12-24T03:32:00+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/aaiibpaesa-kalraka-bharata-2026_169734e663352a68945c8155a2274656.jpeg?w=1200&dpr=1.0 -->
 
-सरकार से चंद्रमौली समिति की सिफारिशों पर जवाब मांगा गया। समिति ने कहा कि सुधारों को अनिश्चितकाल तक लंबित नहीं रखा जा सकता। सिविल सेवा परीक्षा: अनिश्चितकाल तक लंबित नहीं रखे जा सकते सुधार, चंद्रमौली समिति की सिफारिशों पर सरकार से जवाब तलब।
+आईबीपीएस ने क्लर्क भर्ती 2026 के पदों की संख्या 14,353 कर दी है। 23 दिसंबर को जारी सूची में उत्तर प्रदेश के लिए 2,299 पद निर्धारित हैं। आईबीपीएस ने क्लर्क भर्ती 2026 के तहत पदों की संख्या बढ़ाकर 14,353 कर दी है। 23 दिसंबर को जारी नई सूची में सभी राज्यों और बैंकों के लिए संशोधित रिक्तियां दी गई हैं।
 
-### [पुरानी कार-बाइक बेचने के नियम बदले, अगले साल से लागू होंगे नए नियम; मालिकों को क्या होगा फायदा?](https://www.amarujala.com/business/bonus/used-vehicle-rules-changed-new-ownership-transfer-process-10-day-cooling-off-period-explained-2026-12-24)
-*Amar Ujala National* - Dec 24, 04:06 IST (iso: 2026-12-23T22:36:16+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/katharaya-matara-vahana-nayama-2026_17e12f7191f778221bd3e50c7270eb3a.png?w=1200&dpr=1.0 -->
+### [समस्तीपुर के बथुआ आम और भागलपुर के मालभोग चावल को मिला जीआई टैग, अब तक कितने उत्पादों को मिली यह](https://www.amarujala.com/bihar/patna/gi-tag-boost-for-bihar-s-agricultural-heritage-bathua-mango-and-malbhog-rice-get-recognition-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 08:15 IST (iso: 2026-12-24T02:45:16+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/bihar-news_d38b8d3f9f544f4f5f01a7529b53ee6c.jpeg?w=1200&dpr=1.0 -->
 
-भारत में पुरानी वाहन बेचने के नियम बदल रहे हैं। अगले साल से नया मालिकाना हक हस्तांतरण प्रक्रिया लागू होगी। इसमें 10 दिन का कोलिंग-ऑफ पीरियड शामिल है। मालिकों को इससे फायदा होगा। एक्सप्लेनर: पुरानी कार-बाइक बेचने के नियम बदले, अगले साल से लागू होंगे नए नियम; मालिकों को क्या होगा फायदा?
+समस्तीपुर के बथुआ आम और भागलपुर के मालभोग धान को जीआई टैग मिला है। यह पहचान बिहार की कृषि उत्पादों की विरासत को मजबूत करती है। अब इन उत्पादों की पहचान राष्ट्रीय स्तर पर होगी। बिहार की कृषि विरासत में दो नए नाम जुड़ गए हैं। समस्तीपुर का बथुआ आम और भागलपुर का मालभोग धान अब जीआई टैग से पहचाने जाएंगे।
 
-### [15% तक घटेगी सामान्य खाद की जरूरत, पांच साल में कितना कम होगा रासायनिक उर्वरकों का इस्तेमाल?](https://www.amarujala.com/business/business-diary/nano-fertilizers-may-reduce-conventional-fertilizer-demand-by-up-to-15-in-4-5-years-iffco-md-2026-12-24)
-*Amar Ujala National* - Dec 24, 03:50 IST (iso: 2026-12-23T22:20:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/03/08/fertiliser-stock_b8fe566c38e3b9b57497830a72d905e9.jpeg?w=1200&dpr=1.0 -->
+### [कब आएगी 25वीं किस्त और कौन से काम करवाने हैं जरूरी? जान लें वरना अटक सकते हैं 2000 रुपये](https://www.amarujala.com/photo-gallery/utility/pm-kisan-25th-installment-when-will-farmers-get-2000-rupees-complete-these-important-tasks-2026-12-24)
+*Amar Ujala National* - Dec 24, 08:14 IST (iso: 2026-12-24T02:44:46+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/aapaka-khata-ma-kab-aaega-25va-kasata_4e4f6b134e5912fc68107358b225a121.jpeg?w=1200&dpr=1.0 -->
 
-IFFCO के MD के अनुसार नैनो खाद से रासायनिक उर्वरकों की मांग 15% तक घटेगी। यह कमी पांच साल के भीतर देखी जाएगी। इससे सामान्य खाद की जरूरत कम होगी। नैनो फर्टिलाइजर: 15% तक घटेगी सामान्य खाद की जरूरत, पांच साल में कितना कम होगा रासायनिक उर्वरकों का इस्तेमाल?
+पीएम किसान योजना की 25वीं किस्त में 2000 रुपये दिए जाएंगे। किसानों को ई-केवाईसी, जमीन सत्यापन और आधार लिंकिंग पूरा करनी होगी। इन प्रक्रियाओं में देरी होने पर भुगतान रुक सकता है। पीएम किसान योजना की 25वीं किस्त का इंतजार कर रहे किसानों के खाते में अगली किस्त के तहत 2000 रुपये भेजे जाने हैं हालांकि, किस्त पाने के लिए किसानों को ई-केवाईसी, जमीन का सत्यापन और आधार लिंकिंग काम पूरा करके रखना होगा।
 
-### ['हमने कभी शरद पवार के पोस्टर पर कालिख नहीं पोती', सीएम का कांग्रेस पर तंज; यूबीटी पर क्या कहा?](https://www.amarujala.com/india-news/maharashtra-we-never-smeared-ink-on-sharad-pawar-s-posters-cm-take-dig-at-congress-he-say-about-the-ubt-2026-12-24)
-*Amar Ujala Breaking* - Dec 24, 01:36 IST (iso: 2026-12-23T20:06:36+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/thavathara-fadanaevasa-makhayamatara-maharashhatara_1fdd3e920dbee673b560e8cc93084fb4.jpeg?w=1200&dpr=1.0 -->
+### [प्रिंसिपल और वाइस प्रिंसिपल भर्ती परीक्षा का टाइम टेबल जारी, कब आएगा एडमिट कार्ड? जानें प्रक्रिया](https://www.amarujala.com/jobs/upsc-principal-and-vice-principal-exam-date-2026-exam-on-january-9-for-828-posts-check-timetable-and-instruct-2026-12-24)
+*Amar Ujala National* - Dec 24, 08:05 IST (iso: 2026-12-24T02:35:17+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/parasapal-oura-vaisa-parasapal-bharata-parakashha-ka-taima-tabl-jara_098740237652ffa29b94b5bb8a7f6e56.jpeg?w=1200&dpr=1.0 -->
 
-महाराष्ट्र के मुख्यमंत्री ने कांग्रेस पर निशाना साधा। उन्होंने कहा कि शरद पवार के पोस्टर पर कालिख नहीं पोती। यूबीटी पर भी अपनी बात रखी। राजनीतिक तकरार तीव्र हुई। महाराष्ट्र: 'हमने कभी शरद पवार के पोस्टर पर कालिख नहीं पोती', सीएम का कांग्रेस पर तंज; यूबीटी पर क्या कहा?
+यूपीएससी ने प्रिंसिपल और वाइस प्रिंसिपल भर्ती परीक्षा 2026 का टाइम टेबल जारी किया है। परीक्षा 9 जनवरी 2027 को होगी। कुल 828 पदों की भर्ती होगी। उम्मीदवारों को 90 मिनट पहले केंद्र पर पहुंचना होगा। यूपीएससी ने प्रिंसिपल और वाइस प्रिंसिपल भर्ती परीक्षा 2026 का टाइम टेबल जारी कर दिया है। इस भर्ती के तहत 828 पद भरे जाएंगे।
 
-### [गोमती रिवर फ्रंट पर आज से 'संस्कृतियों का संगम', पारंपरिक व्यंजनों के साथ लोककलाओं का साक्षी बनेगा](https://www.amarujala.com/lucknow/lucknow-will-witness-a-confluence-of-cultures-on-december-24-and-25-2026-12-23)
-*Amar Ujala Breaking* - Dec 24, 01:11 IST (iso: 2026-12-23T19:41:02+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/amara-ujal-sagama_e0686e6190b07c69938da47906ce8de5.jpeg?w=1200&dpr=1.0 -->
+### [खामोश हुई आशा ताई की आवाज, नाना पाटेकर और ‘वेलकम’ के बल्लू ने कहा अलविदा, सेलेब जिनका छूटा साथ](https://www.amarujala.com/entertainment/bollywood/year-ender-2026-asha-bhosle-to-nana-patekar-and-mushtaq-khan-bollywood-celebs-death-2026-12-23)
+*Amar Ujala National* - Dec 24, 08:00 IST (iso: 2026-12-24T02:30:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/kalkara-ka-nathhana_060e00948871ce6d1144d390cdbea450.jpeg?w=1200&dpr=1.0 -->
 
-गोमती रिवर फ्रंट पर 'संस्कृतियों का संगम' समारोह शुरू हुआ। मुख्य अतिथि जयवीर सिंह ने दीप प्रज्वलित किया। पारंपरिक व्यंजन और लोककलाओं का प्रदर्शन होगा। सांस्कृतिक विविधता को प्रदर्शित किया जाएगा। आज सुबह 10:30 बजे मंत्रोच्चार के बीच मुख्य अतिथि संस्कृति एवं पर्यटन मंत्री जयवीर सिंह दीप प्रज्ज्वलित कर समारोह का शुभारंभ करेंगे। गोमती रिवर फ्रंट पर आज से 'संस्कृतियों का संगम', पारंपरिक व्यंजनों के साथ लोककलाओं का साक्षी बनेगा।
-
-### [‘इन बेशर्म गद्दारों की इतनी हिम्मत...’, सुदीप बंद्योपाध्याय पर भड़का महुआ मोइत्रा का गुस्सा](https://www.abplive.com/news/india/mahua-moitra-fierced-at-sudip-bandyopadhyay-over-his-name-followed-by-aitc-trinamool-congress-3231038)
-*ABP Live (India)* - Dec 24, 01:05 IST (iso: 2026-12-23T19:35:23+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/dec4acd9eafe4cfe329853a4c77fb36317980498975341126_original.png?impolicy=abp_cdn&imwidth=1200 -->
-
-तृणमूल कांग्रेस सांसद महुआ मोइत्रा ने पार्टी के बागी सांसद सुदीप बंद्योपाध्याय पर तीखा हमला किया। उन्होंने उन्हें गद्दार कहते हुए AITC लिखने पर नाराजगी जताई। मोइत्रा ने कहा कि उनके नाम के आगे नेशनलिस्ट चोर पार्टी क्यों नहीं लिखा जाता। ममता बनर्जी की नेतृत्व वाली तृणमूल कांग्रेस (MAITC) की सांसद महुआ मोइत्रा ने पार्टी के बागी सांसद सुदीप बंद्योपाध्याय पर तीखा हमला किया.
-
-### [जाटलैंड से अयोध्या तक, मोदी-शाह की नई बिसात, क्या मोहम्मद शमी पलटेंगे मुस्लिम वोट का गणित?](https://www.abplive.com/news/india/pm-modi-amit-shah-up-election-2027-mohammed-shami-muslim-jaat-vote-3231035)
-*ABP Live (India)* - Dec 23, 23:23 IST (iso: 2026-12-23T17:53:21+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/941b19ce03fb5381660fb21863eebb7a1798048152893708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-प्रधानमंत्री नरेंद्र मोदी ने उत्तर प्रदेश चुनाव के लिए हापुड़ से मिशन पश्चिम लॉन्च किया। गृह मंत्री अमित शाह ने अयोध्या में राम मंदिर दर्शन किए। शाह ने हुतात्मा स्मारक का लोकार्पण भी किया। दोनों ने किसान और महिला वोटों को साधने पर जोर दिया। प्रधानमंत्री नरेंद्र मोदी और गृह मंत्री अमित शाह उत्तर प्रदेश चुनाव को लेकर पूरी तरह चुनावी मोड में आ चुका है.
+इस साल कई प्रिय सिनेमा कलाकारों ने अलविदा कहा। नाना पाटेकर और फिल्म वेलकम के बल्लू समेत कई चर्चित चेहरों की मृत्यु हुई। यह खबर सिनेमा प्रेमियों के लिए गमगीन रही। यह साल कई सिनेमा प्रेमियों को गमगीन कर गया। उनके चहेते कलाकारों ने इस साल इस दुनिया को अलविदा कह दिया। खामोश हुई आशा ताई की आवाज, नाना पाटेकर और ‘वेलकम’ के बल्लू ने कहा अलविदा, सेलेब जिनका छूटा साथ।
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### [ईरानी ड्रोन में मिले एनवीडिया के चिप: प्रतिबंध के बावजूद तेहरान कैसे पहुंच रही अमेरिकी तकनीक, क्या](https://www.amarujala.com/world/nvidia-chips-found-in-iranian-drones-how-is-tehran-getting-us-high-tech-technology-despite-sanctions-2026-12-24)
-*Amar Ujala World* - Dec 24, 05:00 IST (iso: 2026-12-23T23:30:12+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/29/mq9-reaper-drone_35cd675824e35716447d6c44c54d46f7.jpeg?w=1200&dpr=1.0 -->
+### [डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना.., सीजफायर के बाद भी क्यों नहीं थम रही गाजा](https://www.amarujala.com/world/donald-trump-blunt-message-to-hamas-lay-down-your-arms-why-does-violence-in-gaza-persist-even-after-ceasefire-2026-12-24)
+*Amar Ujala Breaking* - Dec 24, 08:40 IST (iso: 2026-12-24T03:10:41+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/danalda-tarapa-amaraka-rashhatarapata_35b1857ec45c36570da2a85065d30a91.jpeg?w=1200&dpr=1.0 -->
 
-ईरानी ड्रोन में एनवीडिया के चिप मिले। प्रतिबंधों के बावजूद अमेरिकी तकनीक तेहरान तक पहुंच रही है। यह नेटवर्क कैसे काम करता है, यह सवाल उठ रहा है। ईरानी ड्रोन में मिले एनवीडिया के चिप: प्रतिबंध के बावजूद तेहरान कैसे पहुंच रही अमेरिकी तकनीक, क्या है नेटवर्क?
-
-### [ईरान को इजरायल के नए पीएम ने बचा लिया? अमेरिका के साथ वो मिशन रोक दिया, पूर्व रक्षा मंत्री का बड़ा](https://hindi.news18.com/world/middle-east-israel-ex-defense-minister-katz-accuses-pm-gadi-eisenkot-of-halting-us-israel-strike-on-iran-blames-coalition-ties-11080534.html)
-*News18 Hindi (World)* - Dec 23, 23:52 IST (iso: 2026-12-23T18:22:57+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/gadi-eisenkot-2026-12-aaf85183e7b47f8c1953339ccb199c84-1200x800.jpg -->
-
-इजरायल के पूर्व रक्षा मंत्री इजरायल काट्ज ने नए प्रधानमंत्री गादी आइजेनकोट पर आरोप लगाया। उन्होंने दावा किया कि आइजेनकोट ने अमेरिका के साथ तैयार ईरान पर हमले का मिशन रोक दिया। काट्ज का कहना है कि इससे ईरान के परमाणु खतरे पर लगाम लगाने का मौका छूट गया। इजरायल के पूर्व रक्षा मंत्री इजरायल काट्ज ने नए प्रधानमंत्री गादी आइजेनकोट पर बड़ा आरोप लगाया है.
-
----
-
-## यूरोप और रूस
-
-### [रूस का यूक्रेन पर बड़ा हमला, मिसाइल हमले में 17 लोगों की मौत](https://www.amarujala.com/world/world-news-updates-russia-attack-ukraine-killed-many-donald-trump-putin-2026-12-24)
-*Amar Ujala World* - Dec 24, 04:58 IST (iso: 2026-12-23T23:28:51+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
-
-रूस ने यूक्रेन पर बड़ा मिसाइल हमला किया। हमले में 17 लोगों की मौत हुई। यह हमला यूक्रेन के विभिन्न हिस्सों पर हुआ। वर्ल्ड अपडेट्स: रूस का यूक्रेन पर बड़ा हमला, मिसाइल हमले में 17 लोगों की मौत।
-
-### [एक ‘गद्दार’, एक हैकर और टारगेट पर 9 सांसद...चीन की सबसे खौफनाक जासूसी साजिश का खुलासा!](https://hindi.news18.com/world/britain-china-russia-spy-plot-exposed-uk-businessman-jailed-hacker-orlin-roussev-linked-to-zero-day-hack-on-9-british-mps-mi5-briefing-shock-11080443.html)
-*News18 Hindi (World)* - Dec 23, 23:31 IST (iso: 2026-12-23T18:01:35+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/China-Russia-Secret-Mission-In-Britain-2026-12-fe03c73ef701b5f8184dd8f14ec8c13e-1200x800.jpg -->
-
-ब्रिटेन में एक कारोबारी ने चीनी अधिकारियों के लिए नौ सांसदों के डिवाइस हैक करने की कोशिश की। इस साजिश में रूसी एक्सपर्ट ओरलिन रूसेव शामिल था। यह घटना दोनों देशों के जासूसी नेटवर्क की गंभीरता को दर्शाती है। ब्रिटेन में चीन और रूस के कथित जासूसी नेटवर्क से हड़कंप मच गया है. दावा किया जा रहा है कि एक ‘गद्दा’ ब्रिटिश कारोबारी ने चीनी हैंडलर्स के कहने पर काम किया.
-
-### [घने कोहरे के चलते विमानों पर ब्रेक और कई डायवर्ट, IMD का अलर्ट, एयर इंडिया ने कहा- कल भी रहेगा असर](https://www.abplive.com/news/india/delhi-ncr-weather-update-imd-red-alert-dense-fog-flights-disrupted-air-india-advisory-3231034)
-*ABP Live (India)* - Dec 23, 23:20 IST (iso: 2026-12-23T17:50:22+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/f98f453259277e945d21bd1c2f9a5f771798048192908425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-दिल्ली-एनसीआर में घने कोहरे के चलते कई विमानों को ब्रेक और डायवर्ट करना पड़ा। भारतीय मौसम विज्ञान विभाग ने रेड अलर्ट जारी किया। यह अलर्ट गुरुवार सुबह 3:15 बजे तक प्रभावी रहेगा। एयर इंडिया ने कहा कि कल भी असर रहेगा। दिल्ली-NCR में ठंड के साथ घने कोहरे ने मुश्किलें बढ़ा दी हैं. भारतीय मौसम विज्ञान विभाग (IMD) ने दिल्ली के कुछ हिस्सों में बेहद घने कोहरे को लेकर रेड अलर्ट जारी किया है.
-
----
-
-## अमेरिका
-
-### [कभी बेचे क्रिसमस कार्ड, दो बार हुए बेघर; आज 25,000 करोड़ की संपत्ति के मालिक; कौन हैं जॉन डीजोरिया?](https://www.amarujala.com/world/sold-christmas-cards-experienced-homelessness-twice-the-owner-of-a-fortune-worth-25-000-cr-john-paul-dejoria-2026-12-24)
-*Amar Ujala World* - Dec 24, 04:42 IST (iso: 2026-12-23T23:12:42+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/jana-pal-dajaraya_22c6f0b0e832e48af1dc7a74aa42c017.jpeg?w=1200&dpr=1.0 -->
-
-जॉन पॉल डीजोरिया ने क्रिसमस कार्ड बेचकर शुरुआत की और दो बार बेघर हुए। आज उनकी संपत्ति 25,000 करोड़ रुपये की है। न्यूयॉर्क: कभी बेचे क्रिसमस कार्ड, दो बार हुए बेघर; आज 25,000 करोड़ की संपत्ति के मालिक; कौन हैं जॉन डीजोरिया?
+डोनाल्ड ट्रंप ने हमास से हथियार डालने की मांग की। सीजफायर के बावजूद गाजा में हिंसा जारी है। ट्रंप ने इस स्थिति पर सवाल उठाया। डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना., सीजफायर के बाद भी क्यों नहीं थम रही गाजा।
 
 ---
 
 ## वैश्विक / बहुपक्षीय
 
-### [मोहन भागवत ने बताया धर्म के चार स्तंभ, बोले- ऐसे लोगों के प्रति जताएं कृतज्ञता; क्यों की ये अपील?](https://www.amarujala.com/india-news/mohan-bhagwat-outlines-the-4-pillars-dharma-and-urge-people-to-express-gratitude-toward-those-who-uphold-them-2026-12-24)
-*Amar Ujala National* - Dec 24, 04:22 IST (iso: 2026-12-23T22:52:43+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/23/hindi-news_1f53cf9622d94567af2a1850bbca310c.jpeg?w=1200&dpr=1.0 -->
+### [रेको दिक के भरोसे क्‍यों बैठा था पाकिस्‍तान, कंगाली के सुरंग से निकलने का रास्‍ता क्‍यों हुआ बंद?](https://hindi.news18.com/news/knowledge/reko-diq-attack-destroy-pakistan-dream-frustrated-asim-munir-target-afghanistan-deep-economic-crisis-kishore-ajwani-sa-baat-ki-ek-baat-11080832.html)
+*News18 Hindi (World)* - Dec 24, 08:26 IST (iso: 2026-12-24T02:56:31+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/reko-diq-2026-12-65df15bef98670b0aff80109981acb83-1200x800.jpg -->
 
-मोहन भागवत ने नागपुर में धर्म के चार स्तंभ बताए। उन्होंने उन लोगों के प्रति कृतज्ञता जताने की अपील की जो इन मूल्यों का पालन करते हैं। नागपुर: मोहन भागवत ने बताया धर्म के चार स्तंभ, बोले- ऐसे लोगों के प्रति जताएं कृतज्ञता; क्यों की ये अपील?
+पाकिस्तान रेको दिक में सोने और तांबे की खनन पर निर्भर था। बलूच लड़ाकों ने खनन प्रोजेक्ट को बाधित कर दिया। इससे आसिम मुनीर ने अफगानिस्तान पर हमला किया। देश की आर्थिक स्थिति और बिगड़ गई है। सौ बात की एक बात: पाकिस्‍तान दशकों से कंगाली के भंवर में फंसा हुआ है. कभी IMF तो कभी वर्ल्‍ड बैंक, पड़ोसी देश हर बार कटोरा लेकर कर्ज मांगने पहुंच जाता है.
 
 ---
 

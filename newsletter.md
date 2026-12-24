@@ -1,10 +1,84 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 24, 2026 05:06 IST
+**Updated:** December 24, 2026 09:21 IST
+
+---
+
+## Middle East & Africa
+
+### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
+*Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Sheikh-Tahnoon-bin-Zayed-Al-Nahyan-and-Donald-Trump-White-House-UAE.jpg -->
+
+A UAE royal family member sold his stake in World Liberty Financial. This followed a ProPublica report showing the firm functioned as a personal payment account for the Trump family. The exit occurred hours after the investigation revealed the company's financial structure. A member of the United Arab Emirates (UAE) royal family has dumped his stake in President Donald Trump’s cryptocurrency venture, hours after ProPublica revealed that the firm served “almost like a Venmo account” for the president and his family.
+
+### [WHO congratulates Kenya on ending Ebola, but upholds need for vigilance](https://news.un.org/feed/view/en/story/2026/12/1169060)
+*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg -->
+
+The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
+
+### [Neoliberalism’s legacy leaves humanity fighting for survival](https://asiatimes.com/2026/12/neoliberalisms-legacy-leaves-humanity-fighting-for-survival/)
+*Asia Times* - Dec 23, 10:25 IST (iso: 2026-12-23T04:55:54+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2025/09/Nepal-Protests.jpg -->
+
+Youth movements across Europe protested rising oligarchy and climate crisis in 2026. Demonstrations swept through France, Germany, Italy, and Spain. These Gen Z uprisings emerged as a significant development against a backdrop of record conflict and neoliberal economic legacy. Looking back on 2026, one of the brightest developments. against a backdrop of record conflict, rising oligarchy and an existential climate crisis.
+
+### [Moscow Warns Bucharest Over Bid To Reclaim Bolshevik Loot](https://www.rferl.org/a/russia-romania-brussels-gold-jewels-treasure-bolshevik-tensions-eu/33925825.html)
+*Radio Free Europe / Liberty* - Dec 23, 00:31 IST (iso: 2026-12-22T19:01:32+00:00)
+<!-- image: https://gdb.rferl.org/80EBB075-C4F4-4421-84FF-A0849B2C6EA4.jpg -->
+
+Romania is pressing the Council of Europe to help recover gold and cash sent to tsarist Russia in 1916. The Bolsheviks seized the assets after taking power. Bucharest has pursued the claim for 110 years. The international body now backs the bid. In 1916, Romania sent gold, treasure, and cash to tsarist Russia for safekeeping amid World War I. Then, the Bolsheviks seized power, as well as the Romanian treasure.
+
+### [Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN](https://news.un.org/feed/view/en/story/2026/12/1169046)
+*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg -->
+
+The United Nations estimates that Gaza and the West Bank require 4.6 billion dollars in humanitarian aid for 2027. Acting Special Coordinator Ramiz Alakbarov presented the needs assessment in Geneva. He warned that conditions in the region are deteriorating rapidly. Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.
+
+### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
+*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image770x420cropped.jpg -->
+
+The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
+
+### [Iran Presses UAE Over Ex-Commander's Air Raid Claims](https://www.rferl.org/a/iran-uae-attack-tehran-us-war/33924960.html)
+*Radio Free Europe / Liberty* - Dec 21, 16:42 IST (iso: 2026-12-21T11:12:04+00:00)
+<!-- image: https://gdb.rferl.org/DBD08D84-3989-4ECE-9A7C-5FA2B6FA8A1F.jpg -->
+
+Iran demanded the United Arab Emirates address claims by a former air force commander. The ex-commander stated the UAE conducted air operations inside Iran. These alleged strikes occurred during the peak of the conflict involving the United States and Israel. Tehran is pressing for an official response. Iran has called on the United Arab Emirates to answer for a former Emirati air force commander's claim that the country carried out air operations inside Iran at the height of the war with the United States and Israel.
+
+---
+
+## Asia-Pacific
+
+### [Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981](https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece)
+*The Hindu (International)* - Dec 24, 08:19 IST (iso: 2026-12-24T02:49:07+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/ivz943/article71850345.ece/alternates/LANDSCAPE_1200/HG_670_Mrs_Hasina_Shekh-003.jpg -->
+
+Sheikh Hasina returned to Dhaka in 1981 after six years in exile. She assumed leadership of the Awami League shortly after President Ziaur Rahman was killed in a mutiny. Her political rise continued under Ershad, ending in 1990 when she led a movement against his rule. When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with his widow Khaleda Zia.
+
+### [Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians](https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html)
+*Radio Free Europe / Liberty* - Dec 23, 16:07 IST (iso: 2026-12-23T10:37:31+00:00)
+<!-- image: https://gdb.rferl.org/1695b93d-593a-40de-436f-08de3c92853e_cx0_cy4_cw0_w1200_h630.jpg -->
+
+Pakistani air strikes killed twelve civilians, including women and children, in Afghanistan's border region overnight. Taliban authorities confirmed the deaths. Islamabad claims the area hosts militants targeting Pakistan's northwestern region. The strikes intensified cross-border hostilities between the two nations. Taliban authorities say an overnight Pakistani air strike killed 12 civilians, including women and children, in Afghanistan's border region, an area that Islamabad says is being used by anti-Pakistan militants for attacks in Pakistan's northwestern region.
+
+### [North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup](https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy)
+*The Guardian* - Dec 23, 10:42 IST (iso: 2026-12-23T05:12:59+00:00)
+<!-- image: https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=b2992c4fab90b3d2da1b771cd7ae508d -->
+
+North Korea condemned Japan's new security strategy as reckless. Pyongyang warned the military buildup could make Japan a target. The statement followed Japan's national security overhaul and defence budget increase. Tensions rose between the two nations over regional defence postures. Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increaseNorth Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry.
 
 ---
 
 ## Europe & Russia
+
+### [US submarine delays colliding with China, Russia fleet surges](https://asiatimes.com/2026/12/us-submarine-delays-colliding-with-china-russia-fleet-surges/)
+*Asia Times* - Dec 24, 06:40 IST (iso: 2026-12-24T01:10:14+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/US-Submarines.jpeg -->
+
+US submarine production faces chronic shipyard delays and workforce shortages. A December 2026 GAO report warns these issues erode undersea superiority. Meanwhile, Chinese and Russian nuclear submarine fleets are expanding rapidly across the Indo-Pacific region, straining alliance transfer capabilities. Chronic shipyard delays, shrinking missile-tube capacity and alliance transfer strains are colliding with expanding Chinese and Russian nuclear submarine fleets, eroding US undersea superiority across the Indo-Pacific and the strategic nuclear triad.
 
 ### [SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality](https://www.rferl.org/a/33926764.html)
 *Radio Free Europe / Liberty* - Dec 24, 04:20 IST (iso: 2026-12-23T22:50:29+00:00)
@@ -44,7 +118,7 @@ Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The
 
 ### [Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears](https://news.un.org/feed/view/en/story/2026/12/1169054)
 *UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image770x420cropped.jpg -->
 
 Hundreds of thousands of Ukrainian children now spend more time underground due to relentless attacks. UNICEF warns they learn, sleep, and sometimes undergo surgery in these shelters. This marks the fifth Christmas of full-scale war, pushing childhood into basements and bunkers. Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.
 
@@ -68,34 +142,6 @@ More than 10 people died in attacks on Zaporizhzhia over three days. Over 70 oth
 
 ---
 
-## Asia-Pacific
-
-### [Afghanistan Says It Carried Out Retaliatory Airstrikes In Pakistan](https://www.ndtv.com/world-news/afghanistan-says-it-carried-out-retaliatory-airstrikes-in-pakistan-12506239#publisher=newsstand)
-*NDTV World* - Dec 24, 02:07 IST (iso: 2026-12-23T20:37:28+00:00)
-<!-- image: https://c.ndtvimg.com/2026-12/tqlnmw08s_afghanistan-targets-pakistan_625x300_24_December_26.jpeg -->
-
-Afghanistan announced retaliatory airstrikes against a facility in Pakistan's Khyber Pakhtunkhwa province. The strikes targeted the Datoi area in Datta Khel district. Kabul cited prior Pakistani attacks on Afghanistan's Paktika province as the justification for the response. The ministry said in a statement the strikes targeted a facility in the Datoi area of Datta Khel district in Pakistan's Khyber Pakhtunkhwa province, in response to what it described as Pakistani airstrikes on Afghanistan's Paktika province.
-
-### [Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians](https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html)
-*Radio Free Europe / Liberty* - Dec 23, 16:07 IST (iso: 2026-12-23T10:37:31+00:00)
-<!-- image: https://gdb.rferl.org/1695b93d-593a-40de-436f-08de3c92853e_cx0_cy4_cw0_w1200_h630.jpg -->
-
-Pakistani air strikes killed twelve civilians, including women and children, in Afghanistan's border region overnight. Taliban authorities confirmed the deaths. Islamabad claims the area hosts militants targeting Pakistan's northwestern region. The strikes intensified cross-border hostilities between the two nations. Taliban authorities say an overnight Pakistani air strike killed 12 civilians, including women and children, in Afghanistan's border region, an area that Islamabad says is being used by anti-Pakistan militants for attacks in Pakistan's northwestern region.
-
-### [North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup](https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy)
-*The Guardian* - Dec 23, 10:42 IST (iso: 2026-12-23T05:12:59+00:00)
-<!-- image: https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=b2992c4fab90b3d2da1b771cd7ae508d -->
-
-North Korea condemned Japan's new security strategy as reckless. Pyongyang warned the military buildup could make Japan a target. The statement followed Japan's national security overhaul and defence budget increase. Tensions rose between the two nations over regional defence postures. Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increaseNorth Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry.
-
-### [Japan’s and Korea’s Trump investments paying dismal returns](https://asiatimes.com/2026/12/japans-and-koreas-trump-investments-paying-dismal-returns/)
-*Asia Times* - Dec 22, 15:05 IST (iso: 2026-12-22T09:35:48+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Trump-Sanae-Takaichi-US-Japan.jpg -->
-
-Tokyo’s decade-long diplomatic investment in Donald Trump has yielded poor returns. Prime Minister Shinzo Abe initiated the strategy in 2016 with lavish gestures. Japan spent significant political capital to keep the president onside. The effort has failed to secure the expected strategic benefits for Tokyo. TOKYO. Japan has made some spectacularly bad investments over the years. Few, though, have disappointed quite like Tokyo’s decade-long bet on Donald Trump.
-
----
-
 ## Americas
 
 ### [Santiago governor says Anglo American should lose mining licence over toxic chemical spill](https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill)
@@ -115,52 +161,6 @@ UN Secretary-General António Guterres urged an end to war as millions face conf
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/James-Talarico-US-Democratic-Party-2026-Midterm-Elections.jpg -->
 
 Media coverage of 2026 political spending focused on wealthy donors and high totals. It ignored how money distribution reveals political dynamics. Democrats won despite this financial imbalance. The reporting failed to explain the structural role of capital in American elections. Mass media coverage of political money is typically very thin gruel. We get spicy tales of megarich donors and stupefying spending totals, but rarely much sense of what the distribution of all that money reveals about American politics.
-
----
-
-## Middle East & Africa
-
-### [Outcry as Mexican vampire author charged with inciting real-life murder](https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico)
-*The Guardian* - Dec 23, 18:08 IST (iso: 2026-12-23T12:38:02+00:00)
-<!-- image: https://i.guim.co.uk/img/media/79c16018cf5b54468d011c9f2c9dd5a043559b6a/1510_0_5301_4245/master/5301.jpg?width=140&quality=85&auto=format&fit=max&s=8442b0684816dd74b8ea14a82a35ae31 -->
-
-Mexican prosecutors charged horror author Sergio-Jesús Rodríguez with inciting murder. They alleged his vampire novel inspired a reader to kill a woman last year. The fifty-nine-year-old was arrested in Jalisco. President Claudia Sheinbaum questioned the legality of his detention. President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to killMexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the western state of Jalisco arrested 59-year-old Sergio-Jesús Rodríguez last Friday in th.
-
-### [WHO congratulates Kenya on ending Ebola, but upholds need for vigilance](https://news.un.org/feed/view/en/story/2026/12/1169060)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg -->
-
-The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
-
-### [A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
-*The Guardian* - Dec 23, 11:30 IST (iso: 2026-12-23T06:00:25+00:00)
-<!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
-
-A magnitude 6.5 earthquake struck Botswana in April 2017, revealing a reactivated fault within a 3.7 billion year old continental core. This event challenges long held assumptions about the stability of ancient plates. Geologists now have a rare view into how continental rifts form and how plate tectonics actually operate. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
-
-### [Moscow Warns Bucharest Over Bid To Reclaim Bolshevik Loot](https://www.rferl.org/a/russia-romania-brussels-gold-jewels-treasure-bolshevik-tensions-eu/33925825.html)
-*Radio Free Europe / Liberty* - Dec 23, 00:31 IST (iso: 2026-12-22T19:01:32+00:00)
-<!-- image: https://gdb.rferl.org/80EBB075-C4F4-4421-84FF-A0849B2C6EA4.jpg -->
-
-Romania is pressing the Council of Europe to help recover gold and cash sent to tsarist Russia in 1916. The Bolsheviks seized the assets after taking power. Bucharest has pursued the claim for 110 years. The international body now backs the bid. In 1916, Romania sent gold, treasure, and cash to tsarist Russia for safekeeping amid World War I. Then, the Bolsheviks seized power, as well as the Romanian treasure.
-
-### [Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN](https://news.un.org/feed/view/en/story/2026/12/1169046)
-*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg -->
-
-The United Nations estimates that Gaza and the West Bank require 4.6 billion dollars in humanitarian aid for 2027. Acting Special Coordinator Ramiz Alakbarov presented the needs assessment in Geneva. He warned that conditions in the region are deteriorating rapidly. Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.
-
-### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
-*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image770x420cropped.jpg -->
-
-The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
-
-### [Iran Presses UAE Over Ex-Commander's Air Raid Claims](https://www.rferl.org/a/iran-uae-attack-tehran-us-war/33924960.html)
-*Radio Free Europe / Liberty* - Dec 21, 16:42 IST (iso: 2026-12-21T11:12:04+00:00)
-<!-- image: https://gdb.rferl.org/DBD08D84-3989-4ECE-9A7C-5FA2B6FA8A1F.jpg -->
-
-Iran demanded the United Arab Emirates address claims by a former air force commander. The ex-commander stated the UAE conducted air operations inside Iran. These alleged strikes occurred during the peak of the conflict involving the United States and Israel. Tehran is pressing for an official response. Iran has called on the United Arab Emirates to answer for a former Emirati air force commander's claim that the country carried out air operations inside Iran at the height of the war with the United States and Israel.
 
 ---
 
