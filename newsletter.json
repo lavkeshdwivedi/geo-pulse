@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-24T03:51:30.874335+00:00",
+  "generated_at": "2026-12-24T11:01:13.765248+00:00",
   "article_count": 50,
-  "total_unique_count": 260,
+  "total_unique_count": 266,
   "digest": {
-    "en": "UAE royalty is exiting Trump's crypto venture as regulatory probes tighten. Simultaneously, SpaceX admits Starlink restrictions are hampering Ukraine's war effort. Kyiv is now challenging the legality of those curbs.",
-    "hi": "मुंबई में दो घंटे की पीछा के बाद पुलिस ने गोली मारी, टक्कर में 21 लोग घायल हुए, और मंत्री अभिजीत पवार ने घटना पर टिप्पणी की।"
+    "en": "Russian strikes hit Kyiv hours before the Christmas truce took hold. A Belarusian couple now faces eleven years in prison for sheltering Ukrainian refugees. The ceasefire holds on paper while the violence continues on the ground.",
+    "hi": "बांग्लादेश ने चीन से 20 फाइटर जेट खरीदने की डील पर हस्ताक्षर किया, जो शेख हसीना के शासक काल में सबसे बड़ा हवाई उपकरण अधिग्रहण है। इसी दौरान भारत ने बांग्लादेशी मालगाड़ियों पर प्रतिबंध लगा दिया, जिससे दो देशों के बीच व्यापार तनाव बढ़ा।"
   },
   "articles": [
+    {
+      "title": "Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees",
+      "url": "https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-24T08:19:15+00:00",
+      "image_url": "https://gdb.rferl.org/7f93203b-9763-406e-4efc-08df5c40c93a_cx4_cy42_cw89_w1200_h630.jpg",
+      "summary": "Andrei and Varvara Latyshevich, Belarusian evangelical Christians, received 11-year prison sentences for treason. They sheltered Ukrainian refugees, providing food, medicine, and travel help. The closed-door trial left key case details unknown to the public. Belarusian evangelical Christians Andrei and Varvara Latyshevich provided shelter, food, medicine, and travel assistance to Ukrainians fleeing Russian-occupied territory, according to a friend. Their closed-door treason trial has left key details of the case unknown.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Russia-Ukraine Christmas Cease-Fire Takes Effect Hours After Deadly Russian Barrage",
+      "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-24T07:59:09+00:00",
+      "image_url": "https://gdb.rferl.org/7dfb6378-33bd-48ea-8c3c-6e0edf09eda4_cx0_cy3_cw0_w1200_h630.jpg",
+      "summary": "A 48-hour Christmas cease-fire between Russia and Ukraine took effect. It followed a deadly Russian missile barrage that struck Kyiv, Zaporizhzhya, and Dnipro. Ukrainian officials reported at least 19 people died in the attacks. A 48-hour Christmas cease-fire between Russia and Ukraine has taken effect following a deadly Russian barrage that struck Kyiv with ballistic missiles and also hit Zaporizhzhya and Dnipro, killing at least 19 people, according to Ukrainian officials.",
+      "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "UN urges India, Bangladesh to resolve Hasina return issue in 'spirit of good neighbourly relations'",
+      "url": "https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-24T07:09:58+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/cd4e6t/article71851940.ece/alternates/LANDSCAPE_1200/Nearby1_G39GVIU2C.1G39GVJAVL.3.jpg",
+      "summary": "The United Nations urged India and Bangladesh to resolve the Hasina return issue. They called for a solution in the spirit of good neighbourly relations. She deferred her planned December 16 return to an unspecified date by December 31. Initially, it was said she planned to return home on December 16, the day Bangladesh celebrates its victory over Pakistan in the 1971 Liberation War.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Should Indonesia really let China’s AI fact-check its news?",
+      "url": "https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/",
+      "source": "Asia Times",
+      "sources": [],
+      "published_at": "2026-12-24T04:33:28+00:00",
+      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg",
+      "summary": "Indonesia’s state news agency Antara met with China’s Xinhua to discuss artificial intelligence collaboration. Xinhua offered help with AI-assisted fact-checking. This raised questions about allowing a foreign state to verify Indonesian news content. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence. On December 7, Antara joined a media gathering that Xinhua hosted in Jakarta.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
     {
       "title": "UAE royalty exits Trump crypto firm as probes and scrutiny loom",
       "url": "https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/",
@@ -16,18 +64,6 @@
       "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Sheikh-Tahnoon-bin-Zayed-Al-Nahyan-and-Donald-Trump-White-House-UAE.jpg",
       "summary": "A UAE royal family member sold his stake in World Liberty Financial. This followed a ProPublica report showing the firm functioned as a personal payment account for the Trump family. The exit occurred hours after the investigation revealed the company's financial structure. A member of the United Arab Emirates (UAE) royal family has dumped his stake in President Donald Trump’s cryptocurrency venture, hours after ProPublica revealed that the firm served “almost like a Venmo account” for the president and his family.",
       "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
-      "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-24T02:49:07+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/ivz943/article71850345.ece/alternates/LANDSCAPE_1200/HG_670_Mrs_Hasina_Shekh-003.jpg",
-      "summary": "Sheikh Hasina returned to Dhaka in 1981 after six years in exile. She assumed leadership of the Awami League shortly after President Ziaur Rahman was killed in a mutiny. Her political rise continued under Ershad, ending in 1990 when she led a movement against his rule. When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with his widow Khaleda Zia.",
-      "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
     },
@@ -51,18 +87,6 @@
       "published_at": "2026-12-23T22:50:29+00:00",
       "image_url": "https://gdb.rferl.org/1f67313a-da77-4024-75cb-08df13a869ed_w1200_h630.jpg",
       "summary": "SpaceX confirmed it restricted Starlink speeds in Ukraine after detecting drone warfare usage. The company stated these curbs disrupted Kyiv's defensive capabilities. Ukraine is now challenging the legality of these network limitations imposed during active combat operations. WASHINGTON -- SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Zelensky Says Ukraine Ready To Extend Ceasefire Past Holidays",
-      "url": "https://www.ndtv.com/world-news/volodymr-zelensky-says-ukraine-ready-to-extend-ceasefire-past-holidays-12506249#publisher=newsstand",
-      "source": "NDTV World",
-      "sources": [],
-      "published_at": "2026-12-23T20:48:03+00:00",
-      "image_url": "https://c.ndtvimg.com/2022-03/7n5ebce8_ukraine-president-volodymyr-zelensky-afp-650_625x300_03_March_22.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "summary": "President Zelensky stated Ukraine is prepared to extend the current holiday ceasefire. He expressed doubt that Vladimir Putin would agree to a further halt in fighting. The proposal aims to prolong the temporary truce in the ongoing conflict. \"If it's possible to continue, we are all ready,\" Zelenskiy told Axios of the proposal amid a holiday truce in the nearly five-year war, adding that he was skeptical Russian President Vladimir Putin would agree to a further halt in fighting.",
       "region": "Europe & Russia",
       "language": "en",
       "translations": {}
@@ -100,6 +124,18 @@
       "image_url": "https://gdb.rferl.org/eae55498-f087-4448-b54f-c52bb8bf2670_w1200_h630.jpg",
       "summary": "Ukraine has reversed Russian advances and retaken territory, pushing the conflict toward a standstill. The Kremlin continues pursuing maximalist goals despite these setbacks. A NATO official noted Russia is becoming increasingly desperate. The war has now lasted nearly five years without a clear resolution. Nearly five years into its all-out war, the Kremlin shows no sign of abandoning its maximalist goals.",
       "region": "Europe & Russia",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-23T12:38:02+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/79c16018cf5b54468d011c9f2c9dd5a043559b6a/1510_0_5301_4245/master/5301.jpg?width=140&quality=85&auto=format&fit=max&s=8442b0684816dd74b8ea14a82a35ae31",
+      "summary": "Mexican prosecutors arrested horror author Sergio-Jesús Rodríguez for inciting murder. They alleged his vampire novel inspired a reader to kill a woman last year. The president questioned the arrest of the 59-year-old writer in Jalisco. President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to killMexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the western state of Jalisco arrested 59-year-old Sergio-Jesús Rodríguez last Friday in th.",
+      "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
     },
@@ -164,6 +200,18 @@
       "translations": {}
     },
     {
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-23T06:00:25+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0",
+      "summary": "A magnitude 6.5 quake in Botswana on 12 April 2017 reactivated a fault in a 3.7‑billion‑year‑old continental Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-y.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
       "title": "US Democrats’ win in 2026 doesn’t mean big money lost",
       "url": "https://asiatimes.com/2026/12/us-democrats-win-in-2026-doesnt-mean-big-money-lost/",
       "source": "Asia Times",
@@ -188,18 +236,6 @@
       "translations": {}
     },
     {
-      "title": "Neoliberalism’s legacy leaves humanity fighting for survival",
-      "url": "https://asiatimes.com/2026/12/neoliberalisms-legacy-leaves-humanity-fighting-for-survival/",
-      "source": "Asia Times",
-      "sources": [],
-      "published_at": "2026-12-23T04:55:54+00:00",
-      "image_url": "https://asiatimes.com/wp-content/uploads/2025/09/Nepal-Protests.jpg",
-      "summary": "Youth movements across Europe protested rising oligarchy and climate crisis in 2026. Demonstrations swept through France, Germany, Italy, and Spain. These Gen Z uprisings emerged as a significant development against a backdrop of record conflict and neoliberal economic legacy. Looking back on 2026, one of the brightest developments. against a backdrop of record conflict, rising oligarchy and an existential climate crisis.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Moscow Warns Bucharest Over Bid To Reclaim Bolshevik Loot",
       "url": "https://www.rferl.org/a/russia-romania-brussels-gold-jewels-treasure-bolshevik-tensions-eu/33925825.html",
       "source": "Radio Free Europe / Liberty",
@@ -207,18 +243,6 @@
       "published_at": "2026-12-22T19:01:32+00:00",
       "image_url": "https://gdb.rferl.org/80EBB075-C4F4-4421-84FF-A0849B2C6EA4.jpg",
       "summary": "Romania is pressing the Council of Europe to help recover gold and cash sent to tsarist Russia in 1916. The Bolsheviks seized the assets after taking power. Bucharest has pursued the claim for 110 years. The international body now backs the bid. In 1916, Romania sent gold, treasure, and cash to tsarist Russia for safekeeping amid World War I. Then, the Bolsheviks seized power, as well as the Romanian treasure.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
-      "summary": "The United Nations estimates that Gaza and the West Bank require 4.6 billion dollars in humanitarian aid for 2027. Acting Special Coordinator Ramiz Alakbarov presented the needs assessment in Geneva. He warned that conditions in the region are deteriorating rapidly. Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -236,6 +260,18 @@
       "translations": {}
     },
     {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
+      "summary": "The United Nations estimates that Gaza and the West Bank require 4.6 billion dollars in humanitarian aid for 2027. Acting Special Coordinator Ramiz Alakbarov presented the needs assessment in Geneva. He warned that conditions in the region are deteriorating rapidly. Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
       "title": "UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
       "source": "UN News",
@@ -248,18 +284,6 @@
       "translations": {}
     },
     {
-      "title": "What’s changed, what’s next and why UN reform matters",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image770x420cropped.jpg",
-      "summary": "Guy Ryder, the United Nations Under-Secretary-General for Policy, assessed the UN80 Initiative as its first phase concluded. He outlined steps to boost organizational efficiency and strengthen cross-system cooperation. The review sets the foundation for broader institutional reforms ahead. As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
-      "region": "Global / Multilateral",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Georgia Holdout Threatens OSCE Leadership Deal As Tbilisi Defends Right To Object",
       "url": "https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html",
       "source": "Radio Free Europe / Liberty",
@@ -267,18 +291,6 @@
       "published_at": "2026-12-22T00:55:27+00:00",
       "image_url": "https://gdb.rferl.org/cefcd35b-c512-46b7-b15e-f68606b9acc2_w1200_h630.jpg",
       "summary": "Georgia is the sole obstacle to a compromise on OSCE leadership. Two US and European sources confirm Tbilisi remains the only holdout. The dispute blocks progress on the organization's future direction. Georgia is holding up a major compromise on the future leadership of the Organization for Security and Co-operation in Europe (OSCE), with two US and European sources familiar with the talks telling RFE/RL that Tbilisi remains the only obstacle to moving forward.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Azerbaijani Journalist Natiq Cavadli Dies In Jail",
-      "url": "https://www.rferl.org/a/azerbaijani-journalist-dies-in-prison/33924995.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-12-21T12:22:05+00:00",
-      "image_url": "https://gdb.rferl.org/03570000-0aff-0242-d61c-08dabe64c674_cx0_cy8_cw0_w1200_h630.jpg",
-      "summary": "Azerbaijani journalist Natiq Cavadli died on December 21 at the Baku Pretrial Detention Center. His defense team confirmed the death. Cavadli was detained in connection with the Meydan TV case. The media outlet was known for its critical coverage of government policies in the region. Azerbaijani journalist Natiq Cavadli, detained in connection with the case of Meydan TV, a media outlet known for its critical coverage of government policies, died on December 21 at the Baku Pretrial Detention Center, according to his defense team.",
       "region": "Europe & Russia",
       "language": "en",
       "translations": {}
@@ -296,16 +308,328 @@
       "translations": {}
     },
     {
-      "title": "Iran Presses UAE Over Ex-Commander's Air Raid Claims",
-      "url": "https://www.rferl.org/a/iran-uae-attack-tehran-us-war/33924960.html",
-      "source": "Radio Free Europe / Liberty",
+      "title": "किस रास्‍ते से बांग्‍लादेश जा सकती हैं शेख हसीना, कहां है पेट्रापोल और वह अखौरा बॉर्डर, जहां",
+      "url": "https://hindi.news18.com/news/nation/sheikh-hasina-bangladesh-return-route-petrapole-akhaura-border-bsf-bgb-activity-11082249.html",
+      "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-21T11:12:04+00:00",
-      "image_url": "https://gdb.rferl.org/DBD08D84-3989-4ECE-9A7C-5FA2B6FA8A1F.jpg",
-      "summary": "Iran demanded the United Arab Emirates address claims by a former air force commander. The ex-commander stated the UAE conducted air operations inside Iran. These alleged strikes occurred during the peak of the conflict involving the United States and Israel. Tehran is pressing for an official response. Iran has called on the United Arab Emirates to answer for a former Emirati air force commander's claim that the country carried out air operations inside Iran at the height of the war with the United States and Israel.",
+      "published_at": "2026-12-24T10:14:40+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bsf-3-2026-12-2daf79a3cdc03427198f02c0264dc393-1200x800.jpg",
+      "summary": "शेख हसीना की बांग्लादेश वापसी के लिए भारत-बांग्लादेश सीमा पर कई विकल्प उपलब्ध हैं। पश्चिम बंगाल के पेट्रापोल-बेनापोल से त्रिपुरा के अगरतला-अखौरा तक लगभग 4,096 किलोमीटर लंबी सीमा पर कई क्रॉसिंग हैं। अब यह निर्धारित करना बाकी है कि वह किस मार्ग का चयन करेगी। शेख हसीना की बांग्लादेश वापसी को लेकर चर्चाओं के बीच सबसे बड़ा सवाल है कि वह भारत से किस रास्ते अपने देश में दाखिल होंगी?",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "किस रास्‍ते से बांग्‍लादेश जा सकती हैं शेख हसीना, कहां है पेट्रापोल और वह अखौरा बॉर्डर, जहां",
+          "summary": "शेख हसीना की बांग्लादेश वापसी के लिए भारत-बांग्लादेश सीमा पर कई विकल्प उपलब्ध हैं। पश्चिम बंगाल के पेट्रापोल-बेनापोल से त्रिपुरा के अगरतला-अखौरा तक लगभग 4,096 किलोमीटर लंबी सीमा पर कई क्रॉसिंग हैं। अब यह निर्धारित करना बाकी है कि वह किस मार्ग का चयन करेगी। शेख हसीना की बांग्लादेश वापसी को लेकर चर्चाओं के बीच सबसे बड़ा सवाल है कि वह भारत से किस रास्ते अपने देश में दाखिल होंगी?",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "शेख हसीना की वतन वापसी की टेंशन या कुछ और... बांग्लादेश ने भारत से दर्शन-गेडे रूट रोकने को कहा",
+      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-return-tension-bangladesh-asked-india-to-suspend-darshana-gede-route-11081977.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T09:22:25+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-2026-12-afbcce7375298c5114d9653e459ea085-1200x800.jpg",
+      "summary": "राजनीतिक अस्थिरता के बीच बांग्लादेश ने भारत से दर्शन-गेडे रेल मार्ग पर मालगाड़ियों का परिचालन रोकने की गुजारिश की है। बांग्लादेश रेलवे ने अनिवार्य परिस्थितियों का हवाला देते हुए 31 दिसंबर तक अस्थायी रोक लगाई है। यह निर्णय सीधी राजनीतिक स्थिति से प्रभावित है। India Bangladesh Relations: शेख हसीना की देश वापसी की चर्चाओं के बीच बांग्लादेश में बढ़ी राजनीतिक अस्थिरता का सीधा असर अब दोनों देशों की रेल कनेक्टिविटी पर दिखने लगा है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "शेख हसीना की वतन वापसी की टेंशन या कुछ और... बांग्लादेश ने भारत से दर्शन-गेडे रूट रोकने को कहा",
+          "summary": "राजनीतिक अस्थिरता के बीच बांग्लादेश ने भारत से दर्शन-गेडे रेल मार्ग पर मालगाड़ियों का परिचालन रोकने की गुजारिश की है। बांग्लादेश रेलवे ने अनिवार्य परिस्थितियों का हवाला देते हुए 31 दिसंबर तक अस्थायी रोक लगाई है। यह निर्णय सीधी राजनीतिक स्थिति से प्रभावित है। India Bangladesh Relations: शेख हसीना की देश वापसी की चर्चाओं के बीच बांग्लादेश में बढ़ी राजनीतिक अस्थिरता का सीधा असर अब दोनों देशों की रेल कनेक्टिविटी पर दिखने लगा है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "शेख हसीना की हो रही घर वापसी, BSF के माथे पर क्‍यों बढ़ रही सिलवटें, क्‍या है पूरे मामले में बॉर्डर",
+      "url": "https://hindi.news18.com/news/nation/sheikh-hasina-bangladesh-return-potential-routes-bsf-bgb-tension-petrapole-benapole-agartala-akhaura-border-11081947.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T08:43:57+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-2026-12-d5aeb67651161869adeeedd6b6f34053-1200x800.jpg",
+      "summary": "शेख हसीना की संभावित वापसी से सीमा सुरक्षा बल की चिंता बढ़ गई है। बॉर्डर पर संभावित अशांति और भीड़ को नियंत्रित करने के लिए विशेष इंतजाम किए जा रहे हैं। सुरक्षा बल स्थिति को संभालने के लिए तैयार है। शेख हसीना की घर वापसी ने बीएसएफ के माथे पर बल बढ़ा दिए हैं. बीएसएफ का डर घर वापसी के दौरान पैदा होने वाले हालात को लेकर है.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "शेख हसीना की हो रही घर वापसी, BSF के माथे पर क्‍यों बढ़ रही सिलवटें, क्‍या है पूरे मामले में बॉर्डर",
+          "summary": "शेख हसीना की संभावित वापसी से सीमा सुरक्षा बल की चिंता बढ़ गई है। बॉर्डर पर संभावित अशांति और भीड़ को नियंत्रित करने के लिए विशेष इंतजाम किए जा रहे हैं। सुरक्षा बल स्थिति को संभालने के लिए तैयार है। शेख हसीना की घर वापसी ने बीएसएफ के माथे पर बल बढ़ा दिए हैं. बीएसएफ का डर घर वापसी के दौरान पैदा होने वाले हालात को लेकर है.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "बांग्‍लादेश में हिन्‍दू महिला टीचर से गैंगरेप, फिर उतारा मौत के घाट, जमीन न बेचने की मिली सजा",
+      "url": "https://hindi.news18.com/world/south-asia-bangladesh-hindu-woman-teacher-gangraped-and-killed-after-she-refuse-to-sell-land-11081854.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T08:24:45+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-hindu-1-2026-12-ce9fccd0fc905dfa6e7badc965c848db-1200x800.jpg",
+      "summary": "शेख हसीना की तख्तापलट के बाद बांग्लादेश में हिंदुओं के खिलाफ हिंसा जारी है। अब एक हिंदू महिला शिक्षिका से गैंगरेप के बाद उनकी हत्या का मामला सामने आया है। उन्हें जमीन न बेचने की सजा मिली थी। Bangladesh Hindu Teacher Murder: शेख हसीना सरकार की तख्‍ता पलट के बाद बंग्‍लादेश में हिन्‍दुओं के खिलाफ अत्‍याचार और हिंसा का जो दौर शुरू हुआ है वो अभी तक नहीं थमा है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बांग्‍लादेश में हिन्‍दू महिला टीचर से गैंगरेप, फिर उतारा मौत के घाट, जमीन न बेचने की मिली सजा",
+          "summary": "शेख हसीना की तख्तापलट के बाद बांग्लादेश में हिंदुओं के खिलाफ हिंसा जारी है। अब एक हिंदू महिला शिक्षिका से गैंगरेप के बाद उनकी हत्या का मामला सामने आया है। उन्हें जमीन न बेचने की सजा मिली थी। Bangladesh Hindu Teacher Murder: शेख हसीना सरकार की तख्‍ता पलट के बाद बंग्‍लादेश में हिन्‍दुओं के खिलाफ अत्‍याचार और हिंसा का जो दौर शुरू हुआ है वो अभी तक नहीं थमा है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "सिंगापुर में भारतीय बस ड्राइवर का तांडव, 45 गाड़ियों को मारी टक्कर, पुलिस ने गोली मारकर रोका",
+      "url": "https://hindi.news18.com/world/rest-of-world-singapore-indian-bus-driver-rampage-police-shooting-45-vehicles-rammed-21-injured-11081957.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T08:24:07+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/singapore-police-2026-12-4b262fe3d84913d59f6c9b13b98c2afd-1200x800.jpg",
+      "summary": "सिंगापुर में 40 वर्षीय भारतीय बस ड्राइवर ने लगभग दो घंटे तक सड़क पर उत्पात मचाया। उसने 45 वाहनों को टक्कर मारी जिसमें 21 लोग घायल हुए। पुलिस ने गोली मारकर उसे मार गिराया। कंपनी ने पहले ही उसके असामान्य व्यवहार की सूचना दी थी। सिंगापुर में 40 साल के भारतीय बस ड्राइवर ने करीब दो घंटे तक सड़क पर उत्पात मचाया.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "सिंगापुर में भारतीय बस ड्राइवर का तांडव, 45 गाड़ियों को मारी टक्कर, पुलिस ने गोली मारकर रोका",
+          "summary": "सिंगापुर में 40 वर्षीय भारतीय बस ड्राइवर ने लगभग दो घंटे तक सड़क पर उत्पात मचाया। उसने 45 वाहनों को टक्कर मारी जिसमें 21 लोग घायल हुए। पुलिस ने गोली मारकर उसे मार गिराया। कंपनी ने पहले ही उसके असामान्य व्यवहार की सूचना दी थी। सिंगापुर में 40 साल के भारतीय बस ड्राइवर ने करीब दो घंटे तक सड़क पर उत्पात मचाया.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पाकिस्तान में जनाजे की नमाज में बम धमाका, 15 लोगों की मौत, 23 घायल, TTP आतंकियों ने बनाया निशाना",
+      "url": "https://hindi.news18.com/world/pakistan-khyber-pakhtunkhwa-bara-qambar-khel-funeral-prayer-blast-15-killed-23-injured-khyber-district-live-11081875.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T08:16:48+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-29-2026-12-fcf7b7809bfaf22eaaa973545fcbad4d-1200x800.jpg",
+      "summary": "खैबर पख्तूनख्वा के कंबर खेल में जनाजे की नमाज के दौरान बम धमाका हुआ। इसमें 15 लोगों की मौत हुई और 23 घायल हुए। घायलों को डोगरा अस्पताल भेजा गया। TTP ने इस हमले की जिम्मेदारी ली है। पाकिस्तान के खैबर पख्तूनख्वा प्रांत के खैबर जिले में गुरुवार को जनाजे की नमाज के दौरान धमाका हुआ. इसमें कम से कम 15 लोगों की मौत हो गई, जबकि 23 घायल हुए.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पाकिस्तान में जनाजे की नमाज में बम धमाका, 15 लोगों की मौत, 23 घायल, TTP आतंकियों ने बनाया निशाना",
+          "summary": "खैबर पख्तूनख्वा के कंबर खेल में जनाजे की नमाज के दौरान बम धमाका हुआ। इसमें 15 लोगों की मौत हुई और 23 घायल हुए। घायलों को डोगरा अस्पताल भेजा गया। TTP ने इस हमले की जिम्मेदारी ली है। पाकिस्तान के खैबर पख्तूनख्वा प्रांत के खैबर जिले में गुरुवार को जनाजे की नमाज के दौरान धमाका हुआ. इसमें कम से कम 15 लोगों की मौत हो गई, जबकि 23 घायल हुए.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "बांग्लादेश ने चीन से 20 फाइटर जेट खरीदने की डील की, पाकिस्तान वाला J-10 लेगा, भारत के लिए सीधा खतरा",
+      "url": "https://hindi.news18.com/world/south-asia-bangladesh-china-2-3-billion-dollar-deal-20-j-10ce-fighter-jets-pakistan-india-eastern-western-border-11081704.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T07:44:43+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-china-deal-2026-12-4aa96edc64fc4333d9c5e70363b0afd9-1200x800.jpg",
+      "summary": "बांग्लादेश ने चीन से 20 J-10CE लड़ाकू विमान खरीदने का 2.3 अरब डॉलर का समझौता किया। इसमें ट्रेनिंग और तकनीकी मदद शामिल है। पाकिस्तान पहले से J-10C इस्तेमाल करता है। यह खरीद भारत के लिए रणनीतिक चुनौती है। बांग्लादेश चीन से 20 J-10CE लड़ाकू विमान खरीदने के लिए 2.3 अरब डॉलर का समझौता करने जा रहा है. इस रकम में विमानों के साथ ट्रेनिंग, उपकरण और तकनीकी मदद का खर्च भी शामिल है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बांग्लादेश ने चीन से 20 फाइटर जेट खरीदने की डील की, पाकिस्तान वाला J-10 लेगा, भारत के लिए सीधा खतरा",
+          "summary": "बांग्लादेश ने चीन से 20 J-10CE लड़ाकू विमान खरीदने का 2.3 अरब डॉलर का समझौता किया। इसमें ट्रेनिंग और तकनीकी मदद शामिल है। पाकिस्तान पहले से J-10C इस्तेमाल करता है। यह खरीद भारत के लिए रणनीतिक चुनौती है। बांग्लादेश चीन से 20 J-10CE लड़ाकू विमान खरीदने के लिए 2.3 अरब डॉलर का समझौता करने जा रहा है. इस रकम में विमानों के साथ ट्रेनिंग, उपकरण और तकनीकी मदद का खर्च भी शामिल है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "बांग्लादेश ने भारत से आने वाली मालगाड़ियों पर लगाई रोक, खाली डिब्बे और इंजन को भी एंट्री नहीं, देश",
+      "url": "https://hindi.news18.com/world/south-asia-bangladesh-india-railway-cargo-trains-suspended-gede-darshana-border-bangladesh-sheikh-hasina-return-11081416.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T07:33:47+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-28-2026-12-43423a932fbd6b16454d833dc049b5f4-1200x800.jpg",
+      "summary": "बांग्लादेश ने 31 दिसंबर तक भारत से आने वाली मालगाड़ियों पर रोक लगा दी। खाली डिब्बे और इंजनों को भी प्रवेश नहीं दिया जा रहा। यह कदम शेख हसीना की संभावित वापसी से पहले उठाया गया। Bangladesh-India Relations: शेख हसीना की संभावित वापसी से पहले बांग्लादेश ने भारत से रेल संपर्क पर सख्ती बढ़ा दी है. पश्चिम बंगाल के गेदे और बांग्लादेश के दर्शना के बीच मालगाड़ियों की आवाजाही 31 दिसंबर तक रोक दी गई है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बांग्लादेश ने भारत से आने वाली मालगाड़ियों पर लगाई रोक, खाली डिब्बे और इंजन को भी एंट्री नहीं, देश",
+          "summary": "बांग्लादेश ने 31 दिसंबर तक भारत से आने वाली मालगाड़ियों पर रोक लगा दी। खाली डिब्बे और इंजनों को भी प्रवेश नहीं दिया जा रहा। यह कदम शेख हसीना की संभावित वापसी से पहले उठाया गया। Bangladesh-India Relations: शेख हसीना की संभावित वापसी से पहले बांग्लादेश ने भारत से रेल संपर्क पर सख्ती बढ़ा दी है. पश्चिम बंगाल के गेदे और बांग्लादेश के दर्शना के बीच मालगाड़ियों की आवाजाही 31 दिसंबर तक रोक दी गई है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "IBM कंसल्टिंग में वीजा स्पॉन्सरशिप बंद: 31 दिसंबर तक अमेरिका से बाहर शिफ्ट हों या नौकरी छोड़ें",
+      "url": "https://www.patrika.com/world-news/ibm-h1b-visa-sponsorship-indian-employees-december-31-21294352",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-24T07:07:06+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/IBM-Consulting-layoffs.webp",
+      "summary": "IBM ने अपने कंसल्टिंग डिविजन में अमेरिकी वर्क वीजा और ग्रीन कार्ड स्पॉन्सरशिप बंद कर दी है। प्रभावित कर्मचारियों को 31 दिसंबर तक अमेरिका से बाहर शिफ्ट होना होगा। वरना उन्हें नौकरी छोड़नी होगी। IBM Visa Sponsorship: अमेरिका में सालों से करियर बना रहे कई भारतीय पेशेवरों के सामने अचानक बड़ा संकट खड़ा हो गया है। दिग्गज टेक कंपनी IBM ने अपने कंसल्टिंग डिविजन की ज्यादातर भूमिकाओं के लिए अमेरिकी वर्क वीजा और ग्रीन कार्ड स्पॉन्सरशिप बंद करने का फैसला किया है।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "IBM कंसल्टिंग में वीजा स्पॉन्सरशिप बंद: 31 दिसंबर तक अमेरिका से बाहर शिफ्ट हों या नौकरी छोड़ें",
+          "summary": "IBM ने अपने कंसल्टिंग डिविजन में अमेरिकी वर्क वीजा और ग्रीन कार्ड स्पॉन्सरशिप बंद कर दी है। प्रभावित कर्मचारियों को 31 दिसंबर तक अमेरिका से बाहर शिफ्ट होना होगा। वरना उन्हें नौकरी छोड़नी होगी। IBM Visa Sponsorship: अमेरिका में सालों से करियर बना रहे कई भारतीय पेशेवरों के सामने अचानक बड़ा संकट खड़ा हो गया है। दिग्गज टेक कंपनी IBM ने अपने कंसल्टिंग डिविजन की ज्यादातर भूमिकाओं के लिए अमेरिकी वर्क वीजा और ग्रीन कार्ड स्पॉन्सरशिप बंद करने का फैसला किया है।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "जापान की नई सैन्य नीति से भड़का उत्तर कोरिया, 24 घंटे में दो बार दी वार्निंग, अंजाम भुगतने की धमकी",
+      "url": "https://hindi.news18.com/world/rest-of-world-north-korea-second-warning-japan-24-hours-military-expansion-us-support-new-security-policy-nuclear-submarines-11081672.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T06:55:32+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/11/kim-jong-north-korea-2026-11-64ff3db2cbb40dddf477b5519e5d7649-1200x800.jpg",
+      "summary": "उत्तर कोरिया ने 24 घंटे में दूसरी बार जापान को सैन्य विस्तार पर चेतावनी दी। प्योंगयांग का आरोप है कि टोक्यो अमेरिका के समर्थन से अपनी सैन्य क्षमता बढ़ा रहा है। जापान ने हाल ही में अपनी सुरक्षा नीतियों में बदलाव किए हैं। उत्तर कोरिया ने 24 घंटे के भीतर दूसरी बार जापान को सैन्य विस्तार के मुद्दे पर चेतावनी दी है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जापान की नई सैन्य नीति से भड़का उत्तर कोरिया, 24 घंटे में दो बार दी वार्निंग, अंजाम भुगतने की धमकी",
+          "summary": "उत्तर कोरिया ने 24 घंटे में दूसरी बार जापान को सैन्य विस्तार पर चेतावनी दी। प्योंगयांग का आरोप है कि टोक्यो अमेरिका के समर्थन से अपनी सैन्य क्षमता बढ़ा रहा है। जापान ने हाल ही में अपनी सुरक्षा नीतियों में बदलाव किए हैं। उत्तर कोरिया ने 24 घंटे के भीतर दूसरी बार जापान को सैन्य विस्तार के मुद्दे पर चेतावनी दी है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "जापान को फिर उत्तर कोरिया की धमकी: 24 घंटे में दूसरी बार दिखाए आक्रामक तेवर, सैन्य विस्तार पर दी",
+      "url": "https://www.amarujala.com/world/north-korea-warns-japan-again-second-threat-in-24-hours-over-military-expansion-issues-strong-warning-2026-12-24",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-24T06:42:04+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/utatara-karaya-na-japana-ka-fara-cataya_843d7bc9a5a1f6838baf583911b342b2.jpeg?w=1200&dpr=1.0",
+      "summary": "उत्तर कोरिया ने जापान को 24 घंटे में दूसरी बार चेतावनी दी है। सैन्य विस्तार के खिलाफ यह आक्रामक रुख अपनाया गया है। जापान को फिर उत्तर कोरिया की धमकी: 24 घंटे में दूसरी बार दिखाए आक्रामक तेवर, सैन्य विस्तार पर दी चेतावनी।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जापान को फिर उत्तर कोरिया की धमकी: 24 घंटे में दूसरी बार दिखाए आक्रामक तेवर, सैन्य विस्तार पर दी",
+          "summary": "उत्तर कोरिया ने जापान को 24 घंटे में दूसरी बार चेतावनी दी है। सैन्य विस्तार के खिलाफ यह आक्रामक रुख अपनाया गया है। जापान को फिर उत्तर कोरिया की धमकी: 24 घंटे में दूसरी बार दिखाए आक्रामक तेवर, सैन्य विस्तार पर दी चेतावनी।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "बांग्लादेश में सुबह-सुबह कांपी धरती, 5.3 तीव्रता का भूकंप, भारत के असम-मेघालय तक लगे झटके",
+      "url": "https://hindi.news18.com/world/south-asia-bangladesh-earthquake-5-1-magnitude-tremors-india-assam-meghalaya-dhaka-epicentre-aaj-bhukamp-aaya-11081598.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T06:34:19+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/earthquake-8-2026-12-a9d91bc0679855096e19d6b333b351df-1200x800.jpg",
+      "summary": "बांग्लादेश के नेतृकोना जिले में 5.1 तीव्रता का भूकंप आया। झटके भारत के असम और मेघालय में भी महसूस हुए। बांग्लादेश में गुरुवार सुबह 5.1 तीव्रता का भूकंप आया. इसका केंद्र नेतृकोना जिले के पूर्वधला इलाके में था, जो राजधानी ढाका से करीब 129 किलोमीटर दूर है. भूकंप के झटके भारत तक महसूस किए गए. असम और मेघालय में धरती कांपी.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बांग्लादेश में सुबह-सुबह कांपी धरती, 5.3 तीव्रता का भूकंप, भारत के असम-मेघालय तक लगे झटके",
+          "summary": "बांग्लादेश के नेतृकोना जिले में 5.1 तीव्रता का भूकंप आया। झटके भारत के असम और मेघालय में भी महसूस हुए। बांग्लादेश में गुरुवार सुबह 5.1 तीव्रता का भूकंप आया. इसका केंद्र नेतृकोना जिले के पूर्वधला इलाके में था, जो राजधानी ढाका से करीब 129 किलोमीटर दूर है. भूकंप के झटके भारत तक महसूस किए गए. असम और मेघालय में धरती कांपी.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "बांग्लादेश में 5.1 तीव्रता का भूकंप, मेघालय से असम तक महसूस हुए झटके",
+      "url": "https://www.patrika.com/world-news/bangladesh-earthquake-today-5-1-magnitude-21294106",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-24T06:18:26+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Bangladesh-earthquake.webp",
+      "summary": "बांग्लादेश में 24 दिसंबर को 5.1 तीव्रता का भूकंप आया। मेघालय और असम में भी झटके महसूस किए गए। Bangladesh Earthquake Today: बांग्लादेश में गुरुवार, 24 दिसंबर की सुबह आए भूकंप का असर सीमा पार भारत तक पहुंचा। मेघालय और असम में भी लोगों ने धरती हिलती महसूस की। नेशनल सेंटर फॉर सीस्मोलॉजी (NCS) ने इसकी तीव्रता 5.1 और गहराई 8 किलोमीटर बताई है।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बांग्लादेश में 5.1 तीव्रता का भूकंप, मेघालय से असम तक महसूस हुए झटके",
+          "summary": "बांग्लादेश में 24 दिसंबर को 5.1 तीव्रता का भूकंप आया। मेघालय और असम में भी झटके महसूस किए गए। Bangladesh Earthquake Today: बांग्लादेश में गुरुवार, 24 दिसंबर की सुबह आए भूकंप का असर सीमा पार भारत तक पहुंचा। मेघालय और असम में भी लोगों ने धरती हिलती महसूस की। नेशनल सेंटर फॉर सीस्मोलॉजी (NCS) ने इसकी तीव्रता 5.1 और गहराई 8 किलोमीटर बताई है।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "ट्रंप ने एअर इंडिया को दी बधाई: बोइंग विमान खरीदने पर जताया आभार, मुंबई-न्यूयॉर्क की उड़ानों में",
+      "url": "https://www.amarujala.com/world/donald-trump-congratulates-air-india-on-boeing-aircraft-purchase-what-will-change-on-mumbai-new-york-flights-2026-12-24",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-24T05:26:41+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/09/air-india_35e2f20ac888aa61c430d49df7f23df2.gif?w=1200&dpr=1.0",
+      "summary": "ट्रंप ने एअर इंडिया को बोइंग विमान खरीदने पर बधाई दी। मुंबई-न्यूयॉर्क उड़ानों में बदलाव की संभावना बनी है। ट्रंप ने एअर इंडिया को दी बधाई: बोइंग विमान खरीदने पर जताया आभार, मुंबई-न्यूयॉर्क की उड़ानों में क्या बदलेगा?",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ट्रंप ने एअर इंडिया को दी बधाई: बोइंग विमान खरीदने पर जताया आभार, मुंबई-न्यूयॉर्क की उड़ानों में",
+          "summary": "ट्रंप ने एअर इंडिया को बोइंग विमान खरीदने पर बधाई दी। मुंबई-न्यूयॉर्क उड़ानों में बदलाव की संभावना बनी है। ट्रंप ने एअर इंडिया को दी बधाई: बोइंग विमान खरीदने पर जताया आभार, मुंबई-न्यूयॉर्क की उड़ानों में क्या बदलेगा?",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "11 तेल टैंकर 2 दिन में तबाह, होर्मुज में ईरानी माइंस बनीं आफत, सऊदी में भी हूतियों का जोरदार हमला",
+      "url": "https://hindi.news18.com/world/middle-east-strait-of-hormuz-11-oil-tankers-naval-mines-iran-claim-houthi-attacks-saudi-arabia-riyadh-power-plant-11081223.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T04:59:47+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/hormuz-20-2026-12-795b69729e1680c6896996e9b3fc48b1-1200x800.jpg",
+      "summary": "होर्मुज में दो दिनों में 11 तेल टैंकर बारूदी सुरंगों से टकराए। हूतियों ने सऊदी अरब के ऊर्जा संयंत्रों पर हमले का दावा किया। पश्चिम एशिया में संघर्ष के बीच समुद्री और ऊर्जा ठिकानों पर हमलों का खतरा बढ़ गया है. ईरान ने दावा किया है कि होर्मुज जलडमरूमध्य के आसपास दो दिनों में 11 जहाज बारूदी सुरंगों से टकराकर आग की चपेट में आए.",
       "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "11 तेल टैंकर 2 दिन में तबाह, होर्मुज में ईरानी माइंस बनीं आफत, सऊदी में भी हूतियों का जोरदार हमला",
+          "summary": "होर्मुज में दो दिनों में 11 तेल टैंकर बारूदी सुरंगों से टकराए। हूतियों ने सऊदी अरब के ऊर्जा संयंत्रों पर हमले का दावा किया। पश्चिम एशिया में संघर्ष के बीच समुद्री और ऊर्जा ठिकानों पर हमलों का खतरा बढ़ गया है. ईरान ने दावा किया है कि होर्मुज जलडमरूमध्य के आसपास दो दिनों में 11 जहाज बारूदी सुरंगों से टकराकर आग की चपेट में आए.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "शेख हसीना की वापसी पर UN ने तोड़ी चुप्पी, कहा- भारत-बांग्लादेश अच्छे पड़ोसी की तरह सुलझाएं मुद्दा",
+      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-return-bangladesh-un-tarique-rahman-government-obstructing-return-son-sajeeb-wazed-india-11081084.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T04:26:23+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-12-2026-12-33e4de21b2c536244e4dd297afac720d-1200x800.jpg",
+      "summary": "संयुक्त राष्ट्र ने शेख हसीना की वापसी के विवाद पर भारत और बांग्लादेश से बातचीत की अपील की है। हसीना के बेटे ने तारिक रहमान सरकार पर वापसी रोकने का आरोप लगाया है। शेख हसीना की बांग्लादेश वापसी को लेकर विवाद बढ़ता जा रहा है. संयुक्त राष्ट्र ने भारत और बांग्लादेश से बातचीत के जरिए मामला सुलझाने की अपील की है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "शेख हसीना की वापसी पर UN ने तोड़ी चुप्पी, कहा- भारत-बांग्लादेश अच्छे पड़ोसी की तरह सुलझाएं मुद्दा",
+          "summary": "संयुक्त राष्ट्र ने शेख हसीना की वापसी के विवाद पर भारत और बांग्लादेश से बातचीत की अपील की है। हसीना के बेटे ने तारिक रहमान सरकार पर वापसी रोकने का आरोप लगाया है। शेख हसीना की बांग्लादेश वापसी को लेकर विवाद बढ़ता जा रहा है. संयुक्त राष्ट्र ने भारत और बांग्लादेश से बातचीत के जरिए मामला सुलझाने की अपील की है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "शेख हसीना के 300 नेताओं ने की कोलकाता में बैठक, बनाया हज़ारों समर्थक जुटाने का प्लान",
+      "url": "https://www.patrika.com/world-news/300-of-sheikh-hasina-party-leaders-held-meeting-in-kolkata-and-planned-to-mobilize-thousands-of-supporters-21293049",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-24T04:16:59+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-.webp",
+      "summary": "शेख हसीना की टीम ने 25 से 27 दिसंबर के बीच बांग्लादेश वापसी की संभावना जताई है। कोलकाता में हुई बैठक में समर्थक जुटाने की रणनीति तय की गई। बांग्लादेश (Bangladesh) की पूर्व पीएम शेख हसीना (Sheikh Hasina) अपने देश लौटने के लिए तैयार हैं। पूर्व बांग्लादेशी पीएम के अनुसार वह 25 दिसंबर से 27 दिसंबर के बीच किसी भी दिन अपने देश वापस जा सकती हैं।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "शेख हसीना के 300 नेताओं ने की कोलकाता में बैठक, बनाया हज़ारों समर्थक जुटाने का प्लान",
+          "summary": "शेख हसीना की टीम ने 25 से 27 दिसंबर के बीच बांग्लादेश वापसी की संभावना जताई है। कोलकाता में हुई बैठक में समर्थक जुटाने की रणनीति तय की गई। बांग्लादेश (Bangladesh) की पूर्व पीएम शेख हसीना (Sheikh Hasina) अपने देश लौटने के लिए तैयार हैं। पूर्व बांग्लादेशी पीएम के अनुसार वह 25 दिसंबर से 27 दिसंबर के बीच किसी भी दिन अपने देश वापस जा सकती हैं।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "776 Km² में फैला है दुनिया का सबसे बड़ा एयरपोर्ट, समा सकता है पूरा न्यूयॉर्क शहर, रॉयल टर्मिनल के",
+      "url": "https://hindi.news18.com/news/nation/world-largest-airport-king-fahd-international-airport-spans-776-km-new-york-royal-terminal-saudi-arabia-dammam-aviation-infrastructure-news-11081126.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-24T04:13:07+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Airport-2026-12-1810c79e7f334cc9c3744d7e7d25593b-1200x800.jpg",
+      "summary": "सऊदी अरब के दम्माम में बसा किंग फहद इंटरनेशनल एयरपोर्ट 776 वर्ग किलोमीटर में फैला है। इसका क्षेत्रफल न्यूयॉर्क शहर के जमीनी हिस्से के लगभग बराबर है। World's Largest Airport: दुनिया का सबसे बड़ा एयरपोर्ट इतना विशाल है कि इसका कुल क्षेत्रफल न्यूयॉर्क शहर के जमीन वाले हिस्से के लगभग बराबर है. सऊदी अरब के दम्माम में बना किंग फहद इंटरनेशनल एयरपोर्ट करीब 776 वर्ग किलोमीटर में फैला है.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "776 Km² में फैला है दुनिया का सबसे बड़ा एयरपोर्ट, समा सकता है पूरा न्यूयॉर्क शहर, रॉयल टर्मिनल के",
+          "summary": "सऊदी अरब के दम्माम में बसा किंग फहद इंटरनेशनल एयरपोर्ट 776 वर्ग किलोमीटर में फैला है। इसका क्षेत्रफल न्यूयॉर्क शहर के जमीनी हिस्से के लगभग बराबर है। World's Largest Airport: दुनिया का सबसे बड़ा एयरपोर्ट इतना विशाल है कि इसका कुल क्षेत्रफल न्यूयॉर्क शहर के जमीन वाले हिस्से के लगभग बराबर है. सऊदी अरब के दम्माम में बना किंग फहद इंटरनेशनल एयरपोर्ट करीब 776 वर्ग किलोमीटर में फैला है.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
     },
     {
       "title": "पुलिस ने दो घंटे पीछा कर गोली मारी, गाड़ी से टक्कर में 21 घायल; मंत्री क्या बोले?",
@@ -313,7 +637,7 @@
       "source": "Amar Ujala World",
       "sources": [],
       "published_at": "2026-12-24T03:49:29+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/05/11/bugdha-khabra_af450dd548718eca5aa7d1d9015a22fd.jpeg?w=1200&dpr=1.0",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/sakataka-tasavara_135ea6e95f304a269718048ab45bbb97.jpeg?w=1200&dpr=1.0",
       "summary": "सिंगापुर में भारतीय नागरिक की पुलिस के दो घंटे के पीछा के बाद गोली मारने से मौत हो गई। टक्कर में 21 लोग घायल हुए। मंत्री ने घटना पर प्रतिक्रिया दी। सिंगापुर में भारतीय की मौत: पुलिस ने दो घंटे पीछा कर गोली मारी, गाड़ी से टक्कर में 21 घायल; मंत्री क्या बोले?",
       "region": "Asia-Pacific",
       "language": "hi",
@@ -326,127 +650,37 @@
       }
     },
     {
-      "title": "एलओसी पर निगरानी होगी और सख्त: जैमिंग-फर्जी सिग्नल पहचानने वाले 36 ड्रोन खरीदेगी सेना, सामान छोड़ने",
-      "url": "https://www.amarujala.com/jammu/surveillance-along-loc-to-be-further-tightened-army-to-procure-36-drones-capable-of-jamming-and-detecting-fake-2026-12-24",
-      "source": "Amar Ujala Breaking",
+      "title": "भारतीय मूल के बस ड्राइवर ने सिंगापुर में 45 वाहनों को कुचला और 21 लोगों को किया घायल, पुलिस ने पीछा",
+      "url": "https://www.patrika.com/world-news/indian-origin-bus-driver-rammed-45-vehicles-and-injured-21-people-shot-dead-by-singapore-police-21292811",
+      "source": "Patrika (World)",
       "sources": [],
       "published_at": "2026-12-24T03:44:14+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/bharataya-sana-kharathaga-darana_a45da493fb64cca686ea4d726ecfd15b.jpeg?w=1200&dpr=1.0",
-      "summary": "भारतीय सेना एलओसी पर निगरानी के लिए 36 ड्रोन खरीदेगी। इनमें जैमिंग और फर्जी सिग्नल पहचानने की क्षमता होगी। ड्रोन में 4के कैमरा और 30 गुना जूम लगेगा। खरीदे जाने वाले ड्रोन में दिन और रात की सटीक निगरानी के लिए आधुनिक कैमरे लगे होंगे। इनमें आठ मेगापिक्सल का डे कैमरा होगा जो 4के गुणवत्ता में वीडियो रिकॉर्डिंग करेगा। दूर की वस्तुओं को देखने के लिए इसमें 30 गुना डिजिटल जूम की सुविधा होगी।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "एलओसी पर निगरानी होगी और सख्त: जैमिंग-फर्जी सिग्नल पहचानने वाले 36 ड्रोन खरीदेगी सेना, सामान छोड़ने",
-          "summary": "भारतीय सेना एलओसी पर निगरानी के लिए 36 ड्रोन खरीदेगी। इनमें जैमिंग और फर्जी सिग्नल पहचानने की क्षमता होगी। ड्रोन में 4के कैमरा और 30 गुना जूम लगेगा। खरीदे जाने वाले ड्रोन में दिन और रात की सटीक निगरानी के लिए आधुनिक कैमरे लगे होंगे। इनमें आठ मेगापिक्सल का डे कैमरा होगा जो 4के गुणवत्ता में वीडियो रिकॉर्डिंग करेगा। दूर की वस्तुओं को देखने के लिए इसमें 30 गुना डिजिटल जूम की सुविधा होगी।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "इंसानों से ज्यादा स्मार्ट हो रहा AI: इसकी ताकत तय करने के लिए एजेंसी चाहते हैं सैम ऑल्टमैन, क्या",
-      "url": "https://www.amarujala.com/technology/tech-diary/sam-altman-wants-new-us-agency-keep-powerful-ai-in-check-2026-12-24",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-24T03:40:51+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/sama-oiltamana-na-amaraka-sarakara-ka-thaya-naya-sajhava_63678a86852c6fc6b4f8a7e2c6d48692.jpeg",
-      "summary": "सैम ऑल्टमैन ने नई एजेंसी का प्रस्ताव रखा है। यह एजेंसी शक्तिशाली एआई लैब्स पर निगरानी रखेगी। सरकार एआई सुरक्षा पर ध्यान केंद्रित कर रही है। सैम ऑल्टमैन ने नई एजेंसी सुझाई। एआई सुरक्षा पर सरकार का ध्यान। एजेंसी शक्तिशाली एआई लैब्स पर रखेगी नजर। सीमाएं बढ़ाने के लिए सुरक्षा शर्तें जरूरी। इंसानों से ज्यादा स्मार्ट हो रहा AI: इसकी ताकत तय करने के लिए एजेंसी चाहते हैं सैम ऑल्टमैन, क्या।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "इंसानों से ज्यादा स्मार्ट हो रहा AI: इसकी ताकत तय करने के लिए एजेंसी चाहते हैं सैम ऑल्टमैन, क्या",
-          "summary": "सैम ऑल्टमैन ने नई एजेंसी का प्रस्ताव रखा है। यह एजेंसी शक्तिशाली एआई लैब्स पर निगरानी रखेगी। सरकार एआई सुरक्षा पर ध्यान केंद्रित कर रही है। सैम ऑल्टमैन ने नई एजेंसी सुझाई। एआई सुरक्षा पर सरकार का ध्यान। एजेंसी शक्तिशाली एआई लैब्स पर रखेगी नजर। सीमाएं बढ़ाने के लिए सुरक्षा शर्तें जरूरी। इंसानों से ज्यादा स्मार्ट हो रहा AI: इसकी ताकत तय करने के लिए एजेंसी चाहते हैं सैम ऑल्टमैन, क्या।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "'डूम्सडे' ने पार किया ग्रॉस 500 करोड़ का आंकड़ा, छठे दिन स्थिर रही 'ड्यून 3' की कमाई",
-      "url": "https://www.amarujala.com/entertainment/box-office-collection-avengers-doomsday-and-dune-part-3-earning-one-week-report-2026-12-24",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-24T03:40:36+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/22/evajarasa-damasada-dayana-3_fce0cc2b4fd1a95e87e6ee273f364590.jpeg?w=1200&dpr=1.0",
-      "summary": "हॉलीवुड फिल्म 'डूम्सडे' ने छठे दिन 500 करोड़ का ग्रॉस पार किया। 'ड्यून 3' की कमाई स्थिर रही। 'मातृभूमि' भी बॉक्स ऑफिस पर चल रही है। सिनेमाघरों में इन दिनों चार फिल्में लगी हुई है। हॉलीवुड मूवी 'डूम्सडे' सबसे ज्यादा बिजनेस कर रही है। वहीं, 'ड्यून 3' और 'मातृभूमि' कमाई के लिए संघर्ष कर रही हैं। 'डूम्सडे' ने पार किया ग्रॉस 500 करोड़ का आंकड़ा, छठे दिन स्थिर रही 'ड्यून 3' की कमाई।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'डूम्सडे' ने पार किया ग्रॉस 500 करोड़ का आंकड़ा, छठे दिन स्थिर रही 'ड्यून 3' की कमाई",
-          "summary": "हॉलीवुड फिल्म 'डूम्सडे' ने छठे दिन 500 करोड़ का ग्रॉस पार किया। 'ड्यून 3' की कमाई स्थिर रही। 'मातृभूमि' भी बॉक्स ऑफिस पर चल रही है। सिनेमाघरों में इन दिनों चार फिल्में लगी हुई है। हॉलीवुड मूवी 'डूम्सडे' सबसे ज्यादा बिजनेस कर रही है। वहीं, 'ड्यून 3' और 'मातृभूमि' कमाई के लिए संघर्ष कर रही हैं। 'डूम्सडे' ने पार किया ग्रॉस 500 करोड़ का आंकड़ा, छठे दिन स्थिर रही 'ड्यून 3' की कमाई।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "गोमती नगर रिवर फ्रंट पर संगम महोत्सव आज से, सांस्कृतिक कार्यक्रमों के साथ मस्ती करने-व्यंजन चखने का",
-      "url": "https://www.amarujala.com/lucknow/lucknow-sangam-mahotsav-begins-today-at-the-gomti-nagar-riverfront-features-cultural-programs-entertainme-2026-12-24",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-24T03:33:06+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/sagama-mahatasava-aaja-sa_aa9ad36d9398a0a13da923be8ab2f490.jpeg?w=1200&dpr=1.0",
-      "summary": "गोमती नगर रिवर फ्रंट पर अमर उजाला संगम महोत्सव आज शुरू हो रहा है। आयोजन दो दिन तक चलेगा। सांस्कृतिक कार्यक्रम और व्यंजन उपलब्ध होंगे। Amar Ujala Sangam: अमर उजाला का दो दिवसीय संगम महोत्सव आज से शुरू हो रहा है। गोमती नगर रिवर फ्रंट पर यह आयोजन सुबह से लेकर रात तक होंगे। गोमती नगर रिवर फ्रंट पर संगम महोत्सव आज से, सांस्कृतिक कार्यक्रमों के साथ मस्ती करने-व्यंजन चखने का।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "गोमती नगर रिवर फ्रंट पर संगम महोत्सव आज से, सांस्कृतिक कार्यक्रमों के साथ मस्ती करने-व्यंजन चखने का",
-          "summary": "गोमती नगर रिवर फ्रंट पर अमर उजाला संगम महोत्सव आज शुरू हो रहा है। आयोजन दो दिन तक चलेगा। सांस्कृतिक कार्यक्रम और व्यंजन उपलब्ध होंगे। Amar Ujala Sangam: अमर उजाला का दो दिवसीय संगम महोत्सव आज से शुरू हो रहा है। गोमती नगर रिवर फ्रंट पर यह आयोजन सुबह से लेकर रात तक होंगे। गोमती नगर रिवर फ्रंट पर संगम महोत्सव आज से, सांस्कृतिक कार्यक्रमों के साथ मस्ती करने-व्यंजन चखने का।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "विजिबिलिटी लगभग शून्य, 35 उड़ानें रद्द, 60+ ट्रेनें लेट; मौसम विभाग का रेड अलर्ट",
-      "url": "https://www.amarujala.com/india-news/dense-fog-disrupts-delhi-ncr-many-flights-cancelled-trains-delayed-cold-intensifies-amid-red-alert-2026-12-24",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-24T03:32:53+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/kahara-ka-kahara_59e330a003a9efe9e55e25b280163637.gif?w=1200&dpr=1.0",
-      "summary": "दिल्ली-एनसीआर में घने कोहरे ने 35 उड़ानें रद्द कर दीं। 67 से अधिक ट्रेनें देरी से चलें। मौसम विभाग ने रेड अलर्ट जारी किया है। दिल्ली-एनसीआर में घने कोहरे का कहर: 35 उड़ानें रद्द, 67 से ज्यादा ट्रेनें लेट; रेड अलर्ट के बीच बढ़ी ठिठुरन। विजिबिलिटी लगभग शून्य, 35 उड़ानें रद्द, 60+ ट्रेनें लेट; मौसम विभाग का रेड अलर्ट।",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/singapore-bus-chase.webp",
+      "summary": "सिंगापुर में एक बस ड्राइवर ने एक्सप्रेसवे पर 45 वाहनों को टक्कर मारी। 21 लोग घायल हुए। पुलिस ने उसे गोली मारी, जिससे वह अस्पताल में मर गया। सिंगापुर (Singapore) में एक हैरान करने वाला मामला सामने आया है। बुधवार की शाम को एक बस ड्राइवर ने एक्सप्रेसवे पर खतरनाक ड्राइविंग की, जिससे सड़क पर हड़कंप मच गया। उसकी खतरनाक ड्राइविंग की वजह से 45 वाहन क्षतिग्रस्त हुए और 21 लोग घायल हो गए।",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "विजिबिलिटी लगभग शून्य, 35 उड़ानें रद्द, 60+ ट्रेनें लेट; मौसम विभाग का रेड अलर्ट",
-          "summary": "दिल्ली-एनसीआर में घने कोहरे ने 35 उड़ानें रद्द कर दीं। 67 से अधिक ट्रेनें देरी से चलें। मौसम विभाग ने रेड अलर्ट जारी किया है। दिल्ली-एनसीआर में घने कोहरे का कहर: 35 उड़ानें रद्द, 67 से ज्यादा ट्रेनें लेट; रेड अलर्ट के बीच बढ़ी ठिठुरन। विजिबिलिटी लगभग शून्य, 35 उड़ानें रद्द, 60+ ट्रेनें लेट; मौसम विभाग का रेड अलर्ट।",
+          "title": "भारतीय मूल के बस ड्राइवर ने सिंगापुर में 45 वाहनों को कुचला और 21 लोगों को किया घायल, पुलिस ने पीछा",
+          "summary": "सिंगापुर में एक बस ड्राइवर ने एक्सप्रेसवे पर 45 वाहनों को टक्कर मारी। 21 लोग घायल हुए। पुलिस ने उसे गोली मारी, जिससे वह अस्पताल में मर गया। सिंगापुर (Singapore) में एक हैरान करने वाला मामला सामने आया है। बुधवार की शाम को एक बस ड्राइवर ने एक्सप्रेसवे पर खतरनाक ड्राइविंग की, जिससे सड़क पर हड़कंप मच गया। उसकी खतरनाक ड्राइविंग की वजह से 45 वाहन क्षतिग्रस्त हुए और 21 लोग घायल हो गए।",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "आईबीपीएस क्लर्क भर्ती की नई लिस्ट जारी, यूपी समेत इन राज्यों में सबसे ज्यादा पद; यहां देखें पूरा",
-      "url": "https://www.amarujala.com/jobs/ibps-clerk-vacancy-2026-increased-to-14353-state-wise-and-bank-wise-list-released-2026-12-24",
-      "source": "Amar Ujala National",
+      "title": "भारत के ड्रोन पर फायरिंग कर वापस भेजा- शेख हसीना की वापसी से पहले बांग्लादेश का दावा",
+      "url": "https://www.patrika.com/world-news/bangladesh-claims-bgb-fired-at-indian-drone-ahead-of-sheikh-hasinas-return-21292579",
+      "source": "Patrika (World)",
       "sources": [],
-      "published_at": "2026-12-24T03:32:00+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/aaiibpaesa-kalraka-bharata-2026_169734e663352a68945c8155a2274656.jpeg?w=1200&dpr=1.0",
-      "summary": "आईबीपीएस ने क्लर्क भर्ती 2026 के पदों की संख्या 14,353 कर दी है। 23 दिसंबर को जारी सूची में उत्तर प्रदेश के लिए 2,299 पद निर्धारित हैं। आईबीपीएस ने क्लर्क भर्ती 2026 के तहत पदों की संख्या बढ़ाकर 14,353 कर दी है। 23 दिसंबर को जारी नई सूची में सभी राज्यों और बैंकों के लिए संशोधित रिक्तियां दी गई हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आईबीपीएस क्लर्क भर्ती की नई लिस्ट जारी, यूपी समेत इन राज्यों में सबसे ज्यादा पद; यहां देखें पूरा",
-          "summary": "आईबीपीएस ने क्लर्क भर्ती 2026 के पदों की संख्या 14,353 कर दी है। 23 दिसंबर को जारी सूची में उत्तर प्रदेश के लिए 2,299 पद निर्धारित हैं। आईबीपीएस ने क्लर्क भर्ती 2026 के तहत पदों की संख्या बढ़ाकर 14,353 कर दी है। 23 दिसंबर को जारी नई सूची में सभी राज्यों और बैंकों के लिए संशोधित रिक्तियां दी गई हैं।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "मॉर्निंग शो देखने मुंबई के गेयटी थिएटर में उमड़े शाहरुख खान के फैंस, दिखी उत्सव जैसी उमंग",
-      "url": "https://www.amarujala.com/entertainment/crowd-of-shah-rukh-khan-fans-at-iconic-gaiety-galaxy-theatre-to-catch-king-movie-first-morning-shows-2026-12-24",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-24T03:25:13+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/kaga-ka-le-karaja-hae-fasa_f6bae9cff96871a5ed3c06bd23a81f4b.jpeg?w=1200&dpr=1.0",
-      "summary": "शाहरुख खान की फिल्म 'किंग' 24 दिसंबर को रिलीज हुई। मुंबई के गेयटी थिएटर में सुबह के शो के लिए दर्शकों की भीड़ उमड़ी। अभिनेता शाहरुख खान की फिल्म 'किंग' ने आज 24 दिसंबर को दस्तक दे दी है। दर्शकों के बीच फिल्म का जबर्दस्त उत्साह देखने को मिल रही है। सुबह जल्दी का शो देखने के लिए किंग खान के फैंस मुंबई के आइकॉनिक गेयटी थिएटर में जुटे।",
+      "published_at": "2026-12-24T03:28:00+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Border-Guard-Bangladesh.webp",
+      "summary": "बांग्लादेश ने दावा किया कि उसकी सीमा सुरक्षा बल ने भारतीय ड्रोन पर फायरिंग की। घटना मेहरपुर जिले में सीमा से सटे इलाके में हुई। ड्रोन वापस भारतीय क्षेत्र में चला गया। India Bangladesh Border Drone Firing: बांग्लादेश के बॉर्डर गार्ड (BGB) के जवानों ने बुधवार रात भारतीय ड्रोन दिखाई देने पर उस पर फायरिंग की। इसके बाद ड्रोन वापस भारतीय क्षेत्र की ओर चला गया।",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "मॉर्निंग शो देखने मुंबई के गेयटी थिएटर में उमड़े शाहरुख खान के फैंस, दिखी उत्सव जैसी उमंग",
-          "summary": "शाहरुख खान की फिल्म 'किंग' 24 दिसंबर को रिलीज हुई। मुंबई के गेयटी थिएटर में सुबह के शो के लिए दर्शकों की भीड़ उमड़ी। अभिनेता शाहरुख खान की फिल्म 'किंग' ने आज 24 दिसंबर को दस्तक दे दी है। दर्शकों के बीच फिल्म का जबर्दस्त उत्साह देखने को मिल रही है। सुबह जल्दी का शो देखने के लिए किंग खान के फैंस मुंबई के आइकॉनिक गेयटी थिएटर में जुटे।",
+          "title": "भारत के ड्रोन पर फायरिंग कर वापस भेजा- शेख हसीना की वापसी से पहले बांग्लादेश का दावा",
+          "summary": "बांग्लादेश ने दावा किया कि उसकी सीमा सुरक्षा बल ने भारतीय ड्रोन पर फायरिंग की। घटना मेहरपुर जिले में सीमा से सटे इलाके में हुई। ड्रोन वापस भारतीय क्षेत्र में चला गया। India Bangladesh Border Drone Firing: बांग्लादेश के बॉर्डर गार्ड (BGB) के जवानों ने बुधवार रात भारतीय ड्रोन दिखाई देने पर उस पर फायरिंग की। इसके बाद ड्रोन वापस भारतीय क्षेत्र की ओर चला गया।",
           "region": "एशिया-प्रशांत"
         }
       }
@@ -472,17 +706,17 @@
     {
       "title": "डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना.., सीजफायर के बाद भी क्यों नहीं थम रही गाजा",
       "url": "https://www.amarujala.com/world/donald-trump-blunt-message-to-hamas-lay-down-your-arms-why-does-violence-in-gaza-persist-even-after-ceasefire-2026-12-24",
-      "source": "Amar Ujala Breaking",
+      "source": "Amar Ujala World",
       "sources": [],
       "published_at": "2026-12-24T03:10:41+00:00",
       "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/danalda-tarapa-amaraka-rashhatarapata_35b1857ec45c36570da2a85065d30a91.jpeg?w=1200&dpr=1.0",
-      "summary": "डोनाल्ड ट्रंप ने हमास से हथियार डालने की मांग की। सीजफायर के बावजूद गाजा में हिंसा जारी है। ट्रंप ने इस स्थिति पर सवाल उठाया। डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना., सीजफायर के बाद भी क्यों नहीं थम रही गाजा।",
+      "summary": "डोनाल्ड ट्रंप ने हमास से हथियार डालने की मांग की। सीजफायर के बावजूद गाजा में हिंसा जारी है। ट्रंप ने इस स्थिति पर सवाल उठाया। डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना., सीजफायर के बाद भी क्यों नहीं थम रही गाजा। डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना., सीजफायर के बाद भी क्यों नहीं थम रही गाजा।",
       "region": "Middle East & Africa",
       "language": "hi",
       "translations": {
         "hi": {
           "title": "डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना.., सीजफायर के बाद भी क्यों नहीं थम रही गाजा",
-          "summary": "डोनाल्ड ट्रंप ने हमास से हथियार डालने की मांग की। सीजफायर के बावजूद गाजा में हिंसा जारी है। ट्रंप ने इस स्थिति पर सवाल उठाया। डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना., सीजफायर के बाद भी क्यों नहीं थम रही गाजा।",
+          "summary": "डोनाल्ड ट्रंप ने हमास से हथियार डालने की मांग की। सीजफायर के बावजूद गाजा में हिंसा जारी है। ट्रंप ने इस स्थिति पर सवाल उठाया। डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना., सीजफायर के बाद भी क्यों नहीं थम रही गाजा। डोनाल्ड ट्रंप की हमास को दो टूक: कहा- हथियार डालो वरना., सीजफायर के बाद भी क्यों नहीं थम रही गाजा।",
           "region": "मध्य पूर्व और अफ्रीका"
         }
       }
@@ -506,24 +740,6 @@
       }
     },
     {
-      "title": "चीन ने किया न्यूक्लियर टेस्ट, अंतरिक्ष यात्रियों ने गलती से खींच ली फोटो, 100000 किमी दूर तक दिखी",
-      "url": "https://hindi.news18.com/world/america-nasa-apollo-8-1968-photographs-china-hydrogen-bomb-nuclear-test-mysterious-flash-ai-discovery-58-years-later-11080817.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-24T03:08:44+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/nasa-nuclear-2026-12-cf6f8c205f3a1ea5b4b222cea23c6264-1200x800.jpg",
-      "summary": "नासा की अपोलो-8 तस्वीरों में चीन के हाइड्रोजन बम परीक्षण की रोशनी मिली है। यह घटना 27 दिसंबर 1968 की है। AI ने तीन तस्वीरों में चमक की पहचान की। वैज्ञानिकों ने इसे दिलचस्प बताया, पर पुष्टि बाकी है। Nuclear Test Visible From Space: नासा के अपोलो-8 मिशन की 58 साल पुरानी तस्वीरों में एक रहस्यमयी चमक मिली है. माना जा रहा है कि यह 27 दिसंबर 1968 को चीन के हाइड्रोजन बम परीक्षण के धमाके की रोशनी हो सकती है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "चीन ने किया न्यूक्लियर टेस्ट, अंतरिक्ष यात्रियों ने गलती से खींच ली फोटो, 100000 किमी दूर तक दिखी",
-          "summary": "नासा की अपोलो-8 तस्वीरों में चीन के हाइड्रोजन बम परीक्षण की रोशनी मिली है। यह घटना 27 दिसंबर 1968 की है। AI ने तीन तस्वीरों में चमक की पहचान की। वैज्ञानिकों ने इसे दिलचस्प बताया, पर पुष्टि बाकी है। Nuclear Test Visible From Space: नासा के अपोलो-8 मिशन की 58 साल पुरानी तस्वीरों में एक रहस्यमयी चमक मिली है. माना जा रहा है कि यह 27 दिसंबर 1968 को चीन के हाइड्रोजन बम परीक्षण के धमाके की रोशनी हो सकती है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
       "title": "बोइंग विमान खरीदने के लिए डोनाल्ड ट्रंप ने भारत को दिया धन्यवाद, मुंबई-न्यूयॉर्क रूट पर भरेंगे उड़ान",
       "url": "https://www.patrika.com/world-news/donald-trump-thanks-india-for-buying-boeing-aircraft-21291998",
       "source": "Patrika (World)",
@@ -537,222 +753,6 @@
         "hi": {
           "title": "बोइंग विमान खरीदने के लिए डोनाल्ड ट्रंप ने भारत को दिया धन्यवाद, मुंबई-न्यूयॉर्क रूट पर भरेंगे उड़ान",
           "summary": "भारत और अमेरिका के बीच अंतरिम ट्रेड डील पर हस्ताक्षर हुए हैं। पीएम मोदी और ट्रंप ने G20 शिखर सम्मेलन में समझौता किया। भारत बोइंग विमान खरीदेगा। मुंबई-न्यूयॉर्क रूट पर उड़ानें शुरू होंगी। जी20 शिखर सम्मेलन (G20 Summit) के दौरान भारतीय प्रधानमंत्री नरेंद्र मोदी (Prime Minister Narendra Modi) और अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप (Donald Trump) ने इस डील पर मुहर लगा दी।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "रेको दिक के भरोसे क्‍यों बैठा था पाकिस्‍तान, कंगाली के सुरंग से निकलने का रास्‍ता क्‍यों हुआ बंद?",
-      "url": "https://hindi.news18.com/news/knowledge/reko-diq-attack-destroy-pakistan-dream-frustrated-asim-munir-target-afghanistan-deep-economic-crisis-kishore-ajwani-sa-baat-ki-ek-baat-11080832.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-24T02:56:31+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/reko-diq-2026-12-65df15bef98670b0aff80109981acb83-1200x800.jpg",
-      "summary": "पाकिस्तान रेको दिक में सोने और तांबे की खनन पर निर्भर था। बलूच लड़ाकों ने खनन प्रोजेक्ट को बाधित कर दिया। इससे आसिम मुनीर ने अफगानिस्तान पर हमला किया। देश की आर्थिक स्थिति और बिगड़ गई है। सौ बात की एक बात: पाकिस्‍तान दशकों से कंगाली के भंवर में फंसा हुआ है. कभी IMF तो कभी वर्ल्‍ड बैंक, पड़ोसी देश हर बार कटोरा लेकर कर्ज मांगने पहुंच जाता है.",
-      "region": "Global / Multilateral",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "रेको दिक के भरोसे क्‍यों बैठा था पाकिस्‍तान, कंगाली के सुरंग से निकलने का रास्‍ता क्‍यों हुआ बंद?",
-          "summary": "पाकिस्तान रेको दिक में सोने और तांबे की खनन पर निर्भर था। बलूच लड़ाकों ने खनन प्रोजेक्ट को बाधित कर दिया। इससे आसिम मुनीर ने अफगानिस्तान पर हमला किया। देश की आर्थिक स्थिति और बिगड़ गई है। सौ बात की एक बात: पाकिस्‍तान दशकों से कंगाली के भंवर में फंसा हुआ है. कभी IMF तो कभी वर्ल्‍ड बैंक, पड़ोसी देश हर बार कटोरा लेकर कर्ज मांगने पहुंच जाता है.",
-          "region": "वैश्विक / बहुपक्षीय"
-        }
-      }
-    },
-    {
-      "title": "11 हजार भारतीयों को देश छोड़ने का नोटिस, तय समय से ज्यादा रुकने वालों पर क्या होगी कार्रवाई?",
-      "url": "https://www.amarujala.com/world/canada-tightens-immigration-rules-11000-indians-face-removal-what-action-will-be-taken-against-overstayers-2026-12-24",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-24T02:52:20+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/kanada-ma-bharataya-ka-mashakal-bugdhha_1a1440576d6dc7dc3da4564c66d88cb0.jpeg?w=1200&dpr=1.0",
-      "summary": "कनाडा ने 11 हजार भारतीय नागरिकों को देश छोड़ने का नोटिस भेजा है। ये लोग तय समय से ज्यादा रहे हैं। प्रशासन ने कानूनी कार्रवाई की चेतावनी दी है। वीजा नियमों का पालन करना अनिवार्य है। कनाडा में सख्ती: 11 हजार भारतीयों को देश छोड़ने का नोटिस, तय समय से ज्यादा रुकने वालों पर क्या होगी कार्रवाई?",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "11 हजार भारतीयों को देश छोड़ने का नोटिस, तय समय से ज्यादा रुकने वालों पर क्या होगी कार्रवाई?",
-          "summary": "कनाडा ने 11 हजार भारतीय नागरिकों को देश छोड़ने का नोटिस भेजा है। ये लोग तय समय से ज्यादा रहे हैं। प्रशासन ने कानूनी कार्रवाई की चेतावनी दी है। वीजा नियमों का पालन करना अनिवार्य है। कनाडा में सख्ती: 11 हजार भारतीयों को देश छोड़ने का नोटिस, तय समय से ज्यादा रुकने वालों पर क्या होगी कार्रवाई?",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "समस्तीपुर के बथुआ आम और भागलपुर के मालभोग चावल को मिला जीआई टैग, अब तक कितने उत्पादों को मिली यह",
-      "url": "https://www.amarujala.com/bihar/patna/gi-tag-boost-for-bihar-s-agricultural-heritage-bathua-mango-and-malbhog-rice-get-recognition-2026-12-24",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-24T02:45:16+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/bihar-news_d38b8d3f9f544f4f5f01a7529b53ee6c.jpeg?w=1200&dpr=1.0",
-      "summary": "समस्तीपुर के बथुआ आम और भागलपुर के मालभोग धान को जीआई टैग मिला है। यह पहचान बिहार की कृषि उत्पादों की विरासत को मजबूत करती है। अब इन उत्पादों की पहचान राष्ट्रीय स्तर पर होगी। बिहार की कृषि विरासत में दो नए नाम जुड़ गए हैं। समस्तीपुर का बथुआ आम और भागलपुर का मालभोग धान अब जीआई टैग से पहचाने जाएंगे।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "समस्तीपुर के बथुआ आम और भागलपुर के मालभोग चावल को मिला जीआई टैग, अब तक कितने उत्पादों को मिली यह",
-          "summary": "समस्तीपुर के बथुआ आम और भागलपुर के मालभोग धान को जीआई टैग मिला है। यह पहचान बिहार की कृषि उत्पादों की विरासत को मजबूत करती है। अब इन उत्पादों की पहचान राष्ट्रीय स्तर पर होगी। बिहार की कृषि विरासत में दो नए नाम जुड़ गए हैं। समस्तीपुर का बथुआ आम और भागलपुर का मालभोग धान अब जीआई टैग से पहचाने जाएंगे।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "कब आएगी 25वीं किस्त और कौन से काम करवाने हैं जरूरी? जान लें वरना अटक सकते हैं 2000 रुपये",
-      "url": "https://www.amarujala.com/photo-gallery/utility/pm-kisan-25th-installment-when-will-farmers-get-2000-rupees-complete-these-important-tasks-2026-12-24",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-24T02:44:46+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/aapaka-khata-ma-kab-aaega-25va-kasata_4e4f6b134e5912fc68107358b225a121.jpeg?w=1200&dpr=1.0",
-      "summary": "पीएम किसान योजना की 25वीं किस्त में 2000 रुपये दिए जाएंगे। किसानों को ई-केवाईसी, जमीन सत्यापन और आधार लिंकिंग पूरा करनी होगी। इन प्रक्रियाओं में देरी होने पर भुगतान रुक सकता है। पीएम किसान योजना की 25वीं किस्त का इंतजार कर रहे किसानों के खाते में अगली किस्त के तहत 2000 रुपये भेजे जाने हैं हालांकि, किस्त पाने के लिए किसानों को ई-केवाईसी, जमीन का सत्यापन और आधार लिंकिंग काम पूरा करके रखना होगा।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कब आएगी 25वीं किस्त और कौन से काम करवाने हैं जरूरी? जान लें वरना अटक सकते हैं 2000 रुपये",
-          "summary": "पीएम किसान योजना की 25वीं किस्त में 2000 रुपये दिए जाएंगे। किसानों को ई-केवाईसी, जमीन सत्यापन और आधार लिंकिंग पूरा करनी होगी। इन प्रक्रियाओं में देरी होने पर भुगतान रुक सकता है। पीएम किसान योजना की 25वीं किस्त का इंतजार कर रहे किसानों के खाते में अगली किस्त के तहत 2000 रुपये भेजे जाने हैं हालांकि, किस्त पाने के लिए किसानों को ई-केवाईसी, जमीन का सत्यापन और आधार लिंकिंग काम पूरा करके रखना होगा।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "शेख हसीना का नया ऑडियो क्लिप जारी, भारत-बांग्लादेश सीमा के पास प्रमुख स्थानों पर इकट्ठा होने की",
-      "url": "https://www.patrika.com/world-news/sheikh-hasina-return-bangladesh-26-december-benapole-petrapole-21292206",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-24T02:40:02+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-2.webp",
-      "summary": "शेख हसीना 26 दिसंबर को बेनापोल सीमा से बांग्लादेश लौट रही हैं। उनके सहयोगी ने सड़क मार्ग से वापसी की पुष्टि की है। पार्टी ने उनके स्वागत की तैयारी शुरू कर दी है। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना शनिवार, 26 दिसंबर को भारत से अपने देश लौटने की योजना बना रही हैं। उनके सहयोगी अबू ओबैदा अरिन ने बुधवार को समाचार एजेंसी AFP को बताया कि वह बेनापोल-पेट्रापोल सीमा से सड़क के रास्ते लौटेंगी।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शेख हसीना का नया ऑडियो क्लिप जारी, भारत-बांग्लादेश सीमा के पास प्रमुख स्थानों पर इकट्ठा होने की",
-          "summary": "शेख हसीना 26 दिसंबर को बेनापोल सीमा से बांग्लादेश लौट रही हैं। उनके सहयोगी ने सड़क मार्ग से वापसी की पुष्टि की है। पार्टी ने उनके स्वागत की तैयारी शुरू कर दी है। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना शनिवार, 26 दिसंबर को भारत से अपने देश लौटने की योजना बना रही हैं। उनके सहयोगी अबू ओबैदा अरिन ने बुधवार को समाचार एजेंसी AFP को बताया कि वह बेनापोल-पेट्रापोल सीमा से सड़क के रास्ते लौटेंगी।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "मुंबई पुलिस ने एनकाउंटर किया, भागने की कोशिश में तुषार खोखरिया के पैर में लगी गोली",
-      "url": "https://www.amarujala.com/india-news/ekta-kapoor-office-shootout-balaji-telefilms-firing-mumbai-police-encounter-tushar-khokhriya-gunshot-news-2026-12-24",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-24T02:39:43+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/tashhara-khakharaya-oura-mabii-palsa-ka-bca-bthhavara-thara-rata-enakautara-sakataka_13e65493919cf482cf8800628743a35b.gif?w=1200&dpr=1.0",
-      "summary": "मुंबई पुलिस ने एकता कपूर ऑफिस शूटआउट में एनकाउंटर किया। भागने की कोशिश में तुषार खोखरिया के पैर में गोली लगी है। घटना स्थल पर पुलिस ने नियंत्रण बनाए रखा है। एकता कपूर ऑफिस शूटआउट: मुंबई पुलिस ने एनकाउंटर किया, भागने की कोशिश में तुषार खोखरिया के पैर में लगी गोली।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "मुंबई पुलिस ने एनकाउंटर किया, भागने की कोशिश में तुषार खोखरिया के पैर में लगी गोली",
-          "summary": "मुंबई पुलिस ने एकता कपूर ऑफिस शूटआउट में एनकाउंटर किया। भागने की कोशिश में तुषार खोखरिया के पैर में गोली लगी है। घटना स्थल पर पुलिस ने नियंत्रण बनाए रखा है। एकता कपूर ऑफिस शूटआउट: मुंबई पुलिस ने एनकाउंटर किया, भागने की कोशिश में तुषार खोखरिया के पैर में लगी गोली।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "प्रिंसिपल और वाइस प्रिंसिपल भर्ती परीक्षा का टाइम टेबल जारी, कब आएगा एडमिट कार्ड? जानें प्रक्रिया",
-      "url": "https://www.amarujala.com/jobs/upsc-principal-and-vice-principal-exam-date-2026-exam-on-january-9-for-828-posts-check-timetable-and-instruct-2026-12-24",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-24T02:35:17+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/parasapal-oura-vaisa-parasapal-bharata-parakashha-ka-taima-tabl-jara_098740237652ffa29b94b5bb8a7f6e56.jpeg?w=1200&dpr=1.0",
-      "summary": "यूपीएससी ने प्रिंसिपल और वाइस प्रिंसिपल भर्ती परीक्षा 2026 का टाइम टेबल जारी किया है। परीक्षा 9 जनवरी 2027 को होगी। कुल 828 पदों की भर्ती होगी। उम्मीदवारों को 90 मिनट पहले केंद्र पर पहुंचना होगा। यूपीएससी ने प्रिंसिपल और वाइस प्रिंसिपल भर्ती परीक्षा 2026 का टाइम टेबल जारी कर दिया है। इस भर्ती के तहत 828 पद भरे जाएंगे।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "प्रिंसिपल और वाइस प्रिंसिपल भर्ती परीक्षा का टाइम टेबल जारी, कब आएगा एडमिट कार्ड? जानें प्रक्रिया",
-          "summary": "यूपीएससी ने प्रिंसिपल और वाइस प्रिंसिपल भर्ती परीक्षा 2026 का टाइम टेबल जारी किया है। परीक्षा 9 जनवरी 2027 को होगी। कुल 828 पदों की भर्ती होगी। उम्मीदवारों को 90 मिनट पहले केंद्र पर पहुंचना होगा। यूपीएससी ने प्रिंसिपल और वाइस प्रिंसिपल भर्ती परीक्षा 2026 का टाइम टेबल जारी कर दिया है। इस भर्ती के तहत 828 पद भरे जाएंगे।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "खामोश हुई आशा ताई की आवाज, नाना पाटेकर और ‘वेलकम’ के बल्लू ने कहा अलविदा, सेलेब जिनका छूटा साथ",
-      "url": "https://www.amarujala.com/entertainment/bollywood/year-ender-2026-asha-bhosle-to-nana-patekar-and-mushtaq-khan-bollywood-celebs-death-2026-12-23",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-24T02:30:03+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/23/kalkara-ka-nathhana_060e00948871ce6d1144d390cdbea450.jpeg?w=1200&dpr=1.0",
-      "summary": "इस साल कई प्रिय सिनेमा कलाकारों ने अलविदा कहा। नाना पाटेकर और फिल्म वेलकम के बल्लू समेत कई चर्चित चेहरों की मृत्यु हुई। यह खबर सिनेमा प्रेमियों के लिए गमगीन रही। यह साल कई सिनेमा प्रेमियों को गमगीन कर गया। उनके चहेते कलाकारों ने इस साल इस दुनिया को अलविदा कह दिया। खामोश हुई आशा ताई की आवाज, नाना पाटेकर और ‘वेलकम’ के बल्लू ने कहा अलविदा, सेलेब जिनका छूटा साथ।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "खामोश हुई आशा ताई की आवाज, नाना पाटेकर और ‘वेलकम’ के बल्लू ने कहा अलविदा, सेलेब जिनका छूटा साथ",
-          "summary": "इस साल कई प्रिय सिनेमा कलाकारों ने अलविदा कहा। नाना पाटेकर और फिल्म वेलकम के बल्लू समेत कई चर्चित चेहरों की मृत्यु हुई। यह खबर सिनेमा प्रेमियों के लिए गमगीन रही। यह साल कई सिनेमा प्रेमियों को गमगीन कर गया। उनके चहेते कलाकारों ने इस साल इस दुनिया को अलविदा कह दिया। खामोश हुई आशा ताई की आवाज, नाना पाटेकर और ‘वेलकम’ के बल्लू ने कहा अलविदा, सेलेब जिनका छूटा साथ।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "कैथरीन पोलार्ड बनीं यूएन की पहली महिला प्रमुख: दो महीने के लिए संभालेंगी कमान; नए महासचिव पर कहां",
-      "url": "https://www.amarujala.com/world/catherine-pollard-becomes-first-female-un-head-she-take-charge-for-two-months-what-is-sticking-point-new-chief-2026-12-24",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-24T02:28:45+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/katharana-palrada_2586bcdf2b04a6bcc9d6d297c6d6a7ba.jpeg?w=1200&dpr=1.0",
-      "summary": "कैथरीन पोलार्ड संयुक्त राष्ट्र की पहली महिला प्रमुख बनीं। वे अगले दो महीने तक कमान संभालेंगी। नए स्थायी महासचिव के चयन में अभी बाधाएं बनी हुई हैं। कैथरीन पोलार्ड बनीं यूएन की पहली महिला प्रमुख: दो महीने के लिए संभालेंगी कमान; नए महासचिव पर कहां।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कैथरीन पोलार्ड बनीं यूएन की पहली महिला प्रमुख: दो महीने के लिए संभालेंगी कमान; नए महासचिव पर कहां",
-          "summary": "कैथरीन पोलार्ड संयुक्त राष्ट्र की पहली महिला प्रमुख बनीं। वे अगले दो महीने तक कमान संभालेंगी। नए स्थायी महासचिव के चयन में अभी बाधाएं बनी हुई हैं। कैथरीन पोलार्ड बनीं यूएन की पहली महिला प्रमुख: दो महीने के लिए संभालेंगी कमान; नए महासचिव पर कहां।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "अफगानिस्तान ने लिया पाकिस्तान से बदला, एयरस्ट्राइक के जवाब में खैबर पख्तूनख्वा में किया हमला",
-      "url": "https://www.patrika.com/world-news/afghanistan-takes-revenge-from-pakistan-for-airstrike-21291433",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-24T02:24:01+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/taliban-terrorists.webp",
-      "summary": "अफगानिस्तान ने पाकिस्तान के जवाबी हमले में खैबर पख्तूनख्वा पर हमला किया। इससे पहले पाकिस्तानी एयरस्ट्राइक में 12 लोग मारे गए थे। तालिबान ने बदले में सीधी कार्रवाई की। पाकिस्तान (Pakistan) और अफगानिस्तान (Afghanistan) के बीच तनाव एक बार फिर बढ़ गया है। अफगानिस्तान के पक्तिका प्रांत के बरमल जिले के डांगर लगाद इलाके में घरों पर पाकिस्तानी एयरस्ट्राइक में 12 लोग मारे गए और 20 घायल हो गए, जिनमें ज़्यादातर महिलाएं और बच्चे थे।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "अफगानिस्तान ने लिया पाकिस्तान से बदला, एयरस्ट्राइक के जवाब में खैबर पख्तूनख्वा में किया हमला",
-          "summary": "अफगानिस्तान ने पाकिस्तान के जवाबी हमले में खैबर पख्तूनख्वा पर हमला किया। इससे पहले पाकिस्तानी एयरस्ट्राइक में 12 लोग मारे गए थे। तालिबान ने बदले में सीधी कार्रवाई की। पाकिस्तान (Pakistan) और अफगानिस्तान (Afghanistan) के बीच तनाव एक बार फिर बढ़ गया है। अफगानिस्तान के पक्तिका प्रांत के बरमल जिले के डांगर लगाद इलाके में घरों पर पाकिस्तानी एयरस्ट्राइक में 12 लोग मारे गए और 20 घायल हो गए, जिनमें ज़्यादातर महिलाएं और बच्चे थे।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "अमेरिका-चीन व्यापार समझौता छह महीने तक बढ़ा, एआई चिप पर क्यों फंस गया पेंच?",
-      "url": "https://www.amarujala.com/world/trump-xi-jinping-reach-agreement-us-china-trade-truce-extended-by-six-months-why-are-ai-chips-a-sticking-point-2026-12-24",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-24T02:19:06+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/24/tarapa-parashasana-na-samajhata-bugdhhana-ka-kaya-vajaha-btaii_76c99b7173d3186cb527460be8929091.jpeg?w=1200&dpr=1.0",
-      "summary": "अमेरिका और चीन ने व्यापार समझौते को छह महीने के लिए बढ़ाया। ट्रंप और जिनपिंग के बीच इस पर सहमति बनी। एआई चिप आपूर्ति पर बनी बाधा मुख्य मुद्दा रही। ट्रंप-जिनपिंग के बीच बनी सहमति: अमेरिका-चीन व्यापार समझौता छह महीने तक बढ़ा, एआई चिप पर क्यों फंस गया पेंच?",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "अमेरिका-चीन व्यापार समझौता छह महीने तक बढ़ा, एआई चिप पर क्यों फंस गया पेंच?",
-          "summary": "अमेरिका और चीन ने व्यापार समझौते को छह महीने के लिए बढ़ाया। ट्रंप और जिनपिंग के बीच इस पर सहमति बनी। एआई चिप आपूर्ति पर बनी बाधा मुख्य मुद्दा रही। ट्रंप-जिनपिंग के बीच बनी सहमति: अमेरिका-चीन व्यापार समझौता छह महीने तक बढ़ा, एआई चिप पर क्यों फंस गया पेंच?",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "चीन नहीं, अमेरिका की सबसे बड़ी मुसीबत फेडरल रिजर्व! ब्याज दरों को लेकर ट्रंप ने फिर साधा निशाना",
-      "url": "https://www.patrika.com/world-news/donald-trump-attacks-federal-reserve-over-interest-rate-hike-us-economy-2027-21291432",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-24T02:15:33+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Donald-Trump-3.webp",
-      "summary": "ट्रंप ने फेडरल रिजर्व को अमेरिका की सबसे बड़ी समस्या बताया। उन्होंने ब्याज दरों की बढ़ोतरी पर निशाना साधा। ट्रंप का मानना है कि कम ब्याज दरें कर्ज का बोझ कम करेंगी। Donald Trump Attacks Federal Reserve: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने केंद्रीय बैंक फेडरल रिजर्व पर एक बार फिर से हमला बोला है। उन्होंने अमेरिका की सबसे बड़ी समस्या चीन को नहीं, बल्कि फेडरल रिजर्व और उसकी ओर से ब्याज दरों में की जा रही बढ़ोतरी को बताया है।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "चीन नहीं, अमेरिका की सबसे बड़ी मुसीबत फेडरल रिजर्व! ब्याज दरों को लेकर ट्रंप ने फिर साधा निशाना",
-          "summary": "ट्रंप ने फेडरल रिजर्व को अमेरिका की सबसे बड़ी समस्या बताया। उन्होंने ब्याज दरों की बढ़ोतरी पर निशाना साधा। ट्रंप का मानना है कि कम ब्याज दरें कर्ज का बोझ कम करेंगी। Donald Trump Attacks Federal Reserve: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने केंद्रीय बैंक फेडरल रिजर्व पर एक बार फिर से हमला बोला है। उन्होंने अमेरिका की सबसे बड़ी समस्या चीन को नहीं, बल्कि फेडरल रिजर्व और उसकी ओर से ब्याज दरों में की जा रही बढ़ोतरी को बताया है।",
           "region": "एशिया-प्रशांत"
         }
       }
