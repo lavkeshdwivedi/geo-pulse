@@ -1,74 +1,92 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 24, 2026 23:04 IST
+**अपडेट:** December 25, 2026 03:47 IST
 
 ---
 
-## एशिया-प्रशांत
+## दुनिया
 
-### [26 दिसंबर को कोलकाता पहुंचेंगी शेख हसीना, फिर वहां से इस रूट करेंगे बांग्लादेश वापसी, सामने आया नया](https://hindi.news18.com/world/south-asia-sheikh-hasina-return-plan-shifts-kolkata-arrival-set-for-dec-26-dhaka-flight-or-petrapole-border-next-11083091.html)
-*News18 Hindi (World)* - Dec 24, 22:18 IST (iso: 2026-12-24T16:48:12+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-To-Reach-Kolkata-2026-12-d45108597607860992e159f3c500dc85-1200x800.jpg -->
+### [क्रिसमस पर अभिभावकों की सहमति वाला आदेश रद्द, एनएचआरसी के फैसले पर विहिप ने जताई आपत्ति; क्या है](https://www.amarujala.com/india-news/vhp-calls-nhrc-decision-to-set-aside-order-on-parental-consent-for-christmas-celebration-bizarre-2026-12-25)
+*Amar Ujala National* - Dec 25, 12:50 IST (iso: 2026-12-25T07:20:34+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/enaecaaarasa_0271f1674848210cb000e4482f8c4b5b.jpeg?w=1200&dpr=1.0 -->
 
-बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना 26 दिसंबर को कोलकाता पहुंचने की योजना बना रही हैं। अगले दिन इंडिगो फ्लाइट से ढाका जाने का प्रयास होगा। पेट्रापोल बॉर्डर बैकअप रूट के रूप में 28 दिसंबर के लिए तय है। बांग्लादेश की पूर्व पीएम शेख हसीना की वापसी का नया प्लान सामने आया है. दावा है कि वो 26 दिसंबर को कोलकाता पहुंच सकती हैं.
+विहिप ने एनएचआरसी के फैसले को अजीब कहा। न्यायालय ने क्रिसमस मनाने के लिए अभिभावकों की सहमति मांगने वाले आदेश को रद्द कर दिया। विवाद: क्रिसमस पर अभिभावकों की सहमति वाला आदेश रद्द, एनएचआरसी के फैसले पर विहिप ने जताई आपत्ति; क्या है मामला?
 
-### [इस तारीख को भारत दौरे पर आ रहे तारिक रहमान! शेख हसीना की बांग्लादेश वापसी से पहले बड़ा अपडेट](https://hindi.news18.com/world/south-asia-bangladesh-pm-tarique-rahman-to-visit-india-in-january-sheikh-hasina-extradition-visa-rules-and-ganga-water-treaty-on-agenda-11082258.html)
-*News18 Hindi (World)* - Dec 24, 18:01 IST (iso: 2026-12-24T12:31:43+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Tarique-Rahman-2026-12-2168bdb27174ee02826fd7e607154dbb-1200x800.jpg -->
+### [कश्मीर में 'व्हाइट क्रिसमस' की उम्मीद, आज घाटी में भारी बर्फबारी के आसार; मौसम विभाग की चेतावनी](https://www.amarujala.com/delhi-ncr/srinagar-hopes-for-a-white-christmas-in-kashmir-heavy-snowfall-expected-2026-12-25)
+*Amar Ujala Breaking* - Dec 25, 12:20 IST (iso: 2026-12-25T06:50:51+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/1_924c17a0ebd0d2e79e7a80bf203d6bb0.jpeg?w=1200&dpr=1.0 -->
 
-बांग्लादेश के पीएम तारिक रहमान जनवरी 2027 में भारत आएंगे। दौरा 14 से 21 जनवरी के बीच होगा। शेख हसीना की वापसी और गंगा जल संधि पर चर्चा होगी। बांग्लादेश की पूर्व पीएम शेख हसीना के देश लौटने के ऐलान से हलचल मची है. इस बीच बड़ी खबर है कि पीएम तारिक रहमान जनवरी 2027 में भारत आ सकते हैं.
+कश्मीर में क्रिसमस पर भारी बर्फबारी की संभावना है। मौसम विभाग ने घाटी में 'व्हाइट क्रिसमस' के आसारों की चेतावनी जारी की है। कश्मीर में क्रिसमस पर बर्फ की सफेद चादर बिछने की उम्मीद है। कश्मीर में 'व्हाइट क्रिसमस' की उम्मीद, आज घाटी में भारी बर्फबारी के आसार; मौसम विभाग की चेतावनी।
 
-### [पीएम मोदी और बालेन शाह की फोन पर हुई बात, 24000 करोड़ के पैकेज पर चर्चा, भारत-नेपाल संबंधों को](https://hindi.news18.com/world/south-asia-pm-modi-speaks-to-nepal-pm-balen-shah-india-nepal-bilateral-tie-24000-crore-package-mou-progress-in-focus-11082532.html)
-*News18 Hindi (World)* - Dec 24, 17:43 IST (iso: 2026-12-24T12:13:35+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/PM-Modi-Balen-Shah-Talk-2026-12-9a4381576eb33d7ceb6173ae3a9a61c9-1200x800.jpg -->
+### [अमित साटम के दफ्तर पर हमला, कई मनसे कार्यकर्ता हिरासत में; राज ठाकरे के बयान से कैसे भड़का विवाद?](https://www.amarujala.com/india-news/maharashtra-attack-on-bjp-leader-satam-office-several-mns-workers-detained-2026-12-25)
+*Amar Ujala National* - Dec 25, 12:19 IST (iso: 2026-12-25T06:49:30+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/maharashtra_d4e3ba6a5d8feb6c5458cb1ec0b2d060.jpeg?w=1200&dpr=1.0 -->
 
-पीएम मोदी और बालेन्द्र शाह ने फोन पर बात की। दोनों ने 24,000 करोड़ रुपये के बाढ़ राहत पैकेज पर चर्चा की। सैटेलाइट तकनीक और पुलिस सहयोग समझौतों पर काम तेज करने का फैसला हुआ। पीएम मोदी ने नेपाल के प्रधानमंत्री बालेन्द्र शाह से फोन पर बात की. इस गर्मजोशी भरी बातचीत के दौरान पिछले महीने बालेन शाह के भारत दौरे पर लिए गए फैसलों का हिसाब-किताब लिया गया.
+राज ठाकरे के बयान के बाद अमित साटम के दफ्तर पर हमला हुआ। पुलिस ने कई मनसे कार्यकर्ताओं को हिरासत में ले लिया और मामला गंभीर हो गया। महाराष्ट्र: अमित साटम के दफ्तर पर हमला, कई मनसे कार्यकर्ता हिरासत में; राज ठाकरे के बयान से कैसे भड़का विवाद?
 
-### [14 से 21 जनवरी के बीच भारत आ सकते हैं बांग्लादेश के PM तारिक रहमान! संभावित दौरे में क्या होगा खास?](https://www.patrika.com/world-news/bangladesh-pm-tarique-rahman-india-visit-january-2027-21296280)
-*Patrika (World)* - Dec 24, 17:24 IST (iso: 2026-12-24T11:54:17+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/India-Bangladesh-relations.webp -->
+### [कानपुर बना ब्रजधाम, गूंजा राधे-राधे नाम, नेहा सारस्वत के भजनों पर झूमे श्रोता](https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-transforms-into-braj-dham-audience-sways-to-the-devotional-songs-of-devi-neha-saraswat-2026-12-25)
+*Amar Ujala Breaking* - Dec 25, 12:11 IST (iso: 2026-12-25T06:41:41+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/thava-naha-sarasavata_c0f6773dc40958b2c49bee7b998e009d.jpeg?w=1200&dpr=1.0 -->
 
-बांग्लादेश के पीएम तारिक रहमान 14 से 21 जनवरी 2027 के बीच भारत आ सकते हैं। तीन दिवसीय दौरे में गंगा जल संधि और व्यापार पर बात होगी। यह यात्रा द्विपक्षीय संबंधों को मजबूत करने के लिए महत्वपूर्ण है। Tarique Rahman India Visit: बांग्लादेश के प्रधानमंत्री तारिक रहमान 14 से 21 जनवरी 2027 के बीच तीन दिवसीय दौरे पर भारत आ सकते हैं।
+कानपुर में नेहा सारस्वत के भजनों ने राधे-राधे के जयकारों से पंडाल गूंजने का माहौल बनाया। श्रोताओं ने वृंदावन जैसा अनुभव साझा किया। भजनों की स्वर लहरियों के साथ राधे-राधे के जयकारों से गूंजता पंडाल। ऐसा लगा मानो वृंदावन स्वयं शहर की धरती पर उतर आया हो। कानपुर बना ब्रजधाम, गूंजा राधे-राधे नाम, नेहा सारस्वत के भजनों पर झूमे श्रोता।
 
-### [पाकिस्तान में जनाजे की नमाज के दौरान बम धमाका, 27 लोगों की मौत, 30 से ज्यादा घायल](https://www.patrika.com/world-news/pakistan-funeral-prayer-bomb-blast-10-killed-khyber-21294888)
-*Patrika (World)* - Dec 24, 16:56 IST (iso: 2026-12-24T11:26:54+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Pakistan-Bomb-Blast.webp -->
+### [आधी रात गिरिजाघरों में गूंजी प्रार्थना की घंटी, देश और दुनिया में क्रिसमस की धूम](https://www.amarujala.com/india-news/christmas-2026-church-bells-rang-out-at-midnight-the-faithful-celebrated-the-birth-of-lord-jesus-2026-12-25)
+*Amar Ujala Breaking* - Dec 25, 12:03 IST (iso: 2026-12-25T06:33:05+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/merry-christmas-wallpapers_10af0f871ef9969698d1c27c85bd6d86.jpeg?w=1200&dpr=1.0 -->
 
-खैबर पख्तूनख्वा के कंबर खेल में जनाजे के दौरान बम धमाका हुआ। कम से कम 27 लोग मारे गए और 30 से अधिक घायल हुए। घायलों को अस्पताल भेजा गया है जहां कई की हालत गंभीर बनी हुई है। Pakistan Bomb Blast: पाकिस्तान में एक जनाजे की नमाज के दौरान हुए धमाके ने कई परिवारों को मातम में डुबो दिया।
+क्रिसमस 2026 पर आधी रात को देशभर के गिरिजाघरों में प्रार्थना की घंटियां बजी। श्रद्धालुओं ने यीशु के जन्म का उत्सव मनाया। आधी रात गिरिजाघरों में गूंजी प्रार्थना की घंटी, देश और दुनिया में क्रिसमस की धूम।
 
-### [शेख हसीना के बांग्लादेश लौटने के बीच तारिक रहमान आ सकते हैं भारत, ये है पूरा प्लान](https://www.abplive.com/news/world/tarique-rahman-may-visit-india-3-days-ganga-water-treaty-full-plan-amidst-sheikh-hasina-return-to-bangladesh-3231288)
-*ABP Live (World)* - Dec 24, 16:30 IST (iso: 2026-12-24T11:00:44+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/b050eb6f39b31efe02664ca22c55ddc317981100330991368_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [क्यों न आप बनें अपने घर के सांता: बुढ़ापे में शिकायत नहीं, परिवार की खुशियों की वजह बनिए](https://www.amarujala.com/columns/blog/become-santa-of-your-own-home-instead-of-complaining-in-your-old-age-be-the-reason-for-happiness-2026-12-25)
+*Amar Ujala National* - Dec 25, 03:46 IST (iso: 2026-12-24T22:16:59+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/santa-old-age_92a434a05a70eb916ced113b12c5288d.jpeg?w=1200&dpr=1.0 -->
 
-तारिक रहमान 14 से 21 जनवरी के बीच भारत के तीन दिवसीय दौरे पर आ सकते हैं। यह योजना शेख हसीना के बांग्लादेश लौटने के ऐलान के बीच सामने आई है। दौरे का उद्देश्य दोनों देशों के संबंधों को सुधारना है। बांग्लादेश के प्रधानमंत्री तारिक रहमान तीन दिन के दौरे पर भारत आ सकते हैं. यह यात्रा 14 से 21 जनवरी के बीच हो सकती है.
+बरेली के 68 वर्षीय विजय सिंह को मनोविज्ञानी ने सलाह दी कि वे घर में सांता बनें। बुढ़ापे में शिकायत न करके परिवार की खुशियों का कारण बनना चाहिए। क्रिसमस के दिन परेशान 68 वर्षीय बरेली के सेवानिवृत्त विजय सिंह जी को मनोविज्ञानी नीलकंठ ने यह सलाह दी:। क्यों न आप बनें अपने घर के सांता: बुढ़ापे में शिकायत नहीं, परिवार की खुशियों की वजह बनिए।
 
-### [पीएम मोदी ने बालेन शाह से की बात, कहा- 'हम भारत और नेपाल के बीच...'](https://www.abplive.com/news/india/pm-modi-talked-to-nepal-prime-minister-balendra-shah-stressed-on-cooperation-and-friendship-3231277)
-*ABP Live (India)* - Dec 24, 16:05 IST (iso: 2026-12-24T10:35:18+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/67fa87b70fbb2be1ed82f500393b3b4017981086157891126_original.jpeg?impolicy=abp_cdn&imwidth=1200 -->
+### [हर चेहरा समय की कहानी है: बुजुर्गों के चेहरे में बीते वक्त की रौनक देखना सीखिए](https://www.amarujala.com/columns/blog/every-face-is-a-story-of-time-learn-to-see-the-radiance-of-the-past-in-the-faces-of-the-elderly-2026-12-25)
+*Amar Ujala National* - Dec 25, 03:43 IST (iso: 2026-12-24T22:13:23+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/old-people_c4337deae57044e6e2322697cca3eac4.jpeg?w=1200&dpr=1.0 -->
 
-प्रधानमंत्री नरेंद्र मोदी ने नेपाल के प्रधानमंत्री बालेन शाह से फोन पर बात की। दोनों ने पिछले महीने की भारत यात्रा के दौरान लिए गए निर्णयों के कार्यान्वयन की समीक्षा की। दोनों देशों ने सहयोग को और मजबूत करने की प्रतिबद्धता जताई। पीएम मोदी ने नेपाल के प्रधानमंत्री बालेन शाह से फोन पर बातचीत की है. उन्होंने एक्स पर लिखा मेरी सौहार्दपूर्ण बातचीत हुई.
+लेखक ने कहा कि हर बुजुर्ग चेहरा समय की कहानी है। बीते वक्त की रौनक को देखना सीखना चाहिए क्योंकि समय सबको बदल देता है। हर वृद्ध चेहरा कभी जवानी की रौनक से भरा हुआ था और आज जो चेहरा है, उसकी भी अपनी कीमत है। जीवन का यही सच है कि समय सबको बदल देता है। आज जो बीते हुए समय की कहानी है, कल वही हमारी अपनी जिंदगी की कहानी भी हो सकती है।
 
-### [किस रास्‍ते से बांग्‍लादेश जा सकती हैं शेख हसीना, कहां है पेट्रापोल और वह अखौरा बॉर्डर, जहां](https://hindi.news18.com/news/nation/sheikh-hasina-bangladesh-return-route-petrapole-akhaura-border-bsf-bgb-activity-11082249.html)
-*News18 Hindi (World)* - Dec 24, 15:44 IST (iso: 2026-12-24T10:14:40+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bsf-3-2026-12-2daf79a3cdc03427198f02c0264dc393-1200x800.jpg -->
+### [छह लाख रुपये की रिश्वत लेते हुए जीएसटी अधिकारी गिरफ्तार, बंगाल एसीबी ने की कार्रवाई](https://www.amarujala.com/india-news/today-news-updates-bengal-acb-arrest-gst-officer-for-taking-bribe-2026-12-25)
+*Amar Ujala National* - Dec 25, 03:27 IST (iso: 2026-12-24T21:57:59+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/news-updates_ca1de28b7fdaaf42869b1b4c85518d48.jpeg?w=1200&dpr=1.0 -->
 
-शेख हसीना की बांग्लादेश वापसी के लिए भारत-बांग्लादेश सीमा पर कई विकल्प उपलब्ध हैं। पश्चिम बंगाल के पेट्रापोल-बेनापोल से त्रिपुरा के अगरतला-अखौरा तक लगभग 4,096 किलोमीटर लंबी सीमा पर कई क्रॉसिंग हैं। अब यह निर्धारित करना बाकी है कि वह किस मार्ग का चयन करेगी। शेख हसीना की बांग्लादेश वापसी को लेकर चर्चाओं के बीच सबसे बड़ा सवाल है कि वह भारत से किस रास्ते अपने देश में दाखिल होंगी?
+बंगाल एसीबी ने छह लाख रुपये की रिश्वत लेते हुए एक जीएसटी अधिकारी को गिरफ्तार किया है। एजेंसी ने इस मामले में कार्रवाई करते हुए आरोपी को हिरासत में लिया है। आज की खबरें: छह लाख रुपये की रिश्वत लेते हुए जीएसटी अधिकारी गिरफ्तार, बंगाल एसीबी ने की कार्रवाई।
 
-### [पाकिस्तान के खैबर पख्तूनख्वा में आत्मघाती हमला, जनाजे की नमाज के दौरान धमाके में 15 की मौत](https://www.abplive.com/news/world/suicide-bombing-in-pakistan-khyber-pakhtunkhwa-province-atleast-15-killed-and-many-injured-3231252)
-*ABP Live (World)* - Dec 24, 15:23 IST (iso: 2026-12-24T09:53:11+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/9c50f79264d37bda0ba924799a8bb50e17981075792021126_original.jpeg?impolicy=abp_cdn&imwidth=1200 -->
+### [दमकल केंद्रों की कमी और आग का बढ़ता खतरा](https://www.amarujala.com/columns/opinion/cag-report-question-fire-fighting-ability-of-delhi-administration-2026-12-25)
+*Amar Ujala National* - Dec 25, 03:12 IST (iso: 2026-12-24T21:42:49+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/cag_5663f61c14212883cb47d8a9d5efd7ef.jpeg?w=1200&dpr=1.0 -->
 
-पाकिस्तान के खैबर पख्तूनख्वा में जनाजे की नमाज के दौरान आत्मघाती हमले में कम से कम 15 लोगों की मौत हो गई। पुलिस ने बताया कि दर्जनों अन्य लोग गंभीर रूप से घायल हुए हैं। विस्फोट खैबर जिले में हुआ। पाकिस्तान के खैबर पख्तूनख्वा (KPK) में गुरुवार को एक बड़ा आत्मघाती हमला हुआ है, इसमें कम से कम 15 लोगों की मौत हो गई.
+शहरों में दमकल केंद्रों की संख्या आग के खतरे के मुकाबले कम है। अधूरी तैयारियों के कारण प्रतिक्रिया समय बढ़ रहा है। यह कमी जनजीवन के लिए गंभीर जोखिम पैदा कर रही है। अधूरी तैयारियां: दमकल केंद्रों की कमी और आग का बढ़ता खतरा।
 
-### [शेख हसीना की वतन वापसी की टेंशन या कुछ और... बांग्लादेश ने भारत से दर्शन-गेडे रूट रोकने को कहा](https://hindi.news18.com/world/south-asia-sheikh-hasina-return-tension-bangladesh-asked-india-to-suspend-darshana-gede-route-11081977.html)
-*News18 Hindi (World)* - Dec 24, 14:52 IST (iso: 2026-12-24T09:22:25+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-2026-12-afbcce7375298c5114d9653e459ea085-1200x800.jpg -->
+### [बैंकों पर साइबर हमलों का बढ़ता खतरा, बैंक ऑफ इंडिया ने क्यों रोकीं डिजिटल सेवाएं?](https://www.amarujala.com/business/business-diary/cyber-attack-on-banking-system-raise-concern-as-boi-cbs-bank-report-security-breach-2026-12-25)
+*Amar Ujala Breaking* - Dec 25, 02:11 IST (iso: 2026-12-24T20:41:06+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/06/23/ai-cyber-attack_e2fcbd11a249ee72adcfda4ad1093bc9.jpeg?w=1200&dpr=1.0 -->
 
-राजनीतिक अस्थिरता के बीच बांग्लादेश ने भारत से दर्शन-गेडे रेल मार्ग पर मालगाड़ियों का परिचालन रोकने की गुजारिश की है। बांग्लादेश रेलवे ने अनिवार्य परिस्थितियों का हवाला देते हुए 31 दिसंबर तक अस्थायी रोक लगाई है। यह निर्णय सीधी राजनीतिक स्थिति से प्रभावित है। India Bangladesh Relations: शेख हसीना की देश वापसी की चर्चाओं के बीच बांग्लादेश में बढ़ी राजनीतिक अस्थिरता का सीधा असर अब दोनों देशों की रेल कनेक्टिविटी पर दिखने लगा है.
+बैंक ऑफ इंडिया ने सुरक्षा उल्लंघन के बाद डिजिटल सेवाएं रोक दीं। बैंकिंग प्रणाली पर साइबर हमलों की चिंता बढ़ी है। यह कदम सुरक्षा को लेकर उठा गया है। साइबर अटैक: बैंकों पर साइबर हमलों का बढ़ता खतरा, बैंक ऑफ इंडिया ने क्यों रोकीं डिजिटल सेवाएं?
+
+### [सरकारी नौकरी दिलाने का वादा करके महिला से दुष्कर्म, कारोबारी के खिलाफ मामला दर्ज](https://www.amarujala.com/india-news/maharashtra-news-updates-crime-politics-cm-fadnavis-mns-controversy-2026-12-25)
+*Amar Ujala National* - Dec 25, 01:12 IST (iso: 2026-12-24T19:42:39+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/03/maharashtra-maharashtra-news-maharashtra-updates-mumbai-thane-pune-politics-crime-mva-mahay_266c60484402b7f6e912365565bf1784.jpeg?w=1200&dpr=1.0 -->
+
+महाराष्ट्र में एक कारोबारी ने सरकारी नौकरी का वादा कर महिला से दुष्कर्म किया। पुलिस ने उसके खिलाफ मामला दर्ज कर लिया है। यह घटना महिलाओं के खिलाफ अपराधों की चिंता बढ़ाती है। महाराष्ट्र की खबरें: सरकारी नौकरी दिलाने का वादा करके महिला से दुष्कर्म, कारोबारी के खिलाफ मामला दर्ज।
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
+
+### [कांगो में बाढ़ से भारी तबाही, भूस्खलन-भारी बारिश के चलते 115 लोगों की मौत](https://www.amarujala.com/world/world-news-updates-usa-donald-trump-west-asia-kongo-flood-killed-many-in-capital-kinshasa-2026-12-25)
+*Amar Ujala World* - Dec 25, 12:45 IST (iso: 2026-12-25T07:15:43+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+
+कांगो में भारी बारिश और भूस्खलन से 115 लोगों की मौत हुई। बाढ़ ने कई इलाकों में भारी तबाही मचा दी और स्थिति गंभीर बनी हुई है। दुनिया की खबरें: कांगो में बाढ़ से भारी तबाही, भूस्खलन-भारी बारिश के चलते 115 लोगों की मौत।
+
+### [सुप्रीम कोर्ट ने हटाई वकालत के अनुभव की अड़चन, क्या है पूरा मामला?](https://www.amarujala.com/india-news/supreme-court-directs-appointment-of-sc-woman-as-delhi-district-judge-relaxes-7-year-advocacy-requirement-2026-12-25)
+*Amar Ujala Breaking* - Dec 25, 03:16 IST (iso: 2026-12-24T21:46:15+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/06/01/karata-sakataka-tasavara_e522f7309e1c85b44c6372f247de1ea3.jpeg?w=1200&dpr=1.0 -->
+
+सुप्रीम कोर्ट ने दिल्ली की एक एससी महिला को जिला जज नियुक्त करने के लिए सात साल के वकालत अनुभव की शर्त हटा दी है। यह फैसला अनुभव की अड़चन को दूर करता है। एससी युवती बनेगी जिला जज: सुप्रीम कोर्ट ने हटाई वकालत के अनुभव की अड़चन, क्या है पूरा मामला?
 
 ### [‘भारत के साथ के रिश्ते खराब किए’, तुर्की के सांसद ने एर्दोगन को लताड़ा, पाकिस्तान का नाम लेकर](https://hindi.news18.com/world/europe-turkish-lawmaker-slams-erdogan-for-wrecking-india-relations-over-pakistan-ties-mecca-pact-amid-eu-trade-deal-11082905.html)
 *News18 Hindi (World)* - Dec 24, 21:43 IST (iso: 2026-12-24T16:13:08+00:00)
@@ -88,85 +106,63 @@
 
 ओमान की खाड़ी में गुरुवार को निकारागुआ झंडे वाले तेल टैंकर एमटी अल तरफ पर प्रोजेक्टाइल हमला हुआ। केंद्रीय मंत्री सर्बानंद सोनोवाल ने घटना की पुष्टि की। हमले के बाद दो भारतीय नाविक लापता हैं और तीन अन्य घायल हुए हैं। केंद्रीय पत्तन, पोत परिवहन और जलमार्ग मंत्री सर्बानंद सोनोवाल ने इस घटना की पुष्टि की है। ओमान की खाड़ी में तेल टैंकर पर हमला: दो भारतीय नाविक लापता, तीन घायल।
 
-### [एयरपोर्ट चेकिंग में बैग से आई टीं-टीं की आवाज, खोलकर देखा तो निकला ‘शैतानी खजाना’, हाथ लगाने से](https://hindi.news18.com/world/britain-demonic-treasure-found-in-bag-at-heathrow-airport-ancient-pazuzu-relic-from-the-exorcist-seized-before-dubai-flight-11082642.html)
-*News18 Hindi (World)* - Dec 24, 18:59 IST (iso: 2026-12-24T13:29:39+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Ancient-Pazuzu-Relic-2026-12-f26de7d94b932a344b05abdbe8a7e120-1200x800.jpg -->
-
-हीथ्रो एयरपोर्ट पर एक यात्री के बैग से 2,500 वर्ष पुरानी प्राचीन मूर्ति मिली। ब्रिटिश म्यूजियम ने इसे असली घोषित किया। अधिकारियों ने इसे तस्करी मानकर जब्त कर लिया। 20 नवंबर 2026 को ब्रिटेन के हीथ्रो एयरपोर्ट पर चेकिंग के दौरान अलार्म बज उठा. एक यात्री के बैग से 'पजुजू' की प्राचीन मूर्ति मिली. इस मूर्ति का कनेक्शन हॉलीवुड फिल्म 'द एक्सॉर्सिस्ट' से माना जाता है.
-
-### [इजरायल की पहली महिला राजदूत बनीं शैरन, माला-तिलक से हुआ स्वागत, बोलीं- 'नमस्ते, जल्द...'](https://www.abplive.com/news/world/israel-new-ambassador-to-india-sharon-bar-li-shares-welcome-photos-3231219)
-*ABP Live (World)* - Dec 24, 14:24 IST (iso: 2026-12-24T08:54:59+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/3ea250aa857f4c4dfb9340723fe4a8d91798102390970355_original.png?impolicy=abp_cdn&imwidth=1200 -->
-
-इजरायल ने सीनियर डिप्लोमेट शैरन बार-ली को भारत का नया राजदूत नियुक्त किया है। उन्होंने माला और तिलक से सम्मानित होने की तस्वीरें साझा कीं। बार-ली ने कहा कि भारत ने उन्हें पहले दिन से ही घर जैसा महसूस कराया। इजरायल ने सीनियर डिप्लोमेट शैरन बार-ली को भारत में नया राजदूत नियुक्त किया है. शैरन ने भारत में अपने स्वागत की तस्वीरें शेयर की हैं.
-
 ---
 
-## दुनिया
+## एशिया-प्रशांत
 
-### [लद्दाख प्रशासन ने 5 हिल काउंसिल के लिए नामित किए 13 सदस्य, कांग्रेस ने उठाए सवाल](https://www.abplive.com/news/india/ladakh-administration-nominates-13-members-to-5-hill-councils-congress-raises-questions-ann-3231359)
-*ABP Live (India)* - Dec 24, 19:11 IST (iso: 2026-12-24T13:41:49+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/2f3c7a1adb065417cc2652443fea365b17981196071641368_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [भारत ने श्रीलंका को हराकर जीती टी20 सीरीज, ईशान किशन के बल्ले ने उगला आग, गेंदबाज भी चमके](https://www.amarujala.com/video/cricket/india-wins-t20-series-after-defeating-sri-lanka-ishan-kishan-s-bat-blazes-bowlers-also-shine-2026-12-25)
+*Amar Ujala National* - Dec 25, 12:19 IST (iso: 2026-12-25T06:49:59+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/ind-vs-sl-2nd-t20-highlights_43fa00ce30583cf9e1244e31b21669eb.jpeg?w=1200&dpr=1.0 -->
 
-लद्दाख प्रशासन ने पांच लद्दाख स्वायत्त पहाड़ी विकास परिषदों के लिए 13 सदस्यों की नियुक्ति की है। ये नामांकन महिलाओं और कम प्रतिनिधित्व वाले समुदायों की श्रेणियों के तहत किए गए हैं। कांग्रेस ने इस निर्णय पर सवाल उठाए हैं। लद्दाख के ठंडे रेगिस्तान में एक बार फिर राजनीतिक पारा चढ़ गया है. उपराज्यपाल के नेतृत्व वाले प्रशासन ने एक अधिसूचना जारी कर 13 लोगों को पांच 'लद्दाख स्वायत्त पहाड़ी विकास परिषदों' (LAHDCs) के लिए नामित किया है.
+भारत ने कटक में श्रीलंका को 30 रनों से हराकर टी20 सीरीज जीत ली। ईशान किशन के बल्ले और गेंदबाजों के प्रदर्शन ने टीम को जीत दिलाई। टीम इंडिया का विजय अभियान जारी है श्रीलंका के खिलाफ दूसरे टी20 मुकाबले में भी भारतीय खिलाड़ियों ने अपना दम दिखाया है। कटक के बाराबती स्टेडियम में खेले गए इस मुकाबले में भारत ने श्रीलंका को 30 रनों से करारी शिकस्त दी।
 
-### [GST संशोधन से जुड़े तीन बिल लोकसभा से पास, जानें क्या-क्या हुए बदलाव](https://www.abplive.com/news/india/lok-sabha-3-gst-amendments-passed-many-changes-nirmala-sitharaman-3231329)
-*ABP Live (India)* - Dec 24, 18:18 IST (iso: 2026-12-24T12:48:28+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/fd684e2ae2dfcbdc4b436ea81c6d364f1798116104215708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [दिल्ली-हरिद्वार का सफर ढाई घंटे में, अभी नहीं लगेगा टोल; आज से खोल दिया जाएगा एक्सेस कंट्रोल हाईवे](https://www.amarujala.com/delhi-ncr/saharanpur-delhi-haridwar-journey-to-take-2-5-hours-no-toll-for-now-2026-12-25)
+*Amar Ujala National* - Dec 25, 03:42 IST (iso: 2026-12-24T22:12:52+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/10/thall-harathavara-haiiva_eda1325613586597ec11913bec5633b4.jpeg?w=1200&dpr=1.0 -->
 
-लोकसभा ने जीएसटी व्यवस्था में सुधार के तीन विधेयकों को पास कर दिया। इनसे टैक्स प्रक्रिया आसान होगी। व्यापारिक विवाद कम होंगे और पारदर्शिता बढ़ेगी। लोकसभा ने गुरुवार को जीएसटी (GST) व्यवस्था में सुधार से जुड़े तीन अहम विधेयकों को ध्वनिमत से पास कर दिया है. इन बदलावों का मुख्य मकसद टैक्स भरने की प्रक्रिया को आसान बनाना, कारोबारियों के बीच होने वाले विवादों को कम करना, सिस्टम में पारदर्शिता लाना और टैक्स देने वालों को राहत देना है.
+दिल्ली-हरिद्वार एक्सेस कंट्रोल हाईवे आज से खुल गया। इससे सफर का समय ढाई घंटे में आ जाएगा। अभी इस पर कोई टोल नहीं लगेगा। दिल्ली से हरिद्वार का सफर अब ढाई घंटे में पूरा हो सकेगा। दिल्ली-हरिद्वार का सफर ढाई घंटे में, अभी नहीं लगेगा टोल; आज से खोल दिया जाएगा एक्सेस कंट्रोल हाईवे।
 
-### [TMC सांसद अभिषेक बनर्जी की बढ़ेगी सुरक्षा, कलकत्ता हाई कोर्ट का बड़ा फैसला](https://www.abplive.com/news/india/tmc-mp-abhishek-banerjee-get-y-category-security-calcutta-high-court-orders-3231331)
-*ABP Live (India)* - Dec 24, 18:04 IST (iso: 2026-12-24T12:34:04+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/229330b3bcf5eb7758c3f4ab84e43b1c17981153337291368_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [व्यापार समझौते का पर्यावरणीय पहलू: क्या कार्बन टैक्स बनेगा चुनौती?](https://www.amarujala.com/columns/opinion/india-eu-fta-open-doors-for-trade-but-carbon-tax-would-be-challenge-2026-12-25)
+*Amar Ujala National* - Dec 25, 03:36 IST (iso: 2026-12-24T22:06:28+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/01/27/india-eu-fta_b5319e6944506c3697da3d7936fdfc98.jpeg?w=1200&dpr=1.0 -->
 
-कलकत्ता हाई कोर्ट ने अभिषेक बनर्जी की सुरक्षा श्रेणी वाई कर दी। पहले उनकी सुरक्षा घटाकर एक्स श्रेणी कर दी गई थी। बनर्जी ने सुरक्षा घटाने के बाद हुए हमलों की शिकायत की थी। कलकत्ता हाई कोर्ट ने गुरुवार को तृणमूल कांग्रेस सांसद अभिषेक बनर्जी की सुरक्षा बढ़ाकर ‘वाई’ कैटेगरी की करने का आदेश दिया. पश्चिम बंगाल में सत्ता परिवर्तन के बाद उनकी सुरक्षा घटाकर ‘एक्स’ श्रेणी की कर दी गई थी.
+भारत और यूरोपीय संघ के बीच व्यापार समझौते से आयात-निर्यात शुल्क घटेंगे। यह सौदा बाजार पहुंच बढ़ाएगा और कार्बन उत्सर्जन कम करने के लक्ष्यों को भी आगे बढ़ाएगा। भारत-ईयू व्यापार समझौते से आयात-निर्यात शुल्क में कमी तो आएगी, साथ ही यह बाजार तक बेहतर पहुंच व कार्बन उत्सर्जन कम करने के लक्ष्यों को आगे बढ़ाने का भी अवसर है। व्यापार समझौते का पर्यावरणीय पहलू: क्या कार्बन टैक्स बनेगा चुनौती?
 
-### ['राहुल गांधी जिससे मिलते हैं गद्दार कहते हैं, ऐसा न हो अकेले पड़ जाएं', अमित शाह का बड़ा हमला](https://www.abplive.com/news/india/amit-shah-attacks-rahul-gandhi-over-his-gaddar-remarks-delimitation-women-reservation-bill-3231314)
-*ABP Live (India)* - Dec 24, 17:28 IST (iso: 2026-12-24T11:58:28+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/ef2dbb7a86b18c6e5cde58910754481717981134843651126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [फोरेंसिक जांच से पता चलेगी ड्राइवर की दिमागी हालत, खून की रिपोर्ट बताएगी नशे का असर](https://www.amarujala.com/delhi-ncr/sangam-vihar-bus-accident-forensic-examination-to-reveal-driver-s-mental-state-2026-12-25)
+*Amar Ujala Breaking* - Dec 25, 03:36 IST (iso: 2026-12-24T22:06:01+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/sagama-vahara-hathasa-ka-tasara-vadaya_9bf39593246eeb887e89ca4c2729bd40.gif?w=1200&dpr=1.0 -->
 
-अमित शाह ने लोकसभा में राहुल गांधी पर हमला किया। उन्होंने कहा कि गांधी गुस्से में हैं और मिलने वालों को गद्दार कहते हैं। शाह ने चेतावनी दी कि ऐसा न हो वे अकेले पड़ जाएं। केंद्रीय गृह मंत्री अमित शाह ने लोकसभा में नेता विपक्ष राहुल गांधी पर बड़ा हमला किया. उन्होंने कहा कि राहुल गांधी आजकल बड़े गुस्से में घूमते हैं, जो मिलता है उसको गद्दार कहते हैं.
+दिल्ली पुलिस ने संगम विहार में डीटीसी बस हादसे के आरोपी संजय कुमार की फोरेंसिक जांच शुरू की है। खून की रिपोर्ट से नशे का असर और दिमागी हालत पता चलेगी। दिल्ली पुलिस संगम विहार डीटीसी बस हादसे के आरोपी चालक संजय कुमार के खून की फोरेंसिक जांच करा रही है। फोरेंसिक जांच से पता चलेगी ड्राइवर की दिमागी हालत, खून की रिपोर्ट बताएगी नशे का असर।
 
-### ['हल्द्वानी में मेरी सभा के बाद अब राहुल के कार्यक्रम का शुद्धिकरण', खरगे का छलका दर्द, बोले- ये](https://www.abplive.com/news/india/mallikarjun-kharge-slams-bjp-rss-on-rahul-gandhi-asansol-visit-asansol-gangajal-sprinkling-3231276)
-*ABP Live (India)* - Dec 24, 16:11 IST (iso: 2026-12-24T10:41:37+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/20f31420b248c3e5dcbd844294c7cc601798108404796708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [कोहरे में घिरा उत्तर भारत, थम गई रफ्तार, बर्फ से लकदक पहाड़...मैदानी इलाकों में बारिश के आसार](https://www.amarujala.com/delhi-ncr/weather-update-north-india-blanketed-in-fog-movement-slows-down-2026-12-25)
+*Amar Ujala Breaking* - Dec 25, 03:35 IST (iso: 2026-12-24T22:05:31+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/1_c70e54a2aeba69de7b9d69715bd99039.jpeg?w=1200&dpr=1.0 -->
 
-आसनसोल में राहुल गांधी के काफिले पर गंगाजल छिड़कने की घटना पर कांग्रेस ने बीजेपी और आरएसएस पर छुआछूत बढ़ाने का आरोप लगाया। पार्टी अध्यक्ष मल्लिकार्जुन खरगे ने प्रधानमंत्री नरेंद्र मोदी से माफी मांगने की मांग की। पश्चिम बंगाल के आसनसोल में राहुल गांधी के काफिले के रास्ते पर गंगाजल छिड़ककर 'शुद्धिकरण' किए जाने के मामले में राजनीति गरमा गई है.
+घने कोहरे ने उत्तर भारत को अपनी चपेट में ले लिया है। इससे यातायात प्रभावित हुआ है और पहाड़ों में तापमान गिर गया है। मैदानी इलाकों में बारिश के आसार हैं। घने कोहरे ने पूरे उत्तर भारत को अपनी चपेट में ले लिया है।
 
-### [क्या ओवैसी का दारुस्सलाम बैंक सूद लेता है? आजम खान के '17% ब्याज' वाले आरोप का खुलासा](https://www.abplive.com/news/india/darussalam-bank-interest-controversy-between-azam-khan-and-owaisi-up-election-muslim-explained-3231260)
-*ABP Live (India)* - Dec 24, 15:57 IST (iso: 2026-12-24T10:27:43+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/4375f1c39162a5548f9dcca2f98bfb2a17981066405061317_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [चिप निर्यात प्रतिबंध वाले विधेयक के समर्थन में ट्रंप, वीटो से क्यों किया इनकार?](https://www.amarujala.com/world/us-and-china-extend-trade-truce-by-six-months-as-trump-backs-chip-export-restrictions-bill-2026-12-25)
+*Amar Ujala World* - Dec 25, 01:34 IST (iso: 2026-12-24T20:04:13+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/danalda-tarapa-amaraka-rashhatarapata_23386e625c25b47faffe8864ff5a244d.jpeg?w=1200&dpr=1.0 -->
 
-समाजवादी पार्टी के नेता आजम खान ने असदुद्दीन ओवैसी पर दारुस्सलाम बैंक के जरिए 17 प्रतिशत ब्याज लेने का आरोप लगाया। खान का दावा है कि ओवैसी मुस्लिम वोटों के लिए राजनीति करते हुए इस्लामी नियमों का उल्लंघन कर रहे हैं। उत्तर प्रदेश में मुस्लिम वोट की लड़ाई के बीच समाजवादी पार्टी के नेता आजम खान ने AIMIM चीफ और हैदराबाद सांसद असदुद्दीन ओवैसी पर सूद खाने का आरोप लगाया है.
+ट्रंप ने चिप निर्यात प्रतिबंध विधेयक का समर्थन किया। उन्होंने इस पर वीटो का प्रयोग नहीं किया। अमेरिका और चीन ने व्यापार तनाव को छह महीने के लिए स्थगित कर दिया। अमेरिका-चीन व्यापार समझौता: चिप निर्यात प्रतिबंध वाले विधेयक के समर्थन में ट्रंप, वीटो से क्यों किया इनकार?
 
-### [मोदी कैबिनेट ने 2 नई रेल लाइन की सौगात दी, हैदराबाद-विजवाड़ा 6 लेन हाईवे को भी मंजूरी](https://www.abplive.com/news/india/modi-cabinet-approves-hyderabad-vijayawada-6-lane-highway-odisha-two-rail-line-know-key-decisions-3231265)
-*ABP Live (India)* - Dec 24, 15:45 IST (iso: 2026-12-24T10:15:21+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/bc284eca6d191c9239a6e2a6fcf65ddc17981084303531368_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [बांग्लादेश में BNP-आवामी लीग के बीच दंगे, हाईवे जाम-बसें बंद, SP की हालत खराब](https://hindi.news18.com/world/south-asia-bangladesh-clashes-bnp-vs-awami-league-violence-leaves-35-injured-including-sp-amid-sheikh-hasina-return-rumours-11083289.html)
+*News18 Hindi (World)* - Dec 24, 23:54 IST (iso: 2026-12-24T18:24:43+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Bangladesh-Dhange-2026-12-d719d942f12f7dbb93c2f71920f160a7-1200x800.jpg -->
 
-केंद्रीय मंत्रिमंडल ने ओडिशा में दो नई रेल लाइनों और तेलंगाना-आंध्र में हैदराबाद-विजयवाड़ा हाईवे को छह लेन बनाने की मंजूरी दी। पहली लाइन 113 किलोमीटर लंबी होगी, जबकि दूसरी 50 किलोमीटर की होगी। मोदी कैबिनेट ने गुरुवार (24 दिसंबर) को ओडिशा की दो रेल लाइन और तेलंगाना और आंध्र प्रदेश में NH-65 के हैदराबाद-विजयवाड़ा सेक्शन को छह लेन का बनाने की मंजूरी दे दी है.
+बांग्लादेश के बरगुना में BNP और अवामी लीग समर्थकों के बीच भिड़ंत हुई। कम से कम 35 लोग जख्मी हुए, जिनमें एसपी भी शामिल हैं। गोपालगंज में हाईवे जाम और बसें बंद रही हैं। इधर शेख हसीना की वापसी की खबरें चल रही हैं, उधर बांग्लादेश के बरगुना में अवामी लीग, BNP समर्थकों और पुलिस में भिड़ंत हो गई. एसपी समेत 16 जवानों समेत कम से कम 35 लोग जख्मी हुए.
 
-### [केक, हेलमेट और चाकू, कोयंबटूर में मिली युवती की सिर कटी लाश, मची सनसनी](https://www.abplive.com/news/india/coimbatore-24-year-it-employee-murder-case-headless-dead-body-found-3231231)
-*ABP Live (India)* - Dec 24, 14:55 IST (iso: 2026-12-24T09:25:02+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/e332d37cef11de06de2ba355b4b9ae0d17981031299591115_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [फ्लाइट में मोबाइल बैटरी से लगी आग? 18 मिनटों के अंदर केबिन के अंदर मची चीख-पुकार, दिल दहला देगा](https://hindi.news18.com/world/rest-of-world-pelita-air-flight-ip213-emergency-landing-cabin-fire-video-sparks-lithium-battery-safety-warning-in-indonesia-mobile-phone-laptop-battery-11083148.html)
+*News18 Hindi (World)* - Dec 24, 23:13 IST (iso: 2026-12-24T17:43:46+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Indonesia-Flight-Fire-2026-12-b4ff9e3533c75de33e1061d6d2bd1dc8-1200x800.jpg -->
 
-कोयंबटूर में 24 वर्षीय आईटी कर्मचारी का सिर कटा शव श्मशान घाट के पास मिला। जन्मदिन के उपहार और केक के अवशेष वहाँ बिखरे थे। पुलिस उसके बॉयफ्रेंड की तलाश में है, जो दो सब-इंस्पेक्टरों का बेटा है। तमिलनाडु के कोयंबटूर में 24 साल की एक IT कर्मचारी का सिर कटा शव मिला है. ऐसा माना जा रहा है कि जन्मदिन मनाने के दौरान कुछ ऐसा हुआ जिसने एक भयानक रूप ले लिया.
+Pelita Air flight IP213 from Surabaya to Jakarta returned after 18 minutes when a fire broke out in the overhead bin. Video इंडोनेशिया में सुराबाया से जकार्ता जा रही पेलिटा एयर की फ्लाइट IP213 को 18 मिनट में ही लौटाना पड़ा. इस फ्लाइट में मिड एयर ऊपर के डिब्बे में आग लग गई थी. केबिन में अफरा-तफरी मच गई. वायरल वीडियो में काला धुआं और लपटें साफ दिखाई दे रही हैं.
 
-### [शेख हसीना की हो रही घर वापसी, BSF के माथे पर क्‍यों बढ़ रही सिलवटें, क्‍या है पूरे मामले में बॉर्डर](https://hindi.news18.com/news/nation/sheikh-hasina-bangladesh-return-potential-routes-bsf-bgb-tension-petrapole-benapole-agartala-akhaura-border-11081947.html)
-*News18 Hindi (World)* - Dec 24, 14:13 IST (iso: 2026-12-24T08:43:57+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-2026-12-d5aeb67651161869adeeedd6b6f34053-1200x800.jpg -->
+### [26 दिसंबर को कोलकाता पहुंचेंगी शेख हसीना, फिर वहां से इस रूट करेंगे बांग्लादेश वापसी, सामने आया नया](https://hindi.news18.com/world/south-asia-sheikh-hasina-return-plan-shifts-kolkata-arrival-set-for-dec-26-dhaka-flight-or-petrapole-border-next-11083091.html)
+*News18 Hindi (World)* - Dec 24, 22:18 IST (iso: 2026-12-24T16:48:12+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-To-Reach-Kolkata-2026-12-d45108597607860992e159f3c500dc85-1200x800.jpg -->
 
-शेख हसीना की संभावित वापसी से सीमा सुरक्षा बल की चिंता बढ़ गई है। बॉर्डर पर संभावित अशांति और भीड़ को नियंत्रित करने के लिए विशेष इंतजाम किए जा रहे हैं। सुरक्षा बल स्थिति को संभालने के लिए तैयार है। शेख हसीना की घर वापसी ने बीएसएफ के माथे पर बल बढ़ा दिए हैं. बीएसएफ का डर घर वापसी के दौरान पैदा होने वाले हालात को लेकर है.
-
----
-
-## यूरोप और रूस
-
-### [दिल्ली HC के जस्टिस ने विदाई भाषण में कॉलेजियम पर उठाए सवाल, 'मैंने आत्महत्या तक की सोच ली थी'](https://www.abplive.com/news/india/delhi-high-court-justice-girish-kathpalia-thought-of-committing-suicide-criticises-collegium-3231300)
-*ABP Live (India)* - Dec 24, 16:47 IST (iso: 2026-12-24T11:17:50+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/24/5f6f8f455f3537061534136be111417f1798111058902708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-दिल्ली हाईकोर्ट के जस्टिस गिरीश कठपालिया ने विदाई भाषण में कॉलेजियम पर सवाल उठाए। उन्होंने कहा कि उनका प्रमोशन दो बार रोका गया। उन्होंने कॉलेजियम सदस्यों के व्यवहार से हुई नाराजगी का जिक्र किया। दिल्ली हाईकोर्ट के जस्टिस गिरीश कठपालिया ने अपने विदाई भाषण में कॉलेजियम व्यवस्था पर नाराजगी जताई है. उन्होंने आरोप लगाया कि हाईकोर्ट में उनके प्रोमोशन को दो बार रोका गया और नजरअंदाज किया गया.
+बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना 26 दिसंबर को कोलकाता पहुंचने की योजना बना रही हैं। अगले दिन इंडिगो फ्लाइट से ढाका जाने का प्रयास होगा। पेट्रापोल बॉर्डर बैकअप रूट के रूप में 28 दिसंबर के लिए तय है। बांग्लादेश की पूर्व पीएम शेख हसीना की वापसी का नया प्लान सामने आया है. दावा है कि वो 26 दिसंबर को कोलकाता पहुंच सकती हैं.
 
 ---
 

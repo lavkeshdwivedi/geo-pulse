@@ -1,28 +1,22 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 24, 2026 23:04 IST
+**Updated:** December 25, 2026 03:47 IST
 
 ---
 
 ## Asia-Pacific
+
+### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
+*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
+
+The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
 
 ### [Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa](https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece)
 *The Hindu (International)* - Dec 24, 21:56 IST (iso: 2026-12-24T16:26:55+00:00)
 <!-- image: https://th-i.thgim.com/public/incoming/7fx87h/article71854104.ece/alternates/LANDSCAPE_1200/2026-12-24T120121Z_724688698_RC28EPAP9M7K_RTRMADP_3_PAKISTAN-ATTACK.JPG -->
 
 Pakistan dismissed Afghan Taliban claims of airstrikes in North Waziristan as frivolous. Kabul alleged the strikes targeted a joint intelligence and Islamic State facility. The Pakistani government denied the operation occurred. The Afghan Taliban’s Defence Ministry on December 23 said they launched airstrikes at a facility in Khyber Pakhtunkhwa’s North Waziristan district, alleging that it served as a joint centre for Pakistani intelligence as well as Islamic State terrorists.
-
-### [UN urges India, Bangladesh to resolve Hasina return issue in 'spirit of good neighbourly relations'](https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece)
-*The Hindu (International)* - Dec 24, 12:39 IST (iso: 2026-12-24T07:09:58+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/cd4e6t/article71851940.ece/alternates/LANDSCAPE_1200/Nearby1_G39GVIU2C.1G39GVJAVL.3.jpg -->
-
-The United Nations urged India and Bangladesh to resolve the Hasina return issue. They called for a solution in the spirit of good neighbourly relations. She deferred her planned December 16 return to an unspecified date by December 31. Initially, it was said she planned to return home on December 16, the day Bangladesh celebrates its victory over Pakistan in the 1971 Liberation War.
-
-### [Should Indonesia really let China’s AI fact-check its news?](https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/)
-*Asia Times* - Dec 24, 10:03 IST (iso: 2026-12-24T04:33:28+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg -->
-
-Indonesia’s state news agency Antara met with China’s Xinhua to discuss artificial intelligence collaboration. Xinhua offered help with AI-assisted fact-checking. This raised questions about allowing a foreign state to verify Indonesian news content. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence. On December 7, Antara joined a media gathering that Xinhua hosted in Jakarta.
 
 ### [Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians](https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html)
 *Radio Free Europe / Liberty* - Dec 23, 16:07 IST (iso: 2026-12-23T10:37:31+00:00)
@@ -51,6 +45,12 @@ A U. S.-brokered Christmas truce began between Russia and Ukraine. This marks th
 <!-- image: https://th-i.thgim.com/public/incoming/fio3kt/article71853762.ece/alternates/LANDSCAPE_1200/2026-12-24T143151Z_1282589015_RC2WCPAR3XC2_RTRMADP_3_UKRAINE-CRISIS-ENERGY.JPG -->
 
 Russia and Ukraine accused each other of breaking the Christmas ceasefire. A Russian missile and drone barrage killed 17 people in Kyiv. Authorities closed a key bridge after the attack. The U. S.-brokered ceasefire took effect at 11:01 p. m. Wednesday (2101 GMT) (December 23, 2026), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said.
+
+### [Making Christmas miracles possible in Ukraine’s frontline communities](https://news.un.org/feed/view/en/story/2026/12/1169063)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image560x340cropped.jpg -->
+
+Five children in Mala Shesternia, Kherson region, wrote letters to Saint Nicholas. They requested toys and an end to the war. The children seek safety from ongoing conflict in their frontline community. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.
 
 ### [Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees](https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html)
 *Radio Free Europe / Liberty* - Dec 24, 13:49 IST (iso: 2026-12-24T08:19:15+00:00)
@@ -100,6 +100,12 @@ The UN reported at least 20 civilians killed and over 70 injured across Ukraine.
 
 Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The Hong Kong media tycoon is serving a 20-year sentence. He turned 79 in prison two weeks ago. Supporters fear for his life due to his health condition. Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentenceCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago.
 
+### [Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears](https://news.un.org/feed/view/en/story/2026/12/1169054)
+*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg -->
+
+UNICEF warned that hundreds of thousands of Ukrainian children now live underground. Relentless attacks force them to learn, sleep, and undergo surgery in shelters. This marks the fifth Christmas of full-scale war. Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.
+
 ---
 
 ## Middle East & Africa
@@ -110,17 +116,17 @@ Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The
 
 Palestinian Christian scouts marched into Bethlehem’s Manger Square for Christmas. They carried drums and bagpipes through the West Bank city. A decorated tree stood in the square as celebrations continued. Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments.
 
-### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
-
-The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
-
 ### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
 *UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
 
 Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
+
+### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
+
+The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
 
 ### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
 *Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
@@ -130,7 +136,7 @@ A UAE royal family member sold his stake in World Liberty Financial. This follow
 
 ### [WHO congratulates Kenya on ending Ebola, but upholds need for vigilance](https://news.un.org/feed/view/en/story/2026/12/1169060)
 *UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg -->
 
 The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
 
@@ -139,12 +145,6 @@ The World Health Organization commended Kenya for ending its Ebola outbreak. The
 <!-- image: https://gdb.rferl.org/80EBB075-C4F4-4421-84FF-A0849B2C6EA4.jpg -->
 
 Romania is pressing the Council of Europe to help recover gold and cash sent to tsarist Russia in 1916. The Bolsheviks seized the assets after taking power. Bucharest has pursued the claim for 110 years. The international body now backs the bid. In 1916, Romania sent gold, treasure, and cash to tsarist Russia for safekeeping amid World War I. Then, the Bolsheviks seized power, as well as the Romanian treasure.
-
-### [Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN](https://news.un.org/feed/view/en/story/2026/12/1169046)
-*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg -->
-
-The United Nations estimates that Gaza and the West Bank require 4.6 billion dollars in humanitarian aid for 2027. Acting Special Coordinator Ramiz Alakbarov presented the needs assessment in Geneva. He warned that conditions in the region are deteriorating rapidly. Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.
 
 ### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
 *UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
