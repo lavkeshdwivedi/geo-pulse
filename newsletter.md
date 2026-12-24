@@ -1,10 +1,56 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 24, 2026 16:31 IST
+**Updated:** December 24, 2026 23:04 IST
+
+---
+
+## Asia-Pacific
+
+### [Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa](https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece)
+*The Hindu (International)* - Dec 24, 21:56 IST (iso: 2026-12-24T16:26:55+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/7fx87h/article71854104.ece/alternates/LANDSCAPE_1200/2026-12-24T120121Z_724688698_RC28EPAP9M7K_RTRMADP_3_PAKISTAN-ATTACK.JPG -->
+
+Pakistan dismissed Afghan Taliban claims of airstrikes in North Waziristan as frivolous. Kabul alleged the strikes targeted a joint intelligence and Islamic State facility. The Pakistani government denied the operation occurred. The Afghan Taliban’s Defence Ministry on December 23 said they launched airstrikes at a facility in Khyber Pakhtunkhwa’s North Waziristan district, alleging that it served as a joint centre for Pakistani intelligence as well as Islamic State terrorists.
+
+### [UN urges India, Bangladesh to resolve Hasina return issue in 'spirit of good neighbourly relations'](https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece)
+*The Hindu (International)* - Dec 24, 12:39 IST (iso: 2026-12-24T07:09:58+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/cd4e6t/article71851940.ece/alternates/LANDSCAPE_1200/Nearby1_G39GVIU2C.1G39GVJAVL.3.jpg -->
+
+The United Nations urged India and Bangladesh to resolve the Hasina return issue. They called for a solution in the spirit of good neighbourly relations. She deferred her planned December 16 return to an unspecified date by December 31. Initially, it was said she planned to return home on December 16, the day Bangladesh celebrates its victory over Pakistan in the 1971 Liberation War.
+
+### [Should Indonesia really let China’s AI fact-check its news?](https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/)
+*Asia Times* - Dec 24, 10:03 IST (iso: 2026-12-24T04:33:28+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg -->
+
+Indonesia’s state news agency Antara met with China’s Xinhua to discuss artificial intelligence collaboration. Xinhua offered help with AI-assisted fact-checking. This raised questions about allowing a foreign state to verify Indonesian news content. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence. On December 7, Antara joined a media gathering that Xinhua hosted in Jakarta.
+
+### [Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians](https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html)
+*Radio Free Europe / Liberty* - Dec 23, 16:07 IST (iso: 2026-12-23T10:37:31+00:00)
+<!-- image: https://gdb.rferl.org/1695b93d-593a-40de-436f-08de3c92853e_cx0_cy4_cw0_w1200_h630.jpg -->
+
+Pakistani air strikes killed twelve civilians, including women and children, in Afghanistan's border region overnight. Taliban authorities confirmed the deaths. Islamabad claims the area hosts militants targeting Pakistan's northwestern region. The strikes intensified cross-border hostilities between the two nations. Taliban authorities say an overnight Pakistani air strike killed 12 civilians, including women and children, in Afghanistan's border region, an area that Islamabad says is being used by anti-Pakistan militants for attacks in Pakistan's northwestern region.
+
+### [North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup](https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy)
+*The Guardian* - Dec 23, 10:42 IST (iso: 2026-12-23T05:12:59+00:00)
+<!-- image: https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=b2992c4fab90b3d2da1b771cd7ae508d -->
+
+North Korea condemned Japan's new security strategy as reckless. Pyongyang warned the military buildup could make Japan a target. The statement followed Japan's national security overhaul and defence budget increase. Tensions rose between the two nations over regional defence postures. Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increaseNorth Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry.
 
 ---
 
 ## Europe & Russia
+
+### [U.S.-brokered Christmas truce begins between Russia, Ukraine](https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece)
+*The Hindu (International)* - Dec 24, 21:48 IST (iso: 2026-12-24T16:18:19+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/xura4a/article71851297.ece/alternates/LANDSCAPE_1200/AFP_E3BZ8CQ.jpg -->
+
+A U. S.-brokered Christmas truce began between Russia and Ukraine. This marks the first of three planned 48-hour pauses. Additional stops are scheduled for New Year’s and Orthodox Christmas. The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8.
+
+### [Russia, Ukraine accuse each other of violating Christmas ceasefire](https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece)
+*The Hindu (International)* - Dec 24, 20:43 IST (iso: 2026-12-24T15:13:42+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/fio3kt/article71853762.ece/alternates/LANDSCAPE_1200/2026-12-24T143151Z_1282589015_RC2WCPAR3XC2_RTRMADP_3_UKRAINE-CRISIS-ENERGY.JPG -->
+
+Russia and Ukraine accused each other of breaking the Christmas ceasefire. A Russian missile and drone barrage killed 17 people in Kyiv. Authorities closed a key bridge after the attack. The U. S.-brokered ceasefire took effect at 11:01 p. m. Wednesday (2101 GMT) (December 23, 2026), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said.
 
 ### [Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees](https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html)
 *Radio Free Europe / Liberty* - Dec 24, 13:49 IST (iso: 2026-12-24T08:19:15+00:00)
@@ -14,7 +60,7 @@ Andrei and Varvara Latyshevich, Belarusian evangelical Christians, received 11-y
 
 ### [Russia-Ukraine Christmas Cease-Fire Takes Effect Hours After Deadly Russian Barrage](https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html)
 *Radio Free Europe / Liberty* - Dec 24, 13:29 IST (iso: 2026-12-24T07:59:09+00:00)
-<!-- image: https://gdb.rferl.org/7dfb6378-33bd-48ea-8c3c-6e0edf09eda4_cx0_cy3_cw0_w1200_h630.jpg -->
+<!-- image: https://gdb.rferl.org/f3c83c6b-c1ef-44ee-a0ba-8fc24be13f81_w1200_h630.jpg -->
 
 A 48-hour Christmas cease-fire between Russia and Ukraine took effect. It followed a deadly Russian missile barrage that struck Kyiv, Zaporizhzhya, and Dnipro. Ukrainian officials reported at least 19 people died in the attacks. A 48-hour Christmas cease-fire between Russia and Ukraine has taken effect following a deadly Russian barrage that struck Kyiv with ballistic missiles and also hit Zaporizhzhya and Dnipro, killing at least 19 people, according to Ukrainian officials.
 
@@ -54,55 +100,27 @@ The UN reported at least 20 civilians killed and over 70 injured across Ukraine.
 
 Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The Hong Kong media tycoon is serving a 20-year sentence. He turned 79 in prison two weeks ago. Supporters fear for his life due to his health condition. Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentenceCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago.
 
-### [Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears](https://news.un.org/feed/view/en/story/2026/12/1169054)
-*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image770x420cropped.jpg -->
-
-Hundreds of thousands of Ukrainian children now spend more time underground due to relentless attacks. UNICEF warns they learn, sleep, and sometimes undergo surgery in these shelters. This marks the fifth Christmas of full-scale war, pushing childhood into basements and bunkers. Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.
-
-### [Georgia Holdout Threatens OSCE Leadership Deal As Tbilisi Defends Right To Object](https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html)
-*Radio Free Europe / Liberty* - Dec 22, 06:25 IST (iso: 2026-12-22T00:55:27+00:00)
-<!-- image: https://gdb.rferl.org/cefcd35b-c512-46b7-b15e-f68606b9acc2_w1200_h630.jpg -->
-
-Georgia is the sole obstacle to a compromise on OSCE leadership. Two US and European sources confirm Tbilisi remains the only holdout. The dispute blocks progress on the organization's future direction. Georgia is holding up a major compromise on the future leadership of the Organization for Security and Co-operation in Europe (OSCE), with two US and European sources familiar with the talks telling RFE/RL that Tbilisi remains the only obstacle to moving forward.
-
-### [Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China](https://news.un.org/feed/view/en/story/2026/12/1169043)
-*UN News* - Dec 21, 17:30 IST (iso: 2026-12-21T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg -->
-
-More than 10 people died in attacks on Zaporizhzhia over three days. Over 70 others were injured in the southeastern Ukrainian city. The UN aid coordination office reported the casualties on Monday. The strikes represent a significant escalation in local violence. More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.
-
----
-
-## Asia-Pacific
-
-### [UN urges India, Bangladesh to resolve Hasina return issue in 'spirit of good neighbourly relations'](https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece)
-*The Hindu (International)* - Dec 24, 12:39 IST (iso: 2026-12-24T07:09:58+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/cd4e6t/article71851940.ece/alternates/LANDSCAPE_1200/Nearby1_G39GVIU2C.1G39GVJAVL.3.jpg -->
-
-The United Nations urged India and Bangladesh to resolve the Hasina return issue. They called for a solution in the spirit of good neighbourly relations. She deferred her planned December 16 return to an unspecified date by December 31. Initially, it was said she planned to return home on December 16, the day Bangladesh celebrates its victory over Pakistan in the 1971 Liberation War.
-
-### [Should Indonesia really let China’s AI fact-check its news?](https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/)
-*Asia Times* - Dec 24, 10:03 IST (iso: 2026-12-24T04:33:28+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg -->
-
-Indonesia’s state news agency Antara met with China’s Xinhua to discuss artificial intelligence collaboration. Xinhua offered help with AI-assisted fact-checking. This raised questions about allowing a foreign state to verify Indonesian news content. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence. On December 7, Antara joined a media gathering that Xinhua hosted in Jakarta.
-
-### [Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians](https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html)
-*Radio Free Europe / Liberty* - Dec 23, 16:07 IST (iso: 2026-12-23T10:37:31+00:00)
-<!-- image: https://gdb.rferl.org/1695b93d-593a-40de-436f-08de3c92853e_cx0_cy4_cw0_w1200_h630.jpg -->
-
-Pakistani air strikes killed twelve civilians, including women and children, in Afghanistan's border region overnight. Taliban authorities confirmed the deaths. Islamabad claims the area hosts militants targeting Pakistan's northwestern region. The strikes intensified cross-border hostilities between the two nations. Taliban authorities say an overnight Pakistani air strike killed 12 civilians, including women and children, in Afghanistan's border region, an area that Islamabad says is being used by anti-Pakistan militants for attacks in Pakistan's northwestern region.
-
-### [North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup](https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy)
-*The Guardian* - Dec 23, 10:42 IST (iso: 2026-12-23T05:12:59+00:00)
-<!-- image: https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=b2992c4fab90b3d2da1b771cd7ae508d -->
-
-North Korea condemned Japan's new security strategy as reckless. Pyongyang warned the military buildup could make Japan a target. The statement followed Japan's national security overhaul and defence budget increase. Tensions rose between the two nations over regional defence postures. Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increaseNorth Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry.
-
 ---
 
 ## Middle East & Africa
+
+### [Bethlehem celebrates Christmas with hopes for post-war turnaround](https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece)
+*The Hindu (International)* - Dec 24, 18:48 IST (iso: 2026-12-24T13:18:35+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/fnds4t/article71853046.ece/alternates/LANDSCAPE_1200/2026-12-24T095954Z_1796691045_RC28EPA7DMVE_RTRMADP_3_CHRISTMAS-SEASON-PATRIARCH.JPG -->
+
+Palestinian Christian scouts marched into Bethlehem’s Manger Square for Christmas. They carried drums and bagpipes through the West Bank city. A decorated tree stood in the square as celebrations continued. Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments.
+
+### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
+
+The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
+
+### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
+
+Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
 
 ### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
 *Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
@@ -110,23 +128,11 @@ North Korea condemned Japan's new security strategy as reckless. Pyongyang warne
 
 A UAE royal family member sold his stake in World Liberty Financial. This followed a ProPublica report showing the firm functioned as a personal payment account for the Trump family. The exit occurred hours after the investigation revealed the company's financial structure. A member of the United Arab Emirates (UAE) royal family has dumped his stake in President Donald Trump’s cryptocurrency venture, hours after ProPublica revealed that the firm served “almost like a Venmo account” for the president and his family.
 
-### [Outcry as Mexican vampire author charged with inciting real-life murder](https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico)
-*The Guardian* - Dec 23, 18:08 IST (iso: 2026-12-23T12:38:02+00:00)
-<!-- image: https://i.guim.co.uk/img/media/79c16018cf5b54468d011c9f2c9dd5a043559b6a/1510_0_5301_4245/master/5301.jpg?width=140&quality=85&auto=format&fit=max&s=8442b0684816dd74b8ea14a82a35ae31 -->
-
-Mexican prosecutors arrested horror author Sergio-Jesús Rodríguez for inciting murder. They alleged his vampire novel inspired a reader to kill a woman last year. The president questioned the arrest of the 59-year-old writer in Jalisco. President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to killMexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the western state of Jalisco arrested 59-year-old Sergio-Jesús Rodríguez last Friday in th.
-
 ### [WHO congratulates Kenya on ending Ebola, but upholds need for vigilance](https://news.un.org/feed/view/en/story/2026/12/1169060)
 *UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg -->
 
 The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
-
-### [A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
-*The Guardian* - Dec 23, 11:30 IST (iso: 2026-12-23T06:00:25+00:00)
-<!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
-
-A magnitude 6.5 quake in Botswana on 12 April 2017 reactivated a fault in a 3.7‑billion‑year‑old continental Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-y.
 
 ### [Moscow Warns Bucharest Over Bid To Reclaim Bolshevik Loot](https://www.rferl.org/a/russia-romania-brussels-gold-jewels-treasure-bolshevik-tensions-eu/33925825.html)
 *Radio Free Europe / Liberty* - Dec 23, 00:31 IST (iso: 2026-12-22T19:01:32+00:00)
@@ -142,7 +148,7 @@ The United Nations estimates that Gaza and the West Bank require 4.6 billion dol
 
 ### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
 *UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg -->
 
 The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
 
@@ -161,12 +167,6 @@ Santiago governor Claudio Orrego demanded Anglo American lose its mining licence
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image770x420cropped.jpg -->
 
 UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
-
-### [US Democrats’ win in 2026 doesn’t mean big money lost](https://asiatimes.com/2026/12/us-democrats-win-in-2026-doesnt-mean-big-money-lost/)
-*Asia Times* - Dec 23, 11:09 IST (iso: 2026-12-23T05:39:19+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/James-Talarico-US-Democratic-Party-2026-Midterm-Elections.jpg -->
-
-Media coverage of 2026 political spending focused on wealthy donors and high totals. It ignored how money distribution reveals political dynamics. Democrats won despite this financial imbalance. The reporting failed to explain the structural role of capital in American elections. Mass media coverage of political money is typically very thin gruel. We get spicy tales of megarich donors and stupefying spending totals, but rarely much sense of what the distribution of all that money reveals about American politics.
 
 ---
 
