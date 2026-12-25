@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 25, 2026 15:08 IST
+**Updated:** December 25, 2026 22:26 IST
 
 ---
 
@@ -88,12 +88,6 @@ The UN reported at least 20 civilians killed and over 70 injured across Ukraine.
 
 Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The Hong Kong media tycoon is serving a 20-year sentence. He turned 79 in prison two weeks ago. Supporters fear for his life due to his health condition. Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentenceCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago.
 
-### [Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears](https://news.un.org/feed/view/en/story/2026/12/1169054)
-*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg -->
-
-UNICEF warned that hundreds of thousands of Ukrainian children now live underground. Relentless attacks force them to learn, sleep, and undergo surgery in shelters. This marks the fifth Christmas of full-scale war. Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.
-
 ---
 
 ## Middle East & Africa
@@ -118,7 +112,7 @@ A UAE royal family member sold his stake in World Liberty Financial. This follow
 
 ### [WHO congratulates Kenya on ending Ebola, but upholds need for vigilance](https://news.un.org/feed/view/en/story/2026/12/1169060)
 *UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg -->
 
 The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
 
@@ -127,12 +121,6 @@ The World Health Organization commended Kenya for ending its Ebola outbreak. The
 <!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
 
 A magnitude 6.5 earthquake struck Botswana in 2017. It revealed a reactivated fault in a 3.7-billion-year-old continental core. Geologists say this challenges current plate tectonic models. The discovery provides rare insight into how ancient continental rifts form and behave over geological time. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
-
-### [Moscow Warns Bucharest Over Bid To Reclaim Bolshevik Loot](https://www.rferl.org/a/russia-romania-brussels-gold-jewels-treasure-bolshevik-tensions-eu/33925825.html)
-*Radio Free Europe / Liberty* - Dec 23, 00:31 IST (iso: 2026-12-22T19:01:32+00:00)
-<!-- image: https://gdb.rferl.org/80EBB075-C4F4-4421-84FF-A0849B2C6EA4.jpg -->
-
-Romania is pressing the Council of Europe to help recover gold and cash sent to tsarist Russia in 1916. The Bolsheviks seized the assets after taking power. Bucharest has pursued the claim for 110 years. The international body now backs the bid. In 1916, Romania sent gold, treasure, and cash to tsarist Russia for safekeeping amid World War I. Then, the Bolsheviks seized power, as well as the Romanian treasure.
 
 ### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
 *UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
@@ -145,6 +133,18 @@ The United Nations and partners reached 95 million people with life-saving suppo
 <!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 The Houthis have tightened their siege on Taiz, Yemen. The city is the primary front in the conflict. Their tactics primarily harm civilians. Humanitarian corridors remain closed, worsening the suffering of residents trapped in the south-central city under heavy military pressure. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion.
+
+### [What’s Next for Peace Efforts in Sudan?](https://www.crisisgroup.org/qna/africa/sudan-united-arab-emirates/after-quad-whats-next-peace-efforts-sudan)
+*International Crisis Group* - Dec 18, 22:36 IST (iso: 2026-12-18T17:06:00+00:00)
+<!-- image: https://images.pexels.com/photos/5802888/pexels-photo-5802888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+The United Arab Emirates withdrew from the Quad, a U. S.-convened group tasked with ending Sudan's civil war. Crisis Group analysts Alan Boswell and Yasmine Farouk assessed the move's impact on ongoing peacemaking efforts. The exit complicates diplomatic coordination among the remaining member states. It signals a shift in regional engagement strategies for the conflict. The United Arab Emirates has exited the Quad, a group of countries that the U. S.
+
+### [What’s at Stake as Uganda Expands Its Mission in DR Congo?](https://www.crisisgroup.org/vid/africa/uganda/whats-stake-uganda-expands-its-mission-dr-congo)
+*International Crisis Group* - Dec 18, 19:31 IST (iso: 2026-12-18T14:01:00+00:00)
+<!-- image: https://images.pexels.com/photos/39200281/pexels-photo-39200281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Uganda is expanding its military presence in the eastern Democratic Republic of Congo. The move is driven by security concerns, economic interests, and regional ambitions. Crisis Group project director Richard Moncrieff argues that clear limits on the intervention are necessary. Without those boundaries, the deployment risks creating further instability in the Great Lakes region. In this video, Richard Moncrieff, Crisis Group Project Director for the Great Lakes, explains how Uganda’s security concerns, economic interests and regional ambitions are shaping its role in eastern Congo, and why clear limits on its intervention are needed to prevent further instability.
 
 ---
 
