@@ -1,6 +1,6 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 25, 2026 03:47 IST
+**Updated:** December 25, 2026 08:21 IST
 
 ---
 
@@ -11,6 +11,12 @@
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
 
 The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
+
+### [Beyond retaliation: China’s export curbs](https://www.thehindu.com/news/international/beyond-retaliation-chinas-export-curbs/article71854264.ece)
+*The Hindu (International)* - Dec 24, 22:40 IST (iso: 2026-12-24T17:10:22+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/81e7cd/article71854271.ece/alternates/LANDSCAPE_1200/AFP_84Y9463.jpg -->
+
+Beijing has expanded its export control regime to target strategic denial rather than simple retaliation. The system relies on China’s dominance in global supply chains to restrict access to critical materials. However, the strategy lacks the deep knowledge advantage that the United States holds over its rivals. This gap limits the effectiveness of Beijing’s coercive tools in high-tech sectors. The approach remains constrained by the absence of a definitive capability gap.
 
 ### [Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa](https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece)
 *The Hindu (International)* - Dec 24, 21:56 IST (iso: 2026-12-24T16:26:55+00:00)
@@ -45,12 +51,6 @@ A U. S.-brokered Christmas truce began between Russia and Ukraine. This marks th
 <!-- image: https://th-i.thgim.com/public/incoming/fio3kt/article71853762.ece/alternates/LANDSCAPE_1200/2026-12-24T143151Z_1282589015_RC2WCPAR3XC2_RTRMADP_3_UKRAINE-CRISIS-ENERGY.JPG -->
 
 Russia and Ukraine accused each other of breaking the Christmas ceasefire. A Russian missile and drone barrage killed 17 people in Kyiv. Authorities closed a key bridge after the attack. The U. S.-brokered ceasefire took effect at 11:01 p. m. Wednesday (2101 GMT) (December 23, 2026), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said.
-
-### [Making Christmas miracles possible in Ukraine’s frontline communities](https://news.un.org/feed/view/en/story/2026/12/1169063)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image560x340cropped.jpg -->
-
-Five children in Mala Shesternia, Kherson region, wrote letters to Saint Nicholas. They requested toys and an end to the war. The children seek safety from ongoing conflict in their frontline community. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.
 
 ### [Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees](https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html)
 *Radio Free Europe / Liberty* - Dec 24, 13:49 IST (iso: 2026-12-24T08:19:15+00:00)
@@ -110,23 +110,17 @@ UNICEF warned that hundreds of thousands of Ukrainian children now live undergro
 
 ## Middle East & Africa
 
-### [Bethlehem celebrates Christmas with hopes for post-war turnaround](https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece)
-*The Hindu (International)* - Dec 24, 18:48 IST (iso: 2026-12-24T13:18:35+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/fnds4t/article71853046.ece/alternates/LANDSCAPE_1200/2026-12-24T095954Z_1796691045_RC28EPA7DMVE_RTRMADP_3_CHRISTMAS-SEASON-PATRIARCH.JPG -->
+### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
 
-Palestinian Christian scouts marched into Bethlehem’s Manger Square for Christmas. They carried drums and bagpipes through the West Bank city. A decorated tree stood in the square as celebrations continued. Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments.
+The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
 
 ### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
 *UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
 
 Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
-
-### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
-
-The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
 
 ### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
 *Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
@@ -167,6 +161,16 @@ Santiago governor Claudio Orrego demanded Anglo American lose its mining licence
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image770x420cropped.jpg -->
 
 UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
+
+---
+
+## Global / Multilateral
+
+### [What’s changed, what’s next and why UN reform matters](https://news.un.org/feed/view/en/story/2026/12/1169052)
+*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image560x340cropped.jpg -->
+
+Guy Ryder, the United Nations Under-Secretary-General for Policy, assessed the UN80 Initiative as its initial phase concludes. The program aimed to streamline operations and enhance coordination across the global body. Ryder highlighted specific efforts to improve institutional efficiency during this period. The initiative now shifts focus to laying the groundwork for broader structural changes. These steps prepare the organization for future reform discussions.
 
 ---
 
