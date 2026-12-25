@@ -1,10 +1,16 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 25, 2026 08:21 IST
+**Updated:** December 25, 2026 15:08 IST
 
 ---
 
 ## Asia-Pacific
+
+### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
+*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
+<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
+
+A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
 
 ### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
 *Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
@@ -12,17 +18,11 @@
 
 The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
 
-### [Beyond retaliation: China’s export curbs](https://www.thehindu.com/news/international/beyond-retaliation-chinas-export-curbs/article71854264.ece)
-*The Hindu (International)* - Dec 24, 22:40 IST (iso: 2026-12-24T17:10:22+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/81e7cd/article71854271.ece/alternates/LANDSCAPE_1200/AFP_84Y9463.jpg -->
+### [Should Indonesia really let China’s AI fact-check its news?](https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/)
+*Asia Times* - Dec 24, 10:03 IST (iso: 2026-12-24T04:33:28+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg -->
 
-Beijing has expanded its export control regime to target strategic denial rather than simple retaliation. The system relies on China’s dominance in global supply chains to restrict access to critical materials. However, the strategy lacks the deep knowledge advantage that the United States holds over its rivals. This gap limits the effectiveness of Beijing’s coercive tools in high-tech sectors. The approach remains constrained by the absence of a definitive capability gap.
-
-### [Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa](https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece)
-*The Hindu (International)* - Dec 24, 21:56 IST (iso: 2026-12-24T16:26:55+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/7fx87h/article71854104.ece/alternates/LANDSCAPE_1200/2026-12-24T120121Z_724688698_RC28EPAP9M7K_RTRMADP_3_PAKISTAN-ATTACK.JPG -->
-
-Pakistan dismissed Afghan Taliban claims of airstrikes in North Waziristan as frivolous. Kabul alleged the strikes targeted a joint intelligence and Islamic State facility. The Pakistani government denied the operation occurred. The Afghan Taliban’s Defence Ministry on December 23 said they launched airstrikes at a facility in Khyber Pakhtunkhwa’s North Waziristan district, alleging that it served as a joint centre for Pakistani intelligence as well as Islamic State terrorists.
+Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. They discussed artificial intelligence collaboration. Xinhua offered AI-assisted fact-checking tools to Antara. This partnership raises questions about editorial independence and the influence of Chinese technology on Indonesian state media operations. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence.
 
 ### [Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians](https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html)
 *Radio Free Europe / Liberty* - Dec 23, 16:07 IST (iso: 2026-12-23T10:37:31+00:00)
@@ -30,27 +30,15 @@ Pakistan dismissed Afghan Taliban claims of airstrikes in North Waziristan as fr
 
 Pakistani air strikes killed twelve civilians, including women and children, in Afghanistan's border region overnight. Taliban authorities confirmed the deaths. Islamabad claims the area hosts militants targeting Pakistan's northwestern region. The strikes intensified cross-border hostilities between the two nations. Taliban authorities say an overnight Pakistani air strike killed 12 civilians, including women and children, in Afghanistan's border region, an area that Islamabad says is being used by anti-Pakistan militants for attacks in Pakistan's northwestern region.
 
-### [North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup](https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy)
-*The Guardian* - Dec 23, 10:42 IST (iso: 2026-12-23T05:12:59+00:00)
-<!-- image: https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=b2992c4fab90b3d2da1b771cd7ae508d -->
-
-North Korea condemned Japan's new security strategy as reckless. Pyongyang warned the military buildup could make Japan a target. The statement followed Japan's national security overhaul and defence budget increase. Tensions rose between the two nations over regional defence postures. Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increaseNorth Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry.
-
 ---
 
 ## Europe & Russia
 
-### [U.S.-brokered Christmas truce begins between Russia, Ukraine](https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece)
-*The Hindu (International)* - Dec 24, 21:48 IST (iso: 2026-12-24T16:18:19+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/xura4a/article71851297.ece/alternates/LANDSCAPE_1200/AFP_E3BZ8CQ.jpg -->
+### [Making Christmas miracles possible in Ukraine’s frontline communities](https://news.un.org/feed/view/en/story/2026/12/1169063)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image770x420cropped.jpg -->
 
-A U. S.-brokered Christmas truce began between Russia and Ukraine. This marks the first of three planned 48-hour pauses. Additional stops are scheduled for New Year’s and Orthodox Christmas. The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8.
-
-### [Russia, Ukraine accuse each other of violating Christmas ceasefire](https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece)
-*The Hindu (International)* - Dec 24, 20:43 IST (iso: 2026-12-24T15:13:42+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/fio3kt/article71853762.ece/alternates/LANDSCAPE_1200/2026-12-24T143151Z_1282589015_RC2WCPAR3XC2_RTRMADP_3_UKRAINE-CRISIS-ENERGY.JPG -->
-
-Russia and Ukraine accused each other of breaking the Christmas ceasefire. A Russian missile and drone barrage killed 17 people in Kyiv. Authorities closed a key bridge after the attack. The U. S.-brokered ceasefire took effect at 11:01 p. m. Wednesday (2101 GMT) (December 23, 2026), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said.
+Five children in Mala Shesternia, Kherson region, wrote letters to Saint Nicholas. They requested toys and an end to the war. The village sits near the active frontline. The children asked for safety from the ongoing conflict that has displaced many families in the area. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.
 
 ### [Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees](https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html)
 *Radio Free Europe / Liberty* - Dec 24, 13:49 IST (iso: 2026-12-24T08:19:15+00:00)
@@ -130,9 +118,15 @@ A UAE royal family member sold his stake in World Liberty Financial. This follow
 
 ### [WHO congratulates Kenya on ending Ebola, but upholds need for vigilance](https://news.un.org/feed/view/en/story/2026/12/1169060)
 *UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image770x420cropped.jpg -->
 
 The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
+
+### [A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
+*The Guardian* - Dec 23, 11:30 IST (iso: 2026-12-23T06:00:25+00:00)
+<!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
+
+A magnitude 6.5 earthquake struck Botswana in 2017. It revealed a reactivated fault in a 3.7-billion-year-old continental core. Geologists say this challenges current plate tectonic models. The discovery provides rare insight into how ancient continental rifts form and behave over geological time. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
 
 ### [Moscow Warns Bucharest Over Bid To Reclaim Bolshevik Loot](https://www.rferl.org/a/russia-romania-brussels-gold-jewels-treasure-bolshevik-tensions-eu/33925825.html)
 *Radio Free Europe / Liberty* - Dec 23, 00:31 IST (iso: 2026-12-22T19:01:32+00:00)
@@ -145,6 +139,12 @@ Romania is pressing the Council of Europe to help recover gold and cash sent to 
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg -->
 
 The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
+
+### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
+*International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
+<!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+The Houthis have tightened their siege on Taiz, Yemen. The city is the primary front in the conflict. Their tactics primarily harm civilians. Humanitarian corridors remain closed, worsening the suffering of residents trapped in the south-central city under heavy military pressure. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion.
 
 ---
 
