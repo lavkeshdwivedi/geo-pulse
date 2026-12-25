@@ -1,10 +1,22 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 25, 2026 22:26 IST
+**Updated:** December 26, 2026 03:14 IST
 
 ---
 
 ## Asia-Pacific
+
+### [Brazil busts plot inspired by Nepal protests to attack capital ahead of Lula’s inauguration](https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece)
+*The Hindu (International)* - Dec 26, 01:15 IST (iso: 2026-12-25T19:45:40+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/kh43hk/article71857142.ece/alternates/LANDSCAPE_1200/2026-12-23T193759Z_1167755996_RC2UDPAWXHLT_RTRMADP_3_BRAZIL-POLITICS.JPG -->
+
+Brazilian federal police arrested three suspects for plotting attacks on Brasília government buildings and the metro. The group coordinated via Telegram ahead of Lula's January 5, 2027 inauguration. Investigators described the cell as highly organized. Federal police and local law enforcement officials have arrested at least three individuals; suspects were ‘very well organised’ and had been planning the attacks on govt.
+
+### [Taiwan condemns China maritime drills, urges ships to disregard orders](https://www.thehindu.com/news/international/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders/article71857149.ece)
+*The Hindu (International)* - Dec 25, 22:37 IST (iso: 2026-12-25T17:07:29+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/g9ht8i/article71857341.ece/alternates/LANDSCAPE_1200/2026-10-21T033943Z_27558579_RC2F7OA27A3Z_RTRMADP_3_CHINA-TAIWAN.JPG -->
+
+Taiwan urged vessels to ignore orders during Chinese maritime drills starting December 23. Beijing framed the operation as a response to Japan and the Philippines initiating boundary talks east of Taiwan. Taipei condemned the maneuvers. China's Ministry of ‌Transport launched the operation and drills on December 23, state broadcaster CCTV reported, ‌calling it a necessary response to ‌what ⁠Beijing described as unilateral moves by Japan ⁠and the Philippines to begin maritime boundary negotiations east of Taiwan.
 
 ### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
 *The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
@@ -29,6 +41,52 @@ Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. The
 <!-- image: https://gdb.rferl.org/1695b93d-593a-40de-436f-08de3c92853e_cx0_cy4_cw0_w1200_h630.jpg -->
 
 Pakistani air strikes killed twelve civilians, including women and children, in Afghanistan's border region overnight. Taliban authorities confirmed the deaths. Islamabad claims the area hosts militants targeting Pakistan's northwestern region. The strikes intensified cross-border hostilities between the two nations. Taliban authorities say an overnight Pakistani air strike killed 12 civilians, including women and children, in Afghanistan's border region, an area that Islamabad says is being used by anti-Pakistan militants for attacks in Pakistan's northwestern region.
+
+---
+
+## Middle East & Africa
+
+### [Israeli PM Eisenkot speaks with top Democrats to reset ties](https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece)
+*The Hindu (International)* - Dec 25, 22:30 IST (iso: 2026-12-25T17:00:04+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/7thcw5/article71857309.ece/alternates/LANDSCAPE_1200/Trump_49786.jpg -->
+
+Israeli Prime Minister Eisenkot called Senate Democrats Schumer and Jeffries to discuss relations. He affirmed his commitment to Trump's Gaza plan. The proposal requires Hamas disarmament, Israeli troop withdrawal, and territorial reconstruction. Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' "longstanding support for Israel" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt.
+
+### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
+
+The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
+
+### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
+
+Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
+
+### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
+*Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Sheikh-Tahnoon-bin-Zayed-Al-Nahyan-and-Donald-Trump-White-House-UAE.jpg -->
+
+A UAE royal family member sold his stake in World Liberty Financial. This followed a ProPublica report showing the firm functioned as a personal payment account for the Trump family. The exit occurred hours after the investigation revealed the company's financial structure. A member of the United Arab Emirates (UAE) royal family has dumped his stake in President Donald Trump’s cryptocurrency venture, hours after ProPublica revealed that the firm served “almost like a Venmo account” for the president and his family.
+
+### [WHO congratulates Kenya on ending Ebola, but upholds need for vigilance](https://news.un.org/feed/view/en/story/2026/12/1169060)
+*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg -->
+
+The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
+
+### [A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
+*The Guardian* - Dec 23, 11:30 IST (iso: 2026-12-23T06:00:25+00:00)
+<!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
+
+A magnitude 6.5 earthquake struck Botswana in 2017. It revealed a reactivated fault in a 3.7-billion-year-old continental core. Geologists say this challenges current plate tectonic models. The discovery provides rare insight into how ancient continental rifts form and behave over geological time. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
+
+### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
+*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg -->
+
+The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
 
 ---
 
@@ -90,64 +148,6 @@ Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The
 
 ---
 
-## Middle East & Africa
-
-### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
-
-The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
-
-### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
-
-Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
-
-### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
-*Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Sheikh-Tahnoon-bin-Zayed-Al-Nahyan-and-Donald-Trump-White-House-UAE.jpg -->
-
-A UAE royal family member sold his stake in World Liberty Financial. This followed a ProPublica report showing the firm functioned as a personal payment account for the Trump family. The exit occurred hours after the investigation revealed the company's financial structure. A member of the United Arab Emirates (UAE) royal family has dumped his stake in President Donald Trump’s cryptocurrency venture, hours after ProPublica revealed that the firm served “almost like a Venmo account” for the president and his family.
-
-### [WHO congratulates Kenya on ending Ebola, but upholds need for vigilance](https://news.un.org/feed/view/en/story/2026/12/1169060)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg -->
-
-The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
-
-### [A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
-*The Guardian* - Dec 23, 11:30 IST (iso: 2026-12-23T06:00:25+00:00)
-<!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
-
-A magnitude 6.5 earthquake struck Botswana in 2017. It revealed a reactivated fault in a 3.7-billion-year-old continental core. Geologists say this challenges current plate tectonic models. The discovery provides rare insight into how ancient continental rifts form and behave over geological time. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
-
-### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
-*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg -->
-
-The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
-
-### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
-*International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
-<!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-The Houthis have tightened their siege on Taiz, Yemen. The city is the primary front in the conflict. Their tactics primarily harm civilians. Humanitarian corridors remain closed, worsening the suffering of residents trapped in the south-central city under heavy military pressure. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion.
-
-### [What’s Next for Peace Efforts in Sudan?](https://www.crisisgroup.org/qna/africa/sudan-united-arab-emirates/after-quad-whats-next-peace-efforts-sudan)
-*International Crisis Group* - Dec 18, 22:36 IST (iso: 2026-12-18T17:06:00+00:00)
-<!-- image: https://images.pexels.com/photos/5802888/pexels-photo-5802888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-The United Arab Emirates withdrew from the Quad, a U. S.-convened group tasked with ending Sudan's civil war. Crisis Group analysts Alan Boswell and Yasmine Farouk assessed the move's impact on ongoing peacemaking efforts. The exit complicates diplomatic coordination among the remaining member states. It signals a shift in regional engagement strategies for the conflict. The United Arab Emirates has exited the Quad, a group of countries that the U. S.
-
-### [What’s at Stake as Uganda Expands Its Mission in DR Congo?](https://www.crisisgroup.org/vid/africa/uganda/whats-stake-uganda-expands-its-mission-dr-congo)
-*International Crisis Group* - Dec 18, 19:31 IST (iso: 2026-12-18T14:01:00+00:00)
-<!-- image: https://images.pexels.com/photos/39200281/pexels-photo-39200281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Uganda is expanding its military presence in the eastern Democratic Republic of Congo. The move is driven by security concerns, economic interests, and regional ambitions. Crisis Group project director Richard Moncrieff argues that clear limits on the intervention are necessary. Without those boundaries, the deployment risks creating further instability in the Great Lakes region. In this video, Richard Moncrieff, Crisis Group Project Director for the Great Lakes, explains how Uganda’s security concerns, economic interests and regional ambitions are shaping its role in eastern Congo, and why clear limits on its intervention are needed to prevent further instability.
-
----
-
 ## Americas
 
 ### [Santiago governor says Anglo American should lose mining licence over toxic chemical spill](https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill)
@@ -158,7 +158,7 @@ Santiago governor Claudio Orrego demanded Anglo American lose its mining licence
 
 ### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
 *UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
 
 UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
 
