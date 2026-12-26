@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T21:44:17.491642+00:00",
+  "generated_at": "2026-12-26T01:54:18.713678+00:00",
   "article_count": 50,
-  "total_unique_count": 260,
+  "total_unique_count": 261,
   "digest": {
-    "en": "Russia’s Christmas cease-fire took effect hours after a deadly barrage hit Ukrainian positions. Meanwhile, a Belarusian couple faces eleven years in prison for helping refugees cross the border.",
-    "hi": "आज दिल्ली में भाजपा और मनसे के बीच विवाद पर नरमी आई, दोनों पक्षों ने कार्यकर्ताओं से संयम बरतने की अपील की। इसी दौरान महाराष्ट्र में राज ठाकरे ने भाजपा के जन आशीर्वाद यात्रा को लेकर आलोचना की, कहा यह राजनीति को धर्म से जोड़ रहा है।"
+    "en": "Russian strikes hit Kyiv hours before the Christmas truce takes effect, while Finland logs another suspected airspace violation. In Brazil, security forces dismantle a plot to attack the capital ahead of Lula's inauguration.",
+    "hi": "गोरखनाथ मंदिर से भाजपा की जन आशीर्वाद यात्रा शुरू हो रही है, जिसका दायरा 350 सीटों तक फैलेगा। इसी समय होर्मुज स्ट्रेट में चार तेल टैंकरों में विस्फोट हुआ है, जिससे क्षेत्रीय तनाव बढ़ा है।"
   },
   "articles": [
     {
@@ -12,10 +12,22 @@
       "url": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece",
       "source": "The Hindu (International)",
       "sources": [],
-      "published_at": "2026-12-25T19:45:40+00:00",
+      "published_at": "2026-12-26T01:09:43+00:00",
       "image_url": "https://th-i.thgim.com/public/incoming/kh43hk/article71857142.ece/alternates/LANDSCAPE_1200/2026-12-23T193759Z_1167755996_RC2UDPAWXHLT_RTRMADP_3_BRAZIL-POLITICS.JPG",
       "summary": "Brazilian federal police arrested three suspects for plotting attacks on Brasília government buildings and the metro. The group coordinated via Telegram ahead of Lula's January 5, 2027 inauguration. Investigators described the cell as highly organized. Federal police and local law enforcement officials have arrested at least three individuals; suspects were ‘very well organised’ and had been planning the attacks on govt.",
       "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Blasts Rock Kyiv As Truce Ends, While Finland Reports New Suspected Russian Airspace Violation",
+      "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
+      "source": "Radio Free Europe / Liberty",
+      "sources": [],
+      "published_at": "2026-12-25T23:07:13+00:00",
+      "image_url": "https://gdb.rferl.org/f6351b15-2c95-4f66-a724-eb1869db59db_w1200_h630.jpg",
+      "summary": "Explosions struck Kyiv on December 26 after the Christmas truce between Ukraine and Russia expired. The two-day pause in hostilities ended, bringing renewed attacks to the capital. Simultaneously, Finland reported a new suspected violation of its airspace by Russian aircraft. This incident occurred as tensions rose between the new NATO member and its neighbor. Both developments marked a sharp return to conflict and diplomatic friction.",
+      "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
@@ -68,18 +80,6 @@
       "translations": {}
     },
     {
-      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-24T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image770x420cropped.jpg",
-      "summary": "Five children in Mala Shesternia, Kherson region, wrote letters to Saint Nicholas. They requested toys and an end to the war. The village sits near the active frontline. The children asked for safety from the ongoing conflict that has displaced many families in the area. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
       "source": "UN News",
@@ -100,6 +100,18 @@
       "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg",
       "summary": "Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
       "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image770x420cropped.jpg",
+      "summary": "Five children in Mala Shesternia, Kherson region, wrote letters to Saint Nicholas. They requested toys and an end to the war. The village sits near the active frontline. The children asked for safety from the ongoing conflict that has displaced many families in the area. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.",
+      "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
@@ -224,18 +236,6 @@
       "translations": {}
     },
     {
-      "title": "‘Choose peace’ as millions face war this holiday season",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg",
-      "summary": "UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
-      "region": "Americas",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
       "source": "UN News",
@@ -244,6 +244,18 @@
       "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
       "summary": "The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
       "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "‘Choose peace’ as millions face war this holiday season",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg",
+      "summary": "UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+      "region": "Americas",
       "language": "en",
       "translations": {}
     },
@@ -272,13 +284,13 @@
       "translations": {}
     },
     {
-      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "source": "The Guardian",
+      "title": "UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "source": "UN News",
       "sources": [],
-      "published_at": "2026-12-23T06:00:25+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0",
-      "summary": "A magnitude 6.5 earthquake struck Botswana in 2017. It revealed a reactivated fault in a 3.7-billion-year-old continental core. Geologists say this challenges current plate tectonic models. The discovery provides rare insight into how ancient continental rifts form and behave over geological time. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg",
+      "summary": "The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -294,54 +306,6 @@
       "region": "Global / Multilateral",
       "language": "en",
       "translations": {}
-    },
-    {
-      "title": "UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg",
-      "summary": "The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "भाजपा और मनसे के बीच विवाद पर नरमी, कार्यकर्ताओं से संयम बरतने की अपील की; राज ठाकरे क्या बोले?",
-      "url": "https://www.amarujala.com/india-news/maharashtra-signaling-truce-mns-bjp-ask-party-workers-to-exercise-restraint-news-in-hindi-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T07:25:10+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/signaling-truce-mns-bjp-ask-party-workers-to-exercise-restraint_a644409e4e952def00973f535671d13f.jpeg?w=1200&dpr=1.0",
-      "summary": "महाराष्ट्र में भाजपा और मनसे ने कार्यकर्ताओं से संयम बरतने की अपील की है। राज ठाकरे ने भी नरमी का संकेत दिया है। दोनों दलों के बीच तनाव कम करने की कोशिश चल रही है। भाजपा और मनसे के बीच विवाद पर नरमी, कार्यकर्ताओं से संयम बरतने की अपील की; राज ठाकरे क्या बोले?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भाजपा और मनसे के बीच विवाद पर नरमी, कार्यकर्ताओं से संयम बरतने की अपील की; राज ठाकरे क्या बोले?",
-          "summary": "महाराष्ट्र में भाजपा और मनसे ने कार्यकर्ताओं से संयम बरतने की अपील की है। राज ठाकरे ने भी नरमी का संकेत दिया है। दोनों दलों के बीच तनाव कम करने की कोशिश चल रही है। भाजपा और मनसे के बीच विवाद पर नरमी, कार्यकर्ताओं से संयम बरतने की अपील की; राज ठाकरे क्या बोले?",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "झील में कटे सिर की तलाश कर रही पुलिस; पार्क में लोगों की आवाजाही बंद; कहां तक पहुंची जांच?",
-      "url": "https://www.amarujala.com/india-news/search-continues-for-murdered-woman-techie-s-severed-head-lake-area-under-police-scanner-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T07:19:18+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/05/17/police_591bcd4daac51cec5df134a63f4f4beb.jpeg?w=1200&dpr=1.0",
-      "summary": "स्वाति हत्याकांड की जांच में पुलिस झील में कटे सिर की तलाश कर रही है। पार्क में लोगों की आवाजाही बंद कर दी गई है। जांच एजेंसी घटनास्थल पर सक्रिय रूप से काम कर रही है। स्वाति हत्याकांड: झील में कटे सिर की तलाश कर रही पुलिस; पार्क में लोगों की आवाजाही बंद; कहां तक पहुंची जांच?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "झील में कटे सिर की तलाश कर रही पुलिस; पार्क में लोगों की आवाजाही बंद; कहां तक पहुंची जांच?",
-          "summary": "स्वाति हत्याकांड की जांच में पुलिस झील में कटे सिर की तलाश कर रही है। पार्क में लोगों की आवाजाही बंद कर दी गई है। जांच एजेंसी घटनास्थल पर सक्रिय रूप से काम कर रही है। स्वाति हत्याकांड: झील में कटे सिर की तलाश कर रही पुलिस; पार्क में लोगों की आवाजाही बंद; कहां तक पहुंची जांच?",
-          "region": "दुनिया"
-        }
-      }
     },
     {
       "title": "आज गोरखनाथ मंदिर से निकलेगी भाजपा की जन आशीर्वाद यात्रा, टाउनहाल में सीएम योगी आदित्यनाथ करेंगे",
@@ -362,398 +326,434 @@
       }
     },
     {
-      "title": "अब दो-तीन दिन बिगड़ेगा मौसम, बारिश और बर्फबारी के आसार; अधिकारियों को सतर्क रहने का निर्देश",
-      "url": "https://www.amarujala.com/dehradun/uttarakhand-weather-alert-rain-snowfall-and-strong-winds-expected-across-several-districts-on-secember-27-28-2026-12-25",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T06:44:29+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/07/18/uttarakhand-weather-news_b9de0f2fbe5da7fbd7dc005d65027bbb.jpeg?w=1200&dpr=1.0",
-      "summary": "भारत मौसम विज्ञान विभाग ने देहरादून के लिए दो-तीन दिन भारी बारिश और बर्फबारी का अनुमान जताया है। राज्य आपातकालीन परिचालन केंद्र ने सभी जिलाधिकारियों को सतर्क रहने का निर्देश दिया है। भारत मौसम विज्ञान विभाग के मौसम विज्ञान केंद्र देहरादून के पूर्वानुमान के बाद राज्य आपातकालीन परिचालन केंद्र ने सभी जिलाधिकारियों को सतर्क रहने और एहतियाती इंतजाम करने को कहा है।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "अब दो-तीन दिन बिगड़ेगा मौसम, बारिश और बर्फबारी के आसार; अधिकारियों को सतर्क रहने का निर्देश",
-          "summary": "भारत मौसम विज्ञान विभाग ने देहरादून के लिए दो-तीन दिन भारी बारिश और बर्फबारी का अनुमान जताया है। राज्य आपातकालीन परिचालन केंद्र ने सभी जिलाधिकारियों को सतर्क रहने का निर्देश दिया है। भारत मौसम विज्ञान विभाग के मौसम विज्ञान केंद्र देहरादून के पूर्वानुमान के बाद राज्य आपातकालीन परिचालन केंद्र ने सभी जिलाधिकारियों को सतर्क रहने और एहतियाती इंतजाम करने को कहा है।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "द्रास में मार्ग बंद, 10 यात्रियों को सुरक्षित निकाला; टैंकर समेत पांच वाहन बर्फ में फंसे",
-      "url": "https://www.amarujala.com/jammu/jammu-and-kashmir-route-blocked-by-avalanche-in-dras-10-travelers-rescued-safely-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T06:37:06+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/25/1_c682d3661e9a51682bd0d98927ccbf1c.jpeg?w=1200&dpr=1.0",
-      "summary": "लद्दाख के द्रास में भारी बर्फबारी के कारण मार्ग बंद हो गया। तीन हिमस्खलनों ने सड़क यातायात को गंभीर खतरा पैदा किया। पांच वाहन बर्फ में फंसे, जिनमें से दस यात्रियों को सुरक्षित निकाला गया। लद्दाख के द्रास क्षेत्र में भारी बर्फबारी के बीच शुक्रवार देर रात तीन बड़े हिमस्खलनों ने सड़क यातायात के लिए गंभीर खतरा पैदा कर दिया।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "द्रास में मार्ग बंद, 10 यात्रियों को सुरक्षित निकाला; टैंकर समेत पांच वाहन बर्फ में फंसे",
-          "summary": "लद्दाख के द्रास में भारी बर्फबारी के कारण मार्ग बंद हो गया। तीन हिमस्खलनों ने सड़क यातायात को गंभीर खतरा पैदा किया। पांच वाहन बर्फ में फंसे, जिनमें से दस यात्रियों को सुरक्षित निकाला गया। लद्दाख के द्रास क्षेत्र में भारी बर्फबारी के बीच शुक्रवार देर रात तीन बड़े हिमस्खलनों ने सड़क यातायात के लिए गंभीर खतरा पैदा कर दिया।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "पश्चिम बंगाल बंगाल पहुंचे जेपी नड्डा: स्वास्थ्य योजनाओं की करेंगे समीक्षा; पूर्व पीएम वाजपेयी पर",
-      "url": "https://www.amarujala.com/india-news/union-minister-jp-nadda-arrives-in-kolkata-to-review-key-schemes-2026-12-26",
+      "title": "भाजपा की जन आशीर्वाद यात्रा 350 सीटों तक पहुंचेगी, 7 जनवरी तक चलेगा संपर्क अभियान",
+      "url": "https://www.amarujala.com/lucknow/up-elections-2027-bjp-s-jan-ashirwad-yatra-to-reach-350-constituencies-2026-12-26",
       "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-25T21:00:14+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/jp-nadda_cde4ce14771f32a0eef7ddf1815450fd.jpeg?w=1200&dpr=1.0",
-      "summary": "जेपी नड्डा पश्चिम बंगाल पहुंचे हैं। वे राज्य की स्वास्थ्य योजनाओं की समीक्षा करेंगे। पूर्व प्रधानमंत्री वाजपेयी पर भी उनका बयान आने की उम्मीद है। पश्चिम बंगाल बंगाल पहुंचे जेपी नड्डा: स्वास्थ्य योजनाओं की करेंगे समीक्षा; पूर्व पीएम वाजपेयी पर क्या बोले?",
+      "published_at": "2026-12-26T01:37:48+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/25/jana-aasharavatha-yatara-ka-btha-sabha-sathal-pahaca-makhayamatara_a21169221b3ddf99a78e9a0d954fe417.jpeg?w=1200&dpr=1.0",
+      "summary": "भाजपा ने उत्तर प्रदेश में 2027 विधानसभा चुनावों की तैयारी के लिए जन आशीर्वाद यात्रा शुरू की है। यह अभियान 350 सीटों को कवर करेगा और 7 जनवरी तक चलेगा। पार्टी का लक्ष्य स्थानीय स्तर पर संपर्क बढ़ाना है। यूपी में 2027 के विधानसभा चुनाव से पहले भाजपा ने शुक्रवार को जन आशीर्वाद यात्रा की शुरुआत की। भाजपा की जन आशीर्वाद यात्रा 350 सीटों तक पहुंचेगी, 7 जनवरी तक चलेगा संपर्क अभियान।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "पश्चिम बंगाल बंगाल पहुंचे जेपी नड्डा: स्वास्थ्य योजनाओं की करेंगे समीक्षा; पूर्व पीएम वाजपेयी पर",
-          "summary": "जेपी नड्डा पश्चिम बंगाल पहुंचे हैं। वे राज्य की स्वास्थ्य योजनाओं की समीक्षा करेंगे। पूर्व प्रधानमंत्री वाजपेयी पर भी उनका बयान आने की उम्मीद है। पश्चिम बंगाल बंगाल पहुंचे जेपी नड्डा: स्वास्थ्य योजनाओं की करेंगे समीक्षा; पूर्व पीएम वाजपेयी पर क्या बोले?",
+          "title": "भाजपा की जन आशीर्वाद यात्रा 350 सीटों तक पहुंचेगी, 7 जनवरी तक चलेगा संपर्क अभियान",
+          "summary": "भाजपा ने उत्तर प्रदेश में 2027 विधानसभा चुनावों की तैयारी के लिए जन आशीर्वाद यात्रा शुरू की है। यह अभियान 350 सीटों को कवर करेगा और 7 जनवरी तक चलेगा। पार्टी का लक्ष्य स्थानीय स्तर पर संपर्क बढ़ाना है। यूपी में 2027 के विधानसभा चुनाव से पहले भाजपा ने शुक्रवार को जन आशीर्वाद यात्रा की शुरुआत की। भाजपा की जन आशीर्वाद यात्रा 350 सीटों तक पहुंचेगी, 7 जनवरी तक चलेगा संपर्क अभियान।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "आईजीआई एयरपोर्ट पर चार पाकिस्तानी गिरफ्तार, पिता-पुत्रों ने फर्जीवाड़ा करके बनवाए थे भारतीय पासपोर्ट",
-      "url": "https://www.amarujala.com/delhi-ncr/delhi-four-pakistanis-arrested-at-igi-airport-2026-12-26",
-      "source": "Amar Ujala Breaking",
+      "title": "उत्तर भारत में घने कोहरे से जनजीवन बेहाल, हर साल की चुनौती से निपटने की तैयारी पर सवाल",
+      "url": "https://www.amarujala.com/columns/opinion/dense-fog-in-north-india-disrupts-daily-life-questions-raised-over-preparedness-for-an-annual-challenge-2026-12-26",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-25T20:31:16+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/1_827fc1286e204fb2caa85c67393fc7ba.jpeg?w=1200&dpr=1.0",
-      "summary": "इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डे पर चार पाकिस्तानी नागरिक गिरफ्तार हुए। पिता-पुत्रों ने फर्जीवाड़ करके भारतीय पासपोर्ट बनवाए थे। यह घटना पाकिस्तान में रहते हुए सामने आई। पाकिस्तान में रहते हुए भारतीय पासपोर्ट हासिल करने का फर्जीवाड़ा सामने आया है। आईजीआई एयरपोर्ट पर चार पाकिस्तानी गिरफ्तार, पिता-पुत्रों ने फर्जीवाड़ा करके बनवाए थे भारतीय पासपोर्ट।",
+      "published_at": "2026-12-26T01:37:22+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/01/31/fog_88f6bc34b6e70e2182480f8d4b9f1b88.jpeg?w=1200&dpr=1.0",
+      "summary": "उत्तर भारत में घने कोहरे ने रेल, हवाई और सड़क यातायात को प्रभावित किया है। दैनिक जीवन में भारी बाधाएं उत्पन्न हुई हैं। प्रशासन की वार्षिक चुनौती से निपटने की तैयारी पर सवाल उठ रहे हैं। उत्तर भारत में घने कोहरे से जनजीवन बेहाल, हर साल की चुनौती से निपटने की तैयारी पर सवाल।",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "आईजीआई एयरपोर्ट पर चार पाकिस्तानी गिरफ्तार, पिता-पुत्रों ने फर्जीवाड़ा करके बनवाए थे भारतीय पासपोर्ट",
-          "summary": "इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डे पर चार पाकिस्तानी नागरिक गिरफ्तार हुए। पिता-पुत्रों ने फर्जीवाड़ करके भारतीय पासपोर्ट बनवाए थे। यह घटना पाकिस्तान में रहते हुए सामने आई। पाकिस्तान में रहते हुए भारतीय पासपोर्ट हासिल करने का फर्जीवाड़ा सामने आया है। आईजीआई एयरपोर्ट पर चार पाकिस्तानी गिरफ्तार, पिता-पुत्रों ने फर्जीवाड़ा करके बनवाए थे भारतीय पासपोर्ट।",
+          "title": "उत्तर भारत में घने कोहरे से जनजीवन बेहाल, हर साल की चुनौती से निपटने की तैयारी पर सवाल",
+          "summary": "उत्तर भारत में घने कोहरे ने रेल, हवाई और सड़क यातायात को प्रभावित किया है। दैनिक जीवन में भारी बाधाएं उत्पन्न हुई हैं। प्रशासन की वार्षिक चुनौती से निपटने की तैयारी पर सवाल उठ रहे हैं। उत्तर भारत में घने कोहरे से जनजीवन बेहाल, हर साल की चुनौती से निपटने की तैयारी पर सवाल।",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "इस्राइल में सरकार विरोधी प्रदर्शनों से पहले हिंसा पर आइजेनकोट की चेतावनी; यमन के बंदरगाह पर हमले",
-      "url": "https://www.amarujala.com/world/world-updates-of-26-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-26",
-      "source": "Amar Ujala World",
+      "title": "बड़े पर्दे पर आईं शाहरुख की बेटी, अमिताभ के नाती ने अभिनय से जीता दिल; कलाकारों ने किया डेब्यू",
+      "url": "https://www.amarujala.com/entertainment/bollywood/year-ender-2026-shah-rukh-daughter-suhana-khan-to-amitabh-grandson-agastya-nanda-celebs-debut-this-year-2026-12-25",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-25T20:30:00+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0",
-      "summary": "इस्राइल में आइजेनकोट ने सरकार विरोधी प्रदर्शनों से पहले हिंसा की चेतावनी दी। यमन के बंदरगाह पर भी हमले हुए। यह घटनाक्रम 26 दिसंबर को दर्ज किया गया। इस्राइल में सरकार विरोधी प्रदर्शनों से पहले हिंसा पर आइजेनकोट की चेतावनी; यमन के बंदरगाह पर हमले।",
+      "published_at": "2026-12-26T01:31:02+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/25/samara-bhataya-sahana-khana-agasataya-natha_18f1b86bd27dd2304140fb8a1b9b7a1c.jpeg?w=1200&dpr=1.0",
+      "summary": "शाहरुख खान की बेटी और अमिताभ बच्चन के नाती ने इस साल बॉलीवुड में डेब्यू किया है। कई स्टारकिड्स ने बड़े पर्दे पर कदम रखा है। नए कलाकारों ने दर्शकों का दिल जीता है। इस साल कई नए कलाकारों ने बॉलीवुड में कदम रखा है। बड़े पर्दे पर डेब्यू करने वालों कलाकारों में स्टारकिड्स भी शामिल हैं। बड़े पर्दे पर आईं शाहरुख की बेटी, अमिताभ के नाती ने अभिनय से जीता दिल; कलाकारों ने किया डेब्यू।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बड़े पर्दे पर आईं शाहरुख की बेटी, अमिताभ के नाती ने अभिनय से जीता दिल; कलाकारों ने किया डेब्यू",
+          "summary": "शाहरुख खान की बेटी और अमिताभ बच्चन के नाती ने इस साल बॉलीवुड में डेब्यू किया है। कई स्टारकिड्स ने बड़े पर्दे पर कदम रखा है। नए कलाकारों ने दर्शकों का दिल जीता है। इस साल कई नए कलाकारों ने बॉलीवुड में कदम रखा है। बड़े पर्दे पर डेब्यू करने वालों कलाकारों में स्टारकिड्स भी शामिल हैं। बड़े पर्दे पर आईं शाहरुख की बेटी, अमिताभ के नाती ने अभिनय से जीता दिल; कलाकारों ने किया डेब्यू।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "गाड़ी का लोन चुकाने के बाद न भूलें यह जरूरी काम: क्या है RC में हाइपोथेकेशन? जानें इसे हटाने का",
+      "url": "https://www.amarujala.com/automobiles/paid-off-your-car-loan-know-why-important-update-rc-and-remove-hypothecation-2026-12-25",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-26T01:31:02+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/25/kara-haipathakashana_6d4bd1dbf6ef0bfbbf4b742efb5c94bc.jpeg",
+      "summary": "कार लोन चुकाने के बाद एनओसी लेकर परिवहन पोर्टल पर आवेदन करना जरूरी है। इस प्रक्रिया से आरसी में दर्ज हाइपोथेकेशन हटाया जा सकता है। बैंक का नाम हटने के बाद वाहन पूरी तरह स्वतंत्र हो जाता है। कार लोन पर RC में दर्ज बैंक के नाम को हाइपोथेकेशन कहते हैं। लोन पूरा होने पर एनओसी जरूर लें। परिवहन पोर्टल पर आवेदन करें।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "गाड़ी का लोन चुकाने के बाद न भूलें यह जरूरी काम: क्या है RC में हाइपोथेकेशन? जानें इसे हटाने का",
+          "summary": "कार लोन चुकाने के बाद एनओसी लेकर परिवहन पोर्टल पर आवेदन करना जरूरी है। इस प्रक्रिया से आरसी में दर्ज हाइपोथेकेशन हटाया जा सकता है। बैंक का नाम हटने के बाद वाहन पूरी तरह स्वतंत्र हो जाता है। कार लोन पर RC में दर्ज बैंक के नाम को हाइपोथेकेशन कहते हैं। लोन पूरा होने पर एनओसी जरूर लें। परिवहन पोर्टल पर आवेदन करें।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "जेल, बांस, बंकर तैयार, शेख हसीना की वापसी से डरी बांग्लादेश सरकार, भारत बॉर्डर से ढाका तक 10000 फौज",
+      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-live-update-benapole-border-10000-security-forces-deployed-airport-commando-bgb-alert-11085634.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T01:25:09+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-border-2026-12-89906386986f97815a1303aed22a8723-1200x800.jpg",
+      "summary": "शेख हसीना की वापसी के दावे पर बांग्लादेश सरकार ने सीमा पर 10 हजार जवान तैनात किए हैं। ढाका एयरपोर्ट से भारत सीमा तक सुरक्षा कड़ी कर दी गई है। अवामी लीग ने 26-27 दिसंबर को लॉकडाउन बुलाया है। Sheikh Hasina Bangladesh Return: शेख हसीना की पार्टी अवामी लीग ने दावा किया है कि वह 28 दिसंबर को बेनापोल बॉर्डर के रास्ते बांग्लादेश लौटेंगी.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जेल, बांस, बंकर तैयार, शेख हसीना की वापसी से डरी बांग्लादेश सरकार, भारत बॉर्डर से ढाका तक 10000 फौज",
+          "summary": "शेख हसीना की वापसी के दावे पर बांग्लादेश सरकार ने सीमा पर 10 हजार जवान तैनात किए हैं। ढाका एयरपोर्ट से भारत सीमा तक सुरक्षा कड़ी कर दी गई है। अवामी लीग ने 26-27 दिसंबर को लॉकडाउन बुलाया है। Sheikh Hasina Bangladesh Return: शेख हसीना की पार्टी अवामी लीग ने दावा किया है कि वह 28 दिसंबर को बेनापोल बॉर्डर के रास्ते बांग्लादेश लौटेंगी.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "राजकोषीय घाटे के लक्ष्य पर कायम रह सकता है भारत; पीएम सूर्य घर 2.0 की तैयारी में सरकार",
+      "url": "https://www.amarujala.com/business/business-diary/business-updates-of-26-dec-business-news-rbi-share-market-govt-scheme-news-in-hindi-business-updates-2026-12-26",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-26T01:20:00+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/05/18/business-updates_720ca5992f405fe93cae54c7b128bdf7.jpeg?w=1200&dpr=1.0",
+      "summary": "भारत राजकोषीय घाटे के लक्ष्य पर बना रह सकता है। सरकार पीएम सूर्य घर 2.0 योजना की तैयारी में जुटी है। यह निर्णय आर्थिक स्थिरता और नवीकरणीय ऊर्जा विस्तार पर केंद्रित है। राजकोषीय घाटे के लक्ष्य पर कायम रह सकता है भारत; पीएम सूर्य घर 2.0 की तैयारी में सरकार।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "राजकोषीय घाटे के लक्ष्य पर कायम रह सकता है भारत; पीएम सूर्य घर 2.0 की तैयारी में सरकार",
+          "summary": "भारत राजकोषीय घाटे के लक्ष्य पर बना रह सकता है। सरकार पीएम सूर्य घर 2.0 योजना की तैयारी में जुटी है। यह निर्णय आर्थिक स्थिरता और नवीकरणीय ऊर्जा विस्तार पर केंद्रित है। राजकोषीय घाटे के लक्ष्य पर कायम रह सकता है भारत; पीएम सूर्य घर 2.0 की तैयारी में सरकार।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "गद्दार पर सुलह... अब सरदारी पर कलह, कौन करेगा भाजपा के खिलाफ मोर्चे का नेतृत्व",
+      "url": "https://www.amarujala.com/delhi-ncr/up-assembly-elections-2027-reconciliation-over-the-traitor-now-a-rift-over-leadership-2026-12-26",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-26T01:19:09+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/1_f880f93c33547c3e18d8964d8b41f2cf.jpeg?w=1200&dpr=1.0",
+      "summary": "उत्तर प्रदेश में भाजपा को हराने की अगुवाई पर सपा और कांग्रेस की होड़ जारी है। दोनों दल नेतृत्व के लिए आपस में टकरा रहे हैं। यह संघर्ष राजनीतिक गणित को प्रभावित कर रहा है। ‘गद्दार’ पर मचे घमासान को ठंडा करने की कोशिश तो शुरू हो गई है, मगर उत्तर प्रदेश में भाजपा को हराने की अगुवाई कौन करेगा, इस पर सपा और कांग्रेस की होड़ थमती नहीं दिखती।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "गद्दार पर सुलह... अब सरदारी पर कलह, कौन करेगा भाजपा के खिलाफ मोर्चे का नेतृत्व",
+          "summary": "उत्तर प्रदेश में भाजपा को हराने की अगुवाई पर सपा और कांग्रेस की होड़ जारी है। दोनों दल नेतृत्व के लिए आपस में टकरा रहे हैं। यह संघर्ष राजनीतिक गणित को प्रभावित कर रहा है। ‘गद्दार’ पर मचे घमासान को ठंडा करने की कोशिश तो शुरू हो गई है, मगर उत्तर प्रदेश में भाजपा को हराने की अगुवाई कौन करेगा, इस पर सपा और कांग्रेस की होड़ थमती नहीं दिखती।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "स्पाइसजेट पर एएआई का शिकंजा; आज गोरखपुर में भाजपा की जन आशीर्वाद यात्रा; देवभूमि में मौसम का अलर्ट",
+      "url": "https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-26-december-2026-updates-on-amar-ujala-2026-12-26",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-26T01:13:44+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2025/03/06/aaja-ka-bugdha-khabra-top-big-news_ffe1c625ef0e1151fc161fefe68385e0.jpeg?w=1200&dpr=1.0",
+      "summary": "एएआई ने स्पाइसजेट पर नियामक कार्रवाई की है। गोरखपुर में भाजपा की जन आशीर्वाद यात्रा आज शुरू होगी। देवभूमि क्षेत्र में मौसम विभाग ने चेतावनी जारी की है। सुर्खियां: स्पाइसजेट पर एएआई का शिकंजा; आज गोरखपुर में भाजपा की जन आशीर्वाद यात्रा; देवभूमि में मौसम का अलर्ट।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "स्पाइसजेट पर एएआई का शिकंजा; आज गोरखपुर में भाजपा की जन आशीर्वाद यात्रा; देवभूमि में मौसम का अलर्ट",
+          "summary": "एएआई ने स्पाइसजेट पर नियामक कार्रवाई की है। गोरखपुर में भाजपा की जन आशीर्वाद यात्रा आज शुरू होगी। देवभूमि क्षेत्र में मौसम विभाग ने चेतावनी जारी की है। सुर्खियां: स्पाइसजेट पर एएआई का शिकंजा; आज गोरखपुर में भाजपा की जन आशीर्वाद यात्रा; देवभूमि में मौसम का अलर्ट।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "होर्मुज स्ट्रेट में समुद्री सुरंगों से टकराकर 4 तेल टैंकरों में विस्फोट, IRGC ने शिपिंग कंपनियों को",
+      "url": "https://www.patrika.com/world-news/iran-claims-four-oil-tankers-hit-naval-mines-strait-of-hormuz-21313217",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-26T01:08:13+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/hormuz_1108b8.webp",
+      "summary": "ईरानी IRGC ने दावा किया कि होर्मुज में चार तेल टैंकरों में विस्फोट हुआ। जहाज समुद्री सुरंगों से टकराए। IRGC ने शिपिंग कंपनियों को चेतावनी दी है। Strait of Hormuz oil tankers explosion: ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (IRGC) ने दावा किया है कि शुक्रवार को स्ट्रेट ऑफ होर्मुज में समुद्री सुरंगों से टकराने के बाद दो और तेल टैंकरों में विस्फोट हो गया और आग लग गई।",
       "region": "Middle East & Africa",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "इस्राइल में सरकार विरोधी प्रदर्शनों से पहले हिंसा पर आइजेनकोट की चेतावनी; यमन के बंदरगाह पर हमले",
-          "summary": "इस्राइल में आइजेनकोट ने सरकार विरोधी प्रदर्शनों से पहले हिंसा की चेतावनी दी। यमन के बंदरगाह पर भी हमले हुए। यह घटनाक्रम 26 दिसंबर को दर्ज किया गया। इस्राइल में सरकार विरोधी प्रदर्शनों से पहले हिंसा पर आइजेनकोट की चेतावनी; यमन के बंदरगाह पर हमले।",
+          "title": "होर्मुज स्ट्रेट में समुद्री सुरंगों से टकराकर 4 तेल टैंकरों में विस्फोट, IRGC ने शिपिंग कंपनियों को",
+          "summary": "ईरानी IRGC ने दावा किया कि होर्मुज में चार तेल टैंकरों में विस्फोट हुआ। जहाज समुद्री सुरंगों से टकराए। IRGC ने शिपिंग कंपनियों को चेतावनी दी है। Strait of Hormuz oil tankers explosion: ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (IRGC) ने दावा किया है कि शुक्रवार को स्ट्रेट ऑफ होर्मुज में समुद्री सुरंगों से टकराने के बाद दो और तेल टैंकरों में विस्फोट हो गया और आग लग गई।",
           "region": "मध्य पूर्व और अफ्रीका"
         }
       }
     },
     {
-      "title": "भारत और इस्राइल की मजबूत होगी साझेदारी: कई संस्थान मिलकर करेंगे शोध; क्या बदलेगा 2027 में?",
-      "url": "https://www.amarujala.com/india-news/stronger-academic-and-research-ties-with-india-in-2027-says-israel-envoy-designate-sharon-bar-li-2026-12-26",
+      "title": "सारे दावे ध्वस्त, दिल्ली के सात कारागारों से पांच साल में 373 चाकू-296 मोबाइल जब्त",
+      "url": "https://www.amarujala.com/delhi-ncr/373-knives-and-296-mobile-phones-seized-from-delhi-s-seven-prisons-over-five-years-2026-12-26",
       "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-25T20:09:10+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/sharon-bar-li_95f9b415b27f00d8da0ae0d36d4011f4.jpeg?w=1200&dpr=1.0",
-      "summary": "भारत और इस्राइल की साझेदारी मजबूत होगी। कई संस्थान मिलकर शोध करेंगे। 2027 में इस सहयोग से बदलाव की उम्मीद है। भारत और इस्राइल की मजबूत होगी साझेदारी: कई संस्थान मिलकर करेंगे शोध; क्या बदलेगा 2027 में?",
+      "published_at": "2026-12-26T01:05:08+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/11_78ed34bdd55d54e8179718caf6335abd.jpeg?w=1200&dpr=1.0",
+      "summary": "कैग रिपोर्ट के अनुसार दिल्ली के सात कारागारों से पांच वर्षों में 373 चाकू और 296 मोबाइल जब्त हुए। जेलों की सुरक्षा व्यवस्था पर सवाल खड़े हो गए हैं। नियंत्रक एवं महालेखा परीक्षक (कैग) की एक रिपोर्ट के बाद दिल्ली की जेलों की सुरक्षा व्यवस्था पर गंभीर सवाल खड़े हो गए हैं। सारे दावे ध्वस्त, दिल्ली के सात कारागारों से पांच साल में 373 चाकू-296 मोबाइल जब्त।",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "भारत और इस्राइल की मजबूत होगी साझेदारी: कई संस्थान मिलकर करेंगे शोध; क्या बदलेगा 2027 में?",
-          "summary": "भारत और इस्राइल की साझेदारी मजबूत होगी। कई संस्थान मिलकर शोध करेंगे। 2027 में इस सहयोग से बदलाव की उम्मीद है। भारत और इस्राइल की मजबूत होगी साझेदारी: कई संस्थान मिलकर करेंगे शोध; क्या बदलेगा 2027 में?",
+          "title": "सारे दावे ध्वस्त, दिल्ली के सात कारागारों से पांच साल में 373 चाकू-296 मोबाइल जब्त",
+          "summary": "कैग रिपोर्ट के अनुसार दिल्ली के सात कारागारों से पांच वर्षों में 373 चाकू और 296 मोबाइल जब्त हुए। जेलों की सुरक्षा व्यवस्था पर सवाल खड़े हो गए हैं। नियंत्रक एवं महालेखा परीक्षक (कैग) की एक रिपोर्ट के बाद दिल्ली की जेलों की सुरक्षा व्यवस्था पर गंभीर सवाल खड़े हो गए हैं। सारे दावे ध्वस्त, दिल्ली के सात कारागारों से पांच साल में 373 चाकू-296 मोबाइल जब्त।",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "10 दिन में ओडिशा का दौरा करेगा भाजपा शीर्ष नेतृत्व; कोलकाता के फ्लैट में महिला की हत्या, पति गंभीर",
-      "url": "https://www.amarujala.com/india-news/news-updates-of-26-dec-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-12-26",
-      "source": "Amar Ujala National",
+      "title": "आसमान से समुद्र तक भारत की मारक क्षमता होगी मजबूत, स्वदेशी इंजन बनेगा 'घातक' की ताकत",
+      "url": "https://www.amarujala.com/business/business-diary/kaveri-and-heauv-indigenous-engine-to-boost-india-s-strike-power-from-sky-to-sea-and-strengthen-ghatak-uav-2026-12-26",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-25T19:45:22+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2025/02/27/aaja-ka-bugdha-khabra_f989854be53005d7e8cde31bdce9e126.jpeg?w=1200&dpr=1.0",
-      "summary": "भाजपा शीर्ष नेतृत्व दस दिनों में ओडिशा का दौरा करेगा। कोलकाता के एक फ्लैट में महिला की हत्या हुई। पति गंभीर हालत में है। 10 दिन में ओडिशा का दौरा करेगा भाजपा शीर्ष नेतृत्व; कोलकाता के फ्लैट में महिला की हत्या, पति गंभीर।",
+      "published_at": "2026-12-26T00:46:06+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/1_5dbea700d030feec79d03203ddac4f31.jpeg?w=1200&dpr=1.0",
+      "summary": "भारत स्वदेशी इंजन विकसित कर रहा है। यह प्रोजेक्ट देश की वायु और समुद्री मारक क्षमता को बढ़ाएगा। नई तकनीक घातक हथियारों की शक्ति को मजबूत करेगी। कावेरी और एचईएयूवी: आसमान से समुद्र तक भारत की मारक क्षमता होगी मजबूत, स्वदेशी इंजन बनेगा 'घातक' की ताकत।",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "10 दिन में ओडिशा का दौरा करेगा भाजपा शीर्ष नेतृत्व; कोलकाता के फ्लैट में महिला की हत्या, पति गंभीर",
-          "summary": "भाजपा शीर्ष नेतृत्व दस दिनों में ओडिशा का दौरा करेगा। कोलकाता के एक फ्लैट में महिला की हत्या हुई। पति गंभीर हालत में है। 10 दिन में ओडिशा का दौरा करेगा भाजपा शीर्ष नेतृत्व; कोलकाता के फ्लैट में महिला की हत्या, पति गंभीर।",
+          "title": "आसमान से समुद्र तक भारत की मारक क्षमता होगी मजबूत, स्वदेशी इंजन बनेगा 'घातक' की ताकत",
+          "summary": "भारत स्वदेशी इंजन विकसित कर रहा है। यह प्रोजेक्ट देश की वायु और समुद्री मारक क्षमता को बढ़ाएगा। नई तकनीक घातक हथियारों की शक्ति को मजबूत करेगी। कावेरी और एचईएयूवी: आसमान से समुद्र तक भारत की मारक क्षमता होगी मजबूत, स्वदेशी इंजन बनेगा 'घातक' की ताकत।",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "28 दिसंबर को शेख हसीना की वतन वापसी का ऐलान, जशोर में बड़े जुटान की तैयारी",
-      "url": "https://hindi.news18.com/world/south-asia-bangladesh-awami-league-announces-sheikh-hasina-return-28-december-petrapole-benapole-border-11085098.html",
-      "source": "News18 Hindi (World)",
+      "title": "वीर बाल दिवस पर 22 बच्चों को मिलेगा सम्मान; मुख्य सचिवों के सम्मेलन की अध्यक्षता करेंगे पीएम मोदी",
+      "url": "https://www.amarujala.com/india-news/26-december-2026-major-event-2026-12-25",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-25T18:03:37+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-Bangladesh-Return2-2026-12-d147833bf7419e202bacc36ac41b691e-1200x800.jpg",
-      "summary": "बांग्लादेश अवामी लीग ने घोषणा की कि शेख हसीना 28 दिसंबर को बेनापोल सीमा से लौटेंगी। पार्टी ने जशोर जिले के शारशा में समर्थकों को जुटने का आह्वान किया है। यह वापसी भारत के रास्ते होगी। बांग्लादेश अवामी लीग ने ऐलान किया है कि शेख हसीना 28 दिसंबर की सुबह भारत के रास्ते स्वदेश लौटेंगी. पार्टी के मुताबिक वह पेट्रापोल-बेनापोल सीमा से बांग्लादेश में प्रवेश करेंगी.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "28 दिसंबर को शेख हसीना की वतन वापसी का ऐलान, जशोर में बड़े जुटान की तैयारी",
-          "summary": "बांग्लादेश अवामी लीग ने घोषणा की कि शेख हसीना 28 दिसंबर को बेनापोल सीमा से लौटेंगी। पार्टी ने जशोर जिले के शारशा में समर्थकों को जुटने का आह्वान किया है। यह वापसी भारत के रास्ते होगी। बांग्लादेश अवामी लीग ने ऐलान किया है कि शेख हसीना 28 दिसंबर की सुबह भारत के रास्ते स्वदेश लौटेंगी. पार्टी के मुताबिक वह पेट्रापोल-बेनापोल सीमा से बांग्लादेश में प्रवेश करेंगी.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "सारथी कौन, पीएम का चेहरा कौन? अखिलेश के गीता ज्ञान पर अब क्या करेगी कांग्रेस",
-      "url": "https://www.abplive.com/news/india/akhilesh-yadav-gita-gyan-what-next-for-congress-rahul-gandhi-up-election-2027-3231825",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-25T18:02:41+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/4e63a78967f37ec7fdda593ad15236a61798220884082708_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "राहुल गांधी के बयान के बाद अखिलेश यादव ने गुजरात से गीता का हवाला देकर कांग्रेस को संयम की सलाह दी। उन्होंने कहा कि जो सबको साथ लेता है, वही आगे बढ़ता है। इससे दोनों दलों के बीच गठबंधन पर सस्पेंस गहरा गया है। लोकसभा में विपक्ष के नेता राहुल गांधी की ओर से गद्दार कहने और उस अड़कर 'आई डोंट केयर’ वाले बयान के बाद समाजवादी पार्टी और कांग्रेस के बीच संभावित गठबंधन पर सस्पेंस गहरा गया है.",
+      "published_at": "2026-12-26T00:34:35+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/25/aaja-ka-thana_da85c45cc9f424af911d2e9d6de4acbd.gif?w=1200&dpr=1.0",
+      "summary": "प्रधानमंत्री मोदी मुख्य सचिवों के सम्मेलन की अध्यक्षता करेंगे। वीर बाल दिवस पर 22 बच्चों को सम्मानित किया जाएगा। यह कार्यक्रम 26 दिसंबर को आयोजित होगा। 26 december 2026 major event- आज के दिन: वीर बाल दिवस पर 22 बच्चों को मिलेगा सम्मान; मुख्य सचिवों के सम्मेलन की अध्यक्षता करेंगे पीएम मोदी।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "सारथी कौन, पीएम का चेहरा कौन? अखिलेश के गीता ज्ञान पर अब क्या करेगी कांग्रेस",
-          "summary": "राहुल गांधी के बयान के बाद अखिलेश यादव ने गुजरात से गीता का हवाला देकर कांग्रेस को संयम की सलाह दी। उन्होंने कहा कि जो सबको साथ लेता है, वही आगे बढ़ता है। इससे दोनों दलों के बीच गठबंधन पर सस्पेंस गहरा गया है। लोकसभा में विपक्ष के नेता राहुल गांधी की ओर से गद्दार कहने और उस अड़कर 'आई डोंट केयर’ वाले बयान के बाद समाजवादी पार्टी और कांग्रेस के बीच संभावित गठबंधन पर सस्पेंस गहरा गया है.",
+          "title": "वीर बाल दिवस पर 22 बच्चों को मिलेगा सम्मान; मुख्य सचिवों के सम्मेलन की अध्यक्षता करेंगे पीएम मोदी",
+          "summary": "प्रधानमंत्री मोदी मुख्य सचिवों के सम्मेलन की अध्यक्षता करेंगे। वीर बाल दिवस पर 22 बच्चों को सम्मानित किया जाएगा। यह कार्यक्रम 26 दिसंबर को आयोजित होगा। 26 december 2026 major event- आज के दिन: वीर बाल दिवस पर 22 बच्चों को मिलेगा सम्मान; मुख्य सचिवों के सम्मेलन की अध्यक्षता करेंगे पीएम मोदी।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "आरक्षण पर BJP के पूर्व विधायक के बयान पर बोले सौरव दास, ‘अगर ये दोबारा जीत गए तो...’",
-      "url": "https://www.abplive.com/news/india/saurav-das-attacks-bjp-over-udaybhan-karwariya-remarks-on-eradication-of-reservation-3231823",
-      "source": "ABP Live (India)",
+      "title": "प्राकृतिक खेती की राह में शुरुआती उपज घटने का जोखिम, किसानों ने सब्सिडी और क्या रखी मांग?",
+      "url": "https://www.amarujala.com/india-news/the-risk-of-an-initial-drop-in-yield-during-transition-to-natural-farming-what-are-demands-of-farmers-2026-12-26",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-25T17:46:10+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/0a2090d9aba16e4c3593730fd92397fa17982202853981126_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "कॉकरोच जनता पार्टी के सौरव दास ने उत्तर प्रदेश बीजेपी के पूर्व विधायक उदयभान करवरिया का वीडियो शेयर किया। वीडियो में करवरिया आरक्षण समाप्त करने की बात कहते सुनाई दे रहे हैं। दास ने सत्तारूढ़ पार्टी के असली मकसद पर सवाल उठाए। कॉकरोच जनता पार्टी (CJP) ने एक बार फिर से केंद्र में सत्तारूढ़ भारतीय जनता पार्टी (BJP) पर निशाना साधा है.",
+      "published_at": "2026-12-26T00:30:45+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/4cplus/2024/07/25/parakataka-taraka-sa-khata-karata-kasana-savatha_1cdeffbedf110c5f1acb53cf51f6846b.jpeg?w=1200&dpr=1.0",
+      "summary": "प्राकृतिक खेती में बदलाव के दौरान उपज घटने का जोखिम है। किसानों ने सब्सिडी और अन्य मांगें रखी हैं। शुरुआती कठिनाइयों का समाधान आवश्यक है। - खेत-खलिहान: प्राकृतिक खेती की राह में शुरुआती उपज घटने का जोखिम, किसानों ने सब्सिडी और क्या रखी मांग?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "प्राकृतिक खेती की राह में शुरुआती उपज घटने का जोखिम, किसानों ने सब्सिडी और क्या रखी मांग?",
+          "summary": "प्राकृतिक खेती में बदलाव के दौरान उपज घटने का जोखिम है। किसानों ने सब्सिडी और अन्य मांगें रखी हैं। शुरुआती कठिनाइयों का समाधान आवश्यक है। - खेत-खलिहान: प्राकृतिक खेती की राह में शुरुआती उपज घटने का जोखिम, किसानों ने सब्सिडी और क्या रखी मांग?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "पाकिस्तान में अल जजीरा का दफ्तर सील, आतंकी की जगह लड़ाके लिखने पर मिली सजा",
+      "url": "https://hindi.news18.com/world/pakistan-closes-al-jazeera-islamabad-bureau-reko-diq-attack-coverage-fighters-terrorists-press-freedom-11085604.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T00:27:20+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/al-jazeera-2026-12-489fe6edfbab03a04623f79abdbd72a8-1200x800.jpg",
+      "summary": "पाकिस्तान ने इस्लामाबाद में अल जजीरा के दफ्तर को सील कर दिया। रिपोर्टिंग में 'लड़ाके' शब्द का उपयोग करने पर सरकार नाराज थी। अल जजीरा ने इसे प्रेस स्वतंत्रता पर हमला बताया। पाकिस्तान ने इस्लामाबाद में अल जजीरा का दफ्तर बंद कर दिया है. रेको डिक खदान प्रोजेक्ट पर हुए हमले की रिपोर्टिंग में हमलावरों को 'आतंकी' की जगह 'लड़ाके' और 'अलगाववादी' बताने पर सरकार नाराज थी.",
       "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "आरक्षण पर BJP के पूर्व विधायक के बयान पर बोले सौरव दास, ‘अगर ये दोबारा जीत गए तो...’",
-          "summary": "कॉकरोच जनता पार्टी के सौरव दास ने उत्तर प्रदेश बीजेपी के पूर्व विधायक उदयभान करवरिया का वीडियो शेयर किया। वीडियो में करवरिया आरक्षण समाप्त करने की बात कहते सुनाई दे रहे हैं। दास ने सत्तारूढ़ पार्टी के असली मकसद पर सवाल उठाए। कॉकरोच जनता पार्टी (CJP) ने एक बार फिर से केंद्र में सत्तारूढ़ भारतीय जनता पार्टी (BJP) पर निशाना साधा है.",
+          "title": "पाकिस्तान में अल जजीरा का दफ्तर सील, आतंकी की जगह लड़ाके लिखने पर मिली सजा",
+          "summary": "पाकिस्तान ने इस्लामाबाद में अल जजीरा के दफ्तर को सील कर दिया। रिपोर्टिंग में 'लड़ाके' शब्द का उपयोग करने पर सरकार नाराज थी। अल जजीरा ने इसे प्रेस स्वतंत्रता पर हमला बताया। पाकिस्तान ने इस्लामाबाद में अल जजीरा का दफ्तर बंद कर दिया है. रेको डिक खदान प्रोजेक्ट पर हुए हमले की रिपोर्टिंग में हमलावरों को 'आतंकी' की जगह 'लड़ाके' और 'अलगाववादी' बताने पर सरकार नाराज थी.",
           "region": "एशिया-प्रशांत"
         }
       }
     },
     {
-      "title": "ईसाई धर्म अपनाने वालों के आरक्षण पर बोले मद्रास HC के जस्टिस, 'उपहार बांटने की तरह...'",
-      "url": "https://www.abplive.com/news/india/madras-high-court-justice-swaminathan-reservation-christian-converts-article-16-4-3231819",
-      "source": "ABP Live (India)",
+      "title": "2026 में भारतीयों ने शादी पर औसतन 40.9 लाख खर्चे; घरेलू डेस्टिनेशन पर जोर",
+      "url": "https://www.amarujala.com/business/business-diary/global-slowdown-fails-to-dampen-indian-weddings-average-spending-hits-rs-40-9-lakh-in-2026-2026-12-26",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-25T17:06:25+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/c5ee17f85076299e646ebed2820bd6a11798218356262425_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "मद्रास हाईकोर्ट के जस्टिस जीआर स्वामीनाथन ने कहा कि आरक्षण खैरात बांटने जैसा नहीं है। इसके लिए सत्यापन योग्य आंकड़े जरूरी हैं। यदि सरकार संवैधानिक शर्तें पूरी किए बिना आरक्षण देती है, तो अदालत उसे असंवैधानिक घोषित कर सकती है। मद्रास हाईकोर्ट की मदुरै पीठ के जस्टिस जीआर स्वामीनाथन ने आरक्षण को लेकर अहम टिप्पणी की है. उन्होंने कहा कि आरक्षण किसी राजा की ओर से दरबार में बैठकर खैरात बांटने की तरह नहीं दिया जा सकता.",
+      "published_at": "2026-12-26T00:25:04+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/sana-ma-utara-caugdhhava-ka-bca-oura-majabta-haii-aarathaka_a37d56bd345bcc5b27fa31ead49fbb68.jpeg?w=1200&dpr=1.0",
+      "summary": "2026 में भारतीयों ने शादियों पर औसतन 40.9 लाख रुपये खर्च किए। घरेलू डेस्टिनेशन पर विशेष जोर देखा गया। वैश्विक अस्थिरता के बावजूद खर्च बना रहा। वैश्विक सुस्ती पर फेरे भारी: 2026 में भारतीयों ने शादी पर औसतन 40.9 लाख खर्चे; घरेलू डेस्टिनेशन पर जोर।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "2026 में भारतीयों ने शादी पर औसतन 40.9 लाख खर्चे; घरेलू डेस्टिनेशन पर जोर",
+          "summary": "2026 में भारतीयों ने शादियों पर औसतन 40.9 लाख रुपये खर्च किए। घरेलू डेस्टिनेशन पर विशेष जोर देखा गया। वैश्विक अस्थिरता के बावजूद खर्च बना रहा। वैश्विक सुस्ती पर फेरे भारी: 2026 में भारतीयों ने शादी पर औसतन 40.9 लाख खर्चे; घरेलू डेस्टिनेशन पर जोर।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "लाभार्थियों की सूची में आपका नाम है या नहीं? चेक करने का सिर्फ यही तरीका",
+      "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-check-list-your-name-status-for-10k-rupees-2026-12-26",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-26T00:15:39+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/1_78e309a563c3d99436761b38bbd1d91e.jpeg?w=1200&dpr=1.0",
+      "summary": "सीएम कमल योजना में लाभार्थियों की कोई अलग सूची जारी नहीं हुई है। आवेदक आधिकारिक पोर्टल पर स्थिति देखें विकल्प से जानकारी प्राप्त कर सकते हैं। आवेदन की स्थिति का अपडेट एसएमएस के जरिए भी भेजा जा रहा है। सीएम कमल योजना में लाभार्थियों की कोई अलग सूची जारी नहीं की गई है। आवेदक आधिकारिक पोर्टल पर 'स्थिति देखें' विकल्प के जरिए जानकारी ले सकते हैं, जबकि आवेदन की स्थिति का अपडेट एसएमएस से भी भेजा जा रहा है।",
       "region": "Europe & Russia",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "ईसाई धर्म अपनाने वालों के आरक्षण पर बोले मद्रास HC के जस्टिस, 'उपहार बांटने की तरह...'",
-          "summary": "मद्रास हाईकोर्ट के जस्टिस जीआर स्वामीनाथन ने कहा कि आरक्षण खैरात बांटने जैसा नहीं है। इसके लिए सत्यापन योग्य आंकड़े जरूरी हैं। यदि सरकार संवैधानिक शर्तें पूरी किए बिना आरक्षण देती है, तो अदालत उसे असंवैधानिक घोषित कर सकती है। मद्रास हाईकोर्ट की मदुरै पीठ के जस्टिस जीआर स्वामीनाथन ने आरक्षण को लेकर अहम टिप्पणी की है. उन्होंने कहा कि आरक्षण किसी राजा की ओर से दरबार में बैठकर खैरात बांटने की तरह नहीं दिया जा सकता.",
+          "title": "लाभार्थियों की सूची में आपका नाम है या नहीं? चेक करने का सिर्फ यही तरीका",
+          "summary": "सीएम कमल योजना में लाभार्थियों की कोई अलग सूची जारी नहीं हुई है। आवेदक आधिकारिक पोर्टल पर स्थिति देखें विकल्प से जानकारी प्राप्त कर सकते हैं। आवेदन की स्थिति का अपडेट एसएमएस के जरिए भी भेजा जा रहा है। सीएम कमल योजना में लाभार्थियों की कोई अलग सूची जारी नहीं की गई है। आवेदक आधिकारिक पोर्टल पर 'स्थिति देखें' विकल्प के जरिए जानकारी ले सकते हैं, जबकि आवेदन की स्थिति का अपडेट एसएमएस से भी भेजा जा रहा है।",
           "region": "यूरोप और रूस"
         }
       }
     },
     {
-      "title": "पाकिस्तान में खालिस्तान समर्थकों को मिल रहा मंच? गुरपतवंत पन्नू को लेकर रिपोर्ट में बड़ा दावा",
-      "url": "https://www.patrika.com/world-news/pakistan-platform-khalistan-separatists-pannun-khalsa-vox-report-21312278",
-      "source": "Patrika (World)",
+      "title": "मेडिकल रिपोर्ट में घायल और पिता का नाम गलत, जांच में लापरवाही पर शीर्ष कोर्ट सख्त; क्या की टिपप्णी?",
+      "url": "https://www.amarujala.com/india-news/incorrect-names-of-injured-and-their-father-in-medical-report-supreme-court-takes-a-stern-view-of-negligence-2026-12-26",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-25T17:04:25+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Pakistan-Khalistan-Separatists.webp",
-      "summary": "खालसा वॉक्स की रिपोर्ट में दावा किया गया कि पाकिस्तान के मीडिया संस्थान खालिस्तान समर्थक अलगाववादी नेताओं को सार्वजनिक मंच दे रहे हैं। इससे उन्हें प्रचार और फंड जुटाने के अवसर मिल रहे हैं। रिपोर्ट ने विदेशी समर्थकों के संलिप्त होने का भी आरोप लगाया। Pakistan Khalistan separatists: पाकिस्तान पर खालिस्तान समर्थक अलगाववादी नेताओं को मंच और प्रचार देने का आरोप लगा है।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पाकिस्तान में खालिस्तान समर्थकों को मिल रहा मंच? गुरपतवंत पन्नू को लेकर रिपोर्ट में बड़ा दावा",
-          "summary": "खालसा वॉक्स की रिपोर्ट में दावा किया गया कि पाकिस्तान के मीडिया संस्थान खालिस्तान समर्थक अलगाववादी नेताओं को सार्वजनिक मंच दे रहे हैं। इससे उन्हें प्रचार और फंड जुटाने के अवसर मिल रहे हैं। रिपोर्ट ने विदेशी समर्थकों के संलिप्त होने का भी आरोप लगाया। Pakistan Khalistan separatists: पाकिस्तान पर खालिस्तान समर्थक अलगाववादी नेताओं को मंच और प्रचार देने का आरोप लगा है।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "शेख हसीना की वापसी रोकने की कोशिश हुई तो बदलेंगे बॉर्डर रूट, अवामी लीग के पूर्व मंत्री की चेतावनी",
-      "url": "https://www.patrika.com/world-news/sheikh-hasina-return-alternative-border-route-awami-league-21312237",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-25T16:55:28+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-.webp",
-      "summary": "अवामी लीग ने 28 दिसंबर को शेख हसीना की बेनापोल लैंड पोर्ट से वापसी की योजना बनाई है। पूर्व शिक्षा मंत्री मोहिबुल हसन चौधरी ने चेतावनी दी है कि यदि सीमा पर बाधा डाली गई, तो पार्टी दूसरे बॉर्डर रूट से हसीना को वापस ले जाएगी। Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की प्रस्तावित वतन वापसी को लेकर सियासी हलचल तेज हो गई है।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शेख हसीना की वापसी रोकने की कोशिश हुई तो बदलेंगे बॉर्डर रूट, अवामी लीग के पूर्व मंत्री की चेतावनी",
-          "summary": "अवामी लीग ने 28 दिसंबर को शेख हसीना की बेनापोल लैंड पोर्ट से वापसी की योजना बनाई है। पूर्व शिक्षा मंत्री मोहिबुल हसन चौधरी ने चेतावनी दी है कि यदि सीमा पर बाधा डाली गई, तो पार्टी दूसरे बॉर्डर रूट से हसीना को वापस ले जाएगी। Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की प्रस्तावित वतन वापसी को लेकर सियासी हलचल तेज हो गई है।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "'जिन-जिन राज्यों में चुनाव है वहां...', PM मोदी ने BJP सेवादूत विस्तारकों को दिया नया टास्क",
-      "url": "https://www.abplive.com/news/india/pm-modi-addresses-bjp-seva-doot-abhiyan-gives-new-task-to-volunteers-in-upcoming-election-states-3231787",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-25T16:46:12+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/ccb2f6f02ccbe13914e6c7dbd43c5c9217982167480531126_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "नरेंद्र मोदी ने बीजेपी सेवादूत विस्तारकों को निर्देश दिया कि चुनावी राज्यों में हर पोलिंग बूथ से एक जनवरी से रोज तीन नए वोट पक्के किए जाएं। यह आदेश अटल बिहारी वाजपेयी की जयंती पर दिया गया। पीएम नरेंद्र मोदी ने देश के पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती के मौके पर शुक्रवार (25 दिसंबर) को BJP के सेवादूत विस्तारकों को संबोधित किया.",
+      "published_at": "2026-12-26T00:12:06+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/incorrect-names-of-injured-and-their-father-in-medical-report-supreme-court-takes-a-stern-view-of-n_bab379abd13217888ca3d3ba905ed208.jpeg?w=1200&dpr=1.0",
+      "summary": "मेडिकल रिपोर्ट में घायल और उनके पिता का नाम गलत होने पर शीर्ष अदालत ने सख्त रुख अपनाया। जांच में हुई लापरवाही पर कोर्ट ने नाराजगी जताई। इस घटना पर अदालत ने अपनी टिप्पणी भी दी है। मेडिकल रिपोर्ट में घायल और पिता का नाम गलत, जांच में लापरवाही पर शीर्ष कोर्ट सख्त; क्या की टिपप्णी?",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "'जिन-जिन राज्यों में चुनाव है वहां...', PM मोदी ने BJP सेवादूत विस्तारकों को दिया नया टास्क",
-          "summary": "नरेंद्र मोदी ने बीजेपी सेवादूत विस्तारकों को निर्देश दिया कि चुनावी राज्यों में हर पोलिंग बूथ से एक जनवरी से रोज तीन नए वोट पक्के किए जाएं। यह आदेश अटल बिहारी वाजपेयी की जयंती पर दिया गया। पीएम नरेंद्र मोदी ने देश के पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती के मौके पर शुक्रवार (25 दिसंबर) को BJP के सेवादूत विस्तारकों को संबोधित किया.",
+          "title": "मेडिकल रिपोर्ट में घायल और पिता का नाम गलत, जांच में लापरवाही पर शीर्ष कोर्ट सख्त; क्या की टिपप्णी?",
+          "summary": "मेडिकल रिपोर्ट में घायल और उनके पिता का नाम गलत होने पर शीर्ष अदालत ने सख्त रुख अपनाया। जांच में हुई लापरवाही पर कोर्ट ने नाराजगी जताई। इस घटना पर अदालत ने अपनी टिप्पणी भी दी है। मेडिकल रिपोर्ट में घायल और पिता का नाम गलत, जांच में लापरवाही पर शीर्ष कोर्ट सख्त; क्या की टिपप्णी?",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा का डर, सीमा पर सुरक्षा बढ़ी, लोगों को 2024 की याद",
-      "url": "https://www.patrika.com/world-news/sheikh-hasina-return-bangladesh-violence-fears-benapole-border-21312171",
-      "source": "Patrika (World)",
+      "title": "2026 में तकनीकी खामियों से 1.2 करोड़ बैंक ग्राहक प्रभावित: उड़ानें भी बाधित, दिसंबर में और बढ़ा संकट",
+      "url": "https://www.amarujala.com/business/business-diary/2026-tech-glitches-hit-banking-and-aviation-affecting-12-million-customers-and-51-000-passengers-2026-12-26",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-25T16:39:50+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasinasdafdf.webp",
-      "summary": "शेख हसीना 28 दिसंबर को बेनापोल से बांग्लादेश लौटेंगी। इससे पहले सीमा पर सुरक्षा बढ़ाई गई है। अवामी लीग ने समर्थकों को बड़ी संख्या में जुटने का आह्वान किया है। Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की प्रस्तावित वापसी से पहले देश के सीमावर्ती इलाकों में एक बार फिर हिंसा और अशांति का डर सताने लगा है। AFP की रिपोर्ट के अनुसार हसीना की पार्टी अवामी लीग ने ऐलान किया है कि वह 28 दिसंबर को भारत-बांग्लादेश सीमा के बेनापोल क्रॉसिंग के रास्ते बांग्लादेश लौटेंगी।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा का डर, सीमा पर सुरक्षा बढ़ी, लोगों को 2024 की याद",
-          "summary": "शेख हसीना 28 दिसंबर को बेनापोल से बांग्लादेश लौटेंगी। इससे पहले सीमा पर सुरक्षा बढ़ाई गई है। अवामी लीग ने समर्थकों को बड़ी संख्या में जुटने का आह्वान किया है। Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की प्रस्तावित वापसी से पहले देश के सीमावर्ती इलाकों में एक बार फिर हिंसा और अशांति का डर सताने लगा है। AFP की रिपोर्ट के अनुसार हसीना की पार्टी अवामी लीग ने ऐलान किया है कि वह 28 दिसंबर को भारत-बांग्लादेश सीमा के बेनापोल क्रॉसिंग के रास्ते बांग्लादेश लौटेंगी।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "गिप्पी ग्रेवाल के घर ED की रेड खत्म, 56 घंटे तक खंगाले दस्तावेज, जानें पूरा मामला",
-      "url": "https://www.abplive.com/news/india/gippy-grewal-ed-raid-ends-after-56-hours-fema-case-mohali-3231801",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-25T16:04:35+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/64bcc3bdafcd248397b7fe34767655bf1798214646678425_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "प्रवर्तन निदेशालय ने गिप्पी ग्रेवाल के मोहाली स्थित आवास पर 56 घंटे तक छापेमारी की। यह कार्रवाई विदेशी लेन-देन से जुड़े मामलों में की गई। जांच के बाद ग्रेवाल ने अपनी प्रतिक्रिया दी। पंजाबी गायक और अभिनेता गिप्पी ग्रेवाल के घर प्रवर्तन निदेशालय (ED) की करीब 56 घंटे तक चली छापेमारी खत्म हो गई है. विदेशी लेन-देन से जुड़े FEMA मामले में जांच एजेंसी ने 23 दिसंबर को मोहाली के सेक्टर-69 स्थित उनके आवास पर तलाशी शुरू की थी.",
+      "published_at": "2026-12-26T00:05:35+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/10/19/flight_08c701483c5c8dc4204b6e558b7f2803.jpeg?w=1200&dpr=1.0",
+      "summary": "वर्ष 2026 में तकनीकी खामियों से 1.2 करोड़ बैंक ग्राहक प्रभावित हुए। उड़ानों में भी बाधाएं आईं। दिसंबर महीने में यह संकट और बढ़ गया है। 2026 में तकनीकी खामियों से 1.2 करोड़ बैंक ग्राहक प्रभावित: उड़ानें भी बाधित, दिसंबर में और बढ़ा संकट।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "गिप्पी ग्रेवाल के घर ED की रेड खत्म, 56 घंटे तक खंगाले दस्तावेज, जानें पूरा मामला",
-          "summary": "प्रवर्तन निदेशालय ने गिप्पी ग्रेवाल के मोहाली स्थित आवास पर 56 घंटे तक छापेमारी की। यह कार्रवाई विदेशी लेन-देन से जुड़े मामलों में की गई। जांच के बाद ग्रेवाल ने अपनी प्रतिक्रिया दी। पंजाबी गायक और अभिनेता गिप्पी ग्रेवाल के घर प्रवर्तन निदेशालय (ED) की करीब 56 घंटे तक चली छापेमारी खत्म हो गई है. विदेशी लेन-देन से जुड़े FEMA मामले में जांच एजेंसी ने 23 दिसंबर को मोहाली के सेक्टर-69 स्थित उनके आवास पर तलाशी शुरू की थी.",
+          "title": "2026 में तकनीकी खामियों से 1.2 करोड़ बैंक ग्राहक प्रभावित: उड़ानें भी बाधित, दिसंबर में और बढ़ा संकट",
+          "summary": "वर्ष 2026 में तकनीकी खामियों से 1.2 करोड़ बैंक ग्राहक प्रभावित हुए। उड़ानों में भी बाधाएं आईं। दिसंबर महीने में यह संकट और बढ़ गया है। 2026 में तकनीकी खामियों से 1.2 करोड़ बैंक ग्राहक प्रभावित: उड़ानें भी बाधित, दिसंबर में और बढ़ा संकट।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "पाकिस्तान ने ‘अल जजीरा’ के ऑफिस पर लगाया ताला, आतंकी हमले की रिपोर्टिंग से नाराज होकर रद्द किए परमिट",
-      "url": "https://www.patrika.com/world-news/pakistan-cancels-al-jazeera-office-permits-21311959",
-      "source": "Patrika (World)",
+      "title": "स्पाइसजेट बंद होने के कगार पर: अब एयरपोर्ट ऑफिस भी करना होगा खाली, बकाया नहीं चुकाने पर एयरलाइन पर",
+      "url": "https://www.amarujala.com/business/business-diary/spicejet-on-brink-of-collapse-now-faces-eviction-from-airport-offices-aai-tough-stance-over-unpaid-dues-2026-12-26",
+      "source": "Amar Ujala National",
       "sources": [],
-      "published_at": "2026-12-25T15:53:53+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/shehbazaljazira.webp",
-      "summary": "पाकिस्तान ने अल जजीरा के इस्लामाबाद कार्यालय के परमिट रद्द कर दिए हैं। मीडिया हाउस ने इस कदम का विरोध किया है। देश में चैनल की कवरेज पर पूर्ण प्रतिबंध लगा दिया गया है। यह निर्णय आतंकी हमलों की रिपोर्टिंग के बाद लिया गया है। पाकिस्तान ने दुनिया के सबसे चर्चित न्यूज चैनल 'अल जजीरा' के इस्लामाबाद स्थित उसके ऑफिस के संचालन से जुड़े परमिट रद्द कर दिए हैं।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "पाकिस्तान ने ‘अल जजीरा’ के ऑफिस पर लगाया ताला, आतंकी हमले की रिपोर्टिंग से नाराज होकर रद्द किए परमिट",
-          "summary": "पाकिस्तान ने अल जजीरा के इस्लामाबाद कार्यालय के परमिट रद्द कर दिए हैं। मीडिया हाउस ने इस कदम का विरोध किया है। देश में चैनल की कवरेज पर पूर्ण प्रतिबंध लगा दिया गया है। यह निर्णय आतंकी हमलों की रिपोर्टिंग के बाद लिया गया है। पाकिस्तान ने दुनिया के सबसे चर्चित न्यूज चैनल 'अल जजीरा' के इस्लामाबाद स्थित उसके ऑफिस के संचालन से जुड़े परमिट रद्द कर दिए हैं।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "मेघालय की अवैध कोयला खदान में ब्लास्ट, 8 की मौत, कई मजदूर अंदर फंसे",
-      "url": "https://www.abplive.com/news/india/meghalaya-coal-mine-blast-5-killed-workers-trapped-inside-assam-3231794",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-25T15:35:11+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/06a614d25bc45b2acfed1a34b0bcd3601798213095396708_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "मेघालय के पूर्वी जयंतिया हिल्स में अवैध कोयला खदान में विस्फोट हुआ। इसमें आठ लोगों की मौत हुई और कई मजदूर अंदर फंसे हुए हैं। जिला प्रशासन ने लोगों से जानकारी देने की अपील की है। मेघालय के पूर्वी जयंतिया हिल्स जिले में थांगस्को गांव के पास एक अवैध कोयला खदान में हुए विस्फोट में 8 लोगों की मौत हो गई, जबकि कई मजदूरों के फंसे होने की आशंका है.",
+      "published_at": "2026-12-25T23:58:21+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/spicejet-on-brink-of-collapse_870247650065362d76bb96f80431bd52.jpeg?w=1200&dpr=1.0",
+      "summary": "स्पाइसजेट के बंद होने का खतरा बढ़ गया है। एयरपोर्ट ऑफिस खाली करने के लिए एएआई ने सख्त रुख अपनाया है। बकाया राशि चुकाने में असफलता पर यह कार्रवाई की गई है। स्पाइसजेट बंद होने के कगार पर: अब एयरपोर्ट ऑफिस भी करना होगा खाली, बकाया नहीं चुकाने पर एयरलाइन पर।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "मेघालय की अवैध कोयला खदान में ब्लास्ट, 8 की मौत, कई मजदूर अंदर फंसे",
-          "summary": "मेघालय के पूर्वी जयंतिया हिल्स में अवैध कोयला खदान में विस्फोट हुआ। इसमें आठ लोगों की मौत हुई और कई मजदूर अंदर फंसे हुए हैं। जिला प्रशासन ने लोगों से जानकारी देने की अपील की है। मेघालय के पूर्वी जयंतिया हिल्स जिले में थांगस्को गांव के पास एक अवैध कोयला खदान में हुए विस्फोट में 8 लोगों की मौत हो गई, जबकि कई मजदूरों के फंसे होने की आशंका है.",
+          "title": "स्पाइसजेट बंद होने के कगार पर: अब एयरपोर्ट ऑफिस भी करना होगा खाली, बकाया नहीं चुकाने पर एयरलाइन पर",
+          "summary": "स्पाइसजेट के बंद होने का खतरा बढ़ गया है। एयरपोर्ट ऑफिस खाली करने के लिए एएआई ने सख्त रुख अपनाया है। बकाया राशि चुकाने में असफलता पर यह कार्रवाई की गई है। स्पाइसजेट बंद होने के कगार पर: अब एयरपोर्ट ऑफिस भी करना होगा खाली, बकाया नहीं चुकाने पर एयरलाइन पर।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "होर्मुज में जहाज चिपकाकर क्या कर रहे थे नाविक? अचानक हुआ भयंकर धमाका, धू-धू कर जला तेल टैंकर",
-      "url": "https://hindi.news18.com/world/middle-east-strait-of-hormuz-explosions-2-oil-tankers-catch-fire-after-hitting-naval-mines-irgc-claims-ship-to-ship-smuggling-and-issues-warning-11085259.html",
+      "title": "ट्रंप के निशाने पर भारत से काम करने वाले पेशेवर: 23 लाख नौकरियों पर संकट; जीसीसी और आईटी सेक्टर पर",
+      "url": "https://www.amarujala.com/world/trump-orders-probe-into-us-jobs-in-india-raising-concerns-for-2-3-million-professionals-and-gccs-2026-12-26",
+      "source": "Amar Ujala World",
+      "sources": [],
+      "published_at": "2026-12-25T23:45:59+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/danalda-tarapa-amaraka-rashhatarapata_322e25e718e8d11f3a43441fc16f4ac6.jpeg?w=1200&dpr=1.0",
+      "summary": "ट्रंप के फैसलों से भारत से काम करने वाले पेशेवरों की 23 लाख नौकरियां संकट में हैं। जीसीसी देशों और आईटी सेक्टर पर भी इसका असर पड़ेगा। ट्रंप के निशाने पर भारत से काम करने वाले पेशेवर: 23 लाख नौकरियों पर संकट; जीसीसी और आईटी सेक्टर पर भी होगा असर।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ट्रंप के निशाने पर भारत से काम करने वाले पेशेवर: 23 लाख नौकरियों पर संकट; जीसीसी और आईटी सेक्टर पर",
+          "summary": "ट्रंप के फैसलों से भारत से काम करने वाले पेशेवरों की 23 लाख नौकरियां संकट में हैं। जीसीसी देशों और आईटी सेक्टर पर भी इसका असर पड़ेगा। ट्रंप के निशाने पर भारत से काम करने वाले पेशेवर: 23 लाख नौकरियों पर संकट; जीसीसी और आईटी सेक्टर पर भी होगा असर।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "बैंक और सरकारी वेबसाइटों तक पर असर, राजस्थान में 160 से अधिक वेबसाइटें ठप",
+      "url": "https://www.amarujala.com/india-news/rising-threat-of-cyberattacks-banks-and-govt-websites-affected-over-160-websites-in-rajasthan-taken-offline-2026-12-26",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-25T23:36:20+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/rising-threat-of-cyberattacks-banks-and-govt-websites-affected-over-160-websites-in-rajasthan-take_c8c84e80d4a59041e6f23f94fa00f094.jpeg?w=1200&dpr=1.0",
+      "summary": "राजस्थान में साइबर हमलों के कारण 160 से अधिक सरकारी और बैंकिंग वेबसाइटें ऑफलाइन हो गईं। यह घटना स्थानीय सेवाओं पर सीधा असर डालती है। बैंक और सरकारी वेबसाइटों तक पर असर, राजस्थान में 160 से अधिक वेबसाइटें ठप।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बैंक और सरकारी वेबसाइटों तक पर असर, राजस्थान में 160 से अधिक वेबसाइटें ठप",
+          "summary": "राजस्थान में साइबर हमलों के कारण 160 से अधिक सरकारी और बैंकिंग वेबसाइटें ऑफलाइन हो गईं। यह घटना स्थानीय सेवाओं पर सीधा असर डालती है। बैंक और सरकारी वेबसाइटों तक पर असर, राजस्थान में 160 से अधिक वेबसाइटें ठप।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "रूस की Kh-101 मिसाइल में है ‘मेघनाद’ वाली सुपरपावर, डर के मारे यूरोप के चप्पे-चप्पे में बढ़ी",
+      "url": "https://hindi.news18.com/world/europe-russia-kh-101-cruise-missile-why-its-radar-evading-stealth-power-has-put-finland-nato-europe-on-high-alert-11085185.html",
       "source": "News18 Hindi (World)",
       "sources": [],
-      "published_at": "2026-12-25T15:30:17+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/07/Ship-Attack-News-2026-07-4294345d6c12b396f4351e00ae1404f0-1200x800.jpg",
-      "summary": "होर्मुज स्ट्रेट में दो तेल टैंकरों में बारूदी सुरंगों से टकराव के बाद आग लग गई। ईरानी नौसेना ने दावा किया कि जहाज तेल तस्करी कर रहे थे। घटना के बाद क्षेत्र में शिपिंग कंपनियों को सख्त चेतावनी जारी की गई है। 25 दिसंबर को होर्मुज स्ट्रेट में दो जोरदार धमाके हुए. ये विस्फोट पूर्वी हिस्से और घन्नम द्वीप के उत्तर में हुए.",
-      "region": "Middle East & Africa",
+      "published_at": "2026-12-25T23:31:03+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Russia-Kh-101-Cruise-Missile-2026-12-1ee57a93a6cb771de31a8a80004887de-1200x800.jpg",
+      "summary": "फिनलैंड में रूसी ख-101 मिसाइल को गिराने के बाद यूरोप में अलर्ट बढ़ गया। नाटो पूर्वी मोर्चे पर एयर डिफेंस और निगरानी को और सख्त कर रहा है। 23 दिसंबर को फिनलैंड के आसमान में घुसी रूसी Kh-101 मिसाइल को गिराए जाने के बाद पूरे यूरोप में अलर्ट बढ़ गया है. ये मिसाइल जमीन और पेड़ों के बेहद करीब उड़कर रडार को चकमा देती है.",
+      "region": "Europe & Russia",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "होर्मुज में जहाज चिपकाकर क्या कर रहे थे नाविक? अचानक हुआ भयंकर धमाका, धू-धू कर जला तेल टैंकर",
-          "summary": "होर्मुज स्ट्रेट में दो तेल टैंकरों में बारूदी सुरंगों से टकराव के बाद आग लग गई। ईरानी नौसेना ने दावा किया कि जहाज तेल तस्करी कर रहे थे। घटना के बाद क्षेत्र में शिपिंग कंपनियों को सख्त चेतावनी जारी की गई है। 25 दिसंबर को होर्मुज स्ट्रेट में दो जोरदार धमाके हुए. ये विस्फोट पूर्वी हिस्से और घन्नम द्वीप के उत्तर में हुए.",
-          "region": "मध्य पूर्व और अफ्रीका"
+          "title": "रूस की Kh-101 मिसाइल में है ‘मेघनाद’ वाली सुपरपावर, डर के मारे यूरोप के चप्पे-चप्पे में बढ़ी",
+          "summary": "फिनलैंड में रूसी ख-101 मिसाइल को गिराने के बाद यूरोप में अलर्ट बढ़ गया। नाटो पूर्वी मोर्चे पर एयर डिफेंस और निगरानी को और सख्त कर रहा है। 23 दिसंबर को फिनलैंड के आसमान में घुसी रूसी Kh-101 मिसाइल को गिराए जाने के बाद पूरे यूरोप में अलर्ट बढ़ गया है. ये मिसाइल जमीन और पेड़ों के बेहद करीब उड़कर रडार को चकमा देती है.",
+          "region": "यूरोप और रूस"
         }
       }
     },
     {
-      "title": "डीके शिवकुमार की कनकपुरा से चुनाव लड़ने की चुनौती पर बोले कुमारस्वामी, 'मैं सिर्फ...'",
-      "url": "https://www.abplive.com/news/india/hd-kumaraswamy-on-karnataka-cm-challege-to-contest-kanakapura-dk-shivakumar-rejects-claims-of-challenging-3231762",
-      "source": "ABP Live (India)",
+      "title": "स्वाभिमान की लड़ाई लड़ रहीं 79 साल की दादी: बेघर की मदद को खोला पर्स तो गिरा टिश्यू पेपर; 18000",
+      "url": "https://www.amarujala.com/world/79-year-old-woman-fined-18000-for-tissue-paper-falling-from-her-purse-while-helping-a-homeless-person-2026-12-26",
+      "source": "Amar Ujala World",
       "sources": [],
-      "published_at": "2026-12-25T15:08:57+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/d8a1c1b3947705ca45034afc51f7db6117982065208341126_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "एचडी कुमारस्वामी ने डीके शिवकुमार की कनकपुरा से चुनाव लड़ने की चुनौती स्वीकार कर ली। उन्होंने कहा कि उन्हें इससे कोई डर नहीं है। कर्नाटक में 2028 के चुनावों को लेकर राजनीतिक तनातनी शुरू हो गई है। कर्नाटक में 2028 में होने वाले विधानसभा चुनाव को लेकर सियासी घमासान शुरू हो चुका है. इस बीच केंद्रीय मंत्री एचडी कुमारस्वामी ने कहा कि कर्नाटक के मुख्यमंत्री डीके शिवकुमार ने उन्हें कनकपुरा से विधानसभा चुनाव लड़ने की चुनौती दी है.",
+      "published_at": "2026-12-25T22:38:35+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/07/23/purse_009dd0c2da00b2915d66572d8a24df36.jpeg?w=1200&dpr=1.0",
+      "summary": "79 वर्षीय महिला को बेघर व्यक्ति की मदद के लिए पर्स खोलने पर 18,000 रुपये का जुर्माना लगाया गया। पर्स से टिश्यू पेपर गिरने पर यह कार्रवाई की गई। स्वाभिमान की लड़ाई लड़ रहीं 79 साल की दादी: बेघर की मदद को खोला पर्स तो गिरा टिश्यू पेपर; 18000 जुर्माना।",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "डीके शिवकुमार की कनकपुरा से चुनाव लड़ने की चुनौती पर बोले कुमारस्वामी, 'मैं सिर्फ...'",
-          "summary": "एचडी कुमारस्वामी ने डीके शिवकुमार की कनकपुरा से चुनाव लड़ने की चुनौती स्वीकार कर ली। उन्होंने कहा कि उन्हें इससे कोई डर नहीं है। कर्नाटक में 2028 के चुनावों को लेकर राजनीतिक तनातनी शुरू हो गई है। कर्नाटक में 2028 में होने वाले विधानसभा चुनाव को लेकर सियासी घमासान शुरू हो चुका है. इस बीच केंद्रीय मंत्री एचडी कुमारस्वामी ने कहा कि कर्नाटक के मुख्यमंत्री डीके शिवकुमार ने उन्हें कनकपुरा से विधानसभा चुनाव लड़ने की चुनौती दी है.",
+          "title": "स्वाभिमान की लड़ाई लड़ रहीं 79 साल की दादी: बेघर की मदद को खोला पर्स तो गिरा टिश्यू पेपर; 18000",
+          "summary": "79 वर्षीय महिला को बेघर व्यक्ति की मदद के लिए पर्स खोलने पर 18,000 रुपये का जुर्माना लगाया गया। पर्स से टिश्यू पेपर गिरने पर यह कार्रवाई की गई। स्वाभिमान की लड़ाई लड़ रहीं 79 साल की दादी: बेघर की मदद को खोला पर्स तो गिरा टिश्यू पेपर; 18000 जुर्माना।",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "'कोई एक नेता तीस मार खां नहीं...', राहुल गांधी को CPI(M) की नसीहत",
-      "url": "https://www.abplive.com/news/india/rahul-gandhi-traitor-remark-cpim-leader-hannan-mollah-advice-opposition-unity-3231785",
-      "source": "ABP Live (India)",
+      "title": "जम्मू-कश्मीर में बारिश और बर्फबारी के बीच शुक्रवार देर रात तीन की मौत, दो की हालत गंभीर",
+      "url": "https://www.amarujala.com/jammu/three-dead-and-two-in-critical-condition-following-rain-and-snowfall-in-jammu-and-kashmir-late-friday-night-2026-12-26",
+      "source": "Amar Ujala Breaking",
       "sources": [],
-      "published_at": "2026-12-25T15:06:53+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/25/acbc951d2a5d64ec6e4e76995ceb914f1798211173756425_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "CPI(M) नेता हन्नान मोल्ला ने राहुल गांधी को नसीहत दी कि कोई एक नेता अकेले फासीवाद को हरा नहीं सकता। उन्होंने कहा कि सभी विपक्षी दलों को एकजुट होकर काम करना होगा। यह टिप्पणी 'गद्दार' बयान के विवाद के बीच आई। लोकसभा में नेता प्रतिपक्ष राहुल गांधी के 'गद्दार' वाले बयान को लेकर विपक्षी दलों के बीच जारी विवाद में अब भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) यानी CPI(M) के नेता हन्नान मोल्ला ने प्रतिक्रिया दी है.",
-      "region": "Asia-Pacific",
+      "published_at": "2026-12-25T21:22:54+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/1_c4bbab058b3e42f2caaa213b040b38d3.jpeg?w=1200&dpr=1.0",
+      "summary": "जम्मू-श्रीनगर राजमार्ग पर बनिहाल के चामलवास में बारिश और बर्फबारी के दौरान एक कार पत्थरों की चपेट में आई। इस हादसे में तीन लोगों की मौत हुई और दो की हालत गंभीर है। बारिश और भीषण बर्फबारी के बीच शुक्रवार देर रात करीब 2:00 बजे जम्मू-श्रीनगर राष्ट्रीय राजमार्ग पर बनिहाल के चामलवास इलाके में एक कार पहाड़ी से गिरे पत्थरों की चपेट में आ गई।",
+      "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "'कोई एक नेता तीस मार खां नहीं...', राहुल गांधी को CPI(M) की नसीहत",
-          "summary": "CPI(M) नेता हन्नान मोल्ला ने राहुल गांधी को नसीहत दी कि कोई एक नेता अकेले फासीवाद को हरा नहीं सकता। उन्होंने कहा कि सभी विपक्षी दलों को एकजुट होकर काम करना होगा। यह टिप्पणी 'गद्दार' बयान के विवाद के बीच आई। लोकसभा में नेता प्रतिपक्ष राहुल गांधी के 'गद्दार' वाले बयान को लेकर विपक्षी दलों के बीच जारी विवाद में अब भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) यानी CPI(M) के नेता हन्नान मोल्ला ने प्रतिक्रिया दी है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "सड़क किनारे चल रही थी खुदाई, अचानक आई टन-टन की आवाज, ज्वालामुखी की राख के नीचे दफन मिला 1,500 साल",
-      "url": "https://hindi.news18.com/news/ajab-gajab/viral-japan-gunma-four-1500-year-old-stone-tombs-buried-by-mount-haruna-volcano-ancient-treasure-11085173.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-25T14:47:12+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Mount-Haruna-Discovery-Japan-2026-12-f28e5357061440205c85b3641368fd8f-1200x800.jpg",
-      "summary": "जापान के गुन्मा प्रांत में सड़क निर्माण के दौरान 1500 साल पुरानी चार पत्थर की कब्रें मिलीं। इनमें तलवार, कंकाल और बर्तन सुरक्षित मिले। माउंट हारुना की ज्वालामुखी राख ने इन वस्तुओं को संरक्षित रखा था। जापान के गुन्मा प्रांत में सड़क किनारे खुदाई के दौरान करीब 1,500 साल पुरानी चार दुर्लभ पत्थर की कब्रें मिली हैं. 22 दिसंबर 2026 को घोषित इस खोज में तलवार, चाकू, मानव कंकाल और सुरक्षित मिट्टी के बर्तन मिले हैं.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "सड़क किनारे चल रही थी खुदाई, अचानक आई टन-टन की आवाज, ज्वालामुखी की राख के नीचे दफन मिला 1,500 साल",
-          "summary": "जापान के गुन्मा प्रांत में सड़क निर्माण के दौरान 1500 साल पुरानी चार पत्थर की कब्रें मिलीं। इनमें तलवार, कंकाल और बर्तन सुरक्षित मिले। माउंट हारुना की ज्वालामुखी राख ने इन वस्तुओं को संरक्षित रखा था। जापान के गुन्मा प्रांत में सड़क किनारे खुदाई के दौरान करीब 1,500 साल पुरानी चार दुर्लभ पत्थर की कब्रें मिली हैं. 22 दिसंबर 2026 को घोषित इस खोज में तलवार, चाकू, मानव कंकाल और सुरक्षित मिट्टी के बर्तन मिले हैं.",
-          "region": "एशिया-प्रशांत"
+          "title": "जम्मू-कश्मीर में बारिश और बर्फबारी के बीच शुक्रवार देर रात तीन की मौत, दो की हालत गंभीर",
+          "summary": "जम्मू-श्रीनगर राजमार्ग पर बनिहाल के चामलवास में बारिश और बर्फबारी के दौरान एक कार पत्थरों की चपेट में आई। इस हादसे में तीन लोगों की मौत हुई और दो की हालत गंभीर है। बारिश और भीषण बर्फबारी के बीच शुक्रवार देर रात करीब 2:00 बजे जम्मू-श्रीनगर राष्ट्रीय राजमार्ग पर बनिहाल के चामलवास इलाके में एक कार पहाड़ी से गिरे पत्थरों की चपेट में आ गई।",
+          "region": "दुनिया"
         }
       }
     }
