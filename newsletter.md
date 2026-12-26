@@ -1,44 +1,22 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 26, 2026 13:25 IST
-
----
-
-## Americas
-
-### [U.S. warship spotted off Cuba as fears of military strike mount](https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece)
-*The Hindu (International)* - Dec 26, 10:45 IST (iso: 2026-12-26T05:15:53+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/ejbtig/article71858414.ece/alternates/LANDSCAPE_1200/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA.JPG -->
-
-A U. S. warship transited past the MS Volendam cruise ship off Cuba. Reuters confirmed the vessel's identity by matching its stern and deck against archival images. The sighting occurred as regional tensions escalated. Ship tracking data shows the U. S. vessel passed right along the MS Volendam ‌cruise ship, from which the footage was filmed. Reuters ‌confirmed ⁠the warship’s identity by matching its stern and deck ⁠with archival images.
-
-### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
-
-UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
+**Updated:** December 26, 2026 20:01 IST
 
 ---
 
 ## Asia-Pacific
 
-### [Brazil busts plot inspired by Nepal protests to attack capital ahead of Lula’s inauguration](https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece)
-*The Hindu (International)* - Dec 26, 06:39 IST (iso: 2026-12-26T01:09:43+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/kh43hk/article71857142.ece/alternates/LANDSCAPE_1200/2026-12-23T193759Z_1167755996_RC2UDPAWXHLT_RTRMADP_3_BRAZIL-POLITICS.JPG -->
+### [Maldives reassures tourists over Christmas celebrations after ban drew criticism](https://www.thehindu.com/news/international/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/article71859377.ece)
+*The Hindu (International)* - Dec 26, 19:19 IST (iso: 2026-12-26T13:49:30+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/jc5nmh/article71859401.ece/alternates/LANDSCAPE_1200/2026-12-26T133422Z_223641698_RC2PFPAQOXW4_RTRMADP_3_MALDIVES-CHRISTMAS.JPG -->
 
-Brazilian federal police arrested three suspects for plotting attacks on Brasília government buildings and the metro. The group coordinated via Telegram ahead of Lula's January 5, 2027 inauguration. Investigators described the cell as highly organized. Federal police and local law enforcement officials have arrested at least three individuals; suspects were ‘very well organised’ and had been planning the attacks on govt.
+The Maldives Ministry of Tourism confirmed that resorts will continue hosting Christmas and New Year events without altering existing programs. This assurance follows recent criticism regarding the temporary ban on such celebrations. The government stated that festive arrangements remain unchanged for international visitors. The Islamic Indian Ocean nation's ‌Ministry ⁠of Tourism and Civil Aviation said, "Tourist ⁠resorts continue to host Christmas and New Year celebrations as usual.
 
-### [Her three children were national ju-jitsu athletes – so this mother became one herself at 41 to](https://www.channelnewsasia.com/lifestyle/women/singapore-mum-ju-jitsu-national-athlete-6650191)
-*Channel News Asia* - Dec 26, 05:01 IST (iso: 2026-12-25T23:31:32+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--dKaa82SG--/c_crop,h_657,w_1169,x_1,y_30/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/09/luo-ling-ling-family-ju-jitsu-national-team.jpg?itok=DTwQ5uzX -->
+### [Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her](https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece)
+*The Hindu (International)* - Dec 26, 17:37 IST (iso: 2026-12-26T12:07:51+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/za1tdq/article71858998.ece/alternates/LANDSCAPE_1200/2026-12-26T083953Z_292874747_RC2HFPAWY4MG_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
 
-Luo Ling Ling, a Singaporean mother of four, began competing in ju-jitsu at 41. She started after a health scare and to support her injured son. She has since earned 20 national medals. Luo Ling Ling took up ju-jitsu after a health scare and introduced her children to the sport. When she could not accompany her injured son into the warm-up area at a competition, she decided to become more than a spectator.
-
-### [Taiwan condemns China maritime drills, urges ships to disregard orders](https://www.thehindu.com/news/international/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders/article71857149.ece)
-*The Hindu (International)* - Dec 25, 22:37 IST (iso: 2026-12-25T17:07:29+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/g9ht8i/article71857341.ece/alternates/LANDSCAPE_1200/2026-10-21T033943Z_27558579_RC2F7OA27A3Z_RTRMADP_3_CHINA-TAIWAN.JPG -->
-
-Taiwan urged vessels to ignore orders during Chinese maritime drills starting December 23. Beijing framed the operation as a response to Japan and the Philippines initiating boundary talks east of Taiwan. Taipei condemned the maneuvers. China's Ministry of ‌Transport launched the operation and drills on December 23, state broadcaster CCTV reported, ‌calling it a necessary response to ‌what ⁠Beijing described as unilateral moves by Japan ⁠and the Philippines to begin maritime boundary negotiations east of Taiwan.
+Sheikh Hasina stated she will return to Bangladesh on December 28 via the Benapole land port. She declared that an outstanding death warrant will not deter her from coming home. Her party announced the specific entry point, though it remains unclear how she will travel without valid documents. Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents.
 
 ### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
 *The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
@@ -60,83 +38,37 @@ Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. The
 
 ---
 
-## Europe & Russia
-
-### [Blasts Rock Kyiv As Truce Ends, While Finland Reports New Suspected Russian Airspace Violation](https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html)
-*Radio Free Europe / Liberty* - Dec 26, 04:37 IST (iso: 2026-12-25T23:07:13+00:00)
-<!-- image: https://gdb.rferl.org/4b298958-7f82-414d-5057-08df5c40c93a_cx0_cy10_cw0_w1200_h630.jpg -->
-
-Explosions struck Kyiv on December 26 after the Christmas truce between Ukraine and Russia expired. The two-day pause in hostilities ended, bringing renewed attacks to the capital. Simultaneously, Finland reported a new suspected violation of its airspace by Russian aircraft. This incident occurred as tensions rose between the new NATO member and its neighbor. Both developments marked a sharp return to conflict and diplomatic friction.
-
-### [Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees](https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html)
-*Radio Free Europe / Liberty* - Dec 24, 13:49 IST (iso: 2026-12-24T08:19:15+00:00)
-<!-- image: https://gdb.rferl.org/7f93203b-9763-406e-4efc-08df5c40c93a_cx4_cy42_cw89_w1200_h630.jpg -->
-
-Andrei and Varvara Latyshevich, Belarusian evangelical Christians, received 11-year prison sentences for treason. They sheltered Ukrainian refugees, providing food, medicine, and travel help. The closed-door trial left key case details unknown to the public. Belarusian evangelical Christians Andrei and Varvara Latyshevich provided shelter, food, medicine, and travel assistance to Ukrainians fleeing Russian-occupied territory, according to a friend. Their closed-door treason trial has left key details of the case unknown.
-
-### [Russia-Ukraine Christmas Cease-Fire Takes Effect Hours After Deadly Russian Barrage](https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html)
-*Radio Free Europe / Liberty* - Dec 24, 13:29 IST (iso: 2026-12-24T07:59:09+00:00)
-<!-- image: https://gdb.rferl.org/f3c83c6b-c1ef-44ee-a0ba-8fc24be13f81_w1200_h630.jpg -->
-
-A 48-hour Christmas cease-fire between Russia and Ukraine took effect. It followed a deadly Russian missile barrage that struck Kyiv, Zaporizhzhya, and Dnipro. Ukrainian officials reported at least 19 people died in the attacks. A 48-hour Christmas cease-fire between Russia and Ukraine has taken effect following a deadly Russian barrage that struck Kyiv with ballistic missiles and also hit Zaporizhzhya and Dnipro, killing at least 19 people, according to Ukrainian officials.
-
-### [US submarine delays colliding with China, Russia fleet surges](https://asiatimes.com/2026/12/us-submarine-delays-colliding-with-china-russia-fleet-surges/)
-*Asia Times* - Dec 24, 06:40 IST (iso: 2026-12-24T01:10:14+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/US-Submarines.jpeg -->
-
-US submarine production faces chronic shipyard delays and workforce shortages. A December 2026 GAO report warns these issues erode undersea superiority. Meanwhile, Chinese and Russian nuclear submarine fleets are expanding rapidly across the Indo-Pacific region, straining alliance transfer capabilities. Chronic shipyard delays, shrinking missile-tube capacity and alliance transfer strains are colliding with expanding Chinese and Russian nuclear submarine fleets, eroding US undersea superiority across the Indo-Pacific and the strategic nuclear triad.
-
-### [SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality](https://www.rferl.org/a/33926764.html)
-*Radio Free Europe / Liberty* - Dec 24, 04:20 IST (iso: 2026-12-23T22:50:29+00:00)
-<!-- image: https://gdb.rferl.org/1f67313a-da77-4024-75cb-08df13a869ed_w1200_h630.jpg -->
-
-SpaceX confirmed it restricted Starlink speeds in Ukraine after detecting drone warfare usage. The company stated these curbs disrupted Kyiv's defensive capabilities. Ukraine is now challenging the legality of these network limitations imposed during active combat operations. WASHINGTON -- SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks.
-
-### [Deadly Russian Strikes Hit Kyiv Hours Before Planned Christmas Cease-Fire](https://www.rferl.org/a/ukraine-kyiv-red-cross-russian-strikes/33926710.html)
-*Radio Free Europe / Liberty* - Dec 23, 23:53 IST (iso: 2026-12-23T18:23:51+00:00)
-<!-- image: https://gdb.rferl.org/bc82163a-7393-4809-2b45-08df5c4259f0_w1200_h630.jpg -->
-
-Russian strikes killed at least seven people in Kyiv hours before a planned Christmas ceasefire. Emergency crews responded to fires at multiple sites, including a Red Cross office. The attacks occurred just before the agreed 48-hour halt in fighting was set to begin. Ukrainian emergency crews raced to put out fires in Kyiv after Russian strikes on December 23 that left at least seven people dead.
-
-### [On The Front Lines Against Russia, It's Not All Bad News For Ukraine](https://www.rferl.org/a/ukraine-russia-frontlines-casualties-winter/33925864.html)
-*Radio Free Europe / Liberty* - Dec 23, 18:24 IST (iso: 2026-12-23T12:54:10+00:00)
-<!-- image: https://gdb.rferl.org/eae55498-f087-4448-b54f-c52bb8bf2670_w1200_h630.jpg -->
-
-Ukraine has reversed Russian advances and retaken territory, pushing the conflict toward a standstill. The Kremlin continues pursuing maximalist goals despite these setbacks. A NATO official noted Russia is becoming increasingly desperate. The war has now lasted nearly five years without a clear resolution. Nearly five years into its all-out war, the Kremlin shows no sign of abandoning its maximalist goals.
-
-### [Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West](https://news.un.org/feed/view/en/story/2026/12/1169066)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image770x420cropped.jpg -->
-
-The UN reported at least 20 civilians killed and over 70 injured across Ukraine. Large-scale attacks struck Kyiv and Zaporizhzhia while hostilities continued in front-line areas. The aid coordination office confirmed the casualties from the recent wave of strikes. At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.
-
-### [Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital](https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital)
-*The Guardian* - Dec 23, 16:00 IST (iso: 2026-12-23T10:30:22+00:00)
-<!-- image: https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=140&quality=85&auto=format&fit=max&s=1692aab5cd863ebbb6ed5fb9c15eefd0 -->
-
-Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The Hong Kong media tycoon is serving a 20-year sentence. He turned 79 in prison two weeks ago. Supporters fear for his life due to his health condition. Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentenceCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago.
-
----
-
 ## Middle East & Africa
 
-### [Israeli PM Eisenkot speaks with top Democrats to reset ties](https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece)
-*The Hindu (International)* - Dec 25, 22:30 IST (iso: 2026-12-25T17:00:04+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/7thcw5/article71857309.ece/alternates/LANDSCAPE_1200/Trump_49786.jpg -->
+### [Drone strike toll in restive Chad gold region rises to eight: militia](https://www.thehindu.com/news/international/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia/article71859223.ece)
+*The Hindu (International)* - Dec 26, 18:57 IST (iso: 2026-12-26T13:27:37+00:00)
+<!-- image: https://th-i.thgim.com/public/news/national/c1qgqx/article71859294.ece/alternates/LANDSCAPE_1200/iStock-2282752565.jpg -->
 
-Israeli Prime Minister Eisenkot called Senate Democrats Schumer and Jeffries to discuss relations. He affirmed his commitment to Trump's Gaza plan. The proposal requires Hamas disarmament, Israeli troop withdrawal, and territorial reconstruction. Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' "longstanding support for Israel" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt.
+A drone strike in Chad’s Tibesti region killed eight people, according to local militia reports. The area borders Niger and Libya and contains significant gold deposits. Thousands of prospectors operate there while armed groups and the regular army compete for control of the lucrative mining sites. Along the borders with Niger and Libya, the Tibesti region's rich gold veins have long attracted thousands of prospectors from both Chad and abroad, while armed groups and the regular army jostle for the lucrative spoils.
 
-### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
+### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
+*The Guardian* - Dec 26, 17:30 IST (iso: 2026-12-26T12:00:22+00:00)
+<!-- image: https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855 -->
 
-Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
+Nigerian President Bola Tinubu faces re-election challenges due to rising living costs, security issues, and power cuts. A police officer in Rivers state recently sought a ride to charge torches, highlighting infrastructure failures. These economic hardships are driving voter frustration against the current administration. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.
+
+### [China hopes boosting childcare will address looming demographic crisis](https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline)
+*The Guardian* - Dec 26, 15:30 IST (iso: 2026-12-26T10:00:18+00:00)
+<!-- image: https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=779522d704e7c3cd46008fbb1811f40c -->
+
+China's birthrate has halved to a record low, threatening Beijing's economic and political stability. The government is expanding state-run childcare facilities in cities like Shenzhen to encourage families to have more children. This demographic shift pressures long-term growth plans. Birthrate halves to a record low, putting Beijing’s political and economic ambitions at riskOn a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals.
 
 ### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
 *UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
 
 The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
+
+### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
+
+Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
 
 ### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
 *Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
@@ -161,6 +93,74 @@ A reactivated fault in Botswana is cracking a 3.7 billion-year-old continental c
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg -->
 
 The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
+
+### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
+*International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
+<!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Houthi forces have tightened their siege on Taiz, Yemen's primary conflict front. Their tactics primarily harm civilians in the south-central city. The situation demands the opening of humanitarian corridors to alleviate widespread suffering among residents. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion. The Houthis are using tactics that primarily hurt civilians.
+
+---
+
+## Americas
+
+### [Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run](https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio)
+*The Guardian* - Dec 26, 16:30 IST (iso: 2026-12-26T11:00:21+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b -->
+
+Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.
+
+### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
+*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image770x420cropped.jpg -->
+
+UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
+
+---
+
+## Europe & Russia
+
+### [Making Christmas miracles possible in Ukraine’s frontline communities](https://news.un.org/feed/view/en/story/2026/12/1169063)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image770x420cropped.jpg -->
+
+In Kherson region's Mala Shesternia, five children wrote letters to Saint Nicholas requesting an end to the war. They asked for safety and freedom from fear alongside their desired toys. The conflict continues to disrupt daily life in these frontline communities. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.
+
+### [Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees](https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html)
+*Radio Free Europe / Liberty* - Dec 24, 13:49 IST (iso: 2026-12-24T08:19:15+00:00)
+<!-- image: https://gdb.rferl.org/7f93203b-9763-406e-4efc-08df5c40c93a_cx4_cy42_cw89_w1200_h630.jpg -->
+
+Andrei and Varvara Latyshevich, Belarusian evangelical Christians, received 11-year prison sentences for treason. They sheltered Ukrainian refugees, providing food, medicine, and travel help. The closed-door trial left key case details unknown to the public. Belarusian evangelical Christians Andrei and Varvara Latyshevich provided shelter, food, medicine, and travel assistance to Ukrainians fleeing Russian-occupied territory, according to a friend. Their closed-door treason trial has left key details of the case unknown.
+
+### [Russia-Ukraine Christmas Cease-Fire Takes Effect Hours After Deadly Russian Barrage](https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html)
+*Radio Free Europe / Liberty* - Dec 24, 13:29 IST (iso: 2026-12-24T07:59:09+00:00)
+<!-- image: https://gdb.rferl.org/f3c83c6b-c1ef-44ee-a0ba-8fc24be13f81_w1200_h630.jpg -->
+
+A 48-hour Christmas cease-fire between Russia and Ukraine took effect. It followed a deadly Russian missile barrage that struck Kyiv, Zaporizhzhya, and Dnipro. Ukrainian officials reported at least 19 people died in the attacks. A 48-hour Christmas cease-fire between Russia and Ukraine has taken effect following a deadly Russian barrage that struck Kyiv with ballistic missiles and also hit Zaporizhzhya and Dnipro, killing at least 19 people, according to Ukrainian officials.
+
+### [SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality](https://www.rferl.org/a/33926764.html)
+*Radio Free Europe / Liberty* - Dec 24, 04:20 IST (iso: 2026-12-23T22:50:29+00:00)
+<!-- image: https://gdb.rferl.org/1f67313a-da77-4024-75cb-08df13a869ed_w1200_h630.jpg -->
+
+SpaceX confirmed it restricted Starlink speeds in Ukraine after detecting drone warfare usage. The company stated these curbs disrupted Kyiv's defensive capabilities. Ukraine is now challenging the legality of these network limitations imposed during active combat operations. WASHINGTON -- SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks.
+
+### [Deadly Russian Strikes Hit Kyiv Hours Before Planned Christmas Cease-Fire](https://www.rferl.org/a/ukraine-kyiv-red-cross-russian-strikes/33926710.html)
+*Radio Free Europe / Liberty* - Dec 23, 23:53 IST (iso: 2026-12-23T18:23:51+00:00)
+<!-- image: https://gdb.rferl.org/bc82163a-7393-4809-2b45-08df5c4259f0_w1200_h630.jpg -->
+
+Russian strikes killed at least seven people in Kyiv hours before a planned Christmas ceasefire. Emergency crews responded to fires at multiple sites, including a Red Cross office. The attacks occurred just before the agreed 48-hour halt in fighting was set to begin. Ukrainian emergency crews raced to put out fires in Kyiv after Russian strikes on December 23 that left at least seven people dead.
+
+### [Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West](https://news.un.org/feed/view/en/story/2026/12/1169066)
+*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image770x420cropped.jpg -->
+
+The UN reported at least 20 civilians killed and over 70 injured across Ukraine. Large-scale attacks struck Kyiv and Zaporizhzhia while hostilities continued in front-line areas. The aid coordination office confirmed the casualties from the recent wave of strikes. At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.
+
+### [Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital](https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital)
+*The Guardian* - Dec 23, 16:00 IST (iso: 2026-12-23T10:30:22+00:00)
+<!-- image: https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=140&quality=85&auto=format&fit=max&s=1692aab5cd863ebbb6ed5fb9c15eefd0 -->
+
+Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The Hong Kong media tycoon is serving a 20-year sentence. He turned 79 in prison two weeks ago. Supporters fear for his life due to his health condition. Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentenceCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago.
 
 ---
 

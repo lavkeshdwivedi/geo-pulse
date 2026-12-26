@@ -1,80 +1,80 @@
 {
-  "generated_at": "2026-12-26T07:55:04.909989+00:00",
+  "generated_at": "2026-12-26T14:31:48.458702+00:00",
   "article_count": 50,
-  "total_unique_count": 262,
+  "total_unique_count": 281,
   "digest": {
-    "en": "A U.S. warship now looms off Cuba as Kyiv absorbs fresh blasts following the collapse of the Christmas truce. Finland flags another suspected Russian airspace violation, tightening the northern front.",
-    "hi": "ढाका में राष्ट्रपति भवन के पास बम धमाका हुआ और BNP कार्यकर्ता की मौत हो गई। इसी वक्त ईरान के विदेश मंत्री अराघची ने अमेरिका के साथ सीज़फायर बातचीत का खंडन किया।"
+    "en": "Sheikh Hasina defies a death warrant from Bangladesh, while drone strikes kill eight in Chad’s gold region. Meanwhile, Nigeria’s president faces economic backlash as he campaigns for re-election.",
+    "hi": "शेख हसीना 28 दिसंबर को कैमरों के सामने पेट्रोपोल बॉर्डर प्लान पेश करेंगी। बांग्लादेश ने उसी सीमा पर सुरक्षा बढ़ा दी है। यूनुस सरकार पर मौत के वारंट के आरोप लगाए गए।"
   },
   "articles": [
     {
-      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-      "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+      "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+      "url": "https://www.thehindu.com/news/international/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/article71859377.ece",
       "source": "The Hindu (International)",
       "sources": [],
-      "published_at": "2026-12-26T05:15:53+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/ejbtig/article71858414.ece/alternates/LANDSCAPE_1200/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA.JPG",
-      "summary": "A U. S. warship transited past the MS Volendam cruise ship off Cuba. Reuters confirmed the vessel's identity by matching its stern and deck against archival images. The sighting occurred as regional tensions escalated. Ship tracking data shows the U. S. vessel passed right along the MS Volendam ‌cruise ship, from which the footage was filmed. Reuters ‌confirmed ⁠the warship’s identity by matching its stern and deck ⁠with archival images.",
+      "published_at": "2026-12-26T13:49:30+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/jc5nmh/article71859401.ece/alternates/LANDSCAPE_1200/2026-12-26T133422Z_223641698_RC2PFPAQOXW4_RTRMADP_3_MALDIVES-CHRISTMAS.JPG",
+      "summary": "The Maldives Ministry of Tourism confirmed that resorts will continue hosting Christmas and New Year events without altering existing programs. This assurance follows recent criticism regarding the temporary ban on such celebrations. The government stated that festive arrangements remain unchanged for international visitors. The Islamic Indian Ocean nation's ‌Ministry ⁠of Tourism and Civil Aviation said, \"Tourist ⁠resorts continue to host Christmas and New Year celebrations as usual.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Drone strike toll in restive Chad gold region rises to eight: militia",
+      "url": "https://www.thehindu.com/news/international/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia/article71859223.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-26T13:27:37+00:00",
+      "image_url": "https://th-i.thgim.com/public/news/national/c1qgqx/article71859294.ece/alternates/LANDSCAPE_1200/iStock-2282752565.jpg",
+      "summary": "A drone strike in Chad’s Tibesti region killed eight people, according to local militia reports. The area borders Niger and Libya and contains significant gold deposits. Thousands of prospectors operate there while armed groups and the regular army compete for control of the lucrative mining sites. Along the borders with Niger and Libya, the Tibesti region's rich gold veins have long attracted thousands of prospectors from both Chad and abroad, while armed groups and the regular army jostle for the lucrative spoils.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
+      "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-26T12:07:51+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/za1tdq/article71858998.ece/alternates/LANDSCAPE_1200/2026-12-26T083953Z_292874747_RC2HFPAWY4MG_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG",
+      "summary": "Sheikh Hasina stated she will return to Bangladesh on December 28 via the Benapole land port. She declared that an outstanding death warrant will not deter her from coming home. Her party announced the specific entry point, though it remains unclear how she will travel without valid documents. Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-26T12:00:22+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
+      "summary": "Nigerian President Bola Tinubu faces re-election challenges due to rising living costs, security issues, and power cuts. A police officer in Rivers state recently sought a ride to charge torches, highlighting infrastructure failures. These economic hardships are driving voter frustration against the current administration. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "source": "The Guardian",
+      "sources": [],
+      "published_at": "2026-12-26T11:00:21+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b",
+      "summary": "Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.",
       "region": "Americas",
       "language": "en",
       "translations": {}
     },
     {
-      "title": "Brazil busts plot inspired by Nepal protests to attack capital ahead of Lula’s inauguration",
-      "url": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece",
-      "source": "The Hindu (International)",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "source": "The Guardian",
       "sources": [],
-      "published_at": "2026-12-26T01:09:43+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/kh43hk/article71857142.ece/alternates/LANDSCAPE_1200/2026-12-23T193759Z_1167755996_RC2UDPAWXHLT_RTRMADP_3_BRAZIL-POLITICS.JPG",
-      "summary": "Brazilian federal police arrested three suspects for plotting attacks on Brasília government buildings and the metro. The group coordinated via Telegram ahead of Lula's January 5, 2027 inauguration. Investigators described the cell as highly organized. Federal police and local law enforcement officials have arrested at least three individuals; suspects were ‘very well organised’ and had been planning the attacks on govt.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Her three children were national ju-jitsu athletes – so this mother became one herself at 41 to",
-      "url": "https://www.channelnewsasia.com/lifestyle/women/singapore-mum-ju-jitsu-national-athlete-6650191",
-      "source": "Channel News Asia",
-      "sources": [],
-      "published_at": "2026-12-25T23:31:32+00:00",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--dKaa82SG--/c_crop,h_657,w_1169,x_1,y_30/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/09/luo-ling-ling-family-ju-jitsu-national-team.jpg?itok=DTwQ5uzX",
-      "summary": "Luo Ling Ling, a Singaporean mother of four, began competing in ju-jitsu at 41. She started after a health scare and to support her injured son. She has since earned 20 national medals. Luo Ling Ling took up ju-jitsu after a health scare and introduced her children to the sport. When she could not accompany her injured son into the warm-up area at a competition, she decided to become more than a spectator.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Blasts Rock Kyiv As Truce Ends, While Finland Reports New Suspected Russian Airspace Violation",
-      "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-12-25T23:07:13+00:00",
-      "image_url": "https://gdb.rferl.org/4b298958-7f82-414d-5057-08df5c40c93a_cx0_cy10_cw0_w1200_h630.jpg",
-      "summary": "Explosions struck Kyiv on December 26 after the Christmas truce between Ukraine and Russia expired. The two-day pause in hostilities ended, bringing renewed attacks to the capital. Simultaneously, Finland reported a new suspected violation of its airspace by Russian aircraft. This incident occurred as tensions rose between the new NATO member and its neighbor. Both developments marked a sharp return to conflict and diplomatic friction.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
-      "url": "https://www.thehindu.com/news/international/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders/article71857149.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-25T17:07:29+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/g9ht8i/article71857341.ece/alternates/LANDSCAPE_1200/2026-10-21T033943Z_27558579_RC2F7OA27A3Z_RTRMADP_3_CHINA-TAIWAN.JPG",
-      "summary": "Taiwan urged vessels to ignore orders during Chinese maritime drills starting December 23. Beijing framed the operation as a response to Japan and the Philippines initiating boundary talks east of Taiwan. Taipei condemned the maneuvers. China's Ministry of ‌Transport launched the operation and drills on December 23, state broadcaster CCTV reported, ‌calling it a necessary response to ‌what ⁠Beijing described as unilateral moves by Japan ⁠and the Philippines to begin maritime boundary negotiations east of Taiwan.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
-      "url": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-25T17:00:04+00:00",
-      "image_url": "https://th-i.thgim.com/public/incoming/7thcw5/article71857309.ece/alternates/LANDSCAPE_1200/Trump_49786.jpg",
-      "summary": "Israeli Prime Minister Eisenkot called Senate Democrats Schumer and Jeffries to discuss relations. He affirmed his commitment to Trump's Gaza plan. The proposal requires Hamas disarmament, Israeli troop withdrawal, and territorial reconstruction. Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt.",
+      "published_at": "2026-12-26T10:00:18+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=779522d704e7c3cd46008fbb1811f40c",
+      "summary": "China's birthrate has halved to a record low, threatening Beijing's economic and political stability. The government is expanding state-run childcare facilities in cities like Shenzhen to encourage families to have more children. This demographic shift pressures long-term growth plans. Birthrate halves to a record low, putting Beijing’s political and economic ambitions at riskOn a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -104,14 +104,14 @@
       "translations": {}
     },
     {
-      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
       "source": "UN News",
       "sources": [],
       "published_at": "2026-12-24T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg",
-      "summary": "Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
-      "region": "Middle East & Africa",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image770x420cropped.jpg",
+      "summary": "In Kherson region's Mala Shesternia, five children wrote letters to Saint Nicholas requesting an end to the war. They asked for safety and freedom from fear alongside their desired toys. The conflict continues to disrupt daily life in these frontline communities. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.",
+      "region": "Europe & Russia",
       "language": "en",
       "translations": {}
     },
@@ -123,6 +123,18 @@
       "published_at": "2026-12-24T12:00:00+00:00",
       "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg",
       "summary": "The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+      "region": "Middle East & Africa",
+      "language": "en",
+      "translations": {}
+    },
+    {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg",
+      "summary": "Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -176,18 +188,6 @@
       "translations": {}
     },
     {
-      "title": "US submarine delays colliding with China, Russia fleet surges",
-      "url": "https://asiatimes.com/2026/12/us-submarine-delays-colliding-with-china-russia-fleet-surges/",
-      "source": "Asia Times",
-      "sources": [],
-      "published_at": "2026-12-24T01:10:14+00:00",
-      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/US-Submarines.jpeg",
-      "summary": "US submarine production faces chronic shipyard delays and workforce shortages. A December 2026 GAO report warns these issues erode undersea superiority. Meanwhile, Chinese and Russian nuclear submarine fleets are expanding rapidly across the Indo-Pacific region, straining alliance transfer capabilities. Chronic shipyard delays, shrinking missile-tube capacity and alliance transfer strains are colliding with expanding Chinese and Russian nuclear submarine fleets, eroding US undersea superiority across the Indo-Pacific and the strategic nuclear triad.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality",
       "url": "https://www.rferl.org/a/33926764.html",
       "source": "Radio Free Europe / Liberty",
@@ -212,18 +212,6 @@
       "translations": {}
     },
     {
-      "title": "On The Front Lines Against Russia, It's Not All Bad News For Ukraine",
-      "url": "https://www.rferl.org/a/ukraine-russia-frontlines-casualties-winter/33925864.html",
-      "source": "Radio Free Europe / Liberty",
-      "sources": [],
-      "published_at": "2026-12-23T12:54:10+00:00",
-      "image_url": "https://gdb.rferl.org/eae55498-f087-4448-b54f-c52bb8bf2670_w1200_h630.jpg",
-      "summary": "Ukraine has reversed Russian advances and retaken territory, pushing the conflict toward a standstill. The Kremlin continues pursuing maximalist goals despite these setbacks. A NATO official noted Russia is becoming increasingly desperate. The war has now lasted nearly five years without a clear resolution. Nearly five years into its all-out war, the Kremlin shows no sign of abandoning its maximalist goals.",
-      "region": "Europe & Russia",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
       "source": "UN News",
@@ -236,6 +224,18 @@
       "translations": {}
     },
     {
+      "title": "‘Choose peace’ as millions face war this holiday season",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image770x420cropped.jpg",
+      "summary": "UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+      "region": "Americas",
+      "language": "en",
+      "translations": {}
+    },
+    {
       "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
       "source": "UN News",
@@ -244,18 +244,6 @@
       "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
       "summary": "The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
       "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "‘Choose peace’ as millions face war this holiday season",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg",
-      "summary": "UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
-      "region": "Americas",
       "language": "en",
       "translations": {}
     },
@@ -284,6 +272,18 @@
       "translations": {}
     },
     {
+      "title": "What’s changed, what’s next and why UN reform matters",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
+      "source": "UN News",
+      "sources": [],
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image560x340cropped.jpg",
+      "summary": "Guy Ryder, the United Nations Under-Secretary-General for Policy, assessed the UN80 Initiative as its initial phase concludes. The program aimed to streamline operations and enhance coordination across the global body. Ryder highlighted specific efforts to improve institutional efficiency during this period. The initiative now shifts focus to laying the groundwork for broader structural changes. These steps prepare the organization for future reform discussions.",
+      "region": "Global / Multilateral",
+      "language": "en",
+      "translations": {}
+    },
+    {
       "title": "UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
       "source": "UN News",
@@ -296,16 +296,268 @@
       "translations": {}
     },
     {
-      "title": "What’s changed, what’s next and why UN reform matters",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
-      "source": "UN News",
+      "title": "The Houthis Tighten Their Siege on Taiz",
+      "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+      "source": "International Crisis Group",
       "sources": [],
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image560x340cropped.jpg",
-      "summary": "Guy Ryder, the United Nations Under-Secretary-General for Policy, assessed the UN80 Initiative as its initial phase concludes. The program aimed to streamline operations and enhance coordination across the global body. Ryder highlighted specific efforts to improve institutional efficiency during this period. The initiative now shifts focus to laying the groundwork for broader structural changes. These steps prepare the organization for future reform discussions.",
-      "region": "Global / Multilateral",
+      "published_at": "2026-12-18T17:08:00+00:00",
+      "image_url": "https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "summary": "Houthi forces have tightened their siege on Taiz, Yemen's primary conflict front. Their tactics primarily harm civilians in the south-central city. The situation demands the opening of humanitarian corridors to alleviate widespread suffering among residents. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion. The Houthis are using tactics that primarily hurt civilians.",
+      "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
+    },
+    {
+      "title": "28 दिसंबर को पहली बार कैमरों के सामने आएंगी शेख हसीना, बताएंगी पेट्रोपोल बॉर्डर का पूरा प्लान!",
+      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-live-update-awami-league-chief-press-briefing-in-kolkata-ahead-of-petrapole-benapole-border-crossing-to-bangladesh-11087221.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T13:56:01+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-Bangladesh-Return-Prep-2026-12-bcf91ae803063485b5c45e2c06ce969b-1200x800.jpg",
+      "summary": "शेख हसीना 28 दिसंबर को कोलकाता में प्रेस कॉन्फ्रेंस करेंगी। पूर्व विदेश मंत्री हसन महमूद ने यह जानकारी दी। यह उनके कैमरों के सामने पहला सार्वजनिक प्रदर्शन होगा। वे पेट्रोपोल से बेनापोल तक के रास्ते का विस्तृत योजना प्रस्तुत करेंगी। Sheikh Hasina Live Update: शेख हसीना के वतन वापसी के ऐलान से सियासत गरमा गई है. पूर्व विदेश मंत्री और अवामी लीग नेता हसन महमूद ने बड़ा दावा किया है.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "28 दिसंबर को पहली बार कैमरों के सामने आएंगी शेख हसीना, बताएंगी पेट्रोपोल बॉर्डर का पूरा प्लान!",
+          "summary": "शेख हसीना 28 दिसंबर को कोलकाता में प्रेस कॉन्फ्रेंस करेंगी। पूर्व विदेश मंत्री हसन महमूद ने यह जानकारी दी। यह उनके कैमरों के सामने पहला सार्वजनिक प्रदर्शन होगा। वे पेट्रोपोल से बेनापोल तक के रास्ते का विस्तृत योजना प्रस्तुत करेंगी। Sheikh Hasina Live Update: शेख हसीना के वतन वापसी के ऐलान से सियासत गरमा गई है. पूर्व विदेश मंत्री और अवामी लीग नेता हसन महमूद ने बड़ा दावा किया है.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "जनधन खाते, UPI ट्रांजैक्शन और... PM मोदी ने पहचानी टेक्नोलॉजी की असली ताकत, अमेरिकी यूनिवर्सिटी ने",
+      "url": "https://hindi.news18.com/news/nation/pm-modi-recognized-true-power-of-technology-us-drexel-university-validated-pm-modi-governance-11087232.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T13:16:10+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Narendra-Modi-2026-12-0740936f98653fc420b997cc79b69b35-1200x800.jpg",
+      "summary": "ड्रेक्सेल विश्वविद्यालय ने भारत की डिजिटल गवर्नेंस पर अध्ययन जारी किया। अध्ययन में पीएम मोदी को टेक्नोलॉजी के उपयोग में अग्रणी माना गया। जनधन खाते और UPI को इसकी मुख्य उपलब्धियां बताई गईं। यह रिपोर्ट गेट्स फाउंडेशन के सहयोग से तैयार हुई। PM Modi Governance: अमेरिका के प्रतिष्ठित ड्रेक्सेल विश्वविद्यालय के लेबो कॉलेज ऑफ बिजनेस ने भारत की डिजिटल क्रांति और पीएम मोदी के विजन पर बड़ी मुहर लगाई है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जनधन खाते, UPI ट्रांजैक्शन और... PM मोदी ने पहचानी टेक्नोलॉजी की असली ताकत, अमेरिकी यूनिवर्सिटी ने",
+          "summary": "ड्रेक्सेल विश्वविद्यालय ने भारत की डिजिटल गवर्नेंस पर अध्ययन जारी किया। अध्ययन में पीएम मोदी को टेक्नोलॉजी के उपयोग में अग्रणी माना गया। जनधन खाते और UPI को इसकी मुख्य उपलब्धियां बताई गईं। यह रिपोर्ट गेट्स फाउंडेशन के सहयोग से तैयार हुई। PM Modi Governance: अमेरिका के प्रतिष्ठित ड्रेक्सेल विश्वविद्यालय के लेबो कॉलेज ऑफ बिजनेस ने भारत की डिजिटल क्रांति और पीएम मोदी के विजन पर बड़ी मुहर लगाई है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "घर बनाने के लिए चल रही थी खुदाई, टन्न की आवाज सुन ठनका माथा, मिट्टी हटाते ही निकला 6000 साल पुराना",
+      "url": "https://hindi.news18.com/news/ajab-gajab/viral-viral-switzerland-archaeological-discovery-6000-year-old-dry-land-village-found-at-pomy-11087190.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T12:45:52+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Viral-Switzerland-Archaeological-Discovery-2026-12-b2a80a36e739db471d063f7c68e996e3-1200x800.jpg",
+      "summary": "स्विट्जरलैंड के पोमी में 6,000 साल पुराना नवपाषाण गांव मिला। खुदाई नई कॉलोनी निर्माण के दौरान हुई। यह बस्ती 4360 से 4240 ईसा पूर्व की है। यह झील के किनारे सूखी जमीन पर बसा था। स्विट्जरलैंड के पोमी में नई कॉलोनी बनने से पहले बड़ा खजाना मिला है. पुरातत्वविदों ने यहां 6,000 साल पुराना गांव खोज निकाला है. ये नवपाषाण युग का है.",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "घर बनाने के लिए चल रही थी खुदाई, टन्न की आवाज सुन ठनका माथा, मिट्टी हटाते ही निकला 6000 साल पुराना",
+          "summary": "स्विट्जरलैंड के पोमी में 6,000 साल पुराना नवपाषाण गांव मिला। खुदाई नई कॉलोनी निर्माण के दौरान हुई। यह बस्ती 4360 से 4240 ईसा पूर्व की है। यह झील के किनारे सूखी जमीन पर बसा था। स्विट्जरलैंड के पोमी में नई कॉलोनी बनने से पहले बड़ा खजाना मिला है. पुरातत्वविदों ने यहां 6,000 साल पुराना गांव खोज निकाला है. ये नवपाषाण युग का है.",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "जिस बॉर्डर से शेख हसीना करने वाली हैं एंट्री, वहां बांग्लादेश सरकार ने रोकने सुरक्षा और बढ़ाई, जानें",
+      "url": "https://www.patrika.com/world-news/sheikh-hasina-bangladesh-return-bgb-border-alert-21323989",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-26T12:23:44+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasina-Bangladesh-Return-2.webp",
+      "summary": "शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा बढ़ी। फरीदपुर में समर्थकों ने वाहनों में आग लगाई। BNP नेताओं के साथ मारपीट की घटनाएं सामने आईं। सरकार ने बॉर्डर पर सुरक्षा बढ़ा दी है। Sheikh Hasina Bangladesh Return: बांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की संभावित वापसी से पहले राजनीतिक तनाव हिंसा में बदलता नजर आ रहा है। उनके समर्थक तलवार और डंडे लेकर सड़कों पर उतर आए हैं।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "जिस बॉर्डर से शेख हसीना करने वाली हैं एंट्री, वहां बांग्लादेश सरकार ने रोकने सुरक्षा और बढ़ाई, जानें",
+          "summary": "शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा बढ़ी। फरीदपुर में समर्थकों ने वाहनों में आग लगाई। BNP नेताओं के साथ मारपीट की घटनाएं सामने आईं। सरकार ने बॉर्डर पर सुरक्षा बढ़ा दी है। Sheikh Hasina Bangladesh Return: बांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की संभावित वापसी से पहले राजनीतिक तनाव हिंसा में बदलता नजर आ रहा है। उनके समर्थक तलवार और डंडे लेकर सड़कों पर उतर आए हैं।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "बांग्लादेश लौटने से पहले शेख हसीना का देश के नाम संदेश, यूनुस सरकार पर लगाए गंभीर आरोप, बोलीं- मौत",
+      "url": "https://www.patrika.com/world-news/sheikh-hasina-address-to-nation-bangladesh-return-yunus-government-21323765",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-26T12:00:09+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasina-5.webp",
+      "summary": "शेख हसीना ने यूनुस सरकार पर आर्थिक और राजनीतिक संकट का आरोप लगाया। उन्होंने दावा किया कि 5 अगस्त 2024 के बाद स्थिति बिगड़ी। हसीना ने लोगों के अधिकारों की बहाली का वादा किया। यह संदेश उनकी वापसी से पहले जारी किया गया। Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने प्रस्तावित वतन वापसी से पहले देश के नाम संबोधन जारी किया है।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बांग्लादेश लौटने से पहले शेख हसीना का देश के नाम संदेश, यूनुस सरकार पर लगाए गंभीर आरोप, बोलीं- मौत",
+          "summary": "शेख हसीना ने यूनुस सरकार पर आर्थिक और राजनीतिक संकट का आरोप लगाया। उन्होंने दावा किया कि 5 अगस्त 2024 के बाद स्थिति बिगड़ी। हसीना ने लोगों के अधिकारों की बहाली का वादा किया। यह संदेश उनकी वापसी से पहले जारी किया गया। Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने प्रस्तावित वतन वापसी से पहले देश के नाम संबोधन जारी किया है।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "'मौत का वारंट मुझे नहीं डरा सकता', बांग्लादेश वापसी से पहले बोलीं शेख हसीना, जताया भारत का आभार",
+      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-announcement-read-full-statement-11086866.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T11:44:31+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-bangladesh-2026-12-0f2fb5ffe4147d46cda78598136e965e-1200x800.jpg",
+      "summary": "शेख हसीना ने बांग्लादेश लौटने का ऐलान किया। उन्होंने मौत की सजा को राजनीतिक साजिश बताया। हसीना ने भारत का आभार जताया। युवाओं से संविधान के प्रति वफादार रहने की अपील की। सुरक्षा और अभिव्यक्ति की आजादी बहाल करने का वादा किया। पांच बार प्रधानमंत्री रहीं शेख हसीना ने बांग्लादेश की जनता के नाम संबोधन में वापसी का ऐलान किया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'मौत का वारंट मुझे नहीं डरा सकता', बांग्लादेश वापसी से पहले बोलीं शेख हसीना, जताया भारत का आभार",
+          "summary": "शेख हसीना ने बांग्लादेश लौटने का ऐलान किया। उन्होंने मौत की सजा को राजनीतिक साजिश बताया। हसीना ने भारत का आभार जताया। युवाओं से संविधान के प्रति वफादार रहने की अपील की। सुरक्षा और अभिव्यक्ति की आजादी बहाल करने का वादा किया। पांच बार प्रधानमंत्री रहीं शेख हसीना ने बांग्लादेश की जनता के नाम संबोधन में वापसी का ऐलान किया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "‘सोमवार का तूफान’, 48 घटों में आ रही नई आफत, दो दिन मूसलाधार बरसात बन जाएगी जी का जंजाल",
+      "url": "https://hindi.news18.com/world/america-weather-alert-monday-coastal-storm-targets-new-york-new-jersey-with-heavy-rain-and-gusts-know-latest-update-11086992.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T11:37:53+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Monday-Storm-2026-12-8abf1dcf5035d3d8e4f455c16a11b702-1200x800.jpg",
+      "summary": "अमेरिका के ईस्ट कोस्ट पर सोमवार को तटीय तूफान आ रहा है। न्यूयॉर्क, न्यू जर्सी और मैरीलैंड में मौसम अलर्ट जारी है। तेज हवाओं और भारी बारिश की संभावना है। पानी भरने और यातायात में बाधा का खतरा बना हुआ है। अमेरिका के ईस्ट कोस्ट पर रविवार रात से सोमवार के बीच एक तगड़ा तटीय तूफान आने वाला है. इसके चलते न्यूयॉर्क, न्यू जर्सी और मैरीलैंड में मौसम अलर्ट जारी किया गया है.",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "‘सोमवार का तूफान’, 48 घटों में आ रही नई आफत, दो दिन मूसलाधार बरसात बन जाएगी जी का जंजाल",
+          "summary": "अमेरिका के ईस्ट कोस्ट पर सोमवार को तटीय तूफान आ रहा है। न्यूयॉर्क, न्यू जर्सी और मैरीलैंड में मौसम अलर्ट जारी है। तेज हवाओं और भारी बारिश की संभावना है। पानी भरने और यातायात में बाधा का खतरा बना हुआ है। अमेरिका के ईस्ट कोस्ट पर रविवार रात से सोमवार के बीच एक तगड़ा तटीय तूफान आने वाला है. इसके चलते न्यूयॉर्क, न्यू जर्सी और मैरीलैंड में मौसम अलर्ट जारी किया गया है.",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "चीन को बार-बार उकसा रहा ताइवान, एक और बड़े फैसले से बढ़ेगी तकरार, ड्रोन से चिप तक को लेकर नया फरमान",
+      "url": "https://www.patrika.com/world-news/taiwan-ban-chinese-drones-government-2028-21323864",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-26T11:10:11+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/xijinpjngnews.webp",
+      "summary": "ताइवान ने चीन पर तकनीकी निर्भरता घटाने का फैसला लिया। घरेलू ड्रोन उद्योग को मजबूत करने की दिशा में कदम उठाया। इससे दोनों देशों के बीच तकरार और बढ़ सकती है। चीन को बार-बार उकसाते हुए ताइवान ने नया फरमान जारी किया। चीन को बार-बार ताइवान उकसा रहा है। अब एक और बड़े फैसले से दोनों देशों के बीच तकरार बढ़ सकती है।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "चीन को बार-बार उकसा रहा ताइवान, एक और बड़े फैसले से बढ़ेगी तकरार, ड्रोन से चिप तक को लेकर नया फरमान",
+          "summary": "ताइवान ने चीन पर तकनीकी निर्भरता घटाने का फैसला लिया। घरेलू ड्रोन उद्योग को मजबूत करने की दिशा में कदम उठाया। इससे दोनों देशों के बीच तकरार और बढ़ सकती है। चीन को बार-बार उकसाते हुए ताइवान ने नया फरमान जारी किया। चीन को बार-बार ताइवान उकसा रहा है। अब एक और बड़े फैसले से दोनों देशों के बीच तकरार बढ़ सकती है।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पेट्रोल-डीजल रेट पर ‘भारत के दोस्त’ से आई बड़ी खुशखबरी, 2027 में होगा बड़ा धमाका, जानें UAE में",
+      "url": "https://hindi.news18.com/world/middle-east-petrol-prices-may-drop-in-january-2027-in-uae-as-brent-crude-averages-90-dollars-what-it-means-for-india-11086888.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T10:52:55+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Petrol-Prices-May-Drop-in-January-2027-in-UAE-2026-12-a9b16713f332b0224bd2c3339483cddc-1200x800.jpg",
+      "summary": "यूएई में जनवरी 2027 में पेट्रोल-डीजल सस्ता हो सकता है। कच्चे तेल के दाम गिरने से राहत मिलेगी। पेट्रोल के दाम पांच से पंद्रह फिल्स प्रति लीटर कम हो सकते हैं। अंतिम फैसला 31 दिसंबर को लिया जाएगा। दिसंबर में बड़ी राहत मिलने के बाद अब UAE में जनवरी 2027 में भी पेट्रोल-डीजल सस्ता हो सकता है. इसकी सबसे बड़ी वजह इंटरनेशनल मार्केट में कच्चे तेल के दाम गिरना है.",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पेट्रोल-डीजल रेट पर ‘भारत के दोस्त’ से आई बड़ी खुशखबरी, 2027 में होगा बड़ा धमाका, जानें UAE में",
+          "summary": "यूएई में जनवरी 2027 में पेट्रोल-डीजल सस्ता हो सकता है। कच्चे तेल के दाम गिरने से राहत मिलेगी। पेट्रोल के दाम पांच से पंद्रह फिल्स प्रति लीटर कम हो सकते हैं। अंतिम फैसला 31 दिसंबर को लिया जाएगा। दिसंबर में बड़ी राहत मिलने के बाद अब UAE में जनवरी 2027 में भी पेट्रोल-डीजल सस्ता हो सकता है. इसकी सबसे बड़ी वजह इंटरनेशनल मार्केट में कच्चे तेल के दाम गिरना है.",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
+    },
+    {
+      "title": "बर्फीली ढलान पर किम जोंग उन की बेटी ने दिखाया जलवा, पिता तालियां बजाते रहे, उत्तराधिकारी की चर्चा",
+      "url": "https://hindi.news18.com/world/rest-of-world-kim-jong-un-daughter-kim-ju-ae-skiing-north-korea-new-ski-resort-11086853.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T09:54:19+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/north-korea-14-2026-12-6d5f43fa9c8ec4752d281752338542fe-1200x800.jpg",
+      "summary": "किम जोंग उन की बेटी जू ए ने स्की रिसॉर्ट में स्कीइंग की। माउंट पेक्टू के पास रिसॉर्ट का उद्घाटन गुरुवार को हुआ। किम जोंग उन और री सोल जू ने तालियां बजाईं। दक्षिण कोरिया की खुफिया एजेंसी उन्हें संभावित उत्तराधिकारी मानती है। उत्तर कोरिया के नेता किम जोंग उन की बेटी जू ए नए स्की रिसॉर्ट में स्कीइंग करती नजर आईं.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बर्फीली ढलान पर किम जोंग उन की बेटी ने दिखाया जलवा, पिता तालियां बजाते रहे, उत्तराधिकारी की चर्चा",
+          "summary": "किम जोंग उन की बेटी जू ए ने स्की रिसॉर्ट में स्कीइंग की। माउंट पेक्टू के पास रिसॉर्ट का उद्घाटन गुरुवार को हुआ। किम जोंग उन और री सोल जू ने तालियां बजाईं। दक्षिण कोरिया की खुफिया एजेंसी उन्हें संभावित उत्तराधिकारी मानती है। उत्तर कोरिया के नेता किम जोंग उन की बेटी जू ए नए स्की रिसॉर्ट में स्कीइंग करती नजर आईं.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पर्दे की शेख हसीना को ढाका एयरपोर्ट पर रोका गया? बैंकॉक की फ्लाइट छूटी तो मचा हड़कंप, एक्ट्रेस ने",
+      "url": "https://hindi.news18.com/world/south-asia-bangladeshi-actress-nusrat-faria-dhaka-airport-bangkok-flight-missed-sheikh-hasina-role-mujib-film-photogallery-11086602.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-26T09:46:44+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-actress-4-2026-12-040cf52ff238f8f48966209d43cba060-1200x800.jpg",
+      "summary": "बांग्लादेशी एक्ट्रेस नुसरत फारिया की बैंकॉक जा रही फ्लाइट ढाका एयरपोर्ट पर छूट गई। इससे विदेश जाने से रोकने की अफवाह फैली। फारिया ने बताया कि देर से पहुंचने और सामान्य इमिग्रेशन प्रक्रिया को गलत समझा गया। वह बैंकॉक में म्यूजिक वीडियो शूटिंग के लिए जा रही थीं। फिल्म 'मुजीब: द मेकिंग ऑफ अ नेशन' में शेख हसीना का किरदार निभाने वाली बांग्लादेशी एक्ट्रेस नुसरत फारिया की बैंकॉक जाने वाली फ्लाइट ढाका एयरपोर्ट पर छूट गई.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पर्दे की शेख हसीना को ढाका एयरपोर्ट पर रोका गया? बैंकॉक की फ्लाइट छूटी तो मचा हड़कंप, एक्ट्रेस ने",
+          "summary": "बांग्लादेशी एक्ट्रेस नुसरत फारिया की बैंकॉक जा रही फ्लाइट ढाका एयरपोर्ट पर छूट गई। इससे विदेश जाने से रोकने की अफवाह फैली। फारिया ने बताया कि देर से पहुंचने और सामान्य इमिग्रेशन प्रक्रिया को गलत समझा गया। वह बैंकॉक में म्यूजिक वीडियो शूटिंग के लिए जा रही थीं। फिल्म 'मुजीब: द मेकिंग ऑफ अ नेशन' में शेख हसीना का किरदार निभाने वाली बांग्लादेशी एक्ट्रेस नुसरत फारिया की बैंकॉक जाने वाली फ्लाइट ढाका एयरपोर्ट पर छूट गई.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "BJP नेता के आरक्षण वाले बयान पर सियासी बवाल! राहुल-वेणुगोपाल का हमला! किसने-क्या कहा",
+      "url": "https://www.abplive.com/news/india/udaybhan-karwariya-reservation-statement-congress-attack-bjp-rahul-gandhi-rajendra-pal-gautam-kc-venugopal-3231992",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-26T08:44:40+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/26/e48271234694c77837df428f6a935ca317982756935331115_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "बीजेपी नेता उदयभान करवरिया के आरक्षण हटाने वाले बयान पर कांग्रेस ने हमला किया। राहुल गांधी और केसी वेणुगोपल के बाद यूपी कांग्रेस प्रभारी राजेंद्र पाल गौतम ने भी निशाना साधा। गौतम ने कहा कि करवरिया ने पार्टी की मूल सोच व्यक्त की है। यह पहली बार नहीं है जब ऐसा बयान आता है। BJP के वरिष्ठ नेता और पूर्व विधायक उदयभान करवरिया के आरक्षण हटाने वाले बयान पर कांग्रेस लगातार हमलावर है.",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "BJP नेता के आरक्षण वाले बयान पर सियासी बवाल! राहुल-वेणुगोपाल का हमला! किसने-क्या कहा",
+          "summary": "बीजेपी नेता उदयभान करवरिया के आरक्षण हटाने वाले बयान पर कांग्रेस ने हमला किया। राहुल गांधी और केसी वेणुगोपल के बाद यूपी कांग्रेस प्रभारी राजेंद्र पाल गौतम ने भी निशाना साधा। गौतम ने कहा कि करवरिया ने पार्टी की मूल सोच व्यक्त की है। यह पहली बार नहीं है जब ऐसा बयान आता है। BJP के वरिष्ठ नेता और पूर्व विधायक उदयभान करवरिया के आरक्षण हटाने वाले बयान पर कांग्रेस लगातार हमलावर है.",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "नेपाल के रास्ते भारत में घुसा, पुलिस को चकमा देकर हुआ फरारा, फिर दबोचा गया US नागरिक",
+      "url": "https://www.abplive.com/news/india/tamil-nadu-police-arrest-again-american-national-lucifer-avery-lever-3232000",
+      "source": "ABP Live (India)",
+      "sources": [],
+      "published_at": "2026-12-26T08:35:32+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/26/ed0c011af7fbed38154d85db5b8eda1d17982731320391200_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "तमिलनाडु में पुलिस हिरासत से फरार अमेरिकी नागरिक लूसिफर एवरी लीवर को कुड्डालोर में गिरफ्तार किया गया। वह फर्जी पासपोर्ट और वीजा धोखाधड़ी के मामले में जेल में था। रामेश्वरम कोर्ट ले जाते समय उलुंदुरपेट के पास से वह फरार हो गया था। विशेष टास्क फोर्स ने उसे दबोचा। तमिलनाडु में पुलिस हिरासत से फरार हुए अमेरिकी नागरिक लूसिफर एवरी लीवर को आखिरकार पकड़ लिया गया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "नेपाल के रास्ते भारत में घुसा, पुलिस को चकमा देकर हुआ फरारा, फिर दबोचा गया US नागरिक",
+          "summary": "तमिलनाडु में पुलिस हिरासत से फरार अमेरिकी नागरिक लूसिफर एवरी लीवर को कुड्डालोर में गिरफ्तार किया गया। वह फर्जी पासपोर्ट और वीजा धोखाधड़ी के मामले में जेल में था। रामेश्वरम कोर्ट ले जाते समय उलुंदुरपेट के पास से वह फरार हो गया था। विशेष टास्क फोर्स ने उसे दबोचा। तमिलनाडु में पुलिस हिरासत से फरार हुए अमेरिकी नागरिक लूसिफर एवरी लीवर को आखिरकार पकड़ लिया गया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "क्रिसमस बैन पर बवाल के बाद बैकफुट पर मालदीव सरकार, सर्कुलर को बताया बिना मंजूरी का आदेश; जांच के",
+      "url": "https://www.patrika.com/world-news/maldives-christmas-ban-circular-without-approval-internal-review-21322545",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-26T08:04:18+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Maldives-Christmas-Ban.webp",
+      "summary": "मालदीव सरकार ने क्रिसमस प्रतिबंध वाले सर्कुलर को बिना मंजूरी का आदेश बताया। इस्लामिक मामलों के मंत्रालय ने कहा कि मंत्रीस्तरीय बदलाव के दौरान यह जारी किया गया। निर्धारित परामर्श प्रक्रिया का पालन नहीं किया गया था। विरोध के बाद सरकार ने जांच शुरू कर दी है। Maldives Christmas Ban: मालदीव में क्रिसमस पर प्रतिबंध लगाने वाले सर्कुलर को हुए विरोध और आलोचना के बाद अब सरकार ने सफाई दी है।",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "क्रिसमस बैन पर बवाल के बाद बैकफुट पर मालदीव सरकार, सर्कुलर को बताया बिना मंजूरी का आदेश; जांच के",
+          "summary": "मालदीव सरकार ने क्रिसमस प्रतिबंध वाले सर्कुलर को बिना मंजूरी का आदेश बताया। इस्लामिक मामलों के मंत्रालय ने कहा कि मंत्रीस्तरीय बदलाव के दौरान यह जारी किया गया। निर्धारित परामर्श प्रक्रिया का पालन नहीं किया गया था। विरोध के बाद सरकार ने जांच शुरू कर दी है। Maldives Christmas Ban: मालदीव में क्रिसमस पर प्रतिबंध लगाने वाले सर्कुलर को हुए विरोध और आलोचना के बाद अब सरकार ने सफाई दी है।",
+          "region": "एशिया-प्रशांत"
+        }
+      }
     },
     {
       "title": "'क्रिसमस सेलेब्रेशन रोक' वाले सर्कुलर से मालदीव के इस्लामिक मंत्रालय ने खुद को किया किनारा, जांच के",
@@ -326,55 +578,37 @@
       }
     },
     {
-      "title": "प्रेमिका का कटा सिर कहां फेंका, मां के फोन से खुला राज; पांच साल का रिश्ता बना मौत की वजह?",
-      "url": "https://www.amarujala.com/india-news/coimbatore-it-professional-swathi-murder-case-police-search-lake-for-missing-head-after-boyfriend-arrest-2026-12-26",
-      "source": "Amar Ujala Breaking",
+      "title": "कोयंबटूर में युवती की हत्या करने वाले बॉयफ्रेंड का कबूलनामा! क्या-क्या पता चला?",
+      "url": "https://www.abplive.com/news/india/coimbatore-it-employee-s-swathi-murder-case-boyfriend-s-sanjay-arrest-3231971",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-26T07:27:25+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/25/kayabtara-hatayakada_f57549a18c5ef37e160570c774b6f63b.jpeg?w=1200&dpr=1.0",
-      "summary": "कोइंबाटूर में आईटी पेशेवर स्वाति की हत्या के मामले में पुलिस ने प्रेमी को गिरफ्तार किया। मां के फोन से मिले सुराग के आधार पर पुलिस झील में कटे सिर की तलाश कर रही है। प्रेमिका का कटा सिर कहां फेंका, मां के फोन से खुला राज; पांच साल का रिश्ता बना मौत की वजह?",
+      "published_at": "2026-12-26T07:36:41+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/26/0f34f79802d6ea818403b86a97b383cc17982700031301200_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "कोयंबटूर में 24 वर्षीय आईटी कर्मचारी स्वाति की हत्या का बॉयफ्रेंड एस. संजय ने कबूलनामा दर्ज कराया। उसने बताया कि उसने स्वाति का सिर वलनकुलम झील में फेंक दिया था। गोवा और तमिलनाडु पुलिस ने मिलकर शुक्रवार को संजय को गिरफ्तार किया। शव सिंगानल्लूर के पास मिला था। कोयंबटूर के सिंगानल्लूर के पास एक 24 वर्षीय IT कर्मचारी युवती का सिर कटा शव मिलने के मामले में अब चौंकाने वाला खुलासा हुआ है.",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "प्रेमिका का कटा सिर कहां फेंका, मां के फोन से खुला राज; पांच साल का रिश्ता बना मौत की वजह?",
-          "summary": "कोइंबाटूर में आईटी पेशेवर स्वाति की हत्या के मामले में पुलिस ने प्रेमी को गिरफ्तार किया। मां के फोन से मिले सुराग के आधार पर पुलिस झील में कटे सिर की तलाश कर रही है। प्रेमिका का कटा सिर कहां फेंका, मां के फोन से खुला राज; पांच साल का रिश्ता बना मौत की वजह?",
+          "title": "कोयंबटूर में युवती की हत्या करने वाले बॉयफ्रेंड का कबूलनामा! क्या-क्या पता चला?",
+          "summary": "कोयंबटूर में 24 वर्षीय आईटी कर्मचारी स्वाति की हत्या का बॉयफ्रेंड एस. संजय ने कबूलनामा दर्ज कराया। उसने बताया कि उसने स्वाति का सिर वलनकुलम झील में फेंक दिया था। गोवा और तमिलनाडु पुलिस ने मिलकर शुक्रवार को संजय को गिरफ्तार किया। शव सिंगानल्लूर के पास मिला था। कोयंबटूर के सिंगानल्लूर के पास एक 24 वर्षीय IT कर्मचारी युवती का सिर कटा शव मिलने के मामले में अब चौंकाने वाला खुलासा हुआ है.",
           "region": "दुनिया"
         }
       }
     },
     {
-      "title": "डीयू में पीजी दाखिले का बुलेटिन जारी: चार साल की डिग्री पर मिलेगा एक साल का पीजी विकल्प, जानें",
-      "url": "https://www.amarujala.com/education/du-pg-admission-2027-bulletin-released-one-year-pg-option-for-four-year-graduates-2026-12-26",
-      "source": "Amar Ujala National",
+      "title": "कोयंबटूर में IT प्रोफेशनल की हत्या करने वाला बॉयफ्रेंड गिरफ्तार, सामने आई बड़ी जानकारी",
+      "url": "https://www.abplive.com/news/india/coimbatore-swathi-murder-case-boyfriend-arrested-in-goa-3231915",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-26T07:23:47+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/daya-paja-thakhal-2027_f4878e810b7b13276d73c11914bd15f7.jpeg",
-      "summary": "दिल्ली विश्वविद्यालय ने पीजी दाखिले के लिए सूचना बुलेटिन जारी किया है। दो साल के कोर्स में दाखिला सीयूईटी पीजी 2027 के स्कोर के आधार पर होगा। चार साल की डिग्री वालों को एक साल का विकल्प मिलेगा। दिल्ली विश्वविद्यालय ने पीजी में दाखिले के लिए सूचना बुलेटिन जारी कर दिया है। दो साल के पीजी कोर्स में दाखिला सीयूईटी पीजी 2027 के स्कोर के आधार पर होगा।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "डीयू में पीजी दाखिले का बुलेटिन जारी: चार साल की डिग्री पर मिलेगा एक साल का पीजी विकल्प, जानें",
-          "summary": "दिल्ली विश्वविद्यालय ने पीजी दाखिले के लिए सूचना बुलेटिन जारी किया है। दो साल के कोर्स में दाखिला सीयूईटी पीजी 2027 के स्कोर के आधार पर होगा। चार साल की डिग्री वालों को एक साल का विकल्प मिलेगा। दिल्ली विश्वविद्यालय ने पीजी में दाखिले के लिए सूचना बुलेटिन जारी कर दिया है। दो साल के पीजी कोर्स में दाखिला सीयूईटी पीजी 2027 के स्कोर के आधार पर होगा।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "क्या अखिलेश विपक्ष में तीसरे मोर्चे की जमीन तैयार कर रहे हैं?",
-      "url": "https://www.amarujala.com/columns/blog/akhilesh-yadav-call-for-an-ahir-yadav-prime-minister-triggered-political-speculation-2026-12-26",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-26T07:19:19+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/25/sapa-paramakha-akhalsha-yathava_f61f558036faa8b0f6caf0b6af2ce114.jpeg?w=1200&dpr=1.0",
-      "summary": "राहुल गांधी के बयान पर अखिलेश यादव की चुप्पी से तीसरे मोर्चे की चर्चा बढ़ी है। क्षेत्रीय दल अखिलेश के नेतृत्व में खुद को सहज महसूस कर सकते हैं। कांग्रेस और सहयोगियों के बीच तल्खी बढ़ रही है। राहुल गांधी के ‘गद्दार’ बयान पर अडिग रहने से कांग्रेस और सहयोगी दलों के बीच बढ़ती तल्खी के बीच क्या अखिलेश यादव तीसरे मोर्चे का संदेश देना चाहते हैं?",
+      "published_at": "2026-12-26T07:19:32+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/26/77be8ade43029c036eeeb5da095f08c517982617735711115_original.png?impolicy=abp_cdn&imwidth=1200",
+      "summary": "कोयंबटूर पुलिस ने गोवा के कोलवा बीच से 24 वर्षीय आईटी पेशेवर स्वाति के हत्यारे बॉयफ्रेंड को गिरफ्तार किया। आरोपी ट्रेन से गोवा पहुंचा था और कुछ ही घंटों में पकड़ा गया। पुलिस ने वलंकुलम पार्क बंद कर दिया है क्योंकि स्वाति का कटा हुआ सिर अब भी नहीं मिला है। तमिलनाडु के कोयंबटूर में 24 साल की एक IT प्रोफेशनल की कथित तौर पर हत्या कर दी गई.",
       "region": "World",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "क्या अखिलेश विपक्ष में तीसरे मोर्चे की जमीन तैयार कर रहे हैं?",
-          "summary": "राहुल गांधी के बयान पर अखिलेश यादव की चुप्पी से तीसरे मोर्चे की चर्चा बढ़ी है। क्षेत्रीय दल अखिलेश के नेतृत्व में खुद को सहज महसूस कर सकते हैं। कांग्रेस और सहयोगियों के बीच तल्खी बढ़ रही है। राहुल गांधी के ‘गद्दार’ बयान पर अडिग रहने से कांग्रेस और सहयोगी दलों के बीच बढ़ती तल्खी के बीच क्या अखिलेश यादव तीसरे मोर्चे का संदेश देना चाहते हैं?",
+          "title": "कोयंबटूर में IT प्रोफेशनल की हत्या करने वाला बॉयफ्रेंड गिरफ्तार, सामने आई बड़ी जानकारी",
+          "summary": "कोयंबटूर पुलिस ने गोवा के कोलवा बीच से 24 वर्षीय आईटी पेशेवर स्वाति के हत्यारे बॉयफ्रेंड को गिरफ्तार किया। आरोपी ट्रेन से गोवा पहुंचा था और कुछ ही घंटों में पकड़ा गया। पुलिस ने वलंकुलम पार्क बंद कर दिया है क्योंकि स्वाति का कटा हुआ सिर अब भी नहीं मिला है। तमिलनाडु के कोयंबटूर में 24 साल की एक IT प्रोफेशनल की कथित तौर पर हत्या कर दी गई.",
           "region": "दुनिया"
         }
       }
@@ -398,24 +632,6 @@
       }
     },
     {
-      "title": "कहीं बर्फबारी तो कहीं बीच पार्टी! 2027 के स्वागत के लिए भारत की 10 बेस्ट डेस्टिनेशन",
-      "url": "https://www.amarujala.com/photo-gallery/lifestyle/travel/best-places-to-celebrate-new-year-2027-in-india-top-10-destinations-2026-12-26",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-26T07:12:28+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/best-places-to-celebrate-new-year-2027_4b68dc291fde75a44a49573214305778.jpeg?w=1200&dpr=1.0",
-      "summary": "भारत में 2027 के नए साल के लिए गोवा, मनाली, शिमला, गुलमर्ग, जयपुर और अंडमान सहित दस लोकप्रिय पर्यटन स्थलों की सूची जारी की गई है। यह सूची यात्रियों को मौसम और स्थान के आधार पर विकल्प प्रदान करती है। New Year 2027: नए साल का स्वागत भारत की इन 10 खूबसूरत जगहों पर करें। जानिए नए साल पर घूमने की जगहें जैसे गोवा, मनाली, शिमला, गुलमर्ग, जयपुर और अंडमान।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कहीं बर्फबारी तो कहीं बीच पार्टी! 2027 के स्वागत के लिए भारत की 10 बेस्ट डेस्टिनेशन",
-          "summary": "भारत में 2027 के नए साल के लिए गोवा, मनाली, शिमला, गुलमर्ग, जयपुर और अंडमान सहित दस लोकप्रिय पर्यटन स्थलों की सूची जारी की गई है। यह सूची यात्रियों को मौसम और स्थान के आधार पर विकल्प प्रदान करती है। New Year 2027: नए साल का स्वागत भारत की इन 10 खूबसूरत जगहों पर करें। जानिए नए साल पर घूमने की जगहें जैसे गोवा, मनाली, शिमला, गुलमर्ग, जयपुर और अंडमान।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
       "title": "ईरान-अमेरिका में सीज़फायर पर नहीं चल रही गंभीर बातचीत, विदेश मंत्री अब्बास अराघची ने बताई सच्चाई",
       "url": "https://www.patrika.com/world-news/iran-fm-abbas-araghchi-says-no-serious-ceasefire-talks-underway-with-us-21317924",
       "source": "Patrika (World)",
@@ -430,24 +646,6 @@
           "title": "ईरान-अमेरिका में सीज़फायर पर नहीं चल रही गंभीर बातचीत, विदेश मंत्री अब्बास अराघची ने बताई सच्चाई",
           "summary": "ईरान के विदेश मंत्री अब्बास अराघची ने कहा कि अमेरिका के साथ स्थायी सीज़फायर पर गंभीर बातचीत नहीं हो रही है। फरवरी में शुरू हुए संघर्ष के बाद अस्थायी रुकटूट टूट चुकी है। दोनों देशों के बीच हमले रुके हुए हैं, पर स्थायी समझौता नहीं बन पाया है। ईरान (Iran) और अमेरिका (United States of America) के बीच तनाव की स्थिति अभी भी खत्म नहीं हुई है।",
           "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "18 साल का साथ और दर्शकों का प्यार, डॉक्टर डूम की आवाज बने इस एक्टर के सामने क्या चुनौती रही?",
-      "url": "https://www.amarujala.com/entertainment/rajesh-khattar-reaction-on-voicing-robert-downey-jr-character-in-avengers-doomsday-movie-2026-12-26",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-26T07:07:56+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/rabrata-dauna-janayara-rajasha-khatatara_1b390b0ca824dc3430da88353f5d5d74.jpeg?w=1200&dpr=1.0",
-      "summary": "राजेश खट्टर ने 'एवेंजर्स डूम्सडे' में रॉबर्ट डाउनी जूनियर के डॉक्टर डूम किरदार की आवाज दी है। खट्टर 2008 से हॉलीवुड अभिनेता के साथ सहयोग कर रहे हैं। उन्होंने वॉइस ओवर के अपने अनुभव और चुनौतियों पर बात की। फिल्म 'एवेंजर्स डूम्सडे' में रॉबर्ट डाउनी जूनियर के किरदार को एक्टर राजेश खट्टर ने आवाज दी है। उन्होंने डॉक्टर डूम के लिए वॉइस ओवर को लेकर अपना अनुभव साझा किया।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "18 साल का साथ और दर्शकों का प्यार, डॉक्टर डूम की आवाज बने इस एक्टर के सामने क्या चुनौती रही?",
-          "summary": "राजेश खट्टर ने 'एवेंजर्स डूम्सडे' में रॉबर्ट डाउनी जूनियर के डॉक्टर डूम किरदार की आवाज दी है। खट्टर 2008 से हॉलीवुड अभिनेता के साथ सहयोग कर रहे हैं। उन्होंने वॉइस ओवर के अपने अनुभव और चुनौतियों पर बात की। फिल्म 'एवेंजर्स डूम्सडे' में रॉबर्ट डाउनी जूनियर के किरदार को एक्टर राजेश खट्टर ने आवाज दी है। उन्होंने डॉक्टर डूम के लिए वॉइस ओवर को लेकर अपना अनुभव साझा किया।",
-          "region": "दुनिया"
         }
       }
     },
@@ -470,38 +668,20 @@
       }
     },
     {
-      "title": "'इस बार सब सही है', क्या जे.के रोलिंग ने फिल्म पर किया सवाल? लेखिका के एक कमेंट पर मचा बवाल",
-      "url": "https://www.amarujala.com/entertainment/web-series/harry-potter-writer-jk-rowling-comment-on-reboot-series-but-indirectly-slammed-og-harry-potter-2026-12-26",
-      "source": "Amar Ujala National",
+      "title": "'पढ़ाई के साथ प्रतिभा भी पहचानें', राष्ट्रपति मुर्मू ने 22 बच्चों को दिया 'राष्ट्रीय बाल पुरस्कार'",
+      "url": "https://www.abplive.com/news/india/president-droupadi-murmu-pradhan-mantri-rashtriya-bal-puraskar-22-children-3231965",
+      "source": "ABP Live (India)",
       "sources": [],
-      "published_at": "2026-12-26T07:01:58+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/21/jaka-ralga-hara-patara_c0009895ea726ceb69d27f2f062a1147.jpeg?w=1200&dpr=1.0",
-      "summary": "लेखिका जे. के रोलिंग ने सोशल मीडिया पर एक ट्वीट पर कमेंट किया, जिससे यूजर्स में नए सवाल उठे। 'हैरी पॉटर' सीरीज पर प्रतिक्रियाओं के बीच रोलिंग के इस बयान ने चर्चा को नया मोड़ दिया। फैंस ने उनके कमेंट पर विभिन्न प्रश्न उठाए। सीरीज ‘हैरी पॉटर’ को फैंस का खूब प्यार मिल रहा है। सोशल मीडिया पर यूजर्स इसपर अपनी-अपनी राय दे रहे हैं।",
-      "region": "World",
+      "published_at": "2026-12-26T07:00:55+00:00",
+      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/26/ae4d0f4bffb0dbd459d1e31be2314e001798268333836344_original.jpg?impolicy=abp_cdn&imwidth=1200",
+      "summary": "राष्ट्रपति द्रौपदी मुर्मू ने नई दिल्ली के विज्ञान भवन में 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान किया। उन्होंने कहा कि बच्चों की शैक्षणिक उपलब्धियों के साथ उनकी अन्य प्रतिभाओं की पहचान भी होनी चाहिए। यह समारोह बच्चों के सर्वांगीण विकास पर जोर देने के लिए आयोजित किया गया था। नई दिल्ली स्थित विज्ञान भवन में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार समारोह का आयोजन किया गया है.",
+      "region": "Asia-Pacific",
       "language": "hi",
       "translations": {
         "hi": {
-          "title": "'इस बार सब सही है', क्या जे.के रोलिंग ने फिल्म पर किया सवाल? लेखिका के एक कमेंट पर मचा बवाल",
-          "summary": "लेखिका जे. के रोलिंग ने सोशल मीडिया पर एक ट्वीट पर कमेंट किया, जिससे यूजर्स में नए सवाल उठे। 'हैरी पॉटर' सीरीज पर प्रतिक्रियाओं के बीच रोलिंग के इस बयान ने चर्चा को नया मोड़ दिया। फैंस ने उनके कमेंट पर विभिन्न प्रश्न उठाए। सीरीज ‘हैरी पॉटर’ को फैंस का खूब प्यार मिल रहा है। सोशल मीडिया पर यूजर्स इसपर अपनी-अपनी राय दे रहे हैं।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "361 पदों पर भर्ती के लिए आज से आवेदन शुरू, कौन भर सकता है फॉर्म? जानें पूरी प्रक्रिया",
-      "url": "https://www.amarujala.com/jobs/mppsc-sse-2027-notification-out-apply-online-for-361-posts-check-eligibility-and-exam-date-2026-12-25",
-      "source": "Amar Ujala National",
-      "sources": [],
-      "published_at": "2026-12-26T06:59:37+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/361-patha-ka-bharata-ka-le-aaja-sa-aavathana-shara_31c1b7844fe66607e470c8d8b41ddb50.jpeg?w=1200&dpr=1.0",
-      "summary": "मध्य प्रदेश लोक सेवा आयोग ने राज्य सेवा परीक्षा 2027 के लिए 361 पदों पर आवेदन आमंत्रित किए हैं। उम्मीदवार अब आधिकारिक नोटिफिकेशन के अनुसार ऑनलाइन आवेदन प्रक्रिया शुरू कर सकते हैं। मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने राज्य सेवा परीक्षा 2027 का नोटिफिकेशन जारी कर दिया है। इस भर्ती के जरिए 361 पदों को भरा जाएगा। 361 पदों पर भर्ती के लिए आज से आवेदन शुरू, कौन भर सकता है फॉर्म?",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "361 पदों पर भर्ती के लिए आज से आवेदन शुरू, कौन भर सकता है फॉर्म? जानें पूरी प्रक्रिया",
-          "summary": "मध्य प्रदेश लोक सेवा आयोग ने राज्य सेवा परीक्षा 2027 के लिए 361 पदों पर आवेदन आमंत्रित किए हैं। उम्मीदवार अब आधिकारिक नोटिफिकेशन के अनुसार ऑनलाइन आवेदन प्रक्रिया शुरू कर सकते हैं। मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने राज्य सेवा परीक्षा 2027 का नोटिफिकेशन जारी कर दिया है। इस भर्ती के जरिए 361 पदों को भरा जाएगा। 361 पदों पर भर्ती के लिए आज से आवेदन शुरू, कौन भर सकता है फॉर्म?",
-          "region": "दुनिया"
+          "title": "'पढ़ाई के साथ प्रतिभा भी पहचानें', राष्ट्रपति मुर्मू ने 22 बच्चों को दिया 'राष्ट्रीय बाल पुरस्कार'",
+          "summary": "राष्ट्रपति द्रौपदी मुर्मू ने नई दिल्ली के विज्ञान भवन में 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान किया। उन्होंने कहा कि बच्चों की शैक्षणिक उपलब्धियों के साथ उनकी अन्य प्रतिभाओं की पहचान भी होनी चाहिए। यह समारोह बच्चों के सर्वांगीण विकास पर जोर देने के लिए आयोजित किया गया था। नई दिल्ली स्थित विज्ञान भवन में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार समारोह का आयोजन किया गया है.",
+          "region": "एशिया-प्रशांत"
         }
       }
     },
@@ -524,24 +704,6 @@
       }
     },
     {
-      "title": "आठ मजदूरों की मौत, 15 के फंसे होने की आशंका; राहुल बोले- आखिर किसे बचा रही सरकार?",
-      "url": "https://www.amarujala.com/india-news/explosion-meghalaya-coal-mine-eight-workers-dead-rahul-gandhi-asks-who-exactly-is-government-trying-to-protect-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T06:57:42+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/maghalya-ma-avathha-khathana-ma-thhamaka_7e747824042caff07543a9422304be3d.gif?w=1200&dpr=1.0",
-      "summary": "मेघालय की कोयला खदान में हुए धमाके में आठ मजदूरों की मौत हो गई है। 15 अन्य मजदूरों के फंसे होने की आशंका है। राहुल गांधी ने सरकार से सुरक्षा प्रोटोकॉल के बारे में सवाल पूछे। आठ मजदूरों की मौत, 15 के फंसे होने की आशंका; राहुल बोले- आखिर किसे बचा रही सरकार?",
-      "region": "Global / Multilateral",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "आठ मजदूरों की मौत, 15 के फंसे होने की आशंका; राहुल बोले- आखिर किसे बचा रही सरकार?",
-          "summary": "मेघालय की कोयला खदान में हुए धमाके में आठ मजदूरों की मौत हो गई है। 15 अन्य मजदूरों के फंसे होने की आशंका है। राहुल गांधी ने सरकार से सुरक्षा प्रोटोकॉल के बारे में सवाल पूछे। आठ मजदूरों की मौत, 15 के फंसे होने की आशंका; राहुल बोले- आखिर किसे बचा रही सरकार?",
-          "region": "वैश्विक / बहुपक्षीय"
-        }
-      }
-    },
-    {
       "title": "शेख हसीना के करीबी ने कहा- ‘वो 28 को देश लौटेंगी, 500 लोग साथ होंगे’, तारिक सरकार ने 32 जिलों को",
       "url": "https://www.patrika.com/world-news/sheikh-hasina-return-28-december-petrapole-benapole-border-21320561",
       "source": "Patrika (World)",
@@ -556,24 +718,6 @@
           "title": "शेख हसीना के करीबी ने कहा- ‘वो 28 को देश लौटेंगी, 500 लोग साथ होंगे’, तारिक सरकार ने 32 जिलों को",
           "summary": "बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना 28 दिसंबर को पेट्रापोल-बेनापोल बॉर्डर से लौटने वाली हैं। हसन महमूद के अनुसार, लगभग 500 समर्थक कोलकाता से सीमा तक उनके साथ जाएंगे। Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना 28 दिसंबर को पेट्रापोल-बेनापोल बॉर्डर से अपने देश लौटने वाली हैं। अवामी लीग के नेता और पूर्व विदेश मंत्री हसन महमूद ने कोलकाता में एएनआई से बातचीत में कहा।",
           "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "एक कुर्सी, तीन सीएमओ! सीहोर नगर पालिका में प्रशासनिक घमासान, सोमवार को खुलेंगे कई राज",
-      "url": "https://www.amarujala.com/madhya-pradesh/sehore/sehore-news-sehore-municipality-faces-cmos-clash-three-officers-one-chair-confusion-over-who-will-lead-sehore-news-c-1-1-noi1381-5073642-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T06:22:54+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/26/saemao-ka-karasa-para-tana-thavathara-haiikarata-ka-rahata-shasana-ka-aathasha-oura-napa-ma-parashasanaka-ghamasana_ea6f907fd0c7c72552dc95aad08373bd.jpeg?w=1200&dpr=1.0",
-      "summary": "सीहोर नगर पालिका में सीएमओ पद को लेकर तीन अधिकारियों के बीच संघर्ष चल रहा है। धीरज शर्मा, सुधीर कुमार सिंह और अशफाक खान सभी पद के दावेदार हैं। सोमवार को स्थिति स्पष्ट होगी। सीहोर नगर पालिका में सीएमओ की कुर्सी को लेकर प्रशासनिक घमासान छिड़ गया है। तबादले के बाद धीरज शर्मा ने कार्यभार संभाला, जबकि सुधीर कुमार सिंह हाईकोर्ट से अंतरिम राहत लेकर लौटे हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "एक कुर्सी, तीन सीएमओ! सीहोर नगर पालिका में प्रशासनिक घमासान, सोमवार को खुलेंगे कई राज",
-          "summary": "सीहोर नगर पालिका में सीएमओ पद को लेकर तीन अधिकारियों के बीच संघर्ष चल रहा है। धीरज शर्मा, सुधीर कुमार सिंह और अशफाक खान सभी पद के दावेदार हैं। सोमवार को स्थिति स्पष्ट होगी। सीहोर नगर पालिका में सीएमओ की कुर्सी को लेकर प्रशासनिक घमासान छिड़ गया है। तबादले के बाद धीरज शर्मा ने कार्यभार संभाला, जबकि सुधीर कुमार सिंह हाईकोर्ट से अंतरिम राहत लेकर लौटे हैं।",
-          "region": "दुनिया"
         }
       }
     },
@@ -598,7 +742,7 @@
     {
       "title": "मौत के साये से बुजुर्गों को निकाल रहे रोबोट; रूस के ड्रोन्स से बचकर कैसे ऑपरेशन चला रही यूक्रेनी",
       "url": "https://www.amarujala.com/world/ukraine-robots-rescuing-elderly-from-shadow-death-ukrainian-army-conducting-operations-evading-russian-drones-2026-12-26",
-      "source": "Amar Ujala Breaking",
+      "source": "Amar Ujala World",
       "sources": [],
       "published_at": "2026-12-26T06:06:18+00:00",
       "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/sakataka_56222cd30c20cba052af9b49fe4586f1.jpeg?w=1200&dpr=1.0",
@@ -610,150 +754,6 @@
           "title": "मौत के साये से बुजुर्गों को निकाल रहे रोबोट; रूस के ड्रोन्स से बचकर कैसे ऑपरेशन चला रही यूक्रेनी",
           "summary": "यूक्रेन में सेना रूसी ड्रोन से बचने के लिए बुजुर्गों को रेस्क्यू करने में रोबोट का उपयोग कर रही है। यह तकनीक खतरनाक युद्ध क्षेत्रों में मानवीय हस्तक्षेप को कम करने के लिए अपनाई जा रही है। मौत के साये से बुजुर्गों को निकाल रहे रोबोट; रूस के ड्रोन्स से बचकर कैसे ऑपरेशन चला रही यूक्रेनी।",
           "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "कनाडा में पति की प्रताड़ना से परेशान हुई अहमदाबाद की महिला, रात 1 बजे घर से निकाला",
-      "url": "https://www.patrika.com/world-news/ahmedabad-woman-alleges-dowry-harassment-by-husband-in-canada-21318813",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-26T06:04:52+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Crime-News-6.webp",
-      "summary": "कनाडा में अहमदाबाद की 28 वर्षीय महिला ने पति और ससुराल वालों के खिलाफ दहेज प्रताड़ना का केस दर्ज कराया। आरोप है कि उसे रात एक बजे घर से निकाला गया और दस लाख रुपये का कर्ज चुकाने का दबाव बनाया गया। Canada Dowry Harassment: कनाडा में अहमदाबाद की एक 28 वर्षीय महिला को दहेज के लिए प्रताड़ित कर आधी रात को घर से बाहर निकालने का मामला सामने आया है।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कनाडा में पति की प्रताड़ना से परेशान हुई अहमदाबाद की महिला, रात 1 बजे घर से निकाला",
-          "summary": "कनाडा में अहमदाबाद की 28 वर्षीय महिला ने पति और ससुराल वालों के खिलाफ दहेज प्रताड़ना का केस दर्ज कराया। आरोप है कि उसे रात एक बजे घर से निकाला गया और दस लाख रुपये का कर्ज चुकाने का दबाव बनाया गया। Canada Dowry Harassment: कनाडा में अहमदाबाद की एक 28 वर्षीय महिला को दहेज के लिए प्रताड़ित कर आधी रात को घर से बाहर निकालने का मामला सामने आया है।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "खेल जगत में रहा विदाई का साल, इन सितारों ने अंतरराष्ट्रीय करियर को दिया विराम; बड़े नाम शामिल",
-      "url": "https://www.amarujala.com/photo-gallery/cricket/cricket-news/year-ender-2026-a-year-of-farewells-in-sports-these-stars-have-brought-their-international-careers-to-an-end-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T05:49:31+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/year-ender-2026_f31da6bbf4db84b05e5609becd383354.jpeg?w=1200&dpr=1.0",
-      "summary": "वर्ष 2026 को खेल जगत में विदाई का साल माना जा रहा है। क्रिकेट और फुटबॉल के कई प्रमुख खिलाड़ियों ने इस वर्ष अपने अंतरराष्ट्रीय करियर को विराम दिया है। साल 2026 खत्म होने में अब चंद दिन ही रह गए हैं। यह साल खेल जगत के लिए काफी व्यस्त रहा, लेकिन इस साल को विदाई के साल के रूप में भी देखा जाएगा।",
-      "region": "Global / Multilateral",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "खेल जगत में रहा विदाई का साल, इन सितारों ने अंतरराष्ट्रीय करियर को दिया विराम; बड़े नाम शामिल",
-          "summary": "वर्ष 2026 को खेल जगत में विदाई का साल माना जा रहा है। क्रिकेट और फुटबॉल के कई प्रमुख खिलाड़ियों ने इस वर्ष अपने अंतरराष्ट्रीय करियर को विराम दिया है। साल 2026 खत्म होने में अब चंद दिन ही रह गए हैं। यह साल खेल जगत के लिए काफी व्यस्त रहा, लेकिन इस साल को विदाई के साल के रूप में भी देखा जाएगा।",
-          "region": "वैश्विक / बहुपक्षीय"
-        }
-      }
-    },
-    {
-      "title": "क्रिसमस की रात वृद्धाश्रम में लगी भीषण आग, 14 लोगों की मौत-आठ घायल; राज्य में सात दिन का शोक घोषित",
-      "url": "https://www.amarujala.com/world/brazil-retirement-home-fire-kills-several-many-injured-on-christmas-day-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T05:45:31+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/brajal-karasamasa-ka-rata-vathathhasharama-ma-lga-bhashhanae-aaga_86849710e4a39bce546f934d81e895d2.gif?w=1200&dpr=1.0",
-      "summary": "ब्राजील में क्रिसमस की रात एक वृद्धाश्रम में भीषण आग लग गई। इस हादसे में 14 लोगों की मौत हो गई और आठ लोग घायल हुए। राज्य सरकार ने सात दिन का शोक घोषित किया है। क्रिसमस की रात वृद्धाश्रम में लगी भीषण आग, 14 लोगों की मौत-आठ घायल; राज्य में सात दिन का शोक घोषित।",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "क्रिसमस की रात वृद्धाश्रम में लगी भीषण आग, 14 लोगों की मौत-आठ घायल; राज्य में सात दिन का शोक घोषित",
-          "summary": "ब्राजील में क्रिसमस की रात एक वृद्धाश्रम में भीषण आग लग गई। इस हादसे में 14 लोगों की मौत हो गई और आठ लोग घायल हुए। राज्य सरकार ने सात दिन का शोक घोषित किया है। क्रिसमस की रात वृद्धाश्रम में लगी भीषण आग, 14 लोगों की मौत-आठ घायल; राज्य में सात दिन का शोक घोषित।",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "तमिलनाडु में पुलिस को चकमा देकर भागा अमेरिकी कैदी पकड़ा गया: कोर्ट ले जाते समय हुआ था फरार, CCTV से",
-      "url": "https://www.amarujala.com/india-news/american-national-lucifer-avery-lever-escapes-police-custody-in-tamil-nadu-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T05:37:10+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/amaraka-katha-pakaugdha-gaya_3f51213c9a68d3d20fa3992256707450.gif?w=1200&dpr=1.0",
-      "summary": "तमिलनाडु में अमेरिकी नागरिक लूसिफर एवरी लेवर कोर्ट ले जाते समय पुलिस हिरासत से भाग गया। सीसीटीवी फुटेज के आधार पर पुलिस ने उसे पकड़ लिया। तमिलनाडु में पुलिस को चकमा देकर भागा अमेरिकी कैदी पकड़ा गया: कोर्ट ले जाते समय हुआ था फरार, CCTV से।",
-      "region": "Americas",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "तमिलनाडु में पुलिस को चकमा देकर भागा अमेरिकी कैदी पकड़ा गया: कोर्ट ले जाते समय हुआ था फरार, CCTV से",
-          "summary": "तमिलनाडु में अमेरिकी नागरिक लूसिफर एवरी लेवर कोर्ट ले जाते समय पुलिस हिरासत से भाग गया। सीसीटीवी फुटेज के आधार पर पुलिस ने उसे पकड़ लिया। तमिलनाडु में पुलिस को चकमा देकर भागा अमेरिकी कैदी पकड़ा गया: कोर्ट ले जाते समय हुआ था फरार, CCTV से।",
-          "region": "अमेरिका"
-        }
-      }
-    },
-    {
-      "title": "शेख हसीना के लौटने से पहले तेज हुई हिंसा, भारत ने सीमा पर पुख्ता की चौकसी, जानें कैसे हाल",
-      "url": "https://www.amarujala.com/world/turmoil-in-bangladesh-violence-intensifies-ahead-of-sheikh-hasina-return-india-strengthens-vigilance-border-2026-12-26",
-      "source": "Amar Ujala World",
-      "sources": [],
-      "published_at": "2026-12-26T05:28:22+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/bgalthasha-ma-hasa_bd4de0a7cd799a0cbeacb91bc0dc7529.gif?w=1200&dpr=1.0",
-      "summary": "बांग्लादेश में शेख हसीना के लौटने से पहले हिंसा बढ़ गई है। भारत ने अपनी सीमा पर सुरक्षा चौकसी को और मजबूत कर दिया है। शेख हसीना के लौटने से पहले तेज हुई हिंसा, भारत ने सीमा पर पुख्ता की चौकसी, जानें कैसे हाल।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शेख हसीना के लौटने से पहले तेज हुई हिंसा, भारत ने सीमा पर पुख्ता की चौकसी, जानें कैसे हाल",
-          "summary": "बांग्लादेश में शेख हसीना के लौटने से पहले हिंसा बढ़ गई है। भारत ने अपनी सीमा पर सुरक्षा चौकसी को और मजबूत कर दिया है। शेख हसीना के लौटने से पहले तेज हुई हिंसा, भारत ने सीमा पर पुख्ता की चौकसी, जानें कैसे हाल।",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "चाय गिरी तो हैवान बने युवक, कार की खिड़की में फंसाकर शख्स को घसीटा, आरोप- थाने में मिला वीआईपी",
-      "url": "https://www.amarujala.com/madhya-pradesh/bhopal/bhopal-men-turn-savage-over-spilled-tea-drag-victim-by-trapping-him-in-car-window-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T05:23:27+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/sakataka_3d4ee8ec5ed9a85dcc8237995252fa28.jpeg?w=1200&dpr=1.0",
-      "summary": "भोपाल में चाय गिरने के विवाद में युवकों ने तीन दोस्तों को पीटा। एक आरोपी को कार की खिड़की में फंसाकर चार किलोमीटर तक घसीटा गया। भोपाल में चाय गिरने के मामूली विवाद में युवकों ने तीन दोस्तों से मारपीट की। आरोप है कि एक युवक को कार की खिड़की में फंसाकर चार किलोमीटर तक घसीटा गया। पुलिस ने चार आरोपियों को पकड़ा, जबकि वीआईपी ट्रीटमेंट के आरोप भी लगे हैं।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "चाय गिरी तो हैवान बने युवक, कार की खिड़की में फंसाकर शख्स को घसीटा, आरोप- थाने में मिला वीआईपी",
-          "summary": "भोपाल में चाय गिरने के विवाद में युवकों ने तीन दोस्तों को पीटा। एक आरोपी को कार की खिड़की में फंसाकर चार किलोमीटर तक घसीटा गया। भोपाल में चाय गिरने के मामूली विवाद में युवकों ने तीन दोस्तों से मारपीट की। आरोप है कि एक युवक को कार की खिड़की में फंसाकर चार किलोमीटर तक घसीटा गया। पुलिस ने चार आरोपियों को पकड़ा, जबकि वीआईपी ट्रीटमेंट के आरोप भी लगे हैं।",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "क्रिसमस पर आग ने मचाई तबाही, ब्राजील में 13 बुजुर्ग जिंदा जले, दक्षिण कोरिया में 3 बच्चों की मौत",
-      "url": "https://hindi.news18.com/world/rest-of-world-brazil-porto-belo-retirement-home-fire-13-dead-south-korea-jangheung-christmas-house-fire-three-children-killed-11086057.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-26T05:11:55+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/fire-5-2026-12-76376ebbef6ad2617737bfe9a375cf7f-1200x800.jpg",
-      "summary": "ब्राजील के पोर्टो बेलो में रिटायरमेंट होम में आग से 13 बुजुर्गों की मौत हुई। दक्षिण कोरिया के जंगह्यंग में क्रिसमस पर घर की आग से तीन बच्चों की जान गई। ब्राजील के पोर्टो बेलो शहर में शुक्रवार रात एक रिटायरमेंट होम में भीषण आग लगने से 13 लोगों की मौत हो गई और सात घायल हो गए. आशंका है कि मृतकों में ज्यादातर बुजुर्ग थे.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "क्रिसमस पर आग ने मचाई तबाही, ब्राजील में 13 बुजुर्ग जिंदा जले, दक्षिण कोरिया में 3 बच्चों की मौत",
-          "summary": "ब्राजील के पोर्टो बेलो में रिटायरमेंट होम में आग से 13 बुजुर्गों की मौत हुई। दक्षिण कोरिया के जंगह्यंग में क्रिसमस पर घर की आग से तीन बच्चों की जान गई। ब्राजील के पोर्टो बेलो शहर में शुक्रवार रात एक रिटायरमेंट होम में भीषण आग लगने से 13 लोगों की मौत हो गई और सात घायल हो गए. आशंका है कि मृतकों में ज्यादातर बुजुर्ग थे.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "कानूनी मुसीबत में फंसी शाहरुख खान की 'किंग' फिल्म: निर्माताओं को भेजा गया नोटिस, किस सीन पर जताई गई",
-      "url": "https://www.amarujala.com/entertainment/shah-rukh-khan-film-king-faces-legal-notice-over-depiction-of-women-dressed-as-maa-durga-in-fight-sequence-2026-12-26",
-      "source": "Amar Ujala Breaking",
-      "sources": [],
-      "published_at": "2026-12-26T04:44:49+00:00",
-      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/26/kaga_b3b60ea2fe96e1b190144aa446a2b28e.jpeg?w=1200&dpr=1.0",
-      "summary": "शाहरुख खान की फिल्म 'किंग' के निर्माताओं को कानूनी नोटिस भेजा गया है। फिल्म के एक सीन को हटाने की मांग की गई है। Film King Faces Legal Notice: शाहरुख खान अभिनीत फिल्म 'किंग' रिलीज के बाद कानूनी मुसीबत में घिर गई है। फिल्म के एक सीन पर आपत्ति जताई गई है और इसे हटाए जाने की मांग की गई है।",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कानूनी मुसीबत में फंसी शाहरुख खान की 'किंग' फिल्म: निर्माताओं को भेजा गया नोटिस, किस सीन पर जताई गई",
-          "summary": "शाहरुख खान की फिल्म 'किंग' के निर्माताओं को कानूनी नोटिस भेजा गया है। फिल्म के एक सीन को हटाने की मांग की गई है। Film King Faces Legal Notice: शाहरुख खान अभिनीत फिल्म 'किंग' रिलीज के बाद कानूनी मुसीबत में घिर गई है। फिल्म के एक सीन पर आपत्ति जताई गई है और इसे हटाए जाने की मांग की गई है।",
-          "region": "दुनिया"
         }
       }
     }
