@@ -1,44 +1,16 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 26, 2026 20:01 IST
-
----
-
-## Asia-Pacific
-
-### [Maldives reassures tourists over Christmas celebrations after ban drew criticism](https://www.thehindu.com/news/international/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/article71859377.ece)
-*The Hindu (International)* - Dec 26, 19:19 IST (iso: 2026-12-26T13:49:30+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/jc5nmh/article71859401.ece/alternates/LANDSCAPE_1200/2026-12-26T133422Z_223641698_RC2PFPAQOXW4_RTRMADP_3_MALDIVES-CHRISTMAS.JPG -->
-
-The Maldives Ministry of Tourism confirmed that resorts will continue hosting Christmas and New Year events without altering existing programs. This assurance follows recent criticism regarding the temporary ban on such celebrations. The government stated that festive arrangements remain unchanged for international visitors. The Islamic Indian Ocean nation's ‌Ministry ⁠of Tourism and Civil Aviation said, "Tourist ⁠resorts continue to host Christmas and New Year celebrations as usual.
-
-### [Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her](https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece)
-*The Hindu (International)* - Dec 26, 17:37 IST (iso: 2026-12-26T12:07:51+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/za1tdq/article71858998.ece/alternates/LANDSCAPE_1200/2026-12-26T083953Z_292874747_RC2HFPAWY4MG_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
-
-Sheikh Hasina stated she will return to Bangladesh on December 28 via the Benapole land port. She declared that an outstanding death warrant will not deter her from coming home. Her party announced the specific entry point, though it remains unclear how she will travel without valid documents. Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents.
-
-### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
-*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
-<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
-
-A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
-
-### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
-*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
-
-The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
-
-### [Should Indonesia really let China’s AI fact-check its news?](https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/)
-*Asia Times* - Dec 24, 10:03 IST (iso: 2026-12-24T04:33:28+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg -->
-
-Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. They discussed artificial intelligence collaboration. Xinhua offered AI-assisted fact-checking tools to Antara. This partnership raises questions about editorial independence and the influence of Chinese technology on Indonesian state media operations. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence.
+**Updated:** December 27, 2026 00:41 IST
 
 ---
 
 ## Middle East & Africa
+
+### [Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats](https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece)
+*The Hindu (International)* - Dec 26, 22:15 IST (iso: 2026-12-26T16:45:26+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/otk7zv/article71860075.ece/alternates/LANDSCAPE_1200/2026-12-26T145436Z_1898432319_RC29APASLL5L_RTRMADP_3_IRAQ-SECURITY.JPG -->
+
+Iraqi authorities vowed to respond with an iron fist after a pro-Iran group threatened Prime Minister Ali al-Zaidi and his associates. The threat targeted the prime minister’s financial interests and extended to his close associates. Tehran called for restraint on both sides following the apparent threat. This development coincided with a campaign of arrests targeting the faction’s leaders. The U. S.-aligned government moved to neutralize the group’s leadership. Security sources confirmed the operation’s scope. The situation escalated tensions between Baghdad and Tehran.
 
 ### [Drone strike toll in restive Chad gold region rises to eight: militia](https://www.thehindu.com/news/international/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia/article71859223.ece)
 *The Hindu (International)* - Dec 26, 18:57 IST (iso: 2026-12-26T13:27:37+00:00)
@@ -88,17 +60,45 @@ The World Health Organization commended Kenya for ending its Ebola outbreak. The
 
 A reactivated fault in Botswana is cracking a 3.7 billion-year-old continental core. The discovery challenges existing models of plate tectonics. It offers geologists a rare view into how ancient continental rifts form. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
 
-### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
-*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg -->
-
-The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
-
 ### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
 *International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
 <!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Houthi forces have tightened their siege on Taiz, Yemen's primary conflict front. Their tactics primarily harm civilians in the south-central city. The situation demands the opening of humanitarian corridors to alleviate widespread suffering among residents. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion. The Houthis are using tactics that primarily hurt civilians.
+
+---
+
+## Asia-Pacific
+
+### [Maldives reassures tourists over Christmas celebrations after ban drew criticism](https://www.thehindu.com/news/international/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/article71859377.ece)
+*The Hindu (International)* - Dec 26, 19:19 IST (iso: 2026-12-26T13:49:30+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/jc5nmh/article71859401.ece/alternates/LANDSCAPE_1200/2026-12-26T133422Z_223641698_RC2PFPAQOXW4_RTRMADP_3_MALDIVES-CHRISTMAS.JPG -->
+
+The Maldives Ministry of Tourism confirmed that resorts will continue hosting Christmas and New Year events without altering existing programs. This assurance follows recent criticism regarding the temporary ban on such celebrations. The government stated that festive arrangements remain unchanged for international visitors. The Islamic Indian Ocean nation's ‌Ministry ⁠of Tourism and Civil Aviation said, "Tourist ⁠resorts continue to host Christmas and New Year celebrations as usual.
+
+### [Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her](https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece)
+*The Hindu (International)* - Dec 26, 17:37 IST (iso: 2026-12-26T12:07:51+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/za1tdq/article71858998.ece/alternates/LANDSCAPE_1200/2026-12-26T083953Z_292874747_RC2HFPAWY4MG_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
+
+Sheikh Hasina stated she will return to Bangladesh on December 28 via the Benapole land port. She declared that an outstanding death warrant will not deter her from coming home. Her party announced the specific entry point, though it remains unclear how she will travel without valid documents. Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents.
+
+### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
+*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
+<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
+
+A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
+
+### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
+*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
+
+The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
+
+### [Should Indonesia really let China’s AI fact-check its news?](https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/)
+*Asia Times* - Dec 24, 10:03 IST (iso: 2026-12-24T04:33:28+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg -->
+
+Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. They discussed artificial intelligence collaboration. Xinhua offered AI-assisted fact-checking tools to Antara. This partnership raises questions about editorial independence and the influence of Chinese technology on Indonesian state media operations. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence.
 
 ---
 
@@ -112,7 +112,7 @@ Cuban exiles in Miami are directing protests at the Trump administration rather 
 
 ### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
 *UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
 
 UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
 
