@@ -1,172 +1,180 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 26, 2026 07:24 IST
+**अपडेट:** December 26, 2026 13:25 IST
 
 ---
 
 ## एशिया-प्रशांत
 
-### [आज गोरखनाथ मंदिर से निकलेगी भाजपा की जन आशीर्वाद यात्रा, टाउनहाल में सीएम योगी आदित्यनाथ करेंगे](https://www.amarujala.com/gorakhpur/bjps-jan-ashirwad-yatra-to-begin-in-gorakhpur-cm-yogi-to-address-public-rally-at-town-hall-2026-12-25)
-*Amar Ujala Breaking* - Dec 26, 12:19 IST (iso: 2026-12-26T06:49:25+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/23/pm-modi-hapur_3c3c359fc2eeaa74b47e37b24d39e1a6.jpeg?w=1200&dpr=1.0 -->
+### ['क्रिसमस सेलेब्रेशन रोक' वाले सर्कुलर से मालदीव के इस्लामिक मंत्रालय ने खुद को किया किनारा, जांच के](https://hindi.news18.com/world/south-asia-maldives-islamic-ministry-distances-itself-from-christmas-ban-circular-orders-internal-investigation-11086479.html)
+*News18 Hindi (World)* - Dec 26, 13:24 IST (iso: 2026-12-26T07:54:32+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/mine-11-2-1-2026-12-9d9bcb1938c2184a794bab7a93dca968-1200x800.jpg -->
 
-शनिवार सुबह गोरखनाथ मंदिर से भाजपा की जन आशीर्वाद यात्रा निकलेगी। मुख्यमंत्री योगी आदित्यनाथ टाउनहाल में जनता से मिलेंगे। यह यात्रा उत्तर प्रदेश के विधानसभा चुनावों से पहले की गई है। भारतीय जनता पार्टी की जन आशीर्वाद यात्रा शनिवार सुबह गोरखनाथ मंदिर से निकलेगी। आज गोरखनाथ मंदिर से निकलेगी भाजपा की जन आशीर्वाद यात्रा, टाउनहाल में सीएम योगी आदित्यनाथ करेंगे।
+मालदीव के इस्लामिक मंत्रालय ने क्रिसमस पर रोक लगाने वाले सर्कुलर को बिना मंजूरी के जारी होने का दावा किया। मंत्रालय ने आंतरिक जांच का आदेश दिया है। सर्कुलर वापस लेने की स्थिति अभी स्पष्ट नहीं है। मालदीव में क्रिसमस सेलेब्रेशन पर रोक लगाने वाले विवादित सर्कुलर को लेकर विवाद बढ़ गया है. इस बीच इस्लामिक मंत्रालय ने सर्कुलर से दूरी बनाते हुए कहा है कि इसे जरूरी मंजूरी और अन्य मंत्रालयों से सलाह लिए बिना जारी किया गया था.
 
-### [उत्तर भारत में घने कोहरे से जनजीवन बेहाल, हर साल की चुनौती से निपटने की तैयारी पर सवाल](https://www.amarujala.com/columns/opinion/dense-fog-in-north-india-disrupts-daily-life-questions-raised-over-preparedness-for-an-annual-challenge-2026-12-26)
-*Amar Ujala National* - Dec 26, 07:07 IST (iso: 2026-12-26T01:37:22+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/01/31/fog_88f6bc34b6e70e2182480f8d4b9f1b88.jpeg?w=1200&dpr=1.0 -->
+### [डीयू में पीजी दाखिले का बुलेटिन जारी: चार साल की डिग्री पर मिलेगा एक साल का पीजी विकल्प, जानें](https://www.amarujala.com/education/du-pg-admission-2027-bulletin-released-one-year-pg-option-for-four-year-graduates-2026-12-26)
+*Amar Ujala National* - Dec 26, 12:53 IST (iso: 2026-12-26T07:23:47+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/daya-paja-thakhal-2027_f4878e810b7b13276d73c11914bd15f7.jpeg -->
 
-उत्तर भारत में घने कोहरे ने रेल, हवाई और सड़क यातायात को प्रभावित किया है। दैनिक जीवन में भारी बाधाएं उत्पन्न हुई हैं। प्रशासन की वार्षिक चुनौती से निपटने की तैयारी पर सवाल उठ रहे हैं। उत्तर भारत में घने कोहरे से जनजीवन बेहाल, हर साल की चुनौती से निपटने की तैयारी पर सवाल।
+दिल्ली विश्वविद्यालय ने पीजी दाखिले के लिए सूचना बुलेटिन जारी किया है। दो साल के कोर्स में दाखिला सीयूईटी पीजी 2027 के स्कोर के आधार पर होगा। चार साल की डिग्री वालों को एक साल का विकल्प मिलेगा। दिल्ली विश्वविद्यालय ने पीजी में दाखिले के लिए सूचना बुलेटिन जारी कर दिया है। दो साल के पीजी कोर्स में दाखिला सीयूईटी पीजी 2027 के स्कोर के आधार पर होगा।
 
-### [जेल, बांस, बंकर तैयार, शेख हसीना की वापसी से डरी बांग्लादेश सरकार, भारत बॉर्डर से ढाका तक 10000 फौज](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-live-update-benapole-border-10000-security-forces-deployed-airport-commando-bgb-alert-11085634.html)
-*News18 Hindi (World)* - Dec 26, 06:55 IST (iso: 2026-12-26T01:25:09+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-border-2026-12-89906386986f97815a1303aed22a8723-1200x800.jpg -->
+### [कहीं बर्फबारी तो कहीं बीच पार्टी! 2027 के स्वागत के लिए भारत की 10 बेस्ट डेस्टिनेशन](https://www.amarujala.com/photo-gallery/lifestyle/travel/best-places-to-celebrate-new-year-2027-in-india-top-10-destinations-2026-12-26)
+*Amar Ujala National* - Dec 26, 12:42 IST (iso: 2026-12-26T07:12:28+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/best-places-to-celebrate-new-year-2027_4b68dc291fde75a44a49573214305778.jpeg?w=1200&dpr=1.0 -->
 
-शेख हसीना की वापसी के दावे पर बांग्लादेश सरकार ने सीमा पर 10 हजार जवान तैनात किए हैं। ढाका एयरपोर्ट से भारत सीमा तक सुरक्षा कड़ी कर दी गई है। अवामी लीग ने 26-27 दिसंबर को लॉकडाउन बुलाया है। Sheikh Hasina Bangladesh Return: शेख हसीना की पार्टी अवामी लीग ने दावा किया है कि वह 28 दिसंबर को बेनापोल बॉर्डर के रास्ते बांग्लादेश लौटेंगी.
+भारत में 2027 के नए साल के लिए गोवा, मनाली, शिमला, गुलमर्ग, जयपुर और अंडमान सहित दस लोकप्रिय पर्यटन स्थलों की सूची जारी की गई है। यह सूची यात्रियों को मौसम और स्थान के आधार पर विकल्प प्रदान करती है। New Year 2027: नए साल का स्वागत भारत की इन 10 खूबसूरत जगहों पर करें। जानिए नए साल पर घूमने की जगहें जैसे गोवा, मनाली, शिमला, गुलमर्ग, जयपुर और अंडमान।
 
-### [राजकोषीय घाटे के लक्ष्य पर कायम रह सकता है भारत; पीएम सूर्य घर 2.0 की तैयारी में सरकार](https://www.amarujala.com/business/business-diary/business-updates-of-26-dec-business-news-rbi-share-market-govt-scheme-news-in-hindi-business-updates-2026-12-26)
-*Amar Ujala National* - Dec 26, 06:50 IST (iso: 2026-12-26T01:20:00+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/05/18/business-updates_720ca5992f405fe93cae54c7b128bdf7.jpeg?w=1200&dpr=1.0 -->
+### [बांग्लादेश में राष्ट्रपति भवन के पास बम धमाका, ढाका जाने वाली बसें बंद, BNP कार्यकर्ता की मौत](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-december-28-dhaka-bomb-blasts-bangabhaban-bnp-awami-league-clash-11086398.html)
+*News18 Hindi (World)* - Dec 26, 12:37 IST (iso: 2026-12-26T07:07:06+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-news-22-2026-12-8f54f137816011bb782d49a09ac8261d-1200x800.jpg -->
 
-भारत राजकोषीय घाटे के लक्ष्य पर बना रह सकता है। सरकार पीएम सूर्य घर 2.0 योजना की तैयारी में जुटी है। यह निर्णय आर्थिक स्थिरता और नवीकरणीय ऊर्जा विस्तार पर केंद्रित है। राजकोषीय घाटे के लक्ष्य पर कायम रह सकता है भारत; पीएम सूर्य घर 2.0 की तैयारी में सरकार।
+शेख हसीना के 28 दिसंबर को वापसी के ऐलान से पहले बांग्लादेश में तनाव बढ़ गया। ढाका में राष्ट्रपति भवन के पास बम फेंके गए और शरियतपुर में झड़प में एक BNP कार्यकर्ता मारा गया। ढाका जाने वाली बसें बंद हैं और बेनापोल बॉर्डर पर यातायात प्रभावित हुआ है। शेख हसीना के 28 दिसंबर को बांग्लादेश लौटने के ऐलान से पहले देश में तनाव बढ़ गया है.
 
-### [सारे दावे ध्वस्त, दिल्ली के सात कारागारों से पांच साल में 373 चाकू-296 मोबाइल जब्त](https://www.amarujala.com/delhi-ncr/373-knives-and-296-mobile-phones-seized-from-delhi-s-seven-prisons-over-five-years-2026-12-26)
-*Amar Ujala Breaking* - Dec 26, 06:35 IST (iso: 2026-12-26T01:05:08+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/11_78ed34bdd55d54e8179718caf6335abd.jpeg?w=1200&dpr=1.0 -->
+### [शेख हसीना के करीबी ने कहा- ‘वो 28 को देश लौटेंगी, 500 लोग साथ होंगे’, तारिक सरकार ने 32 जिलों को](https://www.patrika.com/world-news/sheikh-hasina-return-28-december-petrapole-benapole-border-21320561)
+*Patrika (World)* - Dec 26, 12:03 IST (iso: 2026-12-26T06:33:01+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-2.webp -->
 
-कैग रिपोर्ट के अनुसार दिल्ली के सात कारागारों से पांच वर्षों में 373 चाकू और 296 मोबाइल जब्त हुए। जेलों की सुरक्षा व्यवस्था पर सवाल खड़े हो गए हैं। नियंत्रक एवं महालेखा परीक्षक (कैग) की एक रिपोर्ट के बाद दिल्ली की जेलों की सुरक्षा व्यवस्था पर गंभीर सवाल खड़े हो गए हैं। सारे दावे ध्वस्त, दिल्ली के सात कारागारों से पांच साल में 373 चाकू-296 मोबाइल जब्त।
+बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना 28 दिसंबर को पेट्रापोल-बेनापोल बॉर्डर से लौटने वाली हैं। हसन महमूद के अनुसार, लगभग 500 समर्थक कोलकाता से सीमा तक उनके साथ जाएंगे। Sheikh Hasina: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना 28 दिसंबर को पेट्रापोल-बेनापोल बॉर्डर से अपने देश लौटने वाली हैं। अवामी लीग के नेता और पूर्व विदेश मंत्री हसन महमूद ने कोलकाता में एएनआई से बातचीत में कहा।
 
-### [आसमान से समुद्र तक भारत की मारक क्षमता होगी मजबूत, स्वदेशी इंजन बनेगा 'घातक' की ताकत](https://www.amarujala.com/business/business-diary/kaveri-and-heauv-indigenous-engine-to-boost-india-s-strike-power-from-sky-to-sea-and-strengthen-ghatak-uav-2026-12-26)
-*Amar Ujala Breaking* - Dec 26, 06:16 IST (iso: 2026-12-26T00:46:06+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/1_5dbea700d030feec79d03203ddac4f31.jpeg?w=1200&dpr=1.0 -->
+### [कनाडा में पति की प्रताड़ना से परेशान हुई अहमदाबाद की महिला, रात 1 बजे घर से निकाला](https://www.patrika.com/world-news/ahmedabad-woman-alleges-dowry-harassment-by-husband-in-canada-21318813)
+*Patrika (World)* - Dec 26, 11:34 IST (iso: 2026-12-26T06:04:52+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Crime-News-6.webp -->
 
-भारत स्वदेशी इंजन विकसित कर रहा है। यह प्रोजेक्ट देश की वायु और समुद्री मारक क्षमता को बढ़ाएगा। नई तकनीक घातक हथियारों की शक्ति को मजबूत करेगी। कावेरी और एचईएयूवी: आसमान से समुद्र तक भारत की मारक क्षमता होगी मजबूत, स्वदेशी इंजन बनेगा 'घातक' की ताकत।
+कनाडा में अहमदाबाद की 28 वर्षीय महिला ने पति और ससुराल वालों के खिलाफ दहेज प्रताड़ना का केस दर्ज कराया। आरोप है कि उसे रात एक बजे घर से निकाला गया और दस लाख रुपये का कर्ज चुकाने का दबाव बनाया गया। Canada Dowry Harassment: कनाडा में अहमदाबाद की एक 28 वर्षीय महिला को दहेज के लिए प्रताड़ित कर आधी रात को घर से बाहर निकालने का मामला सामने आया है।
 
-### [पाकिस्तान में अल जजीरा का दफ्तर सील, आतंकी की जगह लड़ाके लिखने पर मिली सजा](https://hindi.news18.com/world/pakistan-closes-al-jazeera-islamabad-bureau-reko-diq-attack-coverage-fighters-terrorists-press-freedom-11085604.html)
-*News18 Hindi (World)* - Dec 26, 05:57 IST (iso: 2026-12-26T00:27:20+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/al-jazeera-2026-12-489fe6edfbab03a04623f79abdbd72a8-1200x800.jpg -->
+### [शेख हसीना के लौटने से पहले तेज हुई हिंसा, भारत ने सीमा पर पुख्ता की चौकसी, जानें कैसे हाल](https://www.amarujala.com/world/turmoil-in-bangladesh-violence-intensifies-ahead-of-sheikh-hasina-return-india-strengthens-vigilance-border-2026-12-26)
+*Amar Ujala World* - Dec 26, 10:58 IST (iso: 2026-12-26T05:28:22+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/bgalthasha-ma-hasa_bd4de0a7cd799a0cbeacb91bc0dc7529.gif?w=1200&dpr=1.0 -->
 
-पाकिस्तान ने इस्लामाबाद में अल जजीरा के दफ्तर को सील कर दिया। रिपोर्टिंग में 'लड़ाके' शब्द का उपयोग करने पर सरकार नाराज थी। अल जजीरा ने इसे प्रेस स्वतंत्रता पर हमला बताया। पाकिस्तान ने इस्लामाबाद में अल जजीरा का दफ्तर बंद कर दिया है. रेको डिक खदान प्रोजेक्ट पर हुए हमले की रिपोर्टिंग में हमलावरों को 'आतंकी' की जगह 'लड़ाके' और 'अलगाववादी' बताने पर सरकार नाराज थी.
+बांग्लादेश में शेख हसीना के लौटने से पहले हिंसा बढ़ गई है। भारत ने अपनी सीमा पर सुरक्षा चौकसी को और मजबूत कर दिया है। शेख हसीना के लौटने से पहले तेज हुई हिंसा, भारत ने सीमा पर पुख्ता की चौकसी, जानें कैसे हाल।
 
-### [2026 में भारतीयों ने शादी पर औसतन 40.9 लाख खर्चे; घरेलू डेस्टिनेशन पर जोर](https://www.amarujala.com/business/business-diary/global-slowdown-fails-to-dampen-indian-weddings-average-spending-hits-rs-40-9-lakh-in-2026-2026-12-26)
-*Amar Ujala Breaking* - Dec 26, 05:55 IST (iso: 2026-12-26T00:25:04+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/sana-ma-utara-caugdhhava-ka-bca-oura-majabta-haii-aarathaka_a37d56bd345bcc5b27fa31ead49fbb68.jpeg?w=1200&dpr=1.0 -->
+### [क्रिसमस पर आग ने मचाई तबाही, ब्राजील में 13 बुजुर्ग जिंदा जले, दक्षिण कोरिया में 3 बच्चों की मौत](https://hindi.news18.com/world/rest-of-world-brazil-porto-belo-retirement-home-fire-13-dead-south-korea-jangheung-christmas-house-fire-three-children-killed-11086057.html)
+*News18 Hindi (World)* - Dec 26, 10:41 IST (iso: 2026-12-26T05:11:55+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/fire-5-2026-12-76376ebbef6ad2617737bfe9a375cf7f-1200x800.jpg -->
 
-2026 में भारतीयों ने शादियों पर औसतन 40.9 लाख रुपये खर्च किए। घरेलू डेस्टिनेशन पर विशेष जोर देखा गया। वैश्विक अस्थिरता के बावजूद खर्च बना रहा। वैश्विक सुस्ती पर फेरे भारी: 2026 में भारतीयों ने शादी पर औसतन 40.9 लाख खर्चे; घरेलू डेस्टिनेशन पर जोर।
-
-### [ट्रंप के निशाने पर भारत से काम करने वाले पेशेवर: 23 लाख नौकरियों पर संकट; जीसीसी और आईटी सेक्टर पर](https://www.amarujala.com/world/trump-orders-probe-into-us-jobs-in-india-raising-concerns-for-2-3-million-professionals-and-gccs-2026-12-26)
-*Amar Ujala World* - Dec 26, 05:15 IST (iso: 2026-12-25T23:45:59+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/danalda-tarapa-amaraka-rashhatarapata_322e25e718e8d11f3a43441fc16f4ac6.jpeg?w=1200&dpr=1.0 -->
-
-ट्रंप के फैसलों से भारत से काम करने वाले पेशेवरों की 23 लाख नौकरियां संकट में हैं। जीसीसी देशों और आईटी सेक्टर पर भी इसका असर पड़ेगा। ट्रंप के निशाने पर भारत से काम करने वाले पेशेवर: 23 लाख नौकरियों पर संकट; जीसीसी और आईटी सेक्टर पर भी होगा असर।
+ब्राजील के पोर्टो बेलो में रिटायरमेंट होम में आग से 13 बुजुर्गों की मौत हुई। दक्षिण कोरिया के जंगह्यंग में क्रिसमस पर घर की आग से तीन बच्चों की जान गई। ब्राजील के पोर्टो बेलो शहर में शुक्रवार रात एक रिटायरमेंट होम में भीषण आग लगने से 13 लोगों की मौत हो गई और सात घायल हो गए. आशंका है कि मृतकों में ज्यादातर बुजुर्ग थे.
 
 ---
 
 ## दुनिया
 
-### [भाजपा की जन आशीर्वाद यात्रा 350 सीटों तक पहुंचेगी, 7 जनवरी तक चलेगा संपर्क अभियान](https://www.amarujala.com/lucknow/up-elections-2027-bjp-s-jan-ashirwad-yatra-to-reach-350-constituencies-2026-12-26)
-*Amar Ujala National* - Dec 26, 07:07 IST (iso: 2026-12-26T01:37:48+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/jana-aasharavatha-yatara-ka-btha-sabha-sathal-pahaca-makhayamatara_a21169221b3ddf99a78e9a0d954fe417.jpeg?w=1200&dpr=1.0 -->
+### [प्रेमिका का कटा सिर कहां फेंका, मां के फोन से खुला राज; पांच साल का रिश्ता बना मौत की वजह?](https://www.amarujala.com/india-news/coimbatore-it-professional-swathi-murder-case-police-search-lake-for-missing-head-after-boyfriend-arrest-2026-12-26)
+*Amar Ujala Breaking* - Dec 26, 12:57 IST (iso: 2026-12-26T07:27:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/kayabtara-hatayakada_f57549a18c5ef37e160570c774b6f63b.jpeg?w=1200&dpr=1.0 -->
 
-भाजपा ने उत्तर प्रदेश में 2027 विधानसभा चुनावों की तैयारी के लिए जन आशीर्वाद यात्रा शुरू की है। यह अभियान 350 सीटों को कवर करेगा और 7 जनवरी तक चलेगा। पार्टी का लक्ष्य स्थानीय स्तर पर संपर्क बढ़ाना है। यूपी में 2027 के विधानसभा चुनाव से पहले भाजपा ने शुक्रवार को जन आशीर्वाद यात्रा की शुरुआत की। भाजपा की जन आशीर्वाद यात्रा 350 सीटों तक पहुंचेगी, 7 जनवरी तक चलेगा संपर्क अभियान।
+कोइंबाटूर में आईटी पेशेवर स्वाति की हत्या के मामले में पुलिस ने प्रेमी को गिरफ्तार किया। मां के फोन से मिले सुराग के आधार पर पुलिस झील में कटे सिर की तलाश कर रही है। प्रेमिका का कटा सिर कहां फेंका, मां के फोन से खुला राज; पांच साल का रिश्ता बना मौत की वजह?
 
-### [बड़े पर्दे पर आईं शाहरुख की बेटी, अमिताभ के नाती ने अभिनय से जीता दिल; कलाकारों ने किया डेब्यू](https://www.amarujala.com/entertainment/bollywood/year-ender-2026-shah-rukh-daughter-suhana-khan-to-amitabh-grandson-agastya-nanda-celebs-debut-this-year-2026-12-25)
-*Amar Ujala National* - Dec 26, 07:01 IST (iso: 2026-12-26T01:31:02+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/samara-bhataya-sahana-khana-agasataya-natha_18f1b86bd27dd2304140fb8a1b9b7a1c.jpeg?w=1200&dpr=1.0 -->
+### [क्या अखिलेश विपक्ष में तीसरे मोर्चे की जमीन तैयार कर रहे हैं?](https://www.amarujala.com/columns/blog/akhilesh-yadav-call-for-an-ahir-yadav-prime-minister-triggered-political-speculation-2026-12-26)
+*Amar Ujala National* - Dec 26, 12:49 IST (iso: 2026-12-26T07:19:19+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/sapa-paramakha-akhalsha-yathava_f61f558036faa8b0f6caf0b6af2ce114.jpeg?w=1200&dpr=1.0 -->
 
-शाहरुख खान की बेटी और अमिताभ बच्चन के नाती ने इस साल बॉलीवुड में डेब्यू किया है। कई स्टारकिड्स ने बड़े पर्दे पर कदम रखा है। नए कलाकारों ने दर्शकों का दिल जीता है। इस साल कई नए कलाकारों ने बॉलीवुड में कदम रखा है। बड़े पर्दे पर डेब्यू करने वालों कलाकारों में स्टारकिड्स भी शामिल हैं। बड़े पर्दे पर आईं शाहरुख की बेटी, अमिताभ के नाती ने अभिनय से जीता दिल; कलाकारों ने किया डेब्यू।
+राहुल गांधी के बयान पर अखिलेश यादव की चुप्पी से तीसरे मोर्चे की चर्चा बढ़ी है। क्षेत्रीय दल अखिलेश के नेतृत्व में खुद को सहज महसूस कर सकते हैं। कांग्रेस और सहयोगियों के बीच तल्खी बढ़ रही है। राहुल गांधी के ‘गद्दार’ बयान पर अडिग रहने से कांग्रेस और सहयोगी दलों के बीच बढ़ती तल्खी के बीच क्या अखिलेश यादव तीसरे मोर्चे का संदेश देना चाहते हैं?
 
-### [गाड़ी का लोन चुकाने के बाद न भूलें यह जरूरी काम: क्या है RC में हाइपोथेकेशन? जानें इसे हटाने का](https://www.amarujala.com/automobiles/paid-off-your-car-loan-know-why-important-update-rc-and-remove-hypothecation-2026-12-25)
-*Amar Ujala National* - Dec 26, 07:01 IST (iso: 2026-12-26T01:31:02+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/kara-haipathakashana_6d4bd1dbf6ef0bfbbf4b742efb5c94bc.jpeg -->
+### [18 साल का साथ और दर्शकों का प्यार, डॉक्टर डूम की आवाज बने इस एक्टर के सामने क्या चुनौती रही?](https://www.amarujala.com/entertainment/rajesh-khattar-reaction-on-voicing-robert-downey-jr-character-in-avengers-doomsday-movie-2026-12-26)
+*Amar Ujala National* - Dec 26, 12:37 IST (iso: 2026-12-26T07:07:56+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/rabrata-dauna-janayara-rajasha-khatatara_1b390b0ca824dc3430da88353f5d5d74.jpeg?w=1200&dpr=1.0 -->
 
-कार लोन चुकाने के बाद एनओसी लेकर परिवहन पोर्टल पर आवेदन करना जरूरी है। इस प्रक्रिया से आरसी में दर्ज हाइपोथेकेशन हटाया जा सकता है। बैंक का नाम हटने के बाद वाहन पूरी तरह स्वतंत्र हो जाता है। कार लोन पर RC में दर्ज बैंक के नाम को हाइपोथेकेशन कहते हैं। लोन पूरा होने पर एनओसी जरूर लें। परिवहन पोर्टल पर आवेदन करें।
+राजेश खट्टर ने 'एवेंजर्स डूम्सडे' में रॉबर्ट डाउनी जूनियर के डॉक्टर डूम किरदार की आवाज दी है। खट्टर 2008 से हॉलीवुड अभिनेता के साथ सहयोग कर रहे हैं। उन्होंने वॉइस ओवर के अपने अनुभव और चुनौतियों पर बात की। फिल्म 'एवेंजर्स डूम्सडे' में रॉबर्ट डाउनी जूनियर के किरदार को एक्टर राजेश खट्टर ने आवाज दी है। उन्होंने डॉक्टर डूम के लिए वॉइस ओवर को लेकर अपना अनुभव साझा किया।
 
-### [गद्दार पर सुलह... अब सरदारी पर कलह, कौन करेगा भाजपा के खिलाफ मोर्चे का नेतृत्व](https://www.amarujala.com/delhi-ncr/up-assembly-elections-2027-reconciliation-over-the-traitor-now-a-rift-over-leadership-2026-12-26)
-*Amar Ujala National* - Dec 26, 06:49 IST (iso: 2026-12-26T01:19:09+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/1_f880f93c33547c3e18d8964d8b41f2cf.jpeg?w=1200&dpr=1.0 -->
+### ['इस बार सब सही है', क्या जे.के रोलिंग ने फिल्म पर किया सवाल? लेखिका के एक कमेंट पर मचा बवाल](https://www.amarujala.com/entertainment/web-series/harry-potter-writer-jk-rowling-comment-on-reboot-series-but-indirectly-slammed-og-harry-potter-2026-12-26)
+*Amar Ujala National* - Dec 26, 12:31 IST (iso: 2026-12-26T07:01:58+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/21/jaka-ralga-hara-patara_c0009895ea726ceb69d27f2f062a1147.jpeg?w=1200&dpr=1.0 -->
 
-उत्तर प्रदेश में भाजपा को हराने की अगुवाई पर सपा और कांग्रेस की होड़ जारी है। दोनों दल नेतृत्व के लिए आपस में टकरा रहे हैं। यह संघर्ष राजनीतिक गणित को प्रभावित कर रहा है। ‘गद्दार’ पर मचे घमासान को ठंडा करने की कोशिश तो शुरू हो गई है, मगर उत्तर प्रदेश में भाजपा को हराने की अगुवाई कौन करेगा, इस पर सपा और कांग्रेस की होड़ थमती नहीं दिखती।
+लेखिका जे. के रोलिंग ने सोशल मीडिया पर एक ट्वीट पर कमेंट किया, जिससे यूजर्स में नए सवाल उठे। 'हैरी पॉटर' सीरीज पर प्रतिक्रियाओं के बीच रोलिंग के इस बयान ने चर्चा को नया मोड़ दिया। फैंस ने उनके कमेंट पर विभिन्न प्रश्न उठाए। सीरीज ‘हैरी पॉटर’ को फैंस का खूब प्यार मिल रहा है। सोशल मीडिया पर यूजर्स इसपर अपनी-अपनी राय दे रहे हैं।
 
-### [स्पाइसजेट पर एएआई का शिकंजा; आज गोरखपुर में भाजपा की जन आशीर्वाद यात्रा; देवभूमि में मौसम का अलर्ट](https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-26-december-2026-updates-on-amar-ujala-2026-12-26)
-*Amar Ujala National* - Dec 26, 06:43 IST (iso: 2026-12-26T01:13:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/06/aaja-ka-bugdha-khabra-top-big-news_ffe1c625ef0e1151fc161fefe68385e0.jpeg?w=1200&dpr=1.0 -->
+### [361 पदों पर भर्ती के लिए आज से आवेदन शुरू, कौन भर सकता है फॉर्म? जानें पूरी प्रक्रिया](https://www.amarujala.com/jobs/mppsc-sse-2027-notification-out-apply-online-for-361-posts-check-eligibility-and-exam-date-2026-12-25)
+*Amar Ujala National* - Dec 26, 12:29 IST (iso: 2026-12-26T06:59:37+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/361-patha-ka-bharata-ka-le-aaja-sa-aavathana-shara_31c1b7844fe66607e470c8d8b41ddb50.jpeg?w=1200&dpr=1.0 -->
 
-एएआई ने स्पाइसजेट पर नियामक कार्रवाई की है। गोरखपुर में भाजपा की जन आशीर्वाद यात्रा आज शुरू होगी। देवभूमि क्षेत्र में मौसम विभाग ने चेतावनी जारी की है। सुर्खियां: स्पाइसजेट पर एएआई का शिकंजा; आज गोरखपुर में भाजपा की जन आशीर्वाद यात्रा; देवभूमि में मौसम का अलर्ट।
+मध्य प्रदेश लोक सेवा आयोग ने राज्य सेवा परीक्षा 2027 के लिए 361 पदों पर आवेदन आमंत्रित किए हैं। उम्मीदवार अब आधिकारिक नोटिफिकेशन के अनुसार ऑनलाइन आवेदन प्रक्रिया शुरू कर सकते हैं। मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने राज्य सेवा परीक्षा 2027 का नोटिफिकेशन जारी कर दिया है। इस भर्ती के जरिए 361 पदों को भरा जाएगा। 361 पदों पर भर्ती के लिए आज से आवेदन शुरू, कौन भर सकता है फॉर्म?
 
-### [वीर बाल दिवस पर 22 बच्चों को मिलेगा सम्मान; मुख्य सचिवों के सम्मेलन की अध्यक्षता करेंगे पीएम मोदी](https://www.amarujala.com/india-news/26-december-2026-major-event-2026-12-25)
-*Amar Ujala Breaking* - Dec 26, 06:04 IST (iso: 2026-12-26T00:34:35+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/aaja-ka-thana_da85c45cc9f424af911d2e9d6de4acbd.gif?w=1200&dpr=1.0 -->
+### [दुनिया शेख हसीना की बांग्‍लादेश वापसी में व्‍यस्‍त, उधर पाकिस्‍तान में मचा कोहराम, बलूचिस्‍तान में](https://hindi.news18.com/world/pakistan-bla-19-attacks-across-balochistan-35-pakistani-personnel-killed-asim-munir-become-mute-field-marshall-11086381.html)
+*News18 Hindi (World)* - Dec 26, 12:29 IST (iso: 2026-12-26T06:59:06+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/BLA-Attack-2026-12-cf6b97002bda06f64e7b700f7b8c4feb-1200x800.jpg -->
 
-प्रधानमंत्री मोदी मुख्य सचिवों के सम्मेलन की अध्यक्षता करेंगे। वीर बाल दिवस पर 22 बच्चों को सम्मानित किया जाएगा। यह कार्यक्रम 26 दिसंबर को आयोजित होगा। 26 december 2026 major event- आज के दिन: वीर बाल दिवस पर 22 बच्चों को मिलेगा सम्मान; मुख्य सचिवों के सम्मेलन की अध्यक्षता करेंगे पीएम मोदी।
+बलूच लिबरेशन आर्मी ने पाकिस्तान के बलूचिस्तान में 19 हमलों का दावा किया है। संगठन का कहना है कि इन हमलों में कम से कम 35 पाकिस्तानी सैनिकों की मौत हुई है। BLA Attack in Balochistan: बलूच लिब्रेशन आर्मी ने पाकिस्‍तान में एक बार फिर से कहर बरपाया है. बीएलए का दावा है कि बलूचिस्‍तान में उसके लड़ाकों ने 19 हमले कर कम से कम 35 पाकिस्‍तानी सैनिकों को मारने का दावा किया है.
 
-### [प्राकृतिक खेती की राह में शुरुआती उपज घटने का जोखिम, किसानों ने सब्सिडी और क्या रखी मांग?](https://www.amarujala.com/india-news/the-risk-of-an-initial-drop-in-yield-during-transition-to-natural-farming-what-are-demands-of-farmers-2026-12-26)
-*Amar Ujala National* - Dec 26, 06:00 IST (iso: 2026-12-26T00:30:45+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/4cplus/2024/07/25/parakataka-taraka-sa-khata-karata-kasana-savatha_1cdeffbedf110c5f1acb53cf51f6846b.jpeg?w=1200&dpr=1.0 -->
+### [एक कुर्सी, तीन सीएमओ! सीहोर नगर पालिका में प्रशासनिक घमासान, सोमवार को खुलेंगे कई राज](https://www.amarujala.com/madhya-pradesh/sehore/sehore-news-sehore-municipality-faces-cmos-clash-three-officers-one-chair-confusion-over-who-will-lead-sehore-news-c-1-1-noi1381-5073642-2026-12-26)
+*Amar Ujala Breaking* - Dec 26, 11:52 IST (iso: 2026-12-26T06:22:54+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/4cplus/2026/12/26/saemao-ka-karasa-para-tana-thavathara-haiikarata-ka-rahata-shasana-ka-aathasha-oura-napa-ma-parashasanaka-ghamasana_ea6f907fd0c7c72552dc95aad08373bd.jpeg?w=1200&dpr=1.0 -->
 
-प्राकृतिक खेती में बदलाव के दौरान उपज घटने का जोखिम है। किसानों ने सब्सिडी और अन्य मांगें रखी हैं। शुरुआती कठिनाइयों का समाधान आवश्यक है। - खेत-खलिहान: प्राकृतिक खेती की राह में शुरुआती उपज घटने का जोखिम, किसानों ने सब्सिडी और क्या रखी मांग?
+सीहोर नगर पालिका में सीएमओ पद को लेकर तीन अधिकारियों के बीच संघर्ष चल रहा है। धीरज शर्मा, सुधीर कुमार सिंह और अशफाक खान सभी पद के दावेदार हैं। सोमवार को स्थिति स्पष्ट होगी। सीहोर नगर पालिका में सीएमओ की कुर्सी को लेकर प्रशासनिक घमासान छिड़ गया है। तबादले के बाद धीरज शर्मा ने कार्यभार संभाला, जबकि सुधीर कुमार सिंह हाईकोर्ट से अंतरिम राहत लेकर लौटे हैं।
 
-### [मेडिकल रिपोर्ट में घायल और पिता का नाम गलत, जांच में लापरवाही पर शीर्ष कोर्ट सख्त; क्या की टिपप्णी?](https://www.amarujala.com/india-news/incorrect-names-of-injured-and-their-father-in-medical-report-supreme-court-takes-a-stern-view-of-negligence-2026-12-26)
-*Amar Ujala National* - Dec 26, 05:42 IST (iso: 2026-12-26T00:12:06+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/incorrect-names-of-injured-and-their-father-in-medical-report-supreme-court-takes-a-stern-view-of-n_bab379abd13217888ca3d3ba905ed208.jpeg?w=1200&dpr=1.0 -->
+### [चाय गिरी तो हैवान बने युवक, कार की खिड़की में फंसाकर शख्स को घसीटा, आरोप- थाने में मिला वीआईपी](https://www.amarujala.com/madhya-pradesh/bhopal/bhopal-men-turn-savage-over-spilled-tea-drag-victim-by-trapping-him-in-car-window-2026-12-26)
+*Amar Ujala Breaking* - Dec 26, 10:53 IST (iso: 2026-12-26T05:23:27+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/sakataka_3d4ee8ec5ed9a85dcc8237995252fa28.jpeg?w=1200&dpr=1.0 -->
 
-मेडिकल रिपोर्ट में घायल और उनके पिता का नाम गलत होने पर शीर्ष अदालत ने सख्त रुख अपनाया। जांच में हुई लापरवाही पर कोर्ट ने नाराजगी जताई। इस घटना पर अदालत ने अपनी टिप्पणी भी दी है। मेडिकल रिपोर्ट में घायल और पिता का नाम गलत, जांच में लापरवाही पर शीर्ष कोर्ट सख्त; क्या की टिपप्णी?
+भोपाल में चाय गिरने के विवाद में युवकों ने तीन दोस्तों को पीटा। एक आरोपी को कार की खिड़की में फंसाकर चार किलोमीटर तक घसीटा गया। भोपाल में चाय गिरने के मामूली विवाद में युवकों ने तीन दोस्तों से मारपीट की। आरोप है कि एक युवक को कार की खिड़की में फंसाकर चार किलोमीटर तक घसीटा गया। पुलिस ने चार आरोपियों को पकड़ा, जबकि वीआईपी ट्रीटमेंट के आरोप भी लगे हैं।
 
-### [2026 में तकनीकी खामियों से 1.2 करोड़ बैंक ग्राहक प्रभावित: उड़ानें भी बाधित, दिसंबर में और बढ़ा संकट](https://www.amarujala.com/business/business-diary/2026-tech-glitches-hit-banking-and-aviation-affecting-12-million-customers-and-51-000-passengers-2026-12-26)
-*Amar Ujala National* - Dec 26, 05:35 IST (iso: 2026-12-26T00:05:35+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/19/flight_08c701483c5c8dc4204b6e558b7f2803.jpeg?w=1200&dpr=1.0 -->
+### [कानूनी मुसीबत में फंसी शाहरुख खान की 'किंग' फिल्म: निर्माताओं को भेजा गया नोटिस, किस सीन पर जताई गई](https://www.amarujala.com/entertainment/shah-rukh-khan-film-king-faces-legal-notice-over-depiction-of-women-dressed-as-maa-durga-in-fight-sequence-2026-12-26)
+*Amar Ujala Breaking* - Dec 26, 10:14 IST (iso: 2026-12-26T04:44:49+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/kaga_b3b60ea2fe96e1b190144aa446a2b28e.jpeg?w=1200&dpr=1.0 -->
 
-वर्ष 2026 में तकनीकी खामियों से 1.2 करोड़ बैंक ग्राहक प्रभावित हुए। उड़ानों में भी बाधाएं आईं। दिसंबर महीने में यह संकट और बढ़ गया है। 2026 में तकनीकी खामियों से 1.2 करोड़ बैंक ग्राहक प्रभावित: उड़ानें भी बाधित, दिसंबर में और बढ़ा संकट।
+शाहरुख खान की फिल्म 'किंग' के निर्माताओं को कानूनी नोटिस भेजा गया है। फिल्म के एक सीन को हटाने की मांग की गई है। Film King Faces Legal Notice: शाहरुख खान अभिनीत फिल्म 'किंग' रिलीज के बाद कानूनी मुसीबत में घिर गई है। फिल्म के एक सीन पर आपत्ति जताई गई है और इसे हटाए जाने की मांग की गई है।
 
-### [स्पाइसजेट बंद होने के कगार पर: अब एयरपोर्ट ऑफिस भी करना होगा खाली, बकाया नहीं चुकाने पर एयरलाइन पर](https://www.amarujala.com/business/business-diary/spicejet-on-brink-of-collapse-now-faces-eviction-from-airport-offices-aai-tough-stance-over-unpaid-dues-2026-12-26)
-*Amar Ujala National* - Dec 26, 05:28 IST (iso: 2026-12-25T23:58:21+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/spicejet-on-brink-of-collapse_870247650065362d76bb96f80431bd52.jpeg?w=1200&dpr=1.0 -->
+---
 
-स्पाइसजेट के बंद होने का खतरा बढ़ गया है। एयरपोर्ट ऑफिस खाली करने के लिए एएआई ने सख्त रुख अपनाया है। बकाया राशि चुकाने में असफलता पर यह कार्रवाई की गई है। स्पाइसजेट बंद होने के कगार पर: अब एयरपोर्ट ऑफिस भी करना होगा खाली, बकाया नहीं चुकाने पर एयरलाइन पर।
+## अमेरिका
 
-### [बैंक और सरकारी वेबसाइटों तक पर असर, राजस्थान में 160 से अधिक वेबसाइटें ठप](https://www.amarujala.com/india-news/rising-threat-of-cyberattacks-banks-and-govt-websites-affected-over-160-websites-in-rajasthan-taken-offline-2026-12-26)
-*Amar Ujala Breaking* - Dec 26, 05:06 IST (iso: 2026-12-25T23:36:20+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/rising-threat-of-cyberattacks-banks-and-govt-websites-affected-over-160-websites-in-rajasthan-take_c8c84e80d4a59041e6f23f94fa00f094.jpeg?w=1200&dpr=1.0 -->
+### [क्यूबा की ओर बढ़ता दिखा अमेरिकी युद्धपोत, ट्रंप प्रशासन की संभावित सैन्य कार्रवाई की अटकलों के बीच](https://www.patrika.com/world-news/us-warship-moves-towards-cuba-amid-military-action-discussions-21319893)
+*Patrika (World)* - Dec 26, 12:45 IST (iso: 2026-12-26T07:15:44+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Cuba-Military-Action.webp -->
 
-राजस्थान में साइबर हमलों के कारण 160 से अधिक सरकारी और बैंकिंग वेबसाइटें ऑफलाइन हो गईं। यह घटना स्थानीय सेवाओं पर सीधा असर डालती है। बैंक और सरकारी वेबसाइटों तक पर असर, राजस्थान में 160 से अधिक वेबसाइटें ठप।
+कैरेबियन सागर में अमेरिकी युद्धपोत क्यूबा की ओर बढ़ता दिखा। 24 दिसंबर को क्रूज जहाज से तस्वीरें ली गईं। ट्रंप प्रशासन की संभावित सैन्य कार्रवाई की अटकलों के बीच यह घटना हुई। US Warship: कैरेबियन सागर में एक बार फिर हलचल तेज हो गई है। ट्रंप प्रशासन और अमेरिकी रक्षा मुख्यालय के बीच क्यूबा के खिलाफ संभावित सैन्य कार्रवाई को लेकर चल रही अटकलों के बीच, अमेरिकी नौसेना का एक बड़ा युद्धपोत क्यूबा की ओर बढ़ता हुआ दिखाई दिया है।
 
-### [स्वाभिमान की लड़ाई लड़ रहीं 79 साल की दादी: बेघर की मदद को खोला पर्स तो गिरा टिश्यू पेपर; 18000](https://www.amarujala.com/world/79-year-old-woman-fined-18000-for-tissue-paper-falling-from-her-purse-while-helping-a-homeless-person-2026-12-26)
-*Amar Ujala World* - Dec 26, 04:08 IST (iso: 2026-12-25T22:38:35+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/07/23/purse_009dd0c2da00b2915d66572d8a24df36.jpeg?w=1200&dpr=1.0 -->
+### [क्रिसमस की रात वृद्धाश्रम में लगी भीषण आग, 14 लोगों की मौत-आठ घायल; राज्य में सात दिन का शोक घोषित](https://www.amarujala.com/world/brazil-retirement-home-fire-kills-several-many-injured-on-christmas-day-2026-12-26)
+*Amar Ujala Breaking* - Dec 26, 11:15 IST (iso: 2026-12-26T05:45:31+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/brajal-karasamasa-ka-rata-vathathhasharama-ma-lga-bhashhanae-aaga_86849710e4a39bce546f934d81e895d2.gif?w=1200&dpr=1.0 -->
 
-79 वर्षीय महिला को बेघर व्यक्ति की मदद के लिए पर्स खोलने पर 18,000 रुपये का जुर्माना लगाया गया। पर्स से टिश्यू पेपर गिरने पर यह कार्रवाई की गई। स्वाभिमान की लड़ाई लड़ रहीं 79 साल की दादी: बेघर की मदद को खोला पर्स तो गिरा टिश्यू पेपर; 18000 जुर्माना।
+ब्राजील में क्रिसमस की रात एक वृद्धाश्रम में भीषण आग लग गई। इस हादसे में 14 लोगों की मौत हो गई और आठ लोग घायल हुए। राज्य सरकार ने सात दिन का शोक घोषित किया है। क्रिसमस की रात वृद्धाश्रम में लगी भीषण आग, 14 लोगों की मौत-आठ घायल; राज्य में सात दिन का शोक घोषित।
 
-### [जम्मू-कश्मीर में बारिश और बर्फबारी के बीच शुक्रवार देर रात तीन की मौत, दो की हालत गंभीर](https://www.amarujala.com/jammu/three-dead-and-two-in-critical-condition-following-rain-and-snowfall-in-jammu-and-kashmir-late-friday-night-2026-12-26)
-*Amar Ujala Breaking* - Dec 26, 02:52 IST (iso: 2026-12-25T21:22:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/1_c4bbab058b3e42f2caaa213b040b38d3.jpeg?w=1200&dpr=1.0 -->
+### [तमिलनाडु में पुलिस को चकमा देकर भागा अमेरिकी कैदी पकड़ा गया: कोर्ट ले जाते समय हुआ था फरार, CCTV से](https://www.amarujala.com/india-news/american-national-lucifer-avery-lever-escapes-police-custody-in-tamil-nadu-2026-12-26)
+*Amar Ujala Breaking* - Dec 26, 11:07 IST (iso: 2026-12-26T05:37:10+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/amaraka-katha-pakaugdha-gaya_3f51213c9a68d3d20fa3992256707450.gif?w=1200&dpr=1.0 -->
 
-जम्मू-श्रीनगर राजमार्ग पर बनिहाल के चामलवास में बारिश और बर्फबारी के दौरान एक कार पत्थरों की चपेट में आई। इस हादसे में तीन लोगों की मौत हुई और दो की हालत गंभीर है। बारिश और भीषण बर्फबारी के बीच शुक्रवार देर रात करीब 2:00 बजे जम्मू-श्रीनगर राष्ट्रीय राजमार्ग पर बनिहाल के चामलवास इलाके में एक कार पहाड़ी से गिरे पत्थरों की चपेट में आ गई।
+तमिलनाडु में अमेरिकी नागरिक लूसिफर एवरी लेवर कोर्ट ले जाते समय पुलिस हिरासत से भाग गया। सीसीटीवी फुटेज के आधार पर पुलिस ने उसे पकड़ लिया। तमिलनाडु में पुलिस को चकमा देकर भागा अमेरिकी कैदी पकड़ा गया: कोर्ट ले जाते समय हुआ था फरार, CCTV से।
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### [होर्मुज स्ट्रेट में समुद्री सुरंगों से टकराकर 4 तेल टैंकरों में विस्फोट, IRGC ने शिपिंग कंपनियों को](https://www.patrika.com/world-news/iran-claims-four-oil-tankers-hit-naval-mines-strait-of-hormuz-21313217)
-*Patrika (World)* - Dec 26, 06:38 IST (iso: 2026-12-26T01:08:13+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/hormuz_1108b8.webp -->
+### [ईरान-अमेरिका में सीज़फायर पर नहीं चल रही गंभीर बातचीत, विदेश मंत्री अब्बास अराघची ने बताई सच्चाई](https://www.patrika.com/world-news/iran-fm-abbas-araghchi-says-no-serious-ceasefire-talks-underway-with-us-21317924)
+*Patrika (World)* - Dec 26, 12:39 IST (iso: 2026-12-26T07:09:14+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/araghchi_525724.webp -->
 
-ईरानी IRGC ने दावा किया कि होर्मुज में चार तेल टैंकरों में विस्फोट हुआ। जहाज समुद्री सुरंगों से टकराए। IRGC ने शिपिंग कंपनियों को चेतावनी दी है। Strait of Hormuz oil tankers explosion: ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (IRGC) ने दावा किया है कि शुक्रवार को स्ट्रेट ऑफ होर्मुज में समुद्री सुरंगों से टकराने के बाद दो और तेल टैंकरों में विस्फोट हो गया और आग लग गई।
+ईरान के विदेश मंत्री अब्बास अराघची ने कहा कि अमेरिका के साथ स्थायी सीज़फायर पर गंभीर बातचीत नहीं हो रही है। फरवरी में शुरू हुए संघर्ष के बाद अस्थायी रुकटूट टूट चुकी है। दोनों देशों के बीच हमले रुके हुए हैं, पर स्थायी समझौता नहीं बन पाया है। ईरान (Iran) और अमेरिका (United States of America) के बीच तनाव की स्थिति अभी भी खत्म नहीं हुई है।
+
+### [पाकिस्तान और बांग्लादेश से लौटते ही बदला मुइज्जू का मालदीव, क्रिसमस हराम, इजरायली बैन, फांसी चालू](https://hindi.news18.com/world/south-asia-maldives-president-mohamed-muizzu-permanent-ban-israeli-passport-holders-christmas-celebrations-death-penalty-tourism-11086172.html)
+*News18 Hindi (World)* - Dec 26, 11:43 IST (iso: 2026-12-26T06:13:32+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/muizzu-2026-12-b086a7a27f10d3f2b9945c9e279ec7a9-1200x800.jpg -->
+
+मालदीव के राष्ट्रपति मोहम्मद मुइज्जू ने इजरायली नागरिकों के प्रवेश पर स्थायी प्रतिबंध लगाने के विधेयक को मंजूरी दी। साथ ही क्रिसमस पर पाबंदी और गंभीर अपराधों में फांसी की सजा लागू करने का कानून पारित हुआ। मालदीव के राष्ट्रपति मोहम्मद मुइज्जू ने इजरायली पासपोर्ट धारकों की एंट्री पर स्थायी रोक लगाने वाले कानून को मंजूरी दी है. इसके साथ ही क्रिसमस समारोहों पर पाबंदी और गंभीर अपराधों में मौत की सजा लागू करने से जुड़ा कानून भी चर्चा में है.
+
+---
+
+## वैश्विक / बहुपक्षीय
+
+### [आठ मजदूरों की मौत, 15 के फंसे होने की आशंका; राहुल बोले- आखिर किसे बचा रही सरकार?](https://www.amarujala.com/india-news/explosion-meghalaya-coal-mine-eight-workers-dead-rahul-gandhi-asks-who-exactly-is-government-trying-to-protect-2026-12-26)
+*Amar Ujala Breaking* - Dec 26, 12:27 IST (iso: 2026-12-26T06:57:42+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/maghalya-ma-avathha-khathana-ma-thhamaka_7e747824042caff07543a9422304be3d.gif?w=1200&dpr=1.0 -->
+
+मेघालय की कोयला खदान में हुए धमाके में आठ मजदूरों की मौत हो गई है। 15 अन्य मजदूरों के फंसे होने की आशंका है। राहुल गांधी ने सरकार से सुरक्षा प्रोटोकॉल के बारे में सवाल पूछे। आठ मजदूरों की मौत, 15 के फंसे होने की आशंका; राहुल बोले- आखिर किसे बचा रही सरकार?
+
+### [खेल जगत में रहा विदाई का साल, इन सितारों ने अंतरराष्ट्रीय करियर को दिया विराम; बड़े नाम शामिल](https://www.amarujala.com/photo-gallery/cricket/cricket-news/year-ender-2026-a-year-of-farewells-in-sports-these-stars-have-brought-their-international-careers-to-an-end-2026-12-26)
+*Amar Ujala Breaking* - Dec 26, 11:19 IST (iso: 2026-12-26T05:49:31+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/year-ender-2026_f31da6bbf4db84b05e5609becd383354.jpeg?w=1200&dpr=1.0 -->
+
+वर्ष 2026 को खेल जगत में विदाई का साल माना जा रहा है। क्रिकेट और फुटबॉल के कई प्रमुख खिलाड़ियों ने इस वर्ष अपने अंतरराष्ट्रीय करियर को विराम दिया है। साल 2026 खत्म होने में अब चंद दिन ही रह गए हैं। यह साल खेल जगत के लिए काफी व्यस्त रहा, लेकिन इस साल को विदाई के साल के रूप में भी देखा जाएगा।
 
 ---
 
 ## यूरोप और रूस
 
-### [लाभार्थियों की सूची में आपका नाम है या नहीं? चेक करने का सिर्फ यही तरीका](https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-check-list-your-name-status-for-10k-rupees-2026-12-26)
-*Amar Ujala Breaking* - Dec 26, 05:45 IST (iso: 2026-12-26T00:15:39+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/1_78e309a563c3d99436761b38bbd1d91e.jpeg?w=1200&dpr=1.0 -->
+### [मौत के साये से बुजुर्गों को निकाल रहे रोबोट; रूस के ड्रोन्स से बचकर कैसे ऑपरेशन चला रही यूक्रेनी](https://www.amarujala.com/world/ukraine-robots-rescuing-elderly-from-shadow-death-ukrainian-army-conducting-operations-evading-russian-drones-2026-12-26)
+*Amar Ujala Breaking* - Dec 26, 11:36 IST (iso: 2026-12-26T06:06:18+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/sakataka_56222cd30c20cba052af9b49fe4586f1.jpeg?w=1200&dpr=1.0 -->
 
-सीएम कमल योजना में लाभार्थियों की कोई अलग सूची जारी नहीं हुई है। आवेदक आधिकारिक पोर्टल पर स्थिति देखें विकल्प से जानकारी प्राप्त कर सकते हैं। आवेदन की स्थिति का अपडेट एसएमएस के जरिए भी भेजा जा रहा है। सीएम कमल योजना में लाभार्थियों की कोई अलग सूची जारी नहीं की गई है। आवेदक आधिकारिक पोर्टल पर 'स्थिति देखें' विकल्प के जरिए जानकारी ले सकते हैं, जबकि आवेदन की स्थिति का अपडेट एसएमएस से भी भेजा जा रहा है।
-
-### [रूस की Kh-101 मिसाइल में है ‘मेघनाद’ वाली सुपरपावर, डर के मारे यूरोप के चप्पे-चप्पे में बढ़ी](https://hindi.news18.com/world/europe-russia-kh-101-cruise-missile-why-its-radar-evading-stealth-power-has-put-finland-nato-europe-on-high-alert-11085185.html)
-*News18 Hindi (World)* - Dec 26, 05:01 IST (iso: 2026-12-25T23:31:03+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Russia-Kh-101-Cruise-Missile-2026-12-1ee57a93a6cb771de31a8a80004887de-1200x800.jpg -->
-
-फिनलैंड में रूसी ख-101 मिसाइल को गिराने के बाद यूरोप में अलर्ट बढ़ गया। नाटो पूर्वी मोर्चे पर एयर डिफेंस और निगरानी को और सख्त कर रहा है। 23 दिसंबर को फिनलैंड के आसमान में घुसी रूसी Kh-101 मिसाइल को गिराए जाने के बाद पूरे यूरोप में अलर्ट बढ़ गया है. ये मिसाइल जमीन और पेड़ों के बेहद करीब उड़कर रडार को चकमा देती है.
+यूक्रेन में सेना रूसी ड्रोन से बचने के लिए बुजुर्गों को रेस्क्यू करने में रोबोट का उपयोग कर रही है। यह तकनीक खतरनाक युद्ध क्षेत्रों में मानवीय हस्तक्षेप को कम करने के लिए अपनाई जा रही है। मौत के साये से बुजुर्गों को निकाल रहे रोबोट; रूस के ड्रोन्स से बचकर कैसे ऑपरेशन चला रही यूक्रेनी।
 
 ---
 

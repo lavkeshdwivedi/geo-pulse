@@ -1,6 +1,22 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 26, 2026 07:24 IST
+**Updated:** December 26, 2026 13:25 IST
+
+---
+
+## Americas
+
+### [U.S. warship spotted off Cuba as fears of military strike mount](https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece)
+*The Hindu (International)* - Dec 26, 10:45 IST (iso: 2026-12-26T05:15:53+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/ejbtig/article71858414.ece/alternates/LANDSCAPE_1200/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA.JPG -->
+
+A U. S. warship transited past the MS Volendam cruise ship off Cuba. Reuters confirmed the vessel's identity by matching its stern and deck against archival images. The sighting occurred as regional tensions escalated. Ship tracking data shows the U. S. vessel passed right along the MS Volendam ‌cruise ship, from which the footage was filmed. Reuters ‌confirmed ⁠the warship’s identity by matching its stern and deck ⁠with archival images.
+
+### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
+*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
+
+UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
 
 ---
 
@@ -11,6 +27,12 @@
 <!-- image: https://th-i.thgim.com/public/incoming/kh43hk/article71857142.ece/alternates/LANDSCAPE_1200/2026-12-23T193759Z_1167755996_RC2UDPAWXHLT_RTRMADP_3_BRAZIL-POLITICS.JPG -->
 
 Brazilian federal police arrested three suspects for plotting attacks on Brasília government buildings and the metro. The group coordinated via Telegram ahead of Lula's January 5, 2027 inauguration. Investigators described the cell as highly organized. Federal police and local law enforcement officials have arrested at least three individuals; suspects were ‘very well organised’ and had been planning the attacks on govt.
+
+### [Her three children were national ju-jitsu athletes – so this mother became one herself at 41 to](https://www.channelnewsasia.com/lifestyle/women/singapore-mum-ju-jitsu-national-athlete-6650191)
+*Channel News Asia* - Dec 26, 05:01 IST (iso: 2026-12-25T23:31:32+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--dKaa82SG--/c_crop,h_657,w_1169,x_1,y_30/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/09/luo-ling-ling-family-ju-jitsu-national-team.jpg?itok=DTwQ5uzX -->
+
+Luo Ling Ling, a Singaporean mother of four, began competing in ju-jitsu at 41. She started after a health scare and to support her injured son. She has since earned 20 national medals. Luo Ling Ling took up ju-jitsu after a health scare and introduced her children to the sport. When she could not accompany her injured son into the warm-up area at a competition, she decided to become more than a spectator.
 
 ### [Taiwan condemns China maritime drills, urges ships to disregard orders](https://www.thehindu.com/news/international/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders/article71857149.ece)
 *The Hindu (International)* - Dec 25, 22:37 IST (iso: 2026-12-25T17:07:29+00:00)
@@ -36,27 +58,15 @@ The University of Hong Kong faces scrutiny over its digital and cross-border gov
 
 Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. They discussed artificial intelligence collaboration. Xinhua offered AI-assisted fact-checking tools to Antara. This partnership raises questions about editorial independence and the influence of Chinese technology on Indonesian state media operations. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence.
 
-### [Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians](https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html)
-*Radio Free Europe / Liberty* - Dec 23, 16:07 IST (iso: 2026-12-23T10:37:31+00:00)
-<!-- image: https://gdb.rferl.org/1695b93d-593a-40de-436f-08de3c92853e_cx0_cy4_cw0_w1200_h630.jpg -->
-
-Pakistani air strikes killed twelve civilians, including women and children, in Afghanistan's border region overnight. Taliban authorities confirmed the deaths. Islamabad claims the area hosts militants targeting Pakistan's northwestern region. The strikes intensified cross-border hostilities between the two nations. Taliban authorities say an overnight Pakistani air strike killed 12 civilians, including women and children, in Afghanistan's border region, an area that Islamabad says is being used by anti-Pakistan militants for attacks in Pakistan's northwestern region.
-
 ---
 
 ## Europe & Russia
 
 ### [Blasts Rock Kyiv As Truce Ends, While Finland Reports New Suspected Russian Airspace Violation](https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html)
 *Radio Free Europe / Liberty* - Dec 26, 04:37 IST (iso: 2026-12-25T23:07:13+00:00)
-<!-- image: https://gdb.rferl.org/f6351b15-2c95-4f66-a724-eb1869db59db_w1200_h630.jpg -->
+<!-- image: https://gdb.rferl.org/4b298958-7f82-414d-5057-08df5c40c93a_cx0_cy10_cw0_w1200_h630.jpg -->
 
 Explosions struck Kyiv on December 26 after the Christmas truce between Ukraine and Russia expired. The two-day pause in hostilities ended, bringing renewed attacks to the capital. Simultaneously, Finland reported a new suspected violation of its airspace by Russian aircraft. This incident occurred as tensions rose between the new NATO member and its neighbor. Both developments marked a sharp return to conflict and diplomatic friction.
-
-### [Making Christmas miracles possible in Ukraine’s frontline communities](https://news.un.org/feed/view/en/story/2026/12/1169063)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image770x420cropped.jpg -->
-
-Five children in Mala Shesternia, Kherson region, wrote letters to Saint Nicholas. They requested toys and an end to the war. The village sits near the active frontline. The children asked for safety from the ongoing conflict that has displaced many families in the area. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.
 
 ### [Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees](https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html)
 *Radio Free Europe / Liberty* - Dec 24, 13:49 IST (iso: 2026-12-24T08:19:15+00:00)
@@ -116,17 +126,17 @@ Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The
 
 Israeli Prime Minister Eisenkot called Senate Democrats Schumer and Jeffries to discuss relations. He affirmed his commitment to Trump's Gaza plan. The proposal requires Hamas disarmament, Israeli troop withdrawal, and territorial reconstruction. Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' "longstanding support for Israel" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt.
 
-### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
-
-The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
-
 ### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
 *UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
 
 Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
+
+### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
+
+The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
 
 ### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
 *Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
@@ -140,27 +150,17 @@ A UAE royal family member sold his stake in World Liberty Financial. This follow
 
 The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
 
+### [A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
+*The Guardian* - Dec 23, 11:30 IST (iso: 2026-12-23T06:00:25+00:00)
+<!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
+
+A reactivated fault in Botswana is cracking a 3.7 billion-year-old continental core. The discovery challenges existing models of plate tectonics. It offers geologists a rare view into how ancient continental rifts form. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
+
 ### [UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response](https://news.un.org/feed/view/en/story/2026/12/1169058)
 *UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg -->
 
 The United Nations and partners reached 95 million people with life-saving support in 2026 despite deep budget cuts. Relief chief Tom Fletcher credited coordination and local partners for the result. Yemen displacement could double, while the DR Congo Ebola response continues under strain. The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.
-
----
-
-## Americas
-
-### [Santiago governor says Anglo American should lose mining licence over toxic chemical spill](https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill)
-*The Guardian* - Dec 23, 21:07 IST (iso: 2026-12-23T15:37:13+00:00)
-<!-- image: https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=e17859165f4e28f2de4d992afd302b8f -->
-
-Santiago governor Claudio Orrego demanded Anglo American lose its mining licence after a toxic spill contaminated the Mapocho River. He called it the capital's worst water disaster. Residents expressed sadness over the pollution. Orrego stated nobody believes the company's explanations regarding the incident. Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the worst water contamination disaster in the history of the capital”. Claudio Orrego said the people of his city felt “sadness.
-
-### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
-
-UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
 
 ---
 
