@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-27T16:43:52.404062+00:00",
-  "article_count": 48,
-  "total_unique_count": 263,
+  "generated_at": "2026-12-27T21:10:58.235220+00:00",
+  "article_count": 45,
+  "total_unique_count": 262,
   "digest": {
-    "en": "Iraq names new military commanders as tensions with Iran-backed militias escalate. Simultaneously, Indonesia weighs letting Chinese AI fact-check its domestic news. These moves highlight shifting security and information control in the region.",
-    "hi": "शेख हसीना कोलकाता में उतरीं और कैमरून के कॉन्सर्ट में 11 लोग दब गए। तुर्की के ड्रोन ने चीनी रडार उड़ा दिया, जिससे रूस और अमेरिका की टेंशन बढ़ी।"
+    "en": "A police officer died in Bangladesh hours before Sheikh Hasina’s planned return. Iraq simultaneously appointed new military commanders to manage friction with Iran-backed militias. These moves signal a tightening of security perimeters across two distinct regions.",
+    "hi": "रूस ने यूरोप के साथ संबंध पूरी तरह बहाल करने की इच्छा जताई, वॉशिंगटन में ट्रम्प के साथ हुई बातचीत से सकारात्मक परिणामों की उम्मीद है। EU के कई प्रमुख राजनयिक अभी भी सुरक्षा और ऊर्जा मुद्दों पर शर्तें रख रहे हैं, जिससे पुनर्संयोजन की गति पर सवाल उठते हैं।"
   },
   "articles": [
+    {
+      "title": "Police officer shot dead in Bangladesh ahead of Hasina’s planned return",
+      "url": "https://www.thehindu.com/news/international/police-officer-shot-dead-in-bangladesh-ahead-of-hasinas-planned-return/article71862933.ece",
+      "source": "The Hindu (International)",
+      "sources": [],
+      "published_at": "2026-12-27T18:39:39+00:00",
+      "image_url": "https://th-i.thgim.com/public/incoming/d6agpn/article71862950.ece/alternates/LANDSCAPE_1200/2026-12-27T131045Z_963872787_RC2AGPAVRUPJ_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG",
+      "summary": "Sub-Inspector Babla Das was shot dead in southwestern Jashore, Bangladesh, as police clashed with unidentified activists. At least five others were injured when the attackers opened fire and hurled crude bombs near the Benapole land border. The violence erupted around 6 p. m. on the day of Sheikh Hasina’s planned return to the country. The incident underscores the security risks facing law enforcement in the region.",
+      "region": "Asia-Pacific",
+      "language": "en",
+      "translations": {}
+    },
     {
       "title": "Singaporean woman among two motorcyclists killed in accident along expressway in Johor",
       "url": "https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381",
@@ -26,7 +38,7 @@
       "sources": [],
       "published_at": "2026-12-27T16:01:33+00:00",
       "image_url": "https://th-i.thgim.com/public/incoming/sz4ybq/article71862686.ece/alternates/LANDSCAPE_1200/2026-12-27T153111Z_2014467253_RC2FGPA0GFDX_RTRMADP_3_IRAQ-SECURITY.JPG",
-      "summary": "Iraq appointed new military commanders after raising security readiness to its highest level. The move followed threats from an Iran-backed militia against Prime Minister Zaidi’s business partners. The group also warned residents near the U. S. embassy in Baghdad to relocate. The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U. S.",
+      "summary": "Iraq appointed new military commanders after raising security readiness to its highest level. The move followed threats from an Iran-backed militia against Prime Minister Zaidi’s business partners. The group also warned residents near the U. S. embassy in Baghdad to relocate. The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.",
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
@@ -40,18 +52,6 @@
       "image_url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
       "summary": "Nigerian President Bola Tinubu faces re-election challenges due to rising living costs, security issues, and power cuts. A police officer in Rivers state recently sought a ride to charge torches, highlighting infrastructure failures. These economic hardships are driving voter frustration against the current administration. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.",
       "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-      "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
-      "source": "The Hindu (International)",
-      "sources": [],
-      "published_at": "2026-12-27T06:14:17+00:00",
-      "image_url": "https://th-i.thgim.com/public/news/national/wr2ech/article71861417.ece/alternates/LANDSCAPE_1200/iStock-1006549630%203.jpg",
-      "summary": "A fire in Iwanai, Hokkaido, destroyed five buildings and damaged another. Two people died and three remain missing. Emergency callers reported six individuals trapped inside the burning structures. Local fire departments are currently managing the scene. The fire in a residential area of Iwanai, on the northwestern coast of Hokkaido, burned down five buildings and damaged another, with an emergency caller reporting six people trapped inside, according to the local fire department.",
-      "region": "Asia-Pacific",
       "language": "en",
       "translations": {}
     },
@@ -140,30 +140,6 @@
       "translations": {}
     },
     {
-      "title": "Should Indonesia really let China’s AI fact-check its news?",
-      "url": "https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/",
-      "source": "Asia Times",
-      "sources": [],
-      "published_at": "2026-12-24T04:33:28+00:00",
-      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg",
-      "summary": "Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. They discussed artificial intelligence collaboration. Xinhua offered AI-assisted fact-checking tools to Antara. This partnership raises questions about editorial independence and the influence of Chinese technology on Indonesian state media operations. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence.",
-      "region": "Asia-Pacific",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "UAE royalty exits Trump crypto firm as probes and scrutiny loom",
-      "url": "https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/",
-      "source": "Asia Times",
-      "sources": [],
-      "published_at": "2026-12-24T03:16:41+00:00",
-      "image_url": "https://asiatimes.com/wp-content/uploads/2026/12/Sheikh-Tahnoon-bin-Zayed-Al-Nahyan-and-Donald-Trump-White-House-UAE.jpg",
-      "summary": "A UAE royal family member sold his stake in World Liberty Financial. This followed a ProPublica report showing the firm functioned as a personal payment account for the Trump family. The exit occurred hours after the investigation revealed the company's financial structure. A member of the United Arab Emirates (UAE) royal family has dumped his stake in President Donald Trump’s cryptocurrency venture, hours after ProPublica revealed that the firm served “almost like a Venmo account” for the president and his family.",
-      "region": "Middle East & Africa",
-      "language": "en",
-      "translations": {}
-    },
-    {
       "title": "Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
       "source": "UN News",
@@ -184,18 +160,6 @@
       "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg",
       "summary": "UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
       "region": "Americas",
-      "language": "en",
-      "translations": {}
-    },
-    {
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "source": "UN News",
-      "sources": [],
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
-      "summary": "The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
-      "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
     },
@@ -282,6 +246,222 @@
       "region": "Middle East & Africa",
       "language": "en",
       "translations": {}
+    },
+    {
+      "title": "यूरोप से संबंध पूरी तरह बहाल करने को तैयार रूस, ट्रंप के साथ बातचीत से अच्छे नतीजों की उम्मीद",
+      "url": "https://www.amarujala.com/world/putin-says-russia-ready-to-fully-restore-ties-with-europe-hopes-for-ukraine-peace-2026-12-28",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-28T07:10:45+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/28/valthamara-patana_838b0a9e4cbc28050a0ab59498661f54.jpeg?w=1200&dpr=1.0",
+      "summary": "पुतिन ने कहा कि रूस यूरोप के साथ संबंधों को पूरी तरह बहाल करने के लिए तैयार है। उन्होंने ट्रंप के साथ चल रही बातचीत से सकारात्मक नतीजों की उम्मीद जताई है। पुतिन बोले: यूरोप से संबंध पूरी तरह बहाल करने को तैयार रूस, ट्रंप के साथ बातचीत से अच्छे नतीजों की उम्मीद।",
+      "region": "Europe & Russia",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "यूरोप से संबंध पूरी तरह बहाल करने को तैयार रूस, ट्रंप के साथ बातचीत से अच्छे नतीजों की उम्मीद",
+          "summary": "पुतिन ने कहा कि रूस यूरोप के साथ संबंधों को पूरी तरह बहाल करने के लिए तैयार है। उन्होंने ट्रंप के साथ चल रही बातचीत से सकारात्मक नतीजों की उम्मीद जताई है। पुतिन बोले: यूरोप से संबंध पूरी तरह बहाल करने को तैयार रूस, ट्रंप के साथ बातचीत से अच्छे नतीजों की उम्मीद।",
+          "region": "यूरोप और रूस"
+        }
+      }
+    },
+    {
+      "title": "किरेन रिजिजू की कांग्रेस को चुनौती: जनजातीय मुद्दों पर आज लोकसभा में होगी बहस; क्या है सरकार की",
+      "url": "https://www.amarujala.com/india-news/rijiju-says-congress-s-anti-tribal-policies-will-be-exposed-modi-govt-s-work-explained-in-lok-sabha-debate-2026-12-28",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-28T07:04:25+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/28/karana-rajaja-katharaya-matara_21c06c79a063d150753050d8aa95f7bb.jpeg?w=1200&dpr=1.0",
+      "summary": "किरेन रिजिजू ने कांग्रेस को जनजातीय मुद्दों पर लोकसभा में बहस के लिए चुनौती दी है। सरकार की तैयारी और प्रतिक्रिया का इंतजार किया जा रहा है। किरेन रिजिजू की कांग्रेस को चुनौती: जनजातीय मुद्दों पर आज लोकसभा में होगी बहस; क्या है सरकार की तैयारी?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "किरेन रिजिजू की कांग्रेस को चुनौती: जनजातीय मुद्दों पर आज लोकसभा में होगी बहस; क्या है सरकार की",
+          "summary": "किरेन रिजिजू ने कांग्रेस को जनजातीय मुद्दों पर लोकसभा में बहस के लिए चुनौती दी है। सरकार की तैयारी और प्रतिक्रिया का इंतजार किया जा रहा है। किरेन रिजिजू की कांग्रेस को चुनौती: जनजातीय मुद्दों पर आज लोकसभा में होगी बहस; क्या है सरकार की तैयारी?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "श्रीनगर एयरपोर्ट से आज संचालित होने वाली 18 उड़ानें रद्द, प्रशासन की यात्रियों को सलाह; सहयोग की",
+      "url": "https://www.amarujala.com/jammu-and-kashmir/srinagar/18-flights-scheduled-to-operate-from-srinagar-airport-today-have-been-cancelled-2026-12-28",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-28T06:57:52+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/28/1_838cfff13929d2ebfff6f095bb506b8d.jpeg?w=1200&dpr=1.0",
+      "summary": "28 दिसंबर 2026 को श्रीनगर हवाई अड्डे से 18 उड़ानें रद्द कर दी गईं। भारी बर्फबारी और खराब मौसम के कारण प्रशासन ने यात्रियों को सावधानी बरतने की सलाह दी है। घाटी में जारी खराब मौसम और भारी बर्फबारी के मद्देनजर 28 दिसंबर 2026 को श्रीनगर अंतरराष्ट्रीय हवाई अड्डे से आने-जाने वाली कई उड़ानें रद्द कर दी गई हैं। श्रीनगर एयरपोर्ट से आज संचालित होने वाली 18 उड़ानें रद्द, प्रशासन की यात्रियों को सलाह; सहयोग की।",
+      "region": "Global / Multilateral",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "श्रीनगर एयरपोर्ट से आज संचालित होने वाली 18 उड़ानें रद्द, प्रशासन की यात्रियों को सलाह; सहयोग की",
+          "summary": "28 दिसंबर 2026 को श्रीनगर हवाई अड्डे से 18 उड़ानें रद्द कर दी गईं। भारी बर्फबारी और खराब मौसम के कारण प्रशासन ने यात्रियों को सावधानी बरतने की सलाह दी है। घाटी में जारी खराब मौसम और भारी बर्फबारी के मद्देनजर 28 दिसंबर 2026 को श्रीनगर अंतरराष्ट्रीय हवाई अड्डे से आने-जाने वाली कई उड़ानें रद्द कर दी गई हैं। श्रीनगर एयरपोर्ट से आज संचालित होने वाली 18 उड़ानें रद्द, प्रशासन की यात्रियों को सलाह; सहयोग की।",
+          "region": "वैश्विक / बहुपक्षीय"
+        }
+      }
+    },
+    {
+      "title": "पूर्वी-पश्चिमी यूपी में आज गिर सकते हैं ओले, भीषण ठंड और कोहरे का अनुमान; तेजी से गिरेगा तापमान",
+      "url": "https://www.amarujala.com/lucknow/weather-update-hail-may-fall-in-eastern-and-western-up-on-monday-temperatures-to-drop-by-7-8-degrees-2026-12-27",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-28T06:30:56+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/27/weather_719990006261e1d62e42dfcf4027094c.jpeg?w=1200&dpr=1.0",
+      "summary": "सोमवार और मंगलवार को उत्तर प्रदेश के पूर्वी और पश्चिमी हिस्सों में बारिश के आसार हैं। पश्चिम में तेज और पूर्व में मध्यम बारिश होने का अनुमान है। उत्तर प्रदेश में सोमवार से मौसम बदल सकता है। सोमवार और मंगलवार को पूर्वी व पश्चिमी यूपी में बारिश के आसार हैं। पश्चिमी इलाकों में तेज तो पूर्वी इलाकों में मध्यम बारिश हो सकती है।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पूर्वी-पश्चिमी यूपी में आज गिर सकते हैं ओले, भीषण ठंड और कोहरे का अनुमान; तेजी से गिरेगा तापमान",
+          "summary": "सोमवार और मंगलवार को उत्तर प्रदेश के पूर्वी और पश्चिमी हिस्सों में बारिश के आसार हैं। पश्चिम में तेज और पूर्व में मध्यम बारिश होने का अनुमान है। उत्तर प्रदेश में सोमवार से मौसम बदल सकता है। सोमवार और मंगलवार को पूर्वी व पश्चिमी यूपी में बारिश के आसार हैं। पश्चिमी इलाकों में तेज तो पूर्वी इलाकों में मध्यम बारिश हो सकती है।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "मध्यस्थता को आगे आए कैरेबियाई देश, जानें क्या है कैरिकॉम और संगठन ने क्या रखी पेशकश",
+      "url": "https://www.amarujala.com/world/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate-news-in-hindi-2026-12-28",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-28T06:30:51+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/28/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate_3a5f10872ab7610e14195773d84b8dc9.jpeg?w=1200&dpr=1.0",
+      "summary": "अमेरिका और क्यूबा के बीच बढ़ते तनाव के बीच कैरेबियाई देशों ने मध्यस्थता की पेशकश की है। कैरिकॉम संगठन ने दोनों पक्षों के बीच बातचीत शुरू करने का सुझाव दिया है। मध्यस्थता को आगे आए कैरेबियाई देश, जानें क्या है कैरिकॉम और संगठन ने क्या रखी पेशकश।",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "मध्यस्थता को आगे आए कैरेबियाई देश, जानें क्या है कैरिकॉम और संगठन ने क्या रखी पेशकश",
+          "summary": "अमेरिका और क्यूबा के बीच बढ़ते तनाव के बीच कैरेबियाई देशों ने मध्यस्थता की पेशकश की है। कैरिकॉम संगठन ने दोनों पक्षों के बीच बातचीत शुरू करने का सुझाव दिया है। मध्यस्थता को आगे आए कैरेबियाई देश, जानें क्या है कैरिकॉम और संगठन ने क्या रखी पेशकश।",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "बैंक से 92.54 करोड़ की ठगी: दूसरे के नाम पर खाते चला रहा था दंपती; बंगलूरू की कंपनी से क्या है",
+      "url": "https://www.amarujala.com/india-news/bom-cyber-fraud-cryptocurrency-transactions-mule-accounts-bengaluru-firm-link-under-investigation-2026-12-28",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-27T21:02:46+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/20/bka-oifa-maharashhatara_040c54b05aa99ff012d9c2c102bc707c.jpeg?w=1200&dpr=1.0",
+      "summary": "बंगलुरु स्थित कंपनी से जुड़े दंपति ने दूसरे के नाम पर खाते चलाकर बैंक से 92.54 करोड़ रुपये की ठगी की। पुलिस ने दोनों को गिरफ्तार कर लिया है। बैंक से 92.54 करोड़ की ठगी: दूसरे के नाम पर खाते चला रहा था दंपती; बंगलूरू की कंपनी से क्या है कनेक्शन?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "बैंक से 92.54 करोड़ की ठगी: दूसरे के नाम पर खाते चला रहा था दंपती; बंगलूरू की कंपनी से क्या है",
+          "summary": "बंगलुरु स्थित कंपनी से जुड़े दंपति ने दूसरे के नाम पर खाते चलाकर बैंक से 92.54 करोड़ रुपये की ठगी की। पुलिस ने दोनों को गिरफ्तार कर लिया है। बैंक से 92.54 करोड़ की ठगी: दूसरे के नाम पर खाते चला रहा था दंपती; बंगलूरू की कंपनी से क्या है कनेक्शन?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "'बेरहमी से की गई हत्या न्याय नहीं हो सकती': रुबेल के एनकाउंटर पर राहुल गांधी ने उठाए सवाल, जानें",
+      "url": "https://www.amarujala.com/india-news/murder-in-cold-blood-is-not-justice-rahul-gandhi-on-truck-driver-s-death-in-bengal-police-firing-2026-12-28",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-27T20:40:06+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2026/12/28/murder-in-cold-blood-is-not-justice-rahul-on-truck-drivers-death-in-bengal-police-firing_a617bf75b283eaecf4c849570c783c2c.jpeg?w=1200&dpr=1.0",
+      "summary": "राहुल गांधी ने बंगाल पुलिस के फायरिंग में ट्रक चालक रुबेल की मौत को बेरहमी भरी हत्या करार दिया। उन्होंने न्याय की मांग की और घटना पर सवाल उठाए। 'बेरहमी से की गई हत्या न्याय नहीं हो सकती': रुबेल के एनकाउंटर पर राहुल गांधी ने उठाए सवाल, जानें।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "'बेरहमी से की गई हत्या न्याय नहीं हो सकती': रुबेल के एनकाउंटर पर राहुल गांधी ने उठाए सवाल, जानें",
+          "summary": "राहुल गांधी ने बंगाल पुलिस के फायरिंग में ट्रक चालक रुबेल की मौत को बेरहमी भरी हत्या करार दिया। उन्होंने न्याय की मांग की और घटना पर सवाल उठाए। 'बेरहमी से की गई हत्या न्याय नहीं हो सकती': रुबेल के एनकाउंटर पर राहुल गांधी ने उठाए सवाल, जानें।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "संसद के शीतकालीन सत्र में शामिल नहीं हो सकेंगे अमृतपाल सिंह, हाईकोर्ट ने पलटा अमृतसर कोर्ट का फैसला",
+      "url": "https://www.amarujala.com/chandigarh/jailed-mp-amritpal-singh-won-t-attend-parliament-as-hc-quashes-parole-order-2026-12-28",
+      "source": "Amar Ujala Breaking",
+      "sources": [],
+      "published_at": "2026-12-27T20:27:21+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/07/06/amritpal-singh_c8ee4015166914ab815d51bf60819901.jpeg?w=1200&dpr=1.0",
+      "summary": "हाईकोर्ट ने अमृतसर कोर्ट के फैसले को पलट दिया। जेल में बंद सांसद अमृतपाल सिंह संसद के शीतकालीन सत्र में शामिल नहीं हो पाएंगे। जेल में बंद खडूर साहिब सांसद अमृतपाल सिंह आज से शुरू हो रहे संसद के शीतकालीन सत्र में शामिल नहीं हो पाएंगे। संसद के शीतकालीन सत्र में शामिल नहीं हो सकेंगे अमृतपाल सिंह, हाईकोर्ट ने पलटा अमृतसर कोर्ट का फैसला।",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "संसद के शीतकालीन सत्र में शामिल नहीं हो सकेंगे अमृतपाल सिंह, हाईकोर्ट ने पलटा अमृतसर कोर्ट का फैसला",
+          "summary": "हाईकोर्ट ने अमृतसर कोर्ट के फैसले को पलट दिया। जेल में बंद सांसद अमृतपाल सिंह संसद के शीतकालीन सत्र में शामिल नहीं हो पाएंगे। जेल में बंद खडूर साहिब सांसद अमृतपाल सिंह आज से शुरू हो रहे संसद के शीतकालीन सत्र में शामिल नहीं हो पाएंगे। संसद के शीतकालीन सत्र में शामिल नहीं हो सकेंगे अमृतपाल सिंह, हाईकोर्ट ने पलटा अमृतसर कोर्ट का फैसला।",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "ट्रक चालक की मौत का मामला: दूसरे पोस्टमार्टम की मांग पर हाईकोर्ट का फैसला सुरक्षित; क्या होगा आगे?",
+      "url": "https://www.amarujala.com/india-news/calcutta-hc-reserves-order-on-plea-for-second-post-mortem-of-truck-driver-killed-in-encounter-2026-12-28",
+      "source": "Amar Ujala National",
+      "sources": [],
+      "published_at": "2026-12-27T20:27:00+00:00",
+      "image_url": "https://staticimg.amarujala.com/assets/images/2024/04/26/kalkatata-haiikarata_e71f20f9427ed172c8db4294af77b334.jpeg?w=1200&dpr=1.0",
+      "summary": "ट्रक चालक की मौत के मामले में दूसरे पोस्टमार्टम की मांग पर हाईकोर्ट ने फैसला सुरक्षित रख लिया। अगली सुनवाई की तारीख तय नहीं हुई है। ट्रक चालक की मौत का मामला: दूसरे पोस्टमार्टम की मांग पर हाईकोर्ट का फैसला सुरक्षित; क्या होगा आगे?",
+      "region": "World",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "ट्रक चालक की मौत का मामला: दूसरे पोस्टमार्टम की मांग पर हाईकोर्ट का फैसला सुरक्षित; क्या होगा आगे?",
+          "summary": "ट्रक चालक की मौत के मामले में दूसरे पोस्टमार्टम की मांग पर हाईकोर्ट ने फैसला सुरक्षित रख लिया। अगली सुनवाई की तारीख तय नहीं हुई है। ट्रक चालक की मौत का मामला: दूसरे पोस्टमार्टम की मांग पर हाईकोर्ट का फैसला सुरक्षित; क्या होगा आगे?",
+          "region": "दुनिया"
+        }
+      }
+    },
+    {
+      "title": "महिला टीचर 17 साल के छात्र से करती थी देर रात चैटिंग, लंच बॉक्स ने खोली पोल, फिर मां-बाप को मिली",
+      "url": "https://hindi.news18.com/world/america-nyc-queens-teacher-scandal-100-plus-texts-with-17-year-old-student-forged-records-and-probe-after-he-took-his-life-11089449.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-27T18:34:54+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/NYC-Queens-Teacher-Scandal-2026-12-73486428267122ab6f61a6f13911a724-1200x800.jpg",
+      "summary": "न्यूयॉर्क के क्वींस में 17 साल के छात्र की खुदकुशी के बाद 27 साल की टीचर पर गंभीर आरोप लगे। जांच में देर रात की चैटिंग और फर्जी दस्तावेज मिले। टीचर ने इस्तीफा दे दिया। न्यूयॉर्क के क्वींस में 17 साल के छात्र की खुदकुशी के बाद जांच हुई तो कई चौंकाने वाले राज खुले हैं. इसमें 27 साल की महिला टीचर पर गंभीर आरोप लगे हैं.",
+      "region": "Americas",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "महिला टीचर 17 साल के छात्र से करती थी देर रात चैटिंग, लंच बॉक्स ने खोली पोल, फिर मां-बाप को मिली",
+          "summary": "न्यूयॉर्क के क्वींस में 17 साल के छात्र की खुदकुशी के बाद 27 साल की टीचर पर गंभीर आरोप लगे। जांच में देर रात की चैटिंग और फर्जी दस्तावेज मिले। टीचर ने इस्तीफा दे दिया। न्यूयॉर्क के क्वींस में 17 साल के छात्र की खुदकुशी के बाद जांच हुई तो कई चौंकाने वाले राज खुले हैं. इसमें 27 साल की महिला टीचर पर गंभीर आरोप लगे हैं.",
+          "region": "अमेरिका"
+        }
+      }
+    },
+    {
+      "title": "‘शेख हसीना के पास वापसी का सिर्फ एक रास्ता’, हंसते हुए क्या बोले बांग्लादेश के मंत्री? बस कुछ घंटों",
+      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-minister-humayun-kabir-says-only-extradition-in-handcuffs-possible-amid-petrapole-benapole-border-tension-11089298.html",
+      "source": "News18 Hindi (World)",
+      "sources": [],
+      "published_at": "2026-12-27T17:13:26+00:00",
+      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Humayun-Kabir-On-Sheikh-Hasina-Return-2026-12-680973824de13b3b696de7e0b3eead1c-1200x800.jpg",
+      "summary": "बांग्लादेश के विदेश राज्य मंत्री हुमायूं कबीर ने शेख हसीना की वापसी के दावों को खारिज किया। उन्होंने कहा कि हसीना केवल प्रत्यर्पण के जरिए ही वापस आ सकती हैं। अवामी लीग समर्थक सीमा पर जुट रहे हैं, जिससे क्षेत्रीय तनाव बढ़ा है। बांग्लादेश के विदेश राज्य मंत्री हुमायूं कबीर ने शेख हसीना की वापसी के दावों को खारिज कर दिया है.",
+      "region": "Asia-Pacific",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "‘शेख हसीना के पास वापसी का सिर्फ एक रास्ता’, हंसते हुए क्या बोले बांग्लादेश के मंत्री? बस कुछ घंटों",
+          "summary": "बांग्लादेश के विदेश राज्य मंत्री हुमायूं कबीर ने शेख हसीना की वापसी के दावों को खारिज किया। उन्होंने कहा कि हसीना केवल प्रत्यर्पण के जरिए ही वापस आ सकती हैं। अवामी लीग समर्थक सीमा पर जुट रहे हैं, जिससे क्षेत्रीय तनाव बढ़ा है। बांग्लादेश के विदेश राज्य मंत्री हुमायूं कबीर ने शेख हसीना की वापसी के दावों को खारिज कर दिया है.",
+          "region": "एशिया-प्रशांत"
+        }
+      }
+    },
+    {
+      "title": "पाकिस्तान पर चौतरफा आतंकी खतरे का दावा, मिस्र के प्रोफेसर बोले- गंभीर सुरक्षा संकट से जूझ रहा देश",
+      "url": "https://www.patrika.com/world-news/pakistan-terrorism-security-crisis-hatem-sadek-report-21335914",
+      "source": "Patrika (World)",
+      "sources": [],
+      "published_at": "2026-12-27T16:50:50+00:00",
+      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Pakistan-Terrorism-News.webp",
+      "summary": "मिस्र के हेलवान विश्वविद्यालय के प्रोफेसर हातेम सादेक का दावा है कि पाकिस्तान अपने इतिहास के सबसे कठिन दौर से गुजर रहा है। बलूचिस्तान में रेको डिक खदान पर हालिया आतंकी हमले ने देश की सुरक्षा और अर्थव्यवस्था को नई चुनौतियां दी हैं। Pakistan Terrorism News: पाकिस्तान में आतंकवादी गतिविधियों में बढ़ोतरी से सुरक्षा, राजनीति और अर्थव्यवस्था के सामने नई चुनौतियां खड़ी हो रही हैं।",
+      "region": "Middle East & Africa",
+      "language": "hi",
+      "translations": {
+        "hi": {
+          "title": "पाकिस्तान पर चौतरफा आतंकी खतरे का दावा, मिस्र के प्रोफेसर बोले- गंभीर सुरक्षा संकट से जूझ रहा देश",
+          "summary": "मिस्र के हेलवान विश्वविद्यालय के प्रोफेसर हातेम सादेक का दावा है कि पाकिस्तान अपने इतिहास के सबसे कठिन दौर से गुजर रहा है। बलूचिस्तान में रेको डिक खदान पर हालिया आतंकी हमले ने देश की सुरक्षा और अर्थव्यवस्था को नई चुनौतियां दी हैं। Pakistan Terrorism News: पाकिस्तान में आतंकवादी गतिविधियों में बढ़ोतरी से सुरक्षा, राजनीति और अर्थव्यवस्था के सामने नई चुनौतियां खड़ी हो रही हैं।",
+          "region": "मध्य पूर्व और अफ्रीका"
+        }
+      }
     },
     {
       "title": "BSF, पुलिस, आईबी और... पेट्रापोल बॉर्डर पर अब परिंदा भी नहीं मार सकता पर, शेख हसीना की वापसी को",
@@ -514,222 +694,6 @@
           "title": "17 घंटों में 127 बार आए भूकंप! ऊपर की तरफ उठने लगी जमीन, क्या फटने के करीब है सबसे खतरनाक",
           "summary": "फ्लेग्रियन फील्ड्स में 17 घंटों में 127 भूकंप आए। इनमें 4.0 तीव्रता का झटका भी शामिल था। जमीन हर महीने 15 मिलीमीटर ऊपर उठ रही है। गैस रिसाव भी बढ़ गया है। इटली के नेपल्स के पास फ्लेग्रियन फील्ड्स इलाके में धरती के नीचे हलचल तेज है. यहां 22 से 23 दिसंबर के बीच सिर्फ 17 घंटे में 127 भूकंप आए हैं.",
           "region": "यूरोप और रूस"
-        }
-      }
-    },
-    {
-      "title": "शेख हसीना की वापसी से पहले बॉर्डर पर अलर्ट, ड्रोन से हो रही निगरानी",
-      "url": "https://www.abplive.com/news/world/sheikh-hasina-bangladesh-return-live-updates-kolkata-dhaka-petrapole-beanpole-border-security-tarique-rahman-3232436",
-      "source": "ABP Live (World)",
-      "sources": [],
-      "published_at": "2026-12-27T11:57:21+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/0cc26ee71e83d2a8e590b915e30d8cbb17983722637311368_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "शेख हसीना की वापसी से पहले बांग्लादेश ने सीमा पर सुरक्षा कड़ी कर दी। सेना और अर्धसैनिक बलों को तैनात किया गया। ड्रोन से निगरानी बढ़ाई गई है। समर्थक सड़कों पर प्रदर्शन कर रहे हैं। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की भारत से अपने वतन वापसी की प्रस्तावित तारीख से पहले रविवार को प्रमुख राजमार्गों और सीमावर्ती इलाकों में सुरक्षा कड़ी कर दी है और देश में जारी अशांति के बीच सेना और अर्धसैनिक बलों के जवानों को तैनात किया गया है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शेख हसीना की वापसी से पहले बॉर्डर पर अलर्ट, ड्रोन से हो रही निगरानी",
-          "summary": "शेख हसीना की वापसी से पहले बांग्लादेश ने सीमा पर सुरक्षा कड़ी कर दी। सेना और अर्धसैनिक बलों को तैनात किया गया। ड्रोन से निगरानी बढ़ाई गई है। समर्थक सड़कों पर प्रदर्शन कर रहे हैं। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की भारत से अपने वतन वापसी की प्रस्तावित तारीख से पहले रविवार को प्रमुख राजमार्गों और सीमावर्ती इलाकों में सुरक्षा कड़ी कर दी है और देश में जारी अशांति के बीच सेना और अर्धसैनिक बलों के जवानों को तैनात किया गया है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "होर्मुज में बारूदी सुरंगों से टैंकरों में लगी आग, परमाणु कार्यक्रम पर भी ईरान की दो टूक; अमेरिका को",
-      "url": "https://www.patrika.com/world-news/iran-oil-tankers-fire-strait-of-hormuz-sea-mines-nuclear-programme-21335271",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-27T11:56:05+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Strait-of-Hormuz.webp",
-      "summary": "होर्मुज स्ट्रेट में दो टैंकरों में बारूदी सुरंगों से आग लगी। ईरान ने अमेरिका को सख्त संदेश दिया। समुद्री जहाजों को ईरानी नियम मानने होंगे। परमाणु कार्यक्रम जारी रहेगा। Iran Nuclear Programme News: मिडिल ईस्ट में बढ़ते तनाव के बीच होर्मुज स्ट्रेट से बड़ी खबर सामने आई है। ईरान ने स्पष्ट कहा है कि समुद्री रास्ते से गुजरने वाले जहाजों को उसके नियम मानने होंगे।",
-      "region": "Middle East & Africa",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "होर्मुज में बारूदी सुरंगों से टैंकरों में लगी आग, परमाणु कार्यक्रम पर भी ईरान की दो टूक; अमेरिका को",
-          "summary": "होर्मुज स्ट्रेट में दो टैंकरों में बारूदी सुरंगों से आग लगी। ईरान ने अमेरिका को सख्त संदेश दिया। समुद्री जहाजों को ईरानी नियम मानने होंगे। परमाणु कार्यक्रम जारी रहेगा। Iran Nuclear Programme News: मिडिल ईस्ट में बढ़ते तनाव के बीच होर्मुज स्ट्रेट से बड़ी खबर सामने आई है। ईरान ने स्पष्ट कहा है कि समुद्री रास्ते से गुजरने वाले जहाजों को उसके नियम मानने होंगे।",
-          "region": "मध्य पूर्व और अफ्रीका"
-        }
-      }
-    },
-    {
-      "title": "‘घर से निकलो…बेनापोल बॉर्डर पहुंचो’, शेख हसीना ने प्रदर्शनकारियों से की डायरेक्ट बात, और तगड़ा हो",
-      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-talk-directly-on-phone-to-supporters-ask-them-to-march-to-benapole-border-ahead-of-dec-28-bangladesh-return-11088844.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-27T11:35:19+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-2026-12-43749e3e110cb2a32deb268480b85c9b-1200x800.jpg",
-      "summary": "अवामी लीग का दावा है कि शेख हसीना ने गोपालगंज में समर्थकों से बेनापोल बॉर्डर की ओर मार्च करने की अपील की। पार्टी इसे 28 दिसंबर को होने वाली उनकी घर वापसी का संकेत मानती है। अवामी लीग का दावा है कि बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने गोपालगंज में अपने कार्यकर्ताओं और समर्थकों से सीधी बात की है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "‘घर से निकलो…बेनापोल बॉर्डर पहुंचो’, शेख हसीना ने प्रदर्शनकारियों से की डायरेक्ट बात, और तगड़ा हो",
-          "summary": "अवामी लीग का दावा है कि शेख हसीना ने गोपालगंज में समर्थकों से बेनापोल बॉर्डर की ओर मार्च करने की अपील की। पार्टी इसे 28 दिसंबर को होने वाली उनकी घर वापसी का संकेत मानती है। अवामी लीग का दावा है कि बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने गोपालगंज में अपने कार्यकर्ताओं और समर्थकों से सीधी बात की है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "शेख हसीना को वापस लेने की बांग्लादेश की मांग पर भारत का जवाब, जानें क्या कहा?",
-      "url": "https://www.abplive.com/news/india/india-rejects-sheikh-hasina-extradition-bangladesh-political-charges-3232421",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-27T11:26:46+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/4357ab0ab0793b934b7ad4a7c1bfb1e21798370787792425_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "भारत ने शेख हसीना के प्रत्यर्पण की बांग्लादेश की मांग पर स्पष्ट रुख अपनाया है। नई दिल्ली ने कहा कि राजनीतिक आरोपों में प्रत्यर्पण से इनकार किया जा सकता है। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना के प्रत्यर्पण की मांग पर भारत ने अपना रुख स्पष्ट किया है. भारत ने कहा है कि अगर किसी व्यक्ति के खिलाफ लगाए गए आरोप राजनीतिक प्रकृति के हैं या उसे राजनीतिक विचारों के आधार पर निशाना बनाए जाने की आशंका है तो प्रत्यर्पण से इनकार किया जा सकता है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शेख हसीना को वापस लेने की बांग्लादेश की मांग पर भारत का जवाब, जानें क्या कहा?",
-          "summary": "भारत ने शेख हसीना के प्रत्यर्पण की बांग्लादेश की मांग पर स्पष्ट रुख अपनाया है। नई दिल्ली ने कहा कि राजनीतिक आरोपों में प्रत्यर्पण से इनकार किया जा सकता है। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना के प्रत्यर्पण की मांग पर भारत ने अपना रुख स्पष्ट किया है. भारत ने कहा है कि अगर किसी व्यक्ति के खिलाफ लगाए गए आरोप राजनीतिक प्रकृति के हैं या उसे राजनीतिक विचारों के आधार पर निशाना बनाए जाने की आशंका है तो प्रत्यर्पण से इनकार किया जा सकता है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "क्या मुझे PM बनना होगा? 32 साल से बांग्लादेश जाने को तरस रहीं तसलीमा, शेख हसीना की वापसी पर दागा",
-      "url": "https://hindi.news18.com/news/nation/taslima-nasrin-pain-exiled-from-bangladesh-for-32-years-question-sheikh-hasina-return-11088727.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-27T11:25:38+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/Taslima-Nasrin-Sheikh-Hasina-2026-12-1feeba22bda2934b30f5a1decec569d9-1200x800.jpg",
-      "summary": "लेखिका तसलीमा नसरीन ने शेख हसीना की वापसी का समर्थन किया है। उन्होंने मौजूदा सरकार को बदले की राजनीति से बचने की सलाह दी और हसीना के शासन पर सवाल उठाए। Taslima Nasrin Sheikh Hasina: निर्वासन का 32 साल लंबा दर्द झेल रहीं लेखिका तसलीमा नसरीन ने बांग्लादेश की सियासत पर यह सबसे तीखा सवाल दागा है. पूर्व प्रधानमंत्री शेख हसीना की बांग्लादेश वापसी का समर्थन करते हुए तसलीमा ने न सिर्फ मौजूदा सरकार को बदले की राजनीति से बचने की नसीहत दी है, बल्कि खुद हसीना के लंबे शासनकाल की पोल भी खोल दी है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "क्या मुझे PM बनना होगा? 32 साल से बांग्लादेश जाने को तरस रहीं तसलीमा, शेख हसीना की वापसी पर दागा",
-          "summary": "लेखिका तसलीमा नसरीन ने शेख हसीना की वापसी का समर्थन किया है। उन्होंने मौजूदा सरकार को बदले की राजनीति से बचने की सलाह दी और हसीना के शासन पर सवाल उठाए। Taslima Nasrin Sheikh Hasina: निर्वासन का 32 साल लंबा दर्द झेल रहीं लेखिका तसलीमा नसरीन ने बांग्लादेश की सियासत पर यह सबसे तीखा सवाल दागा है. पूर्व प्रधानमंत्री शेख हसीना की बांग्लादेश वापसी का समर्थन करते हुए तसलीमा ने न सिर्फ मौजूदा सरकार को बदले की राजनीति से बचने की नसीहत दी है, बल्कि खुद हसीना के लंबे शासनकाल की पोल भी खोल दी है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "शेख हसीना का वारिस कौन? बेटे जॉय को राजनीति में दिलचस्पी नहीं, बेटी संभालेंगी विरासत?",
-      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-successor-awami-league-leadership-son-sajeeb-wazed-joy-daughter-saima-wazed-abdul-momen-interview-11088837.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-27T11:01:35+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/09/Major-sacked-Syed-Ziaul-Haque-1600-x-900-px-2026-09-28T165518.331-2026-09-66d68b29de9bbb5f851b215a92d04faf-1200x800.jpg",
-      "summary": "पूर्व विदेश मंत्री ए. के. अब्दुल मोमेन का मानना है कि शेख हसीना के बेटे जॉय की राजनीति में दिलचस्पी नहीं है। उन्होंने बेटी साइमा को परिपक्व बताया, लेकिन किसी को उत्तराधिकारी नहीं घोषित किया। अब्दुल मोमेन ने अपनी राय रखी है. उनके मुताबिक, हसीना के बेटे सजीब वाजेद जॉय की राजनीति में खास दिलचस्पी नहीं है, जबकि बेटी साइमा वाजेद परिपक्व हैं.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "शेख हसीना का वारिस कौन? बेटे जॉय को राजनीति में दिलचस्पी नहीं, बेटी संभालेंगी विरासत?",
-          "summary": "पूर्व विदेश मंत्री ए. के. अब्दुल मोमेन का मानना है कि शेख हसीना के बेटे जॉय की राजनीति में दिलचस्पी नहीं है। उन्होंने बेटी साइमा को परिपक्व बताया, लेकिन किसी को उत्तराधिकारी नहीं घोषित किया। अब्दुल मोमेन ने अपनी राय रखी है. उनके मुताबिक, हसीना के बेटे सजीब वाजेद जॉय की राजनीति में खास दिलचस्पी नहीं है, जबकि बेटी साइमा वाजेद परिपक्व हैं.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "BJP ने सांसदों के लिए जारी किया 3-लाइन व्हिप, 'अनिवार्य रूप से सदन में मौजूद रहें और...'",
-      "url": "https://www.abplive.com/news/india/bjp-issue-3-line-whip-to-all-its-rajya-sabha-mps-asked-them-to-mandatory-presence-on-29-dec-3232398",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-27T10:46:39+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/cac530914bcde02d3de96118078b461b17983668421571126_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "बीजेपी ने अपने सांसदों के लिए तीन लाइन का व्हिप जारी किया है। पार्टी ने राज्यसभा में 29 दिसंबर को पूरे दिन मौजूद रहने और सरकार का समर्थन करने का निर्देश दिया है। बीजेपी ने सोमवार को लोकसभा और मंगलवार को राज्यसभा में अपने सांसदों के लिए तीन लाइन का व्हिप जारी किया है. इसमें कहा गया है कि संसद के उच्च सदन राज्यसभा में मंगलवार (29 दिसंबर, 2026) को एक अत्यंत महत्वपूर्ण विधायी बिजनेज पर चर्चा की जाएगी.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "BJP ने सांसदों के लिए जारी किया 3-लाइन व्हिप, 'अनिवार्य रूप से सदन में मौजूद रहें और...'",
-          "summary": "बीजेपी ने अपने सांसदों के लिए तीन लाइन का व्हिप जारी किया है। पार्टी ने राज्यसभा में 29 दिसंबर को पूरे दिन मौजूद रहने और सरकार का समर्थन करने का निर्देश दिया है। बीजेपी ने सोमवार को लोकसभा और मंगलवार को राज्यसभा में अपने सांसदों के लिए तीन लाइन का व्हिप जारी किया है. इसमें कहा गया है कि संसद के उच्च सदन राज्यसभा में मंगलवार (29 दिसंबर, 2026) को एक अत्यंत महत्वपूर्ण विधायी बिजनेज पर चर्चा की जाएगी.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "भारत-बांग्लादेश बॉर्डर पर हाई अलर्ट, BSF के IG और DIG पहुंचे, दूसरी तरफ भी बढ़े सैनिक",
-      "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-india-bangladesh-border-high-alert-petrapole-benapole-bsf-11088665.html",
-      "source": "News18 Hindi (World)",
-      "sources": [],
-      "published_at": "2026-12-27T09:57:14+00:00",
-      "image_url": "https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-sheikh-hasian-2026-12-ae3f3c9c4129ec08c3b182ca6ed3d7b8-1200x800.jpg",
-      "summary": "शेख हसीना की वापसी के बीच भारत-बांग्लादेश सीमा पर हाई अलर्ट जारी किया गया है। पेट्रापोल और बेनापोल में बीएसएफ अधिकारियों ने सुरक्षा जांच की। सीमा पर बढ़े सैनिकों के कारण व्यापार और यातायात प्रभावित हुआ है। शेख हसीना की 28 दिसंबर को बांग्लादेश वापसी के ऐलान के बीच भारत-बांग्लादेश सीमा पर सुरक्षा कड़ी कर दी गई है. पेट्रापोल में BSF के ADG और DIG ने सुरक्षा व्यवस्था का जायजा लिया, जबकि बेनापोल में इंटरनेशनल क्राइम्स ट्रिब्यूनल की 12 सदस्यीय टीम ने संभावित प्रवेश मार्गों और गिरफ्तारी की तैयारियों का निरीक्षण किया.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "भारत-बांग्लादेश बॉर्डर पर हाई अलर्ट, BSF के IG और DIG पहुंचे, दूसरी तरफ भी बढ़े सैनिक",
-          "summary": "शेख हसीना की वापसी के बीच भारत-बांग्लादेश सीमा पर हाई अलर्ट जारी किया गया है। पेट्रापोल और बेनापोल में बीएसएफ अधिकारियों ने सुरक्षा जांच की। सीमा पर बढ़े सैनिकों के कारण व्यापार और यातायात प्रभावित हुआ है। शेख हसीना की 28 दिसंबर को बांग्लादेश वापसी के ऐलान के बीच भारत-बांग्लादेश सीमा पर सुरक्षा कड़ी कर दी गई है. पेट्रापोल में BSF के ADG और DIG ने सुरक्षा व्यवस्था का जायजा लिया, जबकि बेनापोल में इंटरनेशनल क्राइम्स ट्रिब्यूनल की 12 सदस्यीय टीम ने संभावित प्रवेश मार्गों और गिरफ्तारी की तैयारियों का निरीक्षण किया.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "'मुझे हमेशा अपने...', शेख हसीना की बांग्लादेश वापसी पर क्या बोले CM शुभेंदु अधिकारी",
-      "url": "https://www.abplive.com/news/india/west-bengal-cm-suvendu-adhikari-on-sheikh-hasina-announcement-return-bangladesh-3232371",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-27T09:33:42+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/9402c1c240886b99d009122bfa71818217983632685511200_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने शेख हसीना की वापसी को भारत सरकार का मामला बताया। उन्होंने कहा कि केंद्रीय गृह मंत्रालय ने राज्य पुलिस को इस संबंध में निर्देश दिए हैं। अधिकारी ने कोलकाता में पत्रकारों से बातचीत में यह जानकारी साझा की। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना के 28 दिसंबर को अपने देश लौटने के ऐलान पर पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने कहा कि ये भारत सरकार से जुड़ा मामला है.",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "'मुझे हमेशा अपने...', शेख हसीना की बांग्लादेश वापसी पर क्या बोले CM शुभेंदु अधिकारी",
-          "summary": "पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने शेख हसीना की वापसी को भारत सरकार का मामला बताया। उन्होंने कहा कि केंद्रीय गृह मंत्रालय ने राज्य पुलिस को इस संबंध में निर्देश दिए हैं। अधिकारी ने कोलकाता में पत्रकारों से बातचीत में यह जानकारी साझा की। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना के 28 दिसंबर को अपने देश लौटने के ऐलान पर पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने कहा कि ये भारत सरकार से जुड़ा मामला है.",
-          "region": "एशिया-प्रशांत"
-        }
-      }
-    },
-    {
-      "title": "विराट कोहली के साथ हुई घटना पर बोले CM डीके शिवकुमार, 'अगर सरकार को बताया होता तो...'",
-      "url": "https://www.abplive.com/news/india/cm-dk-shivakumar-reaction-on-incident-with-virat-kohli-with-fans-for-mobbing-his-car-3232377",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-27T09:31:07+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/36af16c5df9dbc0843ce1b4d22cae93417983637624911368_original.png?impolicy=abp_cdn&imwidth=1200",
-      "summary": "कर्नाटक के मुख्यमंत्री डीके शिवकुमार ने विराट कोहली के कबीनी दौरे पर प्रतिक्रिया दी। उन्होंने कहा कि यदि सरकार को सूचना मिलती तो पर्याप्त सुरक्षा व्यवस्था बनाई जाती। बिना सूचना दिए पहुंचने पर प्रशंसकों की भीड़ लगना स्वाभाविक है। टीम इंडिया के दिग्गज बल्लेबाज विराट कोहली के साथ कर्नाटक के कबीनी में हुई घटना पर मुख्यमंत्री डीके शिवकुमार की प्रतिक्रिया सामने आई है.",
-      "region": "World",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "विराट कोहली के साथ हुई घटना पर बोले CM डीके शिवकुमार, 'अगर सरकार को बताया होता तो...'",
-          "summary": "कर्नाटक के मुख्यमंत्री डीके शिवकुमार ने विराट कोहली के कबीनी दौरे पर प्रतिक्रिया दी। उन्होंने कहा कि यदि सरकार को सूचना मिलती तो पर्याप्त सुरक्षा व्यवस्था बनाई जाती। बिना सूचना दिए पहुंचने पर प्रशंसकों की भीड़ लगना स्वाभाविक है। टीम इंडिया के दिग्गज बल्लेबाज विराट कोहली के साथ कर्नाटक के कबीनी में हुई घटना पर मुख्यमंत्री डीके शिवकुमार की प्रतिक्रिया सामने आई है.",
-          "region": "दुनिया"
-        }
-      }
-    },
-    {
-      "title": "कश्मीर में भारी बर्फबारी, कई फ्लाइट्स कैंसिल, सड़कें भी जाम",
-      "url": "https://www.abplive.com/news/india/kashmir-srinagar-airport-heavy-snowfall-flights-cancelled-passengers-coordinate-with-airlines-ann-3232335",
-      "source": "ABP Live (India)",
-      "sources": [],
-      "published_at": "2026-12-27T09:30:38+00:00",
-      "image_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/7aecbe6fb0f24cc5d72fedac0b87dd6717983587645461200_original.jpg?impolicy=abp_cdn&imwidth=1200",
-      "summary": "कश्मीर में लगातार तीसरे दिन भारी बर्फबारी के कारण हवाई सेवाएं ठप हैं। श्रीनगर अंतरराष्ट्रीय हवाई अड्डे पर कई उड़ानें रद्द हुईं। रनवे से बर्फ हटाने का काम जारी है और यात्रियों को एयरलाइंस से संपर्क करने की सलाह दी गई है। कड़ाके की ठंड और खराब मौसम के कारण कश्मीर में हवाई सेवाएं बाधित हो गई हैं. रनवे से बर्फ हटाने का काम चल रहा है और यात्रियों को सलाह दी गई है कि वे अपनी एयरलाइंस के संपर्क में रहें.",
-      "region": "Global / Multilateral",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "कश्मीर में भारी बर्फबारी, कई फ्लाइट्स कैंसिल, सड़कें भी जाम",
-          "summary": "कश्मीर में लगातार तीसरे दिन भारी बर्फबारी के कारण हवाई सेवाएं ठप हैं। श्रीनगर अंतरराष्ट्रीय हवाई अड्डे पर कई उड़ानें रद्द हुईं। रनवे से बर्फ हटाने का काम जारी है और यात्रियों को एयरलाइंस से संपर्क करने की सलाह दी गई है। कड़ाके की ठंड और खराब मौसम के कारण कश्मीर में हवाई सेवाएं बाधित हो गई हैं. रनवे से बर्फ हटाने का काम चल रहा है और यात्रियों को सलाह दी गई है कि वे अपनी एयरलाइंस के संपर्क में रहें.",
-          "region": "वैश्विक / बहुपक्षीय"
-        }
-      }
-    },
-    {
-      "title": "बांग्लादेश में पत्रकारों पर कार्रवाई, अवामी लीग से संबंध के आरोप में 8 गिरफ्तार; अखबार के दफ्तर पर",
-      "url": "https://www.patrika.com/world-news/bangladesh-sheikh-hasina-return-8-journalists-arrested-21334648",
-      "source": "Patrika (World)",
-      "sources": [],
-      "published_at": "2026-12-27T09:20:45+00:00",
-      "image_url": "https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasinasdafdf.webp",
-      "summary": "ढाका में पुलिस ने प्रतिदिन खबर अखबार के दफ्तर पर छापा मारकर 16 लोगों को गिरफ्तार किया। इनमें आठ पत्रकार शामिल हैं। पुलिस का आरोप है कि वहां प्रतिबंधित अवामी लीग के कार्यकर्ता गैरकानूनी योजना बना रहे थे। Bangladesh Violence: बांग्लादेश में राजनीतिक तनाव के बीच पत्रकारों की गिरफ्तारी का मामला सामने आया है। इनमें 8 पत्रकार भी शामिल हैं।",
-      "region": "Asia-Pacific",
-      "language": "hi",
-      "translations": {
-        "hi": {
-          "title": "बांग्लादेश में पत्रकारों पर कार्रवाई, अवामी लीग से संबंध के आरोप में 8 गिरफ्तार; अखबार के दफ्तर पर",
-          "summary": "ढाका में पुलिस ने प्रतिदिन खबर अखबार के दफ्तर पर छापा मारकर 16 लोगों को गिरफ्तार किया। इनमें आठ पत्रकार शामिल हैं। पुलिस का आरोप है कि वहां प्रतिबंधित अवामी लीग के कार्यकर्ता गैरकानूनी योजना बना रहे थे। Bangladesh Violence: बांग्लादेश में राजनीतिक तनाव के बीच पत्रकारों की गिरफ्तारी का मामला सामने आया है। इनमें 8 पत्रकार भी शामिल हैं।",
-          "region": "एशिया-प्रशांत"
         }
       }
     }

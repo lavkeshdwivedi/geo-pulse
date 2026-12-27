@@ -1,6 +1,28 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 27, 2026 22:13 IST
+**Updated:** December 28, 2026 02:40 IST
+
+---
+
+## Asia-Pacific
+
+### [Police officer shot dead in Bangladesh ahead of Hasina’s planned return](https://www.thehindu.com/news/international/police-officer-shot-dead-in-bangladesh-ahead-of-hasinas-planned-return/article71862933.ece)
+*The Hindu (International)* - Dec 28, 00:09 IST (iso: 2026-12-27T18:39:39+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/d6agpn/article71862950.ece/alternates/LANDSCAPE_1200/2026-12-27T131045Z_963872787_RC2AGPAVRUPJ_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
+
+Sub-Inspector Babla Das was shot dead in southwestern Jashore, Bangladesh, as police clashed with unidentified activists. At least five others were injured when the attackers opened fire and hurled crude bombs near the Benapole land border. The violence erupted around 6 p. m. on the day of Sheikh Hasina’s planned return to the country. The incident underscores the security risks facing law enforcement in the region.
+
+### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
+*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
+<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
+
+A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
+
+### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
+*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
+
+The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
 
 ---
 
@@ -16,7 +38,7 @@ A 24-year-old Singaporean woman died in a two-motorcycle collision on a Johor ex
 *The Hindu (International)* - Dec 27, 21:31 IST (iso: 2026-12-27T16:01:33+00:00)
 <!-- image: https://th-i.thgim.com/public/incoming/sz4ybq/article71862686.ece/alternates/LANDSCAPE_1200/2026-12-27T153111Z_2014467253_RC2FGPA0GFDX_RTRMADP_3_IRAQ-SECURITY.JPG -->
 
-Iraq appointed new military commanders after raising security readiness to its highest level. The move followed threats from an Iran-backed militia against Prime Minister Zaidi’s business partners. The group also warned residents near the U. S. embassy in Baghdad to relocate. The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U. S.
+Iraq appointed new military commanders after raising security readiness to its highest level. The move followed threats from an Iran-backed militia against Prime Minister Zaidi’s business partners. The group also warned residents near the U. S. embassy in Baghdad to relocate. The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.
 
 ### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
 *The Guardian* - Dec 27, 16:57 IST (iso: 2026-12-27T11:27:19+00:00)
@@ -41,18 +63,6 @@ The World Health Organization is supporting emergency medical teams in Yemen. Th
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
 
 Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
-
-### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
-*Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Sheikh-Tahnoon-bin-Zayed-Al-Nahyan-and-Donald-Trump-White-House-UAE.jpg -->
-
-A UAE royal family member sold his stake in World Liberty Financial. This followed a ProPublica report showing the firm functioned as a personal payment account for the Trump family. The exit occurred hours after the investigation revealed the company's financial structure. A member of the United Arab Emirates (UAE) royal family has dumped his stake in President Donald Trump’s cryptocurrency venture, hours after ProPublica revealed that the firm served “almost like a Venmo account” for the president and his family.
-
-### [WHO congratulates Kenya on ending Ebola, but upholds need for vigilance](https://news.un.org/feed/view/en/story/2026/12/1169060)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg -->
-
-The World Health Organization commended Kenya for ending its Ebola outbreak. The country completed forty-two days without a confirmed case. WHO emphasized the need for continued vigilance. Ongoing transmission in the surrounding region remains a significant concern for public health officials. The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.
 
 ### [A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
 *The Guardian* - Dec 23, 11:30 IST (iso: 2026-12-23T06:00:25+00:00)
@@ -89,34 +99,6 @@ Ugandan troops have ousted jihadists from parts of eastern Congo. However, their
 <!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 is a weekly scan of global conflicts and crises. It features hotspots that Crisis Group analysts are closely watching. The series covers under-reported trends and major developments. Field experts explain why each situation matters or what should be done. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
-
----
-
-## Asia-Pacific
-
-### [Fire in a town in Japan’s Hokkaido leaves two dead, three missing](https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece)
-*The Hindu (International)* - Dec 27, 11:44 IST (iso: 2026-12-27T06:14:17+00:00)
-<!-- image: https://th-i.thgim.com/public/news/national/wr2ech/article71861417.ece/alternates/LANDSCAPE_1200/iStock-1006549630%203.jpg -->
-
-A fire in Iwanai, Hokkaido, destroyed five buildings and damaged another. Two people died and three remain missing. Emergency callers reported six individuals trapped inside the burning structures. Local fire departments are currently managing the scene. The fire in a residential area of Iwanai, on the northwestern coast of Hokkaido, burned down five buildings and damaged another, with an emergency caller reporting six people trapped inside, according to the local fire department.
-
-### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
-*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
-<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
-
-A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
-
-### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
-*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
-
-The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
-
-### [Should Indonesia really let China’s AI fact-check its news?](https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/)
-*Asia Times* - Dec 24, 10:03 IST (iso: 2026-12-24T04:33:28+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg -->
-
-Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. They discussed artificial intelligence collaboration. Xinhua offered AI-assisted fact-checking tools to Antara. This partnership raises questions about editorial independence and the influence of Chinese technology on Indonesian state media operations. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence.
 
 ---
 
