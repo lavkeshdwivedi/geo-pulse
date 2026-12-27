@@ -1,75 +1,25 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 27, 2026 15:22 IST
-
----
-
-## Asia-Pacific
-
-### [Fire in a town in Japan’s Hokkaido leaves two dead, three missing](https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece)
-*The Hindu (International)* - Dec 27, 11:44 IST (iso: 2026-12-27T06:14:17+00:00)
-<!-- image: https://th-i.thgim.com/public/news/national/wr2ech/article71861417.ece/alternates/LANDSCAPE_1200/iStock-1006549630%203.jpg -->
-
-A fire in Iwanai, Hokkaido, destroyed five buildings and damaged another. Two people died and three remain missing. Emergency callers reported six individuals trapped inside the burning structures. Local fire departments are currently managing the scene. The fire in a residential area of Iwanai, on the northwestern coast of Hokkaido, burned down five buildings and damaged another, with an emergency caller reporting six people trapped inside, according to the local fire department.
-
-### [‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina](https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece)
-*The Hindu (International)* - Dec 26, 23:01 IST (iso: 2026-12-26T17:31:41+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/za1tdq/article71858998.ece/alternates/LANDSCAPE_1200/2026-12-26T083953Z_292874747_RC2HFPAWY4MG_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
-
-Sheikh Hasina stated she will return to Bangladesh on December 28 via the Benapole land port. She declared that an outstanding death warrant will not deter her from coming home. Her party announced the specific entry point, though it remains unclear how she will travel without valid documents. Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents.
-
-### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
-*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
-<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
-
-A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
-
-### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
-*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
-
-The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
-
-### [Should Indonesia really let China’s AI fact-check its news?](https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/)
-*Asia Times* - Dec 24, 10:03 IST (iso: 2026-12-24T04:33:28+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg -->
-
-Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. They discussed artificial intelligence collaboration. Xinhua offered AI-assisted fact-checking tools to Antara. This partnership raises questions about editorial independence and the influence of Chinese technology on Indonesian state media operations. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence.
-
----
-
-## Americas
-
-### [Wave of US military aircraft positioning near Cuba: Report](https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971)
-*Channel News Asia* - Dec 27, 07:12 IST (iso: 2026-12-27T01:42:15+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--jDCJgCjc--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/27/afp-20261226-e3fb7ct-v2-highres-uscubatensions.jpg?itok=J7Ldr5XI -->
-
-US military aircraft have repositioned near Cuba, according to recent reports. The buildup coincides with speculation that Washington may launch an operation to remove the communist government. Media outlets indicate the White House and Pentagon are drawing up plans for possible action. The movement of assets signals a shift in posture toward the island. No official confirmation of an imminent strike has been released.
-
-### [When is an insect bite more than just an itch? 5 signs of a skin infection you shouldn't ignore](https://www.channelnewsasia.com/lifestyle/wellness/insect-bite-skin-infection-cellulitis-warning-signs-6709306)
-*Channel News Asia* - Dec 27, 05:43 IST (iso: 2026-12-27T00:13:22+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--1y-HecBS--/c_crop,h_1125,w_2000,x_0,y_209/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/11/insect-bite-skin-infection-cellulitis-warning-signs_1.jpg?itok=lo-Nno9F -->
-
-Minor insect bites can develop into bacterial skin infections. Spreading redness or worsening pain signals the need for medical attention. A family physician advises patients to monitor these specific symptoms. Early intervention prevents further complications. That mosquito bite or minor scratch may seem harmless but if the redness starts spreading or the pain gets worse, it could be a sign of a bacterial skin infection.
-
-### [Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run](https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio)
-*The Guardian* - Dec 26, 16:30 IST (iso: 2026-12-26T11:00:21+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b -->
-
-Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.
-
-### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
-
-UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
+**Updated:** December 27, 2026 22:13 IST
 
 ---
 
 ## Middle East & Africa
 
+### [Singaporean woman among two motorcyclists killed in accident along expressway in Johor](https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381)
+*Channel News Asia* - Dec 27, 21:59 IST (iso: 2026-12-27T16:29:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--Ajwth7IR--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/27/939741997_2257614275166044_834381222913900864_n.png?itok=J7sLpa6g -->
+
+A 24-year-old Singaporean woman died in a two-motorcycle collision on a Johor expressway. Her 30-year-old Malaysian pillion rider also died. A third rider, a Malaysian man, was involved. Authorities have not yet identified the third motorcyclist. The accident involved two motorcycles - one ridden by the 24-year-old Singaporean, with a 30-year-old Malaysian woman as the pillion rider - and another by a Malaysian man whose identity has yet to be determined.
+
+### [Iraq appoints new military commanders amid rising tensions with Iran-backed militia](https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece)
+*The Hindu (International)* - Dec 27, 21:31 IST (iso: 2026-12-27T16:01:33+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/sz4ybq/article71862686.ece/alternates/LANDSCAPE_1200/2026-12-27T153111Z_2014467253_RC2FGPA0GFDX_RTRMADP_3_IRAQ-SECURITY.JPG -->
+
+Iraq appointed new military commanders after raising security readiness to its highest level. The move followed threats from an Iran-backed militia against Prime Minister Zaidi’s business partners. The group also warned residents near the U. S. embassy in Baghdad to relocate. The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U. S.
+
 ### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
-*The Guardian* - Dec 26, 17:30 IST (iso: 2026-12-26T12:00:22+00:00)
+*The Guardian* - Dec 27, 16:57 IST (iso: 2026-12-27T11:27:19+00:00)
 <!-- image: https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855 -->
 
 Nigerian President Bola Tinubu faces re-election challenges due to rising living costs, security issues, and power cuts. A police officer in Rivers state recently sought a ride to charge torches, highlighting infrastructure failures. These economic hardships are driving voter frustration against the current administration. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.
@@ -120,7 +70,69 @@ The Houthis have tightened their siege on Taiz, Yemen. The city has historically
 *International Crisis Group* - Dec 18, 22:36 IST (iso: 2026-12-18T17:06:00+00:00)
 <!-- image: https://images.pexels.com/photos/5802888/pexels-photo-5802888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-The United Arab Emirates has left the Quad group. The U. S. convened this coalition to end Sudan’s civil war. Crisis Group experts analyze the decision’s impact. They assess how this exit affects ongoing peacemaking efforts. The United Arab Emirates has exited the Quad, a group of countries that the U. S. convened to find a way to end Sudan’s civil war.
+The United Arab Emirates has left the Quad group. The U. S. convened this coalition to end Sudan’s civil war. Crisis Group experts analyze the decision’s impact. They assess how this exit affects ongoing peacemaking efforts. The United Arab Emirates has exited the Quad, a group of countries that the U. convened to find a way to end Sudan’s civil war.
+
+### [What’s at Stake as Uganda Expands Its Mission in DR Congo?](https://www.crisisgroup.org/vid/africa/uganda/whats-stake-uganda-expands-its-mission-dr-congo)
+*International Crisis Group* - Dec 18, 19:31 IST (iso: 2026-12-18T14:01:00+00:00)
+<!-- image: https://images.pexels.com/photos/39200281/pexels-photo-39200281.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Richard Moncrieff explains how Uganda’s security concerns and economic interests shape its role in eastern Congo. He argues that clear limits on Uganda’s intervention are necessary. Without them, the mission risks causing further regional instability. In this video, Richard Moncrieff, Crisis Group Project Director for the Great Lakes, explains how Uganda’s security concerns, economic interests and regional ambitions are shaping its role in eastern Congo, and why clear limits on its intervention are needed to prevent further instability.
+
+### [Curbing the Risk of Ugandan Mission Creep in DR Congo](https://www.crisisgroup.org/rpt/africa/uganda-democratic-republic-congo/324-curbing-risk-ugandan-mission-creep-dr-congo)
+*International Crisis Group* - Dec 18, 16:38 IST (iso: 2026-12-18T11:08:00+00:00)
+<!-- image: https://images.pexels.com/photos/19348206/pexels-photo-19348206.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Ugandan troops have ousted jihadists from parts of eastern Congo. However, their expedition may be overstepping its bounds. Moncrieff advises Kampala to work with Kinshasa and UN peacekeepers. They should focus on finding a way out of a war Uganda cannot win by force alone. Ugandan troops have ousted jihadists from parts of the eastern Democratic Republic of Congo. But their expedition may be overstepping its bounds.
+
+### [On Our Radar](https://www.crisisgroup.org/sco/global/our-radar)
+*International Crisis Group* - Dec 18, 05:30 IST (iso: 2026-12-18T00:00:00+00:00)
+<!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+is a weekly scan of global conflicts and crises. It features hotspots that Crisis Group analysts are closely watching. The series covers under-reported trends and major developments. Field experts explain why each situation matters or what should be done. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
+
+---
+
+## Asia-Pacific
+
+### [Fire in a town in Japan’s Hokkaido leaves two dead, three missing](https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece)
+*The Hindu (International)* - Dec 27, 11:44 IST (iso: 2026-12-27T06:14:17+00:00)
+<!-- image: https://th-i.thgim.com/public/news/national/wr2ech/article71861417.ece/alternates/LANDSCAPE_1200/iStock-1006549630%203.jpg -->
+
+A fire in Iwanai, Hokkaido, destroyed five buildings and damaged another. Two people died and three remain missing. Emergency callers reported six individuals trapped inside the burning structures. Local fire departments are currently managing the scene. The fire in a residential area of Iwanai, on the northwestern coast of Hokkaido, burned down five buildings and damaged another, with an emergency caller reporting six people trapped inside, according to the local fire department.
+
+### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
+*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
+<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
+
+A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
+
+### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
+*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
+
+The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
+
+### [Should Indonesia really let China’s AI fact-check its news?](https://asiatimes.com/2026/12/should-indonesia-really-let-chinas-ai-fact-check-its-news/)
+*Asia Times* - Dec 24, 10:03 IST (iso: 2026-12-24T04:33:28+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Antara-Xinhua.jpg -->
+
+Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. They discussed artificial intelligence collaboration. Xinhua offered AI-assisted fact-checking tools to Antara. This partnership raises questions about editorial independence and the influence of Chinese technology on Indonesian state media operations. In November, Abdul Hakim, director of Antara, Indonesia’s state news agency, met the president of China’s state-run Xinhua News Agency in Beijing to discuss artificial intelligence.
+
+---
+
+## Americas
+
+### [Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run](https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio)
+*The Guardian* - Dec 26, 16:30 IST (iso: 2026-12-26T11:00:21+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b -->
+
+Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.
+
+### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
+*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
+
+UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
 
 ---
 
@@ -132,27 +144,9 @@ The United Arab Emirates has left the Quad group. The U. S. convened this coalit
 
 In Kherson region's Mala Shesternia, five children wrote letters to Saint Nicholas requesting an end to the war. They asked for safety and freedom from fear alongside their desired toys. The conflict continues to disrupt daily life in these frontline communities. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.
 
-### [Belarusian Couple Get 11 Years On Treason Charge For Helping Ukrainian Refugees](https://www.rferl.org/a/belarusian-evangelical-christians-andrei-and-varvara-latyshevich-jailed-for-helping-ukrainian-refugees/33926455.html)
-*Radio Free Europe / Liberty* - Dec 24, 13:49 IST (iso: 2026-12-24T08:19:15+00:00)
-<!-- image: https://gdb.rferl.org/7f93203b-9763-406e-4efc-08df5c40c93a_cx4_cy42_cw89_w1200_h630.jpg -->
-
-Andrei and Varvara Latyshevich, Belarusian evangelical Christians, received 11-year prison sentences for treason. They sheltered Ukrainian refugees, providing food, medicine, and travel help. The closed-door trial left key case details unknown to the public. Belarusian evangelical Christians Andrei and Varvara Latyshevich provided shelter, food, medicine, and travel assistance to Ukrainians fleeing Russian-occupied territory, according to a friend. Their closed-door treason trial has left key details of the case unknown.
-
-### [Russia-Ukraine Christmas Cease-Fire Takes Effect Hours After Deadly Russian Barrage](https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html)
-*Radio Free Europe / Liberty* - Dec 24, 13:29 IST (iso: 2026-12-24T07:59:09+00:00)
-<!-- image: https://gdb.rferl.org/f3c83c6b-c1ef-44ee-a0ba-8fc24be13f81_w1200_h630.jpg -->
-
-A 48-hour Christmas cease-fire between Russia and Ukraine took effect. It followed a deadly Russian missile barrage that struck Kyiv, Zaporizhzhya, and Dnipro. Ukrainian officials reported at least 19 people died in the attacks. A 48-hour Christmas cease-fire between Russia and Ukraine has taken effect following a deadly Russian barrage that struck Kyiv with ballistic missiles and also hit Zaporizhzhya and Dnipro, killing at least 19 people, according to Ukrainian officials.
-
-### [SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality](https://www.rferl.org/a/33926764.html)
-*Radio Free Europe / Liberty* - Dec 24, 04:20 IST (iso: 2026-12-23T22:50:29+00:00)
-<!-- image: https://gdb.rferl.org/1f67313a-da77-4024-75cb-08df13a869ed_w1200_h630.jpg -->
-
-SpaceX confirmed it restricted Starlink speeds in Ukraine after detecting drone warfare usage. The company stated these curbs disrupted Kyiv's defensive capabilities. Ukraine is now challenging the legality of these network limitations imposed during active combat operations. WASHINGTON -- SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks.
-
 ### [Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West](https://news.un.org/feed/view/en/story/2026/12/1169066)
 *UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image560x340cropped.jpg -->
 
 The UN reported at least 20 civilians killed and over 70 injured across Ukraine. Large-scale attacks struck Kyiv and Zaporizhzhia while hostilities continued in front-line areas. The aid coordination office confirmed the casualties from the recent wave of strikes. At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.
 
@@ -161,16 +155,6 @@ The UN reported at least 20 civilians killed and over 70 injured across Ukraine.
 <!-- image: https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=140&quality=85&auto=format&fit=max&s=1692aab5cd863ebbb6ed5fb9c15eefd0 -->
 
 Campaigners urged the UK government to act after Jimmy Lai was hospitalized. The Hong Kong media tycoon is serving a 20-year sentence. He turned 79 in prison two weeks ago. Supporters fear for his life due to his health condition. Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentenceCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago.
-
----
-
-## Global / Multilateral
-
-### [What’s changed, what’s next and why UN reform matters](https://news.un.org/feed/view/en/story/2026/12/1169052)
-*UN News* - Dec 22, 17:30 IST (iso: 2026-12-22T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image560x340cropped.jpg -->
-
-Guy Ryder, the United Nations Under-Secretary-General for Policy, assessed the UN80 Initiative as its initial phase concludes. The program aimed to streamline operations and enhance coordination across the global body. Ryder highlighted specific efforts to improve institutional efficiency during this period. The initiative now shifts focus to laying the groundwork for broader structural changes. These steps prepare the organization for future reform discussions.
 
 ---
 

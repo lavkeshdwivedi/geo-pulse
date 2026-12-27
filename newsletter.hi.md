@@ -1,22 +1,76 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 27, 2026 15:22 IST
+**अपडेट:** December 27, 2026 22:13 IST
 
 ---
 
 ## एशिया-प्रशांत
 
+### [BSF, पुलिस, आईबी और... पेट्रापोल बॉर्डर पर अब परिंदा भी नहीं मार सकता पर, शेख हसीना की वापसी को](https://hindi.news18.com/news/nation/bsf-police-ib-petrapole-border-security-double-sheikh-hasina-return-bangladesh-11089275.html)
+*News18 Hindi (World)* - Dec 27, 22:06 IST (iso: 2026-12-27T16:36:45+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/India-Bangladesh-Border-2026-12-bbd64ea50cfbb5cdc43faee05fabdbaf-1200x800.jpg -->
+
+पेट्रापोल सीमा पर शेख हसीना की संभावित वापसी को देखते हुए सुरक्षा दोगुनी कर दी गई है। पश्चिम बंगाल पुलिस, बीएसएफ और आईबी की तैनाती बढ़ाई गई है। डीजीपी और बीएसएफ प्रमुख ने सुरक्षा कमान संभाली है। Petrapole Border News: शेख हसीना के बांग्लादेश लौटने की चर्चाओं के बीच भारत-बांग्लादेश की पेट्रापोल सीमा पर जबरदस्त हलचल और हाई अलर्ट है.
+
+### [नदी उगलने लगी 1400 साल पुराना खजाना, पूरे शहर में मच गई लूट, सरकार की चेतावनी भी बेअसर](https://hindi.news18.com/news/ajab-gajab/viral-viral-china-river-treasure-hunt-1400-year-old-tang-coins-spark-chengdu-rush-as-authorities-issue-ultimatum-11089261.html)
+*News18 Hindi (World)* - Dec 27, 21:34 IST (iso: 2026-12-27T16:04:49+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/River-Treasure-Hunt-2026-12-911954f545a8aac0b0dd2f63f3f6907d-1200x800.jpg -->
+
+चेंगदू में जिन नदी की सफाई के दौरान 1400 साल पुराने तांबे के सिक्के मिले। खबर फैलते ही लोगों ने लूट शुरू कर दी। प्रशासन ने चेतावनी और स्टाफ तैनात करने के बावजूद भीड़ नियंत्रित नहीं की। अब सिक्के लौटाने का अल्टीमेटम दिया गया है। चीन के चेंगदू में जिन नदी की सफाई चल रही थी। इसी दौरान कीचड़ से तांग राजवंश के करीब 1,400 साल पुराने तांबे के सिक्के निकले.
+
+### [दुनिया की नजरों से गिर रहा पाकिस्तान? चीन, IMF और खाड़ी देशों के कर्ज की बैसाखी पर टिका जिन्ना का](https://hindi.news18.com/world/south-asia-pakistan-lost-his-image-to-world-jinnah-nation-depend-on-debt-from-china-imf-and-gulf-countries-11089011.html)
+*News18 Hindi (World)* - Dec 27, 18:46 IST (iso: 2026-12-27T13:16:47+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Pakistan-Economy-2026-12-4a452d711a362583684cd5f9c8d35d74-1200x800.jpg -->
+
+पाकिस्तान की अर्थव्यवस्था अंतरराष्ट्रीय कर्ज पर निर्भर है। द एक्सप्रेस ट्रिब्यून की रिपोर्ट के अनुसार, देश की 450 अरब डॉलर की अर्थव्यवस्था आईएमएफ, चीन और खाड़ी देशों के ऋणों पर टिकी है। इस बीच खैबर में आत्मघाती हमले ने विकास के दावों को प्रभावित किया है। Pakistan Economy News: इस्लामाबाद में कायदे-आजम की 150वीं जयंती के जश्न के बीच खैबर में हुए आत्मघाती हमले ने पाकिस्तान के 'चमकते विकास' वाले दावों की पोल खोल दी है.
+
+### [‘कोलकाता पहुंचीं शेख हसीना’, करीबी ने लीक कर दिया कल का सारा प्लान, क्यों तैयार खड़े 600 लोग?](https://hindi.news18.com/world/south-asia-exclusive-sheikh-hasina-reached-kolkata-claims-aide-hasan-mahmud-600-supporters-set-for-petrapole-border-march-on-dec-28-bangladesh-return-11088949.html)
+*News18 Hindi (World)* - Dec 27, 18:18 IST (iso: 2026-12-27T12:48:04+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-Bangladesh-Return-Prep-2026-12-bcf91ae803063485b5c45e2c06ce969b-1200x800.jpg -->
+
+बांग्लादेश के पूर्व विदेश मंत्री हसन महमूद का दावा है कि शेख हसीना कोलकाता पहुंच चुकी हैं। वे 28 दिसंबर को 600 समर्थकों के साथ पेट्रापोल बॉर्डर जाएंगी। महमूद ने गिरफ्तारी की कोशिश पर जनता के पलटवार की चेतावनी दी है। Sheikh Hasina Exclusive News: बांग्लादेश के पूर्व विदेश मंत्री हसन महमूद ने एक बड़ा दावा किया है. उनके मुताबिक, पूर्व प्रधानमंत्री शेख हसीना कोलकाता पहुंच चुकी हैं.
+
+### [शेख हसीना की वापसी से पहले बॉर्डर पर अलर्ट, ड्रोन से हो रही निगरानी](https://www.abplive.com/news/world/sheikh-hasina-bangladesh-return-live-updates-kolkata-dhaka-petrapole-beanpole-border-security-tarique-rahman-3232436)
+*ABP Live (World)* - Dec 27, 17:27 IST (iso: 2026-12-27T11:57:21+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/0cc26ee71e83d2a8e590b915e30d8cbb17983722637311368_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+शेख हसीना की वापसी से पहले बांग्लादेश ने सीमा पर सुरक्षा कड़ी कर दी। सेना और अर्धसैनिक बलों को तैनात किया गया। ड्रोन से निगरानी बढ़ाई गई है। समर्थक सड़कों पर प्रदर्शन कर रहे हैं। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की भारत से अपने वतन वापसी की प्रस्तावित तारीख से पहले रविवार को प्रमुख राजमार्गों और सीमावर्ती इलाकों में सुरक्षा कड़ी कर दी है और देश में जारी अशांति के बीच सेना और अर्धसैनिक बलों के जवानों को तैनात किया गया है.
+
+### [‘घर से निकलो…बेनापोल बॉर्डर पहुंचो’, शेख हसीना ने प्रदर्शनकारियों से की डायरेक्ट बात, और तगड़ा हो](https://hindi.news18.com/world/south-asia-sheikh-hasina-talk-directly-on-phone-to-supporters-ask-them-to-march-to-benapole-border-ahead-of-dec-28-bangladesh-return-11088844.html)
+*News18 Hindi (World)* - Dec 27, 17:05 IST (iso: 2026-12-27T11:35:19+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-2026-12-43749e3e110cb2a32deb268480b85c9b-1200x800.jpg -->
+
+अवामी लीग का दावा है कि शेख हसीना ने गोपालगंज में समर्थकों से बेनापोल बॉर्डर की ओर मार्च करने की अपील की। पार्टी इसे 28 दिसंबर को होने वाली उनकी घर वापसी का संकेत मानती है। अवामी लीग का दावा है कि बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने गोपालगंज में अपने कार्यकर्ताओं और समर्थकों से सीधी बात की है.
+
+### [शेख हसीना को वापस लेने की बांग्लादेश की मांग पर भारत का जवाब, जानें क्या कहा?](https://www.abplive.com/news/india/india-rejects-sheikh-hasina-extradition-bangladesh-political-charges-3232421)
+*ABP Live (India)* - Dec 27, 16:56 IST (iso: 2026-12-27T11:26:46+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/4357ab0ab0793b934b7ad4a7c1bfb1e21798370787792425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+भारत ने शेख हसीना के प्रत्यर्पण की बांग्लादेश की मांग पर स्पष्ट रुख अपनाया है। नई दिल्ली ने कहा कि राजनीतिक आरोपों में प्रत्यर्पण से इनकार किया जा सकता है। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना के प्रत्यर्पण की मांग पर भारत ने अपना रुख स्पष्ट किया है. भारत ने कहा है कि अगर किसी व्यक्ति के खिलाफ लगाए गए आरोप राजनीतिक प्रकृति के हैं या उसे राजनीतिक विचारों के आधार पर निशाना बनाए जाने की आशंका है तो प्रत्यर्पण से इनकार किया जा सकता है.
+
+### [क्या मुझे PM बनना होगा? 32 साल से बांग्लादेश जाने को तरस रहीं तसलीमा, शेख हसीना की वापसी पर दागा](https://hindi.news18.com/news/nation/taslima-nasrin-pain-exiled-from-bangladesh-for-32-years-question-sheikh-hasina-return-11088727.html)
+*News18 Hindi (World)* - Dec 27, 16:55 IST (iso: 2026-12-27T11:25:38+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Taslima-Nasrin-Sheikh-Hasina-2026-12-1feeba22bda2934b30f5a1decec569d9-1200x800.jpg -->
+
+लेखिका तसलीमा नसरीन ने शेख हसीना की वापसी का समर्थन किया है। उन्होंने मौजूदा सरकार को बदले की राजनीति से बचने की सलाह दी और हसीना के शासन पर सवाल उठाए। Taslima Nasrin Sheikh Hasina: निर्वासन का 32 साल लंबा दर्द झेल रहीं लेखिका तसलीमा नसरीन ने बांग्लादेश की सियासत पर यह सबसे तीखा सवाल दागा है. पूर्व प्रधानमंत्री शेख हसीना की बांग्लादेश वापसी का समर्थन करते हुए तसलीमा ने न सिर्फ मौजूदा सरकार को बदले की राजनीति से बचने की नसीहत दी है, बल्कि खुद हसीना के लंबे शासनकाल की पोल भी खोल दी है.
+
+### [शेख हसीना का वारिस कौन? बेटे जॉय को राजनीति में दिलचस्पी नहीं, बेटी संभालेंगी विरासत?](https://hindi.news18.com/world/south-asia-sheikh-hasina-successor-awami-league-leadership-son-sajeeb-wazed-joy-daughter-saima-wazed-abdul-momen-interview-11088837.html)
+*News18 Hindi (World)* - Dec 27, 16:31 IST (iso: 2026-12-27T11:01:35+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/Major-sacked-Syed-Ziaul-Haque-1600-x-900-px-2026-09-28T165518.331-2026-09-66d68b29de9bbb5f851b215a92d04faf-1200x800.jpg -->
+
+पूर्व विदेश मंत्री ए. के. अब्दुल मोमेन का मानना है कि शेख हसीना के बेटे जॉय की राजनीति में दिलचस्पी नहीं है। उन्होंने बेटी साइमा को परिपक्व बताया, लेकिन किसी को उत्तराधिकारी नहीं घोषित किया। अब्दुल मोमेन ने अपनी राय रखी है. उनके मुताबिक, हसीना के बेटे सजीब वाजेद जॉय की राजनीति में खास दिलचस्पी नहीं है, जबकि बेटी साइमा वाजेद परिपक्व हैं.
+
 ### [भारत-बांग्लादेश बॉर्डर पर हाई अलर्ट, BSF के IG और DIG पहुंचे, दूसरी तरफ भी बढ़े सैनिक](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-india-bangladesh-border-high-alert-petrapole-benapole-bsf-11088665.html)
-*News18 Hindi (World)* - Dec 27, 15:19 IST (iso: 2026-12-27T09:49:41+00:00)
+*News18 Hindi (World)* - Dec 27, 15:27 IST (iso: 2026-12-27T09:57:14+00:00)
 <!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-sheikh-hasian-2026-12-ae3f3c9c4129ec08c3b182ca6ed3d7b8-1200x800.jpg -->
 
 शेख हसीना की वापसी के बीच भारत-बांग्लादेश सीमा पर हाई अलर्ट जारी किया गया है। पेट्रापोल और बेनापोल में बीएसएफ अधिकारियों ने सुरक्षा जांच की। सीमा पर बढ़े सैनिकों के कारण व्यापार और यातायात प्रभावित हुआ है। शेख हसीना की 28 दिसंबर को बांग्लादेश वापसी के ऐलान के बीच भारत-बांग्लादेश सीमा पर सुरक्षा कड़ी कर दी गई है. पेट्रापोल में BSF के ADG और DIG ने सुरक्षा व्यवस्था का जायजा लिया, जबकि बेनापोल में इंटरनेशनल क्राइम्स ट्रिब्यूनल की 12 सदस्यीय टीम ने संभावित प्रवेश मार्गों और गिरफ्तारी की तैयारियों का निरीक्षण किया.
 
-### [शेख हसीना की वापसी से पहले बॉर्डर पर पहुंची ICT की टीम, तुरंत गिरफ्तार करने की तैयारी](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-live-news-december-28-faridpur-violence-arson-shooting-benapole-border-livenews-11087827.html)
-*News18 Hindi (World)* - Dec 27, 15:09 IST (iso: 2026-12-27T09:39:08+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-return-2026-12-b59fb4aab889de16dde96ccfba88bce2-1200x800.jpg -->
+### ['मुझे हमेशा अपने...', शेख हसीना की बांग्लादेश वापसी पर क्या बोले CM शुभेंदु अधिकारी](https://www.abplive.com/news/india/west-bengal-cm-suvendu-adhikari-on-sheikh-hasina-announcement-return-bangladesh-3232371)
+*ABP Live (India)* - Dec 27, 15:03 IST (iso: 2026-12-27T09:33:42+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/9402c1c240886b99d009122bfa71818217983632685511200_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
-शेख हसीना के 28 दिसंबर को बांग्लादेश लौटने के ऐलान से पहले फरीदपुर में अवामी लीग समर्थकों ने गाड़ियां फूंकीं। गोलीबारी में कई लोग घायल हुए। बेनापोल बॉर्डर पर सुरक्षा कड़ी कर दी गई है। Bangladesh Live Updates: शेख हसीना के 28 दिसंबर को बांग्लादेश लौटने के ऐलान से पहले देश में तनाव बढ़ गया है. हसीना की वापसी की अभी भारत सरकार या BSF ने पुष्टि नहीं की है.
+पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने शेख हसीना की वापसी को भारत सरकार का मामला बताया। उन्होंने कहा कि केंद्रीय गृह मंत्रालय ने राज्य पुलिस को इस संबंध में निर्देश दिए हैं। अधिकारी ने कोलकाता में पत्रकारों से बातचीत में यह जानकारी साझा की। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना के 28 दिसंबर को अपने देश लौटने के ऐलान पर पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने कहा कि ये भारत सरकार से जुड़ा मामला है.
 
 ### [बांग्लादेश में पत्रकारों पर कार्रवाई, अवामी लीग से संबंध के आरोप में 8 गिरफ्तार; अखबार के दफ्तर पर](https://www.patrika.com/world-news/bangladesh-sheikh-hasina-return-8-journalists-arrested-21334648)
 *Patrika (World)* - Dec 27, 14:50 IST (iso: 2026-12-27T09:20:45+00:00)
@@ -24,149 +78,99 @@
 
 ढाका में पुलिस ने प्रतिदिन खबर अखबार के दफ्तर पर छापा मारकर 16 लोगों को गिरफ्तार किया। इनमें आठ पत्रकार शामिल हैं। पुलिस का आरोप है कि वहां प्रतिबंधित अवामी लीग के कार्यकर्ता गैरकानूनी योजना बना रहे थे। Bangladesh Violence: बांग्लादेश में राजनीतिक तनाव के बीच पत्रकारों की गिरफ्तारी का मामला सामने आया है। इनमें 8 पत्रकार भी शामिल हैं।
 
-### [पैसों के लिए मुखबिरी करने लगा कंगाल पाकिस्तान, अमेरिका को बताया तालिबान का चार साल पुराना सच?](https://www.amarujala.com/world/mystery-surrounding-death-of-american-citizen-missing-for-four-years-pakistan-mediation-between-us-and-taliban-2026-12-27)
-*Amar Ujala World* - Dec 27, 12:58 IST (iso: 2026-12-27T07:28:50+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/sakataka_3ecba7a4a5a48fc78b1dc6492ca2d2a1.jpeg?w=1200&dpr=1.0 -->
-
-अमेरिका ने पाकिस्तान से अफगानिस्तान में चार वर्षों से लापता अमेरिकी नागरिक की मौत के पीछे तालिबान की भूमिका के बारे में जानकारी मांगी है। पाकिस्तान ने अमेरिकी अधिकारियों को बताया कि तालिबान ने 2021 में इस नागरिक की हत्या कर दी थी। यह खुलासा तब हुआ जब दोनों देशों के बीच तालिबान शासन के बाद से पहली बार सीधी बातचीत हो रही थी। अमेरिका ने पाकिस्तान से इस मामले की जांच में मदद करने और तालिबान पर दबाव बनाने की मांग की है।
-
-### [नेपाल में केबल से टकराकर क्रैश हुआ हेलिकॉप्टर, खाई में गिरते ही लगी आग; पायलट समेत 4 की मौत](https://www.patrika.com/world-news/nepal-helicopter-crash-dolakha-simrik-air-four-dead-tuin-cable-tamakoshi-river-21334529)
-*Patrika (World)* - Dec 27, 12:54 IST (iso: 2026-12-27T07:24:45+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Nepal-Helicopter-Crash.webp -->
-
-नेपाल के दोलखा जिले में रविवार को सिम्रिक एयर का हेलिकॉप्टर नदी की घाटी में गिरकर जल गया। दुर्घटना में पायलट समेत चारों यात्रियों की मौत हो गई। हेलिकॉप्टर हाइड्रो पॉवर प्रोजेक्ट के लिए निर्माण सामग्री ले जा रहा था। पुलिस ने घटनास्थल से चारों जले हुए शव बरामद किए हैं। Nepal Helicopter Crash: नेपाल के बागमती प्रांत के दोलखा जिले में रविवार की सुबह एक बड़ा हेलीकॉप्टर हादसा हुआ।
-
-### [नेपाल में नदी के ऊपर बंधे तार से टकराकर हेलिकॉप्टर क्रैश, मलबे से 4 शव निकाले गए, 2 महीने में दूसरा](https://hindi.news18.com/world/south-asia-nepal-dolkha-helicopter-crash-simik-air-9n-akd-tamakoshi-river-cable-collision-four-bodies-recovered-11088351.html)
-*News18 Hindi (World)* - Dec 27, 12:35 IST (iso: 2026-12-27T07:05:27+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/nepal-helicopter-crash-2026-12-83263dc7fadf42ded013fff29e3ffb26-1200x800.jpg -->
-
-A Simrik Air helicopter crashed near Lamabagar in Dolakha district after striking a power line over a river. The aircraft, carrying equipment for a hydropower project from Kathmandu, was flown by Captain Bimal Sharma. Police recovered four bodies from the wreckage. नेपाल के दोलखा जिले में रविवार सुबह सिमरिक एयर का हेलिकॉप्टर नदी के ऊपर बंधे तार से टकराकर क्रैश हो गया.
-
-### ['हसीना के साथ अनहोनी का कर रहे इंतजार': अमेरिका पर भड़के बांग्लादेश के पूर्व विदेश मंत्री, भारत पर](https://www.amarujala.com/world/waiting-for-untoward-to-happen-to-hasina-former-bangladesh-foreign-minister-lashes-out-us-what-say-about-india-2026-12-27)
-*Amar Ujala World* - Dec 27, 11:35 IST (iso: 2026-12-27T06:05:58+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/bgalthasha-ka-parava-vathasha-matara-eka-abthal-mamana_698e17c92b787a536f7c71deda2ebfc5.jpeg?w=1200&dpr=1.0 -->
-
-बांग्लादेश के पूर्व विदेश मंत्री ने अमेरिका पर नाराजगी जताई। उन्होंने कहा कि हसीना के साथ अनहोनी का इंतजार किया जा रहा है। भारत के प्रति भी उनकी टिप्पणी थी। 'हसीना के साथ अनहोनी का कर रहे इंतजार': अमेरिका पर भड़के बांग्लादेश के पूर्व विदेश मंत्री, भारत पर।
-
-### [शेख हसीना की वापसी से पहले बांग्लादेश में कुछ बड़ा होने वाला है? सीमा पर पाकिस्तानी स्नाइपर्स के](https://www.patrika.com/world-news/sheikh-hasina-return-bangladesh-high-alert-pakistan-snipers-claim-21334162)
-*Patrika (World)* - Dec 27, 11:35 IST (iso: 2026-12-27T06:05:35+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasina-Bangladesh-Return-2.webp -->
-
-शेख हसीना की वापसी की चर्चा से बांग्लादेश में तनाव बढ़ा है। अवामी लीग ने सुरक्षा बलों के तैनाती के आदेश पर सवाल उठाए। सीमा पर सुरक्षा बढ़ाई गई है। Sheikh Hasina Return: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की वापसी की चर्चा के बीच देश में तनाव बढ़ गया है। उनकी पार्टी अवामी लीग ने गृह मंत्री सलाहुद्दीन अहमद के सुरक्षा बलों को पूरी ताकत से तैनात करने के आदेश पर सवाल उठाए हैं।
-
-### [निर्माण सामग्री ले जा रहा चॉपर दोलखा में दुर्घटनाग्रस्त, चार लोगों की मौत](https://www.amarujala.com/world/nepal-helicopter-crash-updates-chopper-ferrying-construction-materials-crashes-in-dolakha-police-rescue-news-2026-12-27)
-*Amar Ujala World* - Dec 27, 11:30 IST (iso: 2026-12-27T06:00:34+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/brakaga-nayaja_654cddd5b185f9b7ac23aab0f4916054.jpeg?w=1200&dpr=1.0 -->
-
-नेपाल के दोलखा में हेलीकॉप्टर दुर्घटनाग्रस्त हो गया। निर्माण सामग्री ले जा रहा यान गिरा। चार लोगों की मौत हुई। नेपाल में हेलीकॉप्टर हादसा: निर्माण सामग्री ले जा रहा चॉपर दोलखा में दुर्घटनाग्रस्त, चार लोगों की मौत।
-
-### ['मां से इतना डरते हो तो गिरफ्तार कैसे करोगे?', शेख हसीना की वापसी पर बोले बेटे सजीब वाजेद जॉय](https://hindi.news18.com/world/south-asia-sheikh-hasina-son-sajeeb-wazed-joy-attack-bangladesh-bnp-government-return-arrest-exclusive-11088213.html)
-*News18 Hindi (World)* - Dec 27, 11:21 IST (iso: 2026-12-27T05:51:14+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-2026-12-d5aeb67651161869adeeedd6b6f34053-1200x800.jpg -->
-
-सजीब वाजेद जॉय ने सरकार पर हसीना की वापसी से डरने का आरोप लगाया। उन्होंने पूछा कि गिरफ्तारी की इच्छा हो तो आने से क्यों रोका जाता है। सीमा सुरक्षा पर भी सवाल उठाए। शेख हसीना के बेटे सजीब वाजेद जॉय ने बांग्लादेश सरकार पर आरोप लगाया है कि वह उनकी मां की वापसी से डरी हुई है. CNN-News18 से बातचीत में जॉय ने सवाल किया कि अगर सरकार हसीना को गिरफ्तार करना चाहती है, तो उन्हें देश में आने से रोक क्यों रही है.
-
-### [इंडोनेशिया तक कांपी धरती, रिक्टर स्केल पर तीव्रता 5.4 मापी गई; कितनी जनहानि?](https://www.amarujala.com/world/philippines-earthquake-indonesia-aftershocks-richter-scale-magnitude-usgs-tremors-casualties-rescue-hindi-news-2026-12-27)
-*Amar Ujala World* - Dec 27, 09:57 IST (iso: 2026-12-27T04:27:38+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/18/bhakapa_d100e4e5fef7c95c7372002281edca2a.jpeg?w=1200&dpr=1.0 -->
-
-फिलीपींस में 5.4 तीव्रता का भूकंप आया। धरती कांपने की लहर इंडोनेशिया तक पहुंची। मौजूदा जानकारी में जनहानि या क्षति का कोई आंकड़ा उपलब्ध नहीं है। फिलीपींस में भूकंप: इंडोनेशिया तक कांपी धरती, रिक्टर स्केल पर तीव्रता 5.4 मापी गई; कितनी जनहानि?
-
-### [हसीना को सिर्फ प्रत्यर्पण के जरिए वापस लेगा बांग्लादेश, तारिक रहमान ने भारत को भेजा संदेश](https://www.patrika.com/world-news/sheikh-hasina-extradition-bangladesh-message-to-india-21332366)
-*Patrika (World)* - Dec 27, 09:36 IST (iso: 2026-12-27T04:06:08+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-2.webp -->
-
-बांग्लादेश ने भारत को राजनयिक पत्र भेजकर अपना रुख साफ किया है। ढाका ने कहा कि अपदस्थ प्रधानमंत्री शेख हसीना को केवल प्रत्यर्पण प्रक्रिया के जरिए ही वापस लिया जाएगा। कोई अन्य विकल्प तय नहीं किया गया है। Sheikh Hasina extradition: बांग्लादेशी मीडिया रिपोर्टों के मुताबिक ढाका ने नई दिल्ली को बता दिया है कि वह अपदस्थ प्रधानमंत्री शेख हसीना को केवल प्रत्यर्पण के जरिए ही वापस लेगा।
-
-### [राष्ट्रपति लूला का अनोखा दावा- चीन और भारत से भी बड़ी है मेरी 'सेना', जानिए किस फौज की कर रहे बात](https://www.amarujala.com/world/brazil-president-lula-claim-my-army-is-even-larger-than-china-and-india-find-out-which-force-referring-2026-12-27)
-*Amar Ujala World* - Dec 27, 07:55 IST (iso: 2026-12-27T02:25:07+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/brajal-ka-rashhatarapata-ll-tha-salva_4b42585841300c1dd65b0414b758eabc.jpeg?w=1200&dpr=1.0 -->
-
-ब्राजील के राष्ट्रपति लूला ने दावा किया कि उनकी 'सेना' चीन और भारत से भी बड़ी है। उन्होंने इससे तात्पर्य अपनी जनसंख्या या सामाजिक बल से किया। यह बयान विदेशी नीति के संदर्भ में आया। राष्ट्रपति लूला का अनोखा दावा- चीन और भारत से भी बड़ी है मेरी 'सेना', जानिए किस फौज की कर रहे बात।
-
-### [शेख हसीना क्यों लौट रहीं बांग्लादेश? बेटी साइमा ने बताया कारण, कहा- वह लोगों को प्रताड़ित होते नहीं](https://www.patrika.com/world-news/sheikh-hasina-return-bangladesh-daughter-saima-wazed-statement-21328564)
-*Patrika (World)* - Dec 27, 07:50 IST (iso: 2026-12-27T02:20:26+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/shiekh-hasina-and-saima-wazeed.webp -->
-
-बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की वापसी की संभावनाएं बढ़ी हैं। उनकी बेटी साइमा वाजेद ने कहा कि मां अपनी जान जोखिम में डालकर लौट रही हैं। ढाका में तारिक रहमान सरकार ने कहा कि उन्हें पहुंचते ही गिरफ्तार किया जाएगा। Sheikh Hasina Bangladesh Return: पेट्रापोल-बेनापोल बॉर्डर के रास्ते बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की संभावित वापसी को लेकर हलचल तेज है।
-
-### [मैं मौत से नहीं डरती...आज कोलकाता पहुंचेंगी शेख हसीना, तारिक रहमान हुए बेचैन, बेनापोल बॉर्डर पर](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-today-reach-kolkata-say-i-do-not-fear-death-benapole-border-on-boil-tarique-rahman-11087772.html)
-*News18 Hindi (World)* - Dec 27, 07:46 IST (iso: 2026-12-27T02:16:27+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-bangladesh-2026-12-fef808aece9d2ae48a935ae85fae5a68-1200x800.jpg -->
-
-शेख हसीना 27 दिसंबर को कोलकाता पहुंचेंगी और 28 दिसंबर को बेनापोल से बांग्लादेश जाएंगी। देश में हिंसा के दौरान अब तक 10 लोगों की मौत हुई है। Sheikh Hasina Bangladesh Return: शेख हसीना ने जबसे बांग्‍लादेश जाने का ऐलान किया है, प्रधानमंत्री तारिक रहमान की सांसें फूल गई हैं. दूसरी तरफ, पूरा बांग्‍लादेश जल उठा है. देश के विभिन्‍न हिस्‍सों में आगजनी और हिंसा का दौर शुरू है.
-
 ---
 
-## अमेरिका
+## मध्य पूर्व और अफ्रीका
 
-### [एक तरफ बारिश, दूसरी तरफ होगी बर्फबारी, नॉरईस्टर तूफान बढ़ाएगा ठंड, हजारों फ्लाइट्स पर असर](https://hindi.news18.com/world/america-east-coast-noreaster-storm-flight-delays-cancellations-flood-warning-new-york-boston-heavy-rain-snow-11088569.html)
-*News18 Hindi (World)* - Dec 27, 14:40 IST (iso: 2026-12-27T09:10:44+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/us-news-21-2026-12-56beb662ef74c3281077faf713d3b2ff-1200x800.jpg -->
+### [इजरायल में सरकार के खिलाफ प्रदर्शनों के दौरान हिंसा, प्रधानमंत्री बोले- उपद्रव और भड़काऊ बयान](https://www.patrika.com/world-news/israel-tel-aviv-protests-violence-prime-minister-warning-21335793)
+*Patrika (World)* - Dec 27, 21:24 IST (iso: 2026-12-27T15:54:47+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Israel-Protest-News.webp -->
 
-अमेरिका के पूर्वी तट पर नॉरईस्टर तूफान की चेतावनी जारी है। तेज बारिश और बर्फबारी से करीब आठ हजार उड़ानें देरी से हुईं। चार सौ से अधिक उड़ानें रद्द हो चुकी हैं। हजारों घरों में बिजली अभी भी बंद है। क्रिसमस की छुट्टियों के बाद अमेरिका लौट रहे लाखों लोगों की मुश्किलें बढ़ सकती हैं. पूर्वी तट पर नॉरईस्टर तूफान आने की चेतावनी है.
+तेल अवीव में नई सरकार के खिलाफ प्रदर्शनों के दौरान पुलिस और प्रदर्शनकारियों के बीच हिंसा हुई। प्रधानमंत्री गादी आइзенकोट ने शांतिपूर्ण प्रदर्शन का समर्थन किया। उन्होंने हिंसा और भड़काऊ गतिविधियों को बर्दाश्त नहीं करने का संकेत दिया। Israel Protest News: इजरायल में नई सरकार के खिलाफ जारी प्रदर्शनों के बीच राजधानी तेल अवीव में शनिवार रात हिंसा और अफरा-तफरी की स्थिति बन गई।
 
-### [1 जनवरी से ग्रीन कार्ड के नियमों में होंगे बड़े बदलाव, नागरिकता के लिए सोशल मीडिया की जानकारी जरूरी](https://www.patrika.com/world-news/us-green-card-rules-changes-january-2027-uscis-citizenship-eb5-21334393)
-*Patrika (World)* - Dec 27, 13:14 IST (iso: 2026-12-27T07:44:43+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/US-Green-Card-Rules.webp -->
+### [कैमरून में ‘मौत का कॉन्सर्ट’! 9 महिलाओं की भगदड़ में कुचलकर मौत, जश्न की रात हुआ क्या था?](https://hindi.news18.com/world/rest-of-world-cameroon-concert-stampede-kills-9-women-ahead-of-tiakola-show-in-yaounde-crowd-crush-sparks-probe-11089159.html)
+*News18 Hindi (World)* - Dec 27, 20:21 IST (iso: 2026-12-27T14:51:36+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Cameroon-Concert-Stampede-2026-12-9b11c17b9c8152ecb1f1ddd0f155c844-1200x800.jpg -->
 
-अमेरिका में जनवरी 2027 से ग्रीन कार्ड और नागरिकता नियमों में बदलाव आएंगे। निवेश आधारित वीजा की न्यूनतम सीमा बढ़ेगी। नागरिकता के लिए आवेदकों को पिछले पांच वर्षों के सोशल मीडिया उपयोगकर्ता नाम देने होंगे। US Citizenship Rules: अमेरिका ने अपने ग्रीन कार्ड और नागरिकता आवेदन की प्रक्रिया में कई बड़े बदलाव करने की घोषणा की है, जो जनवरी 2027 से लागू होने जा रहे हैं।
+याउंडे में टियाकोला के कॉन्सर्ट से पहले स्टेडियम के बाहर भगदड़ मच गई। इस हादसे में नौ युवा महिलाओं की कुचलकर मौत हो गई। शाम सात बजे एंट्री गेट पर भीड़ का दबाव बढ़ने से हालात बिगड़े। प्रशासन ने आधी रात को इमरजेंसी प्रेस कॉन्फ्रेंस बुलाई। कैमरून की राजधानी याउंडे में बड़ा हादसा हो गया है, फ्रेंच रैपर टियाकोला के कॉन्सर्ट से पहले नगोआ-एकेले मिलिट्री स्टेडियम के बाहर भगदड़ मची.
 
-### [शिक्षिका और हिंदू छात्र के रिश्ते पर विवाद, नाबालिग की मौत; मामले में कौन-कौन से हुए खुलासे?](https://www.amarujala.com/world/new-york-teacher-probed-over-relationship-with-teen-who-died-by-suicide-2026-12-27)
-*Amar Ujala World* - Dec 27, 08:17 IST (iso: 2026-12-27T02:47:58+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/aarapa-shakashhaka_7d5f96796e489161c07c91bb1ffec21e.jpeg?w=1200&dpr=1.0 -->
+### [तुर्की के ड्रोन ने उड़ा दिया ‘आका चीन’ का रडार, दुनिया के सामने हुई घनी बेइज्जती, खरीदने वालों ने](https://hindi.news18.com/world/china-turkish-akinci-drone-destroys-china-jy-11b-radar-in-sudan-major-blow-to-beijing-air-defense-export-claims-near-kurmuk-11089021.html)
+*News18 Hindi (World)* - Dec 27, 19:28 IST (iso: 2026-12-27T13:58:39+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Bayraktar-AKINCI-Drone-2026-12-cd407dec32285924c0b997d0aa325e43-1200x800.jpg -->
 
-न्यूयॉर्क में एक शिक्षिका पर किशोर छात्र के साथ संबंध रखने का आरोप है। उस छात्र ने आत्महत्या कर ली है। पुलिस मामले की जांच कर रही है और संबंधों के कारणों को समझने की कोशिश कर रही है। शिक्षिका और हिंदू छात्र के रिश्ते पर विवाद, नाबालिग की मौत; मामले में कौन-कौन से हुए खुलासे?
+सूडान में तुर्की-निर्मित बायरकटार ड्रोन ने चीनी JY-11B रडार को नष्ट कर दिया। इस हमले से RSF की चेतावनी क्षमता कमजोर पड़ गई। इथियोपिया सीमा के पास सेना को हवाई बढ़त मिली। चीनी रडार की विश्वसनीयता पर सवाल खड़े हो गए हैं। सूडान के ब्लू नाइल राज्य में कुरमुक के पास सूडानी सेना के तुर्की-निर्मित बायरकटार अकिंची ड्रोन ने चीन में बने JY-11B रडार को तबाह कर दिया.
 
-### ['क्यूबा से अमेरिका को खतरा नहीं': संभावित सैन्य कार्रवाई पर सांसदों ने ट्रंप प्रशासन को चेताया](https://www.amarujala.com/world/bipartisan-us-lawmakers-warn-trump-against-military-action-in-cuba-questions-legal-basis-2026-12-27)
-*Amar Ujala World* - Dec 27, 07:35 IST (iso: 2026-12-27T02:05:00+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/danalda-tarapa-amaraka-rashhatarapata_e668b0921d02cbf2fa5e337894f7d635.jpeg?w=1200&dpr=1.0 -->
+### [कैमरून में फ्रांसीसी रैपर तियाकोला के कॉन्सर्ट से पहले भगदड़, 11 शव अस्पताल पहुंचे, कई और मौत की खबर](https://www.patrika.com/world-news/cameroon-stampede-tiakola-concert-yaounde-11-bodies-21335313)
+*Patrika (World)* - Dec 27, 17:36 IST (iso: 2026-12-27T12:06:16+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Cameroon-Stampede-News.webp -->
 
-अमेरिकी सांसदों ने ट्रंप प्रशासन को चेताया है कि क्यूबा से अमेरिका को कोई खतरा नहीं है। उन्होंने संभावित सैन्य कार्रवाई के विरोध में अपनी बात रखी है। 'क्यूबा से अमेरिका को खतरा नहीं': संभावित सैन्य कार्रवाई पर सांसदों ने ट्रंप प्रशासन को चेताया; क्या कहा?
+याउंडे में तियाकोला के कॉन्सर्ट से पहले भगदड़ मच गई। सेंट्रल हॉस्पिटल में 11 शव पहुँचे हैं। सरकार ने अभी तक आधिकारिक मृत्यु संख्या की पुष्टि नहीं की है। घटना शनिवार देर शाम हुई। Cameroon Stampede News: अफ्रीकी देश कैमरून की राजधानी याउंडे में फ्रांसीसी रैपर तियाकोला के कॉन्सर्ट से पहले भगदड़ मच गई। मीडिया रिपोर्ट्स के मुताबिक इस हादसे में कई लोगों की मौत होने की खबर है।
+
+### [होर्मुज में बारूदी सुरंगों से टैंकरों में लगी आग, परमाणु कार्यक्रम पर भी ईरान की दो टूक; अमेरिका को](https://www.patrika.com/world-news/iran-oil-tankers-fire-strait-of-hormuz-sea-mines-nuclear-programme-21335271)
+*Patrika (World)* - Dec 27, 17:26 IST (iso: 2026-12-27T11:56:05+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Strait-of-Hormuz.webp -->
+
+होर्मुज स्ट्रेट में दो टैंकरों में बारूदी सुरंगों से आग लगी। ईरान ने अमेरिका को सख्त संदेश दिया। समुद्री जहाजों को ईरानी नियम मानने होंगे। परमाणु कार्यक्रम जारी रहेगा। Iran Nuclear Programme News: मिडिल ईस्ट में बढ़ते तनाव के बीच होर्मुज स्ट्रेट से बड़ी खबर सामने आई है। ईरान ने स्पष्ट कहा है कि समुद्री रास्ते से गुजरने वाले जहाजों को उसके नियम मानने होंगे।
 
 ---
 
 ## दुनिया
 
-### [पाकिस्‍तान में ऑनर किलिंग, युवक और विवाहित महिला की गोली मारकर हत्‍या, एक ही कमरे में मिले शव](https://hindi.news18.com/world/pakistan-pakistan-honour-killing-man-and-woman-shot-dead-in-khyber-pakhtunkhwa-11088469.html)
-*News18 Hindi (World)* - Dec 27, 13:06 IST (iso: 2026-12-27T07:36:23+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/honour-killing-2026-12-e66d778c3ecee97da2927c3ab2ac8017-1200x800.jpg -->
+### [‘यह बहुत चिंताजनक...’, आरक्षण पर जस्टिस स्वामीनाथन के बयान से कांग्रेस नाराज, CJI से की ये मांग](https://www.abplive.com/news/india/congress-kc-venugopal-seeks-cji-suryakant-intervention-after-madras-judge-reservation-remarks-3232443)
+*ABP Live (India)* - Dec 27, 18:46 IST (iso: 2026-12-27T13:16:50+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/08ce9b79c728ec214840fc13edb9161e17983750657491126_original.png?impolicy=abp_cdn&imwidth=1200 -->
 
-पाकिस्तान में मूंछ के विवाद पर एक विवाहित महिला और युवक की गोली मारकर हत्या कर दी गई। पुलिस ने दोनों शवों को एक ही कमरे में बरामद किया। मामले की छानबीन शुरू कर दी गई है। पाकिस्‍तान में मूंछ की खात‍िर एक बार फिर से बर्बरता की सीमा लांघी गई है. एक विवाहित महिला और युवक की गोली मारकर हत्‍या कर दी गई है.
+कांग्रेस महासचिव केसी वेणुगोपाल ने मुख्य न्यायाधीश सूर्यकांत से मद्रास हाई कोर्ट के जज जीआर स्वामीनाथन के आरक्षण पर बयान के विरुद्ध हस्तक्षेप की मांग की। वे जजों के ऐसे सार्वजनिक बयानों को रोकने का अनुरोध किया है जो न्यायपालिक की विश्वसनीयता को प्रभावित करते हैं। मद्रास हाई कोर्ट के जज जस्टिस जीआर स्वामीनाथन की तरफ से आरक्षण मुद्दे पर की गई टिप्पणी को लेकर कांग्रेस के संगठन महासचिव केसी वेणुगोपाल ने बड़ा बयान दिया है.
 
-### [बर्फ की सफेद चादर में लिपटा कश्मीर: कहीं बर्फबारी का आनंद तो कहीं आफत से जूझते लोग, सड़कें बंद और](https://www.amarujala.com/jammu-and-kashmir/srinagar/the-kashmir-valley-wrapped-in-a-white-blanket-of-snow-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 12:25 IST (iso: 2026-12-27T06:55:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/kashamara-ma-bhara-brafabra_f0dedc5d1af272ebf437a40e0cc8cefd.jpeg?w=1200&dpr=1.0 -->
+### [इस राज्य में वंदे मातरम की दो से ज्यादा पंक्तियां गाने पर होगी कार्रवाई, मंत्री ने दी चेतावनी](https://www.abplive.com/news/india/karnataka-vande-mataram-two-stanzas-rule-legal-action-shivaraj-tangadagi-3232444)
+*ABP Live (India)* - Dec 27, 18:11 IST (iso: 2026-12-27T12:41:25+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/b615c5b736a04d6b09e59a9e74e775ce1798375224753425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
-श्रीनगर में एक दिन में करीब 30 सेंटीमीटर बर्फबारी हुई, जिससे 10 साल पुराना रिकॉर्ड टूट गया। बडगाम, कुपवाड़ा, अनंतनाग और सोनमर्ग समेत कई इलाके बर्फ की मोटी चादर में ढक गए। भारी बर्फबारी और बारिश के कारण क्षेत्र में सड़क और हवाई सेवाएं प्रभावित हुईं। कई मार्ग बंद रहने से यातायात ठप्प हो गया और लोगों को कठिनाइयों का सामना करना पड़ा।
+कर्नाटक के संस्कृति मंत्री शिवराज तंगाडागी ने सरकारी कार्यक्रमों में वंदे मातरम के दो अंतरों से ज्यादा गाने पर कार्रवाई की चेतावनी दी है। सरकार ने स्पष्ट निर्देश जारी किए हैं। इनका उल्लंघन करने पर संबंधित लोगों के खिलाफ आपराधिक मामला दर्ज किया जा सकता है। कर्नाटक में सरकारी कार्यक्रमों में वंदे मातरम गाने को लेकर विवाद बढ़ता जा रहा है.
 
-### [2012 में सपा, 2017 में भाजपा का दबदबा, 2022 में कांटे की टक्कर; ऐसा है यहां की 25 सीटों का गणित](https://www.amarujala.com/election/uttar-pradesh-assembly-election-ayodhya-division-history-political-equation-bjp-sp-bsp-congress-rld-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 11:26 IST (iso: 2026-12-27T05:56:38+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/utatara-parathasha-vathhanasabha-canava_74616bcd4757a4db3c41f65952f71259.jpeg?w=1200&dpr=1.0 -->
+### [आजम खान के सूदखोर वाले बयान पर अकबरुद्दीन ओवैसी का पलटवार, '...यहां भेजो अच्छा इलाज होता है'](https://www.abplive.com/news/india/akbaruddin-owaisi-hits-out-at-samajwadi-leader-azam-khan-for-remarks-over-darussalam-bank-row-3232427)
+*ABP Live (India)* - Dec 27, 17:42 IST (iso: 2026-12-27T12:12:40+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/13530868d7b6ffe2d2af3c1ca028672917983715404281126_original.png?impolicy=abp_cdn&imwidth=1200 -->
 
-अयोध्या मंडल की 25 सीटों का राजनीतिक इतिहास बदलता रहा। 2012 में सपा, 2017 में भाजपा का दबदबा था। 2022 में कांटे की टक्कर हुई। 2012 में सपा, 2017 में भाजपा का दबदबा, 2022 में कांटे की टक्कर; ऐसा है यहां की 25 सीटों का गणित।
+अकबरुद्दीन ओवैसी ने आजम खान पर दारुस्सलाम बैंक विवाद के लिए हमला किया। उन्होंने कहा कि खान को यूपी से यहाँ भेजा जाए। ओवैसी ने स्पष्ट किया कि आरोप लगाने वालों को चुप नहीं बैठना चाहिए। AIMIM के नेता अकबरुद्दीन ओवैसी ने दारुस्सलाम बैंक विवाद पर एक बार फिर से समाजवादी पार्टी के नेता आजम खान पर तीखा हमला किया है.
+
+### [BJP ने सांसदों के लिए जारी किया 3-लाइन व्हिप, 'अनिवार्य रूप से सदन में मौजूद रहें और...'](https://www.abplive.com/news/india/bjp-issue-3-line-whip-to-all-its-rajya-sabha-mps-asked-them-to-mandatory-presence-on-29-dec-3232398)
+*ABP Live (India)* - Dec 27, 16:16 IST (iso: 2026-12-27T10:46:39+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/cac530914bcde02d3de96118078b461b17983668421571126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+बीजेपी ने अपने सांसदों के लिए तीन लाइन का व्हिप जारी किया है। पार्टी ने राज्यसभा में 29 दिसंबर को पूरे दिन मौजूद रहने और सरकार का समर्थन करने का निर्देश दिया है। बीजेपी ने सोमवार को लोकसभा और मंगलवार को राज्यसभा में अपने सांसदों के लिए तीन लाइन का व्हिप जारी किया है. इसमें कहा गया है कि संसद के उच्च सदन राज्यसभा में मंगलवार (29 दिसंबर, 2026) को एक अत्यंत महत्वपूर्ण विधायी बिजनेज पर चर्चा की जाएगी.
+
+### [विराट कोहली के साथ हुई घटना पर बोले CM डीके शिवकुमार, 'अगर सरकार को बताया होता तो...'](https://www.abplive.com/news/india/cm-dk-shivakumar-reaction-on-incident-with-virat-kohli-with-fans-for-mobbing-his-car-3232377)
+*ABP Live (India)* - Dec 27, 15:01 IST (iso: 2026-12-27T09:31:07+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/36af16c5df9dbc0843ce1b4d22cae93417983637624911368_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+कर्नाटक के मुख्यमंत्री डीके शिवकुमार ने विराट कोहली के कबीनी दौरे पर प्रतिक्रिया दी। उन्होंने कहा कि यदि सरकार को सूचना मिलती तो पर्याप्त सुरक्षा व्यवस्था बनाई जाती। बिना सूचना दिए पहुंचने पर प्रशंसकों की भीड़ लगना स्वाभाविक है। टीम इंडिया के दिग्गज बल्लेबाज विराट कोहली के साथ कर्नाटक के कबीनी में हुई घटना पर मुख्यमंत्री डीके शिवकुमार की प्रतिक्रिया सामने आई है.
 
 ---
 
-## मध्य पूर्व और अफ्रीका
+## यूरोप और रूस
 
-### [क्या ईरान में रची गई भारत के यहूदी ठिकानों पर हमले की साजिश? 2 पाकिस्तानियों ने बनया प्लान, रिपोर्ट](https://hindi.news18.com/world/middle-east-iran-irgc-quds-force-pakistani-nationals-plot-jewish-targets-attacks-india-three-indians-recruited-11088305.html)
-*News18 Hindi (World)* - Dec 27, 12:29 IST (iso: 2026-12-27T06:59:30+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/israelindia-jews-2026-12-d408df2984a8ea334afc7be7d92a10a6-1200x800.jpg -->
+### [अंतरिक्ष में चीन का नया हथियार शियान-33, रूस और अमेरिका की क्यों बढ़ी टेंशन?](https://hindi.news18.com/world/china-china-new-space-weapon-shiyan-33-why-has-it-heightened-tensions-for-russia-and-us-11089005.html)
+*News18 Hindi (World)* - Dec 27, 18:26 IST (iso: 2026-12-27T12:56:18+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/China-Space-Weapon-2026-12-93a99bb52d5639f49cf5519cee79043a-1200x800.jpg -->
 
-Two Pakistani nationals in Iran plotted attacks on Indian Jewish sites in 2026 for the IRGC Kuds Force, recruiting three Indians. Both men had ties to the Janbiyoon Brigade. Indian investigators have not yet confirmed the allegations. The plot remains unproven. ईरान में रह रहे दो पाकिस्तानी नागरिकों ने 2026 में भारत के यहूदी ठिकानों पर हमले की योजना बनाई थी.
+पेंटागन का दावा है कि चीन ने शियान-33 सैटेलाइट से गुप्त परीक्षण किया। इसमें प्रोजेक्टाइल छोड़ा गया, जिससे अंतरिक्ष में युद्ध के नियम बदल सकते हैं। इस घटना ने अमेरिका, रूस और चीन के बीच तनाव को और बढ़ा दिया है। अमेरिका को खाड़ी और यूक्रेन के युद्ध से ज्यादा ख़तरनाक सिग्नल अंतरिक्ष में हुए एक टेस्ट से मिला है.
 
-### [S-400 पैक कर रहा था तुर्की, आखिरी वक्त पर इंडोनेशिया का इनकार, एर्दोगन के F-35 सपने को झटका](https://hindi.news18.com/world/rest-of-world-turkey-russian-s400-missile-system-indonesia-transfer-denial-erdogan-us-f35-fighter-jet-deal-11087893.html)
-*News18 Hindi (World)* - Dec 27, 09:49 IST (iso: 2026-12-27T04:19:51+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/s400-3-2026-09-d8bc74f859d667addaa8d4756d6d2f31-1200x800.jpg -->
+### [17 घंटों में 127 बार आए भूकंप! ऊपर की तरफ उठने लगी जमीन, क्या फटने के करीब है सबसे खतरनाक](https://hindi.news18.com/world/europe-127-earthquake-swarm-in-17-hours-near-naples-as-ground-rises-15mm-is-europe-supervolcano-about-to-erupt-11088897.html)
+*News18 Hindi (World)* - Dec 27, 17:35 IST (iso: 2026-12-27T12:05:31+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/127-Earthquake-Swarm-in-17-Hours-Near-Naples-2026-12-4542d09e6e65a2a25ddfd7de94004bdb-1200x800.jpg -->
 
-इंडोनेशिया ने तुर्की से S-400 मिसाइल सिस्टम खरीदने की खबरों को खारिज कर दिया। जकार्ता ने कहा कि कोई समझौता नहीं हुआ। तुर्की इस सिस्टम को बेचकर अमेरिका से F-35 लड़ाकू विमान खरीदना चाहता है। Turkey S-400 News: तुर्की के रूस से खरीदे S-400 मिसाइल सिस्टम को इंडोनेशिया भेजने की खबर को जकार्ता ने झूठा बताया है. इंडोनेशिया का कहना है कि उसने न तो कोई समझौता किया है और न ही खरीदने का फैसला लिया है.
+फ्लेग्रियन फील्ड्स में 17 घंटों में 127 भूकंप आए। इनमें 4.0 तीव्रता का झटका भी शामिल था। जमीन हर महीने 15 मिलीमीटर ऊपर उठ रही है। गैस रिसाव भी बढ़ गया है। इटली के नेपल्स के पास फ्लेग्रियन फील्ड्स इलाके में धरती के नीचे हलचल तेज है. यहां 22 से 23 दिसंबर के बीच सिर्फ 17 घंटे में 127 भूकंप आए हैं.
 
-### [माउंट लेबनान में छिपा था हिजबुल्लाह चीफ ऑफ स्टाफ! इजरायली एयरस्ट्राइक में हुआ ढेर, जानें कौन था](https://www.patrika.com/world-news/israel-claims-hezbollah-chief-bilal-abu-issa-killed-in-airstrike-21327158)
-*Patrika (World)* - Dec 27, 06:55 IST (iso: 2026-12-27T01:25:54+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Bilal-Abu-Issa.webp -->
+---
 
-इजरायली सेना का दावा है कि उसने हवाई हमले में हिजबुल्लाह के चीफ ऑफ स्टाफ बिलाल अबू ईसा को मारा है। अबू ईसा माउंट लेबनान के ठिकाने से सैन्य योजनाओं पर काम कर रहे थे। Hezbollah Bilal Abu Issa killed: इजरायली डिफेंस फोर्सेस (IDF) ने रविवार को एक बड़ा दावा करते हुए कहा है कि उसने हवाई हमले में हिजबुल्लाह के चीफ ऑफ स्टाफ बिलाल अबू ईसा को मारा गिराया है।
+## वैश्विक / बहुपक्षीय
+
+### [कश्मीर में भारी बर्फबारी, कई फ्लाइट्स कैंसिल, सड़कें भी जाम](https://www.abplive.com/news/india/kashmir-srinagar-airport-heavy-snowfall-flights-cancelled-passengers-coordinate-with-airlines-ann-3232335)
+*ABP Live (India)* - Dec 27, 15:00 IST (iso: 2026-12-27T09:30:38+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/7aecbe6fb0f24cc5d72fedac0b87dd6717983587645461200_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+कश्मीर में लगातार तीसरे दिन भारी बर्फबारी के कारण हवाई सेवाएं ठप हैं। श्रीनगर अंतरराष्ट्रीय हवाई अड्डे पर कई उड़ानें रद्द हुईं। रनवे से बर्फ हटाने का काम जारी है और यात्रियों को एयरलाइंस से संपर्क करने की सलाह दी गई है। कड़ाके की ठंड और खराब मौसम के कारण कश्मीर में हवाई सेवाएं बाधित हो गई हैं. रनवे से बर्फ हटाने का काम चल रहा है और यात्रियों को सलाह दी गई है कि वे अपनी एयरलाइंस के संपर्क में रहें.
 
 ---
 
