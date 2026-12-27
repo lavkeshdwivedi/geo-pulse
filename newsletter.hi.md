@@ -1,176 +1,176 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 27, 2026 04:42 IST
-
----
-
-## दुनिया
-
-### [रेलवे में 2026 में बड़े बदलाव: कवच से बुलेट ट्रेन तक कई योजनाओं ने पकड़ी रफ्तार; यात्रियों को क्या](https://www.amarujala.com/india-news/railway-ministry-calls-2026-a-year-of-safer-journeys-better-stations-and-faster-more-modern-trains-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 12:45 IST (iso: 2026-12-27T07:15:25+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/ralva-ka-le-2026-raha-kasa_27247f3b65e89e758803bb7797ab4d39.jpeg?w=1200&dpr=1.0 -->
-
-भारतीय रेलवे 2026 में कवच और बुलेट ट्रेन जैसी कई योजनाओं को अमल में ला रहा है। ये बदलाव यात्रियों की सुविधा और सुरक्षा को बेहतर बनाने के लिए हैं। रेलवे में 2026 में बड़े बदलाव: कवच से बुलेट ट्रेन तक कई योजनाओं ने पकड़ी रफ्तार; यात्रियों को क्या मिला?
-
-### [कर्दम और हरिवंशराय बच्चन की कविता- मेरे पास बचा ही क्या है !](https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-harivansh-rai-bachchan-ki-kavita-ab-tumko-arpit-karne-ko-mere-pas-bacha-hi-kya-hai-2026-12-26)
-*Amar Ujala Breaking* - Dec 27, 12:42 IST (iso: 2026-12-27T07:12:01+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/aaj-ka-shabd_7ed5fb6604564560a04fd164f1ef02d7.jpeg?w=1200&dpr=1.0 -->
-
-कर्दम और हरिवंशराय बच्चन की यह कविता 'मेरे पास बचा ही क्या है' आज के शब्द के रूप में प्रस्तुत की गई है। यह रचना भावनात्मक गहराई और व्यथा को दर्शाती है। आज का शब्द: कर्दम और हरिवंशराय बच्चन की कविता- अब तुमको अर्पित करने को मेरे पास बचा ही क्या है! कर्दम और हरिवंशराय बच्चन की कविता- मेरे पास बचा ही क्या है!
-
-### [भाजपा ने पार्टी की नीतियों और भविष्य की रणनीति पर की चर्चा, दो दिवसीय प्रदेश कार्यकारिणी बैठक का](https://www.amarujala.com/india-news/west-bengal-bjp-s-two-day-state-executive-meeting-discusses-policies-future-course-of-action-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 12:35 IST (iso: 2026-12-27T07:05:18+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/bengal-bjps-two-day-state-executive-meeting-discusses-policies-future-course-of-action_1da5d04571a798cae67aa09b8e60cb69.jpeg?w=1200&dpr=1.0 -->
-
-पश्चिम बंगाल में भाजपा की दो दिवसीय प्रदेश कार्यकारिणी बैठक शुरू हुई। इसमें पार्टी की नीतियों और भविष्य की रणनीति पर चर्चा की गई। बैठक का उद्देश्य आगामी चुनावों के लिए तैयारी को मजबूत करना है। भाजपा ने पार्टी की नीतियों और भविष्य की रणनीति पर की चर्चा, दो दिवसीय प्रदेश कार्यकारिणी बैठक का।
-
-### [नई सरकार के खिलाफ फिर सड़कों पर हजारों प्रदर्शनकारी, प्रधानमंत्री आइजनकोट ने दी चेतावनी; क्या बोले?](https://www.amarujala.com/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 03:35 IST (iso: 2026-12-26T22:05:29+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/isarail-ma-varathha-paratharashana_df9e252e32253e73536486446a6b2ca1.jpeg?w=1200&dpr=1.0 -->
-
-इज़राइल में नई सरकार के विरोध में हज़ारों लोग सड़कों पर उतरे। प्रधानमंत्री आइज़नकोट ने प्रदर्शनकारियों को कानून तोड़ने की चेतावनी दी। इस्राइल: नई सरकार के खिलाफ फिर सड़कों पर हजारों प्रदर्शनकारी, प्रधानमंत्री आइजनकोट ने दी चेतावनी; क्या बोले?
-
-### [28 दिसंबर को पहली बार कैमरों के सामने आएंगी शेख हसीना, बताएंगी पेट्रोपोल बॉर्डर का पूरा प्लान!](https://hindi.news18.com/world/south-asia-sheikh-hasina-live-update-awami-league-chief-press-briefing-in-kolkata-ahead-of-petrapole-benapole-border-crossing-to-bangladesh-11087221.html)
-*News18 Hindi (World)* - Dec 26, 21:45 IST (iso: 2026-12-26T16:15:33+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-Bangladesh-Return-Prep-2026-12-bcf91ae803063485b5c45e2c06ce969b-1200x800.jpg -->
-
-शेख हसीना 28 दिसंबर को कोलकाता में प्रेस कॉन्फ्रेंस करेंगी। पूर्व विदेश मंत्री हसन महमूद ने यह जानकारी दी। यह उनके कैमरों के सामने पहला सार्वजनिक प्रदर्शन होगा। वे पेट्रोपोल से बेनापोल तक के रास्ते का विस्तृत योजना प्रस्तुत करेंगी। Sheikh Hasina Live Update: शेख हसीना के वतन वापसी के ऐलान से सियासत गरमा गई है. पूर्व विदेश मंत्री और अवामी लीग नेता हसन महमूद ने बड़ा दावा किया है.
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [इस्राइल बोला- बेरूत के पास हिजबुल्ला के अधिकारी को निशाना बनाया; गाजा में सात फलस्तीनियों की मौत](https://www.amarujala.com/world/world-updates-of-27-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-27)
-*Amar Ujala World* - Dec 27, 04:09 IST (iso: 2026-12-26T22:39:41+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/02/27/world-updates_e246debaf24ff3c8913a8b802e3a82ad.jpeg?w=1200&dpr=1.0 -->
-
-इस्राइल ने बेरूत के पास हिजबुल्ला के एक अधिकारी को निशाना बनाने की पुष्टि की है। इसी दिन गाजा में हुए हमले में सात फलस्तीनियों की मौत हो गई। इस्राइल बोला- बेरूत के पास हिजबुल्ला के अधिकारी को निशाना बनाया; गाजा में सात फलस्तीनियों की मौत।
-
-### [2026 में दुनिया भर में गूंजा भारत का नाम, इजरायल से उज्बेकिस्तान तक पीएम मोदी के खाते में आए 8 बड़े](https://hindi.news18.com/photogallery/nation/8-global-honours-for-pm-modi-in-2026-israel-europe-un-to-uzbekistan-on-food-security-climate-and-diplomacy-11087580.html)
-*News18 Hindi (World)* - Dec 26, 23:16 IST (iso: 2026-12-26T17:46:40+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/PM-Modi-Global-Honour-2026-12-5d35f228a2d1046631a2cbb9af4f91e0-1200x800.jpg -->
-
-2026 में पीएम मोदी को सात देशों और संयुक्त राष्ट्र एजेंसी से कुल आठ अंतरराष्ट्रीय सम्मान मिले। ये सम्मान यूरोप, एशिया और अफ्रीका में फैले हैं। इससे भारत के द्विपक्षीय संबंध और वैश्विक प्रभाव मजबूत हुए। साल 2026 अब खत्म होने को है, लेकिन ग्लोबल डिप्लोमेसी के मोर्चे पर ये साल भारत के लिए बेहद खास रहा है. इस पूरे साल में प्रधानमंत्री नरेंद्र मोदी को सात अलग-अलग देशों और संयुक्त राष्ट्र की एक एजेंसी से कुल आठ बड़े अंतरराष्ट्रीय सम्मान मिले.
-
-### [US एबेंसी से 250 मीटर दूर रहो वरना... 'कताइब हिज्‍बुल्लाह' ने दी ऐसी चेतावनी, इराक में सड़कों पर](https://hindi.news18.com/world/middle-east-stay-250-metres-away-from-us-embassy-iraqi-army-on-streets-after-kataib-hezbollah-warning-11087552.html)
-*News18 Hindi (World)* - Dec 26, 22:48 IST (iso: 2026-12-26T17:18:00+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Iran-Kataib-Hezbollah-2026-12-da6bfb20a9f8876251a01c1b471973d0-1200x800.jpg -->
-
-बगदाद में कताइब हिजबुल्लाह ने अमेरिकी दूतावास से 250 मीटर दूर रहने की चेतावनी दी। इराक सरकार ने सुरक्षा बलों को तैनात कर दिया। गृह मंत्री ने कानून तोड़ने वालों के खिलाफ सख्त कार्रवाई का संकेत दिया। Iraq US Embassy: बगदाद में अमेरिकी दूतावास को लेकर को उस वक्त भारी तनाव पैदा हो गया, जब इराक के शिया हथियारबंद संगठन 'कताइब हिजबुल्लाह' ने स्थानीय लोगों को शाम 6 बजे से दूतावास से कम से कम 250 मीटर दूर रहने की खुली चेतावनी दे डाली.
-
-### [यमन के स्कूल पर फटा बारूद से भरा ड्रोन, 7 लाशों की शक्ल तक पहचान में नहीं आ रही, हूती विद्रोह के](https://hindi.news18.com/world/middle-east-yemen-drone-strike-kills-7-at-taiz-school-as-houthis-seize-mount-sabir-saudi-vs-houthi-war-11087460.html)
-*News18 Hindi (World)* - Dec 26, 21:24 IST (iso: 2026-12-26T15:54:23+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Yemen-School-Drone-Attack-2026-12-cf77717cdd454d880d4e96f6c7133848-1200x800.jpg -->
-
-यमन के ताइज शहर में स्कूल पर ड्रोन हमले में सात लोग मारे गए। वहां बेघर लोग ठहरे थे। हूती विद्रोहियों ने जंगल सबर और अल-अरूस पर कब्जा किया। सऊदी ने रास ईसा बंदरगाह के पास जहाज पर हमले का दावा किया। यमन के ताइज शहर में एक स्कूल पर ड्रोन हमला हुआ. यहां बेघर लोग ठहरे थे. इस धमाके में कम से कम सात लोगों की जान चली गई.
-
-### [इराक में कुछ बड़ा करने जा रहा ईरान, बगदाद में अमेरिकी दूतावास से दूर जाने की अपील ने मचाई खलबली!](https://www.patrika.com/world-news/kataeb-hezbollah-threat-people-to-move-away-from-us-embassy-baghdad-21324396)
-*Patrika (World)* - Dec 26, 20:16 IST (iso: 2026-12-26T14:46:04+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/kataib-hezbollah.webp -->
-
-इराक में कताइब हिजबुल्लाह ने लोगों से बगदाद के अमेरिकी दूतावास से 250 मीटर दूर रहने की अपील की। इराकी सरकार ने संगठन के नेताओं को गिरफ्तार करने के लिए अभियान शुरू किया। इससे देश में तनाव बढ़ने की संभावना है। World News: मिडिल ईस्ट में तनाव के बीच इराक की राजधानी बगदाद से एक बड़ी खबर सामने आई है।
+**अपडेट:** December 27, 2026 08:31 IST
 
 ---
 
 ## एशिया-प्रशांत
 
-### [नंदुरबार हेलीपैड पर भीड़ प्रबंधन में लापरवाही, सीएम नाराज; पुणे के पब के बाहर फायरिंग, युवक घायल](https://www.amarujala.com/india-news/maharashtra-updates-of-27-dec-maharashtra-news-politics-crime-mumbai-thane-maharashtra-news-in-hindi-2026-12-27)
-*Amar Ujala National* - Dec 27, 03:58 IST (iso: 2026-12-26T22:28:11+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/10/29/maharashhatara-apadata-maharashtra-update_c05c4bc4926cdf82655e822da545b54b.jpeg?w=1200&dpr=1.0 -->
+### [हसीना की वापसी से पहले बांग्लादेश में बवाल, गाड़ियां फूंकीं, फायरिंग, बॉर्डर बना किला](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-live-news-december-28-faridpur-violence-arson-shooting-benapole-border-livenews-11087827.html)
+*News18 Hindi (World)* - Dec 27, 08:25 IST (iso: 2026-12-27T02:55:23+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-return-2026-12-b59fb4aab889de16dde96ccfba88bce2-1200x800.jpg -->
 
-महाराष्ट्र के मुख्यमंत्री नंदुरबार हेलीपैड पर भीड़ प्रबंधन की लापरवाही पर नाराज हैं। पुणे में एक पब के बाहर हुई फायरिंग में एक युवक घायल हो गया। नंदुरबार हेलीपैड पर भीड़ प्रबंधन में लापरवाही, सीएम नाराज; पुणे के पब के बाहर फायरिंग, युवक घायल।
+शेख हसीना के 28 दिसंबर को बांग्लादेश लौटने के ऐलान से पहले फरीदपुर में अवामी लीग समर्थकों ने गाड़ियां फूंकीं। गोलीबारी में कई लोग घायल हुए। बेनापोल बॉर्डर पर सुरक्षा कड़ी कर दी गई है। Bangladesh Live Updates: शेख हसीना के 28 दिसंबर को बांग्लादेश लौटने के ऐलान से पहले देश में तनाव बढ़ गया है. हसीना की वापसी की अभी भारत सरकार या BSF ने पुष्टि नहीं की है.
 
-### [द्वीपोत्सव का उद्घाटन करने अंडमान पहुंचे उपराष्ट्रपति; पूर्व पत्नी से शादी करने पर युवक की हत्या](https://www.amarujala.com/india-news/news-updates-of-27-dec-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-12-27)
-*Amar Ujala National* - Dec 27, 03:51 IST (iso: 2026-12-26T22:21:13+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/02/27/aaja-ka-bugdha-khabra_16003c2ba7e0cb7e22366c606b634689.jpeg?w=1200&dpr=1.0 -->
+### [वो खौफनाक हादसे और त्रासदियां, जिन्हें देख-सुन कर सन्न रह गई दुनिया; कब-कहां मचा मौत का तांडव?](https://www.amarujala.com/photo-gallery/india-news/year-ender-2026-biggest-disasters-and-tragic-accidents-of-2026-that-shocked-india-and-the-world-in-hindi-2026-12-25)
+*Amar Ujala National* - Dec 27, 08:23 IST (iso: 2026-12-27T02:53:47+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/25/2026-ka-bugdha-hathasa-oura-tarasathaya-year-ender-2026-2026-disasters-biggest-accidents-2026-india-tr_d7ea0b0da66270ddde5a85908a0ce3e3.jpeg?w=1200&dpr=1.0 -->
 
-उपराष्ट्रपति द्वीपोत्सव का उद्घाटन करने के लिए अंडमान पहुंच गए हैं। इसी दौरान एक युवक की पूर्व पत्नी से शादी करने पर हत्या कर दी गई। द्वीपोत्सव का उद्घाटन करने अंडमान पहुंचे उपराष्ट्रपति; पूर्व पत्नी से शादी करने पर युवक की हत्या।
+स्रोत में 2026 के विशिष्ट हादसों या त्रासियों के कोई ठोस तथ्य, नाम या स्थान नहीं दिए गए हैं। इसलिए इस शीर्षक पर सटीक समाचार सारांश लिखना संभव नहीं है। वो खौफनाक हादसे और त्रासदियां, जिन्हें देख-सुन कर सन्न रह गई दुनिया; कब-कहां मचा मौत का तांडव?
 
-### [मेट्रो, नमो भारत और इलेक्ट्रिक बसों से दिल्ली-एनसीआर को मिली रफ्तार, बदलाव के नाम रहा गुजरता साल](https://www.amarujala.com/delhi-ncr/memories-of-2026-delhi-ncr-gains-momentum-through-the-metro-namo-bharat-and-electric-buses-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 03:15 IST (iso: 2026-12-26T21:45:01+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/22/vatha-bharata-tarana_52372ac205c2ba8d66a1c98bcdaf3566.jpeg?w=1200&dpr=1.0 -->
+### [बिना ज्यादा घी के बनाएं ड्राई फ्रूट्स लड्डू, सर्दियों में रोज खाने का करेगा मन](https://www.amarujala.com/lifestyle/healthy-food/winter-special-dry-fruit-ladoo-recipe-without-too-much-ghee-2026-12-26)
+*Amar Ujala National* - Dec 27, 08:00 IST (iso: 2026-12-27T02:30:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/dry-fruits-laddu-recipe_7fe48bb6b808f910bfa3f8510b98e70c.jpeg?w=1200&dpr=1.0 -->
 
-दिल्ली-एनसीआर में मेट्रो, नमो बस और इलेक्ट्रिक बसों ने सार्वजनिक परिवहन को तेज़ किया। वर्ष 2026 में परिवहन बुनियादी ढांचे में उल्लेखनीय बदलाव आए। दिल्ली-एनसीआर में सार्वजनिक परिवहन के लिहाज से वर्ष 2026 बदलावों का साल रहा। मेट्रो, नमो भारत और इलेक्ट्रिक बसों से दिल्ली-एनसीआर को मिली रफ्तार, बदलाव के नाम रहा गुजरता साल।
+सर्दियों में बादाम, काजू, अखरोट और खजूर से हेल्दी ड्राई फ्रूट्स लड्डू बनाने की आसान रेसिपी। इसमें ज्यादा घी और चीनी का उपयोग नहीं होता। यह व्यंजन रोजाना खाने के लिए उपयुक्त है। dry fruit ladoo recipe: सर्दियों में बनाएं स्वादिष्ट ड्राई फ्रूट्स लड्डू, वो भी बिना ज्यादा घी और चीनी के। जानें बादाम, काजू, अखरोट और खजूर से हेल्दी लड्डू बनाने की आसान रेसिपी।
 
-### [आरक्षण पर संग्राम के बीच सपा-बसपा ने भाजपा के खिलाफ खोला मोर्चा, मायावती-अखिलेश ने दी चेतावनी](https://www.amarujala.com/lucknow/up-elections-2027-amidst-the-battle-over-reservation-sp-and-bsp-have-opened-a-front-against-the-bjp-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 03:07 IST (iso: 2026-12-26T21:37:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/1_f0a53d844e3f4f14cd95802f27a0ffde.jpeg?w=1200&dpr=1.0 -->
+### [राष्ट्रपति लूला का अनोखा दावा- चीन और भारत से भी बड़ी है मेरी 'सेना', जानिए किस फौज की कर रहे बात](https://www.amarujala.com/world/brazil-president-lula-claim-my-army-is-even-larger-than-china-and-india-find-out-which-force-referring-2026-12-27)
+*Amar Ujala Breaking* - Dec 27, 07:55 IST (iso: 2026-12-27T02:25:07+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/brajal-ka-rashhatarapata-ll-tha-salva_4b42585841300c1dd65b0414b758eabc.jpeg?w=1200&dpr=1.0 -->
 
-उत्तर प्रदेश में आरक्षण विवाद के बीच सपा और बसपा ने भाजपा के खिलाफ मोर्चा खोला। मायावती और अखिलेश ने भाजपा को सीधी चेतावनी दी। भाजपा के पूर्व विधायक उदयभान करवरिया की 2047 तक आरक्षण मुक्त भारत की मांग ने प्रदेश की सियासत गरमा दी है। आरक्षण पर संग्राम के बीच सपा-बसपा ने भाजपा के खिलाफ खोला मोर्चा, मायावती-अखिलेश ने दी चेतावनी।
+ब्राजील के राष्ट्रपति लूला ने दावा किया कि उनकी 'सेना' चीन और भारत से भी बड़ी है। उन्होंने इससे तात्पर्य अपनी जनसंख्या या सामाजिक बल से किया। यह बयान विदेशी नीति के संदर्भ में आया। राष्ट्रपति लूला का अनोखा दावा- चीन और भारत से भी बड़ी है मेरी 'सेना', जानिए किस फौज की कर रहे बात।
 
-### [दिल्ली संरक्षण विधेयक को राष्ट्रपति की मंजूरी: ध्वस्त नहीं की जाएंगी अनधिकृत कॉलोनियां, 2030 तक](https://www.amarujala.com/delhi-ncr/presidential-assent-for-delhi-protection-bill-unauthorized-colonies-will-not-be-demolished-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 02:46 IST (iso: 2026-12-26T21:16:06+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/1_71043ea681c6d87d9f826b707e09e5ab.jpeg?w=1200&dpr=1.0 -->
+### [शेख हसीना क्यों लौट रहीं बांग्लादेश? बेटी साइमा ने बताया कारण, कहा- वह लोगों को प्रताड़ित होते नहीं](https://www.patrika.com/world-news/sheikh-hasina-return-bangladesh-daughter-saima-wazed-statement-21328564)
+*Patrika (World)* - Dec 27, 07:50 IST (iso: 2026-12-27T02:20:26+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/shiekh-hasina-and-saima-wazeed.webp -->
 
-दिल्ली संरक्षण विधेयक को राष्ट्रपति की मंजूरी मिल गई। 2030 तक अनधिकृत कॉलोनियों को ध्वस्त नहीं किया जाएगा। राष्ट्रीय राजधानी में अनधिकृत कॉलोनियों को 4 साल तक संरक्षण देने वाला कानून बन गया है। दिल्ली संरक्षण विधेयक को राष्ट्रपति की मंजूरी: ध्वस्त नहीं की जाएंगी अनधिकृत कॉलोनियां, 2030 तक।
+बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की वापसी की संभावनाएं बढ़ी हैं। उनकी बेटी साइमा वाजेद ने कहा कि मां अपनी जान जोखिम में डालकर लौट रही हैं। ढाका में तारिक रहमान सरकार ने कहा कि उन्हें पहुंचते ही गिरफ्तार किया जाएगा। Sheikh Hasina Bangladesh Return: पेट्रापोल-बेनापोल बॉर्डर के रास्ते बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की संभावित वापसी को लेकर हलचल तेज है।
 
-### [चीन में क्रिसमस पर ईसाइयों की मुश्किलें बढ़ीं, प्रार्थना सभाओं पर पाबंदियों का दावा, स्कूलों को भी](https://www.patrika.com/world-news/china-christmas-restrictions-christians-house-churches-report-21324747)
-*Patrika (World)* - Dec 26, 22:31 IST (iso: 2026-12-26T17:01:31+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/China-Christmas-News-2026.webp -->
+### [शेख हसीना की वापसी पर भारत में सियासी हलचल: बंगाल भाजपा ने केंद्र पर छोड़ा फैसला; पूर्व राजनयिक ने](https://www.amarujala.com/india-news/sheikh-hasina-return-to-bangladesh-india-reacts-legal-process-and-december-28-plan-2026-12-27)
+*Amar Ujala National* - Dec 27, 07:46 IST (iso: 2026-12-27T02:16:53+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/24/shakha-hasana-parava-parathhanamatara-bgalthasha_eb4e267679aeb63b91a719da832a30d4.jpeg?w=1200&dpr=1.0 -->
 
-चीन में क्रिसमस पर अनौपचारिक चर्चों को प्रार्थना सभाओं से रोक दिया गया है। निजी घरों में छोटी सभाओं पर जुर्माने की चेतावनी दी गई है। China Christmas News 2026: चीन में क्रिसमस के मौके पर ईसाई समुदाय के लोगों को धार्मिक आयोजन करने में पहले से ज्यादा प्रतिबंधों का सामना करना पड़ रहा है। रेडियो फ्री एशिया (RFA) की एक रिपोर्ट के मुताबिक, कई अनौपचारिक चर्चों को क्रिसमस पर प्रार्थना सभाएं आयोजित करने से रोका गया है।
+शेख हसीना की वापसी पर बंगाल भाजपा ने केंद्र सरकार पर फैसले का दबाव बनाया है। एक पूर्व राजनयिक ने इस प्रक्रिया पर सवाल उठाए हैं। शेख हसीना की वापसी पर भारत में सियासी हलचल: बंगाल भाजपा ने केंद्र पर छोड़ा फैसला; पूर्व राजनयिक ने।
 
-### [28 दिसंबर को पेट्रापोल पहुंचीं शेख हसीना तो कहां फंसेंगी? बांग्लादेश बॉर्डर से एक्सक्लूसिव ग्राउंड](https://hindi.news18.com/world/south-asia-exclusive-where-will-sheikh-hasina-get-stuck-at-petrapole-on-dec-28-ground-report-from-india-bangladesh-border-11087499.html)
-*News18 Hindi (World)* - Dec 26, 22:28 IST (iso: 2026-12-26T16:58:59+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-Petrapole-Border-Ground-Report-2026-12-884468abe9f612bcf68fb014500e77e3-1200x800.jpg -->
+### [मैं मौत से नहीं डरती...आज कोलकाता पहुंचेंगी शेख हसीना, तारिक रहमान हुए बेचैन, बेनापोल बॉर्डर पर](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-today-reach-kolkata-say-i-do-not-fear-death-benapole-border-on-boil-tarique-rahman-11087772.html)
+*News18 Hindi (World)* - Dec 27, 07:46 IST (iso: 2026-12-27T02:16:27+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-bangladesh-2026-12-fef808aece9d2ae48a935ae85fae5a68-1200x800.jpg -->
 
-28 दिसंबर को शेख हसीना की वापसी की उम्मीद में पेट्रापोल-बेनापोल सीमा पर सुरक्षा बढ़ाई गई। उनके पासपोर्ट रद्द होने के कारण इमिग्रेशन क्लीयरेंस की प्रक्रिया जटिल है। सीमा पर जांच और सुरक्षा कड़ी बनाई गई है। 28 दिसंबर को शेख हसीना की वतन वापसी की अटकलें हैं. इस वजह से पेट्रापोल-बेनापोल बॉर्डर पर तनाव और सुरक्षा दोनों बढ़ गए हैं.
-
-### [मुंह में प्रेस फ्रीडम, बगल में मुनीर की छुरी! अल जजीरा कांड ने एक झटके में उतार दिया शहबाज के झूठ](https://hindi.news18.com/world/pakistan-al-jazeera-islamabad-shutdown-exposes-shehbaz-sharif-press-freedom-censorship-under-munir-shadow-amid-balochistan-row-11087373.html)
-*News18 Hindi (World)* - Dec 26, 20:25 IST (iso: 2026-12-26T14:55:48+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Pakistan-Press-Freedom-2026-12-448ee8bff4c56e621488642254dd098b-1200x800.jpg -->
-
-पाकिस्तान ने रेको डिक हमले की कवरेज के बाद अल जजीरा के इस्लामाबाद दफ्तर को बंद कर दिया। वेबसाइट ब्लॉक हुई और पुराने परमिट नियमों का हवाला दिया गया। 2026 की सूची में देश 153वें नंबर पर है। शहबाज शरीफ के प्रेस स्वतंत्रता के दावों पर सवाल उठे। रेको डिक खदान हमले की कवरेज के बाद पाकिस्तान ने अल जजीरा का इस्लामाबाद दफ्तर बंद कर दिया.
-
-### [शेख हसीना के वापसी के लेटर को तारिक रहमान सरकार ने बताया फर्जी, बांग्लादेश में भड़की हिंसा](https://www.abplive.com/news/world/bangladesh-political-tension-sheikh-hasina-viral-letter-bhanga-violence-3232113)
-*ABP Live (World)* - Dec 26, 18:59 IST (iso: 2026-12-26T13:29:24+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/26/8feaadf3052f1f6fc534783f319ea8761798291716433425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-तारिक रहमान सरकार ने शेख हसीना के खुले पत्र को फर्जी बताया। हस्ताक्षर असली नहीं माने गए। इससे बांग्लादेश में राजनीतिक तनाव और हिंसा बढ़ गई। बांग्लादेश में राजनीतिक तनाव के बीच पूर्व प्रधानमंत्री शेख हसीना के नाम से सोशल मीडिया पर प्रसारित एक खुले पत्र की प्रामाणिकता पर सवाल उठाए गए हैं. दावा किया गया है कि पत्र पर किया गया हस्ताक्षर शेख हसीना के वास्तविक हस्ताक्षर से मेल नहीं खाता.
-
-### [जनधन खाते, UPI ट्रांजैक्शन और... PM मोदी ने पहचानी टेक्नोलॉजी की असली ताकत, अमेरिकी यूनिवर्सिटी ने](https://hindi.news18.com/news/nation/pm-modi-recognized-true-power-of-technology-us-drexel-university-validated-pm-modi-governance-11087232.html)
-*News18 Hindi (World)* - Dec 26, 18:46 IST (iso: 2026-12-26T13:16:10+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Narendra-Modi-2026-12-0740936f98653fc420b997cc79b69b35-1200x800.jpg -->
-
-ड्रेक्सेल विश्वविद्यालय ने भारत की डिजिटल गवर्नेंस पर अध्ययन जारी किया। अध्ययन में पीएम मोदी को टेक्नोलॉजी के उपयोग में अग्रणी माना गया। जनधन खाते और UPI को इसकी मुख्य उपलब्धियां बताई गईं। यह रिपोर्ट गेट्स फाउंडेशन के सहयोग से तैयार हुई। PM Modi Governance: अमेरिका के प्रतिष्ठित ड्रेक्सेल विश्वविद्यालय के लेबो कॉलेज ऑफ बिजनेस ने भारत की डिजिटल क्रांति और पीएम मोदी के विजन पर बड़ी मुहर लगाई है.
+शेख हसीना 27 दिसंबर को कोलकाता पहुंचेंगी और 28 दिसंबर को बेनापोल से बांग्लादेश जाएंगी। देश में हिंसा के दौरान अब तक 10 लोगों की मौत हुई है। Sheikh Hasina Bangladesh Return: शेख हसीना ने जबसे बांग्‍लादेश जाने का ऐलान किया है, प्रधानमंत्री तारिक रहमान की सांसें फूल गई हैं. दूसरी तरफ, पूरा बांग्‍लादेश जल उठा है. देश के विभिन्‍न हिस्‍सों में आगजनी और हिंसा का दौर शुरू है.
 
 ---
 
-## यूरोप और रूस
+## दुनिया
 
-### [यूक्रेन में युद्धविराम की निगरानी का रास्ता साफ: यूरोपीय संगठन में नेतृत्व पर बनी सहमति; कैसे खत्म](https://www.amarujala.com/world/european-security-body-breaks-leadership-stalemate-threatening-ukraine-monitoring-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 03:03 IST (iso: 2026-12-26T21:33:51+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/yarapa-ma-sarakashha-oura-sahayaga-sagathana_2ebc5e42b1afa9e2ea8b7ebf5cf51ba1.jpeg?w=1200&dpr=1.0 -->
+### [जन्मदिन से पहले प्रेमी ने मिलने बुलाया, आखिरी मैसेज पढ़कर पुलिस भी रह गई हैरान; क्या था राज?](https://www.amarujala.com/india-news/coimbatore-swathi-murder-case-boyfriend-last-meeting-promise-her-final-message-and-murder-motive-2026-12-27)
+*Amar Ujala Breaking* - Dec 27, 08:20 IST (iso: 2026-12-27T02:50:48+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/kayabtara-savata-hatayakada_553ce542108e7f5e802af422f90c0328.jpeg?w=1200&dpr=1.0 -->
 
-यूक्रेन में युद्धविराम निगरानी के लिए यूरोपीय संगठन का नेतृत्व तय हुआ। इस सहमति से निगरानी प्रक्रिया शुरू करने का रास्ता साफ हो गया। यूक्रेन में युद्धविराम की निगरानी का रास्ता साफ: यूरोपीय संगठन में नेतृत्व पर बनी सहमति; कैसे खत्म हुआ विवाद?
+कोयंबटूर में स्वाति की हत्या के मामले में पुलिस ने उसके प्रेमी की गिरफ्तारी की है। प्रेमी ने जन्मदिन से पहले मिलने का वादा किया था। स्वाति का आखिरी मैसेज पुलिस को भी हैरान कर गया। जन्मदिन से पहले प्रेमी ने मिलने बुलाया, आखिरी मैसेज पढ़कर पुलिस भी रह गई हैरान; क्या था राज?
 
-### [संघर्षविराम खत्म होते ही रूस का यूक्रेन पर हमला: एक की मौत, बिजलीघर-मालवाहक जहाज निशाने पर; अब क्या](https://www.amarujala.com/world/russia-resumes-strikes-against-ukrainian-targets-after-ceasefire-expires-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 01:13 IST (iso: 2026-12-26T19:43:57+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/russia-resumes-strikes-against-ukrainian-targets-after-ceasefire-expires_a0ed052f6f9f39a6b04377cba8303bcb.gif?w=1200&dpr=1.0 -->
+### [इन चार नगर निगम में आमने-सामने बीजेपी कांग्रेस के ये महापौर प्रत्याशी, किसके सिर सजेगा ताज? फैसला आज](https://www.amarujala.com/chhattisgarh/cg-news-bjp-and-congress-mayoral-candidates-face-off-in-these-municipal-bodies-2026-12-27)
+*Amar Ujala Breaking* - Dec 27, 08:02 IST (iso: 2026-12-27T02:32:54+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/cg-news_263fbea18bda1a9d93767e33b28a6dbf.jpeg?w=1200&dpr=1.0 -->
 
-संघर्षविराम टूटने के तुरंत बाद रूस ने यूक्रेन पर हमला किया। एक व्यक्ति की मौत हुई। बिजलीघर और मालवाहक जहाजों को निशाना बनाया गया। संघर्षविराम खत्म होते ही रूस का यूक्रेन पर हमला: एक की मौत, बिजलीघर-मालवाहक जहाज निशाने पर; अब क्या होगा?
+छत्तीसगढ़ के 17 नगरीय निकायों के लिए 23 दिसंबर को मतदान हुआ था। इन निकायों के नतीजे 27 दिसंबर को घोषित किए जाएंगे। बीजेपी और कांग्रेस के प्रत्यासी आमने-सामने हैं। छत्तीसगढ़ के 17 नगरीय निकायों को लेकर 23 दिसंबर को हुए मतदान के नतीजे आज रविवार 27 दिसंबर को घोषित किये जायेंगे। इन चार नगर निगम में आमने-सामने बीजेपी कांग्रेस के ये महापौर प्रत्याशी, किसके सिर सजेगा ताज?
 
-### [रूस ने यूक्रेन पर बरसाई ऐसी कौन सी मिसाइल? रोकने वाले इंटरसेप्टर भी फेल, चीख पड़े जेलेंस्की](https://hindi.news18.com/world/europe-zelenskyy-sounds-alarm-over-north-korean-ballistic-missiles-on-kyiv-power-plant-urges-pac-2-anf-pac-3-interceptors-11087622.html)
-*News18 Hindi (World)* - Dec 27, 00:02 IST (iso: 2026-12-26T18:32:59+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Russia-Attack-Ukraine-2026-12-e83cfd653a7b69296025a50c55e42811-1200x800.jpg -->
+### [तिरुपति से लौट रहे नौ श्रद्धालुओं की मौत, हाईवे पर डिवाइडर से टकराई एसयूवी](https://www.amarujala.com/india-news/karnataka-road-accident-pilgrims-returning-from-tirupati-die-suv-hits-divider-on-bengaluru-mysuru-highway-2026-12-27)
+*Amar Ujala National* - Dec 27, 07:56 IST (iso: 2026-12-27T02:26:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/brakaga-nayaja_654cddd5b185f9b7ac23aab0f4916054.jpeg?w=1200&dpr=1.0 -->
 
-जेलेंस्की का दावा है कि रूस ने कीव पर उत्तर कोरियाई बैलिस्टिक मिसाइलें दागीं। इससे ऊर्जा संयंत्रों को नुकसान हुआ और ठंड में लोगों की स्थिति खराब हुई। उन्होंने सहयोगी देशों से पैक-2 और पैक-3 इंटरसेप्टर मांगे। यूक्रेन के राष्ट्रपति वोलोदिमीर जेलेंस्की ने दावा किया है कि रूस ने कीव के पावर प्लांट पर हमले के लिए उत्तर कोरियाई बैलिस्टिक मिसाइलों का इस्तेमाल किया, जिससे राजधानी के ऊर्जा सिस्टम और कड़ाके की ठंड में आम लोगों की जिंदगी पर बड़ा संकट खड़ा हो गया है.
+आंध्र प्रदेश में हाईवे पर एसयूवी डिवाइडर से टकरा गई। इस हादसे में तिरुपति से लौट रहे नौ श्रद्धालुओं की मौत हो गई। वाहन में सवार अन्य यात्री भी घायल हुए। आंध्र प्रदेश में सड़क हादसा: तिरुपति से लौट रहे नौ श्रद्धालुओं की मौत, हाईवे पर डिवाइडर से टकराई एसयूवी।
 
-### [शेख हसीना ने बांग्लादेश वापसी के लिए पेट्रापोल बॉर्डर का रास्ता ही क्यों चुना? ये है सबसे बड़ी वजह](https://www.abplive.com/news/world/awami-league-announces-new-date-for-sheikh-hasina-return-to-bangladesh-via-land-border-ann-3232180)
-*ABP Live (World)* - Dec 26, 22:59 IST (iso: 2026-12-26T17:29:40+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/26/f1100ef5e9c679d858a83b72b7ea784217983053153261126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [61वें जन्मदिन पर क्या है भाईजान का प्लान? पार्टी पर आई अपडेट, फैंस को दे सकते हैं सरप्राइज](https://www.amarujala.com/entertainment/bollywood/what-is-salman-khan-61st-birthday-plan-may-spent-time-with-parents-salim-salma-khan-2026-12-27)
+*Amar Ujala National* - Dec 27, 07:55 IST (iso: 2026-12-27T02:25:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/05/22/salmana-khana_b0a4cbe531a92173b9cae29b1f4ad668.jpeg?w=1200&dpr=1.0 -->
 
-शेख हसीना 28 दिसंबर को पेट्रापोल बॉर्डर से बांग्लादेश लौटेंगी। उनकी पार्टी ने बेनापोल चेक पोस्ट के रास्ते प्रवेश का प्लान तय किया है। करीब ढाई साल बाद एक बार फिर बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना अपने देश लौटने की तैयारी में हैं. शेख हसीना की अवामी लीग पार्टी ने बांग्लादेश लौटने की नई तारीख और जगह मुकर्रर कर दी है.
+सलमान खान 27 दिसंबर को 61 साल के हो गए। उन्होंने अपने जन्मदिन पर एक खास प्लान बनाया है। फैंस को इस मौके पर कुछ सरप्राइज मिल सकते हैं। सलमान खान आज 27 दिसंबर को 61 साल के हो गए हैं। अपने जन्मदिन पर उन्होंने एक खास प्लान बनाया है। 61वें जन्मदिन पर क्या है भाईजान का प्लान? पार्टी पर आई अपडेट, फैंस को दे सकते हैं सरप्राइज।
+
+### [आज आएगा 17 निकायों का परिणाम; किसके सिर सजेगा महापौर और पार्षद का ताज? जानें](https://www.amarujala.com/chhattisgarh/chhattisgarh-urban-body-elections-2026-17-urban-bodies-results-will-be-declared-today-2026-12-26)
+*Amar Ujala Breaking* - Dec 27, 07:48 IST (iso: 2026-12-27T02:18:58+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/cg-news_583b1fc8958d9dba2b304a8aae072080.jpeg?w=1200&dpr=1.0 -->
+
+छत्तीसगढ़ के 17 नगरीय निकायों के चुनाव के नतीजे 27 दिसंबर को घोषित होंगे। 23 दिसंबर को हुए मतदान के आधार पर महापौर और पार्षदों के नाम सामने आएंगे। छत्तीसगढ़ के 17 नगरीय निकायों को लेकर 23 दिसंबर को हुए मतदान के नतीजे आज रविवार 27 दिसंबर को घोषित किये जायेंगे। आज आएगा 17 निकायों का परिणाम; किसके सिर सजेगा महापौर और पार्षद का ताज?
+
+### [भाजपा के लिए सिरदर्द बने सहयोगी दल, अब अपना दल ने मांगी 49 सीटें; पिछली बार मिली थीं महज 17](https://www.amarujala.com/lucknow/up-allies-become-a-headache-for-the-bjp-now-apna-dal-demands-49-seats-up-from-the-17-it-received-last-time-2026-12-27)
+*Amar Ujala Breaking* - Dec 27, 07:47 IST (iso: 2026-12-27T02:17:55+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/15/sanjay-nishad-rajbhar-anupriya-patel_0632ac6692a92f729dfff31be97d64a2.jpeg?w=1200&dpr=1.0 -->
+
+अपना दल ने भाजपा से 49 सीटों की मांग की है। पिछली बार इस दल को महज 17 सीटें मिली थीं। चुनाव नजदीक आने से गठबंधन में दबाव बढ़ गया है। Anupriya Patel: चुनाव नजदीक आते ही गठबंधन दलों के बीच सीटों का दबाव बढ़ गया है। अनुप्रिया पटेल की पार्टी अपना दल ने 49 सीटों क मांग रख दी है।
+
+### [करोड़ों का बजट और सुपरस्टार्स की फौज, फिर भी बॉक्स ऑफिस पर औंधे मुंह गिरीं ये फिल्में](https://www.amarujala.com/entertainment/bollywood/biggest-bollywood-flops-of-2026-from-salman-to-akshay-big-star-films-that-failed-at-the-box-office-2026-12-26)
+*Amar Ujala Breaking* - Dec 27, 07:30 IST (iso: 2026-12-27T02:00:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/sal-2026-ka-falpa-falma_668390804f77d695ab8b21c23aa34a59.jpeg?w=1200&dpr=1.0 -->
+
+इस साल बॉलीवुड की कई बड़ी बजट वाली फिल्में बॉक्स ऑफिस पर असफल रहीं। सुपरस्टार्स की उपस्थिति के बावजूद ये रिलीज़ दर्शकों को प्रभावित नहीं कर पाईं। उच्च लागत के बावजूद इनकी कमाई अपेक्षा से कम रही। इस साल बॉलीवुड में कई तरह की फिल्में रिलीज हुईं। इनमें कुछ फिल्मों ने इतिहास रच दिया, तो वहीं कुछ फिल्में खास कमाल नहीं कर पाईं।
+
+### [पांच किमी लंबी कतार, 48 घंटे इंतजार; नए साल पर मंदिरों में उमड़े श्रद्धालु](https://www.amarujala.com/india-news/tirupati-temple-devotees-rush-5-km-queue-48-hour-wait-new-year-crowd-2026-12-27)
+*Amar Ujala National* - Dec 27, 07:08 IST (iso: 2026-12-27T01:38:45+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/nae-sal-para-bhagavana-ka-tharavaja-para-matha-takana-mathara-ma-umaugdha-sharathathhal_d1cebdff0b157cf9fbcb2d3922079687.jpeg?w=1200&dpr=1.0 -->
+
+नए साल पर तिरुपति मंदिर में श्रद्धालुओं की भीड़ उमड़ गई। पांच किलोमीटर लंबी कतार में लोग 48 घंटे तक इंतजार कर रहे थे। आस्था के चलते यह भीड़ प्रशासन के लिए चुनौती बन गई। तिरुपति में आस्था का सैलाब: पांच किमी लंबी कतार, 48 घंटे इंतजार; नए साल पर मंदिरों में उमड़े श्रद्धालु।
+
+### [पीली रोशनी से लेकर सफेद चमक तक: कारों में कितनी तरह की होती है हेडलाइट्स? जानें पांच प्रकार और उनकी](https://www.amarujala.com/automobiles/halogen-to-laser-5-types-car-headlights-what-makes-each-one-different-2026-12-26)
+*Amar Ujala National* - Dec 27, 07:06 IST (iso: 2026-12-27T01:36:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/kara-hadalitasa-ka-parakara_155d56d965fbe24ceb063ea21e893d20.jpeg -->
+
+कारों में पांच प्रकार की हेडलाइट तकनीक उपलब्ध है। इनकैंडेसेंट सबसे पुरानी तकनीक मानी जाती है। हैलोजन सस्ती और पीली रोशनी देती है। लेजर हेडलाइट की रेंज सबसे अधिक होती है। कारों में पांच तरह की हेडलाइट तकनीक होती है। इनकैंडेसेंट सबसे पुरानी तकनीक है। लेजर हेडलाइट की रेंज सबसे ज्यादा मानी जाती है। पीली रोशनी से लेकर सफेद चमक तक: कारों में कितनी तरह की होती है हेडलाइट्स?
+
+### [बाघों के जंगल में महिलाओं की बढ़ी दहाड़: सतपुड़ा में चालक और गाइड बनीं, ताडोबा में सफारी संचालक की](https://www.amarujala.com/india-news/women-s-presence-grows-in-realm-of-tigers-serving-as-drivers-guides-in-satpura-and-as-safari-in-tadoba-2026-12-27)
+*Amar Ujala National* - Dec 27, 07:03 IST (iso: 2026-12-27T01:33:48+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/1_4a3cbd515d45f8a59e9593338e48be89.jpeg?w=1200&dpr=1.0 -->
+
+सतपुड़ा और ताडोबा में बाघों के जंगल में महिलाओं की उपस्थिति बढ़ी है। महिलाएं अब चालक, गाइड और सफारी संचालक के रूप में काम कर रही हैं। यह क्षेत्र में महिलाओं के लिए नए रोजगार के अवसर खोल रहा है। बाघों के जंगल में महिलाओं की बढ़ी दहाड़: सतपुड़ा में चालक और गाइड बनीं, ताडोबा में सफारी संचालक की।
+
+### [ठंड में सांस लेने में होती है परेशानी? रोज करें ये 5 प्राणायाम, जानें सही तरीका](https://www.amarujala.com/photo-gallery/lifestyle/yoga-and-health/breathing-problems-in-winter-5-pranayama-exercises-that-may-help-2026-12-26)
+*Amar Ujala National* - Dec 27, 07:00 IST (iso: 2026-12-27T01:30:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/winter-breathing-exercise_28b4f9bdbc049661332b86a4d437e58d.jpeg?w=1200&dpr=1.0 -->
+
+सर्दियों में सांस लेने की समस्या के लिए अनुलोम-विलोम और भ्रामरी समेत पांच प्राणायामों का उल्लेख किया गया है। ये सरल व्यायाम सांस फूलने की शिकायतों में राहत देने के लिए प्रभावी माने जाते हैं। Breathing Exercises in Winter: सर्दियों में सांस लेने में परेशानी और सांस फूलने की समस्या से हैं परेशान? जानिए अनुलोम-विलोम, भ्रामरी समेत 5 आसान प्राणायाम और ब्रीदिंग एक्सरसाइज के फायदे व सही तरीका।
+
+### [प्रेम का प्यार, राधे का एक्शन और चुलबुल की कॉमेडी; कैसे साल दर साल बदलता रहा भाईजान का रूप](https://www.amarujala.com/entertainment/salman-khan-61st-birthday-films-and-career-from-maine-pyar-kiya-to-sultaan-and-maatrubhumi-hit-roles-2026-12-26)
+*Amar Ujala Breaking* - Dec 27, 07:00 IST (iso: 2026-12-27T01:30:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/salmana-khana-ka-janamathana-para-vashashha_ec42b924f348516126b6a5e74e857373.gif?w=1200&dpr=1.0 -->
+
+सलमान खान का 61वां जन्मदिन मनाया जा रहा है। उन्होंने 2000 के दशक में कॉमेडी और एक्शन फिल्मों के जरिए दर्शकों का मनोरंजन किया। उनकी फिल्में दर्शकों को रोने और हंसने दोनों का अनुभव दिलाती रहीं। आज सलमान खान का 61वां जन्मदिन है। सलमान खान बॉलीवुड के मशहूर अभिनेताओं में से एक हैं। उन्होंने अपनी फिल्मों के जरिए दर्शकों का रुलाया भी है और हंसाया भी है।
+
+### [हसीना समर्थकों ने की कई जिलों में हिंसा: बीएनपी नेताओं को दौड़ाकर पीटा; 28 को लौटेंगी पूर्व पीएम](https://www.amarujala.com/world/sheikh-hasina-return-announcement-triggers-violence-in-bangladesh-bnp-leaders-attacked-2026-12-27)
+*Amar Ujala World* - Dec 27, 06:52 IST (iso: 2026-12-27T01:22:39+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/shakha-hasana-ka-vapasa-sa-pahal-bgalthasha-ma-bval_04be7a93100b8db5df0c108d2240be66.jpeg?w=1200&dpr=1.0 -->
+
+हसीना समर्थकों ने कई जिलों में हिंसा भड़काई और बीएनपी नेताओं को पीटा। पूर्व प्रधानमंत्री 28 तारीख को लौटेंगी। सीमाओं को सील कर दिया गया है। हसीना समर्थकों ने की कई जिलों में हिंसा: बीएनपी नेताओं को दौड़ाकर पीटा; 28 को लौटेंगी पूर्व पीएम, सीमाएं सील।
 
 ---
 
 ## अमेरिका
 
-### [अमेरिका के फ्लोरिडा में चाकूबाजी: एक महिला और तीन बच्चों की हत्या, दो बच्चे अस्पताल में भर्ती](https://www.amarujala.com/world/several-killed-and-injured-in-stabbing-in-florida-apartment-2026-12-27)
-*Amar Ujala Breaking* - Dec 27, 02:07 IST (iso: 2026-12-26T20:37:35+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/amaraka-ma-cakabja-ma-cara-ka-mata_7318811fc8afa629339260fa1306f8ca.jpeg?w=1200&dpr=1.0 -->
+### [शिक्षिका और हिंदू छात्र के रिश्ते पर विवाद, नाबालिग की मौत; मामले में कौन-कौन से हुए खुलासे?](https://www.amarujala.com/world/new-york-teacher-probed-over-relationship-with-teen-who-died-by-suicide-2026-12-27)
+*Amar Ujala Breaking* - Dec 27, 08:17 IST (iso: 2026-12-27T02:47:58+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/aarapa-shakashhaka_7d5f96796e489161c07c91bb1ffec21e.jpeg?w=1200&dpr=1.0 -->
 
-फ्लोरिडा में चाकूबाजी में एक महिला और तीन बच्चों की मौत हुई। दो बच्चे अस्पताल में भर्ती हैं। घटना के बाद स्थानीय पुलिस ने सुरक्षा कड़ी कर दी है। अमेरिका के फ्लोरिडा में चाकूबाजी: एक महिला और तीन बच्चों की हत्या, दो बच्चे अस्पताल में भर्ती।
+न्यूयॉर्क में एक शिक्षिका पर किशोर छात्र के साथ संबंध रखने का आरोप है। उस छात्र ने आत्महत्या कर ली है। पुलिस मामले की जांच कर रही है और संबंधों के कारणों को समझने की कोशिश कर रही है। शिक्षिका और हिंदू छात्र के रिश्ते पर विवाद, नाबालिग की मौत; मामले में कौन-कौन से हुए खुलासे?
+
+### ['क्यूबा से अमेरिका को खतरा नहीं': संभावित सैन्य कार्रवाई पर सांसदों ने ट्रंप प्रशासन को चेताया](https://www.amarujala.com/world/bipartisan-us-lawmakers-warn-trump-against-military-action-in-cuba-questions-legal-basis-2026-12-27)
+*Amar Ujala World* - Dec 27, 07:35 IST (iso: 2026-12-27T02:05:00+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/danalda-tarapa-amaraka-rashhatarapata_e668b0921d02cbf2fa5e337894f7d635.jpeg?w=1200&dpr=1.0 -->
+
+अमेरिकी सांसदों ने ट्रंप प्रशासन को चेताया है कि क्यूबा से अमेरिका को कोई खतरा नहीं है। उन्होंने संभावित सैन्य कार्रवाई के विरोध में अपनी बात रखी है। 'क्यूबा से अमेरिका को खतरा नहीं': संभावित सैन्य कार्रवाई पर सांसदों ने ट्रंप प्रशासन को चेताया; क्या कहा?
+
+### [हुजूर मैंने अपनी फैमिली को मार डाला...फोन कॉल पर इतना सुनते ही भागी इमरजेंसी सर्विस की टीम, फ्लैट](https://hindi.news18.com/world/america-man-killed-4-including-3-children-in-knife-attack-call-emergency-services-911-to-inform-in-saint-petersburg-florida-11087740.html)
+*News18 Hindi (World)* - Dec 27, 06:43 IST (iso: 2026-12-27T01:13:01+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/florida-knife-attack-2026-12-ad6cc4f7dec11fe2f6ab1038de9f7785-1200x800.jpg -->
+
+अमेरिका में एक व्यक्ति ने अपने परिवार के चार सदस्यों की चाकू मारकर हत्या कर दी। मृतकों में तीन मासूम बच्चे शामिल हैं। संदिग्ध आरोपी को अस्पताल में भर्ती कराया गया है। अमेरिका में एक बार फिर से चाकूबाजी की बड़ी वारदात को अंजाम दिया गया है. एक शख्‍स ने अपने ही परिवार के 4 सदस्‍यों की चाकू से गोदकर निर्ममता से हत्‍या कर दी.
+
+---
+
+## यूरोप और रूस
+
+### [सैमसंग के नए टीवी से लेकर आसूस के गेमिंग मॉनिटर तक होंगे लॉन्च, इन प्रोडक्ट्स पर रहेगी सबकी नजर](https://www.amarujala.com/technology/tech-diary/ces-2027-samsung-lg-and-asus-gear-up-for-major-launches-from-new-tvs-to-750hz-monitors-2026-12-26)
+*Amar Ujala National* - Dec 27, 07:01 IST (iso: 2026-12-27T01:31:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/ces-2027_2251acf1606a7381a954c018c9d603fd.jpeg -->
+
+CES 2027 में सैमसंग, एलजी और एसस नए उत्पाद लॉन्च करेंगे। इसमें नए टीवी और 750 हर्ट्ज गेमिंग मॉनिटर शामिल हैं। इन प्रोडक्ट्स पर इस बार विशेष ध्यान केंद्रित रहेगा। सैमसंग के नए टीवी से लेकर आसूस के गेमिंग मॉनिटर तक होंगे लॉन्च, इन प्रोडक्ट्स पर रहेगी सबकी नजर।
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [माउंट लेबनान में छिपा था हिजबुल्लाह चीफ ऑफ स्टाफ! इजरायली एयरस्ट्राइक में हुआ ढेर, जानें कौन था](https://www.patrika.com/world-news/israel-claims-hezbollah-chief-bilal-abu-issa-killed-in-airstrike-21327158)
+*Patrika (World)* - Dec 27, 06:55 IST (iso: 2026-12-27T01:25:54+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Bilal-Abu-Issa.webp -->
+
+इजरायली सेना का दावा है कि उसने हवाई हमले में हिजबुल्लाह के चीफ ऑफ स्टाफ बिलाल अबू ईसा को मारा है। अबू ईसा माउंट लेबनान के ठिकाने से सैन्य योजनाओं पर काम कर रहे थे। Hezbollah Bilal Abu Issa killed: इजरायली डिफेंस फोर्सेस (IDF) ने रविवार को एक बड़ा दावा करते हुए कहा है कि उसने हवाई हमले में हिजबुल्लाह के चीफ ऑफ स्टाफ बिलाल अबू ईसा को मारा गिराया है।
 
 ---
 

@@ -1,6 +1,28 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 27, 2026 04:42 IST
+**Updated:** December 27, 2026 08:31 IST
+
+---
+
+## Americas
+
+### [Wave of US military aircraft positioning near Cuba: Report](https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971)
+*Channel News Asia* - Dec 27, 07:12 IST (iso: 2026-12-27T01:42:15+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--jDCJgCjc--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/27/afp-20261226-e3fb7ct-v2-highres-uscubatensions.jpg?itok=J7Ldr5XI -->
+
+US military aircraft have repositioned near Cuba, according to recent reports. The buildup coincides with speculation that Washington may launch an operation to remove the communist government. Media outlets indicate the White House and Pentagon are drawing up plans for possible action. The movement of assets signals a shift in posture toward the island. No official confirmation of an imminent strike has been released.
+
+### [Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run](https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio)
+*The Guardian* - Dec 26, 16:30 IST (iso: 2026-12-26T11:00:21+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b -->
+
+Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.
+
+### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
+*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
+
+UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
 
 ---
 
@@ -64,17 +86,17 @@ Nigerian President Bola Tinubu faces re-election challenges due to rising living
 
 China's birthrate has halved to a record low, threatening Beijing's economic and political stability. The government is expanding state-run childcare facilities in cities like Shenzhen to encourage families to have more children. This demographic shift pressures long-term growth plans. Birthrate halves to a record low, putting Beijing’s political and economic ambitions at riskOn a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals.
 
-### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
-
-The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
-
 ### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
 *UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
 
 Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
+
+### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
+
+The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
 
 ### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
 *Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
@@ -93,28 +115,6 @@ The World Health Organization commended Kenya for ending its Ebola outbreak. The
 <!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
 
 A reactivated fault in Botswana is cracking a 3.7 billion-year-old continental core. The discovery challenges existing models of plate tectonics. It offers geologists a rare view into how ancient continental rifts form. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
-
-### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
-*International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
-<!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Houthi forces have tightened their siege on Taiz, Yemen's primary conflict front. Their tactics primarily harm civilians in the south-central city. The situation demands the opening of humanitarian corridors to alleviate widespread suffering among residents. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion. The Houthis are using tactics that primarily hurt civilians.
-
----
-
-## Americas
-
-### [Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run](https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio)
-*The Guardian* - Dec 26, 16:30 IST (iso: 2026-12-26T11:00:21+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b -->
-
-Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.
-
-### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
-
-UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
 
 ---
 
