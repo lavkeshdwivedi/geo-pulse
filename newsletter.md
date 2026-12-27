@@ -1,44 +1,22 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 27, 2026 08:31 IST
-
----
-
-## Americas
-
-### [Wave of US military aircraft positioning near Cuba: Report](https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971)
-*Channel News Asia* - Dec 27, 07:12 IST (iso: 2026-12-27T01:42:15+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--jDCJgCjc--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/27/afp-20261226-e3fb7ct-v2-highres-uscubatensions.jpg?itok=J7Ldr5XI -->
-
-US military aircraft have repositioned near Cuba, according to recent reports. The buildup coincides with speculation that Washington may launch an operation to remove the communist government. Media outlets indicate the White House and Pentagon are drawing up plans for possible action. The movement of assets signals a shift in posture toward the island. No official confirmation of an imminent strike has been released.
-
-### [Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run](https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio)
-*The Guardian* - Dec 26, 16:30 IST (iso: 2026-12-26T11:00:21+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b -->
-
-Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.
-
-### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
-
-UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
+**Updated:** December 27, 2026 15:22 IST
 
 ---
 
 ## Asia-Pacific
+
+### [Fire in a town in Japan’s Hokkaido leaves two dead, three missing](https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece)
+*The Hindu (International)* - Dec 27, 11:44 IST (iso: 2026-12-27T06:14:17+00:00)
+<!-- image: https://th-i.thgim.com/public/news/national/wr2ech/article71861417.ece/alternates/LANDSCAPE_1200/iStock-1006549630%203.jpg -->
+
+A fire in Iwanai, Hokkaido, destroyed five buildings and damaged another. Two people died and three remain missing. Emergency callers reported six individuals trapped inside the burning structures. Local fire departments are currently managing the scene. The fire in a residential area of Iwanai, on the northwestern coast of Hokkaido, burned down five buildings and damaged another, with an emergency caller reporting six people trapped inside, according to the local fire department.
 
 ### [‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina](https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece)
 *The Hindu (International)* - Dec 26, 23:01 IST (iso: 2026-12-26T17:31:41+00:00)
 <!-- image: https://th-i.thgim.com/public/incoming/za1tdq/article71858998.ece/alternates/LANDSCAPE_1200/2026-12-26T083953Z_292874747_RC2HFPAWY4MG_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
 
 Sheikh Hasina stated she will return to Bangladesh on December 28 via the Benapole land port. She declared that an outstanding death warrant will not deter her from coming home. Her party announced the specific entry point, though it remains unclear how she will travel without valid documents. Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents.
-
-### [Maldives reassures tourists over Christmas celebrations after ban drew criticism](https://www.thehindu.com/news/international/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/article71859377.ece)
-*The Hindu (International)* - Dec 26, 19:19 IST (iso: 2026-12-26T13:49:30+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/jc5nmh/article71859401.ece/alternates/LANDSCAPE_1200/2026-12-26T133422Z_223641698_RC2PFPAQOXW4_RTRMADP_3_MALDIVES-CHRISTMAS.JPG -->
-
-The Maldives Ministry of Tourism confirmed that resorts will continue hosting Christmas and New Year events without altering existing programs. This assurance follows recent criticism regarding the temporary ban on such celebrations. The government stated that festive arrangements remain unchanged for international visitors. The Islamic Indian Ocean nation's ‌Ministry ⁠of Tourism and Civil Aviation said, "Tourist ⁠resorts continue to host Christmas and New Year celebrations as usual.
 
 ### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
 *The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
@@ -60,19 +38,35 @@ Indonesia’s state news agency Antara met with China’s Xinhua in Beijing. The
 
 ---
 
+## Americas
+
+### [Wave of US military aircraft positioning near Cuba: Report](https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971)
+*Channel News Asia* - Dec 27, 07:12 IST (iso: 2026-12-27T01:42:15+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--jDCJgCjc--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/27/afp-20261226-e3fb7ct-v2-highres-uscubatensions.jpg?itok=J7Ldr5XI -->
+
+US military aircraft have repositioned near Cuba, according to recent reports. The buildup coincides with speculation that Washington may launch an operation to remove the communist government. Media outlets indicate the White House and Pentagon are drawing up plans for possible action. The movement of assets signals a shift in posture toward the island. No official confirmation of an imminent strike has been released.
+
+### [When is an insect bite more than just an itch? 5 signs of a skin infection you shouldn't ignore](https://www.channelnewsasia.com/lifestyle/wellness/insect-bite-skin-infection-cellulitis-warning-signs-6709306)
+*Channel News Asia* - Dec 27, 05:43 IST (iso: 2026-12-27T00:13:22+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--1y-HecBS--/c_crop,h_1125,w_2000,x_0,y_209/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/11/insect-bite-skin-infection-cellulitis-warning-signs_1.jpg?itok=lo-Nno9F -->
+
+Minor insect bites can develop into bacterial skin infections. Spreading redness or worsening pain signals the need for medical attention. A family physician advises patients to monitor these specific symptoms. Early intervention prevents further complications. That mosquito bite or minor scratch may seem harmless but if the redness starts spreading or the pain gets worse, it could be a sign of a bacterial skin infection.
+
+### [Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run](https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio)
+*The Guardian* - Dec 26, 16:30 IST (iso: 2026-12-26T11:00:21+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b -->
+
+Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.
+
+### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
+*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
+
+UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
+
+---
+
 ## Middle East & Africa
-
-### [Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats](https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece)
-*The Hindu (International)* - Dec 26, 22:15 IST (iso: 2026-12-26T16:45:26+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/otk7zv/article71860075.ece/alternates/LANDSCAPE_1200/2026-12-26T145436Z_1898432319_RC29APASLL5L_RTRMADP_3_IRAQ-SECURITY.JPG -->
-
-Iraqi authorities vowed to respond with an iron fist after a pro-Iran group threatened Prime Minister Ali al-Zaidi and his associates. The threat targeted the prime minister’s financial interests and extended to his close associates. Tehran called for restraint on both sides following the apparent threat. This development coincided with a campaign of arrests targeting the faction’s leaders. The U. S.-aligned government moved to neutralize the group’s leadership. Security sources confirmed the operation’s scope. The situation escalated tensions between Baghdad and Tehran.
-
-### [Drone strike toll in restive Chad gold region rises to eight: militia](https://www.thehindu.com/news/international/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia/article71859223.ece)
-*The Hindu (International)* - Dec 26, 18:57 IST (iso: 2026-12-26T13:27:37+00:00)
-<!-- image: https://th-i.thgim.com/public/news/national/c1qgqx/article71859294.ece/alternates/LANDSCAPE_1200/iStock-2282752565.jpg -->
-
-A drone strike in Chad’s Tibesti region killed eight people, according to local militia reports. The area borders Niger and Libya and contains significant gold deposits. Thousands of prospectors operate there while armed groups and the regular army compete for control of the lucrative mining sites. Along the borders with Niger and Libya, the Tibesti region's rich gold veins have long attracted thousands of prospectors from both Chad and abroad, while armed groups and the regular army jostle for the lucrative spoils.
 
 ### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
 *The Guardian* - Dec 26, 17:30 IST (iso: 2026-12-26T12:00:22+00:00)
@@ -86,17 +80,17 @@ Nigerian President Bola Tinubu faces re-election challenges due to rising living
 
 China's birthrate has halved to a record low, threatening Beijing's economic and political stability. The government is expanding state-run childcare facilities in cities like Shenzhen to encourage families to have more children. This demographic shift pressures long-term growth plans. Birthrate halves to a record low, putting Beijing’s political and economic ambitions at riskOn a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals.
 
-### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
-
-Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
-
 ### [WHO supports national emergency medical teams in conflict-ravaged Yemen](https://news.un.org/feed/view/en/story/2026/12/1169071)
 *UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
 <!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-WHO-Yemen-02.jpg/image770x420cropped.jpg -->
 
 The World Health Organization is supporting emergency medical teams in Yemen. The agency will provide expert support across three governorates. Healthcare services remain strained by the ongoing conflict. As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.
+
+### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
+
+Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
 
 ### [UAE royalty exits Trump crypto firm as probes and scrutiny loom](https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/)
 *Asia Times* - Dec 24, 08:46 IST (iso: 2026-12-24T03:16:41+00:00)
@@ -115,6 +109,18 @@ The World Health Organization commended Kenya for ending its Ebola outbreak. The
 <!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
 
 A reactivated fault in Botswana is cracking a 3.7 billion-year-old continental core. The discovery challenges existing models of plate tectonics. It offers geologists a rare view into how ancient continental rifts form. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
+
+### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
+*International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
+<!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+The Houthis have tightened their siege on Taiz, Yemen. The city has historically resisted Houthi expansion. Current tactics primarily harm civilians. All parties should open humanitarian corridors to reduce suffering. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion. The Houthis are using tactics that primarily hurt civilians. They should loosen their chokehold, while all sides should allow for opening humanitarian corridors to alleviate suffering.
+
+### [What’s Next for Peace Efforts in Sudan?](https://www.crisisgroup.org/qna/africa/sudan-united-arab-emirates/after-quad-whats-next-peace-efforts-sudan)
+*International Crisis Group* - Dec 18, 22:36 IST (iso: 2026-12-18T17:06:00+00:00)
+<!-- image: https://images.pexels.com/photos/5802888/pexels-photo-5802888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+The United Arab Emirates has left the Quad group. The U. S. convened this coalition to end Sudan’s civil war. Crisis Group experts analyze the decision’s impact. They assess how this exit affects ongoing peacemaking efforts. The United Arab Emirates has exited the Quad, a group of countries that the U. S. convened to find a way to end Sudan’s civil war.
 
 ---
 
@@ -143,12 +149,6 @@ A 48-hour Christmas cease-fire between Russia and Ukraine took effect. It follow
 <!-- image: https://gdb.rferl.org/1f67313a-da77-4024-75cb-08df13a869ed_w1200_h630.jpg -->
 
 SpaceX confirmed it restricted Starlink speeds in Ukraine after detecting drone warfare usage. The company stated these curbs disrupted Kyiv's defensive capabilities. Ukraine is now challenging the legality of these network limitations imposed during active combat operations. WASHINGTON -- SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks.
-
-### [Deadly Russian Strikes Hit Kyiv Hours Before Planned Christmas Cease-Fire](https://www.rferl.org/a/ukraine-kyiv-red-cross-russian-strikes/33926710.html)
-*Radio Free Europe / Liberty* - Dec 23, 23:53 IST (iso: 2026-12-23T18:23:51+00:00)
-<!-- image: https://gdb.rferl.org/bc82163a-7393-4809-2b45-08df5c4259f0_w1200_h630.jpg -->
-
-Russian strikes killed at least seven people in Kyiv hours before a planned Christmas ceasefire. Emergency crews responded to fires at multiple sites, including a Red Cross office. The attacks occurred just before the agreed 48-hour halt in fighting was set to begin. Ukrainian emergency crews raced to put out fires in Kyiv after Russian strikes on December 23 that left at least seven people dead.
 
 ### [Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West](https://news.un.org/feed/view/en/story/2026/12/1169066)
 *UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
