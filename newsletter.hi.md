@@ -1,176 +1,172 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 28, 2026 07:16 IST
-
----
-
-## यूरोप और रूस
-
-### [यूरोप से संबंध पूरी तरह बहाल करने को तैयार रूस, ट्रंप के साथ बातचीत से अच्छे नतीजों की उम्मीद](https://www.amarujala.com/world/putin-says-russia-ready-to-fully-restore-ties-with-europe-hopes-for-ukraine-peace-2026-12-28)
-*Amar Ujala World* - Dec 28, 12:40 IST (iso: 2026-12-28T07:10:45+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/valthamara-patana_838b0a9e4cbc28050a0ab59498661f54.jpeg?w=1200&dpr=1.0 -->
-
-पुतिन ने कहा कि रूस यूरोप के साथ संबंधों को पूरी तरह बहाल करने के लिए तैयार है। उन्होंने ट्रंप के साथ चल रही बातचीत से सकारात्मक नतीजों की उम्मीद जताई है। पुतिन बोले: यूरोप से संबंध पूरी तरह बहाल करने को तैयार रूस, ट्रंप के साथ बातचीत से अच्छे नतीजों की उम्मीद।
-
----
-
-## दुनिया
-
-### [किरेन रिजिजू की कांग्रेस को चुनौती: जनजातीय मुद्दों पर आज लोकसभा में होगी बहस; क्या है सरकार की](https://www.amarujala.com/india-news/rijiju-says-congress-s-anti-tribal-policies-will-be-exposed-modi-govt-s-work-explained-in-lok-sabha-debate-2026-12-28)
-*Amar Ujala Breaking* - Dec 28, 12:34 IST (iso: 2026-12-28T07:04:25+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/karana-rajaja-katharaya-matara_21c06c79a063d150753050d8aa95f7bb.jpeg?w=1200&dpr=1.0 -->
-
-किरेन रिजिजू ने कांग्रेस को जनजातीय मुद्दों पर लोकसभा में बहस के लिए चुनौती दी है। सरकार की तैयारी और प्रतिक्रिया का इंतजार किया जा रहा है। किरेन रिजिजू की कांग्रेस को चुनौती: जनजातीय मुद्दों पर आज लोकसभा में होगी बहस; क्या है सरकार की तैयारी?
-
-### [नए चेहरों पर लगाया दांव, शरमन जोशी की चमकी किस्मत; शाहिद कपूर को क्यों करना पड़ा इंतजार?](https://www.amarujala.com/entertainment/25-years-of-style-featuring-sharman-joshi-and-sahil-khan-with-riya-sen-earned-crores-in-box-office-2026-12-26)
-*Amar Ujala National* - Dec 28, 07:00 IST (iso: 2026-12-28T01:30:02+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/falma-satail-ka-25-sal_55f60b6b2b777e622044b26bea2c5e2c.jpeg?w=1200&dpr=1.0 -->
-
-फिल्म 'स्टाइल' की रिलीज के 25 साल पूरे हो गए हैं। इस फिल्म ने नए चेहरों को कास्ट कर करोड़ों की कमाई की थी। यह फिल्म अभिनेताओं के करियर में महत्वपूर्ण मोड़ साबित हुई। फिल्म ‘स्टाइल’ ने आज अपनी रिलीज के 25 साल पूरे कर लिये हैं। यह फिल्म इसमें काम करने वाले अभिनेताओं को जीवन में एक आम फिल्म से कई ज्यादा महत्तव रखती है।
-
-### [लोकसभा में आज आदिवासियों को मुद्दे पर बहस; शेख हसीना की स्वदेश वापसी; अमृतपाल को हाईकोर्ट से झटका](https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-28-december-2026-updates-on-amar-ujala-2026-12-28)
-*Amar Ujala National* - Dec 28, 06:55 IST (iso: 2026-12-28T01:25:38+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/06/aaja-ka-bugdha-khabra-top-big-news_ffe1c625ef0e1151fc161fefe68385e0.jpeg?w=1200&dpr=1.0 -->
-
-लोकसभा में आदिवासी मुद्दों पर बहस होगी। शेख हसीना बांग्लादेश लौट रही हैं। अमृतपाल को हाईकोर्ट से झटका मिला। सुर्खियां: लोकसभा में आज आदिवासियों को मुद्दे पर बहस; शेख हसीना की स्वदेश वापसी; अमृतपाल को हाईकोर्ट से झटका।
-
-### [बिशप पर दुष्कर्म का आरोप लगाया तो चर्च ने छोड़ा बेसहारा, नर्स को सिलाई-कढ़ाई से मिला जीने का हौसला](https://www.amarujala.com/india-news/kerala-bishop-misconduct-allegation-church-abandons-nurse-sewing-work-gives-hope-2026-12-28)
-*Amar Ujala National* - Dec 28, 06:43 IST (iso: 2026-12-28T01:13:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/sasatara-ranata-mahaja_2fed7aef87703aab65dd472e6e25c911.jpeg?w=1200&dpr=1.0 -->
-
-केरल में बिशप पर दुष्कर्म का आरोप लगा। चर्च ने नर्स को नौकरी से हटा दिया। उसने सिलाई-कढ़ाई से जीविकोपार्जन शुरू किया। केरलम: बिशप पर दुष्कर्म का आरोप लगाया तो चर्च ने छोड़ा बेसहारा, नर्स को सिलाई-कढ़ाई से मिला जीने का हौसला।
-
-### [इंसान लिखने-बोलने लगे एआई की भाषा, विशेषज्ञों ने जताई चिंता](https://www.amarujala.com/world/study-reveals-humans-are-adopting-ai-s-language-patterns-experts-raise-concerns-2026-12-28)
-*Amar Ujala World* - Dec 28, 06:39 IST (iso: 2026-12-28T01:09:59+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/study-reveals-humans-are-adopting-ais-language-patterns-experts-raise-concerns_0fca50b172735243a897265cf612d836.jpeg?w=1200&dpr=1.0 -->
-
-शोध में पाया गया कि लोग एआई की भाषा शैली अपना रहे हैं। विशेषज्ञ इस बदलाव से चिंतित हैं। यह प्रवृत्ति मानव संवाद को प्रभावित कर सकती है। इंसान लिखने-बोलने लगे एआई की भाषा, विशेषज्ञों ने जताई चिंता।
-
-### [उम्र की जांच को चकमा देकर अश्लील सामग्री देख रहे बच्चे: फर्जी अकाउंट और वीपीएन का इस्तेमाल; कैसे](https://www.amarujala.com/india-news/children-easily-bypass-age-checks-to-view-obscene-content-fake-accounts-and-vpn-raise-online-safety-concerns-2026-12-28)
-*Amar Ujala Breaking* - Dec 28, 06:26 IST (iso: 2026-12-28T00:56:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/bcaca-ka-oinalina-sarakashha-para-bugdha-saval_8f343080b3613dfdaf686b6c5dd8edc3.jpeg?w=1200&dpr=1.0 -->
-
-बच्चे वीपीएन और फर्जी खातों से उम्र जांच को टाल रहे हैं। वे इस तरह अश्लील सामग्री देख रहे हैं। प्लेटफॉर्म इस सुरक्षा छेद को बंद करने की कोशिश कर रहे हैं। उम्र की जांच को चकमा देकर अश्लील सामग्री देख रहे बच्चे: फर्जी अकाउंट और वीपीएन का इस्तेमाल; कैसे रुकेगा?
-
-### [7 जनवरी तक न्यायिक हिरासत में स्वाति की हत्या का आरोपी संजय, चार दिन बाद हुआ अंतिम संस्कार](https://www.amarujala.com/india-news/prime-suspect-in-tn-techie-murder-sent-to-judicial-custody-till-jan-7-victim-cremated-news-in-hindi-2026-12-28)
-*Amar Ujala Breaking* - Dec 28, 03:50 IST (iso: 2026-12-27T22:20:51+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/26/savata-hatayakada-ma-shamal-makhaya-aarapa-garafatara_ab3ec576d5dcae377bbcecd1396ee0fc.gif?w=1200&dpr=1.0 -->
-
-कोयंबटूर में टेक्नीशियन स्वाति की हत्या के मुख्य आरोपी संजय को 7 जनवरी तक न्यायिक हिरासत में भेजा गया है। चार दिन बाद मृतका का अंतिम संस्कार किया गया। 7 जनवरी तक न्यायिक हिरासत में स्वाति की हत्या का आरोपी संजय, चार दिन बाद हुआ अंतिम संस्कार।
-
-### [विदेशी सैलानियों की पहली पसंद हिमाचल, जम्मू-कश्मीर और लद्दाख पीछे; मगर घरेलू पर्यटन में 20 फीसदी](https://www.amarujala.com/shimla/himachal-remains-the-top-choice-for-foreign-tourists-leaving-jammu-kashmir-and-ladakh-behind-2026-12-28)
-*Amar Ujala Breaking* - Dec 28, 02:44 IST (iso: 2026-12-27T21:14:14+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/1_fc70babfb86334132ff93267141c95f1.jpeg?w=1200&dpr=1.0 -->
-
-विदेशी पर्यटकों की पहली पसंद हिमाचल प्रदेश बनी है, जबकि जम्मू-कश्मीर और लद्दाख पीछे रह गए हैं। घरेलू पर्यटन में 20 फीसदी वृद्धि दर्ज की गई है। हिमाचल की खूबसूरत वादियां, बर्फ से ढकी पहाड़ियां और प्राकृतिक नजारे विदेशी सैलानियों को खूब भा रहे हैं। विदेशी सैलानियों की पहली पसंद हिमाचल, जम्मू-कश्मीर और लद्दाख पीछे; मगर घरेलू पर्यटन में 20 फीसदी।
-
----
-
-## अमेरिका
-
-### [मध्यस्थता को आगे आए कैरेबियाई देश, जानें क्या है कैरिकॉम और संगठन ने क्या रखी पेशकश](https://www.amarujala.com/world/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate-news-in-hindi-2026-12-28)
-*Amar Ujala World* - Dec 28, 12:00 IST (iso: 2026-12-28T06:30:51+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate_3a5f10872ab7610e14195773d84b8dc9.jpeg?w=1200&dpr=1.0 -->
-
-अमेरिका और क्यूबा के बीच बढ़ते तनाव के बीच कैरेबियाई देशों ने मध्यस्थता की पेशकश की है। कैरिकॉम संगठन ने दोनों पक्षों के बीच बातचीत शुरू करने का सुझाव दिया है। मध्यस्थता को आगे आए कैरेबियाई देश, जानें क्या है कैरिकॉम और संगठन ने क्या रखी पेशकश।
-
----
-
-## एशिया-प्रशांत
-
-### [बांग्लादेश में अलर्ट जारी, पेट्रापोल बॉर्डर पर तनाव का माहौल; बेटे सजीब का बड़ा दावा](https://www.amarujala.com/live/world/sheikh-hasina-bangladesh-return-live-updates-petrapole-benapole-border-bangladesh-awami-league-bnp-in-hindi-2026-12-28)
-*Amar Ujala World* - Dec 28, 07:15 IST (iso: 2026-12-28T01:45:32+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/sheikh-hasina-bangladesh-return-live-updates-petrapole-benapole-border-bangladesh-awami-league-bnp_1ccc70381283f9ad964d282a2e7a14f5.gif?w=1200&dpr=1.0 -->
-
-शेख हसीना की वापसी के ऐलान के दिन बांग्लादेश में हाई अलर्ट जारी है। ढाका से बेनापोल तक सीमा पर सुरक्षा सख्त कर दी गई है। देशभर में हिंसा की घटनाओं में वृद्धि देखी जा रही है। बांग्लादेश में अलर्ट जारी, पेट्रापोल बॉर्डर पर तनाव का माहौल; बेटे सजीब का बड़ा दावा।
-
-### [भारत-बांग्लादेश बॉर्डर पर सुनाई दी धमाकों की आवाज, अमेरिका ने जारी किया अलर्ट](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-day-india-bangladesh-border-blast-sound-us-warning-for-citizens-11089594.html)
-*News18 Hindi (World)* - Dec 28, 07:13 IST (iso: 2026-12-28T01:43:52+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/india-bangladesh-border-2026-12-44208c885a2a9def1239c8363604ecdd-1200x800.jpg -->
-
-भारत-बांग्लादेश सीमा पर धमाकों और फायरिंग की आवाजें सुनाई दीं। धमाका बांग्लादेश की सीमा के अंदर हुआ। सीमा के दूसरी तरफ हसीना समर्थकों की भीड़ जमा है। अमेरिका ने अलर्ट जारी किया है। शेख हसीना की बांग्लादेश वापसी के ऐलान वाले दिन भारत-बांग्लादेश बॉर्डर पर तनाव की खबरें सामने आई हैं. सीमा के पास धमाकों और फायरिंग की आवाजें सुनाई देने की जानकारी मिली है.
-
-### [ओडिशा में 2029 में सत्ता वापसी के दावे पर BJP-BJD में बयानबाजी; तेलंगाना में निपाह का कोई नया केस](https://www.amarujala.com/india-news/news-updates-of-28-dec-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-12-28)
-*Amar Ujala National* - Dec 28, 07:11 IST (iso: 2026-12-28T01:41:15+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/02/27/aaja-ka-bugdha-khabra_5e9d04af98c82af4755568236d77e47c.jpeg?w=1200&dpr=1.0 -->
-
-ओडिशा में बीजेपी और बीजेडी के बीच 2029 में सत्ता वापसी के दावों पर बयानबाजी जारी है। तेलंगाना में निपाह वायरस का कोई नया केस नहीं मिला है। स्वास्थ्य विभाग ने स्थिति नियंत्रित बताई है। ओडिशा में 2029 में सत्ता वापसी के दावे पर BJP-BJD में बयानबाजी; तेलंगाना में निपाह का कोई नया केस।
-
-### [शेख हसीना कोलकाता पहुंची, बांग्लादेश वापसी की तैयारी, पूरे देश में सेना अलर्ट पर](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-live-news-police-officer-killed-awami-league-attack-army-deployment-tarique-rahman-livenews-11089545.html)
-*News18 Hindi (World)* - Dec 28, 07:07 IST (iso: 2026-12-28T01:37:57+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/bangladesh-30-2026-12-52453918ee56d14ec01b3d64be877596-1200x800.jpg -->
-
-शेख हसीना कोलकाता पहुंची हैं। जेसोर में पुलिस पर हमले में एक सब-इंस्पेक्टर की मौत और पांच घायल हुए हैं। जेल के बाहर 20 से ज्यादा देसी बम फटे। सरकार ने पूरे जिले में सेना तैनात करने का फैसला लिया है। शेख हसीना की बांग्लादेश वापसी के ऐलान वाली तारीख पर देश में तनाव बढ़ गया है. जेसोर में पुलिस गश्ती टीम पर गोलीबारी और बम हमले में सब-इंस्पेक्टर बबला दास की मौत हो गई, जबकि पांच पुलिसकर्मी घायल हुए.
-
-### [एक्सिस बैंक की साइबर सुरक्षा में सेंध की कोशिश; होटल में बेहोश मिले कारोबारी बाप-बेटे, पिता की मौत](https://www.amarujala.com/india-news/maharashtra-updates-of-28-dec-maharashtra-news-politics-crime-mumbai-thane-maharashtra-news-in-hindi-2026-12-28)
-*Amar Ujala National* - Dec 28, 06:58 IST (iso: 2026-12-28T01:28:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/10/29/maharashhatara-apadata-maharashtra-update_c05c4bc4926cdf82655e822da545b54b.jpeg?w=1200&dpr=1.0 -->
-
-मुंबई में एक्सिस बैंक की साइबर सुरक्षा में सेंध की कोशिश की गई। थाने में एक कारोबारी पिता-पुत्र बेहोश मिले। पिता की मौत हो गई। एक्सिस बैंक की साइबर सुरक्षा में सेंध की कोशिश; होटल में बेहोश मिले कारोबारी बाप-बेटे, पिता की मौत।
-
-### [पेट्रापोल पहुंचते ही शेख हसीना के साथ क्या-क्या हो सकता है, भारत बॉर्डर क्रॉस कर पाएंगी या नहीं?](https://hindi.news18.com/world/south-asia-sheikh-hasina-petrapole-border-return-dec-28-arrest-warning-death-sentence-india-bangladesh-crossing-hurdles-explained-11089387.html)
-*News18 Hindi (World)* - Dec 28, 06:41 IST (iso: 2026-12-28T01:11:28+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/11/sheikh-hasina1-2026-11-0df47668c2f36b2c5fa0dea0ce62062c-1200x800.jpg -->
-
-शेख हसीना 28 दिसंबर को बांग्लादेश लौट रही हैं। पेट्रापोल बॉर्डर पर सुरक्षा बढ़ाई गई। ICT ने गिरफ्तारी की चेतावनी दी। शेख हसीना के 28 दिसंबर को बॉर्डर के रास्ते बांग्लादेश लौटने की चर्चा जोरों पर है. इसे लेकर पेट्रापोल-बेनापोल बॉर्डर पर काफी इंटेंस माहौल है और सुरक्षा बढ़ा दी गई है. बांग्लादेश के इंटरनेशनल क्राइम्स ट्रिब्यूनल (ICT) ने उन्हें देखते ही गिरफ्तार करने की चेतावनी दी है.
-
-### [शेख हसीना की वापसी से पहले बांग्लादेश में तनाव, जेसोर में सेना तैनात; अमेरिका ने जारी की एडवाइजरी](https://www.amarujala.com/video/world/tension-in-bangladesh-ahead-of-sheikh-hasina-s-return-army-deployed-in-jessore-us-issues-advisory-2026-12-28)
-*Amar Ujala National* - Dec 28, 06:22 IST (iso: 2026-12-28T00:52:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/sheikh-hasina-bangladesh-return_3a4304d60b701bf194e3b89d8139bc6c.jpeg?w=1200&dpr=1.0 -->
-
-शेख हसीना की वापसी के दावे से बांग्लादेश में तनाव बढ़ा है। जेसोर में सेना तैनात की गई है। अमेरिका ने भी सुरक्षा सलाह जारी की है। बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की वापसी का दावा और पूरे देश में मचा सियासी तूफान। 28 दिसंबर की तारीख को लेकर बांग्लादेश में सुरक्षा व्यवस्था इतनी सख्त कर दी गई है कि भारत से लगी सीमा पर चप्पे-चप्पे पर निगरानी हो रही है।
-
-### [भारत में यहूदी स्थलों पर हमले की साजिश: पाकिस्तानियों का नाम आया सामने; किसके लिए कर रहे थे काम?](https://www.amarujala.com/world/western-intelligence-officer-claims-pakistanis-plotted-attacks-on-jewish-sites-in-india-2026-12-28)
-*Amar Ujala World* - Dec 28, 06:02 IST (iso: 2026-12-28T00:32:45+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/hasana-hathara-oura-hasana-hathara_1b180ba09a0320d1b2401f6844a9cbae.jpeg?w=1200&dpr=1.0 -->
-
-भारत में यहूदी स्थलों पर हमले की साजिश में पाकिस्तानी नागरिकों का नाम आया है। जांच में यह पता चला कि वे किसी बाहरी एजेंडा के लिए काम कर रहे थे। भारत में यहूदी स्थलों पर हमले की साजिश: पाकिस्तानियों का नाम आया सामने; किसके लिए कर रहे थे काम?
-
-### [बांग्लादेश वापस लौटेंगी शेख हसीना; ओडिशा के उदयगिरि में अंतरराष्ट्रीय बौद्ध प्रार्थना सभा](https://www.amarujala.com/india-news/28-december-2026-major-event-2026-12-27)
-*Amar Ujala Breaking* - Dec 28, 06:00 IST (iso: 2026-12-28T00:30:46+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/aaja-ka-thana_148815993ac2066097679bfba1a74259.gif?w=1200&dpr=1.0 -->
-
-शेख हसीना की वापसी की उम्मीद 28 दिसंबर को है। उसी दिन उदयगिरि में अंतरराष्ट्रीय बौद्ध प्रार्थना सभा होगी। दोनों घटनाक्रम अलग-अलग क्षेत्रों में हो रहे हैं। 28 december 2026 major event- आज के दिन: बांग्लादेश वापस लौटेंगी शेख हसीना; ओडिशा के उदयगिरि में अंतरराष्ट्रीय बौद्ध प्रार्थना सभा।
-
-### [शेख हसीना की वापसी के एलान से पड़ोसी देश में सियासी हलचल तेज, तारिक रहमान ने बुलाई सर्वदलीय बैठक](https://www.amarujala.com/world/hasina-return-announcement-sparks-political-turmoil-in-bangladesh-tarique-rahman-calls-all-party-meeting-2026-12-28)
-*Amar Ujala World* - Dec 28, 05:34 IST (iso: 2026-12-28T00:04:52+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/taraka-rahamana_d44b0411db7cd86671da1a713bad1563.jpeg?w=1200&dpr=1.0 -->
-
-तारिक रहमान ने शेख हसीना की वापसी के एलान पर सर्वदलीय बैठक बुलाई। बांग्लादेश में सियासी हलचल तेज हो गई है। पड़ोसी देशों में भी इससे असर दिख रहा है। बांग्लादेश: शेख हसीना की वापसी के एलान से पड़ोसी देश में सियासी हलचल तेज, तारिक रहमान ने बुलाई सर्वदलीय बैठक।
-
-### [पूर्व पीएम शेख हसीना की वापसी से पहले जेसोर जिले में सेना तैनात, अमेरिका ने क्या जारी की एडवाइजरी?](https://www.amarujala.com/world/bangladesh-army-deployed-in-jessore-ahead-of-sheikh-hasina-s-return-us-embassy-issues-security-advisory-2026-12-28)
-*Amar Ujala World* - Dec 28, 05:29 IST (iso: 2026-12-27T23:59:18+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/bangladesh-army-deployed-in-jessore-ahead-of-sheikh-hasinas-return-us-embassy-issues-security-adv_952e42ceadb30f8046d7a6f346848bb9.jpeg?w=1200&dpr=1.0 -->
-
-शेख हसीना की वापसी से पहले जेसोर जिले में सेना तैनात कर दी गई है। अमेरिका ने सुरक्षा सलाह जारी की है। स्थिति को हाई अलर्ट पर रखा गया है। पूर्व पीएम शेख हसीना की वापसी से पहले जेसोर जिले में सेना तैनात, अमेरिका ने क्या जारी की एडवाइजरी?
-
-### [शेख हसीना को कैसे भी बांग्लादेश में नहीं घुसने देंगे तारिक रहमान, अवामी लीग को कुचलने का प्लान तैयार](https://hindi.news18.com/world/south-asia-tarique-rahman-plan-ready-to-stop-sheikh-hasina-entery-in-bangladesh-action-on-awami-league-leaders-11089508.html)
-*News18 Hindi (World)* - Dec 28, 05:03 IST (iso: 2026-12-27T23:33:03+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/India-Bangladesh-Border-2026-12-1b68d6abdb703325b1ca0a74f22b47dd-1200x800.jpg -->
-
-तारिक रहमान की सरकार ने शेख हसीना को बांग्लादेश में प्रवेश न करने देने का फैसला लिया है। अवामी लीग के नेताओं को रोकने के लिए सख्त कार्रवाई के निर्देश दिए गए हैं। Sheikh Hasina Bangladesh News: बेनापोल के रास्ते शेख हसीना की संभावित वापसी के ऐलान से पहले बांग्लादेश सरकार आर-पार के मूड में आ गई है. प्रोथोम आलो की रिपोर्ट के मुताबिक, सरकार ने अवामी लीग के नेताओं और कार्यकर्ताओं को जेसोर के बेनापोल पहुंचने से रोकने के लिए सख्त कार्रवाई और जरूरत पड़ने पर अधिकतम बल प्रयोग के निर्देश जारी कर दिए हैं.
-
-### [ढाका में 11 बजे इमरजेंसी मीटिंग, शेख हसीना को लेकर मचा हड़कंप, जेसोर और जमुना ब्रिज पर सेना तैनात](https://hindi.news18.com/world/south-asia-bangladesh-high-alert-sheikh-hasina-tension-tarique-rahman-call-emergency-meeting-at-11-am-army-deployed-at-jashore-and-jamuna-bridge-11089461.html)
-*News18 Hindi (World)* - Dec 28, 05:02 IST (iso: 2026-12-27T23:32:03+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Bangladesh-Sheikh-Hasina-Tarique-Rahman-2026-12-03cb8b7f90e8a02cefea515556fb6575-1200x800.jpg -->
-
-ढाका में इमरजेंसी मीटिंग बुलाई गई है। जेसोर और जमुना ब्रिज पर सेना तैनात की गई है। शेख हसीना की वापसी के ख़तरे को लेकर सुरक्षा व्यवस्था हाई अलर्ट पर है। Bangladesh Latest News: शेख हसीना की संभावित स्वदेश वापसी के ऐलान ने बांग्लादेश में न सिर्फ सियासी पारा बढ़ा दिया है, बल्कि सुरक्षा व्यवस्था को भी हाई अलर्ट पर ला दिया है.
-
-### [भारत-बांग्लादेश बॉर्डर पर छाई खामोशी, सड़कें सुनसान; शेख हसीना की 'घर वापसी' पर क्या है अपडेट?](https://hindi.news18.com/news/nation/bangladsh-india-border-silence-sheikh-hasina-return-home-latest-update-11089506.html)
-*News18 Hindi (World)* - Dec 28, 05:02 IST (iso: 2026-12-27T23:32:02+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-2026-12-4e562893f0f4e0e5b11273a46e8c610b-1200x800.jpg -->
-
-बांग्लादेश हाई कमीशन ने शेख हसीना की वापसी की ख़बरों को अफवाह करार दिया है। नई दिल्ली में स्थित उच्चायोग ने कहा कि देश में स्थिरता बनी हुई है। सीमा पर खामोशी छाई है। India Bangladesh Border Tension: मौत की सजा सुनाए जाने के बावजूद 28 दिसंबर को शेख हसीना की संभावित वापसी को लेकर मचे हड़कंप के बीच अब नई दिल्ली स्थित बांग्लादेश हाई कमीशन का बड़ा बयान सामने आया है.
+**अपडेट:** December 28, 2026 14:27 IST
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### [इस्राइल के सेंट्रल बैंक गवर्नर ने इस्तीफे का एलान किया; इक्वाडोर में बारिश के बीच नाव पलटी, छह की](https://www.amarujala.com/world/world-updates-of-28-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-28)
-*Amar Ujala World* - Dec 28, 06:52 IST (iso: 2026-12-28T01:22:15+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+### [अमेरिका ने क्यूबा पर कर दिया हमला, F-35 से बरसा दिए बम, ड्रोन फैक्ट्री तबाह](https://hindi.news18.com/world/rest-of-world-us-attack-on-cuba-live-donald-trump-havana-port-naval-shipyard-destroyed-us-ka-cuba-par-hamla-livenews-11090558.html)
+*News18 Hindi (World)* - Dec 28, 14:17 IST (iso: 2026-12-28T08:47:42+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/cuba-5-2026-12-87097c4cc306e14282122bb70914cbe7-1200x800.jpg -->
 
-इस्राइल के सेंट्रल बैंक गवर्नर ने इस्तीफा दिया। इक्वाडोर में बारिश के बीच नाव पलटी। छह लोगों की मौत हुई।
+ट्रंप ने दावा किया कि अमेरिकी सेना ने हवाना के सैन्य अड्डे और शिपयार्ड को तबाह किया। उन्होंने इसे ड्रोन और मिसाइल निर्माण के खिलाफ कार्रवाई बताया। ईरान ने इसे अंतरराष्ट्रीय कानून का उल्लंघन करार दिया। US-Cuba Tension: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने क्यूबा पर सैन्य हमले का ऐलान करते हुए दावा किया है कि अमेरिकी सेना ने हवाना बंदरगाह के सैन्य अड्डे और नौसैनिक शिपयार्ड को तबाह कर दिया.
+
+### [IS ने 34 ईसाइयों का सिर धड़ से अलग किया, आतंकवादियों ने कई को किया अगवा, 700 लोग घर छोड़कर भागे](https://hindi.news18.com/world/rest-of-world-dozens-of-christians-beheaded-in-islamic-state-attack-in-mozambique-chapel-700-left-homes-report-11090300.html)
+*News18 Hindi (World)* - Dec 28, 13:14 IST (iso: 2026-12-28T07:44:08+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/IS-Attack-2026-12-6d285b4e398ae2bdd12d4f8ec1ef436d-1200x800.jpg -->
+
+मोजाम्बिक में इस्लामिक स्टेट के आतंकवादियों ने 34 ईसाइयों की हत्या कर दी। सभी के सिर धड़ से अलग किए गए। हमले के बाद 700 लोग अपने घर छोड़कर भाग गए। कई लोगों को अगवा भी किया गया। IS Attack: इस वक्‍त दुनिया एक ही समय में कई सशस्‍त्र संघर्ष से रूबरू है. रूस-यूक्रेन और ईरान जंग के बीच अफ्रीकी देश मोजाम्बिक से एक चौंकाने वाली खबर सामने आ रही है.
+
+### [ईरान को यूएस का नया प्रस्ताव, बिना मध्यस्थों के सीधे बातचीत पर जोर; प्रतिबंधों पर क्या रुख?](https://www.amarujala.com/world/us-sends-direct-message-to-iran-proposing-talks-without-mediators-reports-2026-12-28)
+*Amar Ujala World* - Dec 28, 10:07 IST (iso: 2026-12-28T04:37:41+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/pashacama-eshaya-sakata_cbe4082b55efaf3689d43f4fb9ada572.jpeg?w=1200&dpr=1.0 -->
+
+अमेरिका ने ईरान को सीधे बातचीत का प्रस्ताव भेजा। इसमें बिना मध्यस्थों के वार्ता का सुझाव दिया गया। प्रतिबंधों के हटाने की शर्तों पर चर्चा जारी है। दोनों देशों के बीच संपर्क बढ़ा। पश्चिम एशिया संकट: ईरान को यूएस का नया प्रस्ताव, बिना मध्यस्थों के सीधे बातचीत पर जोर; प्रतिबंधों पर क्या रुख?
+
+---
+
+## अमेरिका
+
+### [डोनाल्‍ड ट्रंप ने क्‍यूबा पर हमले का ऐलान जिस वेपन को दिखाकर किया, असल में वह क्‍या है, मिसाइल या](https://hindi.news18.com/world/america-donald-trump-america-cuba-attack-sirena-swimmer-delivery-vehicle-missile-or-torpedo-11090580.html)
+*News18 Hindi (World)* - Dec 28, 14:04 IST (iso: 2026-12-28T08:34:30+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/donald-trump-cuba-strike-sirena-swimmer-delivery-vehicle-missile-or-torpedo-1-2026-12-7418476670dab307826faec3ce2e7cfc-1200x800.jpg -->
+
+ट्रंप ने शेयर की गई तस्वीर में Sirena सीरीज का स्विमर डिलीवरी व्हीकल दिखाया। यह छोटा वाहन पानी में नौसैनिक कमांडो को ले जाता है। इसे बड़ी पनडुब्बी की टॉरपीडो ट्यूब से लॉन्च किया जाता है। डोनाल्ड ट्रंप ने क्यूबा पर हमले की जानकारी दी है. उन्होंने सोशल मीडिया पर जो तस्वीर शेयर की है उसमें दिख रहा हथियार मिसाइल या टॉरपीडो नहीं है.
+
+### [अमेरिका का क्यूबा पर बड़ा हमला, हवाना के ठिकाने को तबाह करने का दावा; दी और भी भीषण हमले की चेतावनी](https://www.patrika.com/world-news/trump-cuba-military-attack-havana-warning-21345669)
+*Patrika (World)* - Dec 28, 14:00 IST (iso: 2026-12-28T08:30:40+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Donald-Trump-Cuba-Attack.webp -->
+
+ट्रंप ने कहा कि अमेरिकी सदर्न कमांड ने हवाना के सैन्य ठिकाने को निशाना बनाया। इस कार्रवाई का उद्देश्य क्यूबा के आक्रामक ड्रोन प्रोग्राम को खत्म करना था। उन्होंने और भी भीषण हमले की चेतावनी दी। Donald Trump: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने बताया कि अमेरिकी सेना और अमेरिकी सदर्न कमांड ने उनके निर्देश पर क्यूबा के खिलाफ हमला किया है, जिसमें हवाना बंदरगाह पर मौजूद एक सैन्य ठिकाने और नौसैनिक शिपयार्ड को नष्ट कर दिया गया है।
+
+### [अमेरिका से सिर्फ 150 KM दूर है क्यूबा, जानिए इस देश की खास बातें](https://hindi.news18.com/news/career/education-us-attack-on-cuba-know-here-cuba-country-interesting-facts-history-and-geography-america-cuba-tension-trending-gk-11090587.html)
+*News18 Hindi (World)* - Dec 28, 13:35 IST (iso: 2026-12-28T08:05:50+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/NEET-PAPER-LEAK-2026-12-28T133415.304-2026-12-82ef767973d1a2a32146790e24025987-1200x800.jpg -->
+
+ट्रंप के दावे के बाद दुनिया की नजरें कैरेबियन सागर के क्यूबा पर टिकी हैं। यह देश अमेरिका से महज 150 किलोमीटर दूर स्थित है। दशकों पुराने तनाव अब नए मोड़ पर पहुंच गए हैं। US Attack on Cuba, Trump Cuba Attack: अमेरिका और क्यूबा के बीच दशकों से चला आ रहा तनाव अब एक नए मोड़ पर पहुंच गया है.
+
+### [क्यूबा पर अमेरिका ने किया हमला, ट्रंप का दावा- हवाना बंदरगाह पर ड्रोन बनाने वाला सैन्य अड्डा तबाह](https://hindi.news18.com/world/america-us-attack-on-cuba-donald-trump-military-action-threat-drone-missile-program-us-cuba-tensions-11090451.html)
+*News18 Hindi (World)* - Dec 28, 13:13 IST (iso: 2026-12-28T07:43:42+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/cuba-3-2026-12-1ce27d6b8b5a52a8da7d8149d97ca45a-1200x800.jpg -->
+
+अमेरिका ने क्यूबा पर सैन्य हमला किया। ट्रंप का दावा है कि हवाना बंदरगाह पर ड्रोन बनाने वाला सैन्य अड्डा तबाह कर दिया गया। क्यूबा के राष्ट्रपति ने संप्रभुता की रक्षा की चेतावनी दी थी। US Attack Cuba News: अमेरिका और क्यूबा के बीच तनाव बढ़ता जा रहा है. राष्ट्रपति डोनाल्ड ट्रंप ने क्यूबा पर ड्रोन और मिसाइलों का जखीरा तैयार करने का आरोप लगाते हुए सैन्य कार्रवाई के संकेत दिए हैं.
+
+### [ट्रंप का दावा- देश के सभी हथियार नष्ट किए गए, नहीं बनाने देंगे ड्रोन-मिसाइल](https://www.amarujala.com/world/us-attack-on-cuba-trump-claim-all-weapons-destroyed-will-not-allowed-to-build-drones-or-missiles-hindi-updates-2026-12-28)
+*Amar Ujala World* - Dec 28, 12:51 IST (iso: 2026-12-28T07:21:17+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/kayab-para-amaraka-ka-hamal_45b62556b8b258f7b2228c612b3d1c48.gif?w=1200&dpr=1.0 -->
+
+ट्रंप ने दावा किया कि क्यूबा के सभी हथियार नष्ट कर दिए गए हैं। अमेरिका ड्रोन और मिसाइल बनाने नहीं देगा। यह बयान क्यूबा पर हुए सैन्य हमले के बाद आया है। क्यूबा पर अमेरिका का हमला: ट्रंप का दावा- देश के सभी हथियार नष्ट किए गए, नहीं बनाने देंगे ड्रोन-मिसाइल।
+
+### [कैलिफोर्निया के गुरुद्वारे में गोलीबारी, सात घायल; पुलिस ने संदिग्ध को पकड़ा](https://www.amarujala.com/world/us-shooting-at-gurdwara-in-california-many-injured-in-lathrop-san-joaquin-county-hindi-news-2026-12-28)
+*Amar Ujala World* - Dec 28, 10:24 IST (iso: 2026-12-28T04:54:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/14/crime_007f8ff9301f825174d907940832ec4d.jpeg?w=1200&dpr=1.0 -->
+
+कैलिफोर्निया के लैथरॉप में एक गुरुद्वारे पर हमला हुआ। सात लोग घायल हुए। पुलिस ने संदिग्ध को गिरफ्तार कर लिया। स्थानीय अधिकारियों ने घटना की पुष्टि की। कैलिफोर्निया के गुरुद्वारे में गोलीबारी, सात घायल; पुलिस ने संदिग्ध को पकड़ा।
+
+### [स्कूलों में ड्रिल, सड़कों पर रॉकेट लॉन्चर तैनात, अमेरिकी हमले से निपटने के लिए कैसे तैयारी कर रहा](https://hindi.news18.com/world/america-cuba-prepares-for-us-attack-air-raid-drills-rocket-launchers-trump-tensions-11089981.html)
+*News18 Hindi (World)* - Dec 28, 10:18 IST (iso: 2026-12-28T04:48:41+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Cuba-US-tensions-2026-12-9486a46f93f61ed5b74883f494b80e40-1200x800.jpg -->
+
+क्यूबा में अमेरिकी हमले की आशंका के बीच तैयारियां तेज हुईं। स्कूलों में बच्चों को ड्रिल कराई गई। सड़कों पर रॉकेट लॉन्चर तैनात किए गए। अमेरिका ने फ्लोरिडा में 22 टैंकर विमान भेजे। क्यूबा में अमेरिकी हमले की आशंका के बीच तैयारियां तेज हो गई हैं. स्कूलों में बच्चों को हवाई हमले से बचने की ड्रिल कराई जा रही है.
+
+---
+
+## एशिया-प्रशांत
+
+### [बांग्लादेश ने शेख हसीना को नहीं दी एंट्री, अब क्या होगा प्लान B? भारत में रहेंगी या तलाशेंगी कोई](https://hindi.news18.com/world/south-asia-bangladesh-denied-entry-to-sheikh-hasina-what-will-plan-b-now-she-stay-india-or-another-destination-11090397.html)
+*News18 Hindi (World)* - Dec 28, 13:17 IST (iso: 2026-12-28T07:47:35+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Sheikh-Hasina-2026-12-6846728264d8acbaed8602005bb81a90-1200x800.jpg -->
+
+बांग्लादेश ने शेख हसीना को पेट्रापोल बॉर्डर पर एंट्री नहीं दी। उन्हें भारत लौटना पड़ा। अब उनका अगला कदम भारत में रहना या दूसरा ठिकाना तलाशना हो सकता है। Sheikh Hasina Next Move: बांग्लादेश ने पूर्व प्रधानमंत्री शेख हसीना को अपने देश में एंट्री नहीं दी. अब सबसे बड़ा सवाल है कि आखिर उनका अगला कदम क्या होगा? क्या वह भारत में ही रहेंगी या किसी दूसरे देश में अपना नया ठिकाना तलाशेंगी?
+
+### ['मरने से डर नहीं लगता, सबको एक दिन जाना ही है', खास बातचीत में बोलीं शेख हसीना](https://hindi.news18.com/world/south-asia-sheikh-hasina-exclusive-interview-petrapole-benapole-border-crossing-return-to-bangladesh-11090187.html)
+*News18 Hindi (World)* - Dec 28, 12:43 IST (iso: 2026-12-28T07:13:34+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-17-2026-12-8484de32caa005179aaf363db1126e32-1200x800.jpg -->
+
+शेख हसीना ने भारत-बांग्लादेश सीमा पर प्रेस कॉन्फ्रेंस में तारिक रहमान सरकार पर हमला बोला। उन्होंने कहा कि लोगों के खराब हालात ही उनकी वापसी की वजह हैं। हसीना का दावा है कि 53 फीसदी लोग अभी भी अवामी लीग के साथ हैं। शेख हसीना भारत-बांग्लादेश बॉर्डर पर पहुंचीं और प्रेस कॉन्फ्रेंस में तारिक रहमान सरकार पर हमला बोला. CNN-News18 से बातचीत में उन्होंने कहा कि बांग्लादेश के लोगों के खराब हालात ही उनकी वापसी की वजह हैं.
+
+### [शेख हसीना की वापसी से घबराए पीएम तारिक रहमान, सर्वदलीय बैठक शुरू; सीमा पर कैसी हलचल?](https://www.amarujala.com/world/bangladesh-pm-tarique-rahman-calls-all-party-meeting-as-sheikh-hasina-reaches-border-2026-12-28)
+*Amar Ujala World* - Dec 28, 12:42 IST (iso: 2026-12-28T07:12:54+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/bgalthasha-saravathalya-bthaka_f7acfd7e1881cda994a0ef8ae7a141a2.gif?w=1200&dpr=1.0 -->
+
+शेख हसीना की सीमा पर वापसी से पीएम तारिक रहमान घबरा गए हैं। उन्होंने तुरंत सर्वदलीय बैठक बुलाई है। सीमा पर सुरक्षा व्यवस्था कड़ी कर दी गई है। बांग्लादेश: शेख हसीना की वापसी से घबराए पीएम तारिक रहमान, सर्वदलीय बैठक शुरू; सीमा पर कैसी हलचल?
+
+### [पेट्रापोल में शेख हसीना बोलीं- किस्मत में जो हो, आज ही लौटूंगी: जमात और NCP समेत 11 दलों के साथ](https://www.patrika.com/world-news/sheikh-hasina-vows-return-bangladesh-today-death-sentence-tarique-rahman-all-party-meeting-21345465)
+*Patrika (World)* - Dec 28, 12:18 IST (iso: 2026-12-28T06:48:04+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasina_39e97f.webp -->
+
+बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने पेट्रापोल बॉर्डर पर कहा कि वह सोमवार को अपने देश लौटेंगी। उन्होंने कहा कि मौत की सजा की तलवार होने के बावजूद वह वापस जा रही हैं। इस ऐलान के बाद ढाका में राजनीतिक माहौल गर्म हो गया। Sheikh Hasina Press Conference: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने ऐलान किया है कि सिर पर मौत की सजा की तलवार होने के बाद भी वह सोमवार को अपने देश लौटेंगी।
+
+### [भारतीयों को सलाह- प्रदर्शन वाले इलाकों में जाने से बचें, कैंपस में ही रहें छात्र](https://www.amarujala.com/india-news/situation-in-bangladesh-delicate-indians-advised-avoid-areas-with-protests-students-urged-to-stay-on-campus-2026-12-28)
+*Amar Ujala Breaking* - Dec 28, 12:04 IST (iso: 2026-12-28T06:34:19+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/shakha-hasana-ka-vatana-vapasa_5944d6551a7926b5402a52acf42f8344.jpeg?w=1200&dpr=1.0 -->
+
+बांग्लादेश में नाजुक स्थिति के बीच भारतीयों को प्रदर्शन वाले इलाकों में जाने से बचने की सलाह दी गई है। भारतीय छात्रों को अपने कैंपस में ही रहने की सलाह दी गई है। यह सलाह सुरक्षा को ध्यान में रखते हुए जारी की गई है। भारतीयों को सलाह- प्रदर्शन वाले इलाकों में जाने से बचें, कैंपस में ही रहें छात्र।
+
+### [भाजपा के विधान परिषद प्रत्याशियों ने किया नामांकन, सीएम योगी समेत वरिष्ठ नेता रहे मौजूद](https://www.amarujala.com/lucknow/bjp-candidates-for-legislative-council-file-their-nominations-cm-yogi-and-other-senior-leaders-were-present-2026-12-28)
+*Amar Ujala Breaking* - Dec 28, 11:52 IST (iso: 2026-12-28T06:22:35+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/saema-yaga-raha-maka-para-majatha_06f6d3c63bf7a9bdf541daf5b26f5d63.jpeg?w=1200&dpr=1.0 -->
+
+लखनऊ में भाजपा के विधान परिषद प्रत्याशियों ने सोमवार को अपना नामांकन पत्र दाखिल किया। मुख्यमंत्री योगी आदित्यनाथ समेत कई वरिष्ठ नेता इस मौके पर मौजूद रहे। नामांकन प्रक्रिया बिना किसी बाधा के पूरी हुई। राजधानी लखनऊ में भारतीय जनता पार्टी के विधान परिषद सदस्य (एमएलसी) प्रत्याशियों ने सोमवार को अपना नामांकन पत्र दाखिल किया। भाजपा के विधान परिषद प्रत्याशियों ने किया नामांकन, सीएम योगी समेत वरिष्ठ नेता रहे मौजूद।
+
+### [सिर पर पल्लू, आंखों पर चश्मा, चेहरे पर राहत की मुस्कान... शेख हसीना का ये अंदाज तारिक रहमान के लिए](https://hindi.news18.com/world/south-asia-sheikh-hasina-india-bangaldesh-petrapol-border-return-heavy-security-11090136.html)
+*News18 Hindi (World)* - Dec 28, 11:38 IST (iso: 2026-12-28T06:08:43+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-haseena-2-2026-12-06fd55d7a47e17533c6363138f640836-1200x800.jpg -->
+
+शेख हसीना भारी सुरक्षा के बीच भारत-बांग्लादेश सीमा पर पहुंचीं। उनके चेहरे पर राहत की मुस्कान नजर आई। तारिक रहमान इस दृश्य को देखकर हैरान रह गए। Sheikh Hasina News: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना भारी सुरक्षा के बीच भारत-बांग्लादेश सीमा पर पहुंच गई हैं. काफिले की गाड़ी से जब शेख हसीना बाहर निकलीं तो उनके चेहरे पर राहत वाली मुस्कान साफ नजर आ रही थी.
+
+### [शेखहसीना की वापसी के दिन ISI की साजिश का डर, एक बम और बिगड़ जाएगा खेल, खुफिया सूत्रों का बड़ा दावा](https://hindi.news18.com/world/south-asia-bangladesh-terror-network-isi-allegations-india-security-threat-sheikh-hasina-return-jmb-aqis-let-jaish-11089905.html)
+*News18 Hindi (World)* - Dec 28, 10:49 IST (iso: 2026-12-28T05:19:31+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/sheikh-hasina-pti-2026-10-2584caeb34886bafa3890929990e3ec6-1200x800.jpg -->
+
+भारतीय खुफिया सूत्रों ने ISI की साजिश की आशंका जताई है। 311 आतंकी सदस्य फरार हैं। शेख हसीना की वापसी के दौरान हिंसा भड़कने का खतरा है। भारतीय खुफिया सूत्रों ने बांग्लादेश में आतंकी संगठनों के नेटवर्क के दोबारा सक्रिय होने की आशंका जताई है. सूत्रों का मानना है कि पाकिस्तान की ISI पुराने आतंकी कॉरिडोर को फिर खड़ा करने की कोशिश कर रही है.
+
+### [वंदे भारत चेनाब ब्रिज पर दनादन दौड़ रही, उधर पाकिस्‍तान में नीलम नदी पर बना पुल गिरा, खूब हो रही](https://hindi.news18.com/world/pakistan-100-foot-bridge-over-neelum-river-at-sharda-collapse-in-pakistan-chenab-railway-bridge-vande-bharat-express-run-in-india-11089960.html)
+*News18 Hindi (World)* - Dec 28, 10:06 IST (iso: 2026-12-28T04:36:48+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/pakistan-bridge-collapse-2026-12-cfafa45056bbed3e90ff45f6ed7301c9-1200x800.jpg -->
+
+पाकिस्तान में नीलम नदी पर बना एक पुल गिर गया। इससे स्थानीय यातायात प्रभावित हुआ। भारत में वंदे भारत ट्रेन चेनाब ब्रिज पर चल रही है। दोनों देशों की अवसंरचना की स्थिति अलग है। दूसरी तरफ, पाकिस्‍तान कर्ज पर रोटी खाने वाले देशों में शीर्ष पर है. भारत में एक तरफ हर दिना विकास की नई कहानी लिखी जा रही है तो वहीं पड़ोसी देश आतंकवादी पैदा करने में व्‍यस्‍त है.
+
+### [बांग्लादेश वापसी से पहले शेख हसीना को मारने की थी साजिश, पुलिस ने तीन लोगों को हथियारों के साथ किया](https://www.patrika.com/world-news/plot-busted-to-allegedly-assassinate-sheikh-hasina-before-bangladesh-return-police-arrests-3-suspects-21343647)
+*Patrika (World)* - Dec 28, 09:59 IST (iso: 2026-12-28T04:29:08+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-.webp -->
+
+बांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की वापसी से पहले साजिश का पर्दाफाश हुआ। पुलिस ने तीन लोगों को हथियारों के साथ गिरफ्तार किया। उन्हें हसीना को मारने की योजना बनाने का आरोप लगा। बांग्लादेश (Bangladesh) की पूर्व पीएम शेख हसीना (Sheikh Hasina) आज अपने देश लौटने वाली हैं। लेकिन उनकी बांग्लादेश वापसी से पहले ही उन्हें मारने की साजिश का पर्दाफाश हो गया है।
+
+---
+
+## दुनिया
+
+### [अंतरिक्ष में अनिल मेनन का बड़ी उपलब्धि, खराब कूलिंग पंप की जगह लगाया नया पंप, तीसरी स्पेसवॉक कब?](https://www.amarujala.com/world/iss-anil-menon-major-feat-in-space-replaces-a-faulty-cooling-pump-with-a-new-one-when-is-the-third-spacewalk-2026-12-28)
+*Amar Ujala World* - Dec 28, 12:40 IST (iso: 2026-12-28T07:10:06+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/atarakashha-ma-anal-manana-ka-bugdha-karanama_8d1b1e522583d39fb2ef3dbd0dec6b88.jpeg?w=1200&dpr=1.0 -->
+
+अंतरिक्ष यात्री अनिल मेनन ने अंतरिक्ष स्टेशन पर खराब कूलिंग पंप की जगह नया पंप लगाया। यह तीसरी स्पेसवॉक के दौरान हुआ। इस कार्रवाई से स्टेशन की ठंडाई प्रणाली फिर से सही काम करने लगी। आईएसएस: अंतरिक्ष में अनिल मेनन का बड़ा कारनामा, खराब कूलिंग पंप की जगह लगाया नया पंप, तीसरी स्पेसवॉक कब? अंतरिक्ष में अनिल मेनन का बड़ी उपलब्धि, खराब कूलिंग पंप की जगह लगाया नया पंप, तीसरी स्पेसवॉक कब?
+
+### [आजम खां का शमी पर तंज, बोले- जो घर की इज्जत नहीं बचा सका, वह कौम की आबरू क्या बचाएगा](https://www.amarujala.com/uttar-pradesh/rampur/azam-takes-dig-at-shami-how-can-someone-who-couldn-t-protect-his-family-honor-protect-honor-his-community-2026-12-28)
+*Amar Ujala Breaking* - Dec 28, 12:06 IST (iso: 2026-12-28T06:36:59+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/azam-khan_5cacbc07ef1548a1ae0375823e095e5a.jpeg?w=1200&dpr=1.0 -->
+
+सपा नेता आजम खां ने क्रिकेटर मोहम्मद शमी के रालोद में शामिल होने पर निशाना साधा। उन्होंने कहा कि जो अपने घर की इज्जत नहीं बचा सका, वह कौम की आबरू कैसे बचाएगा। यह टिप्पणी शमी के राजनीतिक प्रवेश के तुरंत बाद आई। क्रिकेटर मोहम्मद शमी के राष्ट्रीय लोकदल (रालोद) में शामिल होने पर सपा नेता आजम खां ने निशाना साधा है।
+
+### ['तुम भूल भी जाते हो?' भागवत शर्मा को पीएम ने दिया ऐसा जवाब, कि लग गए ठहाके; विजेताओं से की बात](https://www.amarujala.com/india-news/bal-puraskar-pm-modi-interacts-with-winners-his-response-to-bhagwat-sharma-draws-laughter-2026-12-28)
+*Amar Ujala Breaking* - Dec 28, 11:25 IST (iso: 2026-12-28T05:55:18+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/paema-matha-na-vajatao-sa-ka-btacata_3ad12b66b33522fd5cb43a115f4a8f4c.gif?w=1200&dpr=1.0 -->
+
+प्रधानमंत्री मोदी ने बाल पुरस्कार विजेताओं से बातचीत की। भागवत शर्मा के सवाल पर मोदी का जवाब सुनकर सभी हंसे। बाल पुरस्कार: पीएम मोदी ने विजेताओं से की बातचीत, भागवत शर्मा को दिया ऐसा जवाब कि लगे ठहाके। 'तुम भूल भी जाते हो?' भागवत शर्मा को पीएम ने दिया ऐसा जवाब, कि लग गए ठहाके; विजेताओं से की बात।
+
+### [अमेर‍िका के गुरुद्वारे में ताबड़तोड़ फायर‍िंग से दहशत, 7 लोग घायल, ह‍िरासत में एक आरोपी से पूछताछ](https://hindi.news18.com/world/america-california-gurdwara-firing-make-7-injured-one-suspect-taken-in-custody-for-sikh-temple-shooting-search-underway-11089737.html)
+*News18 Hindi (World)* - Dec 28, 11:14 IST (iso: 2026-12-28T05:44:37+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/gurudwara-california-2026-12-7393ba0ee3fdd33d868f5acf037b7789-1200x800.jpg -->
+
+कैलिफोर्निया के लाथ्रोप में गुरुद्वारे में गोलीबारी हुई। सात लोग घायल हुए। पुलिस ने एक आरोपी को गिरफ्तार कर लिया है। अमेर‍िका में फ‍िर एक गुरुद्वारे में ताबड़तोड़ फायर‍िंग से हड़कंप मच गया. सैन जोकिन काउंटी शेरिफ कार्यालय के मुताबिक, रविवार 27 दिसंबर को स्थानीय समयानुसार शाम पांच बजे के आसपास गुरुद्वारे में गोली चलने की सूचना मिली थी. यह गुरुद्वारा कैलिफोर्निया के लाथ्रोप इलाके में मंथे रोड पर स्थित है.
+
+### [कहीं घर उजड़े तो कहीं बुझ गए चिराग, जिंदगी और मौत के बीच जूझ रहे लोग](https://www.amarujala.com/jammu-and-kashmir/srinagar/in-jammu-and-kashmir-the-fury-of-nature-is-taking-a-heavy-toll-on-life-2026-12-28)
+*Amar Ujala Breaking* - Dec 28, 10:55 IST (iso: 2026-12-28T05:25:30+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/sharanagara-ma-brafa-ma-fasa-eblsa-ka-thhakaka-lgata-vayakata_421819c403d8b8f051c1777371c194e7.jpeg?w=1200&dpr=1.0 -->
+
+जम्मू-कश्मीर में बारिश और हिमस्खलन से चार और लोग मारे गए। कुल मृतकों की संख्या 14 हो गई। कई लोग अभी भी लापता हैं। जम्मू-कश्मीर में लगातार बारिश और बर्फबारी, हिमस्खलन व भूस्खलन से भारी तबाही हुई है। नवजात समेत चार और लोगों की मौत के साथ मृतकों की संख्या 14 पहुंच गई अब भी कई लोग फंसे और लापता हैं।
 
 ---
 

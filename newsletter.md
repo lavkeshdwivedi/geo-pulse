@@ -1,16 +1,84 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 28, 2026 07:16 IST
+**Updated:** December 28, 2026 14:27 IST
+
+---
+
+## Asia-Pacific
+
+### [Denied entry to Bangladesh, Sheikh Hasina says she will attempt again next month](https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece)
+*The Hindu (International)* - Dec 28, 13:36 IST (iso: 2026-12-28T08:06:12+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/aghag6/article71864166.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000087B.jpg -->
+
+Sheikh Hasina was denied entry into Bangladesh at the Benapole border. She stated security concerns prevented her crossing. She plans to attempt the return again next month. “They (Bangladesh side) did not tell us anything. They put everything under lock and key and started throwing bombs. We cannot risk lives of so many people,” says Ms. Hasina after an unsuccessful attempt to reach her homeland.
+
+### [Putrajaya exploring monthly RTS Link travel passes for Malaysian daily commuters: Transport minister](https://www.channelnewsasia.com/asia/malaysia-rts-link-concession-travel-pass-anthony-loke-6739271)
+*Channel News Asia* - Dec 28, 13:11 IST (iso: 2026-12-28T07:41:53+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--tG1KH2zv--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/08/18/dsc_7835_copy.jpg?itok=4cEZQrzG -->
+
+Malaysia is drafting a Cabinet paper for monthly travel passes on the RTS Link. Transport minister Anthony Loke cited public feedback on recent fare announcements. The proposal aims to ease costs for daily commuters crossing into Singapore. Malaysia’s Transport Ministry is preparing a Cabinet paper on the proposed mechanism for the passes following public feedback over the recently announced fares for the Johor Bahru–Singapore Rapid Transit System (RTS) Link, said Anthony Loke.
+
+### [Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion](https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece)
+*The Hindu (International)* - Dec 28, 12:49 IST (iso: 2026-12-28T07:19:48+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/v3eohy/article71864331.ece/alternates/LANDSCAPE_1200/2026-12-28T041905Z_1954565629_RC2MEPASI87V_RTRMADP_3_USA-TRUMP-TAIWAN.JPG -->
+
+Taiwan rejected reports that President Trump called a Chinese invasion inevitable. Axios claimed the President warned lawmakers that a specific bill would provoke Beijing. The self-governed island denied the characterization of the diplomatic risk. U. S. news outlet Axios reported that the U. S. President warned Republican lawmakers about the bill, saying it would spark a feud with Beijing that could lead to an invasion of Taiwan, the self-ruled democracy that China claims as part of its territory.
+
+### [Ousted Bangladesh PM Hasina fails to return home from India amid opposition to her return](https://www.channelnewsasia.com/asia/bangladesh-ousted-prime-minister-hasina-reaches-india-border-6739011)
+*Channel News Asia* - Dec 28, 11:56 IST (iso: 2026-12-28T06:26:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--DtCWmpIp--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-28T055542Z_1_LYNXMPEMBR0A4_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=_gONYbZi -->
+
+Sheikh Hasina arrived at the Benapole land port from India. She was denied entry into Bangladesh due to security concerns. She waved to reporters before leaving the border area. Bangladesh's ousted Prime Minister Sheikh Hasina smiled and waved to reporters as she stepped out of a car at the Benapole Land Port, and was dressed in a trademark green, handwoven sari, with its loose end draped over her head.
+
+### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
+*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
+<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
+
+A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
+
+### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
+*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
+
+The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
+
+---
+
+## Americas
+
+### [US Launches Strike On Cuba, Trump Claims Missile Programme Destroyed](https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand)
+*NDTV World* - Dec 28, 13:33 IST (iso: 2026-12-28T08:03:08+00:00)
+<!-- image: https://c.ndtvimg.com/2026-12/z20tnv1sz_trump-cuba_625x300_28_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720 -->
+
+The United States struck military facilities in Havana. President Trump claimed the operation destroyed a naval shipyard and drone assembly site. He stated the action targeted the Cuban regime's weapons program. US-Cuba Tensions Live Updates: "We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones," Trump said.
+
+### [Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run](https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio)
+*The Guardian* - Dec 26, 16:30 IST (iso: 2026-12-26T11:00:21+00:00)
+<!-- image: https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b -->
+
+Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.
+
+### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
+*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
+
+UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
 
 ---
 
 ## Middle East & Africa
 
-### [Women get migraines three times more often than men – why can the attacks be more painful and](https://www.channelnewsasia.com/lifestyle/women/why-women-get-migraines-more-often-men-hormonal-changes-6545796)
-*Channel News Asia* - Dec 28, 04:50 IST (iso: 2026-12-27T23:20:48+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--YFGkWCke--/c_crop,h_1125,w_2000,x_0,y_104/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/12/women-migraine-hormones.jpg?itok=Qa7RrKwd -->
+### [Taking Turkey’s Russian S-400 missiles no sure fix for Indonesia](https://asiatimes.com/2026/12/taking-turkeys-russian-s-400-missiles-no-sure-fix-for-indonesia/)
+*Asia Times* - Dec 28, 11:44 IST (iso: 2026-12-28T06:14:05+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Turkey-S-400-Missile-Defense.jpg -->
 
-Women experience migraines three times more frequently than men, a disparity driven largely by hormonal fluctuations. Oestrogen levels shift during menstruation, pregnancy, and menopause, directly influencing attack frequency and intensity. These hormonal changes can make episodes more painful and harder to manage for female patients. Doctors emphasize that understanding this biological link is critical for developing effective treatment strategies. From periods to pregnancy and menopause, hormonal changes throughout a woman’s life can affect the frequency and severity of her migraines.
+Indonesia is weighing the acquisition of Turkey's Russian S-400 air defense systems. The move addresses sovereignty concerns amid rising tensions with China. However, analysts question if a single system suits the archipelago's vast, dispersed airspace. Jakarta may need a broader, integrated network instead. JAKARTA – Indonesia has a vast airspace, widely dispersed islands and increasingly contested surroundings, not least with China, meaning stronger air defenses are essential to protecting its sovereignty.
+
+### [The South African spinners looking to take motorsport to new heights](https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport)
+*The Guardian* - Dec 28, 10:30 IST (iso: 2026-12-28T05:00:10+00:00)
+<!-- image: https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae -->
+
+South African drifters are elevating a once dangerous street activity into a regulated motorsport discipline. The sport has gained international recognition and family-friendly appeal. Drivers now perform precise maneuvers in controlled arenas, drawing global attention to the country's emerging racing talent. Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust.
 
 ### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
 *The Guardian* - Dec 27, 16:57 IST (iso: 2026-12-27T11:27:19+00:00)
@@ -32,15 +100,9 @@ The World Health Organization is supporting emergency medical teams in Yemen. Th
 
 ### [War-torn Sudan launches polio vaccine drive in 12 states](https://news.un.org/feed/view/en/story/2026/12/1169070)
 *UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image560x340cropped.jpg -->
 
 Sudan's health ministry completed the launch of a second polio vaccination round across 12 states on Thursday. The campaign targets 6.6 million children under five. The World Health Organization and UNICEF provided support for the effort. Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.
-
-### [A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
-*The Guardian* - Dec 23, 11:30 IST (iso: 2026-12-23T06:00:25+00:00)
-<!-- image: https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0 -->
-
-A reactivated fault in Botswana is cracking a 3.7 billion-year-old continental core. The discovery challenges existing models of plate tectonics. It offers geologists a rare view into how ancient continental rifts form. Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts formAncient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.
 
 ### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
 *International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
@@ -71,44 +133,6 @@ Ugandan troops have ousted jihadists from parts of eastern Congo. However, their
 <!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 is a weekly scan of global conflicts and crises. It features hotspots that Crisis Group analysts are closely watching. The series covers under-reported trends and major developments. Field experts explain why each situation matters or what should be done. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
-
----
-
-## Asia-Pacific
-
-### [Police officer shot dead in Bangladesh ahead of Hasina’s planned return](https://www.thehindu.com/news/international/police-officer-shot-dead-in-bangladesh-ahead-of-hasinas-planned-return/article71862933.ece)
-*The Hindu (International)* - Dec 28, 00:09 IST (iso: 2026-12-27T18:39:39+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/d6agpn/article71862950.ece/alternates/LANDSCAPE_1200/2026-12-27T131045Z_963872787_RC2AGPAVRUPJ_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
-
-Sub-Inspector Babla Das was shot dead in southwestern Jashore, Bangladesh, as police clashed with unidentified activists. At least five others were injured when the attackers opened fire and hurled crude bombs near the Benapole land border. The violence erupted around 6 p. m. on the day of Sheikh Hasina’s planned return to the country. The incident underscores the security risks facing law enforcement in the region.
-
-### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
-*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
-<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
-
-A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
-
-### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
-*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
-
-The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
-
----
-
-## Americas
-
-### [Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run](https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio)
-*The Guardian* - Dec 26, 16:30 IST (iso: 2026-12-26T11:00:21+00:00)
-<!-- image: https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b -->
-
-Cuban exiles in Miami are directing protests at the Trump administration rather than Havana. They hope Secretary of State Marco Rubio can help topple the Cuban government. However, supporters acknowledge that military intervention could jeopardize his potential 2028 presidential ambitions. Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitionsOutside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s.
-
-### [‘Choose peace’ as millions face war this holiday season](https://news.un.org/feed/view/en/story/2026/12/1169064)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/22-12-2026-UNOCHA-West-Bank-05.jpg/image560x340cropped.jpg -->
-
-UN Secretary-General António Guterres urged an end to war as millions face conflict during the holiday season. He stated peace is not a seasonal gesture. The call came from UN Headquarters in New York. Millions live through active conflicts while others prepare for Christmas. “Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.
 
 ---
 
