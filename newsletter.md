@@ -1,44 +1,16 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 28, 2026 02:40 IST
-
----
-
-## Asia-Pacific
-
-### [Police officer shot dead in Bangladesh ahead of Hasina’s planned return](https://www.thehindu.com/news/international/police-officer-shot-dead-in-bangladesh-ahead-of-hasinas-planned-return/article71862933.ece)
-*The Hindu (International)* - Dec 28, 00:09 IST (iso: 2026-12-27T18:39:39+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/d6agpn/article71862950.ece/alternates/LANDSCAPE_1200/2026-12-27T131045Z_963872787_RC2AGPAVRUPJ_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
-
-Sub-Inspector Babla Das was shot dead in southwestern Jashore, Bangladesh, as police clashed with unidentified activists. At least five others were injured when the attackers opened fire and hurled crude bombs near the Benapole land border. The violence erupted around 6 p. m. on the day of Sheikh Hasina’s planned return to the country. The incident underscores the security risks facing law enforcement in the region.
-
-### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
-*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
-<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
-
-A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
-
-### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
-*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
-
-The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
+**Updated:** December 28, 2026 07:16 IST
 
 ---
 
 ## Middle East & Africa
 
-### [Singaporean woman among two motorcyclists killed in accident along expressway in Johor](https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381)
-*Channel News Asia* - Dec 27, 21:59 IST (iso: 2026-12-27T16:29:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--Ajwth7IR--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/27/939741997_2257614275166044_834381222913900864_n.png?itok=J7sLpa6g -->
+### [Women get migraines three times more often than men – why can the attacks be more painful and](https://www.channelnewsasia.com/lifestyle/women/why-women-get-migraines-more-often-men-hormonal-changes-6545796)
+*Channel News Asia* - Dec 28, 04:50 IST (iso: 2026-12-27T23:20:48+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--YFGkWCke--/c_crop,h_1125,w_2000,x_0,y_104/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/12/women-migraine-hormones.jpg?itok=Qa7RrKwd -->
 
-A 24-year-old Singaporean woman died in a two-motorcycle collision on a Johor expressway. Her 30-year-old Malaysian pillion rider also died. A third rider, a Malaysian man, was involved. Authorities have not yet identified the third motorcyclist. The accident involved two motorcycles - one ridden by the 24-year-old Singaporean, with a 30-year-old Malaysian woman as the pillion rider - and another by a Malaysian man whose identity has yet to be determined.
-
-### [Iraq appoints new military commanders amid rising tensions with Iran-backed militia](https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece)
-*The Hindu (International)* - Dec 27, 21:31 IST (iso: 2026-12-27T16:01:33+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/sz4ybq/article71862686.ece/alternates/LANDSCAPE_1200/2026-12-27T153111Z_2014467253_RC2FGPA0GFDX_RTRMADP_3_IRAQ-SECURITY.JPG -->
-
-Iraq appointed new military commanders after raising security readiness to its highest level. The move followed threats from an Iran-backed militia against Prime Minister Zaidi’s business partners. The group also warned residents near the U. S. embassy in Baghdad to relocate. The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.
+Women experience migraines three times more frequently than men, a disparity driven largely by hormonal fluctuations. Oestrogen levels shift during menstruation, pregnancy, and menopause, directly influencing attack frequency and intensity. These hormonal changes can make episodes more painful and harder to manage for female patients. Doctors emphasize that understanding this biological link is critical for developing effective treatment strategies. From periods to pregnancy and menopause, hormonal changes throughout a woman’s life can affect the frequency and severity of her migraines.
 
 ### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
 *The Guardian* - Dec 27, 16:57 IST (iso: 2026-12-27T11:27:19+00:00)
@@ -99,6 +71,28 @@ Ugandan troops have ousted jihadists from parts of eastern Congo. However, their
 <!-- image: https://images.pexels.com/photos/14938295/pexels-photo-14938295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 is a weekly scan of global conflicts and crises. It features hotspots that Crisis Group analysts are closely watching. The series covers under-reported trends and major developments. Field experts explain why each situation matters or what should be done. On Our Radar scans conflicts and crises around the globe every week and features some of the hotspots Crisis Group’s analysts are closely watching.
+
+---
+
+## Asia-Pacific
+
+### [Police officer shot dead in Bangladesh ahead of Hasina’s planned return](https://www.thehindu.com/news/international/police-officer-shot-dead-in-bangladesh-ahead-of-hasinas-planned-return/article71862933.ece)
+*The Hindu (International)* - Dec 28, 00:09 IST (iso: 2026-12-27T18:39:39+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/d6agpn/article71862950.ece/alternates/LANDSCAPE_1200/2026-12-27T131045Z_963872787_RC2AGPAVRUPJ_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
+
+Sub-Inspector Babla Das was shot dead in southwestern Jashore, Bangladesh, as police clashed with unidentified activists. At least five others were injured when the attackers opened fire and hurled crude bombs near the Benapole land border. The violence erupted around 6 p. m. on the day of Sheikh Hasina’s planned return to the country. The incident underscores the security risks facing law enforcement in the region.
+
+### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
+*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
+<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
+
+A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
+
+### [High-ranking HKU faces digital and cross-border governance test](https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/)
+*Asia Times* - Dec 25, 00:14 IST (iso: 2026-12-24T18:44:00+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/hku_campus_map-copy.jpg -->
+
+The University of Hong Kong faces scrutiny over its digital and cross-border governance. Two recent controversies highlight a clash between commercial expansion and statutory credentialing rules. The institution must now navigate these competing pressures. Across the Asia-Pacific region and beyond, elite universities have spent the past decade turning global brand equity into cross-border revenue and expanded international applicant pools. Yet two back-to-back controversies at the University of Hong Kong (HKU), one of Asia’s highest-ranked universities, demonstrate how quickly commercial and recruitment ambition can collide with statutory credential.
 
 ---
 
