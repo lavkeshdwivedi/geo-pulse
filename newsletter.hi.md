@@ -1,176 +1,172 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 29, 2026 08:10 IST
-
----
-
-## यूरोप और रूस
-
-### [रूस की मिसाइल फिनलैंड की सीमा में कैसे पहुंची?: पुतिन ने घटना पर जताया अफसोस, वजह बताई और जांच का](https://www.amarujala.com/world/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident-2026-12-29)
-*Amar Ujala World* - Dec 29, 12:33 IST (iso: 2026-12-29T07:03:18+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident_b079f6e5ae46401f78142b68611a3d0f.jpeg?w=1200&dpr=1.0 -->
-
-व्लादिमीर पुतिन ने स्वीकार किया कि रूसी मिसाइल गलती से फिनलैंड की सीमा में प्रवेश कर गई। उन्होंने घटना पर अफसोस जताया और जांच का आश्वासन दिया। रूस की मिसाइल फिनलैंड की सीमा में कैसे पहुंची?: पुतिन ने घटना पर जताया अफसोस, वजह बताई और जांच का।
-
----
-
-## अमेरिका
-
-### [क्यूबा पर अमेरिकी हमले का विरोध: डेमोक्रेट्स, कैरिकॉम, ईयू-यूएन ने की निंदा; हवाना ने तोड़े राजनयिक](https://www.amarujala.com/world/democrats-caricom-eu-un-condemn-us-strikes-on-cuba-havana-severs-diplomatic-ties-with-washington-2026-12-29)
-*Amar Ujala World* - Dec 29, 12:32 IST (iso: 2026-12-29T07:02:35+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/kayab-para-amaraka-hamal-ka-catarafa-natha_7578de2b6827e7c1ccd4d27bab042563.jpeg?w=1200&dpr=1.0 -->
-
-अमेरिका के क्यूबा पर हमले के विरोध में डेमोक्रेट्स, कैरिकॉम और यूरोपीय संघ ने निंदा की। हवाना ने राजनयिक संबंध तोड़ने का फैसला लिया। क्यूबा पर अमेरिकी हमले का विरोध: डेमोक्रेट्स, कैरिकॉम, ईयू-यूएन ने की निंदा; हवाना ने तोड़े राजनयिक संबंध।
-
-### ['अंतिम सांस तक लड़ेंगे', ट्रंप की धमकी पर क्यूबा की दहाड़, भगा दिए डिप्लोमेट, तोड़े सारे रिश्ते](https://hindi.news18.com/world/america-us-cuba-tension-live-update-havana-reply-over-donald-trump-warning-severs-all-ties-rally-against-us-ws-l-11092202.html)
-*News18 Hindi (World)* - Dec 29, 08:00 IST (iso: 2026-12-29T02:30:44+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Cuba-President-On-US-Attack-2026-12-06d3c4492ada571ed23611cc705fbb2a-1200x800.jpg -->
-
-ट्रंप ने क्यूबा पर सैन्य कार्रवाई की धमकी दी है। हवाना ने जवाब में अमेरिकी दूतों को भगाया और रिश्ते तोड़ दिए। क्यूबा ने अंतिम सांस तक लड़ने का ऐलान किया है। US-Cuba Tension Live: अमेरिका की ओर से क्यूबा पर किए गए हमले के बाद से दोनों देशों के बीच तनाव बढ़ गया है. जहां अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने क्यूबा पर फिर सैन्य कार्रवाई की धमकी दी है, वहीं हवाना की ओर से दहाड़ आई है कि वो आखिरी सांस तक दुश्मन का सामना करेगा.
-
-### [कैलिफोर्निया के गुरुद्वारे में हिंसा: पुलिस बोली- वारदात 'घृणा अपराध' नहीं, फायरिंग में एक की मौत](https://www.amarujala.com/world/man-dies-after-california-in-usa-sikh-temple-shooting-police-say-no-evidence-of-faith-based-hate-crime-2026-12-29)
-*Amar Ujala World* - Dec 29, 07:39 IST (iso: 2026-12-29T02:09:28+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/amaraka-ma-galbra_ab32beeb7ab40f8a4cced46c15da8282.jpeg?w=1200&dpr=1.0 -->
-
-कैलिफोर्निया के एक सिख मंदिर में फायरिंग में एक व्यक्ति की मौत हो गई। पुलिस ने कहा कि इसमें धार्मिक घृणा का कोई सबूत नहीं मिला। घटना को घृणा अपराध के रूप में दर्ज नहीं किया गया। कैलिफोर्निया के गुरुद्वारे में हिंसा: पुलिस बोली- वारदात 'घृणा अपराध' नहीं, फायरिंग में एक की मौत; कितने घायल?
-
-### [नए साल पर और बढ़ेगी ठंड; क्यूबा पर अमेरिकी हमले से नई जंग का खतरा; शुभेंदु ने किया पुलिस का बचाव](https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-29-december-2026-updates-on-amar-ujala-2026-12-29)
-*Amar Ujala National* - Dec 29, 06:48 IST (iso: 2026-12-29T01:18:08+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/06/aaja-ka-bugdha-khabra-top-big-news_ffe1c625ef0e1151fc161fefe68385e0.jpeg?w=1200&dpr=1.0 -->
-
-नए साल पर ठंड और बढ़ने का अनुमान है। क्यूबा पर अमेरिकी हमले से नई जंग का खतरा मंडरा रहा है। शुभेंदु ने पुलिस बल का बचाव करते हुए स्थिति को शांत करने की कोशिश की। सुर्खियां: नए साल पर और बढ़ेगी ठंड; क्यूबा पर अमेरिकी हमले से नई जंग का खतरा; शुभेंदु ने किया पुलिस का बचाव।
-
-### [क्यूबा ने अमेरिकी हमले के आगे झुकने से किया इनकार; ट्रंप की कार्रवाई की दुनियाभर में निंदा](https://www.amarujala.com/world/cuba-refuses-to-bow-to-us-attack-trump-s-action-condemned-worldwide-2026-12-29)
-*Amar Ujala World* - Dec 29, 06:38 IST (iso: 2026-12-29T01:08:25+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/cuba-refuses-to-bow-to-us-attack-trumps-action-condemned-worldwide_2afa99fd698e9db27e4409a1b2a5c823.jpeg?w=1200&dpr=1.0 -->
-
-क्यूबा ने अमेरिकी हमले के आगे झुकने से इनकार कर दिया। ट्रंप की इस कार्रवाई की दुनियाभर में निंदा की गई। यह घटना अंतर्राष्ट्रीय राजनीति में नया मोड़ साबित हो सकती है। क्यूबा ने अमेरिकी हमले के आगे झुकने से किया इनकार; ट्रंप की कार्रवाई की दुनियाभर में निंदा।
-
----
-
-## दुनिया
-
-### [2026 में जियो-एनएसई की धमाकेदार एंट्री, लगातार तीसरे साल 1.5 लाख करोड़ का आंकड़ा पार](https://www.amarujala.com/business/business-diary/ipo-jio-and-nse-blockbuster-entry-in-2026-one-lakh-crore-plus-mark-surpassed-in-third-consecutive-year-2026-12-29)
-*Amar Ujala National* - Dec 29, 08:09 IST (iso: 2026-12-29T02:39:26+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/09/03/sebi-ipo-study_0d31685b0d8cf6452a929caa8eed5186.jpeg?w=1200&dpr=1.0 -->
-
-जियो-एनएसई का आईपीओ 2026 में आ रहा है। यह लगातार तीसरे साल 1.5 लाख करोड़ रुपये के आंकड़े को पार करेगा। बाजार में इसकी प्रवेश की तैयारी चल रही है। आईपीओ: 2026 में जियो-एनएसई की धमाकेदार एंट्री, लगातार तीसरे साल 1.5 लाख करोड़ का आंकड़ा पार।
-
-### [क्या केवल कुछ समय साथ रहने से पत्नी का दर्जा, अदालत ने किस आधार पर भरण-पोषण का दावा खारिज किया?](https://www.amarujala.com/india-news/supreme-court-justice-nagarathna-married-man-woman-live-together-no-status-of-wife-maintenance-claim-dismissed-2026-12-29)
-*Amar Ujala National* - Dec 29, 08:01 IST (iso: 2026-12-29T02:31:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/07/21/supreme-court_93674f1ec4b251674b6d4862bd24f088.jpeg?w=1200&dpr=1.0 -->
-
-सुप्रीम कोर्ट ने केवल कुछ समय साथ रहने पर पत्नी का दर्जा स्वीकार नहीं किया। अदालत ने इस आधार पर भरण-पोषण का दावा खारिज कर दिया। कानूनी स्थिति स्पष्ट की गई है। सुप्रीम कोर्ट: क्या केवल कुछ समय साथ रहने से पत्नी का दर्जा, अदालत ने किस आधार पर भरण-पोषण का दावा खारिज किया?
-
-### [बुजुर्गों के लिए क्यों महंगा हो रहा हेल्थ बीमा, 10% सीमा के बावजूद प्रीमियम में बढ़ोतरी क्यों?](https://www.amarujala.com/business/business-diary/explainer-why-is-health-insurance-getting-costlier-for-senior-citizens-despite-the-10-premium-hike-cap-2026-12-29)
-*Amar Ujala National* - Dec 29, 07:56 IST (iso: 2026-12-29T02:26:31+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/explainer-why-is-health-insurance-getting-costlier-for-senior-citizens-despite-the-10-premium-hike_aa50eb8451bcc3a205697c882990c1b7.jpeg?w=1200&dpr=1.0 -->
-
-बुजुर्गों के हेल्थ बीमा प्रीमियम 10 प्रतिशत की सीमा के बावजूद बढ़ रहे हैं। बीमा कंपनियां लागत बढ़ने का हवाला दे रही हैं। उपभोक्ताओं पर आर्थिक बोझ बढ़ता जा रहा है। - एक्सप्लेनर: बुजुर्गों के लिए क्यों महंगा हो रहा हेल्थ बीमा, 10% सीमा के बावजूद प्रीमियम में बढ़ोतरी क्यों?
-
-### [किसी की शादी टूटी तो किसी का प्यार छूटा; अनन्या से बादशाह तक इन सितारों ने खत्म किए अपने रिश्ते](https://www.amarujala.com/entertainment/bollywood/hansika-motwani-to-mouni-roy-and-badshah-to-tara-sutaria-bollywood-celebrities-who-had-breakup-in-2026-2026-12-28)
-*Amar Ujala National* - Dec 29, 07:30 IST (iso: 2026-12-29T02:00:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/blvada-ka-caracata-brakaapa_1324d1eee4684283a3ba21bf1e5a72ef.jpeg?w=1200&dpr=1.0 -->
-
-साल 2026 में कई प्रसिद्ध जोड़ियों के रिश्ते टूट गए। कुछ तलाक के बाद अलग हुए, तो कुछ शादी से पहले ही अलग हो गए। इनमें अनन्या पंडे और बादशाह जैसे नाम शामिल हैं। साल 2026 में जितने रिश्ते बने उससे कई गुना ज्यादा टूटे। किसी का रिश्ता तलाक पर खत्म हुआ। वहीं किसी का प्यार शादी के मुकाम तक पहुंचने के पहले ही टूट गया।
-
-### [पीएम मोदी से सवाल पूछने का मौका, एक लाख से ज्यादा लोगों ने कराया पंजीकरण; जानें प्रक्रिया](https://www.amarujala.com/education/pariksha-pe-charcha-2027-over-1-lakh-registrations-received-students-can-submit-questions-to-pm-modi-2026-12-29)
-*Amar Ujala National* - Dec 29, 07:22 IST (iso: 2026-12-29T01:52:33+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/parakashha-pa-caraca-2027_3e361c5e48a48fa8c11b3907f404bda5.jpeg -->
-
-परीक्षा पे चर्चा 2027 कार्यक्रम के लिए एक लाख से ज्यादा लोगों ने पंजीकरण कराया है। इसमें 96,868 छात्र, 13,463 शिक्षक और 850 अभिभावक शामिल हैं। यह कार्यक्रम प्रधानमंत्री नरेंद्र मोदी के साथ सवाल पूछने का अवसर प्रदान करता है। प्रधानमंत्री नरेंद्र मोदी के परीक्षा पे चर्चा 2027 कार्यक्रम के लिए अब तक एक लाख से ज्यादा लोगों ने पंजीकरण कराया है।
-
-### [लगातार हिट फिल्मों का बनाया था रिकॉर्ड, फिर क्यों छत पर खड़े होकर रोए थे सुपरस्टार?](https://www.amarujala.com/entertainment/rajesh-khanna-birth-anniversary-actor-movies-career-hit-films-net-worth-family-wife-2026-12-28)
-*Amar Ujala Breaking* - Dec 29, 07:00 IST (iso: 2026-12-29T01:30:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/rajasha-khanana_a2eb1ac594a4d683b9ec497175daf5e0.jpeg?w=1200&dpr=1.0 -->
-
-राजेश खन्ना की 29 दिसंबर को 84वीं जयंती मनाई गई। उन्होंने आखिरी खत से अभिनय की शुरुआत की थी। 29 दिसंबर को राजेश खन्ना की 84वीं बर्थ एनिवर्सरी है। अभिनेता ने 'आखिरी खत' से अपने अभिनय की शुरुआत की थी। आइए आज अभिनेता की जयंती पर जानते हैं उनसे जुड़े दिलचस्प किस्सों के बारे में। लगातार हिट फिल्मों का बनाया था रिकॉर्ड, फिर क्यों छत पर खड़े होकर रोए थे सुपरस्टार?
+**अपडेट:** December 29, 2026 15:40 IST
 
 ---
 
 ## एशिया-प्रशांत
 
-### [आज दिल्ली की बैठक में अंतिम फैसला सुनाएगी सपा, सीटों की संख्या पर लगेगी मुहर](https://www.amarujala.com/lucknow/sp-congress-alliance-sp-to-announce-final-decision-at-today-s-meeting-in-delhi-number-of-seats-to-be-finaliz-2026-12-29)
-*Amar Ujala Breaking* - Dec 29, 08:00 IST (iso: 2026-12-29T02:30:24+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/15/rahul-gandhi_80a30c23cb2f5a5d0b731c46ec7dcd05.jpeg?w=1200&dpr=1.0 -->
+### [बांग्लादेश अब दूसरा पाकिस्तान बन चुका है: हसीना के बेटे की भारत से सख्त कदम उठाने की अपील](https://www.patrika.com/world-news/sajeeb-wazed-bangladesh-another-pakistan-warning-india-21358266)
+*Patrika (World)* - Dec 29, 15:38 IST (iso: 2026-12-29T10:08:51+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Sajeeb-Wazed.webp -->
 
-सपा आज दिल्ली में बैठक कर अंतिम फैसला लेगी। सीटों की संख्या पर मुहर लगने की उम्मीद है। कांग्रेस के साथ गठबंधन की बातचीत का निष्कर्ष निकलेगा। SP-Congress alliance: सपा-कांग्रेस के बीच चल रही सीटों की बातचीत पर आज सपा दिल्ली में अपना अंतिम फैसला सुना सकती है। आज दिल्ली की बैठक में अंतिम फैसला सुनाएगी सपा, सीटों की संख्या पर लगेगी मुहर।
+शेख हसीना के पुत्र सजीब वाजेद ने भारत से बांग्लादेश पर प्रतिबंध लगाने की मांग की है। उनका दावा है कि देश अब पाकिस्तान जैसा हो गया है और सीमा सुरक्षा के लिए नई दिल्ली को सख्त कदम उठाने चाहिए। Sajeeb Wazed Interview: शेख हसीना के बेटे सजीब वाजेद ने बांग्लादेश के हालात को भारत के लिए बड़ी चुनौती बताया है।
 
-### [शेख हसीना को बांग्लादेश आने दें तो भी मुसीबत, रोकें तो भी खतरा; कैसे डबल ट्रबल में फंस गए तारिक](https://hindi.news18.com/world/south-asia-bangladesh-news-how-sheikh-hasina-return-plan-puts-tarique-rahman-government-under-political-pressure-11092048.html)
-*News18 Hindi (World)* - Dec 29, 07:54 IST (iso: 2026-12-29T02:24:03+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/08/Tarique-Rahman-Sheikh-Hasina-2026-08-1ebb72e3d455b3ba5c02da3de4cf2f3e-1200x800.jpg -->
+### [वापसी को लेकर बांग्लादेश में हिंसा पर भड़की शेख हसीना, बोली- हत्याओं का हिसाब जल्द होगा](https://www.patrika.com/world-news/awami-league-message-sheikh-hasina-after-bangladesh-violence-activists-killed-21358110)
+*Patrika (World)* - Dec 29, 15:35 IST (iso: 2026-12-29T10:05:36+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasina-7.webp -->
 
-तारिक रहमान की सरकार ने शेख हसीना की वापसी रोकने के लिए जमात-ए-इस्लामी और NCP का सहारा लिया। इन दलों ने अवामी लीग के खिलाफ एकजुटता का समझौता किया। इसने राजनीतिक संकट को और गहरा कर दिया। Bangladesh Sheikh Hasina News: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना को बेनापोल बॉर्डर पर रोकने के बाद देश की राजनीति में नया विवाद खड़ा हो गया है.
+पूर्व प्रधानमंत्री शेख हसीना ने बांग्लादेश में हुई हिंसा और कार्यकर्ताओं की मौत की कड़ी निंदा की है। उन्होंने कहा कि हत्याओं के जिम्मेदारों को बख्शा नहीं जाएगा और जल्द हिसाब लिया जाएगा। Sheikh Hasina Latest News: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने सोमवार को बांग्लादेश में हुई हिंसा और पार्टी कार्यकर्ताओं की मौत पर सख्त रुख अपनाया है।
 
-### [शेख हसीना की वापसी नाकाम, ढाका में बीएनपी-जमात के समर्थकों ने लगाए नारे, आखिर क्या है सियासी खेल?](https://www.amarujala.com/world/bangladesh-politics-bnp-jamaat-and-ncp-celebrate-sheikh-hasina-s-failed-return-in-dhaka-2026-12-29)
-*Amar Ujala World* - Dec 29, 07:49 IST (iso: 2026-12-29T02:19:34+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/shakha-hasana_ba2bc4bc1c550fe28ca343293ae28555.jpeg?w=1200&dpr=1.0 -->
+### [16 की उम्र, 900 नाबाल‍िग, अब बच्चों को आतंकी बना रहा लश्कर, कमान हाफिज सईद के बेटे के हाथ](https://hindi.news18.com/news/nation/lashkar-is-turning-children-into-terrorists-hafiz-saeed-son-takes-command-ws-l-11093248.html)
+*News18 Hindi (World)* - Dec 29, 15:16 IST (iso: 2026-12-29T09:46:39+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/08/Hafiz-Saeed-2026-08-ad1e1ad9bf9ec993271a0560f4e39e82-1200x800.jpg -->
 
-शेख हसीना के बॉर्डर से लौटने पर ढाका में बीएनपी और जमात के समर्थकों ने जश्न मनाया। उन्होंने नारे लगाए और सियासी विजय का दावा किया। यह घटना देश में नए सियासी खेल की शुरुआत मानी जा रही है। शेख हसीना की वापसी नाकाम, ढाका में बीएनपी-जमात के समर्थकों ने लगाए नारे, आखिर क्या है सियासी खेल?
+लश्कर-ए-तैयबा ने पाकिस्तान में 900 बच्चों को आतंकी बनाने की साजिश रची है। हाफिज सईद के पुत्र तल्हा इस प्रक्रिया की कमान संभाल रहे हैं। बच्चों को 16 साल की उम्र में नेटवर्क में शामिल किया जाएगा। ऑपरेशन सिंदूर के बाद लश्कर-ए-तैयबा ने बच्चों को आतंकी बनाने की साजिश रची है. पाकिस्तान में 900 बच्चों को शिक्षा देकर 16 साल की उम्र के बाद आतंकी नेटवर्क में शामिल करने की तैयारी की जा रही है.
 
-### [भारत का स्वदेशी तकनीक पर दांव; 2030 तक एआई से सेमीकंडक्टर में क्षमता बढ़ाने पर जोर](https://www.amarujala.com/india-news/india-bets-on-indigenous-technology-amid-us-china-tech-war-boosts-semiconductor-capacity-by-2030-2026-12-29)
-*Amar Ujala National* - Dec 29, 07:47 IST (iso: 2026-12-29T02:17:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/takanaka-ka-jaga-ma-bharata-kasa-bnaega-jagaha_8a6304ca956e01bec105c444cbbcab47.jpeg?w=1200&dpr=1.0 -->
+### [अफगानिस्तान से दुश्मनी से पाक को पड़ गई भारी! बड़े हमले के बाद 5 सुरक्षा कर्मियों की गई जान](https://www.patrika.com/world-news/pakistan-terror-attack-in-khyber-pakhtunkhwa-5-security-person-killed-21358206)
+*Patrika (World)* - Dec 29, 15:08 IST (iso: 2026-12-29T09:38:08+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Khyber-Pakhtunkhwa-Terror-Attack.webp -->
 
-भारत 2030 तक एआई और सेमीकंडक्टर क्षमता बढ़ाने पर जोर दे रहा है। यह कदम अमेरिका-चीन तकनीकी प्रतिस्पर्धा के बीच स्वदेशी तकनीक पर निर्भरता कम करने का प्रयास है। सरकार ने इस दिशा में स्पष्ट लक्ष्य निर्धारित किए हैं। अमेरिका-चीन की तकनीकी जंग: भारत का स्वदेशी तकनीक पर दांव; 2030 तक एआई से सेमीकंडक्टर में क्षमता बढ़ाने पर जोर।
+तहरीक-ए-तालिबान ने खैबर पख्तूनख्वा में बड़े आतंकी हमले में पांच सुरक्षा कर्मियों को मार गिराया है। इस घटना में आठ अन्य लोग घायल हुए हैं। यह हमला अफगानिस्तान से बढ़ती दुश्मनी के बीच हुआ है। Pakistan News: पाकिस्तान में एक बड़े आतंकी हमले की खबर सामने आई है। जानकारी के मुताबकि, यह हमला तहरीक-ए-तालिबान ने पाकिस्तान के खैबर पख्तूनख्वा प्रांत में किया।
 
-### [शेख हसीना की एक झलक ने हिला दिया ढाका, बेकाबू हालात, अवामी लीग के दफ्तर पर चला बुलडोजर](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-live-update-return-dhaka-violence-awami-league-office-vandalized-livenews-ws-l-11092043.html)
-*News18 Hindi (World)* - Dec 29, 07:46 IST (iso: 2026-12-29T02:16:10+00:00)
+### [ढाका में बेहिसाब बवाल, प्रदर्शन और हिंसा में 17 की मौत, 100 हुए जख्मी](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-live-update-return-dhaka-violence-awami-league-office-vandalized-livenews-ws-l-11092043.html)
+*News18 Hindi (World)* - Dec 29, 14:35 IST (iso: 2026-12-29T09:05:06+00:00)
 <!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-2026-12-59e90a7616600d433053ac1d73710e7a-1200x800.jpg -->
 
 शेख हसीना 28 महीने बाद 28 दिसंबर को पेट्रापोल-बेनापोल बॉर्डर पर दिखाई दीं। उन्होंने अवामी लीग पर प्रतिबंध हटाने की मांग की। उनके नाम पर ढाका में अवामी लीग दफ्तर पर बुलडोजर चला दिया गया। Sheikh Hasina Bangladesh Return Live Updates: शेख हसीना पिछले 28 महीनों से छिपी हुई हुई थीं और वे पहली बार 28 दिसंबर को भारत-बांग्लादेश के पेट्रापोल-बेनापोल बॉर्डर पर दिखाई दीं.
 
-### [जिस F-35 पर सीना चौड़ा करता है अमेरिका, भारत के पास उसका काल, इस मुस्लिम देश ने भी माना](https://hindi.news18.com/news/defence/russia-s400-air-defence-system-detect-america-stealth-5th-generation-fighter-jet-f35-turkish-media-report-11092097.html)
-*News18 Hindi (World)* - Dec 29, 07:43 IST (iso: 2026-12-29T02:13:17+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/F-35-Jet-3-2026-12-f8bfd5a43a42c74e291dd7cecb5cb997-1200x800.jpg -->
+### [बुलाया, नाश्ता कराया फिर लौटते ही किया तलब, बांग्लादेश ने भारतीय उच्चायुक्त से दोहराई हसीना के](https://hindi.news18.com/world/south-asia-bangladesh-government-offered-breakfast-to-high-commissioner-before-summon-repeated-sheikh-hasina-extradition-ws-l-11093076.html)
+*News18 Hindi (World)* - Dec 29, 13:34 IST (iso: 2026-12-29T08:04:03+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/DINESH-TRIVEDI-2026-12-67d7a912fd9b43977468b49cc93d3de4-1200x800.jpg -->
 
-अमेरिका F-35 स्टील्थ फाइटर को अपनी हवाई शक्ति का प्रमुख स्तंभ मानता है। दावा है कि इसे किसी रडार या एयर डिफेंस सिस्टम से डिटेक्ट करना नामुमकिन है। यह तकनीक 21वीं सदी की एरियल वॉरफेयर में अमेरिका की प्रमुख ताकत बनी हुई है। F-35 vs S-400: 21वीं सदी में युद्ध का स्‍वरूप पूरी तरह से बदल गया है. एरियल वॉरफेयर में जो देश जितना ताकतवर है, उसकी उतनी ही तूती बोलती है.
+बांग्लादेश ने शेख हसीना के मामले में भारतीय उच्चायुक्त को तलब किया। इससे ठीक पहले विदेश मंत्री ने उन्हें नाश्ते पर बुलाया था। नाश्ते के बाद उन्हें समन भेज दिया गया। भारतीय उच्चायुक्त को इसी मामले पर बांग्लादेश की सरकार ने तलब किया है. बुलाया, नाश्ता कराया फिर लौटते ही किया तलब, बांग्लादेश ने भारतीय उच्चायुक्त से दोहराई हसीना के।
 
-### [बढ़ती कीमतों से डरे पुरुष, शादी का फैसला टाल रहे](https://www.patrika.com/world-news/china-bride-price-hike-men-delay-marriage-21352941)
-*Patrika (World)* - Dec 29, 07:31 IST (iso: 2026-12-29T02:01:57+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/High-Endurance-Autonomous-Underwater-Vehicle-5.webp -->
+### [‘शेख हसीना का प्रत्यर्पण चाहती है सरकार पर उन्हें घुसने से रोका जा रहा है’, शशि थरूर ने पड़ोसी देश](https://www.patrika.com/world-news/shashi-tharoor-says-bangladesh-government-wants-sheikh-hasina-extradition-but-did-not-let-her-enter-into-country-21357767)
+*Patrika (World)* - Dec 29, 13:31 IST (iso: 2026-12-29T08:01:20+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/tharoor__84300a.webp -->
 
-चीन में बढ़ती दहेज की राशि ने पुरुषों को शादी टालने पर मजबूर कर दिया है। औसत ब्राइड प्राइस अब 1,65,500 युआन तक पहुंच गई है। यह वृद्धि एक बच्चा नीति के परिणामस्वरूप हुई है। चीन में पुरुषों का शादी करना और परिवार बढ़ाना चुनौती बन रहा है। इसका कारण 'दुल्हन की कीमत' में बढ़ोतरी है। चीन में शादी के लिए दूल्हे के परिवार की ओर से दुल्हन के परिवार को दी जाने वाली रकम (ब्राइड प्राइस) औसतन बढ़कर 1,65,500 युआन (करीब 22 लाख रुपए) तक पहुंच गई है।
+शेख हसीना ने 28 दिसंबर को पेट्रापोल से बांग्लादेश प्रवेश का प्रयास किया, लेकिन बेनापोल में पत्थरबाजी और बंद गेट के कारण असफल रही। उन्होंने पुनः प्रयास करने का संकेत दिया। शशि थरूर ने सरकार पर उन्हें घुसने से रोकने का आरोप लगाया। बांग्लादेश (Bangladesh) की पूर्व पीएम शेख हसीना (Sheikh Hasina) ने सोमवार, 28 दिसंबर को पेट्रापोल के रास्ते बांग्लादेश जाने की कोशिश की, लेकिन उनकी यह कोशिश कामयाब नहीं हो सकी।
 
-### [यौन हिंसा जांच में सहमति जरूरी: अस्पताल में मेडिकल-लीगल केस की जांच के 11 नए प्रोटोकॉल, सबूत भी](https://www.amarujala.com/india-news/indian-nursing-council-11-new-protocol-consent-mandatory-in-probe-preserve-evidence-hospital-medico-legal-exam-2026-12-29)
-*Amar Ujala National* - Dec 29, 07:28 IST (iso: 2026-12-29T01:58:11+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/consent-mandatory-in-sexual-violence-probe-protocols-for-hospital-medico-legal-exams-evidence-to-b_864a929e99152aa58835d47243e45aef.jpeg?w=1200&dpr=1.0 -->
+### [न कोहरा, न कंपकंपाती ठंड! दिल्ली में क्यों दिसंबर की 21 रातें सामान्य से ज्यादा रही गर्म](https://www.abplive.com/news/india/delhi-december-weather-nights-warmer-than-normal-on-21-of-28-days-breaking-the-usual-winter-pattern-3233128)
+*ABP Live (India)* - Dec 29, 13:17 IST (iso: 2026-12-29T07:47:56+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/29/9d8897169fbcb7ff8fe20d442ba1d98e1798530412785130_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
-भारतीय नर्सिंग परिषद ने यौन हिंसा की जांच के लिए 11 नए प्रोटोकॉल जारी किए। अब मेडिको-लीगल जांच के लिए पीड़ित की सहमति अनिवार्य है। सबूतों की सुरक्षा के लिए भी नए नियम लागू किए गए हैं। यौन हिंसा जांच में सहमति जरूरी: अस्पताल में मेडिकल-लीगल केस की जांच के 11 नए प्रोटोकॉल, सबूत भी।
+दिल्ली में दिसंबर 2026 की रातें सामान्य से काफी गर्म रही हैं। दिन का तापमान भी औसत से ऊपर दर्ज किया गया। इस साल राजधानी में आमतौर पर देखे जाने वाले घने कोहरे और तीव्र ठंड का अनुभव नहीं हुआ। दिसंबर का महीना आते ही दिल्ली में आमतौर पर सर्द हवाओं, घने कोहरे और कंपकंपाती ठंड का दौर शुरू हो जाता है.
 
-### [मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय](https://www.amarujala.com/world/singapore-first-to-file-criminal-charges-against-megaspeed-over-suspected-illegal-nvidia-chip-supply-to-china-2026-12-29)
-*Amar Ujala World* - Dec 29, 07:18 IST (iso: 2026-12-29T01:48:57+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/magasapada-ka-cana-kanakashana-para-sagapara-ma-kararavaii_164cbdb92adbcf0098592395b0146b60.jpeg?w=1200&dpr=1.0 -->
+### [कोलकाता में 10 लाख लोगों ने किया गीता पाठ, बाबा रामदेव बोले- 'भारत कभी नहीं बनेगा इस्लामिक देश'](https://www.abplive.com/news/india/kolkata-10-lakh-gita-path-baba-ramdev-mohan-bhagwat-suvendu-adhikari-3233141)
+*ABP Live (India)* - Dec 29, 13:09 IST (iso: 2026-12-29T07:39:53+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/29/bd80fcdae9dc498e2a0510d2e74d63a81798530650249425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
-सिंगापुर ने एनवीडिया चिप के अवैध निर्यात पर चीन के खिलाफ दो आरोप दर्ज किए। यह पहला देश है जिसने मेगास्पीड सेमीकंडक्टर आपूर्ति पर कानूनी कार्रवाई शुरू की है। एनवीडिया चिप कांड: मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय।
+कोलकाता के ब्रिगेड परेड ग्राउंड में लगभग 10 लाख लोगों ने सामूहिक गीता पाठ किया। बाबा रामदेव ने कहा कि भारत कभी इस्लामिक देश नहीं बनेगा। मोहन भागवत और मुख्यमंत्री सुवेंदु अधिकारी भी इस कार्यक्रम में शामिल हुए। पश्चिम बंगाल की राजधानी कोलकाता के ब्रिगेड परेड ग्राउंड में मंगलवार को सामूहिक भगवद्गीता पाठ का भव्य आयोजन किया गया. '10 लाख कंठे गीता पाठ' नाम के इस कार्यक्रम में बड़ी संख्या में साधु-संतों और सनातन धर्म के अनुयायियों ने हिस्सा लिया.
 
-### [बंगलूरू में 20 हजार रिश्वत लेते इंस्पेक्टर गिरफ्तार; हैदराबाद में बेकाबू वाहन ने दो को रौंदा](https://www.amarujala.com/india-news/news-updates-of-20-dec-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-12-29)
-*Amar Ujala National* - Dec 29, 07:05 IST (iso: 2026-12-29T01:35:18+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/05/31/thasha-ka-bugdha-khabra_08d8df88d0a26311494cc09fcb7205b6.jpeg?w=1200&dpr=1.0 -->
+### [बांग्लादेश ने ढाका में भारतीय उच्चायुक्त को तलब किया: शेख हसीना की वापसी पर नाराजगी, प्रत्यर्पण में](https://www.patrika.com/world-news/dinesh-trivedi-summoned-dhaka-sheikh-hasina-return-bid-21357309)
+*Patrika (World)* - Dec 29, 12:36 IST (iso: 2026-12-29T07:06:23+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Dinesh-Trivedi-summoned.webp -->
 
-बंगलूरू में पुलिस इंस्पेक्टर को बीस हज़ार रुपये रिश्वत लेते गिरफ्तार किया गया। हैदराबाद में बेकाबू वाहन ने दो लोगों को कुचल दिया। बंगलूरू में 20 हजार रिश्वत लेते इंस्पेक्टर गिरफ्तार; हैदराबाद में बेकाबू वाहन ने दो को रौंदा।
+बांग्लादेश ने 29 दिसंबर को ढाका में भारतीय उच्चायुक्त दिनेश त्रिवेदी को तलब किया। शेख हसीना की वापसी की नाकाम कोशिश को ढाका ने सोच-समझकर रचा घटना बताया। इससे भारत-बांग्लादेश रिश्तों में नया तनाव पैदा हुआ है। Sheikh Hasina Return: शेख हसीना की वतन वापसी की नाकाम कोशिश अब सीधे कूटनीतिक टकराव तक पहुंच गई है। बांग्लादेश के विदेश मंत्रालय ने मंगलवार, 29 दिसंबर को ढाका में भारत के उच्चायुक्त दिनेश त्रिवेदी को तलब कर लिया।
 
-### [शिवाजी महाराज की प्रतिमा हटाने के विरोध में शिवसेना यूबीटी का प्रदर्शन, 20 कार्यकर्ता हिरासत में](https://www.amarujala.com/india-news/maharashtra-updates-of-29-dec-maharashtra-news-politics-crime-mumbai-thane-maharashtra-news-in-hindi-2026-12-29)
-*Amar Ujala National* - Dec 29, 06:59 IST (iso: 2026-12-29T01:29:34+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/10/29/maharashhatara-apadata-maharashtra-update_c05c4bc4926cdf82655e822da545b54b.jpeg?w=1200&dpr=1.0 -->
+### [क्यूबा पर अमेरिकी हमले से भारत में उबाल, जावेद अख्तर नाराज; माकपा ने किया प्रदर्शन](https://www.abplive.com/news/india/cuba-us-military-attack-india-reactions-javed-akhtar-congress-cpim-3233104)
+*ABP Live (India)* - Dec 29, 12:18 IST (iso: 2026-12-29T06:48:37+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/29/97695335b4a83775182864502d4d7b891798526229375425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
 
-शिवसेना यूबीटी ने शिवाजी महाराज की प्रतिमा हटाने के विरोध में प्रदर्शन किया। पुलिस ने बीस कार्यकर्ताओं को हिरासत में लिया। शिवाजी महाराज की प्रतिमा हटाने के विरोध में शिवसेना यूबीटी का प्रदर्शन, 20 कार्यकर्ता हिरासत में।
+भारत के विदेश मंत्रालय ने हवाना बंदरगाह पर अमेरिकी हमले की खबरों को चिंताजनक बताया। जावेद अख्तर ने ट्रंप की कार्रवाई की कड़ी आलोचना की। माकपा ने इस विरोध में प्रदर्शन किया। क्यूबा पर अमेरिका के सैन्य हमले के बाद भारत में भी राजनीतिक प्रतिक्रियाएं सामने आने लगी हैं. गीतकार और लेखक जावेद अख्तर ने अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप की कार्रवाई की कड़ी आलोचना करते हुए उन्हें सड़क पर गुंडागर्दी करने वाले व्यक्ति जैसा बताया.
+
+### [बर्फबारी से जनजीवन ठप, जम्मू-कश्मीर में 16 की मौत, हिमाचल से उत्तराखंड तक मौसम का डबल अटैक](https://www.abplive.com/news/india/weather-update-12-dead-in-jammu-kashmir-snowfall-rain-weather-hits-from-himachal-pradesh-to-uttarakhand-3233084)
+*ABP Live (India)* - Dec 29, 11:39 IST (iso: 2026-12-29T06:09:35+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/29/c4718930c0dbd98d784726967edcd21c1798524466998355_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+जम्मू-कश्मीर में भारी बर्फबारी से 16 लोगों की मौत हुई। हिमाचल और उत्तराखंड में भी मौसम ने तबाही मचाई। ठंड और बारिश से जनजीवन ठप हो गया। देशभर में पिछले कुछ दिनों से सर्दी का असर तेज होता जा रहा है. पहाड़ों पर हुई बारिश और बर्फबारी के बाद मैदानी इलाकों पर भी ठिठुरन बढ़ गई है. जम्मू-कश्मीर में भारी बर्फबारी की वजह से कई लोगों की जान जा चुकी है.
+
+---
+
+## अमेरिका
+
+### [‘ऐसा लगा हम बच नहीं पाएंगे’, क्यूबा पर अमेरिका के हमले के बाद हवाना निवासियों ने सुनाई आपबीती](https://www.patrika.com/world-news/havana-residents-say-they-felt-like-they-were-going-to-lose-life-as-us-attacked-cuba-21357928)
+*Patrika (World)* - Dec 29, 14:50 IST (iso: 2026-12-29T09:20:15+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/aftermath-of-us-attack-on-cuba.webp -->
+
+अमेरिकी सेना ने 28 दिसंबर को हवाना में क्यूबा के ड्रोन प्रोग्राम पर एयरस्ट्राइक की। हमले में सैन्य सुविधा और नेवी शिपयार्ड तबाह हो गए। शहर में छह धमाके हुए और निवासियों में भय का माहौल है। सोमवार, 28 दिसंबर को अमेरिकी सेना ने क्यूबा के ड्रोन प्रोग्राम को निशाना बनाते हुए राजधानी हवाना (Havana) में सटीक एयरस्ट्राइक की। अमेरिकी हमले की वजह से हवाना पोर्ट पर स्थित सैन्य सुविधा और नेवी शिपयार्ड तबाह हो गए।
+
+### [ट्रंप ने क्यूबा के जिन ड्रोन्स को बताया 'खतरा', वे निकले ऑनलाइन बिकने वाले सस्ते खिलौने! सवालों में](https://hindi.news18.com/world/america-donald-trump-claims-in-cuban-drone-going-wrong-reports-says-they-are-just-commercial-models-11093181.html)
+*News18 Hindi (World)* - Dec 29, 14:23 IST (iso: 2026-12-29T08:53:39+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/cuba-drone-2026-12-cb419ee139f3a18b179d033bbbbdd0c8-1200x800.jpg -->
+
+ट्रंप ने क्यूबा में बने ड्रोन को अमेरिकी सुरक्षा के लिए खतरा बताया था। रिपोर्ट्स के मुताबिक, इनमें से कुछ मॉडल सिर्फ कॉमर्शियल थे। इन्हें ऑनलाइन शॉपिंग वेबसाइट्स पर आसानी से खरीदा जा सकता था। Donald Trump Cuban drones claims fake: अमेरिका ने क्यूबा पर जब हमला किया, तो इसे लेकर दावा किया कि वहां जो ड्रोन बन रहे थे, वो अमेरिकी सुरक्षा के लिए खतरा थे.
+
+### [‘अगर अमेरिका ने क्यूबा में की घुसपैठ तो मुझे मार देना जिससे वो मुझे ज़िंदा न पकड़ पाए’, राउल कास्त्रो](https://www.patrika.com/world-news/raul-castro-instructs-his-family-to-kill-him-if-us-invades-cuba-so-that-he-is-not-captured-alive-21357688)
+*Patrika (World)* - Dec 29, 13:02 IST (iso: 2026-12-29T07:32:08+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/castro.webp -->
+
+अमेरिका ने 28 दिसंबर को क्यूबा के ड्रोन प्रोग्राम पर एयरस्ट्राइक की। क्यूबा में इस हमले का विरोध हुआ। पूर्व राष्ट्रपति राउल कास्त्रो ने अपने परिवार को निर्देश दिया कि यदि अमेरिका ने घुसपैठ की तो उन्हें मार दिया जाए। अमेरिका (United States of America) ने सोमवार, 28 दिसंबर को क्यूबा (Cuba) पर हमला कर दिया। इस दौरान अमेरिका ने क्यूबा के ड्रोन प्रोग्राम को निशाना बनाते हुए सटीक एयरस्ट्राइक की।
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### [ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान](https://www.amarujala.com/world/trump-rushed-into-iran-war-without-full-preparation-us-air-force-had-to-bear-the-losses-2026-12-29)
-*Amar Ujala World* - Dec 29, 07:06 IST (iso: 2026-12-29T01:36:42+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/danalda-tarapa-amaraka-rashhatarapata_149adea9b8e3677766d258b2bfdb93fe.jpeg?w=1200&dpr=1.0 -->
+### [नाइजीरिया में भीषण सड़क हादसा, 41 लोगों की मौत, 71 हुए जख्मी](https://hindi.news18.com/world/rest-of-world-massive-road-accident-in-nigeria-killed-41-people-71-injured-ws-l-11093230.html)
+*News18 Hindi (World)* - Dec 29, 14:40 IST (iso: 2026-12-29T09:10:48+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/nigeria-accident-2026-12-e4fa17296d289c5bd1a292f265b62d7b-1200x800.jpg -->
 
-अमेरिकी वायुसेना को ईरान में ट्रंप की जल्दबाजी का नुकसान उठाना पड़ा। बिना पूरी तैयारी के युद्ध में कूदने से सैन्य क्षति हुई। खुलासा: ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान।
+नाइजीरिया में 28 दिसंबर को सुबह एक यात्री ट्रेलर पलट गया। इस दुर्घटना में 41 लोगों की मौत हुई और 71 लोग घायल हुए। स्थानीय अधिकारियों ने यह जानकारी दी। अफ्रीकी देश नाइजीरिया में एक बड़ा सड़क हादसा हुआ है, जिसमें कुल 41 लोगों की जान चली गई है. 28 दिसंबर को सुबह-सुबह हुए इस हादसे में 71 लोगों के जख्मी होने की खबर है.
 
-### [यूएस में घायल पूर्व सैनिकों के मुआवजे से जुड़ा कानून लागू; यूक्रेन पर रूसी हमले में चार की मौत](https://www.amarujala.com/world/world-updates-of-29-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-29)
-*Amar Ujala World* - Dec 29, 06:57 IST (iso: 2026-12-29T01:27:00+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+### [कुर्सी छूटी पर सरकारी घर नहीं छोड़ रहे नेतन्याहू, वजह है बेहद दिलचस्प, अब नए PM आइजेनकोट कहां रहें?](https://hindi.news18.com/world/middle-east-israel-former-pm-benjamin-netanyahu-refuses-leaving-pm-house-until-upgradation-of-private-home-ws-l-11092820.html)
+*News18 Hindi (World)* - Dec 29, 12:05 IST (iso: 2026-12-29T06:35:00+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/netanyahu-1-2026-10-a754c9b20b09925131ae32b7fe388836-1200x800.jpg -->
 
-अमेरिका में घायल पूर्व सैनिकों के मुआवजे का कानून लागू हो गया। इसी दौरान यूक्रेन पर रूसी हमले में चार लोगों की मौत हो गई। दोनों घटनाओं ने क्षेत्रीय स्थिति को और जटिल बना दिया है। यूएस में घायल पूर्व सैनिकों के मुआवजे से जुड़ा कानून लागू; यूक्रेन पर रूसी हमले में चार की मौत।
+इजरायल के नए प्रधानमंत्री आइजेनकोट के आने के बाद भी नेतन्याहू सरकारी आवास नहीं छोड़ रहे। इससे नए पीएम के आवास का सवाल उभरा है। राजनीतिक संक्रमण में यह विवाद जारी है। Israel PM Refuses Vacating PM House: इजरायल की राजनीति में बड़ा परिवर्तन हुआ है और अब लंबे समय से पीएम रहे बेंजामिन नेतन्याहू की कुर्सी जा चुकी है.
+
+### [UAE तट के पास 17 भारतीयों वाले जहाज पर हमला, नाविक की मौत, केंद्रीय मंत्री ने दी जानकारी](https://hindi.news18.com/world/middle-east-indian-sailor-killed-in-drone-strike-on-antigua-barbuda-flagged-vessel-near-uae-11092516.html)
+*News18 Hindi (World)* - Dec 29, 11:37 IST (iso: 2026-12-29T06:07:55+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/uae-sea-2026-12-e35a615ff897cb0710ff5048f4b8ad23-1200x800.jpg -->
+
+यूएई तट के पास ड्रोन हमले में एक भारतीय नाविक की मौत हो गई। जहाज एंटीगुआ और बारबुडा का झंडा लहरा रहा था। मंत्री सर्बानंद सोनोवाल ने इसकी पुष्टि की। Indian sailor killed in Drone attack: यूएई के तट पर हुए एक ड्रोन हमले का शिकार एंटीगुआ और बारबुडा के झंडे वाला जहाज बन गया. इस घटना में जहाज में सवार एक भारतीय नाविक की मौत हो गई है, जिसकी जानकारी केंद्रीय मंत्री सर्बानंद सोनोवाल ने सोशल मीडिया के जरिये दी है.
+
+---
+
+## दुनिया
+
+### [बीजेपी सांसद मनोज तिवारी के बच्चों से मिले राहुल गांधी, दी चॉकलेट, वीडियो वायरल](https://www.abplive.com/news/india/rahul-gandhi-met-bjp-mp-manoj-tiwari-childrens-video-viral-3233175)
+*ABP Live (India)* - Dec 29, 14:12 IST (iso: 2026-12-29T08:42:34+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/29/a34b13ce4effec16c27f11cc696d13cf1798534140242355_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+संसद परिसर में राहुल गांधी ने बीजेपी सांसद मनोज तिवारी की बेटियों से मुलाकात की। उन्होंने बच्चियों को चॉकलेट दी और उनके साथ मस्ती की। इस घटना का वीडियो सोशल मीडिया पर वायरल हो गया। कांग्रेस नेता राहुल गांधी संसद परिसर में बीजेपी सांसद मनोज तिवारी के बच्चों से मिले. उन्होंने मनोज तिवारी की बेटियों को चॉकलेट दी और उनके साथ मस्ती करते हुए नजर आए.
+
+### ['दोस्त, गद्दार और फिर...', कांग्रेस-सपा में क्यों नहीं बन रही बात? 4 प्वाइंट में समझें](https://www.abplive.com/news/india/why-congress-samajwadi-party-failing-to-reach-an-agreement-on-seat-sharing-for-up-election-2027-4-points-3233155)
+*ABP Live (India)* - Dec 29, 13:39 IST (iso: 2026-12-29T08:09:13+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/29/5cb606c0854aef2bf355775139b0e1821798531532543124_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+उत्तर प्रदेश में कांग्रेस और सपा के बीच सीट शेयरिंग पर तनातनी बढ़ गई। प्रियंका गांधी और अखिलेश यादव के बयानों ने तल्खी को और बढ़ावा दिया। इससे बीजेपी को तंज करने का मौका मिल गया। उत्तर प्रदेश में समाजवादी पार्टी और कांग्रेस के बीच सीट शेयरिंग पर मामला सुलझने की बजाय उलझता जा रहा है. कांग्रेस महासचिव प्रियंका गांधी और समाजवादी पार्टी (सपा) प्रमुख अखिलेश यादव के बयानों के बाद से गद्दार और दोस्ती के संदेशों से बढ़ी तल्खी को और हवा मिली.
+
+### [राहुल गांधी के 'वनवासी' वाले बयान पर बवाल, स्पीकर ने दे डाली नसीहत, जानें सरकार ने क्या कहा?](https://www.abplive.com/news/india/lok-sabha-speaker-om-birla-advice-to-rahul-gandhi-on-remarks-bjp-reaction-3233135)
+*ABP Live (India)* - Dec 29, 13:08 IST (iso: 2026-12-29T07:38:25+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/29/ebe5e6e30226375058f0b905b940afc91798529512607355_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+लोकसभा स्पीकर ओम बिरला ने राहुल गांधी को नसीहत दी कि किसी मंत्री पर आरोप लगाने से पहले नियमों के तहत पूर्व सूचना देना आवश्यक है। बीजेपी ने भी गांधी के 'वनवासी' वाले बयान पर तीखी प्रतिक्रिया दी। लोकसभा में नेता प्रतिपक्ष कांग्रेस नेता के बयान पर लोकसभा अध्यक्ष ओम बिरला ने जवाब दिया है. उन्होंने राहुल गांधी को कहा, किसी मंत्री के खिलाफ आरोप लगाने से पहले नियमों के तहत पूर्व सूचना देना आवश्यक है.
+
+### [दुर्गा पूजा और बुर्का विवाद के बीच यूट्यूब से क्यों हटा फिल्म का ट्रेलर? यूजर्स के मन में उठे कई](https://www.amarujala.com/entertainment/king-trailer-disappeared-from-social-media-amid-controversy-shahrukh-khan-suhana-film-2026-12-29)
+*Amar Ujala Breaking* - Dec 29, 12:34 IST (iso: 2026-12-29T07:04:56+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/kaga_8c24140cc0343430efcd0e4f1412d4d2.jpeg?w=1200&dpr=1.0 -->
+
+शाहरुख खान की फिल्म 'किंग' का ट्रेलर 15 दिसंबर को रिलीज हुआ था। अब इसे सभी सोशल मीडिया प्लेटफॉर्म से हटा दिया गया है। फिल्म पहले ही दो सीन को लेकर विवादों में घिरी हुई थी। 'किंग' का ट्रेलर 15 दिसंबर को आया था। अब शाहरुख खान की इस फिल्म के ट्रेलर को सभी सोशल मीडिया से हटा दिया गया है।
+
+### ['अखिलेश के माथे के तिलक का एहतराम, लेकिन हमारे मजहब का भी हो सम्मान', आजम खां ने दिया 'हांडी' का](https://www.amarujala.com/uttar-pradesh/moradabad/azam-khan-message-on-religious-respect-respect-akhilesh-yadav-tilak-but-honour-our-faith-too-2026-12-29)
+*Amar Ujala Breaking* - Dec 29, 12:28 IST (iso: 2026-12-29T06:58:24+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/azam-khan_c0cdd860f75c13db5523e43aab53d3d4.jpeg?w=1200&dpr=1.0 -->
+
+सपा नेता आजम खां ने अगवानपुर में भाजपा पर हमला किया। उन्होंने अखिलेश यादव के तिलक का सम्मान करते हुए अपने धर्म का सम्मान भी मांगा। कार्यक्रम का आयोजन कांठ सीट के टिकट दावेदार यूसुफ मलिक ने किया था। सपा के वरिष्ठ नेता आजम खां ने सोमवार को अगवानपुर में भाजपा पर हमला बोला तो समाजवादी पार्टी के भीतर चल रहे सियासी समीकरणों पर भी इशारों में बात की।
+
+### [आगे क्यों नहीं बढ़ा आपका आवेदन? फॉर्म में गलती या फिर कोई और वजह; एक क्लिक में देखें स्टेट्स](https://www.amarujala.com/uttar-pradesh/moradabad/up-cm-kamal-yojana-over-2-lakh-women-s-applications-stuck-in-verification-beneficiaries-await-approval-2026-12-29)
+*Amar Ujala Breaking* - Dec 29, 12:28 IST (iso: 2026-12-29T06:58:18+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/27/saema-kamal-yajana_d3974c079322959682b80f15626d1f63.jpeg?w=1200&dpr=1.0 -->
+
+सीएम कमल योजना के तहत लाखों महिलाओं के आवेदन अब निस्तारण की प्रतीक्षा में हैं। आवेदनकारों को फॉर्म में गलती या अन्य कारणों से अटकने की जानकारी एक क्लिक में मिलेगी। योजना का उद्देश्य महिलाओं को आर्थिक सहायता देना है। महिलाओं को आर्थिक सहायता देने के उद्देश्य से शुरू की गई सीएम कमल योजना के तहत आवेदन करने वाली लाखों महिलाओं को अब निस्तारण का इंतजार है।
+
+### ['बर्फबारी के कारण हुई जनहानि...', घाटी में मौसम से तबाही, राहुल गांधी ने बताया दुखद](https://www.abplive.com/news/india/rahul-gandhi-expresses-grief-over-deaths-in-jammu-and-kashmir-snowfall-3233098)
+*ABP Live (India)* - Dec 29, 12:24 IST (iso: 2026-12-29T06:54:21+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/29/6897494adc6dc8c06308a4a347d495c017985261264461200_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+जम्मू-कश्मीर में तीन दिनों की रिकॉर्ड बर्फबारी से 16 लोगों की मौत हुई। सोनमर्ग 15 फीट बर्फ के नीचे दबा हुआ है। राहुल गांधी ने 29 दिसंबर को इस जनहानि पर दुख जताया। जम्मू-कश्मीर में लगातार 3 दिनों तक हुई रिकॉर्ड बर्फबारी के चलते कई इलाकों में हालात अभी भी गंभीर बने हुए हैं. सोनमर्ग करीब 15 फीट बर्फ के नीचे दबा है और बर्फीले तूफान और लैंडस्लाइड के चलते घाटी में 16 लोगों की जानें गई हैं.
 
 ---
 
