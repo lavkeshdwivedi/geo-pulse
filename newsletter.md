@@ -1,60 +1,26 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 29, 2026 01:03 IST
+**Updated:** December 29, 2026 08:10 IST
 
 ---
 
-## Americas
+## World
 
-### [Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack](https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack)
-*The Guardian* - Dec 28, 23:30 IST (iso: 2026-12-28T18:00:26+00:00)
-<!-- image: https://i.guim.co.uk/img/media/b70ed80ff01c466724a861db1982ff5c013fd225/444_0_3709_2967/master/3709.jpg?width=140&quality=85&auto=format&fit=max&s=70430e916404339c803ec79e87c3454f -->
+### [Harry Potter TV series brings record audience to HBO](https://www.channelnewsasia.com/lifestyle/entertainment/harry-potter-hbo-tv-series-6740326)
+*Channel News Asia* - Dec 29, 05:20 IST (iso: 2026-12-28T23:50:40+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--FMdm74yI--/c_crop,h_562,w_1000,x_0,y_17/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/TV_-_Harry_Potter_72995.jpg?itok=4c8dSzsn -->
 
-Brazil condemned US strikes on Cuba as a flagrant violation of international law. Lula’s government labeled the actions imperialist aggression against the continent. Other leftwing Latin American leaders joined the denunciation. The response marks a unified regional stance against the military intervention. Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’US attacks Cuba – live updatesWhy has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s strikes on Cuba, with the region’s largest democracy, Brazil, denouncing what it called “a flagrant violation of international law”.“The Brazilian.
-
-### [Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana](https://www.channelnewsasia.com/world/trump-calls-cuba-direct-threat-us-after-ordering-overnight-attacks-havana-6739996)
-*Channel News Asia* - Dec 28, 21:15 IST (iso: 2026-12-28T15:45:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--RmlmIELI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/28/ap26362544665398.jpg?itok=T5LL4Kwl -->
-
-Trump labeled Cuba a direct threat after ordering overnight attacks on Havana. The strikes marked a sharp escalation in pressure on the island. This military operation contrasts with his campaign promise to avoid foreign conflicts. The administration intensified its coercive strategy against the Cuban government. The attack was a sharp escalation in the Trump administration's pressure campaign against Cuba and the latest military operation launched by a president who ran for office on a promise to keep the US out of foreign conflicts.
-
----
-
-## Europe & Russia
-
-### [Russia Claims Crimea Bridge 'Fully Restored' To Vehicles. Here's The Reality](https://www.rferl.org/a/russia-crimea-road-bridge-new-photos/33929290.html)
-*Radio Free Europe / Liberty* - Dec 28, 23:01 IST (iso: 2026-12-28T17:31:38+00:00)
-<!-- image: https://gdb.rferl.org/4e39c668-eec4-45a7-d325-08df5c3dd137_w1200_h630.jpg -->
-
-Satellite imagery contradicts Kremlin claims that the Crimea Bridge is fully restored for vehicle traffic. The road section remains damaged after Ukrainian strikes. Visual evidence shows the span is not operational as stated. The discrepancy highlights ongoing infrastructure challenges in the occupied region. Satellite imagery has cast light on recent claims by the Kremlin that cars are once more able to drive over the Crimea Bridge after the road section of the span was destroyed by Ukrainian strikes.
-
-### [Trump Warns US 'Not Finished' After Attack On Cuba Amid Reports Of Military Assistance From Russia](https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html)
-*Radio Free Europe / Liberty* - Dec 28, 17:20 IST (iso: 2026-12-28T11:50:42+00:00)
-<!-- image: https://gdb.rferl.org/7a80c176-45a1-49e7-8ca9-9970a49f227b_w1200_h630.jpg -->
-
-President Trump stated the United States is not finished with Cuba. The US military executed a precision strike on the island. Reports indicate Russia is providing military assistance to Havana. Washington threatens further attacks if Cuba refuses to meet its demands. President Donald Trump said the United States is "not finished" with Cuba after the military carried out a long-threatened "precision strike" against the Caribbean island nation, raising the specter of further attacks if Havana refuses to give in to Washington's demands.
-
-### [Making Christmas miracles possible in Ukraine’s frontline communities](https://news.un.org/feed/view/en/story/2026/12/1169063)
-*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image560x340cropped.jpg -->
-
-In Kherson region's Mala Shesternia, five children wrote letters to Saint Nicholas requesting an end to the war. They asked for safety and freedom from fear alongside their desired toys. The conflict continues to disrupt daily life in these frontline communities. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.
-
-### [Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West](https://news.un.org/feed/view/en/story/2026/12/1169066)
-*UN News* - Dec 23, 17:30 IST (iso: 2026-12-23T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image560x340cropped.jpg -->
-
-The UN reported at least 20 civilians killed and over 70 injured across Ukraine. Large-scale attacks struck Kyiv and Zaporizhzhia while hostilities continued in front-line areas. The aid coordination office confirmed the casualties from the recent wave of strikes. At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.
+The Harry Potter series premiere drew 46.8 million global viewers in its first three days. This figure surpasses the 28.8 million record set by House of the Dragon in 2022. The Christmas Day release marked a significant milestone for HBO. The first episode, released on Christmas Day, brought in 46.8 million viewers worldwide over its first three days, exceeding the previous record of 28.8 million set by the Game Of Thrones prequel House Of The Dragon in 2022.
 
 ---
 
 ## Middle East & Africa
 
-### [Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting](https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece)
-*The Hindu (International)* - Dec 28, 22:13 IST (iso: 2026-12-28T16:43:36+00:00)
-<!-- image: https://th-i.thgim.com/public/news/national/dwjzk8/article71866260.ece/alternates/LANDSCAPE_1200/AFP__20261227__E3G46NQ__v1__HighRes__SudanEthiopiaArmyConflict.jpg -->
+### [How Iran's Deadly Protests Unfolded](https://www.rferl.org/a/iran-protests-islamic-republic-crackdown-anniversary/33929512.html)
+*Radio Free Europe / Liberty* - Dec 29, 04:35 IST (iso: 2026-12-28T23:05:53+00:00)
+<!-- image: https://gdb.rferl.org/3c80e86f-a58d-4708-d504-08df5c3dd137_w1200_h630.jpg -->
 
-Sudan declared Ethiopia an aggressor state following border fighting. Thousands of civilians fled the conflict zone. Defence Minister Hassan Daoud Kabroun vowed to protect national sovereignty. The military-led council stated it would take all necessary measures to preserve territory and people. Defence Minister Hassan Daoud Kabroun said Sudan would take "all necessary measures to protect its interests, safeguard its sovereignty and preserve its territory and people", according to a statement by the military-led Transitional Sovereignty Council.
+Economic protests by shopkeepers in late December 2025 escalated into a nationwide Iranian uprising. Tens of thousands of citizens took to the streets to challenge the Islamic republic. The movement marked a significant shift in domestic political dynamics. What began in late December 2025 with shopkeepers protesting Iran’s collapsing economy quickly transformed into a nationwide uprising. Tens of thousands of Iranians took to the streets, openly challenging the Islamic republic.
 
 ### [The South African spinners looking to take motorsport to new heights](https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport)
 *The Guardian* - Dec 28, 10:30 IST (iso: 2026-12-28T05:00:10+00:00)
@@ -126,11 +92,11 @@ is a weekly scan of global conflicts and crises. It features hotspots that Crisi
 
 ## Asia-Pacific
 
-### [After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again](https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece)
-*The Hindu (International)* - Dec 28, 21:59 IST (iso: 2026-12-28T16:29:21+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/etrjmn/article71864200.ece/alternates/LANDSCAPE_1200/2026-12-28T061305Z_2122109963_RC2TGPA7AZTQ_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG -->
+### [Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba](https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation)
+*The Guardian* - Dec 29, 01:32 IST (iso: 2026-12-28T20:02:43+00:00)
+<!-- image: https://i.guim.co.uk/img/media/3c30d0ead2ec3e5b912bb305f84e647766bb6ff1/799_0_4285_3430/master/4285.jpg?width=140&quality=85&auto=format&fit=max&s=0d5852dc417f3e7471777dfc1e8c3552 -->
 
-Sheikh Hasina vowed to return to Bangladesh after a failed border crossing attempt. She faced a hostile mob at the closed gates. Hasina stated her return is only a matter of time. The incident underscores her continued political ambitions despite exile. ‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing.
+Australian Greens leader David Shoebridge condemned US strikes on Havana as criminal. Protest rallies are planned in Sydney, Melbourne, Brisbane, and Perth. The demonstrations aim to end the Aukus pact following the attacks. Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and PerthUS attacks Cuba – live updatesWhy has the US attacked Cuba? Get our breaking news email, free app or daily news podcastProtest rallies are planned in several Australian cities after the US president, Donald Trump, celebrated “precision strikes” on Havana to “eliminate” Cuba’s drone and.
 
 ### [Japan’s new defense strategy full of muscle and contradiction](https://asiatimes.com/2026/12/japans-new-defense-strategy-full-of-muscle-and-contradiction/)
 *Asia Times* - Dec 28, 14:57 IST (iso: 2026-12-28T09:27:15+00:00)
@@ -143,6 +109,28 @@ Japan updated its national security documents to reflect a shifting strategic re
 <!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
 
 A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
+
+---
+
+## Europe & Russia
+
+### [Russia Claims Crimea Bridge 'Fully Restored' To Vehicles. Here's The Reality](https://www.rferl.org/a/russia-crimea-road-bridge-new-photos/33929290.html)
+*Radio Free Europe / Liberty* - Dec 28, 23:01 IST (iso: 2026-12-28T17:31:38+00:00)
+<!-- image: https://gdb.rferl.org/4e39c668-eec4-45a7-d325-08df5c3dd137_w1200_h630.jpg -->
+
+Satellite imagery contradicts Kremlin claims that the Crimea Bridge is fully restored for vehicle traffic. The road section remains damaged after Ukrainian strikes. Visual evidence shows the span is not operational as stated. The discrepancy highlights ongoing infrastructure challenges in the occupied region. Satellite imagery has cast light on recent claims by the Kremlin that cars are once more able to drive over the Crimea Bridge after the road section of the span was destroyed by Ukrainian strikes.
+
+### [Trump Warns US 'Not Finished' After Attack On Cuba Amid Reports Of Military Assistance From Russia](https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html)
+*Radio Free Europe / Liberty* - Dec 28, 17:20 IST (iso: 2026-12-28T11:50:42+00:00)
+<!-- image: https://gdb.rferl.org/7a80c176-45a1-49e7-8ca9-9970a49f227b_w1200_h630.jpg -->
+
+President Trump stated the United States is not finished with Cuba. The US military executed a precision strike on the island. Reports indicate Russia is providing military assistance to Havana. Washington threatens further attacks if Cuba refuses to meet its demands. President Donald Trump said the United States is "not finished" with Cuba after the military carried out a long-threatened "precision strike" against the Caribbean island nation, raising the specter of further attacks if Havana refuses to give in to Washington's demands.
+
+### [Making Christmas miracles possible in Ukraine’s frontline communities](https://news.un.org/feed/view/en/story/2026/12/1169063)
+*UN News* - Dec 24, 17:30 IST (iso: 2026-12-24T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image560x340cropped.jpg -->
+
+In Kherson region's Mala Shesternia, five children wrote letters to Saint Nicholas requesting an end to the war. They asked for safety and freedom from fear alongside their desired toys. The conflict continues to disrupt daily life in these frontline communities. In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas.
 
 ---
 
