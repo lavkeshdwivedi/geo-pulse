@@ -1,44 +1,48 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 30, 2026 17:54 IST
+**Updated:** December 31, 2026 01:29 IST
 
 ---
 
-## Middle East & Africa
+## World
 
-### [Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)
-*The Guardian* - Dec 30, 17:19 IST (iso: 2026-12-30T11:49:05+00:00)
-<!-- image: https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=140&quality=85&auto=format&fit=max&s=149ce55087f8c3f9bed087e4a3480108 -->
+### [Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)
+*The Guardian* - Dec 31, 01:20 IST (iso: 2026-12-30T19:50:05+00:00)
+<!-- image: https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d -->
+
+Global temperatures have climbed back above two degrees Celsius above preindustrial levels. A record-breaking El Niño event continues to intensify. The Pacific region faces deadly floods in the east and severe droughts in the west. Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.
+
+### [Central Asia Countries Court Global Powers As Citizens Struggle To Keep Warm](https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html)
+*Radio Free Europe / Liberty* - Dec 29, 17:19 IST (iso: 2026-12-29T11:49:01+00:00)
+<!-- image: https://gdb.rferl.org/9d4002b0-f76b-48c6-f2aa-08df5c400b87_cx0_cy4_cw0_w1200_h630.jpg -->
+
+Central Asian leaders are pitching their nations to global powers as key energy and trade hubs. They emphasize their role in AI and critical minerals. Meanwhile, millions of citizens face winter blackouts and soaring utility bills. Fuel stations have shuttered across the region. As 2026 draws to a close, Central Asian leaders are courting global powers, pitching their nations as vital energy suppliers, trade hubs, and centers for AI and critical minerals.
+
+---
+
+## Americas
+
+### [Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)
+*The Guardian* - Dec 31, 00:53 IST (iso: 2026-12-30T19:23:55+00:00)
+<!-- image: https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29 -->
 
 Trump claimed Rubio held productive talks with Cuba while hosting Latin American leaders. He suggested Cuban weapons might have originated from Iran. UN Security Council members condemned the recent attack on Cuba. Several airlines, including Air Europa, suspended flights to the island. US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from IranUS isolated as UN security council members condemn attack on Cuba‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to USSpain’s Air Europe was the latest airline to suspend flights to Cuba, adding to a growing list of int.
 
-### [How Iran's Deadly Protests Unfolded](https://www.rferl.org/a/iran-protests-islamic-republic-crackdown-anniversary/33929512.html)
-*Radio Free Europe / Liberty* - Dec 29, 04:35 IST (iso: 2026-12-28T23:05:53+00:00)
-<!-- image: https://gdb.rferl.org/3c80e86f-a58d-4708-d504-08df5c3dd137_w1200_h630.jpg -->
+### [Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials](https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks)
+*The Guardian* - Dec 30, 22:18 IST (iso: 2026-12-30T16:48:18+00:00)
+<!-- image: https://i.guim.co.uk/img/media/b173c3f558147f7d7babcf9a84717a024e0ac3f4/142_0_3427_2742/master/3427.jpg?width=140&quality=85&auto=format&fit=max&s=07d3e6823f6b5c0bd2a7dbefe035f37d -->
 
-Economic protests by shopkeepers in late December 2025 escalated into a nationwide Iranian uprising. Tens of thousands of citizens took to the streets to challenge the Islamic republic. The movement marked a significant shift in domestic political dynamics. What began in late December 2025 with shopkeepers protesting Iran’s collapsing economy quickly transformed into a nationwide uprising. Tens of thousands of Iranians took to the streets, openly challenging the Islamic republic.
-
-### [The South African spinners looking to take motorsport to new heights](https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport)
-*The Guardian* - Dec 28, 10:30 IST (iso: 2026-12-28T05:00:10+00:00)
-<!-- image: https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae -->
-
-South African drifters are elevating a once dangerous street activity into a regulated motorsport discipline. The sport has gained international recognition and family-friendly appeal. Drivers now perform precise maneuvers in controlled arenas, drawing global attention to the country's emerging racing talent. Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust.
-
-### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
-*The Guardian* - Dec 27, 16:57 IST (iso: 2026-12-27T11:27:19+00:00)
-<!-- image: https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855 -->
-
-Nigerian President Bola Tinubu faces re-election challenges due to rising living costs, security issues, and power cuts. A police officer in Rivers state recently sought a ride to charge torches, highlighting infrastructure failures. These economic hardships are driving voter frustration against the current administration. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.
-
-### [China hopes boosting childcare will address looming demographic crisis](https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline)
-*The Guardian* - Dec 26, 15:30 IST (iso: 2026-12-26T10:00:18+00:00)
-<!-- image: https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=779522d704e7c3cd46008fbb1811f40c -->
-
-China's birthrate has halved to a record low, threatening Beijing's economic and political stability. The government is expanding state-run childcare facilities in cities like Shenzhen to encourage families to have more children. This demographic shift pressures long-term growth plans. Birthrate halves to a record low, putting Beijing’s political and economic ambitions at riskOn a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals.
+Donald Trump claimed Secretary of State Marco Rubio is holding productive talks with Cuban officials. These discussions follow recent US airstrikes on a Havana military facility. Trump stated his patience with the Cuban government is not unlimited. However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussionsDonald Trump boasted that Marco Rubio, his secretary of state, is having “extremely good talks” with unnamed officials in Cuba, after the airstrikes on a military facility in Havana on Monday.
 
 ---
 
 ## Asia-Pacific
+
+### [Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9](https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451)
+*Channel News Asia* - Dec 30, 22:11 IST (iso: 2026-12-30T16:41:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--hOfbHyWX--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/22/img-20261222-wa0001.jpg?itok=LYC9lPXy -->
+
+Malaysia’s UMNO party postponed its decision on cabinet roles until January 9. Prime Minister Anwar Ibrahim had given former deputy Ahmad Zahid Hamidi until December 31 to accept a new ministerial position. Ten other UMNO officials also faced the same deadline. Anwar had given his former deputy Ahmad Zahid Hamidi until Dec 31 to decide whether to accept the new role of minister in the Prime Minister’s Department.
 
 ### [China to proceed with Brahmaputra mega dam despite new concerns](https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece)
 *The Hindu (International)* - Dec 30, 17:13 IST (iso: 2026-12-30T11:43:46+00:00)
@@ -58,39 +62,21 @@ A NIMBY backlash against AI data centers is spreading from America to Asia. Asia
 
 Dune: Part Three screenings resume in China from Thursday. This follows the cancellation of local premieres after a costume designer cited the Dalai Lama as inspiration for a character's robe. Ticket platforms now show the film available for purchase. Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée ChalametScreenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was qu.
 
-### [China blames Taiwan for betraying its own interests over U.S. chip bill](https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece)
-*The Hindu (International)* - Dec 30, 10:50 IST (iso: 2026-12-30T05:20:27+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/qh9xr9/article71871394.ece/alternates/LANDSCAPE_1200/China_Taiwan_Trump_16548.jpg -->
-
-Beijing accused Taiwan of betraying its own interests regarding the U. S. chip bill. China opposes the legislation, warning it will disrupt the global semiconductor industry. Officials stated they would implement countermeasures if the bill proceeds without presidential signature. Beijing has opposed the legislation that U. S. President Trump said he will allow to become law ​without his signature, saying that would disrupt the global semiconductor industry and warned it would take countermeasures ⁠if implemented.
-
 ### [Europe and China’s biotech bridge buckling under geopolitics](https://asiatimes.com/2026/12/europe-and-chinas-biotech-bridge-buckling-under-geopolitics/)
 *Asia Times* - Dec 30, 10:05 IST (iso: 2026-12-30T04:35:09+00:00)
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Biotech-China-Scientist.jpg -->
 
 Europe faces a strategic dilemma as it seeks to leverage China's biotechnology boom while maintaining autonomy. The US Congress recently passed the MATCH Act to align semiconductor export controls among allies. Washington may next push for similar coordination on biotech restrictions, complicating European efforts to balance economic benefit with geopolitical security. As 2027 begins, Europe faces a strategic dilemma: how to benefit from China’s biotechnology boom while preserving its autonomy amid intensifying geopolitical competition.
 
-### [India should invite Bangladesh’s PM as Republic Day chief guest](https://asiatimes.com/2026/12/india-should-invite-bangladeshs-pm-as-republic-day-chief-guest/)
-*Asia Times* - Dec 29, 13:01 IST (iso: 2026-12-29T07:31:51+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/07/Bangladesh-Tarique-Rahman.jpg -->
-
-India should invite Bangladesh's prime minister as the Republic Day chief guest. The neighbor has been absent from the list for over five decades. A recent border incident involving Sheikh Hasina created a diplomatic rift. Inviting Dhaka would signal a clear move to mend relations and stabilize the region. India’s Republic Day parade, held every January 26, serves as a high-profile diplomatic showcase.
-
-### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
-*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
-<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
-
-A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
-
-### [Australia’s Evolving Strategic Personality](https://www.crisisgroup.org/rpt/asia-pacific/australia-china-united-states/361-australias-evolving-strategic-personality)
-*International Crisis Group* - Dec 22, 22:06 IST (iso: 2026-12-22T16:36:00+00:00)
-<!-- image: https://images.pexels.com/photos/19111414/pexels-photo-19111414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Australia's reliance on US protection is shifting due to China's rise. Canberra is moving beyond geographical isolation and single-alliance dependence. The government is expanding partnerships to enhance national resilience. This strategic adjustment aims to secure stability in a changing regional environment. Australia has long counted on geographical isolation and a “great and powerful friend” – lately, the U. S. – to shield itself from harm.
-
 ---
 
 ## Europe & Russia
+
+### [Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire](https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html)
+*Radio Free Europe / Liberty* - Dec 30, 20:12 IST (iso: 2026-12-30T14:42:18+00:00)
+<!-- image: https://gdb.rferl.org/01e27d57-6d6a-4b05-f7e3-08df5c40fe43_w1200_h630.jpg -->
+
+Russia launched ballistic missiles at Kyiv hours before the second phase of an agreed ceasefire began. Five people, including a fourteen-year-old girl, were injured during the attack on the capital. The strikes occurred just before the planned pause in hostilities. Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire.
 
 ### [China takes the chip war to orbit, where US rules lose their grip](https://asiatimes.com/2026/12/china-takes-the-chip-war-to-orbit-where-us-rules-lose-their-grip/)
 *Asia Times* - Dec 30, 17:07 IST (iso: 2026-12-30T11:37:16+00:00)
@@ -98,9 +84,9 @@ Australia's reliance on US protection is shifting due to China's rise. Canberra 
 
 China completed 99 orbital launches in 2026, two-thirds of them commercial. State giant CASC demonstrated its Star PU space-AI module earlier this month. Beijing is moving space-based computing from prototypes to operational constellations. US regulatory rules lose effectiveness in this orbital domain. As China closed out 2026 this week with a record 99 orbital launches, two-thirds of them commercial, Beijing’s push into space-based computing is moving rapidly from prototypes toward operational constellations.
 
-### [Russian Missiles, Drones Strike Ukraine Ahead Of New Cease-Fire And POW Exchange](https://www.rferl.org/a/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html)
+### [POWs Exchanged Hours After Russian Barrage Hits Ukraine, New Year's Cease-Fire Still On Track](https://www.rferl.org/a/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html)
 *Radio Free Europe / Liberty* - Dec 30, 12:52 IST (iso: 2026-12-30T07:22:06+00:00)
-<!-- image: https://gdb.rferl.org/7622b41b-daa3-4492-865e-5011c24bdcfd_cx0_cy18_cw0_w1200_h630.jpg -->
+<!-- image: https://gdb.rferl.org/a6afedf8-0700-4d63-f407-08df5c400b87_tv_w1200_h630.jpg -->
 
 Russia launched ballistic missiles and drones at Kyiv overnight. The strikes occurred hours before the second phase of an agreed cease-fire was set to begin. A prisoner-of-war exchange between the two nations was also scheduled. The attacks disrupted the immediate timeline for diplomatic progress. Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place.
 
@@ -130,29 +116,43 @@ President Trump stated the United States is not finished with Cuba. The US milit
 
 ---
 
-## Americas
+## Middle East & Africa
 
-### [Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge](https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece)
-*The Hindu (International)* - Dec 30, 10:11 IST (iso: 2026-12-30T04:41:29+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/3nn0qx/article71871112.ece/alternates/LANDSCAPE_1200/Trump_76313.jpg -->
+### [Iran's Energy Crisis Forces Small Business To Close, Workers Onto Unemployment](https://www.rferl.org/a/iran-energy-shortage-unemployement-industry/33930703.html)
+*Radio Free Europe / Liberty* - Dec 30, 18:44 IST (iso: 2026-12-30T13:14:43+00:00)
+<!-- image: https://gdb.rferl.org/2d3e6923-a13e-4f8d-a008-ce9d4caf6794_cx0_cy6_cw0_w1200_h630.jpg -->
 
-Judge J. Paul Oetken ruled that Trump likely violated the Constitution by feeding Truth Social posts to Wall Street first. The decision cited a federal appeals court ruling from four decades ago. That precedent warned against government monopolies over the dissemination of public information in any form, highlighting concerns about selective information access. Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the "evils inherent in allowing government to create a monopoly over the dissemination of public information in any form".
+Iran’s winter energy crisis is forcing small workshops to close. Power and gas cuts are pushing workers onto unemployment benefits. Labor representatives say the situation is worsening an economy already strained by war and high inflation. Power and gas cuts are forcing Iranian workshops to close and pushing workers onto unemployment benefits, labor and industry representatives say, as a winter energy crisis deepens the strain on an economy already battered by war and inflation.
 
-### [Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes](https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike)
-*The Guardian* - Dec 30, 01:46 IST (iso: 2026-12-29T20:16:21+00:00)
-<!-- image: https://i.guim.co.uk/img/media/e0f73c8af45a1d8c850e4c7a468a5b4846b7e4ec/407_0_4169_3334/master/4169.jpg?width=140&quality=85&auto=format&fit=max&s=30639f4b4e92d82680ded082221577ef -->
+### [Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo](https://news.un.org/feed/view/en/story/2026/12/1169090)
+*UN News* - Dec 30, 17:30 IST (iso: 2026-12-30T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image770x420cropped.jpg -->
 
-Democratic leaders plan to pressure the White House over military strikes on Havana. The party will control both Congress chambers starting 3 January. Lawmakers intend to use this new leverage to challenge the administration's actions in Cuba. ‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of CongressThe Trump administration’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers of Congress on 3 January. During a House Democratic caucus call on Monday, held by party leaders – inclu.
+The Democratic Republic of the Congo reported over 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces. Health authorities confirmed the figures mark the latest outbreak. The virus continues to spread through the region. More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.
 
----
+### [More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis](https://news.un.org/feed/view/en/story/2026/12/1169087)
+*UN News* - Dec 29, 17:30 IST (iso: 2026-12-29T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image770x420cropped.jpg -->
 
-## World
+The UN migration agency reported that over 450,000 people have been displaced in Yemen since August. The count rose by more than 53,000 in the past three weeks. The agency also noted dire conditions in rain-hit Gaza. The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).
 
-### [Central Asia Countries Court Global Powers As Citizens Struggle To Keep Warm](https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html)
-*Radio Free Europe / Liberty* - Dec 29, 17:19 IST (iso: 2026-12-29T11:49:01+00:00)
-<!-- image: https://gdb.rferl.org/9d4002b0-f76b-48c6-f2aa-08df5c400b87_cx0_cy4_cw0_w1200_h630.jpg -->
+### [How Iran's Deadly Protests Unfolded](https://www.rferl.org/a/iran-protests-islamic-republic-crackdown-anniversary/33929512.html)
+*Radio Free Europe / Liberty* - Dec 29, 04:35 IST (iso: 2026-12-28T23:05:53+00:00)
+<!-- image: https://gdb.rferl.org/3c80e86f-a58d-4708-d504-08df5c3dd137_w1200_h630.jpg -->
 
-Central Asian leaders are pitching their nations to global powers as key energy and trade hubs. They emphasize their role in AI and critical minerals. Meanwhile, millions of citizens face winter blackouts and soaring utility bills. Fuel stations have shuttered across the region. As 2026 draws to a close, Central Asian leaders are courting global powers, pitching their nations as vital energy suppliers, trade hubs, and centers for AI and critical minerals.
+Economic protests by shopkeepers in late December 2025 escalated into a nationwide Iranian uprising. Tens of thousands of citizens took to the streets to challenge the Islamic republic. The movement marked a significant shift in domestic political dynamics. What began in late December 2025 with shopkeepers protesting Iran’s collapsing economy quickly transformed into a nationwide uprising. Tens of thousands of Iranians took to the streets, openly challenging the Islamic republic.
+
+### [The South African spinners looking to take motorsport to new heights](https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport)
+*The Guardian* - Dec 28, 10:30 IST (iso: 2026-12-28T05:00:10+00:00)
+<!-- image: https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae -->
+
+South African drifters are elevating a once dangerous street activity into a regulated motorsport discipline. The sport has gained international recognition and family-friendly appeal. Drivers now perform precise maneuvers in controlled arenas, drawing global attention to the country's emerging racing talent. Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust.
+
+### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
+*The Guardian* - Dec 27, 16:57 IST (iso: 2026-12-27T11:27:19+00:00)
+<!-- image: https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855 -->
+
+Nigerian President Bola Tinubu faces re-election challenges due to rising living costs, security issues, and power cuts. A police officer in Rivers state recently sought a ride to charge torches, highlighting infrastructure failures. These economic hardships are driving voter frustration against the current administration. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.
 
 ---
 
@@ -166,13 +166,13 @@ Amal Chatterjee argues in a new book that colonialism persists through internati
 
 ### [UN envoy urges stronger protection for children caught in armed conflict](https://news.un.org/feed/view/en/story/2026/12/1169079)
 *UN News* - Dec 28, 17:30 IST (iso: 2026-12-28T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/26-06-2024-UNICEF-Ukraine.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/26-06-2024-UNICEF-Ukraine.jpg/image560x340cropped.jpg -->
 
 The UN Special Representative for Children and Armed Conflict urged world leaders to prioritize peace investment. The envoy called for protecting young lives affected by war in 2027. The message was published on Monday. It frames child safety as a top diplomatic priority. World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.
 
 ### [12 reasons to be optimistic about global health in 2027](https://news.un.org/feed/view/en/story/2026/12/1169075)
 *UN News* - Dec 28, 17:30 IST (iso: 2026-12-28T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_WHO_Kenya_UHC.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_WHO_Kenya_UHC.jpg/image560x340cropped.jpg -->
 
 The World Health Organization reported significant progress in disease prevention and treatment in 2026. Health systems strengthened despite ongoing conflicts and funding challenges. The agency highlighted life-saving advances. These gains occurred amid persistent global health sector pressures. Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.
 
