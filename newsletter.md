@@ -1,6 +1,38 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 29, 2026 23:52 IST
+**Updated:** December 30, 2026 05:29 IST
+
+---
+
+## World
+
+### [All eyes on Jeffrey Siow as Budget 2027 puts his growing political stature in spotlight: Analysts](https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-growing-political-stature-spotlight-6741551)
+*Channel News Asia* - Dec 30, 03:30 IST (iso: 2026-12-29T22:00:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--n-rzXmn---/c_crop,h_1125,w_2000,x_0,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/08/03/ayt_9159.jpg?itok=n2OsazOc -->
+
+Singapore's Prime Minister assigned the 2027 Budget to second finance minister Jeffrey Siow. Analysts view this early high-profile assignment as a strong signal of confidence. It highlights his rising political stature within the Cabinet. Delivering the Budget is one of the most visible responsibilities in Cabinet and giving it to the second finance minister early in his political career shows the prime minister’s considerable confidence in him, say political observers.
+
+### [J&J moves ahead with $5.5 billion talc settlement](https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece)
+*The Hindu (International)* - Dec 30, 00:35 IST (iso: 2026-12-29T19:05:04+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/r72p51/article71870232.ece/alternates/LANDSCAPE_1200/2025-10-07T151240Z_8809158_RC227HAJFMBO_RTRMADP_3_J-J-TALC-VERDICT.JPG -->
+
+Johnson & Johnson agreed to a 5.5 billion dollar settlement for talc-related lawsuits. The deal ends a decade of litigation that the New Jersey company could not resolve through bankruptcy. This concludes a major legal battle for the firm. The landmark deal goes a long way toward ending a contentious legal battle that ‌has dogged the New Jersey-based company for a decade, after J&J repeatedly failed to ​resolve the cases through a subsidiary’s bankruptcy.
+
+### [Central Asia Countries Court Global Powers As Citizens Struggle To Keep Warm](https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html)
+*Radio Free Europe / Liberty* - Dec 29, 17:19 IST (iso: 2026-12-29T11:49:01+00:00)
+<!-- image: https://gdb.rferl.org/9d4002b0-f76b-48c6-f2aa-08df5c400b87_cx0_cy4_cw0_w1200_h630.jpg -->
+
+Central Asian leaders are pitching their nations to global powers as key energy and trade hubs. They emphasize their role in AI and critical minerals. Meanwhile, millions of citizens face winter blackouts and soaring utility bills. Fuel stations have shuttered across the region. As 2026 draws to a close, Central Asian leaders are courting global powers, pitching their nations as vital energy suppliers, trade hubs, and centers for AI and critical minerals.
+
+---
+
+## Americas
+
+### [Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes](https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike)
+*The Guardian* - Dec 30, 01:46 IST (iso: 2026-12-29T20:16:21+00:00)
+<!-- image: https://i.guim.co.uk/img/media/e0f73c8af45a1d8c850e4c7a468a5b4846b7e4ec/407_0_4169_3334/master/4169.jpg?width=140&quality=85&auto=format&fit=max&s=30639f4b4e92d82680ded082221577ef -->
+
+Democratic leaders plan to pressure the White House over military strikes on Havana. The party will control both Congress chambers starting 3 January. Lawmakers intend to use this new leverage to challenge the administration's actions in Cuba. ‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of CongressThe Trump administration’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers of Congress on 3 January. During a House Democratic caucus call on Monday, held by party leaders – inclu.
 
 ---
 
@@ -32,16 +64,6 @@ President Trump stated the United States is not finished with Cuba. The US milit
 
 ---
 
-## World
-
-### [Central Asia Countries Court Global Powers As Citizens Struggle To Keep Warm](https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html)
-*Radio Free Europe / Liberty* - Dec 29, 17:19 IST (iso: 2026-12-29T11:49:01+00:00)
-<!-- image: https://gdb.rferl.org/9d4002b0-f76b-48c6-f2aa-08df5c400b87_cx0_cy4_cw0_w1200_h630.jpg -->
-
-Central Asian leaders are pitching their nations to global powers as key energy and trade hubs. They emphasize their role in AI and critical minerals. Meanwhile, millions of citizens face winter blackouts and soaring utility bills. Fuel stations have shuttered across the region. As 2026 draws to a close, Central Asian leaders are courting global powers, pitching their nations as vital energy suppliers, trade hubs, and centers for AI and critical minerals.
-
----
-
 ## Asia-Pacific
 
 ### [India should invite Bangladesh’s PM as Republic Day chief guest](https://asiatimes.com/2026/12/india-should-invite-bangladeshs-pm-as-republic-day-chief-guest/)
@@ -49,12 +71,6 @@ Central Asian leaders are pitching their nations to global powers as key energy 
 <!-- image: https://asiatimes.com/wp-content/uploads/2026/07/Bangladesh-Tarique-Rahman.jpg -->
 
 India should invite Bangladesh's prime minister as the Republic Day chief guest. The neighbor has been absent from the list for over five decades. A recent border incident involving Sheikh Hasina created a diplomatic rift. Inviting Dhaka would signal a clear move to mend relations and stabilize the region. India’s Republic Day parade, held every January 26, serves as a high-profile diplomatic showcase.
-
-### [Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home](https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece)
-*The Hindu (International)* - Dec 29, 12:39 IST (iso: 2026-12-29T07:09:31+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/td7vcy/article71867724.ece/alternates/LANDSCAPE_1200/AP12_28_2026_000560A.jpg -->
-
-Bangladesh faced political violence after Sheikh Hasina announced a planned return home. Clashes, arson, and vandalism occurred in several districts. At least 14 people died over three days. The unrest highlights the instability following the Awami League leader's failed bid to re-enter the country. The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days.
 
 ### [China’s EV lead motors on to electric trucks](https://asiatimes.com/2026/12/full-charge-ahead-chinas-ev-lead-motors-on-to-electric-trucks/)
 *Asia Times* - Dec 29, 10:26 IST (iso: 2026-12-29T04:56:29+00:00)
