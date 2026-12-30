@@ -1,32 +1,62 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 30, 2026 05:29 IST
+**Updated:** December 30, 2026 10:15 IST
 
 ---
 
-## World
+## Asia-Pacific
 
-### [All eyes on Jeffrey Siow as Budget 2027 puts his growing political stature in spotlight: Analysts](https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-growing-political-stature-spotlight-6741551)
-*Channel News Asia* - Dec 30, 03:30 IST (iso: 2026-12-29T22:00:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--n-rzXmn---/c_crop,h_1125,w_2000,x_0,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/08/03/ayt_9159.jpg?itok=n2OsazOc -->
+### [Europe and China’s biotech bridge buckling under geopolitics](https://asiatimes.com/2026/12/europe-and-chinas-biotech-bridge-buckling-under-geopolitics/)
+*Asia Times* - Dec 30, 10:05 IST (iso: 2026-12-30T04:35:09+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Biotech-China-Scientist.jpg -->
 
-Singapore's Prime Minister assigned the 2027 Budget to second finance minister Jeffrey Siow. Analysts view this early high-profile assignment as a strong signal of confidence. It highlights his rising political stature within the Cabinet. Delivering the Budget is one of the most visible responsibilities in Cabinet and giving it to the second finance minister early in his political career shows the prime minister’s considerable confidence in him, say political observers.
+Europe faces a strategic dilemma as it seeks to leverage China's biotechnology boom while maintaining autonomy. The US Congress recently passed the MATCH Act to align semiconductor export controls among allies. Washington may next push for similar coordination on biotech restrictions, complicating European efforts to balance economic benefit with geopolitical security. As 2027 begins, Europe faces a strategic dilemma: how to benefit from China’s biotechnology boom while preserving its autonomy amid intensifying geopolitical competition.
 
-### [J&J moves ahead with $5.5 billion talc settlement](https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece)
-*The Hindu (International)* - Dec 30, 00:35 IST (iso: 2026-12-29T19:05:04+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/r72p51/article71870232.ece/alternates/LANDSCAPE_1200/2025-10-07T151240Z_8809158_RC227HAJFMBO_RTRMADP_3_J-J-TALC-VERDICT.JPG -->
+### [China holds naval, air patrols around disputed Scarborough Shoal](https://www.thehindu.com/news/international/china-holds-naval-air-patrols-around-disputed-scarborough-shoal/article71871271.ece)
+*The Hindu (International)* - Dec 30, 09:50 IST (iso: 2026-12-30T04:20:06+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/bsyczf/article71871275.ece/alternates/LANDSCAPE_1200/2025-10-03T080336Z_612616286_RC2A6GAFZE7M_RTRMADP_3_PHILIPPINES-MILITARY-CHINA.JPG -->
 
-Johnson & Johnson agreed to a 5.5 billion dollar settlement for talc-related lawsuits. The deal ends a decade of litigation that the New Jersey company could not resolve through bankruptcy. This concludes a major legal battle for the firm. The landmark deal goes a long way toward ending a contentious legal battle that ‌has dogged the New Jersey-based company for a decade, after J&J repeatedly failed to ​resolve the cases through a subsidiary’s bankruptcy.
+China's Southern Command maintains naval and air patrols around the disputed Scarborough Shoal. The military stated these operations enhance control over the relevant waters and airspace. Officials described the patrols as an effective countermeasure against illegitimate and provocative acts in the region, reinforcing Beijing's territorial claims. "Such patrols are aimed at further ⁠enhancing control and management over relevant waters ‌and airspace, and serve as an effective countermeasure against all sorts of illegitimate and provocative acts," ‌the Southern Command ​said on Wechat.
 
-### [Central Asia Countries Court Global Powers As Citizens Struggle To Keep Warm](https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html)
-*Radio Free Europe / Liberty* - Dec 29, 17:19 IST (iso: 2026-12-29T11:49:01+00:00)
-<!-- image: https://gdb.rferl.org/9d4002b0-f76b-48c6-f2aa-08df5c400b87_cx0_cy4_cw0_w1200_h630.jpg -->
+### [India should invite Bangladesh’s PM as Republic Day chief guest](https://asiatimes.com/2026/12/india-should-invite-bangladeshs-pm-as-republic-day-chief-guest/)
+*Asia Times* - Dec 29, 13:01 IST (iso: 2026-12-29T07:31:51+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/07/Bangladesh-Tarique-Rahman.jpg -->
 
-Central Asian leaders are pitching their nations to global powers as key energy and trade hubs. They emphasize their role in AI and critical minerals. Meanwhile, millions of citizens face winter blackouts and soaring utility bills. Fuel stations have shuttered across the region. As 2026 draws to a close, Central Asian leaders are courting global powers, pitching their nations as vital energy suppliers, trade hubs, and centers for AI and critical minerals.
+India should invite Bangladesh's prime minister as the Republic Day chief guest. The neighbor has been absent from the list for over five decades. A recent border incident involving Sheikh Hasina created a diplomatic rift. Inviting Dhaka would signal a clear move to mend relations and stabilize the region. India’s Republic Day parade, held every January 26, serves as a high-profile diplomatic showcase.
+
+### [China’s EV lead motors on to electric trucks](https://asiatimes.com/2026/12/full-charge-ahead-chinas-ev-lead-motors-on-to-electric-trucks/)
+*Asia Times* - Dec 29, 10:26 IST (iso: 2026-12-29T04:56:29+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/China-Electric-Trucks.jpg -->
+
+Australia imports nearly 90 percent of its diesel, exposing its economy to fuel price shocks. With 80 percent of freight moving by road, diesel dependence is critical. Chinese electric trucks offer a potential alternative to reduce this vulnerability. The shift could stabilize supply chains and lower operational costs for logistics firms. Almost 80% of Australia’s general freight travels by road, carrying everything from supermarket groceries to construction materials.
+
+### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
+*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
+<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
+
+A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
+
+### [Australia’s Evolving Strategic Personality](https://www.crisisgroup.org/rpt/asia-pacific/australia-china-united-states/361-australias-evolving-strategic-personality)
+*International Crisis Group* - Dec 22, 22:06 IST (iso: 2026-12-22T16:36:00+00:00)
+<!-- image: https://images.pexels.com/photos/19111414/pexels-photo-19111414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Australia's reliance on US protection is shifting due to China's rise. Canberra is moving beyond geographical isolation and single-alliance dependence. The government is expanding partnerships to enhance national resilience. This strategic adjustment aims to secure stability in a changing regional environment. Australia has long counted on geographical isolation and a “great and powerful friend” – lately, the U. S. – to shield itself from harm.
+
+### [Asia’s Military Modernisation: A Special Series](https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series)
+*International Crisis Group* - Dec 22, 14:15 IST (iso: 2026-12-22T08:45:00+00:00)
+<!-- image: https://images.pexels.com/photos/31866808/pexels-photo-31866808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Indo-Pacific allies are increasing military spending and shifting policy in response to a changing security environment. The series examines how threat perceptions, strategic priorities, and domestic politics drive reforms in the region. These shifts mark a broader adjustment in defense posture among key U. S. partners. The rapidly changing global security environment is raising concerns in Asia, prompting increased military spending and policy shifts from a number of countries in the region.
 
 ---
 
 ## Americas
+
+### [Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge](https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece)
+*The Hindu (International)* - Dec 30, 06:15 IST (iso: 2026-12-30T00:45:40+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/3nn0qx/article71871112.ece/alternates/LANDSCAPE_1200/Trump_76313.jpg -->
+
+Judge J. Paul Oetken ruled that Trump likely violated the Constitution by feeding Truth Social posts to Wall Street first. The decision cited a federal appeals court ruling from four decades ago. That precedent warned against government monopolies over the dissemination of public information in any form, highlighting concerns about selective information access. Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the "evils inherent in allowing government to create a monopoly over the dissemination of public information in any form".
 
 ### [Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes](https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike)
 *The Guardian* - Dec 30, 01:46 IST (iso: 2026-12-29T20:16:21+00:00)
@@ -64,37 +94,13 @@ President Trump stated the United States is not finished with Cuba. The US milit
 
 ---
 
-## Asia-Pacific
+## World
 
-### [India should invite Bangladesh’s PM as Republic Day chief guest](https://asiatimes.com/2026/12/india-should-invite-bangladeshs-pm-as-republic-day-chief-guest/)
-*Asia Times* - Dec 29, 13:01 IST (iso: 2026-12-29T07:31:51+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/07/Bangladesh-Tarique-Rahman.jpg -->
+### [Central Asia Countries Court Global Powers As Citizens Struggle To Keep Warm](https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html)
+*Radio Free Europe / Liberty* - Dec 29, 17:19 IST (iso: 2026-12-29T11:49:01+00:00)
+<!-- image: https://gdb.rferl.org/9d4002b0-f76b-48c6-f2aa-08df5c400b87_cx0_cy4_cw0_w1200_h630.jpg -->
 
-India should invite Bangladesh's prime minister as the Republic Day chief guest. The neighbor has been absent from the list for over five decades. A recent border incident involving Sheikh Hasina created a diplomatic rift. Inviting Dhaka would signal a clear move to mend relations and stabilize the region. India’s Republic Day parade, held every January 26, serves as a high-profile diplomatic showcase.
-
-### [China’s EV lead motors on to electric trucks](https://asiatimes.com/2026/12/full-charge-ahead-chinas-ev-lead-motors-on-to-electric-trucks/)
-*Asia Times* - Dec 29, 10:26 IST (iso: 2026-12-29T04:56:29+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/China-Electric-Trucks.jpg -->
-
-Australia imports nearly 90 percent of its diesel, exposing its economy to fuel price shocks. With 80 percent of freight moving by road, diesel dependence is critical. Chinese electric trucks offer a potential alternative to reduce this vulnerability. The shift could stabilize supply chains and lower operational costs for logistics firms. Almost 80% of Australia’s general freight travels by road, carrying everything from supermarket groceries to construction materials.
-
-### [Rare all-white panda in China makes ‘amazing’ survival into adulthood](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood)
-*The Guardian* - Dec 25, 10:30 IST (iso: 2026-12-25T05:00:46+00:00)
-<!-- image: https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863 -->
-
-A rare all-white giant panda, first spotted in 2019, has reached adulthood. The animal lacks the standard black and white camouflage. Scientists estimate it is nine years old. Its survival challenges previous assumptions about the species' genetic diversity and natural selection pressures in the wild. Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest.
-
-### [Australia’s Evolving Strategic Personality](https://www.crisisgroup.org/rpt/asia-pacific/australia-china-united-states/361-australias-evolving-strategic-personality)
-*International Crisis Group* - Dec 22, 22:06 IST (iso: 2026-12-22T16:36:00+00:00)
-<!-- image: https://images.pexels.com/photos/19111414/pexels-photo-19111414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Australia's reliance on US protection is shifting due to China's rise. Canberra is moving beyond geographical isolation and single-alliance dependence. The government is expanding partnerships to enhance national resilience. This strategic adjustment aims to secure stability in a changing regional environment. Australia has long counted on geographical isolation and a “great and powerful friend” – lately, the U. S. – to shield itself from harm.
-
-### [Asia’s Military Modernisation: A Special Series](https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series)
-*International Crisis Group* - Dec 22, 14:15 IST (iso: 2026-12-22T08:45:00+00:00)
-<!-- image: https://images.pexels.com/photos/31866808/pexels-photo-31866808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Indo-Pacific allies are increasing military spending and shifting policy in response to a changing security environment. The series examines how threat perceptions, strategic priorities, and domestic politics drive reforms in the region. These shifts mark a broader adjustment in defense posture among key U. S. partners. The rapidly changing global security environment is raising concerns in Asia, prompting increased military spending and policy shifts from a number of countries in the region.
+Central Asian leaders are pitching their nations to global powers as key energy and trade hubs. They emphasize their role in AI and critical minerals. Meanwhile, millions of citizens face winter blackouts and soaring utility bills. Fuel stations have shuttered across the region. As 2026 draws to a close, Central Asian leaders are courting global powers, pitching their nations as vital energy suppliers, trade hubs, and centers for AI and critical minerals.
 
 ---
 
