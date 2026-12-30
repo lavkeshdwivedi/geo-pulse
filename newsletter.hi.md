@@ -1,82 +1,126 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 30, 2026 10:15 IST
+**अपडेट:** December 30, 2026 17:54 IST
+
+---
+
+## एशिया-प्रशांत
+
+### [शेख हसीना को सत्ता से बेदखल करने वाली NCP ने भारतीय उच्चायुक्त त्रिवेदी को पर्सन नॉन ग्राटा घोषित](https://www.patrika.com/world-news/nahid-islam-ncp-demands-dinesh-trivedi-persona-non-grata-21370262)
+*Patrika (World)* - Dec 30, 17:44 IST (iso: 2026-12-30T12:14:06+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/High-Endurance-Autonomous-Underwater-Vehicle-11.webp -->
+
+बांग्लादेश संसद में NCP नेता नाहिद इस्लाम ने भारतीय उच्चायुक्त दिनेश त्रिवेदी को पर्सन नॉन ग्राटा घोषित करने की मांग की। उनका आरोप है कि त्रिवेदी देश की संप्रभुता के खिलाफ साजिश में शामिल थे। बांग्लादेश की संसद (जातीय संसद) में विपक्ष के चीफ व्हिप और नेशनल सिटीज़न पार्टी (NCP) के संयोजक नाहिद इस्लाम ने सरकार से बड़ी मांग की है।
+
+### [पाकिस्तान में साइबर हमलों से हिला बैंकिंग सिस्टम! मोबाइल पेमेंट अब भी बंद, स्टेट बैंक बोला- पैसा](https://hindi.news18.com/world/pakistan-pakistan-cyber-attacks-banking-system-mobile-payment-outage-safe-deposits-11095891.html)
+*News18 Hindi (World)* - Dec 30, 16:33 IST (iso: 2026-12-30T11:03:39+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/image-2026-12-f7045b86a9f6723520f3778afff0948c-1200x675-2026-12-e01b2a29991b5bf495ce0584fbda3ef6-1200x800.jpg -->
+
+पाकिस्तान में साइबर हमलों के कारण कई बैंकों ने मोबाइल और ऑनलाइन पेमेंट सेवाएं बंद कर दीं। स्टेट बैंक ऑफ पाकिस्तान ने ग्राहकों को आश्वासन दिया कि उनकी जमा राशि पूरी तरह सुरक्षित है। Pakistan Bank Cyber Attack: पाकिस्तान में साइबर हमलों के चलते डिजिटल बैंकिंग सेवाएं बाधित होने से ग्राहकों में हलचल मच गई. इस बीच स्टेट बैंक ऑफ पाकिस्तान ने ग्राहकों को भरोसा दिलाया है कि उनका पैसा और जमा राशि पूरी तरह सुरक्षित है.
+
+### [बांग्लादेश के गृह मंत्री सलाहुद्दीन अहमद बोले – ‘आवामी लीग की ढाका में मौत, दिल्ली में उसे दफना](https://www.patrika.com/world-news/bangladesh-home-minister-salahuddin-ahmed-attacks-awami-league-sheikh-hasina-21369977)
+*Patrika (World)* - Dec 30, 16:32 IST (iso: 2026-12-30T11:02:31+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/High-Endurance-Autonomous-Underwater-Vehicle-10.webp -->
+
+बांग्लादेश के गृह मंत्री सलाहुद्दीन अहमद ने आवामी लीग पर तीखा हमला किया। उन्होंने कहा कि पार्टी की मौत ढाका में हुई, लेकिन उसे दिल्ली में दफनाया जा रहा है। बांग्लादेश में माहौल गरम है। पूर्व प्रधानमंत्री शेख हसीना ने 28 दिसंबर को देश लौटने की कोशिश की थी। लेकिन वह जशोर जिले की बेनापोल सीमा पार नहीं कर पाईं।
+
+### [समंदर में सिकंदर बनने चला चीन, उड़ेंगे फाइटर जेट से बॉम्बर तक, बरसेंगे शोले, मिशन 2027 देख उड़े](https://hindi.news18.com/world/china-china-about-to-complete-antelope-reef-military-runway-in-2027-tensions-for-us-philippines-vietnam-ws-l-11095447.html)
+*News18 Hindi (World)* - Dec 30, 15:08 IST (iso: 2026-12-30T09:38:08+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/china-sea-2026-12-72a7681368b658260916c2a675968a4a-1200x800.jpg -->
+
+चीन ने दक्षिण चीन सागर के पैरासेल द्वीप समूह में सैन्य उपस्थिति बढ़ाई है। इससे फिलीपींस, वियतनाम और अमेरिका की चिंता बढ़ी है। दक्षिण चीन सागर में ड्रैगन की अंगड़ाई देखकर अमेरिका भी हैरान है. अपनी सैन्य ताकत बढ़ाने के लिए चीन ने इस बार जो किया है, वो फिलीपींस-वियतनाम से लेकर अमेरिका तक के होश उड़ाने वाला है. इससे पैरासेल द्वीप समूह में उसकी सैन्य मौजूदगी और मजबूत होगी और चिंता बढ़ेगी फिलिपींस, वियतनाम और अमेरिका की.
+
+### [भारत के 'हेट क्लब' में मालदीव की एंट्री, राष्ट्रपति मोइज्जू दिखा रहे तेवर, पाकिस्तान-बांग्लादेश का](https://hindi.news18.com/world/south-asia-maldives-controversy-with-india-joining-hands-with-pakistan-bangladesh-against-us-ws-l-11095427.html)
+*News18 Hindi (World)* - Dec 30, 13:44 IST (iso: 2026-12-30T08:14:42+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/10/maldives-2-2026-10-55ae06845013a7caca7786a0091c218d-1200x800.jpg -->
+
+मालदीव के राष्ट्रपति मोइज्जू के भारत विरोधी रुख से क्षेत्रीय समीकरण बदल रहे हैं। पाकिस्तान और बांग्लादेश के साथ नया गठजोड़ बनने की संभावना है। Maldives Against India: दक्षिण एशिया में कूटनीतिक समीकरण बदलते हुए नजर आ रहे हैं. साल 2024 तक भारत का दोस्त रहा बांग्लादेश सत्ता परिवर्तन के साथ ही बदल गया. इसके बाद एक और मुस्लिम देश अब इसी की तरह भारत के हेट क्लब में शामिल होता हुआ दिख रहा है.
+
+### [भारत के चारों ओर चक्रव्यूह रच रहा चीन, पाकिस्तान से बांग्लादेश तक बनाए मिलिट्री बेस, किसने पकड़ी](https://hindi.news18.com/world/china-china-plans-setting-up-bases-in-indian-backyard-plans-warned-pentagon-report-ws-l-11095052.html)
+*News18 Hindi (World)* - Dec 30, 11:51 IST (iso: 2026-12-30T06:21:26+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/modi-xi-jinoing-meeting-china-pakistan-boundary-commission-shaksgam-valley-india-analysis-2026-09-bf448665d932044276503f5434f96c4d-1200x800.jpg -->
+
+अमेरिकी रक्षा विभाग की रिपोर्ट के अनुसार चीन भारत को घेरने की रणनीति अपना रहा है। पाकिस्तान से बांग्लादेश तक विभिन्न देशों में चीन अपने सैन्य अड्डे स्थापित कर रहा है। इससे भारत की रक्षा स्थिति पर प्रभाव पड़ने का अनुमान है। China Plans to Incircle India: अमेरिका के रक्षा विभाग की एक रिपोर्ट ने भारत की चिंता बढ़ा दी है.
+
+### [श्रीलंकाई नौ सेना ने 10 भारतीय मछुआरों को पकड़ा, परिजनों ने की रिहाई की मांग; दिसंबर में हो चुकी है](https://hindi.news18.com/world/south-asia-sri-lankan-navy-arrests-10-indian-fishermen-families-demand-release-december-67-arrests-11094788.html)
+*News18 Hindi (World)* - Dec 30, 10:40 IST (iso: 2026-12-30T05:10:31+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Untitled-design-36-2025-10-ad33fcfaac29cc588eda2f995c572ce2-16x9-2026-12-e544992152684fef33b5adbf825e83a5-1200x800.jpg -->
+
+श्रीलंकाई नौसेना ने अंतर्राष्ट्रीय समुद्री सीमा पार कर मछली पकड़ते हुए 10 भारतीय मछुआरों को गिरफ्तार किया है। उनकी नाव भी जब्त कर ली गई है। दिसंबर में अब तक 67 भारतीय मछुआरों की गिरफ्तारी हो चुकी है। श्रीलंकाई नौसेना ने IMBL पार कर उसके जलक्षेत्र में मछली पकड़ने के आरोप में 10 भारतीय मछुआरों को पकड़ा है. उनकी नाव भी जब्त की गई है.
+
+### [अल नीनों का कहर, बोलीविया में आसमानी आफत ने ली 20 की जान, इक्वाडोर में मरने वालों का आंकड़ा 111 पार](https://hindi.news18.com/world/rest-of-world-al-nino-impact-heavy-rains-20-died-in-bolivia-111-killed-in-equador-ws-l-11094909.html)
+*News18 Hindi (World)* - Dec 30, 10:27 IST (iso: 2026-12-30T04:57:35+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Heavy-Rain-Alert-IMD-2026-12-2ab5becd508196590104397b17ed691e-1200x800.jpg -->
+
+अल नीनो के प्रभाव से बोलीविया और इक्वाडोर में भारी बारिश और बर्फीले तूफानों ने भारी जानमाल का नुकसान पहुंचाया है। बोलीविया में 20 और इक्वाडोर में 111 से अधिक लोगों की मौत हो गई है। यह मौसमी आपदा क्षेत्र में बड़ी तबाही मचा रही है। Bolivia-Equador Heavy Rains: अब तक अल नीनो की अवधारणा को लेकर बातें होती रही हैं लेकिन अब इसका असर भी दिखाई दे रहा है.
+
+### [फिदेल कास्रो की बेटी बोलीं- आजादी की आस जगी, चीन ने यूएन में जताई चिंता; किसने क्या कहा?](https://www.amarujala.com/world/us-strike-cuba-trump-vs-prez-d-az-canel-unsc-china-india-and-others-react-on-crisis-fidel-castro-daughter-news-2026-12-30)
+*Amar Ujala World* - Dec 30, 10:15 IST (iso: 2026-12-30T04:45:00+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/kayab-para-amaraka-ka-hamal_45b62556b8b258f7b2228c612b3d1c48.gif?w=1200&dpr=1.0 -->
+
+फिदेल कास्रो की बेटी ने क्यूबा में आजादी की आशा जगने का दावा किया है। चीन ने संयुक्त राष्ट्र में इस संकट पर चिंता व्यक्त की है। दोनों पक्षों के बयानों से क्यूबा की राजनीतिक स्थिति पर नया बहस शुरू हो गई है। क्यूबा संकट: फिदेल कास्रो की बेटी बोलीं- आजादी की आस जगी, चीन ने यूएन में जताई चिंता; किसने क्या कहा?
+
+### [ताइवान पर कब्जे की तैयारी में चीन? अरुणाचल पर भी दावा, भारत-पाकिस्तान को लेकर कही ये बात](https://www.amarujala.com/world/pentagon-report-2026-china-s-military-expansion-taiwan-threat-and-arunachal-claims-raise-us-concerns-2026-12-30)
+*Amar Ujala World* - Dec 30, 10:02 IST (iso: 2026-12-30T04:32:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/patagana-raparata-2026_75737dd03c1517b2d83f3e831da88b0b.jpeg?w=1200&dpr=1.0 -->
+
+पेंटागन की रिपोर्ट में चीन की सैन्य विस्तार की चिंता जताई गई है। ताइवान पर कब्जे की तैयारी और अरुणाचल पर दावे अमेरिका को परेशान कर रहे हैं। पेंटागन रिपोर्ट: ताइवान पर कब्जे की तैयारी में चीन? अरुणाचल पर भी दावा, भारत-पाकिस्तान को लेकर कही ये बात।
+
+### [भारतीय अंतरिक्ष यात्री अन‍िल मेनन साथी संग स्‍पेस में बदल दी कूलिंग पंप, NASA ने कहा- बेहतरीन](https://hindi.news18.com/world/america-two-astronauts-replace-cooling-pump-during-spacewalk-at-international-space-station-nasa-applauses-ws-l-11094555.html)
+*News18 Hindi (World)* - Dec 30, 08:48 IST (iso: 2026-12-30T03:18:04+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/NASA-News-1-2026-12-922c45ed4fde170ab990ba41ce0d308d-1200x800.jpg -->
+
+अंतरिक्ष यात्री अनिल मेनन ने इंटरनेशनल स्पेस स्टेशन पर स्पेसवॉक के दौरान खराब कूलिंग पंप बदला। नासा प्रशासक जेरेड इसाकमैन ने इस कार्य की सराहना की। स्टेशन पर मौजूद सात सदस्यीय दल पूरी तरह सुरक्षित है। भारतीय अंतर‍िक्ष यात्री अन‍िल मेनन संग एक अन्‍य यात्री ने इंटरनेशनल स्पेस स्टेशन पर स्पेस वॉक कर खराब कूलिंग पंप को सफलतापूर्वक बदल दिया है.
+
+### [शेख हसीना की वापसी पर भारत-बांग्लादेश के रिश्ते नर्म-गर्म, प्रत्यर्पण को राजी नहीं भारत, तारिक](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-live-update-india-bangladesh-relation-extradition-demand-ws-l-11094635.html)
+*News18 Hindi (World)* - Dec 30, 08:45 IST (iso: 2026-12-30T03:15:09+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-19-2026-12-55f3e856f797cfa6241250b39a5bbb4d-1200x800.jpg -->
+
+शेख हसीना की वापसी के बाद भारत और बांग्लादेश के बीच तनाव बढ़ा है। तारिक सरकार भारत से हसीना का प्रत्यर्पण मांग रही है। भारत का कहना है कि उन्हें अपने ही देश में प्रवेश क्यों नहीं दिया जा रहा है। Sheikh Hasina Bangladesh Return: बांग्लादेश की पूर्व पीएम शेख हसीना की उनके वतन वापसी को लेकर जो बवाल चल रहा है, उसे लेकर भारत-बांग्लादेश के बीच रिश्ते तनाव से भरे हुए हैं.
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [9/11 से प्रेरित था Flydubai का को-पायलट? आतंकी साजिश के आरोप में अब चलेगा मुकदमा](https://www.patrika.com/world-news/flydubai-co-pilot-terrorism-trial-uae-hijacking-case-21370019)
+*Patrika (World)* - Dec 30, 17:32 IST (iso: 2026-12-30T12:02:06+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/flydubai-hijacking-case.webp -->
+
+UAE अटॉर्नी जनरल ने फ्लाइट हाईजैकिंग के आरोपी ओमानी को-पायलट हमाम अल-हम्मामी का मामला अदालत भेज दिया। जांच पूरी होने के बाद अब उनके खिलाफ आपराधिक मुकदमा चलेगा। Flydubai Hijacking Case: दुबई से तेल अवीव जा रही flydubai की फ्लाइट को हाईजैक करने के आरोपी को-पायलट पर अब आपराधिक मुकदमा चलेगा। UAE के अटॉर्नी जनरल डॉ. हमद सैफ़ अल शम्सी ने जांच पूरी होने के बाद ओमान के 29 वर्षीय फर्स्ट ऑफिसर हमाम अल-हम्मामी का मामला अदालत भेज दिया है।
+
+### [तुर्किये ने अमेरिका से डील के लिए छोड़ दिया रूस का S-400 सिस्टम, क्या अब अमेरिका देगा F-35 लड़ाकू](https://www.patrika.com/world-news/turkey-removes-russian-s400-missile-system-for-us-f35-fighter-jet-programme-21369722)
+*Patrika (World)* - Dec 30, 16:10 IST (iso: 2026-12-30T10:40:53+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Turkey-US-Deal.webp -->
+
+तुर्किये ने अमेरिका के साथ संबंध सुधार के लिए रूसी S-400 प्रणाली को हटा दिया। इस कदम से 2019 में बाहर किए गए F-35 कार्यक्रम में वापसी का रास्ता खुल सकता है। Turkey US Defence Deal: तुर्किये ने रूस से खरीदे गए S-400 एयर डिफेंस सिस्टम को अपने देश से हटा दिया है। तुर्किये ने यह कदम अमेरिका के साथ चल रहे अपने विवाद को खत्म करने के लिए उठाया है।
+
+### [ट्रंप के घर पर हमला करने के लिए ईरान ने क्यूबा को दिए थे ड्रोन, जानकारी होने के बावजूद शांत क्यों](https://www.patrika.com/world-news/iran-gave-drones-to-cuba-trump-mar-a-lago-attack-21368892)
+*Patrika (World)* - Dec 30, 12:31 IST (iso: 2026-12-30T07:01:26+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/trumpcubaattack.webp -->
+
+खुफिया रिपोर्ट के अनुसार ईरान ने क्यूबा को अमेरिका पर हमले के लिए ड्रोन दिए थे। इजराइल ने 2025 में ट्रंप को इसकी चेतावनी दी थी। अमेरिका और क्यूबा के बीच बढ़े तनाव के बाद एक नई खुफिया रिपोर्ट सामने आई है। जिसने कई सवाल खड़े कर दिए हैं। रिपोर्ट में दावा किया गया है कि इजराइल ने अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप को साल 2025 में ही चेतावनी दी थी कि ईरान ने क्यूबा को ऐसे ड्रोन दिए हैं, जिनसे अमेरिका की जमीन पर हमला किया जा सकता है।
+
+### [क्यूबा हमले का 'मोसाद' लिंक आया सामने, ईरान से ले रहा था ड्रोन, सालभर इंतजार के बाद ट्रंप ने लिया](https://hindi.news18.com/world/america-israeli-intelligence-informs-donald-trump-about-iran-drone-supply-to-cuba-ws-l-11094827.html)
+*News18 Hindi (World)* - Dec 30, 09:55 IST (iso: 2026-12-30T04:25:24+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/05/trump-netanyahu-2026-05-7ecd9fb3b7936e39f7fa0db309a56c04-1200x800.jpg -->
+
+क्यूबा पर हमले में इजरायल की भूमिका सामने आई है। इजरायल ने अमेरिका को बताया कि क्यूबा को ईरान से ड्रोन मिल रहे हैं। Cuba Attack Israel-Iran connection: अमेरिका-क्यूबा के बीच चल रहे तनाव की नींव दरअसल साल 2025 में ही पड़ चुकी थी. यहां भी मास्टरमाइंड था इजरायल, जिसने अमेरिका को जानकारी दी थी कि क्यूबा को जो ड्रोन मिल रहे हैं, वो ईरान से जा रहे हैं.
+
+### [थाईलैंड में फंसे ईरानी गार्ड और परिवार: ट्रंप प्रशासन ने कसा शिकंजा, अचानक थम गईं उड़ानें; कितने](https://www.amarujala.com/world/us-treasury-secretary-claims-irgc-members-stranded-in-thailands-phuket-2026-12-30)
+*Amar Ujala World* - Dec 30, 09:08 IST (iso: 2026-12-30T03:38:18+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/thaiilda-ma-fasa-iirana-garada-oura-paravara_c03d5e2fda1243a32038105077fa7e00.jpeg?w=1200&dpr=1.0 -->
+
+अमेरिकी वित्त मंत्री ने दावा किया कि ईरानी गार्ड थाईलैंड में फंसे हैं। ट्रंप प्रशासन ने उड़ानें रोक दीं। फंसे लोगों की संख्या अभी स्पष्ट नहीं है। थाईलैंड में फंसे ईरानी गार्ड और परिवार: ट्रंप प्रशासन ने कसा शिकंजा, अचानक थम गईं उड़ानें; कितने।
 
 ---
 
 ## दुनिया
 
-### [हूबहू इंसानों जैसी दिखती है ये AI रोबोट: गाने से पियानो बजाने तक में माहिर, नोरा का अंदाज देख दंग](https://www.amarujala.com/technology/tech-diary/meet-nora-agibot-s-ai-idol-that-can-sing-dance-remember-your-conversations-2026-12-30)
-*Amar Ujala National* - Dec 30, 10:08 IST (iso: 2026-12-30T04:38:53+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/hayamanaida-rabta-nara_23631d05185e45a18cfe7c929e62dfe9.jpeg -->
+### [48 घंटों में धरती तक पहुंचेगा 'सूरज का तूफान', NASA ने जारी किया अलर्ट, बदल जाएगा आसमान का नजारा](https://hindi.news18.com/world/america-nasa-solar-storm-alert-giant-cme-from-canyon-of-fire-set-to-hit-earth-on-new-year-day-2027-triggering-auroras-11095717.html)
+*News18 Hindi (World)* - Dec 30, 16:53 IST (iso: 2026-12-30T11:23:38+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Solar-Strom-To-Touch-Earth-2026-12-77df90655192732dd72702c92fd460a1-1200x800.jpg -->
 
-AgiBot ने नोरा नाम का एआई रोबोट पेश किया है। इसमें 40 से ज्यादा कृत्रिम चेहरे की मांसपेशियां हैं। यह गाने, नाचने और पियानो बजाने में सक्षम है। AgiBot ने पेश किया एआई आइडल नाेरा। डांस से लेकर सिंगिंग और पियानो भी बजा सकती है नाेरा। हूबहू इंसानों जैसी दिखती है ये AI रोबोट: गाने से पियानो बजाने तक में माहिर, नोरा का अंदाज देख दंग।
-
-### [नए साल में मानसिक शांति के लिए मेडिटेशन की शुरुआत कैसे करें?](https://www.amarujala.com/photo-gallery/lifestyle/yoga-and-health/new-year-2027-how-to-start-meditation-for-beginners-simple-steps-for-mental-peace-and-stress-relief-2026-12-18)
-*Amar Ujala National* - Dec 30, 09:59 IST (iso: 2026-12-30T04:29:18+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/18/how-to-start-meditation_8a371ebc9fee06fbddb946f68afeae9d.jpeg?w=1200&dpr=1.0 -->
-
-शुरुआती लोगों के लिए मेडिटेशन शुरू करने के तरीके का वर्णन किया गया है। इससे नए साल में मानसिक शांति प्राप्त करने में मदद मिलेगी। How to Start Meditation for Beginners: अगर आप नये साल में मानसिक शांति के लिए मेडिटेशन की शुरुआत करना चाहते हैं तो ये लेख आपके काम का है। यहां हम आपको मेडिटेशन करने का सही तरीका बताएंगे।
-
-### [आईफोन और आईपैड यूजर्स के लिए सरकार की चेतावनी: हैकर्स चुरा सकते हैं आपकी निजी जानकारी, तुरंत करें](https://www.amarujala.com/technology/tech-diary/apple-iphone-ipad-mac-apple-watch-security-warning-cert-in-software-update-cyber-attack-2026-12-30)
-*Amar Ujala National* - Dec 30, 09:52 IST (iso: 2026-12-30T04:22:30+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/apple-cyber-attack-warning_9fa9b95e6a18635564b5435fe772ca3b.jpeg -->
-
-सरकार ने आईफोन और आईपैड उपयोगकर्ताओं को चेतावनी दी है। हैकर्स निजी जानकारी चुरा सकते हैं। तुरंत सॉफ्टवेयर अपडेट करना ज़रूरी है। आईफोन और आईपैड यूजर्स के लिए सरकार की चेतावनी: हैकर्स चुरा सकते हैं आपकी निजी जानकारी, तुरंत करें।
-
-### [छत्तीसगढ़ पीसीएस परीक्षा का नोटिफिकेशन जारी: डिप्टी कलेक्टर समेत 143 पदों पर भर्ती, चार जनवरी से](https://www.amarujala.com/jobs/cgpsc-state-service-exam-2026-notification-out-for-143-vacancies-applications-begin-january-4-2026-12-30)
-*Amar Ujala National* - Dec 30, 09:52 IST (iso: 2026-12-30T04:22:28+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/cgpsc-bharata-2026_65ff6a1a7308126f361a32a600784d0f.jpeg?w=1200&dpr=1.0 -->
-
-छत्तीसगढ़ लोक सेवा आयोग ने राज्य सेवा परीक्षा 2026 का नोटिफिकेशन जारी किया है। इसमें डिप्टी कलेक्टर और नायब तहसीलदार समेत 143 पदों की भर्ती होगी। आवेदन प्रक्रिया चार जनवरी से शुरू होगी। छत्तीसगढ़ लोक सेवा आयोग ने राज्य सेवा परीक्षा 2026 का नोटिफिकेशन जारी कर दिया है। इस भर्ती के तहत डिप्टी कलेक्टर, नायब तहसीलदार और राज्य वित्त सेवा अधिकारी समेत 143 पदों को भरा जाएगा।
-
-### [कौन है पीएम विश्वकर्मा योजना के लिए पात्र और कौन अपात्र? यहां देखें लिस्ट](https://www.amarujala.com/photo-gallery/utility/who-is-eligible-for-pm-vishwakarma-yojana-ka-labh-kise-mil-sakta-hai-aur-kise-nahi-2026-12-30)
-*Amar Ujala National* - Dec 30, 09:40 IST (iso: 2026-12-30T04:10:31+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/09/14/pm-vishwakarma-yojana-new_682551673c053204bfedb041c7859ffd.jpeg?w=1200&dpr=1.0 -->
-
-प्रधानमंत्री विश्वकर्मा योजना के लिए 18 पारंपरिक व्यापारों से जुड़े व्यक्ति पात्र हैं। योजना के तहत विभिन्न आर्थिक लाभ दिए जाते हैं। पात्रता की शर्तें इन विशिष्ट श्रेणियों तक सीमित हैं। पीएम विश्वकर्मा योजना के तहत कई तरह के आर्थिक लाभ दिए जाते हैं इस योजना के लिए 18 पारंपरिक व्यापारों से जुड़े लोग ही पात्र माने जाते हैं। कौन है पीएम विश्वकर्मा योजना के लिए पात्र और कौन अपात्र?
-
-### [सर्दियों में बच्चे बार-बार पड़ रहे हैं बीमार? माता-पिता इन बातों पर दें खास ध्यान](https://www.amarujala.com/photo-gallery/lifestyle/fitness/how-to-keep-children-healthy-during-winter-immunity-kaise-badhaye-know-in-hindi-2026-12-29)
-*Amar Ujala National* - Dec 30, 09:40 IST (iso: 2026-12-30T04:10:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/children-winter_e363f2a4790b271136ba05765a549ac0.jpeg?w=1200&dpr=1.0 -->
-
-सर्दियों में बच्चों को सर्दी, खांसी और फ्लू जैसी बीमारियां जल्दी होती हैं। केवल गर्म कपड़े पहनाना पर्याप्त नहीं है। सही खानपान, साफ-सफाई और नियमित दिनचर्या को ध्यान में रखना जरूरी है। सर्दियों में बच्चों को सर्दी, खांसी, बुखार और फ्लू जैसे संक्रमण जल्दी परेशान कर सकते हैं। ऐसे में सिर्फ गर्म कपड़े पहनाना काफी नहीं है। खानपान, साफ-सफाई और दिनचर्या की कुछ आदतें भी जरूरी हैं।
-
-### [सेंसेक्स 584 अंक चढ़ा, निफ्टी 25400 के पार; इंडिगो-इंफोसिस में 2% तक की तेजी](https://www.amarujala.com/business/bazaar/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-opening-sensex-nifty-share-market-news-2026-12-30)
-*Amar Ujala Breaking* - Dec 30, 09:38 IST (iso: 2026-12-30T04:08:32+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/sensex-opening-bell_39ab0bbc33003aea4c02e7987fde1b6f.gif?w=1200&dpr=1.0 -->
-
-30 दिसंबर को सेंसेक्स 584 अंक चढ़कर 82,766 पर बंद हुआ। निफ्टी 25,443 के स्तर के पार पहुंच गया। इंडिगो और इंफोसिस के शेयरों में दो प्रतिशत तक की तेजी दर्ज की गई। 30 दिसंबर को शेयर बाजार की मजबूत शुरुआत: सेंसेक्स 584 अंक चढ़कर 82,766 पर और निफ्टी 25,443 के पार पहुंचा। इंडिगो और इंफोसिस में 2% तक तेजी।
-
-### [खुद फैसले लेंगे स्मार्ट एजेंट्स, स्क्रीन से बाहर निकलेगा एआई: 2027 में कैसी होगी टेक्नोलॉजी की](https://www.amarujala.com/technology/tech-diary/ai-trends-2027-agentic-ai-smart-agents-ai-security-multimodal-ai-humanoid-robots-future-technology-2026-12-28)
-*Amar Ujala National* - Dec 30, 09:31 IST (iso: 2026-12-30T04:01:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/ai-in-2027_3b151445b7d5883972c73d6539897114.jpeg -->
-
-2027 तक एजेंटिक एआई और स्मार्ट एजेंट्स का प्रभाव बढ़ेगा। ये प्रणालियां स्वतंत्र रूप से निर्णय ले सकेंगी। मल्टीमोडल एआई और ह्यूमनॉइड रोबोट्स तकनीकी परिदृश्य को बदल देंगे। खुद फैसले लेंगे स्मार्ट एजेंट्स, स्क्रीन से बाहर निकलेगा एआई: 2027 में कैसी होगी टेक्नोलॉजी की।
-
-### [स्कूटी से कॉन्सर्ट पहुंचे अरिजीत सिंह, गोवा के ट्रैफिक में फंसे थे गायक, यूजर बोले- आप कमाल हैं](https://www.amarujala.com/entertainment/bollywood/singer-arijit-singh-rides-scooty-through-goa-traffic-to-reach-concert-video-viral-users-praise-him-2026-12-30)
-*Amar Ujala National* - Dec 30, 09:29 IST (iso: 2026-12-30T03:59:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/tarafaka-ma-arajata-saha_96783f8991eec5a2201bfede6a3724b8.jpeg?w=1200&dpr=1.0 -->
-
-अरिजीत सिंह गोवा में ट्रैफिक जाम में फंस गए थे। उन्होंने स्कूटी से कॉन्सर्ट स्थल तक पहुंचा। फैंस ने इस कदम की सराहना की। अरिजीत सिंह ने अपने एक कारनामे से अपने फैंस को हैरान कर दिया है। गोवा में अपने कॉन्सर्ट से पहले वह ट्रैफिक में फंस गए थे। स्कूटी से कॉन्सर्ट पहुंचे अरिजीत सिंह, गोवा के ट्रैफिक में फंसे थे गायक, यूजर बोले- आप कमाल हैं।
-
-### [साल के अंत में गूगल का बड़ा तोहफा: अब पेमेंट हुआ और आसान व कारों में पासकी से होगा साइन-इन, जानें](https://www.amarujala.com/technology/tech-diary/google-play-update-makes-storage-upgrades-easier-adds-passkey-sign-in-cars-2026-12-30)
-*Amar Ujala National* - Dec 30, 09:16 IST (iso: 2026-12-30T03:46:27+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/gagal-pal-apadata-thasabra-2026_8cdafad49d2293ec1c6b4ff8f2940713.jpeg -->
-
-गूगल ने नोटिफिकेशन से खरीदारी की सुविधा जोड़ी। प्ले स्टोर पर सब्सक्रिप्शन ऑफर और प्रमोशनल रिबन दिखेंगे। वॉलेट के बग भी ठीक किए गए। नोटिफिकेशन से खरीद सकेंगे गूगल वन स्टोरेज। प्ले स्टोर पर दिखेंगे सब्सक्रिप्शन ऑफर। एप डिटेल पेज पर दिखेंगे प्रमोशनल रिबन। गूगल वॉलेट के बग भी हुए ठीक। साल के अंत में गूगल का बड़ा तोहफा: अब पेमेंट हुआ और आसान व कारों में पासकी से होगा साइन-इन, जानें।
-
-### ['फायर-फायर, बचकर न जाए, मुझे गोली लग गई', रात में चिल्लाता था युवक; अब फ्री फायर टास्क हारने पर दी](https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-28-year-old-dies-by-suicide-after-losing-free-fire-game-task-police-investigate-2026-12-30)
-*Amar Ujala Breaking* - Dec 30, 08:42 IST (iso: 2026-12-30T03:12:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/kanpur-suicide_c6e2e849b2923e51eb4e365efeff81b3.jpeg?w=1200&dpr=1.0 -->
-
-कानपुर के कल्याणपुर में अजय कमल ने फ्री फायर गेम हारने पर आत्महत्या कर ली। 28 वर्षीय युवक ने सोमवार देर रात रिवॉल्वर से सीने में गोली मारी। घटना स्थल पर मौजूद लोगों ने तुरंत पुलिस को सूचना दी। ऑनलाइन गेम फ्री फायर का टास्क हारने के बाद कानपुर जिले के कल्याणपुर के कश्यपनगर निवासी अजय कमल (28) ने सोमवार देररात रिवॉल्वर से सीने में गोली मारकर आत्महत्या कर ली।
-
-### [200 करोड़ के आंकड़े से कितनी दूर 'किंग'? जानें 'एवेंजर्स डूम्सडे' की कुल कमाई](https://www.amarujala.com/photo-gallery/entertainment/bollywood/king-box-office-collection-day-6-know-total-earning-of-avengers-doomsday-2026-12-30)
-*Amar Ujala Breaking* - Dec 30, 08:16 IST (iso: 2026-12-30T02:46:43+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/bkasa-oifasa-kalkashana_f79c4dd420eb5e480452402dbefce933.jpeg?w=1200&dpr=1.0 -->
-
-'एवेंजर्स डूम्सडे' ने बॉक्स ऑफिस पर अच्छा प्रदर्शन किया है। फिल्म की कुल कमाई के आंकड़े 200 करोड़ के नजदीक पहुंचे हैं। यह साल के अंत में 'किंग' के बाद दूसरी बड़ी कमाई है। साल के आखिर में बॉक्स ऑफिस पर 'किंग' का राज है। 'एवेंजर्स डूम्सडे' भी सिनेमाघरों में अच्छा प्रदर्शन कर रही है। 200 करोड़ के आंकड़े से कितनी दूर 'किंग'?
+नासा ने 29 दिसंबर को सूरज से निकले सौर तूफान का अलर्ट जारी किया। यह तूफान 1 जनवरी 2027 को धरती के पास से गुजरेगा, जिससे चुंबकीय क्षेत्र में हल्की हलचल हो सकती है। 29 दिसंबर को सूरज पर एक बड़ी हलचल हुई थी. वहां एक 'मैग्नेटिक फिलामेंट' टूटने से 'आग की घाटी' यानी कैनयन ऑफ फायर बन गई. इसके बाद एक बड़ा सौर तूफान अंतरिक्ष में निकला है.
 
 ### [96 साल से जारी अनोखी प्रक्रिया: पानी से 230 अरब गुना गाढ़े पिच पर वैज्ञानिकों की नजर; 10वीं बूंद का](https://www.amarujala.com/world/the-world-s-longest-lab-experiment-96-year-old-pitch-drop-test-awaits-its-10th-drop-2026-12-30)
 *Amar Ujala World* - Dec 30, 08:09 IST (iso: 2026-12-30T02:39:19+00:00)
@@ -92,70 +136,26 @@ AgiBot ने नोरा नाम का एआई रोबोट पेश 
 
 ---
 
-## एशिया-प्रशांत
-
-### [ताइवान पर कब्जे की तैयारी में चीन? अरुणाचल पर भी दावा, भारत-पाकिस्तान को लेकर कही ये बात](https://www.amarujala.com/world/pentagon-report-2026-china-s-military-expansion-taiwan-threat-and-arunachal-claims-raise-us-concerns-2026-12-30)
-*Amar Ujala World* - Dec 30, 10:02 IST (iso: 2026-12-30T04:32:44+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/patagana-raparata-2026_97192e4175dc0b9da2d44c31e3872eee.jpeg?w=1200&dpr=1.0 -->
-
-पेंटागन की रिपोर्ट में चीन की सैन्य विस्तार की चिंता जताई गई है। ताइवान पर कब्जे की तैयारी और अरुणाचल पर दावे अमेरिका को परेशान कर रहे हैं। पेंटागन रिपोर्ट: ताइवान पर कब्जे की तैयारी में चीन? अरुणाचल पर भी दावा, भारत-पाकिस्तान को लेकर कही ये बात।
-
-### [करियर के अंत में दिग्गज ऑलराउंडर को किस बात ने पहुंचाई थी ठेस? संन्यास के कई साल बाद किया खुलासा](https://www.amarujala.com/cricket/yuvraj-singh-reveals-lack-of-clarity-hurt-him-most-towards-the-end-of-his-cricket-career-2026-12-30)
-*Amar Ujala Breaking* - Dec 30, 08:57 IST (iso: 2026-12-30T03:27:36+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/yuvraj-singh-indian-cricket-yuvraj-singh-retirement-breakfast-with-champions-2011-world-cup-2_53f74c8ca6c6bd8fa23a066f176740bd.jpeg?w=1200&dpr=1.0 -->
-
-युवराज सिंह ने संन्यास से पहले टीम में भविष्य की स्पष्टता न मिलने का दर्द बताया। उन्होंने खिलाड़ियों के साथ बेहतर संवाद की जरूरत पर जोर दिया। दो विश्व कप में भारत की जीत के नायक रहे युवराज सिंह ने अपने करियर के अंत से जुड़ा दर्द बयां किया है। उन्होंने बताया कि संन्यास से पहले उन्हें टीम में अपने भविष्य को लेकर स्पष्टता नहीं मिली थी।
-
-### [भारतीय अंतरिक्ष यात्री अन‍िल मेनन साथी संग स्‍पेस में बदल दी कूलिंग पंप, NASA ने कहा- बेहतरीन](https://hindi.news18.com/world/america-two-astronauts-replace-cooling-pump-during-spacewalk-at-international-space-station-nasa-applauses-ws-l-11094555.html)
-*News18 Hindi (World)* - Dec 30, 08:48 IST (iso: 2026-12-30T03:18:04+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/NASA-News-1-2026-12-922c45ed4fde170ab990ba41ce0d308d-1200x800.jpg -->
-
-अंतरिक्ष यात्री अनिल मेनन ने इंटरनेशनल स्पेस स्टेशन पर स्पेसवॉक के दौरान खराब कूलिंग पंप बदला। नासा प्रशासक जेरेड इसाकमैन ने इस कार्य की सराहना की। स्टेशन पर मौजूद सात सदस्यीय दल पूरी तरह सुरक्षित है। भारतीय अंतर‍िक्ष यात्री अन‍िल मेनन संग एक अन्‍य यात्री ने इंटरनेशनल स्पेस स्टेशन पर स्पेस वॉक कर खराब कूलिंग पंप को सफलतापूर्वक बदल दिया है.
-
-### [शेख हसीना की वापसी पर भारत-बांग्लादेश के रिश्ते नर्म-गर्म, प्रत्यर्पण को राजी नहीं भारत, तारिक](https://hindi.news18.com/world/south-asia-sheikh-hasina-bangladesh-return-live-update-india-bangladesh-relation-extradition-demand-ws-l-11094635.html)
-*News18 Hindi (World)* - Dec 30, 08:45 IST (iso: 2026-12-30T03:15:09+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/sheikh-hasina-19-2026-12-55f3e856f797cfa6241250b39a5bbb4d-1200x800.jpg -->
-
-शेख हसीना की वापसी के बाद भारत और बांग्लादेश के बीच तनाव बढ़ा है। तारिक सरकार भारत से हसीना का प्रत्यर्पण मांग रही है। भारत का कहना है कि उन्हें अपने ही देश में प्रवेश क्यों नहीं दिया जा रहा है। Sheikh Hasina Bangladesh Return: बांग्लादेश की पूर्व पीएम शेख हसीना की उनके वतन वापसी को लेकर जो बवाल चल रहा है, उसे लेकर भारत-बांग्लादेश के बीच रिश्ते तनाव से भरे हुए हैं.
-
-### [दिल्ली-मुंबई एक्सप्रेस-वे पर खौफनाक हादसा, कंटेनर में फंसी पिकअप को 1 किमी घसीटा, 3 मजदूर जिंदा जले](https://www.amarujala.com/rajasthan/alwar-three-workers-burn-alive-after-pickup-truck-gets-dragged-by-container-on-delhi-mumbai-expressway-2026-12-30)
-*Amar Ujala Breaking* - Dec 30, 08:36 IST (iso: 2026-12-30T03:06:56+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/rajasathana_72973e689551b12d7013b6a3d549b11e.jpeg?w=1200&dpr=1.0 -->
-
-दिल्ली-मुंबई एक्सप्रेसवे पर कंटेनर और पिकअप की टक्कर में तीन मजदूरों की मौत हो गई। पिकअप कंटेनर में फंसकर एक किलोमीटर तक घिसटी। निकली चिंगारियों से वाहन में आग लग गई और मजदूर जिंदा जल गए। दिल्ली-मुंबई एक्सप्रेस वे पर भीषण हादसे में तीन मजदूरों की जिंदा जलकर मौत हो गई। कंटेनर में फंसी पिकअप करीब एक किलोमीटर तक घिसटती रही, जिससे निकली चिंगारियों से उसमें आग लग गई।
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [क्यूबा हमले का 'मोसाद' लिंक आया सामने, ईरान से ले रहा था ड्रोन, सालभर इंतजार के बाद ट्रंप ने लिया](https://hindi.news18.com/world/america-israeli-intelligence-informs-donald-trump-about-iran-drone-supply-to-cuba-ws-l-11094827.html)
-*News18 Hindi (World)* - Dec 30, 09:55 IST (iso: 2026-12-30T04:25:24+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/05/trump-netanyahu-2026-05-7ecd9fb3b7936e39f7fa0db309a56c04-1200x800.jpg -->
-
-क्यूबा पर हमले में इजरायल की भूमिका सामने आई है। इजरायल ने अमेरिका को बताया कि क्यूबा को ईरान से ड्रोन मिल रहे हैं। Cuba Attack Israel-Iran connection: अमेरिका-क्यूबा के बीच चल रहे तनाव की नींव दरअसल साल 2025 में ही पड़ चुकी थी. यहां भी मास्टरमाइंड था इजरायल, जिसने अमेरिका को जानकारी दी थी कि क्यूबा को जो ड्रोन मिल रहे हैं, वो ईरान से जा रहे हैं.
-
-### [थाईलैंड में फंसे ईरानी गार्ड और परिवार: ट्रंप प्रशासन ने कसा शिकंजा, अचानक थम गईं उड़ानें; कितने](https://www.amarujala.com/world/us-treasury-secretary-claims-irgc-members-stranded-in-thailands-phuket-2026-12-30)
-*Amar Ujala Breaking* - Dec 30, 09:08 IST (iso: 2026-12-30T03:38:18+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/thaiilda-ma-fasa-iirana-garada-oura-paravara_c03d5e2fda1243a32038105077fa7e00.jpeg?w=1200&dpr=1.0 -->
-
-अमेरिकी वित्त मंत्री ने दावा किया कि ईरानी गार्ड थाईलैंड में फंसे हैं। ट्रंप प्रशासन ने उड़ानें रोक दीं। फंसे लोगों की संख्या अभी स्पष्ट नहीं है। थाईलैंड में फंसे ईरानी गार्ड और परिवार: ट्रंप प्रशासन ने कसा शिकंजा, अचानक थम गईं उड़ानें; कितने।
-
----
-
 ## यूरोप और रूस
 
-### [विवाद के बीच रोमानिया में कब होगी शाहरुख खान की फिल्म की स्क्रीनिंग? भारतीय दूतावास ने दी जानकारी](https://www.amarujala.com/photo-gallery/entertainment/bollywood/indian-embassy-hosts-free-king-screening-in-romania-amid-controversies-on-burqa-and-durga-pooja-2026-12-30)
-*Amar Ujala Breaking* - Dec 30, 08:57 IST (iso: 2026-12-30T03:27:33+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/kaga_9f3bdbca1e6cda4de16ee7cb47305163.jpeg?w=1200&dpr=1.0 -->
+### [मुस्लिमों की नमाज पर संकट, 2 दिन में छिन जाएगी की प्रार्थना की जगह, जर्मनी में दक्षिणपंथी पार्टी का](https://hindi.news18.com/world/europe-german-town-to-lose-namaz-space-for-muslims-after-right-wing-party-resolution-11095174.html)
+*News18 Hindi (World)* - Dec 30, 12:59 IST (iso: 2026-12-30T07:29:19+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/namaz-germany-2026-12-5eb2c8c698ff04d9e2a6cfd5edf01711-1200x800.jpg -->
 
-रोमानिया में फिल्म किंग की स्क्रीनिंग विवाद के बीच हो रही है। भारतीय दूतावास ने इसकी जानकारी दी। दृश्यों पर स्थानीय लोगों ने आपत्ति जताई है। 'किंग' में दिखाए गए दृश्यों पर विवाद हो रहा है। इस बीच रोमानिया में इस फिल्म की स्क्रीनिंग होने वाली है। विवाद के बीच रोमानिया में कब होगी शाहरुख खान की फिल्म की स्क्रीनिंग?
+जर्मनी में एक शहर ने 40 मुसलमानों की प्रार्थना स्थल के लिए दी गई अनुमति रद्द कर दी। दो दिनों में उन्हें वैकल्पिक स्थान खोजना होगा। हिंदू मंदिर में पूजा करते हैं, तो क्रिश्चियन चर्च में. इस्लाम में मस्जिद में नमाज अदा की जाती है. हालांकि इस वक्त यूरोपीय देश जर्मनी में मुस्लिमों की नमाज को लेकर अलग सवाल उठ गया है.
 
 ---
 
 ## अमेरिका
 
+### [चांद पर मिलेगी हाई स्पीड इंटरनेट और GPS की सुविधा, SpaceX ने तैयार किया 605 सैटेलाइट का नेटवर्क](https://hindi.news18.com/world/america-spacex-plans-lunarlink-network-to-bring-high-speed-internet-and-gps-to-the-moon-11094971.html)
+*News18 Hindi (World)* - Dec 30, 11:53 IST (iso: 2026-12-30T06:23:56+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Screenshot-2026-12-30-114948-2026-12-3bd8308434f23b1a6692e427f41421d9-1200x800.jpg -->
+
+SpaceX ने अमेरिकी नियामक FCC से चांद पर 605 सैटेलाइटों के LunarLink नेटवर्क के लिए मंजूरी मांगी है। इससे चंद्रमा पर इंटरनेट और GPS सेवाएं उपलब्ध होंगी। यह मानव बस्तियों और अंतरिक्ष मिशनों के संचार को सुनिश्चित करेगा। दुनिया के सबसे अमीर शख्स एलन मस्क की कंपनी SpaceX चांद पर भी इंटरनेट और GPS जैसी सुविधाएं पहुंचाने की तैयारी में है.
+
 ### [एयरपोर्ट पर भिड़े दो एफ-16 फाइटर जेट, टक्कर के बाद लगी आग; कैसे बची पायलटों की जान? देखें वीडियो](https://www.amarujala.com/world/two-f-16-fighter-jets-collide-at-arizona-airport-pilots-escape-safely-2026-12-30)
-*Amar Ujala Breaking* - Dec 30, 08:37 IST (iso: 2026-12-30T03:07:28+00:00)
+*Amar Ujala World* - Dec 30, 08:37 IST (iso: 2026-12-30T03:07:28+00:00)
 <!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/amaraka-ma-f-16-vamana-hathasa_80aebccaa8e0750cd0e4b57ef28d36d8.gif?w=1200&dpr=1.0 -->
 
 अरिजोना के एयरपोर्ट पर दो एफ-16 फाइटर जेट आपस में टकरा गए। टक्कर के बाद दोनों जेटों में आग लग गई। दोनों पायलटों ने जेट छोड़कर सुरक्षित बचाव किया। अमेरिका: एयरपोर्ट पर भिड़े दो एफ-16 फाइटर जेट, टक्कर के बाद लगी आग; कैसे बची पायलटों की जान? देखें वीडियो।
@@ -167,7 +167,7 @@ AgiBot ने नोरा नाम का एआई रोबोट पेश 
 अमेरिका के ट्यूसॉन में दो F-16 फाइटर जेट टकरा गए। एयर ट्रैफिक कंट्रोल के निर्देश के बाद पीछे से आ रहा जेट टकराया। पायलटों की जान बाल-बाल बची। अमेरिका (United States of America) के एरिज़ोना (Arizona) राज्य में आज विमान हादसे का मामला सामने आया है। फेडरल एविएशन एडमिनिस्ट्रेशन (Federal Aviation Administration - FAA) ने बताया कि एरिज़ोना के ट्यूसॉन (Tucson) शहर में ट्यूसॉन इंटरनेशनल एयरपोर्ट पर दो F-16 फाइटर जेट आपस में टकरा गए।
 
 ### [ट्रंप का क्यूबा में सत्ता परिवर्तन का प्लान: लेकिन मादुरो जैसा चेहरा कहां? कास्त्रो परिवार के दो](https://www.amarujala.com/world/trump-wants-a-free-cuba-but-who-could-replace-diaz-canel-potential-successors-and-challenges-2026-12-30)
-*Amar Ujala Breaking* - Dec 30, 07:50 IST (iso: 2026-12-30T02:20:01+00:00)
+*Amar Ujala World* - Dec 30, 07:50 IST (iso: 2026-12-30T02:20:01+00:00)
 <!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/kayab-ka-rashhatarapata-magael-dayaja-kanal-bramadaja-oura-amaraka-rashhatarapata-danalda-tarapa_4b72c51650575d773966611a41eceba7.jpeg?w=1200&dpr=1.0 -->
 
 ट्रंप क्यूबा में सत्ता परिवर्तन चाहते हैं। डियाज-कानेल के बाद कास्त्रो परिवार के दो नाम चर्चा में हैं। नया नेता चुनने की प्रक्रिया अभी अनिश्चित है। ट्रंप का क्यूबा में सत्ता परिवर्तन का प्लान: लेकिन मादुरो जैसा चेहरा कहां?
