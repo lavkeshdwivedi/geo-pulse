@@ -1,28 +1,10 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 31, 2026 01:29 IST
+**अपडेट:** December 31, 2026 06:18 IST
 
 ---
 
 ## दुनिया
-
-### [मदुरै जेल में कैदियों का खूनी खेल: पत्थरबाजी और आगजनी से मचा हड़कंप; सुरक्षा कर्मियों को चलानी पड़ी](https://www.amarujala.com/india-news/bloody-clash-among-inmates-madurai-prison-stone-pelting-spark-chaos-security-personnel-forced-to-open-fire-2026-12-31)
-*Amar Ujala Breaking* - Dec 31, 12:41 IST (iso: 2026-12-31T07:11:43+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/mathara-jal_75df81d535416811f262412ffad90e6c.jpeg?w=1200&dpr=1.0 -->
-
-मदुरै जेल में कैदियों ने पत्थरबाजी और आगजनी शुरू कर दी। सुरक्षा कर्मी ने हंगामा शांत करने के लिए गोलियां चलाईं। इस घटना में जेल में भारी हड़कंप मचा। मदुरै जेल में कैदियों का खूनी खेल: पत्थरबाजी और आगजनी से मचा हड़कंप; सुरक्षा कर्मियों को चलानी पड़ी।
-
-### [केक खाने के बाद दो भाई-बहनों की मौत, सोने के चलते दूसरी बेटी की बची जान](https://www.amarujala.com/india-news/maharashtra-news-updates-two-siblings-died-after-consuming-cake-in-pune-politics-crime-2026-12-31)
-*Amar Ujala National* - Dec 31, 12:36 IST (iso: 2026-12-31T07:06:34+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/03/maharashtra-maharashtra-news-maharashtra-updates-mumbai-thane-pune-politics-crime-mva-mahay_266c60484402b7f6e912365565bf1784.jpeg?w=1200&dpr=1.0 -->
-
-महाराष्ट्र में दो भाई-बहनों की केक खाने के बाद मौत हो गई। एक और बहन की जान सोने के कारण बची। इस घटना ने स्थानीय लोगों में चिंता फैला दी है। महाराष्ट्र: केक खाने के बाद दो भाई-बहनों की मौत, सोने के चलते दूसरी बेटी की बची जान।
-
-### [लखनऊ में हर दिन औसतन एक से ज्यादा लोगों की सड़क हादसों में मौत, पुलिस ने जारी किए आंकड़े](https://www.amarujala.com/lucknow/lucknow-2026-road-accident-deaths-648-crime-annual-police-report-2026-12-31)
-*Amar Ujala Breaking* - Dec 31, 12:18 IST (iso: 2026-12-31T06:48:45+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/lkhanauu-palsa-ka-raparata-karada_c63dab0105cdc30350ffb0df8a0b72d4.jpeg?w=1200&dpr=1.0 -->
-
-लखनऊ पुलिस ने 2026 के सड़क हादसों के आंकड़े जारी किए। शहर में हर दिन औसतन एक से ज्यादा लोगों की मौत हो रही है। यह आंकड़ा चिंताजनक स्तर पर पहुंच गया है। उत्तर प्रदेश की राजधानी लखनऊ में साल 2026 के दौरान सड़क हादसों के आंकड़ों ने चिंता बढ़ा दी है। लखनऊ में हर दिन औसतन एक से ज्यादा लोगों की सड़क हादसों में मौत, पुलिस ने जारी किए आंकड़े।
 
 ### [आज आगरा से सीएम योगी देंगे नए साल का तोहफा, 50 हजार युवाओं को टैबलेट; 1507 बेटियों को मिलेगी स्कूटी](https://www.amarujala.com/uttar-pradesh/agra/cm-yogi-distribute-tablets-and-scooters-to-students-in-agra-2026-12-30)
 *Amar Ujala Breaking* - Dec 31, 12:14 IST (iso: 2026-12-31T06:44:38+00:00)
@@ -36,21 +18,133 @@
 
 केंद्र सरकार ने परिसीमन आयोग का गठन किया है। जस्टिस सतीश चंद्र शर्मा आयोग के अध्यक्ष होंगे। उनका कार्यकाल दो साल का निर्धारित किया गया है। जस्टिस सतीश चंद्र शर्मा अध्यक्ष, 2 साल का होगा कार्यकाल; सीईसी समेत कौन-कौन होंगे सदस्य?
 
-### [SIR पर CEC ज्ञानेश कुमार बोले, 'सभी दलों का एक मत था कि...'](https://www.abplive.com/news/india/cec-gyanesh-kumar-speaks-on-sir-punjab-election-2026-3233750)
-*ABP Live (India)* - Dec 30, 18:35 IST (iso: 2026-12-30T13:05:14+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/30/671af4ac855f5678c4cc7abfa9885bf51798635780788708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [आदतें भी चश्मे जैसी होती हैं: प्रेरणा नहीं, अनुशासन है असली कुंजी](https://www.amarujala.com/columns/blog/habits-are-like-eyeglasses-it-is-not-inspiration-but-discipline-that-is-the-real-key-2026-12-31)
+*Amar Ujala National* - Dec 31, 06:15 IST (iso: 2026-12-31T00:45:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/healthy-morning-habits_7ac145790f62e6192ff3c15ed8e40dda.jpeg?w=1200&dpr=1.0 -->
 
-मुख्य चुनाव आयुक्त ज्ञानेश कुमार ने पंजाब में SIR प्रक्रिया की सराहना की। उन्होंने कहा कि सभी राजनीतिक दलों की राय में यह प्रक्रिया पंजाब में सबसे अच्छी तरह हुई है। उन्होंने राज्य के बूथ लेवल अधिकारियों और दो करोड़ से अधिक मतदाताओं से जुड़ी तैयारियों का जायजा लिया। मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार ने पंजाब विधानसभा चुनाव की तैयारियों का जायजा लिया और अलग-अलग राजनीति पार्टियों से मुलाकात की.
+यह खंडित स्रोत है। शीर्षक में अनुशासन को आदतों की कुंजी बताया गया है। प्रेरणा के बजाय नियमित प्रयास पर जोर दिया गया है। कोई विशिष्ट घटना या तथ्य उपलब्ध नहीं है। आदतें भी चश्मे जैसी होती हैं: प्रेरणा नहीं, अनुशासन है असली कुंजी।
+
+### [बढ़ता सरकारी ऋण और ब्याज का बोझ, वित्तीय संतुलन की चुनौती](https://www.amarujala.com/columns/opinion/rising-government-debt-and-the-burden-of-interest-challenge-to-financial-balance-2026-12-31)
+*Amar Ujala National* - Dec 31, 05:53 IST (iso: 2026-12-31T00:23:31+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/debt_b2089e5510ce334210b7b05583a5a839.jpeg?w=1200&dpr=1.0 -->
+
+सरकारी ऋण में वृद्धि से ब्याज भुगतान का बोझ बढ़ रहा है। यह वित्तीय संतुलन के लिए चुनौती बनी हुई है। स्रोत में विशिष्ट आंकड़े या नई नीतिगत निर्णय का उल्लेख नहीं है। कर्ज का मर्ज: बढ़ता सरकारी ऋण और ब्याज का बोझ, वित्तीय संतुलन की चुनौती।
+
+### [सीएम योगी आज आगरा में स्कूटी-टैबलेट का करेंगे वितरण, बंगाल के मुख्यमंत्री का वाराणसी दौरा](https://www.amarujala.com/india-news/31-december-2026-major-event-2026-12-30)
+*Amar Ujala Breaking* - Dec 31, 05:47 IST (iso: 2026-12-31T00:17:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/30/aaja-ka-khabra_31a199605ed6de451e30ff47420c054a.gif?w=1200&dpr=1.0 -->
+
+उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ आज आगरा में स्कूटी और टैबलेट का वितरण करेंगे। साथ ही पश्चिम बंगाल के मुख्यमंत्री वाराणसी का दौरा करेंगे। यह 31 दिसंबर की प्रमुख घटनाओं में शामिल है। नमस्कार! आज है गुरुवार, 31 दिसंबर इस खबर के जरिए हम आपको बताएंगे कि आज देश-दुनिया में क्या कुछ होने वाला है? आइए जानते हैं सीएम योगी आज आगरा में स्कूटी-टैबलेट का करेंगे वितरण, बंगाल के मुख्यमंत्री का वाराणसी दौरा।
+
+### [कश्मीर-लद्दाख में हिमस्खलन से 28 की मौत; परिसीमन आयोग का गठन, योगी देंगे 50 हजार युवाओं को टैबलेट](https://www.amarujala.com/india-news/28-dead-in-avalanches-in-kashmir-ladakh-delimitation-commission-constituted-know-31-december-big-news-updates-2026-12-31)
+*Amar Ujala Breaking* - Dec 31, 05:44 IST (iso: 2026-12-31T00:14:37+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/05/17/aaja-ka-bugdha-khabra_b9b5228f75b63a2f193f5a591e50a079.jpeg?w=1200&dpr=1.0 -->
+
+कश्मीर और लद्दाख में हिमस्खलन से 28 लोगों की मौत हो गई है। सरकार ने परिसीमन आयोग का गठन किया है। योगी आदित्यनाथ 50 हजार युवाओं को टैबलेट देंगे। ये 31 दिसंबर की प्रमुख खबरें हैं। कश्मीर-लद्दाख में हिमस्खलन से 28 की मौत; परिसीमन आयोग का गठन, योगी देंगे 50 हजार युवाओं को टैबलेट।
+
+### [आरबीआई ने माना- एआई की घुसपैठ के सामने कमजोर पड़ रहा बैंकों का सुरक्षा तंत्र](https://www.amarujala.com/india-news/reserve-bank-of-india-accept-ai-intrusion-weaken-banking-security-system-2026-12-31)
+*Amar Ujala Breaking* - Dec 31, 05:32 IST (iso: 2026-12-31T00:02:47+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/10/02/rbi_ebca15f25d0028a2da5470ceacf84681.jpeg?w=1200&dpr=1.0 -->
+
+आरबीआई ने स्वीकार किया कि कृत्रिम बुद्धिमत्ता के बढ़ते उपयोग से बैंकों का सुरक्षा तंत्र कमजोर हो रहा है। यह मान्यता बैंकिंग क्षेत्र में नई चुनौतियों की ओर इशारा करती है। चिंताजनक: आरबीआई ने माना- एआई की घुसपैठ के सामने कमजोर पड़ रहा बैंकों का सुरक्षा तंत्र।
+
+### [102 विधानसभा क्षेत्रों में वोट घटने की वजह तलाश रही भाजपा, पूर्वांचल के इन जिलों में सामने आई थी](https://www.amarujala.com/uttar-pradesh/varanasi/up-election-2027-bjp-reviews-vote-decline-in-102-assembly-seats-focus-on-weak-booths-in-purvanchal-2026-12-31)
+*Amar Ujala Breaking* - Dec 31, 05:27 IST (iso: 2026-12-30T23:57:19+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/11/25/paema-matha-saema-yaga-oura-mahana-bhagavata-lga-ka-abhara-jatata-hae_6573e7c40ef596611cfeb0d3bcd8003e.jpeg?w=1200&dpr=1.0 -->
+
+भाजपा उत्तर प्रदेश विधानसभा चुनाव 2027 से पहले पूर्वांचल में 102 विधानसभा क्षेत्रों में वोट घटने के कारणों की जांच कर रही है। पार्टी इन जिलों में संगठनात्मक पकड़ मजबूत करने की तैयारी में जुटी है। उत्तर प्रदेश विधानसभा चुनाव 2027 से पहले भाजपा पूर्वांचल में अपने कमजोर पड़े बूथों की पहचान कर संगठनात्मक पकड़ मजबूत करने में जुटी है।
+
+### [रोबोटों के हाथों में होगी अर्थव्यवस्था: एआई और रोबोटिक्स बदलेंगे कामकाज का तरीका, टेक दिग्गजों की](https://www.amarujala.com/world/economy-will-in-hands-of-robots-ai-and-robotics-will-transform-way-we-work-how-are-tech-giants-preparing-2026-12-31)
+*Amar Ujala World* - Dec 31, 04:56 IST (iso: 2026-12-30T23:26:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/sakataka-tasavara_49b14857c7a96fe755dbd32ed302c49f.jpeg?w=1200&dpr=1.0 -->
+
+टेक दिग्गज एआई और रोबोटिक्स के माध्यम से कामकाज के तरीके को बदलने की तैयारी कर रहे हैं। इससे अर्थव्यवस्था में मशीनों की भूमिका बढ़ने की संभावना है। रोबोटों के हाथों में होगी अर्थव्यवस्था: एआई और रोबोटिक्स बदलेंगे कामकाज का तरीका, टेक दिग्गजों की।
+
+### [28 की मौत, 1,000 को बचाया; सुरक्षाबलों ने बड़े पैमाने पर चलाया बचाव अभियान](https://www.amarujala.com/jammu/kashmir-ladakh-avalanche-28-dead-over-1-000-rescued-after-heavy-snowfall-rescue-operations-continue-2026-12-31)
+*Amar Ujala Breaking* - Dec 31, 04:43 IST (iso: 2026-12-30T23:13:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/rescue-operation_64bb7f0cc28755872f34accc3e2584f1.jpeg?w=1200&dpr=1.0 -->
+
+कश्मीर और लद्दाख में भारी बर्फबारी और हिमस्खलनों में अब तक 28 लोगों की मौत हुई है। करगिल जिले के द्रास के पास मिनामर्ग में हुए हिमस्खलन के बाद बुधवार को चार और शव बरामद किए गए। सुरक्षाबलों ने बड़े पैमाने पर बचाव अभियान चलाया और लगभग 1,000 लोगों को सुरक्षित निकाला। लद्दाख के करगिल जिले में द्रास के पास मिनामर्ग में हुए हिमस्खलन के बाद बुधवार को चार और शव मिले।
+
+### [नए साल से पहले जम्मू-कश्मीर में आतंकी हमले का अलर्ट, लश्कर के आतंकियों की ओर से फिदायीन हमले की](https://www.amarujala.com/jammu/jammu-kashmir-terror-alert-before-new-year-2027-security-forces-on-high-alert-after-intelligence-inputs-2026-12-31)
+*Amar Ujala Breaking* - Dec 31, 04:31 IST (iso: 2026-12-30T23:01:25+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/07/18/security-forces_73124071bf6c5b14bde0be69b70cf2b1.jpeg?w=1200&dpr=1.0 -->
+
+नए साल से पहले जम्मू-कश्मीर में आतंकी हमले की आशंका के चलते सुरक्षा एजेंसियों ने हाई अलर्ट जारी किया है। खुफिया इनपुट के आधार पर लश्कर-ए-तैयबा के आतंकियों द्वारा फिदायीन हमले की संभावना जताई गई है। पूरे प्रदेश में सुरक्षा बलों को सतर्क रहने के निर्देश दिए गए हैं। नए साल के जश्न से पहले जम्मू-कश्मीर में आतंकी हमले की आशंका ने सुरक्षा एजेंसियों की चिंता बढ़ा दी है।
+
+### [‘इंसान होंगे बेकार, एआई चलाएगा दुनिया का कारोबार:’ मेटा के चीफ ऑफिसर का ऑडियो लीक; टेक जगत में मचा](https://www.amarujala.com/world/humans-will-redundant-ai-will-run-world-affairs-meta-executive-audio-leaked-sparks-stir-in-tech-world-2026-12-31)
+*Amar Ujala World* - Dec 31, 04:22 IST (iso: 2026-12-30T22:52:45+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/mata-ka-cafa-eaaii-oifasara-elkajadara-vaga_35c5405df0bf43455eedd80a1fdddb1e.jpeg?w=1200&dpr=1.0 -->
+
+मेटा के एक वरिष्ठ अधिकारी का ऑडियो लीक हो गया जिसमें उन्होंने दावा किया कि एआई जल्द ही दुनिया का कारोबार चलाएगा। इस रिकॉर्डिंग में मानव श्रम की बेकार होने की बात कही गई। इस लीक से टेक इंडस्ट्री में चर्चा और चिंता का माहौल बन गया है। ‘इंसान होंगे बेकार, एआई चलाएगा दुनिया का कारोबार:’ मेटा के चीफ ऑफिसर का ऑडियो लीक; टेक जगत में मचा।
+
+### [कैसे हुई रवि तेजा की मौत?: जेएनयू हॉस्टल में सुरक्षा के दावों की खुली पोल सीसीटीवी नहीं, निगरानी भी](https://www.amarujala.com/delhi/jnu-hostel-security-exposed-no-cctv-cameras-weak-monitoring-raise-questions-after-student-s-murder-2026-12-31)
+*Amar Ujala Breaking* - Dec 31, 04:06 IST (iso: 2026-12-30T22:36:39+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/jnu-student-murder_db14b409e2361df3d7ac8e72fa3b5e96.jpeg?w=1200&dpr=1.0 -->
+
+जवाहर लाल नेहरू विश्वविद्यालय के बराक हॉस्टल में छात्र रवि तेजा की हत्या के बाद सुरक्षा व्यवस्था पर सवाल उठे हैं। हॉस्टल में सीसीटीवी कैमरे नहीं हैं। प्रशासन की लापरवाही ने छात्रों में चिंता बढ़ा दी है। जवाहर लाल नेहरू विश्वविद्यालय (जेएनयू) में छात्र रवि तेजा की हत्या के मामले में विवि प्रशासन पर भी सवाल उठे हैं। ऐसे में सुरक्षा व्यवस्था में लापरवाही ने छात्रों के बीच चिंता बढ़ा दी है।
+
+---
+
+## मध्य पूर्व और अफ्रीका
+
+### [जिंदा हैं मोजतबा खामेनेई, ईरान ने जारी की ताजा तस्वीर, किताब पढ़ते नजर आए 56 साल के सु्प्रीम लीडर](https://hindi.news18.com/world/middle-east-iran-releases-latest-picture-of-supreme-leader-mojtaba-khamenei-amid-death-assumptions-ws-l-11096956.html)
+*News18 Hindi (World)* - Dec 31, 06:15 IST (iso: 2026-12-31T00:45:32+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/mojtaba-khamenei-2026-12-b08fcee4571b38a85b6a733dc9fe0b43-1200x800.jpg -->
+
+ईरान ने सुप्रीम लीडर अयातुल्ला अली खामेनेई की ताजा तस्वीर जारी की है। इसमें 56 वर्षीय खामेनेई किताब पढ़ते दिख रहे हैं। यह तस्वीर उनके जीवित होने का प्रमाण स्थापित करने के उद्देश्य से प्रकाशित की गई है। Mojtaba Khamenei New Picture: ईरान के सुप्रीम लीडर के जिंदा या मरे होने को लेकर लगातार बातें होती आई हैं. इस बीच ईरान ने उनके जिंदा होने का सबूत देते हुए एक ऐसी तस्वीर जारी की है, जिसके ताजा-तरीन होने का दावा किया जा रहा है.
+
+### [903 दिन कैद, यातनाएं और बहन की जिद.., मौत को मात देकर हिजबुल्ला की कैद से जिंदा लौट आईं एलिजाबेथ](https://www.amarujala.com/world/newyork-903-days-in-captivity-torture-and-sister-persistence-elizabeth-returns-alive-from-hezbollah-clutches-2026-12-31)
+*Amar Ujala World* - Dec 31, 04:34 IST (iso: 2026-12-30T23:04:24+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/eljabtha_5c1799a5d86c041e97c720ea24de0730.jpeg?w=1200&dpr=1.0 -->
+
+न्यूयॉर्क में रहने वाली एलिजाबेथ ने 903 दिन हिजबुल्ला की कैद में बिताए। इस दौरान उन्हें यातनाओं का सामना करना पड़ा। उनकी बहन की जिद और लगातार प्रयासों के बाद उन्हें अंततः जिंदा बचाया गया। यह घटना कैदियों के बचाव में परिवार की भूमिका को उजागर करती है। 903 दिन कैद, यातनाएं और बहन की जिद., मौत को मात देकर हिजबुल्ला की कैद से जिंदा लौट आईं एलिजाबेथ।
+
+### [समुद्री डाकुओं का आतंक, मछली पकड़ने वाले जहाज को बनाया निशाना, ब्रिटिश एजेंसी किसे सतर्क किया?](https://www.amarujala.com/world/terror-of-pirates-fishing-vessel-targeted-in-somalia-british-agency-issued-an-alert-2026-12-31)
+*Amar Ujala World* - Dec 31, 03:03 IST (iso: 2026-12-30T21:33:34+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/sakataka-tasavara_fc80230aa013cba089a87b019fcf1352.jpeg?w=1200&dpr=1.0 -->
+
+सोमालिया में समुद्री डाकुओं ने एक मछली पकड़ने वाले जहाज को निशाना बनाया। ब्रिटिश एजेंसी ने पहले से ही सतर्कता की चेतावनी जारी की थी। समुद्री डाकुओं का आतंक, मछली पकड़ने वाले जहाज को बनाया निशाना, ब्रिटिश एजेंसी किसे सतर्क किया?
+
+### [अफ्रीकी देश मोजाम्बिक में हैजे का प्रकोप; 9 लोगों की मौत, 700 से ज्यादा संक्रमित](https://www.amarujala.com/world/world-news-updates-cholera-outbreak-kills-many-infects-over-700-in-northern-mozambique-2026-12-31)
+*Amar Ujala World* - Dec 31, 01:24 IST (iso: 2026-12-30T19:54:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+
+मोजाम्बिक में हैजे का प्रकोप बढ़ रहा है। नौ लोगों की मौत हो चुकी है। 700 से अधिक लोग संक्रमित हैं। दुनिया की खबरें: अफ्रीकी देश मोजाम्बिक में हैजे का प्रकोप; 9 लोगों की मौत, 700 से ज्यादा संक्रमित।
+
+### [‘जंग खत्म करना चाहते हैं पुतिन’, जनवरी में होगी रूस-यूक्रेन की पीसटॉक, ट्रंप के फोन कॉल के बाद आया](https://hindi.news18.com/world/europe-russia-ukraine-peace-talks-set-for-uae-in-january-after-trump-putin-call-prisoner-swap-11096805.html)
+*News18 Hindi (World)* - Dec 30, 23:50 IST (iso: 2026-12-30T18:20:06+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Russia-Ukraine-Peace-Talk-2026-12-3d6881e0bc06e58843bb813f8af35e97-1200x800.jpg -->
+
+ट्रंप और पुतिन की बातचीत के बाद क्रेमलिन ने जनवरी में अबू धाबी में शांति वार्ता का संकेत दिया। यूक्रेन और यूरोपीय देश भी शामिल हो सकते हैं। ट्रंप और पुतिन की फोन पर बात हुई है, जिस बाद क्रेमलिन ने जनवरी में यूएई के अबू धाबी में शांति वार्ता का बड़ा संकेत दिया है. एक तरफ कैदियों की बड़ी अदला-बदली से थोड़ी राहत दिखी है.
 
 ---
 
 ## एशिया-प्रशांत
 
-### [भारत में दुनिया को एकजुट करने की ताकत: परिवार से शुरू होता है 'वसुधैव कुटुंबकम्' का भाव, जयपुर में](https://www.amarujala.com/india-news/india-has-power-unite-world-concept-of-vasudhaiva-kutumbakam-begins-within-family-says-mohan-bhagwat-in-jaipur-2026-12-31)
-*Amar Ujala National* - Dec 31, 01:18 IST (iso: 2026-12-30T19:48:30+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/rashhataraya-savayasavaka-sagha-aaraesaesa-ka-paramakha-mahana-bhagavata_49266e01882ec595220b2f984f3bd767.jpeg?w=1200&dpr=1.0 -->
+### [साइबर ठगी से कमाए 8,000 करोड़, क्रिप्टो के जरिये भेजे बाहर, 23 पकड़े; 10 राज्यों और यहां छापा मारा](https://www.amarujala.com/delhi/delhi-cyber-fraud-8-000-crore-sent-abroad-through-cryptocurrency-23-arrested-in-major-crackdown-2026-12-31)
+*Amar Ujala Breaking* - Dec 31, 04:53 IST (iso: 2026-12-30T23:23:31+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/delhi-police_a5a5495202e76e14cacdc8fe05081068.jpeg?w=1200&dpr=1.0 -->
 
-मोहन भागवत ने जयपुर में कहा कि वसुधैव कुटुंबकम का भाव परिवार से शुरू होता है। उन्होंने भारत की विश्व एकता में भूमिका पर बल दिया। भारत में दुनिया को एकजुट करने की ताकत: परिवार से शुरू होता है 'वसुधैव कुटुंबकम्' का भाव, जयपुर में।
+दिल्ली पुलिस ने साइबर ठगी से कमाए 8,000 करोड़ रुपये को क्रिप्टोकरेंसी के जरिये बाहर भेजने वाले नेटवर्क का पर्दाफाश किया है। 10 राज्यों में छापे मारकर 23 लोगों को गिरफ्तार किया गया। दिल्ली पुलिस ने साइबर ठगी से हासिल 8,000 करोड़ की रकम को क्रिप्टोकरेंसी के जरिये देश से बाहर भेजने वाले एक बड़े नेटवर्क का पर्दाफाश करते हुए 23 लोगों को गिरफ्तार किया है।
+
+### [52 देशों के बैंकों पर 60 दिन में 232 साइबर हमले, जापान-अमेरिका के बाद भारत में सबसे ज्यादा अटैक](https://www.amarujala.com/business/business-diary/report-232-cyberattacks-on-banks-across-52-countries-every-second-attack-occurred-via-an-service-provider-comp-2026-12-31)
+*Amar Ujala Breaking* - Dec 31, 04:51 IST (iso: 2026-12-30T23:21:19+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/cyber-attack_387ec7cccc58ef19291aa4b2f6b2141c.jpeg?w=1200&dpr=1.0 -->
+
+52 देशों के बैंकों पर 60 दिनों में 232 साइबर हमले हुए हैं। जापान और अमेरिका के बाद भारत में सबसे ज्यादा ऐसे हमले दर्ज किए गए हैं। रिपोर्ट: 52 देशों के बैंकों पर 60 दिन में 232 साइबर हमले, हर दूसरा बाहरी कंपनी के जरिये। 52 देशों के बैंकों पर 60 दिन में 232 साइबर हमले, जापान-अमेरिका के बाद भारत में सबसे ज्यादा अटैक।
+
+### [दक्षिण चीन सागर में चीन की सैन्य घेराबंदी: एंटेलोप रीफ पर रनवे तैयार, वियतनाम समेत कई देशों की बढ़ी](https://www.amarujala.com/world/china-military-encirclement-south-china-sea-runway-completed-antelope-reef-concerns-among-several-nations-2026-12-31)
+*Amar Ujala World* - Dec 31, 04:07 IST (iso: 2026-12-30T22:37:38+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/tal-gasa-oura-samathara-sasathhana-para-cana-ka-najara_ae8309c29a1130aece039fea3603c89e.jpeg?w=1200&dpr=1.0 -->
+
+दक्षिण चीन सागर में चीन ने एंटेलोप रीफ पर रनवे का निर्माण पूरा कर लिया है। इससे क्षेत्र में चीन की सैन्य उपस्थिति और प्रभाव बढ़ने की संभावना है। वियतनाम समेत कई देशों ने इस कदम से अपनी चिंता व्यक्त की है। यह विकास क्षेत्रीय सुरक्षा समीकरणों को प्रभावित कर सकता है। दक्षिण चीन सागर में चीन की सैन्य घेराबंदी: एंटेलोप रीफ पर रनवे तैयार, वियतनाम समेत कई देशों की बढ़ी।
+
+### [चीनी सेना में पैर पसार रहीं भ्रष्टाचार की जड़ें, 18 जनरल हटाए12 लापता; सैन्य नेतृत्व में मची खलबली](https://www.amarujala.com/world/corruption-spreading-within-chinese-military-18-generals-removed-12-missing-turmoil-erupts-military-leadership-2026-12-31)
+*Amar Ujala World* - Dec 31, 03:54 IST (iso: 2026-12-30T22:24:47+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/sakataka-tasavara_f995835f738e7065f979fb5bc29e7089.jpeg?w=1200&dpr=1.0 -->
+
+चीनी सेना में भ्रष्टाचार की जड़ें गहरी हैं। 18 जनरल को हटाया गया है। 12 अधिकारी लापता हैं। सैन्य नेतृत्व में गंभीर खलबली मची है। चीनी सेना में पैर पसार रहीं भ्रष्टाचार की जड़ें, 18 जनरल हटाए12 लापता; सैन्य नेतृत्व में मची खलबली।
 
 ### [2027 में एशिया में युद्ध की आहट, चीन के हैवी वॉर गेम से मची हलचल, फिलीपींस-ताइवान-अमेरिका में अलर्ट](https://hindi.news18.com/world/china-china-war-games-near-scarborough-shoal-and-taiwan-put-us-philippines-on-alert-ahead-of-2027-asia-conflict-11096715.html)
 *News18 Hindi (World)* - Dec 30, 23:08 IST (iso: 2026-12-30T17:38:33+00:00)
@@ -64,113 +158,11 @@
 
 सरगोधा में 20 वर्षीय मां रुकैया बीबी को पांच वर्षीय पुत्र की हत्या के आरोप में गिरफ्तार किया गया। उसने शव के टुकड़े कर बक्से में छिपा दिए थे। पाकिस्तान के सरगोधा में 5 साल के बेटे की हत्या के आरोप में 20 साल की मां रुकैया बीबी पकड़ी गई है. आरोप है कि उसने शव के टुकड़े कर लोहे के बक्से में छिपा दिए थे.
 
-### [एक गेम का टास्क पूरा करने के लिए मां ने कर दी अपने 5 साल के बेटे की हत्या, लोहे के बक्से में मिला शव](https://www.patrika.com/world-news/pakistan-dark-web-game-mother-kills-five-year-old-son-21370698)
-*Patrika (World)* - Dec 30, 20:44 IST (iso: 2026-12-30T15:14:01+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/crime-news-11.webp -->
+### [मां खिला रही थी जबरदस्ती सब्जी, बच्चे ने एआइ से सलाह लेकर घर पर बुला ली पुलिस](https://www.patrika.com/world-news/south-korea-child-calls-police-on-mother-over-kimchi-ai-advice-21370911)
+*Patrika (World)* - Dec 30, 21:59 IST (iso: 2026-12-30T16:29:59+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/kimchi-controversy.webp -->
 
-पाकिस्तान में एक महिला ने अपने पांच वर्षीय पुत्र की हत्या कर दी। उसने शव लोहे के बक्से में छिपा दिया। पुलिस ने बताया कि गेम में मिली सजा के कारण यह कृत्य किया गया। Pakistan Child Murder Case: पाकिस्तान में महिला ने एक गेम का टास्क पूरा करने के लिए अपने 5 साल के मासूम बेटे की हत्या कर दी।
-
-### [‘तारिक रहमान सरकार भीड़ के जरिए शेख हसीना की हत्या करवाना चाहती थी’, आवामी लीग का आरोप](https://www.patrika.com/world-news/awami-league-alleges-plot-to-kill-sheikh-hasina-benapole-journalists-attack-21370674)
-*Patrika (World)* - Dec 30, 20:02 IST (iso: 2026-12-30T14:32:54+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-at-petrapol.webp -->
-
-आवामी लीग ने तारिक रहमान सरकार पर शेख हसीना की हत्या की साजिश रचने का आरोप लगाया। दावा किया गया कि भीड़ के जरिए हत्या करवाने की कोशिश हुई। पत्रकारों पर हमला कर घटना को छिपाने का प्रयास किया गया। Awami League: बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की पार्टी आवामी लीग ने तारिक रहमान सरकार पर गंभीर आरोप लगाए हैं।
-
-### [चावल, चीनी और 1000 कैश, सीएम विजय का तमिलनाडु के लिए पोंगल गिफ्ट का ऐलान](https://www.abplive.com/news/india/cm-vijay-announces-1000-rs-cash-pongal-gift-for-tamil-nadu-ration-cardholders-3233757)
-*ABP Live (India)* - Dec 30, 18:45 IST (iso: 2026-12-30T13:15:30+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/30/34c07a96a0d3756928dbe8cba7ad9a1717986376482211126_original.png?impolicy=abp_cdn&imwidth=1200 -->
-
-तमिलनाडु के मुख्यमंत्री सी. जोसेफ विजय ने पोंगल पर 2.26 करोड़ राशन कार्ड धारकों को 1,000 रुपये नकद देने की घोषणा की। पैकेज में एक किलो चावल, एक किलो चीनी और एक गन्ना शामिल है। यह उपहार श्रीलंकाई तमिल पुनर्वास शिविरों में रहने वाले परिवारों के लिए भी है। जोसेफ विजय ने बुधवार (30 दिसंबर, 2026) को पोंगल पर्व के मौके पर विशेष उपहार पैकेज की घोषणा की.
-
-### [भारत से संपर्क पर मालदीव में नई रोक नहीं: विदेश मंत्रालय बोला- भारतीय उच्चायोग से बातचीत की](https://www.patrika.com/world-news/maldives-denies-curbs-indian-high-commission-contact-21370288)
-*Patrika (World)* - Dec 30, 18:14 IST (iso: 2026-12-30T12:44:16+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Mohamed-Muizzu.webp -->
-
-मालदीव विदेश मंत्रालय ने 30 दिसंबर को स्पष्ट किया कि भारत से संपर्क पर कोई नया कूटनीतिक प्रोटोकॉल लागू नहीं हुआ है। भारतीय उच्चायोग से बातचीत के बाद यह बयान जारी किया गया। India Maldives Relations: भारत से संपर्क को लेकर उठे विवाद पर मालदीव ने अपनी स्थिति साफ कर दी है। वहां के विदेश मंत्रालय ने बुधवार, 30 दिसंबर को बयान जारी कर कहा कि कोई नया कूटनीतिक प्रोटोकॉल, निर्देश या आदेश लागू नहीं किया गया है।
-
-### [बंगाल CM शुभेंदु अधिकारी को जान से मारने की धमकी! नवी मुंबई से आरोपी ट्रक ड्राइवर गिरफ्तार](https://www.abplive.com/news/india/bengal-truck-driver-arrested-navi-mumbai-issuing-threat-cm-suvendu-adhikari-kill-3233738)
-*ABP Live (India)* - Dec 30, 17:48 IST (iso: 2026-12-30T12:18:29+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/30/a58ffb247bdf50c7a2b622f40dae8b0c1798633088634344_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-मुंबई पुलिस ने 30 दिसंबर को नवी मुंबई से एक ट्रक ड्राइवर को गिरफ्तार किया। आरोपी ने सोशल मीडिया के जरिए पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी को जान से मारने की धमकी दी थी। पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी को हाल ही में जान से मारने की धमकी मिली थी. इस मामले को लेकर मुंबई पुलिस को बड़ी सफलता हाथ लगी है.
-
-### [शेख हसीना को सत्ता से बेदखल करने वाली NCP ने भारतीय उच्चायुक्त त्रिवेदी को पर्सन नॉन ग्राटा घोषित](https://www.patrika.com/world-news/nahid-islam-ncp-demands-dinesh-trivedi-persona-non-grata-21370262)
-*Patrika (World)* - Dec 30, 17:44 IST (iso: 2026-12-30T12:14:06+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/High-Endurance-Autonomous-Underwater-Vehicle-11.webp -->
-
-बांग्लादेश संसद में NCP नेता नाहिद इस्लाम ने भारतीय उच्चायुक्त दिनेश त्रिवेदी को पर्सन नॉन ग्राटा घोषित करने की मांग की। उनका आरोप है कि त्रिवेदी देश की संप्रभुता के खिलाफ साजिश में शामिल थे। बांग्लादेश की संसद (जातीय संसद) में विपक्ष के चीफ व्हिप और नेशनल सिटीज़न पार्टी (NCP) के संयोजक नाहिद इस्लाम ने सरकार से बड़ी मांग की है।
-
----
-
-## मध्य पूर्व और अफ्रीका
-
-### [‘जंग खत्म करना चाहते हैं पुतिन’, जनवरी में होगी रूस-यूक्रेन की पीसटॉक, ट्रंप के फोन कॉल के बाद आया](https://hindi.news18.com/world/europe-russia-ukraine-peace-talks-set-for-uae-in-january-after-trump-putin-call-prisoner-swap-11096805.html)
-*News18 Hindi (World)* - Dec 30, 23:50 IST (iso: 2026-12-30T18:20:06+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Russia-Ukraine-Peace-Talk-2026-12-3d6881e0bc06e58843bb813f8af35e97-1200x800.jpg -->
-
-ट्रंप और पुतिन की बातचीत के बाद क्रेमलिन ने जनवरी में अबू धाबी में शांति वार्ता का संकेत दिया। यूक्रेन और यूरोपीय देश भी शामिल हो सकते हैं। ट्रंप और पुतिन की फोन पर बात हुई है, जिस बाद क्रेमलिन ने जनवरी में यूएई के अबू धाबी में शांति वार्ता का बड़ा संकेत दिया है. एक तरफ कैदियों की बड़ी अदला-बदली से थोड़ी राहत दिखी है.
-
-### [जयशंकर का जनवरी में यरुशलम दौरा संभावित, इजराइल की नई सरकार के साथ रिश्तों पर नजर](https://www.patrika.com/world-news/jaishankar-israel-jerusalem-visit-january-2027-lapid-21370559)
-*Patrika (World)* - Dec 30, 19:41 IST (iso: 2026-12-30T14:11:09+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/S-Jaishankar.webp -->
-
-इजरायल के विदेश मंत्रालय ने बताया कि भारतीय विदेश मंत्री एस. जयशंकर जनवरी 2027 में यरुशलम आएंगे। यह दौरा इजरायल की नई सरकार के साथ द्विपक्षीय संबंधों को मजबूत करने का हिस्सा है। भारत के विदेश मंत्रालय ने अभी तक इसकी आधिकारिक पुष्टि नहीं की है। India Israel Relations: इजरायल के विदेश मंत्रालय (MFA) के अनुसार, विदेश मंत्री एस. जयशंकर के जनवरी 2027 में यरुशलम का दौरा करने की उम्मीद है।
-
-### [फ्लाईदुबई कांड के ओमानी को-पायलट को मिलेगी कर्मों की सजा, 9/11 जैसा हमला मानकर UAE ने उठाया बड़ा कदम](https://hindi.news18.com/world/middle-east-flydubai-9-11-plot-uae-orders-trial-for-omani-co-pilot-after-indian-pilot-capt-smit-machchhar-saves-174-lives-11096335.html)
-*News18 Hindi (World)* - Dec 30, 19:00 IST (iso: 2026-12-30T13:30:09+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Flydubai-Omani-Pilot-2026-12-3ff9ae29f5d635c319efbce52cb2d646-1200x800.jpg -->
-
-यूएई ने फ्लाईदुबई कांड के ओमानी को-पायलट हम्माम अल-हम्मामी के खिलाफ केस दर्ज करने का आदेश दिया। उन्हें 9/11 जैसी साजिश का आरोपी माना गया है। इस घटना में भारतीय कैप्टन स्मित मच्छर ने 174 यात्रियों और क्रू की जान बचाई थी। सितंबर में दुबई से तेल अवीव जा रही फ्लाईदुबई फ्लाइट में हुए कांड को लेकर बड़ा अपडेट आया है.
-
-### [रूसी S-400 आउट! तुर्की ने बाहर कर दिए डिफेंस सिस्टम, एर्दोगन को अधर में ना लटका दे अमेरिका](https://hindi.news18.com/world/europe-turkey-removes-russian-s-400s-for-f-35-jets-will-us-congress-leave-erdogan-hanging-11096160.html)
-*News18 Hindi (World)* - Dec 30, 17:56 IST (iso: 2026-12-30T12:26:11+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Turkey-Removed-S-400-2026-12-4473052072fd98fab263362ac128801f-1200x800.jpg -->
-
-तुर्की ने सभी रूसी S-400 मिसाइल सिस्टम देश से बाहर कर दिए हैं। इससे अमेरिका के साथ F-35 विवाद में राहत मिली है। हालांकि 2020 के प्रतिबंध हटाने के लिए अमेरिकी कांग्रेस की मंजूरी अभी भी जरूरी है। तुर्की ने अपने सभी रूसी S-400 मिसाइल सिस्टम देश से बाहर कर दिए हैं. इससे अमेरिका के साथ पुराने विवाद में F-35 फाइटर जेट की बड़ी अड़चन दूर होती दिख रही है.
-
-### [9/11 से प्रेरित था Flydubai का को-पायलट? आतंकी साजिश के आरोप में अब चलेगा मुकदमा](https://www.patrika.com/world-news/flydubai-co-pilot-terrorism-trial-uae-hijacking-case-21370019)
-*Patrika (World)* - Dec 30, 17:32 IST (iso: 2026-12-30T12:02:06+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/flydubai-hijacking-case.webp -->
-
-UAE अटॉर्नी जनरल ने फ्लाइट हाईजैकिंग के आरोपी ओमानी को-पायलट हमाम अल-हम्मामी का मामला अदालत भेज दिया। जांच पूरी होने के बाद अब उनके खिलाफ आपराधिक मुकदमा चलेगा। Flydubai Hijacking Case: दुबई से तेल अवीव जा रही flydubai की फ्लाइट को हाईजैक करने के आरोपी को-पायलट पर अब आपराधिक मुकदमा चलेगा। UAE के अटॉर्नी जनरल डॉ. हमद सैफ़ अल शम्सी ने जांच पूरी होने के बाद ओमान के 29 वर्षीय फर्स्ट ऑफिसर हमाम अल-हम्मामी का मामला अदालत भेज दिया है।
-
----
-
-## अमेरिका
-
-### [क्यूबा में असली बॉस कौन है? समझें अमेरिका से प्रताड़ित इस देश की कमांड चेन, एक शख्स के हाथ में 3](https://hindi.news18.com/world/america-cuba-power-structure-explained-miguel-diaz-canel-triple-power-system-in-havana-us-f-35-strike-create-crisis-11096545.html)
-*News18 Hindi (World)* - Dec 30, 21:17 IST (iso: 2026-12-30T15:47:06+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Cuba-Command-Chain-2026-12-3921965ebd0905dfd0c8f7148cae7e37-1200x800.jpg -->
-
-क्यूबा में मिगेल डियाज-कैनेल पार्टी, सरकार और सेना की तीनों शक्तियां संभालते हैं। अमेरिकी हमलों के बाद उनकी कमांड चेन पर चर्चा बढ़ी है। हवाना के नेवल शिपयार्ड पर अमेरिकी F-35 हमलों के बाद क्यूबा की सत्ता चर्चा में है. 'रिजीम चेंज' की बातों के बीच वहां की कम्युनिस्ट कमांड चेन पर नजर है. पार्टी (PCC), सरकार और सेना की तीनों ताकतें मिगेल डियाज-कैनेल के हाथ में हैं.
-
-### [क्यूबा पर बम, वैटिकन से शांति का पैगाम: पोप ने संप्रभुता के सम्मान पर दिया जोर](https://www.patrika.com/world-news/pope-leo-xiv-calls-for-us-cuba-dialogue-after-military-strikes-21370722)
-*Patrika (World)* - Dec 30, 20:29 IST (iso: 2026-12-30T14:59:55+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Pope-Leo-XIV.webp -->
-
-पोप लियो XIV ने क्यूबा पर अमेरिकी हमलों के बाद तत्काल बातचीत का आह्वान किया। उन्होंने हवाना और वाशिंगटन से संप्रभुता का सम्मान करने की अपील की। क्यूबाई नागरिकों के हितों को प्राथमिकता देने पर जोर दिया गया। US Cuba Conflict: कैरेबियाई देश क्यूबा पर अमेरिकी सैन्य हमलों के बाद, पोप लियो XIV ने बुधवार को वाशिंगटन और हवाना के बीच तत्काल बातचीत का आह्वान किया।
-
-### [नए साल की पार्टी खराब करने आ रहा तूफान, साथ ला रहा 2 ‘मुसीबतें’, US के इन शहरों में अलर्ट जारी](https://hindi.news18.com/world/america-1-jan-storm-alert-in-california-la-tornado-threat-flash-floods-cancel-nye-party-as-rose-bowl-faces-weather-risk-11096345.html)
-*News18 Hindi (World)* - Dec 30, 20:06 IST (iso: 2026-12-30T14:36:06+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/California-storm-2026-12-6486ab54c487eaef260ad26dfb65535b-1200x800.jpg -->
-
-कैलिफोर्निया और नेवाडा में 3.5 करोड़ लोग तूफान के खतरे में हैं। एटमॉस्फेरिक रिवर से फ्लैश फ्लड और बवंडर की आशंका है। न्यू ईयर ईव की पार्टियां रद्द कर दी गईं और स्की रिसॉर्ट बंद हैं। नए साल पर कैलिफोर्निया और नेवाडा के करीब 3.5 करोड़ लोग खतरे में हैं. 'एटमॉस्फेरिक रिवर' तूफान से फ्लैश फ्लड और लॉस एंजिल्स में बवंडर का डर है.
-
-### [जैसे आसमान फट गया हो! 35 मिनट में 43 मिमी बारिश और ओलों ने अर्जेंटीना के शहर को बना दिया समंदर](https://hindi.news18.com/world/rest-of-world-argentina-cordoba-storm-43mm-rain-in-35-minutes-flooding-watch-11096312.html)
-*News18 Hindi (World)* - Dec 30, 19:19 IST (iso: 2026-12-30T13:49:25+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Argentina-Storm2-2026-12-950f69b44953b2891f27002d7cd3c66d-1200x800.jpg -->
-
-अर्जेंटीना के कोर्डोबा शहर में 35 मिनट में 43 मिलीमीटर बारिश और ओलों ने तबाही मचाई। सड़कों पर पानी भरने से यातायात ठप हो गया और 20 से अधिक इलाकों में बिजली गुल हो गई। सुक्वा नदी में उफान आने से एक गाड़ी बह गई और ड्रेनेज सिस्टम फेल हो गया। अर्जेंटीना के कोर्डोबा शहर में अचानक आए तूफान ने भारी तबाही मचाई है.
-
----
-
-## यूरोप और रूस
-
-### [फ्रांस की सरकारी वेबसाइटें भी आई AI साइबर अटैक के निशाने पर, अब इसी तकनीक से होगा दुनिया में मुकाबला](https://www.patrika.com/world-news/france-ai-cyber-attacks-government-websites-mistral-21370799)
-*Patrika (World)* - Dec 30, 21:11 IST (iso: 2026-12-30T15:41:29+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Untitled-Design-2-23.webp -->
-
-फ्रांस की संसद की वेबसाइट बुधवार को बंद हो गई। AI सहायक साइबर हमले ने सरकारी प्लेटफॉर्म को निशाना बनाया। सरकार ने इस तकनीक से निपटने के लिए नए उपाय अपनाने शुरू किए हैं। Cyber Attack: दुनियाभर में साइबर हमले लगातार बढ़ रहे हैं। आर्टिफिशियल इंटेलिजेंस (AI) आने के बाद हैकर इसकी मदद से कुछ ही देर में साइट को हैक कर लेते हैं।
+दक्षिण कोरिया की राजधानी में एक बच्चे ने मां पर पुलिस बुला ली। मां उसे जबरदस्ती सब्जी खिला रही थी। बच्चा एआइ चैटबॉट की सलाह पर यह कदम उठाया। Child Calls Police on Mother: बच्चों के खाने-पीने को लेकर मां की डांट-फटकार कोई नई बात नहीं, लेकिन अब इस घरेलू नोकझोंक में AI भी शामिल हो गया है। दक्षिण कोरिया की राजधानी में एक बच्चे ने मां के खिलाफ पुलिस बुला ली।
 
 ---
 

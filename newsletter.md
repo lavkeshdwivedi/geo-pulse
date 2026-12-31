@@ -1,10 +1,32 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 31, 2026 01:29 IST
+**Updated:** December 31, 2026 06:18 IST
+
+---
+
+## Americas
+
+### [Trump has formally notified Congress of Cuba strikes, calls attack ’limited, measured, planned’](https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece)
+*The Hindu (International)* - Dec 31, 05:17 IST (iso: 2026-12-30T23:47:25+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/o5f4ud/article71875032.ece/alternates/LANDSCAPE_1200/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE.JPG -->
+
+Trump formally notified Congress of airstrikes on a Havana naval shipyard. He described the limited, measured operation as necessary to protect American interests. The action marks a direct military escalation in the ongoing dispute with Cuba. President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United States’ interests both at home and abroad and in furtherance of the United States’ national security.”.
+
+### [Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials](https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks)
+*The Guardian* - Dec 30, 22:18 IST (iso: 2026-12-30T16:48:18+00:00)
+<!-- image: https://i.guim.co.uk/img/media/b173c3f558147f7d7babcf9a84717a024e0ac3f4/142_0_3427_2742/master/3427.jpg?width=140&quality=85&auto=format&fit=max&s=07d3e6823f6b5c0bd2a7dbefe035f37d -->
+
+Donald Trump claimed Secretary of State Marco Rubio is holding productive talks with Cuban officials. These discussions follow recent US airstrikes on a Havana military facility. Trump stated his patience with the Cuban government is not unlimited. However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussionsDonald Trump boasted that Marco Rubio, his secretary of state, is having “extremely good talks” with unnamed officials in Cuba, after the airstrikes on a military facility in Havana on Monday.
 
 ---
 
 ## World
+
+### [From lip balm charms to designer vanity bags: Why beauty is becoming part of how we dress](https://www.channelnewsasia.com/lifestyle/style-beauty/beauty-accessories-chanel-dior-louis-vuitton-6724446)
+*Channel News Asia* - Dec 31, 04:48 IST (iso: 2026-12-30T23:18:52+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--HnGuumz3--/c_crop,h_690,w_1227,x_1,y_126/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/24/hero-beauty-is-how-we-dress.jpg?itok=Bo6CFVf_ -->
+
+Beauty products are evolving into fashion accessories. Lip balms now double as bag charms, while lipstick cases mimic designer handbags. This vanity wardrobe trend blends cosmetics with personal style. Brands are positioning these items as standalone fashion statements rather than just functional tools. From lip balms that double as bag charms to lipstick cases crafted like miniature designer handbags, beauty products are becoming fashion statements in their own right.
 
 ### [Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)
 *The Guardian* - Dec 31, 01:20 IST (iso: 2026-12-30T19:50:05+00:00)
@@ -20,35 +42,65 @@ Central Asian leaders are pitching their nations to global powers as key energy 
 
 ---
 
-## Americas
+## Middle East & Africa
 
-### [Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)
-*The Guardian* - Dec 31, 00:53 IST (iso: 2026-12-30T19:23:55+00:00)
+### [Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)
+*The Guardian* - Dec 31, 03:57 IST (iso: 2026-12-30T22:27:55+00:00)
 <!-- image: https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29 -->
 
 Trump claimed Rubio held productive talks with Cuba while hosting Latin American leaders. He suggested Cuban weapons might have originated from Iran. UN Security Council members condemned the recent attack on Cuba. Several airlines, including Air Europa, suspended flights to the island. US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from IranUS isolated as UN security council members condemn attack on Cuba‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to USSpain’s Air Europe was the latest airline to suspend flights to Cuba, adding to a growing list of int.
 
-### [Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials](https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks)
-*The Guardian* - Dec 30, 22:18 IST (iso: 2026-12-30T16:48:18+00:00)
-<!-- image: https://i.guim.co.uk/img/media/b173c3f558147f7d7babcf9a84717a024e0ac3f4/142_0_3427_2742/master/3427.jpg?width=140&quality=85&auto=format&fit=max&s=07d3e6823f6b5c0bd2a7dbefe035f37d -->
+### [‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out](https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out)
+*The Guardian* - Dec 31, 01:28 IST (iso: 2026-12-30T19:58:33+00:00)
+<!-- image: https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb -->
 
-Donald Trump claimed Secretary of State Marco Rubio is holding productive talks with Cuban officials. These discussions follow recent US airstrikes on a Havana military facility. Trump stated his patience with the Cuban government is not unlimited. However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussionsDonald Trump boasted that Marco Rubio, his secretary of state, is having “extremely good talks” with unnamed officials in Cuba, after the airstrikes on a military facility in Havana on Monday.
+Marco Rubio contacted Raúl Guillermo Rodríguez Castro hours after US airstrikes hit a Cuban military base. The former president remains a powerful figure in the crisis. His family’s influence could shape how the current diplomatic standoff evolves. The call underscores the complex internal dynamics within the Cuban leadership. Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attackFull report: Cuban president vows never to surrenderIn the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrej.
+
+### [Iran's Energy Crisis Forces Small Business To Close, Workers Onto Unemployment](https://www.rferl.org/a/iran-energy-shortage-unemployement-industry/33930703.html)
+*Radio Free Europe / Liberty* - Dec 30, 18:44 IST (iso: 2026-12-30T13:14:43+00:00)
+<!-- image: https://gdb.rferl.org/2d3e6923-a13e-4f8d-a008-ce9d4caf6794_cx0_cy6_cw0_w1200_h630.jpg -->
+
+Iran’s winter energy crisis is forcing small workshops to close. Power and gas cuts are pushing workers onto unemployment benefits. Labor representatives say the situation is worsening an economy already strained by war and high inflation. Power and gas cuts are forcing Iranian workshops to close and pushing workers onto unemployment benefits, labor and industry representatives say, as a winter energy crisis deepens the strain on an economy already battered by war and inflation.
+
+### [Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo](https://news.un.org/feed/view/en/story/2026/12/1169090)
+*UN News* - Dec 30, 17:30 IST (iso: 2026-12-30T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image770x420cropped.jpg -->
+
+The Democratic Republic of the Congo reported over 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces. Health authorities confirmed the figures mark the latest outbreak. The virus continues to spread through the region. More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.
+
+### [More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis](https://news.un.org/feed/view/en/story/2026/12/1169087)
+*UN News* - Dec 29, 17:30 IST (iso: 2026-12-29T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image770x420cropped.jpg -->
+
+The UN migration agency reported that over 450,000 people have been displaced in Yemen since August. The count rose by more than 53,000 in the past three weeks. The agency also noted dire conditions in rain-hit Gaza. The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).
+
+### [How Iran's Deadly Protests Unfolded](https://www.rferl.org/a/iran-protests-islamic-republic-crackdown-anniversary/33929512.html)
+*Radio Free Europe / Liberty* - Dec 29, 04:35 IST (iso: 2026-12-28T23:05:53+00:00)
+<!-- image: https://gdb.rferl.org/3c80e86f-a58d-4708-d504-08df5c3dd137_w1200_h630.jpg -->
+
+Economic protests by shopkeepers in late December 2025 escalated into a nationwide Iranian uprising. Tens of thousands of citizens took to the streets to challenge the Islamic republic. The movement marked a significant shift in domestic political dynamics. What began in late December 2025 with shopkeepers protesting Iran’s collapsing economy quickly transformed into a nationwide uprising. Tens of thousands of Iranians took to the streets, openly challenging the Islamic republic.
+
+### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
+*The Guardian* - Dec 27, 16:57 IST (iso: 2026-12-27T11:27:19+00:00)
+<!-- image: https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855 -->
+
+Nigerian President Bola Tinubu faces re-election challenges due to rising living costs, security issues, and power cuts. A police officer in Rivers state recently sought a ride to charge torches, highlighting infrastructure failures. These economic hardships are driving voter frustration against the current administration. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.
 
 ---
 
 ## Asia-Pacific
 
-### [Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9](https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451)
-*Channel News Asia* - Dec 30, 22:11 IST (iso: 2026-12-30T16:41:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--hOfbHyWX--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/22/img-20261222-wa0001.jpg?itok=LYC9lPXy -->
+### [Shanghai’s ride-hailing crackdown exposes the hidden costs of cheap rides](https://www.channelnewsasia.com/east-asia/china-shanghai-ride-hailing-crackdown-passengers-drivers-6739116)
+*Channel News Asia* - Dec 31, 03:30 IST (iso: 2026-12-30T22:00:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--alXqVQwf--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/28/twl_didistory00017.jpg?itok=lzFdHGlh -->
 
-Malaysia’s UMNO party postponed its decision on cabinet roles until January 9. Prime Minister Anwar Ibrahim had given former deputy Ahmad Zahid Hamidi until December 31 to accept a new ministerial position. Ten other UMNO officials also faced the same deadline. Anwar had given his former deputy Ahmad Zahid Hamidi until Dec 31 to decide whether to accept the new role of minister in the Prime Minister’s Department.
+Shanghai is removing unlicensed ride-hailing drivers under new safety regulations. The crackdown aims to improve service standards across the city. Passengers and drivers report that these changes will likely increase fares. The move highlights the hidden costs associated with maintaining cheaper, informal transportation options. Shanghai is weeding out unlicensed drivers and vehicles under a new law aimed at improving safety and service standards.
 
-### [China to proceed with Brahmaputra mega dam despite new concerns](https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece)
-*The Hindu (International)* - Dec 30, 17:13 IST (iso: 2026-12-30T11:43:46+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/z0x11h/article71432997.ece/alternates/LANDSCAPE_1200/IMG_CHINA-TIBET-INDIA-EN_2_1_8JDQJCDS.jpg -->
+### [China’s push to bring robots into everyday life](https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece)
+*The Hindu (International)* - Dec 30, 22:30 IST (iso: 2026-12-30T17:00:01+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/pwbfvu/article71873824.ece/alternates/LANDSCAPE_1200/AFP_C64D2KW.jpg -->
 
-Beijing will build the Brahmaputra mega dam as part of its 15th Five-Year Plan. India worries about downstream impacts, especially after recent flash floods on the Nepal-China border. The project is labeled a century-defining initiative by Chinese officials. Downstream water flow remains a critical concern for regional stability. Dubbed the ‘project of the century’ by Beijing, it has been included in China’s 15th Five-Year Plan for renewable energy; of concern to India is the impact it could have downstream, particularly in the aftermath of the recent devastating flash flood along the Nepal-China border.
+Beijing is accelerating the integration of robotics into daily life. A new Robot Mall in E-Town showcases consumer-ready automation. Driverless vehicles are now navigating city traffic alongside human drivers. This initiative bridges the gap between laboratory prototypes and widespread public use. From a massive retail ‘Robot Mall’ in E-Town to driverless vehicles navigating city traffic, Beijing is building an ecosystem that bridges the gap between laboratory prototypes and everyday consumer life and takes automation from closed track testing to city streets.
 
 ### [America’s AI revolt poised to jolt Asia’s 2027](https://asiatimes.com/2026/12/americas-ai-revolt-poised-to-jolt-asias-2027/)
 *Asia Times* - Dec 30, 13:14 IST (iso: 2026-12-30T07:44:05+00:00)
@@ -84,12 +136,6 @@ Russia launched ballistic missiles at Kyiv hours before the second phase of an a
 
 China completed 99 orbital launches in 2026, two-thirds of them commercial. State giant CASC demonstrated its Star PU space-AI module earlier this month. Beijing is moving space-based computing from prototypes to operational constellations. US regulatory rules lose effectiveness in this orbital domain. As China closed out 2026 this week with a record 99 orbital launches, two-thirds of them commercial, Beijing’s push into space-based computing is moving rapidly from prototypes toward operational constellations.
 
-### [POWs Exchanged Hours After Russian Barrage Hits Ukraine, New Year's Cease-Fire Still On Track](https://www.rferl.org/a/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html)
-*Radio Free Europe / Liberty* - Dec 30, 12:52 IST (iso: 2026-12-30T07:22:06+00:00)
-<!-- image: https://gdb.rferl.org/a6afedf8-0700-4d63-f407-08df5c400b87_tv_w1200_h630.jpg -->
-
-Russia launched ballistic missiles and drones at Kyiv overnight. The strikes occurred hours before the second phase of an agreed cease-fire was set to begin. A prisoner-of-war exchange between the two nations was also scheduled. The attacks disrupted the immediate timeline for diplomatic progress. Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place.
-
 ### [How A Viral Joke About Executions Struck A Nerve In Russia](https://www.rferl.org/a/russia-viral-execution-meme-public-discontent---dark-humor/33929248.html)
 *Radio Free Europe / Liberty* - Dec 29, 22:16 IST (iso: 2026-12-29T16:46:40+00:00)
 <!-- image: https://gdb.rferl.org/eceaede0-c095-4799-39a1-08df5c3f1f53_cx0_cy0_cw84_w1200_h630.jpg -->
@@ -107,52 +153,6 @@ Russian drone strikes continue to devastate Kramatorsk in eastern Ukraine. The c
 <!-- image: https://gdb.rferl.org/4e39c668-eec4-45a7-d325-08df5c3dd137_w1200_h630.jpg -->
 
 Satellite imagery contradicts Kremlin claims that the Crimea Bridge is fully restored for vehicle traffic. The road section remains damaged after Ukrainian strikes. Visual evidence shows the span is not operational as stated. The discrepancy highlights ongoing infrastructure challenges in the occupied region. Satellite imagery has cast light on recent claims by the Kremlin that cars are once more able to drive over the Crimea Bridge after the road section of the span was destroyed by Ukrainian strikes.
-
-### [Trump Warns US 'Not Finished' After Attack On Cuba Amid Reports Of Military Assistance From Russia](https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html)
-*Radio Free Europe / Liberty* - Dec 28, 17:20 IST (iso: 2026-12-28T11:50:42+00:00)
-<!-- image: https://gdb.rferl.org/7a80c176-45a1-49e7-8ca9-9970a49f227b_w1200_h630.jpg -->
-
-President Trump stated the United States is not finished with Cuba. The US military executed a precision strike on the island. Reports indicate Russia is providing military assistance to Havana. Washington threatens further attacks if Cuba refuses to meet its demands. President Donald Trump said the United States is "not finished" with Cuba after the military carried out a long-threatened "precision strike" against the Caribbean island nation, raising the specter of further attacks if Havana refuses to give in to Washington's demands.
-
----
-
-## Middle East & Africa
-
-### [Iran's Energy Crisis Forces Small Business To Close, Workers Onto Unemployment](https://www.rferl.org/a/iran-energy-shortage-unemployement-industry/33930703.html)
-*Radio Free Europe / Liberty* - Dec 30, 18:44 IST (iso: 2026-12-30T13:14:43+00:00)
-<!-- image: https://gdb.rferl.org/2d3e6923-a13e-4f8d-a008-ce9d4caf6794_cx0_cy6_cw0_w1200_h630.jpg -->
-
-Iran’s winter energy crisis is forcing small workshops to close. Power and gas cuts are pushing workers onto unemployment benefits. Labor representatives say the situation is worsening an economy already strained by war and high inflation. Power and gas cuts are forcing Iranian workshops to close and pushing workers onto unemployment benefits, labor and industry representatives say, as a winter energy crisis deepens the strain on an economy already battered by war and inflation.
-
-### [Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo](https://news.un.org/feed/view/en/story/2026/12/1169090)
-*UN News* - Dec 30, 17:30 IST (iso: 2026-12-30T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image770x420cropped.jpg -->
-
-The Democratic Republic of the Congo reported over 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces. Health authorities confirmed the figures mark the latest outbreak. The virus continues to spread through the region. More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.
-
-### [More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis](https://news.un.org/feed/view/en/story/2026/12/1169087)
-*UN News* - Dec 29, 17:30 IST (iso: 2026-12-29T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image770x420cropped.jpg -->
-
-The UN migration agency reported that over 450,000 people have been displaced in Yemen since August. The count rose by more than 53,000 in the past three weeks. The agency also noted dire conditions in rain-hit Gaza. The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).
-
-### [How Iran's Deadly Protests Unfolded](https://www.rferl.org/a/iran-protests-islamic-republic-crackdown-anniversary/33929512.html)
-*Radio Free Europe / Liberty* - Dec 29, 04:35 IST (iso: 2026-12-28T23:05:53+00:00)
-<!-- image: https://gdb.rferl.org/3c80e86f-a58d-4708-d504-08df5c3dd137_w1200_h630.jpg -->
-
-Economic protests by shopkeepers in late December 2025 escalated into a nationwide Iranian uprising. Tens of thousands of citizens took to the streets to challenge the Islamic republic. The movement marked a significant shift in domestic political dynamics. What began in late December 2025 with shopkeepers protesting Iran’s collapsing economy quickly transformed into a nationwide uprising. Tens of thousands of Iranians took to the streets, openly challenging the Islamic republic.
-
-### [The South African spinners looking to take motorsport to new heights](https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport)
-*The Guardian* - Dec 28, 10:30 IST (iso: 2026-12-28T05:00:10+00:00)
-<!-- image: https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae -->
-
-South African drifters are elevating a once dangerous street activity into a regulated motorsport discipline. The sport has gained international recognition and family-friendly appeal. Drivers now perform precise maneuvers in controlled arenas, drawing global attention to the country's emerging racing talent. Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust.
-
-### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
-*The Guardian* - Dec 27, 16:57 IST (iso: 2026-12-27T11:27:19+00:00)
-<!-- image: https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855 -->
-
-Nigerian President Bola Tinubu faces re-election challenges due to rising living costs, security issues, and power cuts. A police officer in Rivers state recently sought a ride to charge torches, highlighting infrastructure failures. These economic hardships are driving voter frustration against the current administration. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.
 
 ---
 
