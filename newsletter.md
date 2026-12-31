@@ -1,16 +1,16 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** December 31, 2026 06:18 IST
+**Updated:** December 31, 2026 13:01 IST
 
 ---
 
 ## Americas
 
-### [Trump has formally notified Congress of Cuba strikes, calls attack ’limited, measured, planned’](https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece)
-*The Hindu (International)* - Dec 31, 05:17 IST (iso: 2026-12-30T23:47:25+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/o5f4ud/article71875032.ece/alternates/LANDSCAPE_1200/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE.JPG -->
+### [U.S. intelligence has not found Cuba developing missiles cited by Trump: report](https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece)
+*The Hindu (International)* - Dec 31, 12:23 IST (iso: 2026-12-31T06:53:57+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/eknb59/article71875660.ece/alternates/LANDSCAPE_1200/AP12_31_2026_000001A.jpg -->
 
-Trump formally notified Congress of airstrikes on a Havana naval shipyard. He described the limited, measured operation as necessary to protect American interests. The action marks a direct military escalation in the ongoing dispute with Cuba. President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United States’ interests both at home and abroad and in furtherance of the United States’ national security.”.
+U. S. intelligence reports found no evidence Cuba is developing the missiles Trump cited. Democrats, set to control Congress in January, plan to probe the administration's rationale for striking a Latin American neighbor. This follows the U. S. raid on Venezuela that seized its president. Democrats, who will take control of Congress in January, have promised to ‌examine the administration’s reasons for attacking a Latin American neighbour just one year after the U. S.
 
 ### [Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials](https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks)
 *The Guardian* - Dec 30, 22:18 IST (iso: 2026-12-30T16:48:18+00:00)
@@ -20,29 +20,13 @@ Donald Trump claimed Secretary of State Marco Rubio is holding productive talks 
 
 ---
 
-## World
-
-### [From lip balm charms to designer vanity bags: Why beauty is becoming part of how we dress](https://www.channelnewsasia.com/lifestyle/style-beauty/beauty-accessories-chanel-dior-louis-vuitton-6724446)
-*Channel News Asia* - Dec 31, 04:48 IST (iso: 2026-12-30T23:18:52+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--HnGuumz3--/c_crop,h_690,w_1227,x_1,y_126/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/24/hero-beauty-is-how-we-dress.jpg?itok=Bo6CFVf_ -->
-
-Beauty products are evolving into fashion accessories. Lip balms now double as bag charms, while lipstick cases mimic designer handbags. This vanity wardrobe trend blends cosmetics with personal style. Brands are positioning these items as standalone fashion statements rather than just functional tools. From lip balms that double as bag charms to lipstick cases crafted like miniature designer handbags, beauty products are becoming fashion statements in their own right.
-
-### [Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)
-*The Guardian* - Dec 31, 01:20 IST (iso: 2026-12-30T19:50:05+00:00)
-<!-- image: https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d -->
-
-Global temperatures have climbed back above two degrees Celsius above preindustrial levels. A record-breaking El Niño event continues to intensify. The Pacific region faces deadly floods in the east and severe droughts in the west. Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.
-
-### [Central Asia Countries Court Global Powers As Citizens Struggle To Keep Warm](https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html)
-*Radio Free Europe / Liberty* - Dec 29, 17:19 IST (iso: 2026-12-29T11:49:01+00:00)
-<!-- image: https://gdb.rferl.org/9d4002b0-f76b-48c6-f2aa-08df5c400b87_cx0_cy4_cw0_w1200_h630.jpg -->
-
-Central Asian leaders are pitching their nations to global powers as key energy and trade hubs. They emphasize their role in AI and critical minerals. Meanwhile, millions of citizens face winter blackouts and soaring utility bills. Fuel stations have shuttered across the region. As 2026 draws to a close, Central Asian leaders are courting global powers, pitching their nations as vital energy suppliers, trade hubs, and centers for AI and critical minerals.
-
----
-
 ## Middle East & Africa
+
+### [After 30 years, is the ANC’s domination of South African politics fading?](https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading)
+*The Guardian* - Dec 31, 11:30 IST (iso: 2026-12-31T06:00:44+00:00)
+<!-- image: https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e -->
+
+The African National Congress is losing its grip on South African politics after three decades. Poor service delivery and corruption allegations hurt the party in November's local elections. The former liberation movement struggles to implement necessary changes as it prepares to select a new leader next year. Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent electionsAs the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline.
 
 ### [Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)
 *The Guardian* - Dec 31, 03:57 IST (iso: 2026-12-30T22:27:55+00:00)
@@ -80,49 +64,21 @@ The UN migration agency reported that over 450,000 people have been displaced in
 
 Economic protests by shopkeepers in late December 2025 escalated into a nationwide Iranian uprising. Tens of thousands of citizens took to the streets to challenge the Islamic republic. The movement marked a significant shift in domestic political dynamics. What began in late December 2025 with shopkeepers protesting Iran’s collapsing economy quickly transformed into a nationwide uprising. Tens of thousands of Iranians took to the streets, openly challenging the Islamic republic.
 
-### [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)
-*The Guardian* - Dec 27, 16:57 IST (iso: 2026-12-27T11:27:19+00:00)
-<!-- image: https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855 -->
+### [The South African spinners looking to take motorsport to new heights](https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport)
+*The Guardian* - Dec 28, 10:30 IST (iso: 2026-12-28T05:00:10+00:00)
+<!-- image: https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae -->
 
-Nigerian President Bola Tinubu faces re-election challenges due to rising living costs, security issues, and power cuts. A police officer in Rivers state recently sought a ride to charge torches, highlighting infrastructure failures. These economic hardships are driving voter frustration against the current administration. Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.
-
----
-
-## Asia-Pacific
-
-### [Shanghai’s ride-hailing crackdown exposes the hidden costs of cheap rides](https://www.channelnewsasia.com/east-asia/china-shanghai-ride-hailing-crackdown-passengers-drivers-6739116)
-*Channel News Asia* - Dec 31, 03:30 IST (iso: 2026-12-30T22:00:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--alXqVQwf--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/28/twl_didistory00017.jpg?itok=lzFdHGlh -->
-
-Shanghai is removing unlicensed ride-hailing drivers under new safety regulations. The crackdown aims to improve service standards across the city. Passengers and drivers report that these changes will likely increase fares. The move highlights the hidden costs associated with maintaining cheaper, informal transportation options. Shanghai is weeding out unlicensed drivers and vehicles under a new law aimed at improving safety and service standards.
-
-### [China’s push to bring robots into everyday life](https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece)
-*The Hindu (International)* - Dec 30, 22:30 IST (iso: 2026-12-30T17:00:01+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/pwbfvu/article71873824.ece/alternates/LANDSCAPE_1200/AFP_C64D2KW.jpg -->
-
-Beijing is accelerating the integration of robotics into daily life. A new Robot Mall in E-Town showcases consumer-ready automation. Driverless vehicles are now navigating city traffic alongside human drivers. This initiative bridges the gap between laboratory prototypes and widespread public use. From a massive retail ‘Robot Mall’ in E-Town to driverless vehicles navigating city traffic, Beijing is building an ecosystem that bridges the gap between laboratory prototypes and everyday consumer life and takes automation from closed track testing to city streets.
-
-### [America’s AI revolt poised to jolt Asia’s 2027](https://asiatimes.com/2026/12/americas-ai-revolt-poised-to-jolt-asias-2027/)
-*Asia Times* - Dec 30, 13:14 IST (iso: 2026-12-30T07:44:05+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Data-Centers-AI-Data-Center-Protest-2026-US.jpg -->
-
-A NIMBY backlash against AI data centers is spreading from America to Asia. Asian governments face pressure as communities reject local infrastructure for AI. This revolt complicates regional tech adoption plans. The conflict highlights the tension between desired technology and local acceptance. TOKYO – America’s latest export to Asia isn’t a semiconductor, an AI chatbot or another Donald Trump tariff.
-
-### [Part Three gets China release despite row over Dalai Lama remarks](https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks)
-*The Guardian* - Dec 30, 11:10 IST (iso: 2026-12-30T05:40:44+00:00)
-<!-- image: https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=140&quality=85&auto=format&fit=max&s=a163ba0b8263ef8cd61920c392145ad6 -->
-
-Dune: Part Three screenings resume in China from Thursday. This follows the cancellation of local premieres after a costume designer cited the Dalai Lama as inspiration for a character's robe. Ticket platforms now show the film available for purchase. Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée ChalametScreenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was qu.
-
-### [Europe and China’s biotech bridge buckling under geopolitics](https://asiatimes.com/2026/12/europe-and-chinas-biotech-bridge-buckling-under-geopolitics/)
-*Asia Times* - Dec 30, 10:05 IST (iso: 2026-12-30T04:35:09+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Biotech-China-Scientist.jpg -->
-
-Europe faces a strategic dilemma as it seeks to leverage China's biotechnology boom while maintaining autonomy. The US Congress recently passed the MATCH Act to align semiconductor export controls among allies. Washington may next push for similar coordination on biotech restrictions, complicating European efforts to balance economic benefit with geopolitical security. As 2027 begins, Europe faces a strategic dilemma: how to benefit from China’s biotechnology boom while preserving its autonomy amid intensifying geopolitical competition.
+South African spinners are elevating a once gangland pursuit into official motorsport. Drivers perform stunts like jumping from moving vehicles to hype crowds. The sport has evolved into a family-friendly event attracting international attention and organized competition on gravel arenas. Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust.
 
 ---
 
 ## Europe & Russia
+
+### [Kering CEO apologises for saying Gucci's biggest spenders were milked 'like cows'](https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece)
+*The Hindu (International)* - Dec 31, 11:27 IST (iso: 2026-12-31T05:57:21+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/priowv/article71875460.ece/alternates/LANDSCAPE_1200/2025-09-29T173423Z_674694895_RC2T1HA19DRE_RTRMADP_3_FASHION-PARIS-YSL.JPG -->
+
+Kering CEO apologised for describing Gucci's top spenders as milked like cows. A leaked video showed him calling luxury consumers who spend 100,000 euros annually crazy people. The remarks triggered a public backlash against the French parent company and its flagship Italian brand. Gucci and its French parent company, Kering, have been facing a backlash after a leaked video showed de Meo describing high-end luxury consumers who spend as much as 100,000 euros a year (more than $106,000) as “crazy people.”.
 
 ### [Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire](https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html)
 *Radio Free Europe / Liberty* - Dec 30, 20:12 IST (iso: 2026-12-30T14:42:18+00:00)
@@ -153,6 +109,50 @@ Russian drone strikes continue to devastate Kramatorsk in eastern Ukraine. The c
 <!-- image: https://gdb.rferl.org/4e39c668-eec4-45a7-d325-08df5c3dd137_w1200_h630.jpg -->
 
 Satellite imagery contradicts Kremlin claims that the Crimea Bridge is fully restored for vehicle traffic. The road section remains damaged after Ukrainian strikes. Visual evidence shows the span is not operational as stated. The discrepancy highlights ongoing infrastructure challenges in the occupied region. Satellite imagery has cast light on recent claims by the Kremlin that cars are once more able to drive over the Crimea Bridge after the road section of the span was destroyed by Ukrainian strikes.
+
+---
+
+## World
+
+### [Microsoft boss reveals his 15 AI predictions for next year](https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808)
+*Sky News World* - Dec 31, 08:44 IST (iso: 2026-12-31T03:14:00+00:00)
+<!-- image: https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309 -->
+
+Microsoft's AI chief warned of a major loss of control incident next year. He described rapid AI development as the greatest challenge our species has ever faced. The executive outlined fifteen specific predictions for the technology's trajectory over the coming twelve months. Artificial intelligence will cause a "major loss of control incident" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as "the greatest challenge our species has ever faced".
+
+### [Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)
+*The Guardian* - Dec 31, 01:20 IST (iso: 2026-12-30T19:50:05+00:00)
+<!-- image: https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d -->
+
+Global temperatures have climbed back above two degrees Celsius above preindustrial levels. A record-breaking El Niño event continues to intensify. The Pacific region faces deadly floods in the east and severe droughts in the west. Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.
+
+### [Central Asia Countries Court Global Powers As Citizens Struggle To Keep Warm](https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html)
+*Radio Free Europe / Liberty* - Dec 29, 17:19 IST (iso: 2026-12-29T11:49:01+00:00)
+<!-- image: https://gdb.rferl.org/9d4002b0-f76b-48c6-f2aa-08df5c400b87_cx0_cy4_cw0_w1200_h630.jpg -->
+
+Central Asian leaders are pitching their nations to global powers as key energy and trade hubs. They emphasize their role in AI and critical minerals. Meanwhile, millions of citizens face winter blackouts and soaring utility bills. Fuel stations have shuttered across the region. As 2026 draws to a close, Central Asian leaders are courting global powers, pitching their nations as vital energy suppliers, trade hubs, and centers for AI and critical minerals.
+
+---
+
+## Asia-Pacific
+
+### [America’s AI revolt poised to jolt Asia’s 2027](https://asiatimes.com/2026/12/americas-ai-revolt-poised-to-jolt-asias-2027/)
+*Asia Times* - Dec 30, 13:14 IST (iso: 2026-12-30T07:44:05+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Data-Centers-AI-Data-Center-Protest-2026-US.jpg -->
+
+A NIMBY backlash against AI data centers is spreading from America to Asia. Asian governments face pressure as communities reject local infrastructure for AI. This revolt complicates regional tech adoption plans. The conflict highlights the tension between desired technology and local acceptance. TOKYO – America’s latest export to Asia isn’t a semiconductor, an AI chatbot or another Donald Trump tariff.
+
+### [Part Three gets China release despite row over Dalai Lama remarks](https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks)
+*The Guardian* - Dec 30, 11:10 IST (iso: 2026-12-30T05:40:44+00:00)
+<!-- image: https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=140&quality=85&auto=format&fit=max&s=a163ba0b8263ef8cd61920c392145ad6 -->
+
+Dune: Part Three screenings resume in China from Thursday. This follows the cancellation of local premieres after a costume designer cited the Dalai Lama as inspiration for a character's robe. Ticket platforms now show the film available for purchase. Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée ChalametScreenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was qu.
+
+### [Europe and China’s biotech bridge buckling under geopolitics](https://asiatimes.com/2026/12/europe-and-chinas-biotech-bridge-buckling-under-geopolitics/)
+*Asia Times* - Dec 30, 10:05 IST (iso: 2026-12-30T04:35:09+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Biotech-China-Scientist.jpg -->
+
+Europe faces a strategic dilemma as it seeks to leverage China's biotechnology boom while maintaining autonomy. The US Congress recently passed the MATCH Act to align semiconductor export controls among allies. Washington may next push for similar coordination on biotech restrictions, complicating European efforts to balance economic benefit with geopolitical security. As 2027 begins, Europe faces a strategic dilemma: how to benefit from China’s biotechnology boom while preserving its autonomy amid intensifying geopolitical competition.
 
 ---
 
