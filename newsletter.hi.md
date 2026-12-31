@@ -1,44 +1,80 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** December 31, 2026 21:21 IST
+**अपडेट:** January 01, 2027 03:08 IST
 
 ---
 
-## मध्य पूर्व और अफ्रीका
+## यूरोप और रूस
 
-### [होर्मुज में माइंस से दहला समुद्र, 7 तेल टैंकरों में आग, ईरान ने अमेरिका को दिखाई आंख](https://hindi.news18.com/world/middle-east-iran-claims-seven-oil-tankers-fire-hormuz-strait-sea-mines-trump-us-warning-araghchi-11099025.html)
-*News18 Hindi (World)* - Dec 31, 21:12 IST (iso: 2026-12-31T15:42:04+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/hormuz-20-2026-12-795b69729e1680c6896996e9b3fc48b1-1200x800.jpg -->
+### [नए साल में किस राशि की खुलेगी किस्मत और किसे रहना होगा सावधान? यहां जानें अपना भविष्य](https://www.amarujala.com/photo-gallery/astrology/predictions/lal-kitab-varshik-rashifal-2027-yearly-prediction-all-zodiac-signs-2027-horoscope-predictions-2026-12-01)
+*Amar Ujala National* - Jan 01, 12:50 IST (iso: 2027-01-01T07:20:03+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/05/ll-katab-varashhaka-rashafal-2027_1e0bf7dd33af89e894ea1b24d12fa2a6.jpeg?w=1200&dpr=1.0 -->
 
-ईरानी नौसेना ने दावा किया कि होर्मुज में बारूदी सुरंगों से टकराकर सात तेल टैंकरों में आग लगी। दो रातों में प्रभावित जहाजों की संख्या 13 हो गई। ईरान ने अमेरिका से सुरक्षा गारंटी की मांग की है। ईरानी नौसेना ने दावा किया है कि होर्मुज स्ट्रेट में समुद्री बारूदी सुरंगों से टकराकर सात तेल टैंकरों में आग लग गई.
+लाल किताब के अनुसार 2027 में सभी बारह राशियों के लिए नए अवसर और बदलाव संभावित हैं। ग्रहों की चाल का विशेष महत्व रहेगा। मेष से मीन तक सभी के लिए शुभ फल और उपायों की जानकारी दी गई है। नया साल सभी 12 राशियों के लिए कई बदलाव और नए अवसर लेकर आ सकता है। आइए जानते हैं, साल 2027 में मेष से मीन तक सभी राशियों का भविष्य कैसा रहेगा और किन उपायों से शुभ फल प्राप्त हो सकते हैं।
 
-### [ईरान जंग में किसे हुआ फायदा? अमेरिका, रूस, तुर्की और ओमान बने सबसे बड़े विजेता, समझें कैसे?](https://hindi.news18.com/world/middle-east-iran-war-us-israel-attacks-biggest-beneficiaries-american-energy-defense-companies-russia-turkey-oman-11098681.html)
-*News18 Hindi (World)* - Dec 31, 18:28 IST (iso: 2026-12-31T12:58:24+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/iran-wart-2026-12-6ddb893623bd66f1767478af11a76cb3-1200x800.jpg -->
+### [कहीं बारिश तो कहीं बर्फबारी, नये साल पर कैसा रहेगा मौसम? IMD ने दिया अपडेट](https://www.abplive.com/news/india/weather-update-india-tomorrow-1st-january-2027-imd-report-of-delhi-mumbai-up-bihar-3234267)
+*ABP Live (India)* - Dec 31, 23:11 IST (iso: 2026-12-31T17:41:54+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/31/8c2fba38020f6ac8879560dc3045dbc717987377202901115_original.png?impolicy=abp_cdn&imwidth=1200 -->
 
-चीन की एक रिपोर्ट के अनुसार, ईरान पर हमलों के दौरान अमेरिकी गैस और हथियार कंपनियों को निर्यात बढ़ने से लाभ मिला. रूस को तेल की मांग से फायदा हुआ. तुर्की के हथियार सौदे बढ़े और ओमान ने होर्मुज से बाहर अपने बंदरगाहों से तेल बेचा. चीन की एक स्टडी के मुताबिक, ईरान पर अमेरिका और इजरायल के हमलों के बीच कुछ देशों और कंपनियों को आर्थिक फायदा हुआ.
-
-### [खामेनेई के एडमिरल जासूस निकले? रातोंरात टॉप कमांडरों को एक जगह बुलाया… ताजा कार्रवाई से ईरान में](https://www.patrika.com/world-news/us-iran-war-ali-shamkhani-spy-investigation-ali-khamenei-attack-21381455)
-*Patrika (World)* - Dec 31, 15:31 IST (iso: 2026-12-31T10:01:41+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Ali-Shamkhani-Spy-Investigation.webp -->
-
-ईरान ने पूर्व सुप्रीम लीडर अली खामेनेई की मौत की जांच में नया मोड़ दिया है। जांच एजेंसी ने एडमिरल अली शामखानी पर विदेशी खुफिया एजेंसी के लिए काम करने का शक जताया है। इसी सिलसिले में गुप्त जांच शुरू की गई है। Ali Khamenei Death Investigation: ईरान अपने पूर्व सुप्रीम लीडर अली खामेनेई की मौत के पीछे छिपे सवालों के जवाब तलाश रहा है।
-
-### [23 लोगों की मौत, कई घायल; जॉर्जिया जा रहा पर्यटकों का वाहन 50 मीटर गहरी खाई में गिरा](https://www.amarujala.com/world/istanbul-bus-crash-on-highway-in-eastern-turkiye-kills-many-people-and-injured-2026-12-31)
-*Amar Ujala World* - Dec 31, 12:56 IST (iso: 2026-12-31T07:26:01+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/07/07/hathasa-sakataka-tasavara_d67468dfb9ca7486dcbba8dc03da3f4d.jpeg?w=1200&dpr=1.0 -->
-
-तुर्किये में जॉर्जिया जा रही टूर बस 50 मीटर गहरी खाई में गिर गई। इस हादसे में 23 यात्रियों की मौत हो गई और कई अन्य घायल हुए। जॉर्जिया जा रही टूर बस 50 मीटर गहरी खाई में गिरी, 23 यात्रियों की मौत; कई घायल। 23 लोगों की मौत, कई घायल; जॉर्जिया जा रहा पर्यटकों का वाहन 50 मीटर गहरी खाई में गिरा।
-
-### [टूरिस्ट बस 50 मीटर गहरी खाई में गिरी, 23 लोगों की मौत, 25 घायल](https://www.patrika.com/world-news/turkey-tour-bus-accident-23-dead-25-injured-erzurum-21380693)
-*Patrika (World)* - Dec 31, 12:46 IST (iso: 2026-12-31T07:16:26+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Turkey-Tour-Bus-Accident.webp -->
-
-पूर्वी तुर्किये में पर्यटकों से भरी बस अनियंत्रित होकर गहरी खाई में जा गिरी। इस हादसे में 23 लोगों की मौत हुई और 23 अन्य घायल हो गए। Turkey Tour Bus Accident: पूर्वी तुर्किए में गुरुवार को भीषण सड़क हादसा हो गया। यहां पर्यटकों से भरी एक बस अनियंत्रित होकर गहरी खाई में जा गिरी। इस हादसे में 23 लोगों की मौत हो गई, जबकि 23 अन्य लोग घायल हो गए।
+भारतीय मौसम विज्ञान विभाग ने उत्तर भारत में घने कोहरे की चेतावनी दी है। उत्तर-पश्चिम में कोल्ड वेव और पूर्वी भारत में तापमान गिरने की संभावना है। नया वेस्टर्न डिस्टर्बेंस पहाड़ी राज्यों में बारिश और बर्फबारी ला सकता है। भारत देश के कई हिस्सों में कड़ाके की ठंड के बीच शुक्रवार (1 जनवरी 2027) से नए साल का स्वागत होने वाला है.
 
 ---
 
 ## एशिया-प्रशांत
+
+### [पीएम तारिक रहमान ने नए साल पर प्रधानमंत्री मोदी को भेजा जामदानी कुर्ता, और किन-किन नेताओं को भेजा](https://www.amarujala.com/world/bangladesh-pm-rahman-sends-jamdani-kurta-to-prime-minister-modi-for-new-year-which-other-leaders-received-one-2027-01-01)
+*Amar Ujala Breaking* - Jan 01, 12:42 IST (iso: 2027-01-01T07:12:08+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/parathhanamatara-narathara-matha_81ad372af508a5ca107f60c9de7eb324.jpeg?w=1200&dpr=1.0 -->
+
+बांग्लादेश के प्रधानमंत्री तारिक रहमान ने नए साल पर भारतीय प्रधानमंत्री नरेंद्र मोदी को जामदानी कुर्ता भेजा। इस मौके पर अन्य कई नेताओं को भी उपहार भेजे गए। यह कदम द्विपक्षीय संबंधों में नए साल की शुभकामनाओं का हिस्सा है। पीएम तारिक रहमान ने नए साल पर प्रधानमंत्री मोदी को भेजा जामदानी कुर्ता, और किन-किन नेताओं को भेजा।
+
+### [होर्मुज जलडमरूमध्य में फिर जहाज पर हमला, दो भारतीय नाविक लापता; तलाश जारी](https://www.amarujala.com/world/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-2027-01-01)
+*Amar Ujala Breaking* - Jan 01, 02:26 IST (iso: 2026-12-31T20:56:52+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/05/31/us-military-disables-commercial-ship-heading-to-iran-with-hellfire-missile_26fafcc4d910c5fbf1c1f8eb8b123324.jpeg?w=1200&dpr=1.0 -->
+
+होर्मुज जलडमरूमध्य में एक जहाज पर हमला हो गया। इस घटना में दो भारतीय नाविक लापता हो गए। तलाश की कार्रवाई अभी भी जारी है। क्षेत्र में सुरक्षा स्थिति की चिंता बढ़ गई है। पश्चिम एशिया: होर्मुज जलडमरूमध्य में फिर जहाज पर हमला, दो भारतीय नाविक लापता; तलाश जारी।
+
+### [दुनिया में छाया नए साल का खुमार, जश्न के साथ 2027 का स्वागत, सीएम शुभेंदु ने दी बधाई](https://www.amarujala.com/live/world/new-year-2027-live-kiribati-new-zealand-india-australia-and-other-nation-greetings-nav-varsh-celebrations-news-2026-12-31)
+*Amar Ujala Breaking* - Jan 01, 02:17 IST (iso: 2026-12-31T20:47:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/sal-2027-ka-bhavaya-aagaja_af24fcd93bce332a76fa21fa55358cde.gif?w=1200&dpr=1.0 -->
+
+ऑकलैंड और सिडनी में आतिशबाजी के साथ 2027 का स्वागत हुआ। कुछ घंटों बाद भारत में भी जश्न शुरू हुआ। पश्चिम बंगाल के मुख्यमंत्री शुभेंदु ने नए साल की बधाई दी। New Year 2027 LIVE: ऑकलैंड के स्काई टॉवर से लेकर सिडनी हार्बर ब्रिज तक आतिशबाजी, कुछ घंटे बाद भारत में भी जश्न। दुनिया में छाया नए साल का खुमार, जश्न के साथ 2027 का स्वागत, सीएम शुभेंदु ने दी बधाई।
+
+### [नए साल पर पाकिस्तानी सेना में पसरा मातम, BLA और टीटीपी के 3 हमलों में 27 जवान ढेर, आसिम मुनीर पर उठ](https://hindi.news18.com/world/south-asia-bla-ttp-3-deadly-attacks-killed-27-pakistan-military-jawan-asim-munir-balochistan-khyber-pakhtunkhwa-11099266.html)
+*News18 Hindi (World)* - Jan 01, 02:10 IST (iso: 2026-12-31T20:40:35+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/Pakistan-Army-2027-01-595b1706e019439da8a591f3f68c6650-1200x800.jpg -->
+
+न्यू ईयर ईव पर बलूचिस्तान और खैबर पख्तूनख्वा में तीन आतंकी हमले हुए। बीएलए और टीटीपी के हमलों में 27 पाकिस्तानी सैनिक मारे गए। नोशकी में ड्रोन हमला सबसे बड़ा था। Pakistan News: न्यू ईयर ईव पर पाकिस्तान में जश्न का माहौल मातम और दहशत में बदल गया. साल 2026 की आखिरी रात को बलूचिस्तान और खैबर पख्तूनख्वा में हुए तीन भीषण आतंकी हमलों ने पाकिस्तानी सेना की कमर तोड़कर रख दी.
+
+### [बीएलए का पाकिस्तानी सेना पर बड़ा हमला: मुठभेड़ में 23 सैनिकों की मौत, सुरक्षा चौकी को बनाया निशाना](https://www.amarujala.com/world/pakistan-army-said-23-soldiers-killed-45-terrorists-neutralized-in-security-operations-2027-01-01)
+*Amar Ujala Breaking* - Jan 01, 01:16 IST (iso: 2026-12-31T19:46:04+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/10/08/pakistan-pakistan-army_08ab40ccdc622e161744f690e42300f9.jpeg?w=1200&dpr=1.0 -->
+
+बीएलए ने पाकिस्तानी सेना पर बड़ा हमला किया। मुठभेड़ में 23 सैनिकों की मौत हुई। बीएलए का दावा है कि 45 लड़ाकों को ढेर किया गया। बीएलए का पाकिस्तान पर बड़ा हमला: मुठभेड़ में 23 सैनिकों की मौत, 45 लड़ाकों को ढेर करने का दावा। बीएलए का पाकिस्तानी सेना पर बड़ा हमला: मुठभेड़ में 23 सैनिकों की मौत, सुरक्षा चौकी को बनाया निशाना।
+
+### [13500 आतिशबाजी से जगमगाया आसमान, कहीं 108 बार बजी मंदिर की घंटियां... दुनिया ने ऐसे किया 2027 का](https://hindi.news18.com/world/rest-of-world-13500-fireworks-lit-up-sky-temple-bells-rang-this-is-how-the-world-welcomed-2027-see-new-year-celebration-pics-photogallery-11099171.html)
+*News18 Hindi (World)* - Dec 31, 23:38 IST (iso: 2026-12-31T18:08:16+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Happy-New-year-2026-12-79f56a8825fab7ad187afebb19edf211-1200x800.jpg -->
+
+किरिबाती ने सबसे पहले 2027 में कदम रखा। इसके बाद न्यूजीलैंड और ऑस्ट्रेलिया में जश्न मनाया गया। जापान में आधुनिक आतिशबाजी के साथ पारंपरिक धार्मिक रस्मों का आयोजन किया गया। 2026 को अलविदा कहकर दुनियाभर में पूरे जोश के साथ 2027 का स्वागत हुआ. कहीं आसमान रंग-बिरंगी आतिशबाजी से जगमगा उठा, तो कहीं मंदिरों की घंटियों और पारंपरिक रस्मों के बीच नए साल का आगाज हुआ.
+
+### [बांग्लादेश की 'गुडविल डिप्लोमेसी', तारिक रहमान ने PM मोदी को भेजा नए साल का तोहफा; क्या रिश्तों पर](https://hindi.news18.com/news/nation/sheikh-hasina-tension-goodwill-diplomacy-tarique-rahman-send-new-year-gift-to-pm-modi-india-bangladesh-relationship-11098938.html)
+*News18 Hindi (World)* - Dec 31, 22:51 IST (iso: 2026-12-31T17:21:43+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/Narendra-Modi-Tarique-Rahman-2026-12-edaa3de0d2141f296287d3c6e5b81fa1-1200x800.jpg -->
+
+बांग्लादेश के प्रधानमंत्री तारिक रहमान ने भारत के प्रधानमंत्री नरेंद्र मोदी को नए साल का तोहफा भेजा। इस कूटनीतिक शिष्टाचार को क्षेत्रीय सद्भाव और पड़ोसी संबंधों को मजबूत करने की दिशा में देखा जा रहा है। India Bangladesh Relations: तारिक रहमान की इस पहल को क्षेत्रीय सद्भाव, आपसी विश्वास और पड़ोसी देशों के साथ बेहतर संबंधों की दिशा में सद्भावना के प्रयास के तौर पर देखा जा रहा है.
+
+### [PoK को लेकर केंद्रीय मंत्री अश्विनी वैष्णव का बड़ा बयान, 'जल्द भारत का...'](https://www.abplive.com/news/india/ashwini-vaishnaw-says-that-day-will-come-soon-when-pok-becomes-a-part-of-india-again-in-delhi-3234277)
+*ABP Live (India)* - Dec 31, 22:41 IST (iso: 2026-12-31T17:11:49+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/31/32ab7220cb185ca96beb448ca152cb3c17987359271161126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+केंद्रीय मंत्री अश्विनी वैष्णव ने कहा कि जल्द पाकिस्तान के कब्जे वाले कश्मीर भारत में शामिल हो सकता है। उन्होंने 2026 को ऐतिहासिक वर्ष बताया और 2027 को नई संभावनाओं वाला साल बताया। केंद्रीय मंत्री अश्विनी वैष्णव ने गुरुवार को पाकिस्तान के कब्जे वाले कश्मीर (PoK) के भारत का हिस्सा बनने को लेकर बड़ा बयान दिया है. उन्होंने कहा ‘शायद वह दिन भी जल्द आ सकता है, जब पीओके भारत में वापस शामिल हो जाएगा.
+
+### [7 सालों में 314 भगोड़ों को वापस लाया गया भारत, 43 देशों से किया गया प्रत्यर्पण](https://www.abplive.com/news/india/314-fugitives-brought-back-to-india-between-2019-and-2026-from-43-countries-3234249)
+*ABP Live (India)* - Dec 31, 20:58 IST (iso: 2026-12-31T15:28:37+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/31/96386104fcb4b8979e46a55b87ad5e5f17987306772741126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+भारत ने 2019 से 2026 के बीच 43 देशों से 314 भगोड़े अपराधियों को प्रत्यर्पित किया। मोदी सरकार की नीतियों और एजेंसियों की कार्रवाई से यह प्रक्रिया तेज हुई। देशवापसी की संख्या में उल्लेखनीय वृद्धि दर्ज की गई। मोदी सरकार की नीतियों और भारत की एजेंसियों की कार्रवाई के तहत देश ने पिछले सात सालों के दरम्यान भगौड़े अपराधियों के प्रत्यर्पण और देशवापसी की प्रक्रिया में बड़ी जीत हासिल की है.
 
 ### [चीन ताइवान पर कैसे कर सकता है हमला, ये हैं 3 तरीके, ट्रंप ने पहले ही डाल दिए हथियार, बोले, 'हम कुछ](https://hindi.news18.com/world/china-donald-trump-taiwan-china-attack-us-response-pentagon-report-three-chinese-war-plans-taiwan-11098876.html)
 *News18 Hindi (World)* - Dec 31, 20:56 IST (iso: 2026-12-31T15:26:55+00:00)
@@ -46,11 +82,29 @@
 
 ट्रंप ने दावा किया कि चीन के ताइवान पर हमले में अमेरिका हस्तक्षेप नहीं करेगा। पेंटागन की रिपोर्ट में मिसाइल हमला, घेराबंदी और सेना उतारने के तीन विकल्प बताए गए हैं। China Attack On US Plan: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के कथित बयान ने ताइवान की सुरक्षा को लेकर सवाल खड़े कर दिए हैं. वॉशिंगटन पोस्ट के पत्रकार के मुताबिक, ट्रंप ने कहा कि चीन के हमले की स्थिति में अमेरिका कुछ नहीं कर पाएगा.
 
+### [नक्सलवाद पर मोदी सरकार का बड़ा प्रहार, 126 से शून्य हुए प्रभावित जिले](https://www.abplive.com/news/india/naxal-free-india-2026-amit-shah-naxalism-operations-data-3234238)
+*ABP Live (India)* - Dec 31, 20:55 IST (iso: 2026-12-31T15:25:14+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/31/fbc035ed030124cc6da32f968976a4fc17987292489981115_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+भारत ने 31 मार्च 2026 तक सभी जिलों को नक्सल प्रभावित श्रेणी से बाहर करने का लक्ष्य रखा। सुरक्षा अभियानों और विकास योजनाओं से प्रभावित जिलों की संख्या 126 से घटकर शून्य हो गई। छह दशकों पुरानी चुनौती का समाधान हुआ। भारत की आंतरिक सुरक्षा के लिहाज से साल 2026 को नक्सलवाद के खिलाफ अभियान में एक अहम पड़ाव के रूप में देखा जा रहा है.
+
+### [बांग्लादेश में हसीना की वापसी की घोषणा के बाद हिंसा, 42 लोगों की मौत, करीब 25 हजार गिरफ्तार](https://www.patrika.com/world-news/bangladesh-violence-42-killed-25000-arrested-sheikh-hasina-return-21382451)
+*Patrika (World)* - Dec 31, 20:45 IST (iso: 2026-12-31T15:15:07+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Sheikh-Hasina-5.webp -->
+
+बांग्लादेश में शेख हसीना की वापसी की घोषणा के बाद 17 नवंबर से 28 दिसंबर 2026 तक हिंसा फैली। इस दौरान कम से कम 42 लोगों की मौत हुई। पुलिस ने नवंबर और दिसंबर में करीब 25 हजार लोगों को गिरफ्तार किया। Sheikh Hasina: बांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की देश वापसी की घोषणा के बाद राजनीतिक तनाव और हिंसा बढ़ गई है।
+
 ### [आपदा जोखिम घटाने के लिए नेपाल का बड़ा फैसला, पांच साल के रोडमैप को मंजूरी](https://www.patrika.com/world-news/nepal-multi-hazard-early-warning-system-bhotekoshi-flood-21382417)
 *Patrika (World)* - Dec 31, 20:41 IST (iso: 2026-12-31T15:11:04+00:00)
 <!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Nepal-disaster-management-1.webp -->
 
 नेपाल सरकार ने आपदा जोखिम घटाने के लिए पांच साल के रोडमैप को मंजूरी दी। इसमें सेल ब्रॉडकास्टिंग, सायरन और उपग्रह तकनीक का उपयोग होगा। यह एकीकृत पूर्व चेतावनी प्रणाली होगी। Nepal Early Warning System: नेपाल सरकार ने गुरुवार को घोषणा की कि वह आपदा के जोखिमों को कम करने के लिए एक एकीकृत 'मल्टी-हैज़र्ड अर्ली वार्निंग सिस्टम' (कई तरह के खतरों की पूर्व चेतावनी प्रणाली) विकसित कर रही है।
+
+### [नेपाल में बनेगा मल्टी-हैजर्ड अर्ली वॉर्निंग सिस्टम, आपदा से निपटने के लिए खर्च होंगे 600 करोड़ रुपये](https://www.patrika.com/world-news/nepal-multi-hazard-early-warning-system-disaster-preparedness-21382422)
+*Patrika (World)* - Dec 31, 20:34 IST (iso: 2026-12-31T15:04:56+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Nepal-Disaster-Management.webp -->
+
+नेपाल सरकार ने मल्टी-हैजर्ड अर्ली वॉर्निंग सिस्टम बनाने का फैसला किया। इसमें सेल ब्रॉडकास्ट अलर्ट, सायरन और सैटेलाइट तकनीक का उपयोग होगा। इस पर 1 अरब नेपाली रुपये खर्च होंगे। Nepal Disaster Management: नेपाल सरकार ने बाढ़, हिमस्खलन, भूकंप और ग्लेशियल झील फटने जैसी प्राकृतिक आपदाओं से होने वाले नुकसान को कम करने के लिए एकीकृत मल्टी-हैजर्ड अर्ली वॉर्निंग सिस्टम विकसित करने का फैसला किया है।
 
 ### [न्यूजीलैंड ने भी किया नए साल का स्वागत, ऑस्ट्रेलिया में भी 2027 का जश्न शुरू](https://hindi.news18.com/world/rest-of-world-new-year-2027-live-india-first-country-kiribati-new-zealand-samoa-tonga-international-date-line-11098616.html)
 *News18 Hindi (World)* - Dec 31, 19:35 IST (iso: 2026-12-31T14:05:36+00:00)
@@ -64,113 +118,59 @@
 
 मालदीव के राष्ट्रपति मुइज्जू ने भारत पर देश की नीतियों में हस्तक्षेप का आरोप लगाया। पूर्व राष्ट्रपति नशीद ने कहा कि भारत से टकराव मालदीव के हित में नहीं है। कई नेताओं ने मुइज्जू की आलोचना की। मालदीव के राष्ट्रपति मोहम्मद मुइज्जू ने एक पड़ोसी देश पर मालदीव की सरकार को अपने हिसाब से चलाने और नुकसान पहुंचाने की कोशिश का आरोप लगाया.
 
-### [‘कितना भी गहरा अंधेरा हो, सुबह की रोशनी जरूर आएगी’, नए साल पर शेख हसीना का पीएम तारिक रहमान को संदेश](https://www.patrika.com/world-news/sheikh-hasina-new-year-message-tarique-rahman-21381830)
-*Patrika (World)* - Dec 31, 17:15 IST (iso: 2026-12-31T11:45:55+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/sheikh-hasina-at-petrapol.webp -->
-
-बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने नए साल पर पीएम तारिक रहमान को संदेश भेजा. उन्होंने मौजूदा सत्ता पर देश को अराजकता और अनिश्चितता में धकेलने का आरोप लगाया. हसीना ने कहा कि अंधेरे के बाद सुबह की रोशनी जरूर आएगी. बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने नए साल की शुरुआत से पहले अपने विरोधियों को बड़ा संदेश दिया है।
-
-### [बांग्लादेश में इस्लामी पार्टी का बवाल, भारतीय हाई कमीशन को घेरा, उधर अमेरिका से मीटिंग कर रहे तारिक](https://hindi.news18.com/world/south-asia-bangladesh-anti-india-protest-indian-high-commission-jamaat-ncp-tarique-rahman-us-ambassador-meeting-11098462.html)
-*News18 Hindi (World)* - Dec 31, 16:34 IST (iso: 2026-12-31T11:04:32+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/awami-league-2026-12-8c36a82c0a3425265c05cf9e0232323b-1200x800.jpg -->
-
-जमात-ए-इस्लामी और NCP कार्यकर्ताओं ने ढाका में भारतीय हाई कमीशन को घेरा. उन्होंने भारत पर शेख हसीना को शरण देने का आरोप लगाया. इसी दिन पीएम तारिक रहमान ने अमेरिकी राजदूत से व्यापार और सैन्य सहयोग पर चर्चा की. शेख हसीना की वापसी की कोशिश नाकाम होने के बाद बांग्लादेश में भारत विरोधी प्रदर्शन तेज हो गए हैं. जमात-ए-इस्लामी और NCP के कार्यकर्ताओं ने ढाका में भारतीय हाई कमीशन के बाहर प्रदर्शन किया और भारत पर हसीना को शरण देने का आरोप लगाया.
-
-### [न मीठा पानी, न नमक हटाने का झंझट, चीन ने समंदर के खारे पानी से बना दी हाइड्रोजन, भारत के लिए क्यों](https://hindi.news18.com/world/china-seawater-hydrogen-production-megawatt-plant-80-hours-green-hydrogen-technology-india-11098057.html)
-*News18 Hindi (World)* - Dec 31, 14:54 IST (iso: 2026-12-31T09:24:03+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/hydrogen-2026-12-1969bee23ebfa2354ee2728d57f754a2-1200x800.jpg -->
-
-चीन ने ग्वांगडोंग में समुद्री खारे पानी से सीधे हाइड्रोजन बनाने की तकनीक का परीक्षण किया। एक मेगावाट का प्लांट 80 घंटे लगातार चला और 1.5 टन हाइड्रोजन तैयार की। इससे नमक हटाने की प्रक्रिया की आवश्यकता नहीं पड़ी। चीन ने समुद्र के खारे पानी से सीधे हाइड्रोजन बनाने की तकनीक का बड़ा परीक्षण किया है. ग्वांगडोंग में एक मेगावाट का प्लांट 80 घंटे लगातार चला और करीब 1.5 टन हाइड्रोजन तैयार की.
-
-### ['अबकी भारत समंदर के रास्ते सिंध पर हमला करेगा' बिलावल के जहन में बैठा डर यूं ही नहीं, असल राज तो](https://hindi.news18.com/world/pakistan-why-sindh-province-is-problem-for-pakistan-bilawal-ali-bhutto-claims-india-preparing-attack-ws-l-11098061.html)
-*News18 Hindi (World)* - Dec 31, 14:36 IST (iso: 2026-12-31T09:06:12+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/08/Bilawal-Bhutto-Zaradari-Reuters-2026-08-5ffde787f294ac2e48adb38e091db8f6-1200x800.jpg -->
-
-पाकिस्तानी नेता बिलावल अली भुट्टो ने दावा किया कि भारत समुद्री मार्ग से सिंध पर हमला करेगा। यह टिप्पणी उनके हालिया भाषणों में सिंध प्रांत के उल्लेख के संदर्भ में आई है। इस दावे के पीछे का राज अभी स्पष्ट नहीं हुआ है। खासतौर पर बिलावल अली भुट्टो के भाषणों में इसका खूब जिक्र होता है. इन सबके बीच भारत को लेकर बिलावल ने दावा किया कि इसी रास्ते इस पर हमला होने वाला है.
-
-### [2026 जाते-जाते भारत ने नेपाल को दिया तोहफा, पड़ोसी देश के घरों का अंधेरा हो जाएगा दूर, जगमग हो](https://hindi.news18.com/news/nation/india-gives-big-gift-to-nepal-in-passing-year-2026-neighbour-country-will-get-light-from-importing-electricity-in-2027-ws-l-11098124.html)
-*News18 Hindi (World)* - Dec 31, 14:13 IST (iso: 2026-12-31T08:43:45+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/08/india-nepal-border-dasgaja-drone-mapping-balen-shah-encroachment-2026-08-af40b87b19826c4959f36bf3f75ef18a-1200x800.jpg -->
-
-भारत ने नेपाल को 31 मार्च 2027 तक 1004 मेगावाट बिजली आयात करने की अनुमति दी है। यह फैसला सर्दियों में बिजली की किल्लत को दूर करने के लिए लिया गया है। इससे नेपाल के घरों में अंधेरा दूर होगा। साल 2026 गुजरते हुए भारत ने नेपाल को तोहफा द‍िया है. भारत ने पड़ोसी देश को 31 मार्च 2027 तक अधिकतम 1004 मेगावाट बिजली आयात करने की अनुमति दी है.
-
-### [श्रीलंका ने 16 भारतीय मछुआरों को पकड़ा, दो नावें भी जब्त, कच्चातिवु के पास पकड़ रहे थे मछली](https://hindi.news18.com/world/south-asia-srilanka-detained-16-indian-fishermen-seized-boats-near-kicchativu-ws-l-11098039.html)
-*News18 Hindi (World)* - Dec 31, 13:44 IST (iso: 2026-12-31T08:14:15+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/07/Indian-Fishermen-2026-07-9971454c58a047db86a00e3084d9e31f-1200x800.jpg -->
-
-श्रीलंकाई नौसेना ने कच्चातिवु के पास 16 भारतीय मछुआरों को हिरासत में लिया। ये मछुआरे रामेश्वरम के पास के रहने वाले थे। उन्होंने श्रीलंकाई समुद्री सीमा पार कर मछली पकड़ी। दो मछुआरों की नावें भी जब्त की गईं। इन्हें तब हिरासत में लिया गया था, जब कच्चातिवु के पास वे मछली पकड़ते हुए श्रीलंकाई समुद्री क्षेत्र में पहुंच गए थे.
-
-### [मुइज्जू के सहयोगी को भारत ने एयरपोर्ट से लौटाया, अब राष्ट्रपति बोले- हमें नुकसान पहुंचाना चाहता है](https://www.patrika.com/world-news/maldives-president-muizzu-targets-neighbour-india-tension-21380788)
-*Patrika (World)* - Dec 31, 13:22 IST (iso: 2026-12-31T07:52:47+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/Mohamed-Muizzu.webp -->
-
-मालदीव के राष्ट्रपति मोहम्मद मुइज्जू ने एक पड़ोसी देश पर मालदीव को नुकसान पहुंचाने का आरोप लगाया। यह बयान उनके सहयोगी इकराम अब्दुल लतीफ को भारत में प्रवेश नहीं दिए जाने के बाद आया। दोनों देशों के बीच तनाव बढ़ने के संकेत मिल रहे हैं। Maldives President Mohamed Muizzu: भारत और मालदीव के बीच एक बार फिर तनाव बढ़ता नजर आ रहा है।
-
-### ['अमित शाह ने तूफान मचाया हुआ है', सिंध पर किस बात से घबराए ख्वाजा आसिफ? क्या है पूरा विवाद](https://hindi.news18.com/world/pakistan-khawaja-asif-amit-shah-comment-sindh-division-bilawal-zardari-pakistan-politics-11097467.html)
-*News18 Hindi (World)* - Dec 31, 12:42 IST (iso: 2026-12-31T07:12:38+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/khawaja-asif-amit-shah-comment-sindh-division-bilawal-zardari-pakistan-politics-2026-12-14616c134c10e6fb9a90a1f36242fd4b-1200x800.jpg -->
-
-पाकिस्तान के रक्षा मंत्री ख्वाजा आसिफ ने अमित शाह पर सिंध में राजनीतिक अस्थिरता फैलाने का आरोप लगाया। सिंध के बंटवारे की मांग पर बिलावल भुट्टो और राष्ट्रपति आसिफ अली जरदारी ने कड़ा विरोध किया है। इस विवाद ने पाकिस्तान में राजनीतिक घमासान खड़ा कर दिया है। पाकिस्तान के रक्षा मंत्री ख्वाजा आसिफ का एक बयान इन दिनों चर्चा में है.
-
-### [हनी ट्रैप के खतरनाक खेल का खुलासा: चीन ने अमेरिकी राजनयिकों को लुभाने के लिए महिला वकील का कैसे](https://www.amarujala.com/world/china-honey-traps-expose-dangerous-game-how-beijing-used-female-lawyer-to-lure-american-diplomats-know-details-2026-12-31)
-*Amar Ujala World* - Dec 31, 11:36 IST (iso: 2026-12-31T06:06:09+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/cuba-huang-vibhas-sir_54c68a4a0c8b4c4f20b3cb54be3d99f8.jpeg?w=1200&dpr=1.0 -->
-
-चीन ने अमेरिकी राजनयिकों को लुभाने के लिए महिला वकील का उपयोग किया। यह हनी ट्रैप का मामला सामने आया है। इससे दोनों देशों के बीच राजनयिक तनाव बढ़ने का अनुमान है। हनी ट्रैप के खतरनाक खेल का खुलासा: चीन ने अमेरिकी राजनयिकों को लुभाने के लिए महिला वकील का कैसे किया इस्तेमाल?
-
 ---
 
 ## दुनिया
 
-### [घरों में दुबक जाओ, 128kmph की स्पीड से दौड़ पड़ा है हिमदानव, 24 घंटे में बुरा होगा हाल, मौसम विभाग](https://hindi.news18.com/world/rest-of-world-storm-eric-approaches-france-uk-with-128kmph-speed-winds-snow-storm-heavy-rain-severe-weather-warnings-2-11098680.html)
-*News18 Hindi (World)* - Dec 31, 17:56 IST (iso: 2026-12-31T12:26:39+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/snow-storm-2026-12-9a89874a7ff172838391617bd6eae3c1-1200x800.jpg -->
+### [पहाड़ से मैदान तक जश्न में डूबा उत्तराखंड, ऐसे किया नए साल का स्वागत, देखें तस्वीरें](https://www.amarujala.com/photo-gallery/dehradun/new-year-2027-welcome-celebration-in-uttarakhand-from-hill-to-plains-mussoorie-dehradun-photos-2026-12-31)
+*Amar Ujala Breaking* - Jan 01, 12:00 IST (iso: 2027-01-01T06:30:55+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/utatarakhada-ma-nae-sal-ka-savagata_c5de95803b9ed95e868c85215566a080.jpeg?w=1200&dpr=1.0 -->
 
-मौसम विभाग ने चेतावनी जारी की है कि 128 किलोमीटर प्रतिघंटे की रफ्तार से हवाएं चल रही हैं. मूसलाधार बारिश का अलर्ट भी सक्रिय है. नए साल में मौसम के हालात और खराब होने की संभावना जताई गई है. Storm Eric Cold Waves Approaching: दिसंबर खत्म होने के साथ ही साथ सर्दियां ऐसा तांडव दिखा रही हैं कि दिमाग तक सुन्न हो रहा है.
+उत्तराखंड के दून शहर में नए साल 2027 का जश्न मनाया गया। रात के बारह बजे घंटाघर समेत शहर के विभिन्न इलाकों में उत्साह की लहर दौड़ गई। पहाड़ से मैदान तक हर जगह नए साल का स्वागत किया गया। साल 2026 की विदाई और नए साल 2027 के स्वागत के लिए दून में खास इंतजाम किए गए। जैसे ही रात के 12 बजे, पूरा दून नए साल के जश्न में डूब गया।
+
+### [दुनियाभर में आतिशबाजी और रोशनी के साथ 2027 का स्वागत!](https://www.amarujala.com/video/world/welcoming-2027-across-the-globe-with-fireworks-and-lights-2027-01-01)
+*Amar Ujala National* - Jan 01, 01:55 IST (iso: 2026-12-31T20:25:44+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/new-year-2027_cb62fb3d977a26fba8bfe8406f2807ad.jpeg?w=1200&dpr=1.0 -->
+
+दुनियाभर में आतिशबाजी और रोशनी के साथ 2027 का स्वागत हुआ। ऑकलैंड और सिडनी में जश्न शुरू हुआ। कुछ घंटों बाद भारत में भी नए साल का जश्न मनाया गया।
+
+### [16 आईपीएस अफसर बने आईजी, कब से लागू होंगे प्रमोशन? कुसुमाकर को डीजी लॉ एंड ऑर्डर की अतिरिक्त](https://www.amarujala.com/india-news/16-ips-officers-promoted-ig-rank-bengal-when-promotions-take-effect-kusumakar-additional-charge-dg-law-order-2027-01-01)
+*Amar Ujala Breaking* - Jan 01, 01:49 IST (iso: 2026-12-31T20:19:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/makhayamatara-shabhatha-athhakara_ae508216935d5e34dbe44aa72e121c55.jpeg?w=1200&dpr=1.0 -->
+
+पश्चिम बंगाल में 16 आईपीएस अधिकारियों को आईजी पद पर प्रमोट किया गया। कुसुमाकर को डीजी लॉ एंड ऑर्डर की अतिरिक्त जिम्मेदारी दी गई। प्रमोशन तुरंत लागू हो रहे हैं। बंगाल: 16 आईपीएस अफसर बने आईजी, कब से लागू होंगे प्रमोशन?
+
+### [परिसीमन आयोग में ज्ञानेश कुमार के नाम पर भड़की महुआ मोइत्रा, 'मैच फिक्स, हर 'गद्दार' को अब...'](https://www.abplive.com/news/india/mahua-moitra-criticises-mps-voted-delimitation-bill-in-parliament-calls-them-gaddar-3234282)
+*ABP Live (India)* - Dec 31, 23:02 IST (iso: 2026-12-31T17:32:57+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/31/e61f8961f40aa2e3c99db3e600c57cf217987373821001126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+तृणमूल कांग्रेस सांसद महुआ मोइत्रा ने परिसीमन आयोग के गठन पर तीखा प्रतिक्रिया दिया। उन्होंने सीईसी ज्ञानेश कुमार और बिल समर्थकों पर मैच फिक्सिंग का आरोप लगाया। मोइत्रा ने कहा कि यह मामला अब फाइनल हो चुका है। तृणमूल कांग्रेस (TMC) की सांसद महुआ मोइत्रा ने परिसीमन आयोग के गठन के बाद CEC ज्ञानेश कुमार और डिलिमिटेशन बिल का समर्थन करने वाले सांसदों पर तल्ख टिप्पणी की.
+
+### [सपा-कांग्रेस गठबंधन पर खींचतान के बीच पवन खेड़ा का बड़ा बयान, 'दोनों दलों के बीच...'](https://www.abplive.com/news/india/up-election-2027-pawan-khera-sp-congress-alliance-3234213)
+*ABP Live (India)* - Dec 31, 19:45 IST (iso: 2026-12-31T14:15:47+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/31/f3d5ee262ceab0be6e8b2be23928c95d17987252565901115_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+पवन खेड़ा ने सपा-कांग्रेस गठबंधन पर चल रही अटकलों पर विराम लगाने की अपील की। उन्होंने कहा कि जिनको पूरी जानकारी नहीं है वे ही ऐसी बातें फैला रहे हैं। सही समय आने पर जानकारी दी जाएगी। उत्तर प्रदेश विधानसभा चुनाव को लेकर सीट शेयरिंग फॉर्मूले पर समाजवादी पार्टी और कांग्रेस के भी अब तक सहमति नहीं बन पाई है.
 
 ---
 
-## यूरोप और रूस
+## वैश्विक / बहुपक्षीय
 
-### [रशियन पनडुब्बियों का 'शिकारी' खुद बना शिकार, ब्रिटेन के जंगी जहाज में भरा पानी, रूस की साजिश का शक](https://hindi.news18.com/world/britain-uk-navy-warship-hms-glasgow-flooding-sabotage-suspected-russian-submarine-hunter-bae-shipyard-11098258.html)
-*News18 Hindi (World)* - Dec 31, 15:43 IST (iso: 2026-12-31T10:13:44+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/hmsglasgow-2026-12-166fd547e404d0433bfc27e142d7aee9-1200x800.jpg -->
+### [महासचिव पद से पीसी मोदी की विदाई, पांच साल से ज्यादा संभाली जिम्मेदारी; अब कौन लेगा उनकी जगह?](https://www.amarujala.com/india-news/pc-mody-steps-down-rajyasabha-secretary-general-after-serving-for-over-five-years-who-will-take-his-place-2027-01-01)
+*Amar Ujala National* - Jan 01, 02:33 IST (iso: 2026-12-31T21:03:28+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/rajayasabha-ka-parava-mahasacava-pasa-matha_22c901a9d769e9e1efb744c6741b226e.jpeg?w=1200&dpr=1.0 -->
 
-ब्रिटेन के युद्धपोत HMS Glasgow के इंजन रूम में क्रिसमस के अगले दिन करीब 8 फीट पानी भर गया. द टाइम्स ने जहाज पलटने की आशंका जताई. ब्रिटिश रक्षा मंत्रालय और BAE सिस्टम्स ने इसकी पुष्टि नहीं की है. HMS Glasgow Latest News: ब्रिटेन के नए युद्धपोत HMS Glasgow के इंजन रूम में क्रिसमस के अगले दिन अचानक करीब 8 फीट पानी भर गया.
-
-### [तुर्किये में सड़क पर जमी काली बर्फ से फिसलकर खाई में गिरी बस, हादसे में 23 लोगों की मौत व 25 घायल](https://hindi.news18.com/world/europe-turkiye-bus-accident-black-ice-23-killed-25-injured-11097831.html)
-*News18 Hindi (World)* - Dec 31, 12:49 IST (iso: 2026-12-31T07:19:37+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/cow-2-1-2026-12-5182dc6098b595bb0c2b433b8596d778-1200x800.jpg -->
-
-दियारबाकिर से त्बिलिसी जा रही बस काली बर्फ से फिसलकर खाई में गिर गई। 48 यात्रियों में से 23 की मौत हुई और 25 घायल हो गए। तुर्किये में यात्रियों से भरी एक बस काली बर्फ के कारण फिसलकर करीब 50 मीटर गहरी खाई में जा गिरी. हादसे में कम से कम 23 लोगों की मौत हो गई, जबकि 25 अन्य घायल हुए हैं.
+पीसी मोदी ने पांच साल से अधिक की सेवा के बाद राज्यसभा महासचिव पद से इस्तीफा दे दिया। उनकी जगह अब नया महासचिव नियुक्त किया जाएगा। यह पद संसदीय कार्यों के प्रशासनिक प्रबंधन के लिए महत्वपूर्ण है। महासचिव पद से पीसी मोदी की विदाई, पांच साल से ज्यादा संभाली जिम्मेदारी; अब कौन लेगा उनकी जगह?
 
 ---
 
-## अमेरिका
+## मध्य पूर्व और अफ्रीका
 
-### [क्यूबा पर हमले के बाद ट्रंप को खुली चुनौती, राष्ट्रपति बोले- घुटने टेकने से अच्छा लड़ते हुए मरेंगे](https://www.patrika.com/world-news/cuba-president-challenges-trump-after-us-airstrike-21381488)
-*Patrika (World)* - Dec 31, 15:42 IST (iso: 2026-12-31T10:12:05+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/trumpcubawarning.webp -->
+### [होर्मुज में माइंस से दहला समुद्र, 7 तेल टैंकरों में आग, ईरान ने अमेरिका को दिखाई आंख](https://hindi.news18.com/world/middle-east-iran-claims-seven-oil-tankers-fire-hormuz-strait-sea-mines-trump-us-warning-araghchi-11099025.html)
+*News18 Hindi (World)* - Dec 31, 21:12 IST (iso: 2026-12-31T15:42:04+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/hormuz-20-2026-12-795b69729e1680c6896996e9b3fc48b1-1200x800.jpg -->
 
-हवाना पर अमेरिकी हवाई हमले के बाद क्यूबा के राष्ट्रपति मिगुएल डियाज-कानेल ने डोनाल्ड ट्रंप को चुनौती दी। उन्होंने कहा कि घुटने टेकने से बेहतर है कि लड़ते हुए मर जाएं। दोनों देशों के बीच तनाव लगातार बढ़ रहा है। अमेरिका और क्यूबा के बीच तनाव लगातार बढ़ता जा रहा है। हवाना में अमेरिकी हवाई हमले के बाद क्यूबा के राष्ट्रपति मिगुएल डियाज-कानेल ने अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप को खुली चुनौती दी है।
-
-### [अमेरिका तक नहीं पहुंच सकते क्यूबा के ड्रोन, फिर ट्रंप ने क्यों गिराए बम? CIA की रिपोर्ट से उठे सवाल](https://hindi.news18.com/world/rest-of-world-donald-trump-cuba-attack-cia-intelligence-report-drone-threat-us-missile-program-china-iran-11097982.html)
-*News18 Hindi (World)* - Dec 31, 13:37 IST (iso: 2026-12-31T08:07:04+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/cuba-6-2026-12-4e80d5bca2deba551eb950c82bd5c85d-1200x800.jpg -->
-
-अमेरिकी खुफिया एजेंसियों के पास क्यूबा के ड्रोन या मिसाइल कार्यक्रम के पुख्ता सबूत नहीं थे। सीआईए ने ड्रोन की क्षमता को सीमित बताया। ट्रंप ने फिर भी हमले को सही ठहराया। क्यूबा ने अमेरिकी दावों को झूठा करार दिया। क्यूबा पर अमेरिकी हमले को सही ठहराने के लिए ट्रंप ने ड्रोन और मिसाइलों से खतरे का दावा किया था.
-
-### [यह ट्रंप की जिद थी या अमेरिका को वाकई खतरा था? सीआईए ने ड्रोन पर किया चौंका देने वाला खुलासा](https://www.amarujala.com/world/us-attack-on-cuba-trump-stubborn-insistence-or-genuine-threat-to-america-cia-startling-revelation-on-drones-2026-12-31)
-*Amar Ujala World* - Dec 31, 11:00 IST (iso: 2026-12-31T05:30:47+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/cuba-huang-vibhas-sir_dd9400d21f2aac70e33155e38c4b3bc2.jpeg?w=1200&dpr=1.0 -->
-
-सीआईए का आकलन यह है कि क्यूबा के पास अमेरिका तक पहुंचने वाले ड्रोन नहीं हैं। ट्रंप ने ड्रोन खतरे का दावा कर हमले को सही ठहराया। खुफिया रिपोर्ट में ड्रोन की क्षमता को सीमित बताया गया है। क्यूबा पर हमला: यह ट्रंप की जिद थी या अमेरिका को वाकई खतरा था? सीआईए ने ड्रोन पर किया चौंका देने वाला खुलासा।
-
-### [क्यूबा में तेजी से बदल सकते हैं हालात! अमेरिका ने जारी किया सुरक्षा अलर्ट, नागरिकों को दी देश](https://www.patrika.com/world-news/us-embassy-havana-cuba-security-alert-americans-consider-departure-21380168)
-*Patrika (World)* - Dec 31, 10:47 IST (iso: 2026-12-31T05:17:31+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2026/12/High-Endurance-Autonomous-Underwater-Vehicle-7.webp -->
-
-अमेरिका ने क्यूबा में सैन्य ऑपरेशन के बाद अपने नागरिकों के लिए सुरक्षा अलर्ट जारी किया। हवाना स्थित सैन्य ठिकाने और नौसैनिक शिपयार्ड को निशाना बनाया गया। अमेरिकी दूतावास ने स्थिति को जटिल बताया। स्थिति में तेजी से बदलाव हो सकता है। Cuba Security alert: अमेरिका ने सोमवार तड़के क्यूबा में एक सैन्य ऑपरेशन किया, जिसमें राजधानी हवाना स्थित एक सैन्य ठिकाने और नौसैनिक शिपयार्ड को निशाना बनाया गया।
+ईरानी नौसेना ने दावा किया कि होर्मुज में बारूदी सुरंगों से टकराकर सात तेल टैंकरों में आग लगी। दो रातों में प्रभावित जहाजों की संख्या 13 हो गई। ईरान ने अमेरिका से सुरक्षा गारंटी की मांग की है। ईरानी नौसेना ने दावा किया है कि होर्मुज स्ट्रेट में समुद्री बारूदी सुरंगों से टकराकर सात तेल टैंकरों में आग लग गई.
 
 ---
 
