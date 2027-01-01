@@ -1,176 +1,180 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** January 01, 2027 07:47 IST
-
----
-
-## एशिया-प्रशांत
-
-### [पीएम तारिक रहमान ने नए साल पर प्रधानमंत्री मोदी को भेजा जामदानी कुर्ता, और किन-किन नेताओं को भेजा](https://www.amarujala.com/world/bangladesh-pm-rahman-sends-jamdani-kurta-to-prime-minister-modi-for-new-year-which-other-leaders-received-one-2027-01-01)
-*Amar Ujala World* - Jan 01, 12:42 IST (iso: 2027-01-01T07:12:08+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/parathhanamatara-narathara-matha_81ad372af508a5ca107f60c9de7eb324.jpeg?w=1200&dpr=1.0 -->
-
-बांग्लादेश के प्रधानमंत्री तारिक रहमान ने नए साल पर भारतीय प्रधानमंत्री नरेंद्र मोदी को जामदानी कुर्ता भेजा। इस मौके पर अन्य कई नेताओं को भी उपहार भेजे गए। यह कदम द्विपक्षीय संबंधों में नए साल की शुभकामनाओं का हिस्सा है। पीएम तारिक रहमान ने नए साल पर प्रधानमंत्री मोदी को भेजा जामदानी कुर्ता, और किन-किन नेताओं को भेजा।
-
-### [पहले तपेगा भारत, फिर ठिठुरेगा उत्तर भारत, जहरीली होगी सांसों की हवा](https://www.amarujala.com/india-news/triple-blow-of-el-nino-india-will-first-face-scorching-heat-then-north-shiver-cold-air-breathe-will-turn-toxic-2027-01-01)
-*Amar Ujala National* - Jan 01, 07:20 IST (iso: 2027-01-01T01:50:48+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/10/25/el-nino-effect-pacific-ocean-temperature-touch-30c-for-first-time-why-india-worried_2408077b7272d07cf681c5bb6f6fa4c1.jpeg?w=1200&dpr=1.0 -->
-
-अल नीनो का प्रभाव से भारत में पहले तेज गर्मी होगी। इसके बाद उत्तर भारत में ठंड का प्रकोप बढ़ेगा। वायु गुणवत्ता भी खराब होकर जहरीली हो जाएगी। यह तिहरा प्रभाव स्वास्थ्य पर असर डालेगा। पहले तपेगा भारत, फिर ठिठुरेगा उत्तर भारत, जहरीली होगी सांसों की हवा।
-
-### [तारों और ग्रहों के जन्म का राज खोलेगा टीए-मून्स: एक रात में 150 तारों पर होगी नजर; भारत में कौन कर](https://www.amarujala.com/india-news/ta-moons-to-unveil-secrets-of-birth-of-stars-and-planets-it-will-monitor-150-stars-who-is-developing-2027-01-01)
-*Amar Ujala National* - Jan 01, 07:16 IST (iso: 2027-01-01T01:46:31+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/sakataka-tasavara_1ad747e93b56b382346e2b0d52e2efa3.png?w=1200&dpr=1.0 -->
-
-टीए-मून्स प्रोजेक्ट तारों और ग्रहों के जन्म के रहस्य को उजागर करेगा। यह प्रणाली एक रात में 150 तारों पर निगरानी रखेगी। भारत में इसकी तैयारी चल रही है। तारों और ग्रहों के जन्म का राज खोलेगा टीए-मून्स: एक रात में 150 तारों पर होगी नजर; भारत में कौन कर।
-
-### [होर्मुज में फिर तेल टैंकर पर हमला, 2 भारतीय नाविकों समेत 3 लापता, समंदर में सर्च ऑपरेशन जारी](https://hindi.news18.com/world/middle-east-hormuz-oil-tanker-attack-2-indian-seafarers-3-crew-members-missing-11099313.html)
-*News18 Hindi (World)* - Jan 01, 06:28 IST (iso: 2027-01-01T00:58:15+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/hormuz-20-2026-12-795b69729e1680c6896996e9b3fc48b1-1200x800.jpg -->
-
-होर्मुज जलडमरूमध्य में तेल टैंकर पर प्रोजेक्टाइल से हमला हुआ। तीन क्रू मेंबर्स, जिनमें दो भारतीय नाविक शामिल हैं, लापता हैं। समुद्र में तलाशी अभियान जारी है। Hormuz Oil Tanker Attack: स्ट्रेट ऑफ होर्मुज में एक बार फिर से एक कॉमर्शियल जहाज पर अज्ञात प्रोजेक्टाइल से हमला किया गया, जिसमें 2 भारतीय नाविकों समेत 3 क्रू मेंबर लापता हो गए हैं.
-
-### [गुरेज में बर्फीले तूफान से तबाही, 31 शव बरामद; परिसीमन आयोग पर रार, नए साल से बदले कई नियम](https://www.amarujala.com/india-news/avalanche-in-gurez-31-bodies-recovered-ucc-in-delhi-video-of-salman-monster-released-know-today-top-mews-2027-01-01)
-*Amar Ujala Breaking* - Jan 01, 06:00 IST (iso: 2027-01-01T00:30:46+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/05/17/aaja-ka-bugdha-khabra_b9b5228f75b63a2f193f5a591e50a079.jpeg?w=1200&dpr=1.0 -->
-
-गुरेज में बर्फबारी से भूस्खलन हुआ, जिसमें 31 शव बरामद हुए। इस घटना ने क्षेत्रीय सुरक्षा और आपदा प्रबंधन पर सवाल खड़े किए। गुरेज में बर्फीले तूफान से तबाही, 31 शव बरामद; परिसीमन आयोग पर रार, नए साल से बदले कई नियम।
-
----
-
-## दुनिया
-
-### [2027 में पैसे बचाने का है प्लान? जनवरी से अपनाएं ये 7 नियम; साल के अंत तक जमा होगी मोटी रकम!](https://www.amarujala.com/lifestyle/new-year-2027-7-smart-money-saving-tips-to-build-financial-security-in-2027-2026-12-29)
-*Amar Ujala National* - Jan 01, 07:44 IST (iso: 2027-01-01T02:14:19+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/money-saving-tips_3832b9611a369abb97235b18064eeb29.jpeg?w=1200&dpr=1.0 -->
-
-जनवरी 2027 से सात सरल बचत नियम अपनाए जाने की सलाह दी गई है। इसमें मासिक बजट बनाना और आपातकालीन निधि जमा करना शामिल है। इससे साल के अंत तक महत्वपूर्ण राशि बचाने की संभावना है। जनवरी से अपनाएं ये 7 स्मार्ट सेविंग नियम। जानें मंथली बजट, इमरजेंसी फंड और फिजूलखर्ची रोकने के आसान तरीके। 2027 में पैसे बचाने का है प्लान?
-
-### [पैसा, सेहत और रिश्ते... 2027 में खुद से करें ये 15 संकल्प, बदल जाएगी आपकी सोच और जिंदगी](https://www.amarujala.com/photo-gallery/lifestyle/relationship/new-year-resolutions-2027-15-promises-for-a-better-life-2026-12-29)
-*Amar Ujala National* - Jan 01, 07:42 IST (iso: 2027-01-01T02:12:43+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/29/new-year-2027-resolutions_734119f86d49c73730325ff44de87fe3.jpeg?w=1200&dpr=1.0 -->
-
-वर्ष 2027 के लिए पंद्रह संकल्पों की सूची जारी की गई है। इनमें स्वास्थ्य, करियर और आर्थिक स्थिति में सुधार शामिल है। छोटी आदतों में बदलाव से जीवन में सकारात्मक प्रभाव पड़ने का दावा है। New Year Resolutions 2027: साल 2027 में अपनी जिंदगी को बेहतर बनाने के लिए जरूरी नहीं कि आप एकदम से सब कुछ बदल दें। छोटी-छोटी आदतों में सुधार करके भी आप अपने व्यक्तित्व, सेहत, करियर, रिश्तों और आर्थिक स्थिति में सकारात्मक बदलाव ला सकते हैं।
-
-### [नए साल का पहला दिन बनाएं शुभ, भगवान के इन वॉलपेपर से दें अपनों को बधाई](https://www.amarujala.com/photo-gallery/lifestyle/happy-new-year-2027-lord-ram-krishna-and-ganesh-wallpapers-with-mantras-and-wishes-2027-01-01)
-*Amar Ujala National* - Jan 01, 07:36 IST (iso: 2027-01-01T02:06:57+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/new-year-wallpaper_e8366ac972f2e9556cff0d7f0793799a.jpeg?w=1200&dpr=1.0 -->
-
-नए साल 2027 पर परिवार और दोस्तों को भगवान की तस्वीरों के साथ शुभकामनाएं भेजने का सुझाव दिया गया है। यह सामग्री सोशल मीडिया पर साझा करने के लिए उपलब्ध है। इससे त्योहार का माहौल और विशेष बनाया जा सकता है। New year 2027: नए साल के इस खास मौके पर आप भी अपने परिवार, दोस्तों और प्रियजनों को भगवान की सुंदर तस्वीरों के साथ शुभकामना संदेश भेज सकते हैं।
-
-### [प्रभास के फैंस को नए साल का मिला तोहफा, जारी हुआ अपकमिंग फिल्म का टीजर; तृप्ति के अंदाज ने चौंकाया](https://www.amarujala.com/entertainment/south-cinema/prabhas-and-triptii-dimri-starrer-spirit-teaser-release-sandeep-reddy-vanga-gives-gift-to-fans-on-new-year-2027-01-01)
-*Amar Ujala National* - Jan 01, 07:34 IST (iso: 2027-01-01T02:04:54+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/saparata_d6478cb8f4cc3f3ba88c72ac6093e46e.jpeg?w=1200&dpr=1.0 -->
-
-प्रभास और तृप्ति डिमरी की फिल्म 'स्पिरिट' का टीजर जारी हुआ है। इसमें गाना और म्यूजिक की झलक मिली है। नए साल पर यह रिलीज फैंस के लिए विशेष उपहार के रूप में सामने आई है। प्रभास और तृप्ति डिमरी की अदाकारी वाली फिल्म 'स्पिरिट' की पहली झलक सामने आई है। पहली झलक में शानदार सीन हैं, गाना है और म्यूजिक है।
-
-### [‘मैसा’ और ‘गोलमाल’ से होगी साल की शुरुआत, OTT पर मिलेगा जबरदस्त तड़का; देखें पूरी लिस्ट](https://www.amarujala.com/entertainment/bollywood/january-2027-movie-releases-love-war-golmaal-5-mysaa-and-new-ott-releases-to-watch-this-month-2026-12-31)
-*Amar Ujala National* - Jan 01, 07:30 IST (iso: 2027-01-01T02:00:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/janavara-2027-ma-ralja-haga-ya-falma_0edd622c9c15bc4d509eb28d39f495d6.jpeg?w=1200&dpr=1.0 -->
-
-जनवरी 2027 में ओटीटी प्लेटफॉर्म पर कई बड़ी फिल्में रिलीज होंगी। 'मैसा' और 'गोलमाल' जैसी प्रोजेक्ट्स नए साल की शुरुआत में दर्शकों के सामने आएंगी। यह रिलीज कैलेंडर मनोरंजन उद्योग में नई गति लाएगा। नया साल शुरू होते ही मनोरंजन की दुनिया में भी हलचल बढ़ने वाली है। साल की शुरुआत में ही कई बड़े सितारों की फिल्में रिलीज होने वाली हैं।
-
-### [अब मेनिनजाइटिस का टीका 6 हफ्ते के बच्चों को भी; 14 वर्षीय खिलाड़ी से कोच ने किया दुष्कर्म](https://www.amarujala.com/india-news/today-news-updates-coach-physically-abuse-vollyball-player-haryana-2027-01-01)
-*Amar Ujala National* - Jan 01, 07:21 IST (iso: 2027-01-01T01:51:29+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/news-updates_ca1de28b7fdaaf42869b1b4c85518d48.jpeg?w=1200&dpr=1.0 -->
-
-मेनिनजाइटिस का टीका अब छह हफ्ते के बच्चों को दिया जाएगा। एक 14 वर्षीय खिलाड़ी के साथ कोच द्वारा दुष्कर्म का मामला सामने आया। पुलिस ने इस मामले में केस दर्ज कर लिया है। आज की अहम खबरें: 14 वर्षीय खिलाड़ी से कोच ने किया दुष्कर्म, पुलिस ने दर्ज किया केस। अब मेनिनजाइटिस का टीका 6 हफ्ते के बच्चों को भी; 14 वर्षीय खिलाड़ी से कोच ने किया दुष्कर्म।
-
-### [आईफोन 18ई, आईफोन एयर 2 और मैकबुक नियो 2: नए साल में धमाके की तैयारी में एपल, 2027 में ला सकती है कई](https://www.amarujala.com/technology/tech-diary/apple-2027-iphone-18-iphone-18e-macbook-neo-2-ipad-air-m5-macbook-pro-m7-launch-features-2026-12-28)
-*Amar Ujala National* - Jan 01, 07:20 IST (iso: 2027-01-01T01:50:49+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/28/apple-upcoming-2027_e108bc963946b00f07ee0dab4a58d5a8.jpeg -->
-
-एपल 2027 में आईफोन 18ई, आईफोन एयर 2 और मैकबुक नियो 2 लॉन्च कर सकती है। इन डिवाइसों में नए प्रोसेसर और फीचर्स शामिल होंगे। यह लॉन्च कंपनी के प्रोडक्ट साइकल का हिस्सा है। आईफोन 18ई, आईफोन एयर 2 और मैकबुक नियो 2: नए साल में धमाके की तैयारी में एपल, 2027 में ला सकती है कई।
-
-### [चार साल में मिड-डे मील से दूर हुए दो करोड़ बच्चे, भोजन में 27% की कमी](https://www.amarujala.com/india-news/two-crore-children-have-stopped-receiving-mid-day-meals-over-the-last-four-years-says-government-2027-01-01)
-*Amar Ujala National* - Jan 01, 07:16 IST (iso: 2027-01-01T01:46:32+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/08/24/mada-da-mal-khana-ka-btha-bcaca-ka-ulta-cakakara_3e12bdcda211982fe8cace1ba095f626.jpeg?w=1200&dpr=1.0 -->
-
-लोकसभा में सरकार ने बताया कि चार वर्षों में दो करोड़ बच्चे मिड-डे मील योजना से दूर हो गए। भोजन में 27 प्रतिशत की कमी दर्ज हुई। उत्तर प्रदेश और बिहार सर्वाधिक प्रभावित राज्य हैं। लोकसभा में सरकार ने दी जानकारी, उत्तर प्रदेश और बिहार जैसे राज्य सर्वाधिक प्रभावित। चार साल में मिड-डे मील से दूर हुए दो करोड़ बच्चे, भोजन में 27% की कमी।
-
-### [इन प्यार भरे संदेशों से दें अपनों को नए साल की शुभकामनाएं, जीवन में आएंगी खुशियां](https://www.amarujala.com/photo-gallery/spirituality/festivals/happy-new-year-wishes-2027-in-hindi-know-new-year-wishes-quotes-wallpaper-and-status-2027-01-01)
-*Amar Ujala National* - Jan 01, 07:13 IST (iso: 2027-01-01T01:43:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/happy-new-year-wishes-2027_a3b91304716324a89ebbbf10d2af49fe.jpeg?w=1200&dpr=1.0 -->
-
-नववर्ष 2027 की शुरुआत नई उम्मीदों और खुशियों के साथ हो रही है। लोग अपने दोस्तों और परिवार को प्यार भरे संदेश भेजकर शुभकामनाएं दे रहे हैं। यह मौका रिश्तों को मजबूत करने का है। Happy New Year Wishes 2027: नए साल की शुरुआत हर किसी के लिए नई उम्मीदें और खुशियां लेकर आती है। इस खास मौके पर आप दोस्तों, परिवार और करीबियों को प्यार भरे संदेश भेजकर नववर्ष 2027 की शुभकामनाएं दे सकते हैं।
-
-### [साल के पहले दिन कांपी धरती: जानें सुबह में कहां आया भूकंप? कितनी रही तीव्रता, कल सिक्किम में महसूस](https://www.amarujala.com/india-news/earthquake-strikes-meghalaya-early-this-morning-what-its-intensity-tremors-were-also-felt-in-sikkim-yesterday-2027-01-01)
-*Amar Ujala National* - Jan 01, 07:04 IST (iso: 2027-01-01T01:34:31+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/14/mathhaya-parathasha_ae852b709361479d1fcd58afa01d85a1.jpeg?w=1200&dpr=1.0 -->
-
-मेघालय में सुबह भूकंप आया जिसकी तीव्रता दर्ज की गई। झटके सिक्किम में भी महसूस किए गए। यह साल के पहले दिन का पहला भूकंप था। साल के पहले दिन कांपी धरती: जानें सुबह में कहां आया भूकंप? कितनी रही तीव्रता, कल सिक्किम में महसूस।
-
-### [मावे का श्रृंगार, चांदी का मुकुट और भस्म आरती... नए साल पर अद्भुत रूप में दिखे बाबा महाकाल](https://www.amarujala.com/video/madhya-pradesh/ujjain/new-years-first-bhasma-aarti-baba-mahakal-adorns-shiva-family-form-in-mawa-shringar-thousands-offer-prayers-ujjain-news-c-1-1-noi1228-5093821-2027-01-01)
-*Amar Ujala Breaking* - Jan 01, 06:56 IST (iso: 2027-01-01T01:26:23+00:00)
-<!-- image: https://www.amarujala.com/4cplus/2027/01/01/nae-sal-para-aisa-haii-bb-mahakal-ka-bhasama-aarata_5276dc5818662f295c0f77d118755790.jpeg?w=1200&dpr=1.0 -->
-
-उज्जैन के श्री महाकालेश्वर मंदिर में नववर्ष 2027 की पहली भस्म आरती हुई। तड़के चार बजे मंदिर के पट खुले। भगवान महाकाल का जलाभिषेक और पंचामृत अभिषेक किया गया। नववर्ष 2027 के पहले दिन उज्जैन के श्री महाकालेश्वर मंदिर में साल की पहली भस्म आरती हुई। मावे का श्रृंगार, चांदी का मुकुट और भस्म आरती नए साल पर अद्भुत रूप में दिखे बाबा महाकाल।
-
-### [2012 में सपा की आंधी तो 2017 में भाजपा का दबदबा, 2022 में फिर पलटी बाजी, ऐसे रहे यहां के नतीजे](https://www.amarujala.com/election/uttar-pradesh-assembly-election-azamgarh-division-history-political-equation-bjp-sp-bsp-congress-rld-sbsp-2026-12-31)
-*Amar Ujala Breaking* - Jan 01, 06:17 IST (iso: 2027-01-01T00:47:20+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/utatara-parathasha-vathhanasabha-canava_949cdeb1770e119fa0bc39c955b99b96.jpeg?w=1200&dpr=1.0 -->
-
-आजमगढ़ मंडल में 2012 में सपा, 2017 में भाजपा और 2022 में फिर भाजपा की जीत दर्ज हुई। विधानसभा चुनावों में राजनीतिक समीकरण बार-बार बदलते रहे। नतीजों में स्थानीय रुझान स्पष्ट दिखे। 2012 में सपा की आंधी तो 2017 में भाजपा का दबदबा, 2022 में फिर पलटी बाजी, ऐसे रहे यहां के नतीजे।
-
-### [सीएम योगी का मुरादाबाद-संभल दौरा, सिक्किम में पर्यटकों के लिए नई ऑनलाइन परमिट व्यवस्था आज से लागू](https://www.amarujala.com/india-news/1-january-2027-major-events-2026-12-31)
-*Amar Ujala Breaking* - Jan 01, 06:02 IST (iso: 2027-01-01T00:32:19+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/aaja-ka-thana_7e0df055010339e80917a9fb3e135d00.gif?w=1200&dpr=1.0 -->
-
-मुख्यमंत्री योगी ने मुरादाबाद और संभल का दौरा किया। इसी दिन सिक्किम में पर्यटकों के लिए नई ऑनलाइन परमिट व्यवस्था लागू हुई। दोनों घटनाएं 1 जनवरी 2027 को हुईं। 1 January 2027 Major Events- आज के दिन: सीएम योगी का मुरादाबाद-संभल दौरा, सिक्किम में पर्यटकों के लिए नई ऑनलाइन परमिट व्यवस्था आज से लागू।
-
-### [हिमाचल में उमड़े चार लाख सैलानी, पर्यटन स्थल पैक, नाच-गाकर किया नए साल का स्वागत](https://www.amarujala.com/shimla/four-lakh-tourists-flock-to-himachal-tourist-spots-packed-new-year-2027-welcomed-with-song-and-dance-2026-12-31)
-*Amar Ujala Breaking* - Jan 01, 06:00 IST (iso: 2027-01-01T00:30:03+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/12/31/new-year-2027_00396a653a778efc022bdac0b8aa4113.jpeg?w=1200&dpr=1.0 -->
-
-हिमाचल प्रदेश के पर्यटन स्थलों पर नए साल के अवसर पर चार लाख से अधिक सैलानी पहुंचे। क्षेत्र में पर्यटन गतिविधियां पूर्ण क्षमता पर चल रही हैं। हिमाचल प्रदेश में नए साल के जश्न के लिए पर्यटकों का सैलाब उमड़ आया। हिमाचल के पर्यटन स्थलों पर नव वर्ष का अभिवादन करने के लिए चार लाख से अधिक सैलानी पहुंचे। हिमाचल में उमड़े चार लाख सैलानी, पर्यटन स्थल पैक, नाच-गाकर किया नए साल का स्वागत।
-
-### [लीक वीडियो ने केरिंग के सीईओ की मंशा को किया बेनकाब, कंपनी के शेयर गिरे](https://www.amarujala.com/world/kering-ceo-luca-de-meo-controversy-says-clints-milked-cow-company-share-down-fall-2027-01-01)
-*Amar Ujala World* - Jan 01, 05:56 IST (iso: 2027-01-01T00:26:38+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/kering-ceo-gucci_6641a0bc429f70e6c4d8bdf521658970.jpeg?w=1200&dpr=1.0 -->
-
-केरिंग के सीईओ का लीक वीडियो सामने आया, जिसमें उन्होंने उपभोक्ताओं की आलोचना की। इस घटना के बाद कंपनी के शेयरों में गिरावट दर्ज की गई। 'महंगे जूते-बैग खरीदने वाले पागल': लीक वीडियो ने गुच्ची की पेरेंट कंपनी केरिंग के सीईओ की मंशा को किया बेनकाब, शेयर धड़ाम। लीक वीडियो ने केरिंग के सीईओ की मंशा को किया बेनकाब, कंपनी के शेयर गिरे।
-
-### [ज्ञानेश कुमार की नियुक्ति पर भड़का विपक्ष, जस्टिस शर्मा के किन फैसलों पर उठाए सवाल?](https://www.amarujala.com/india-news/opposition-lashes-out-appointment-of-gyanesh-kuma-and-justice-satish-chandra-sharma-in-delimitation-commission-2027-01-01)
-*Amar Ujala Breaking* - Jan 01, 05:38 IST (iso: 2027-01-01T00:08:56+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/rahal-gathha-nata-paratapakashha_b2e6f8a566be63a7e966385c8148720a.jpeg?w=1200&dpr=1.0 -->
-
-विपक्षी दलों ने परिसीमन आयोग में ज्ञानेश कुमार और जस्टिस शर्मा की नियुक्ति का विरोध किया। उन्होंने इनके पूर्व फैसलों पर सवाल उठाए और नियुक्ति की वैधता पर प्रश्नचिह्न लगाए। ज्ञानेश कुमार की नियुक्ति पर भड़का विपक्ष, जस्टिस शर्मा के किन फैसलों पर उठाए सवाल?
+**अपडेट:** January 01, 2027 15:54 IST
 
 ---
 
 ## अमेरिका
 
-### [ट्रंप ने कनाडा की कारों और पुर्जों पर बढ़ाया टैरिफ, व्यापार समझौते पर बातचीत बेनतीजा; क्या होगा असर?](https://www.amarujala.com/world/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move-2027-01-01)
-*Amar Ujala World* - Jan 01, 07:36 IST (iso: 2027-01-01T02:06:18+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/04/28/trump-carney-us-canada_f00f07c80e99fcdc642ee821ca011416.jpeg?w=1200&dpr=1.0 -->
+### [ड्रोन से डरा अमेरिका, परमाणु ठिकानों पर मंडरा रहा खतरा, लेजर से अब होगा शिकार](https://hindi.news18.com/world/america-us-nuclear-weapons-sites-unknown-drones-laser-microwave-anti-drone-defense-security-11100426.html)
+*News18 Hindi (World)* - Jan 01, 15:48 IST (iso: 2027-01-01T10:18:27+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/us-fighter-jet-2027-01-a4cdc310a829d62877604ea7c786a7a2-1200x800.jpg -->
 
-ट्रंप ने कनाडा की कारों और पुर्जों पर टैरिफ बढ़ा दिया है। व्यापार समझौते पर बातचीत असफल रही है। यह निर्णय दोनों देशों के बीच व्यापारिक संबंधों को प्रभावित करेगा। अमेरिका: ट्रंप ने कनाडा की कारों और पुर्जों पर बढ़ाया टैरिफ, व्यापार समझौते पर बातचीत बेनतीजा; क्या होगा असर?
+अमेरिका में परमाणु ठिकानों के पास ड्रोन घटनाओं में एक साल में तीन गुना वृद्धि हुई है। 2025 में 50 से अधिक ऐसे मामले दर्ज हुए। सरकार अब लेजर और माइक्रोवेव हथियारों का परीक्षण कर रही है। इनकी तैनाती काफिलों पर भी हो सकती है। अमेरिका के परमाणु हथियार ठिकानों के पास अनजान ड्रोन दिखने की घटनाएं एक साल में तीन गुना बढ़ गई हैं.
+
+### [बिना कर्मचारियों वाली संस्था को क्यों दिए बिल गेट्स ने 10 अरब डॉलर? दुनियाभर की सरकारों पर बढ़ेगा](https://www.amarujala.com/world/bill-gates-donates-10-billion-dollars-to-new-nonprofit-global-influence-2027-01-01)
+*Amar Ujala World* - Jan 01, 11:17 IST (iso: 2027-01-01T05:47:10+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/bl-gatasa_be92a3cfd2c3f364f217e26518411526.jpeg?w=1200&dpr=1.0 -->
+
+बिल गेट्स ने बिना कर्मचारियों वाली संस्था को 10 अरब डॉलर दिए। इससे दुनियाभर की सरकारों पर असर पड़ेगा। अमेरिका: बिना कर्मचारियों वाली संस्था को क्यों दिए बिल गेट्स ने 10 अरब डॉलर? दुनियाभर की सरकारों पर बढ़ेगा असर।
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### [ईरान में जोरदार धमाके, अमेरिका ने स्ट्राइक से किया इनकार , गरजा तेहरान- 'आओ, तैयार हैं हम'](https://hindi.news18.com/world/middle-east-massive-blasts-in-iran-qatar-saudi-arabia-turkiye-ministers-visit-tehran-donald-trump-denies-role-ws-l-11099386.html)
-*News18 Hindi (World)* - Jan 01, 07:26 IST (iso: 2027-01-01T01:56:02+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/08/IRAN-US-2026-08-957a30bc4c788f3706946205f8a9aa10-1200x800.jpg -->
+### [ईरान ने ट्रंप को दिया करारा जवाब, क्यूबा को ड्रोन और हथियार देने के अमेरिकी दावे को बताया झूठ](https://www.patrika.com/world-news/iran-denies-trump-claim-cuba-military-aid-drones-21392165)
+*Patrika (World)* - Jan 01, 15:43 IST (iso: 2027-01-01T10:13:28+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2027/01/trumpirannews.webp -->
 
-ईरान के दक्षिणी हिस्से में भारी बारूदी धमाके हुए। अमेरिका ने हमले की जिम्मेदारी लेने से इनकार किया। तेहरान ने बदले की तैयारी की घोषणा की। कतर, सऊदी अरब और तुर्की के विदेश मंत्री तेहरान जाएंगे। Massive Blasts in Iran: नए साल की शुरुआत पूरी दुनिया में आतिशबाजी के जश्न से हुई है लेकिन ईरान के दक्षिणी हिस्से में बारूदी धमाकों ने हड़कंप मचा दिया.
+ईरान ने अमेरिकी दावों को खारिज कर दिया है। ट्रंप ने कहा था कि ईरान क्यूबा को ड्रोन और सैन्य मदद दे रहा है। ईरान ने इस आरोप को झूठा बताते हुए स्पष्ट किया कि कोई सैन्य सहयोग नहीं दिया गया है। अमेरिका और क्यूबा के बीच सैन्य टकराव के बाद अब ईरान भी इस विवाद में खुलकर सामने आ गया है।
 
-### [सूखे की मार से खेती बेहाल: 2027 में भी मंडराएगा संकट, अलनीनो ने बढ़ाई चिंता, रबी की बुआई पिछड़ी](https://www.amarujala.com/business/business-diary/agriculture-reeling-under-impact-of-drought-crisis-persist-2027-el-nino-fuels-concerns-while-rabi-lags-behind-2027-01-01)
-*Amar Ujala Breaking* - Jan 01, 06:55 IST (iso: 2027-01-01T01:25:42+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/05/16/el-nino-threat-scientist-warns-about-extreme-weather-risk-europe-australia-america-india-imd-alert_f0a726daf1bce1ccaae781d68ab4f33d.jpeg?w=1200&dpr=1.0 -->
+### [कैथरीन पोलार्ड बनी संयुक्त राष्ट्र की पहली महिला प्रमुख, दो महीने तक संभालेंगी UN की कमान](https://www.patrika.com/world-news/katherine-pollard-first-woman-un-chief-21392119)
+*Patrika (World)* - Jan 01, 15:35 IST (iso: 2027-01-01T10:05:28+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2027/01/Katherine-Pollard.webp -->
 
-अलनीनो प्रभाव से सूखे का संकट 2027 तक बना रहने का अनुमान है। रबी फसलों की बुआई पिछड़ी हुई है। खेती पर सूखे का गहरा असर पड़ रहा है। सूखे की मार से खेती बेहाल: 2027 में भी मंडराएगा संकट, अलनीनो ने बढ़ाई चिंता, रबी की बुआई पिछड़ी।
+कैथरीन पोलार्ड संयुक्त राष्ट्र की पहली महिला अंतरिम प्रमुख बनी हैं। उन्होंने शुक्रवार से दो महीने के लिए कमान संभाली है। उनकी भूमिका प्रशासनिक है, बड़े नीतिगत फैसलों की उम्मीद नहीं की जा रही है। UN First Woman Chief Katherine Pollard: संयुक्त राष्ट्र (UN) के इतिहास में पहली बार किसी महिला ने संगठन के शीर्ष पद की जिम्मेदारी संभाली है।
+
+### ['2027 में बरसेगी आग, मच जाएगी उथल-पुथल', नास्त्रेदमस की भविष्यवाणी ने बढ़ाई टेंशन, किस ओर है इशारा?](https://hindi.news18.com/world/rest-of-world-2027-prediction-nostradamus-forecast-for-coming-year-third-world-war-fire-iran-turkiye-clash-ws-l-11100272.html)
+*News18 Hindi (World)* - Jan 01, 14:21 IST (iso: 2027-01-01T08:51:55+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/nastredamus-prediction-2027-01-c0d6c42bd60a5929edb6f0ec250d66da-1200x800.jpg -->
+
+नास्त्रेदमस की कविताओं के नए विश्लेषण में 2027 को आग और युद्ध का वर्ष बताया गया है। विशेषज्ञों ने इन पंक्तियों को ईरान के संभावित संघर्ष से जोड़ा है। इस भविष्यवाणी ने क्षेत्रीय तनाव को और गहरा कर दिया है। स्रोत में इसकी पुष्टि के लिए कोई ठोस राजनीतिक या सैन्य घटना का उल्लेख नहीं किया गया है। 2027 Nostradamus Prediction: जब भी नया साल आता है, तो हम सभी जानना चाहते हैं कि आगे होने क्या वाला है.
+
+### [S-400 कहां गए, तुर्की नहीं बता रहा, पर अमेरिका से मांगे 3 'इनाम', F-35 पर फंसा पेच](https://hindi.news18.com/world/europe-turkey-sends-russian-s400-outside-country-demands-us-f35-fighter-jets-sanctions-removal-11100099.html)
+*News18 Hindi (World)* - Jan 01, 14:11 IST (iso: 2027-01-01T08:41:42+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/12/russia-s400-2026-12-621bca25bcd84c63c4b85a0b86c3c494-1200x800.jpg -->
+
+तुर्की ने रूस से खरीदे S-400 एयर डिफेंस सिस्टम को देश से बाहर भेज दिया है। अब वह अमेरिका से प्रतिबंध हटाने और F-35 लड़ाकू विमान खरीदने की अनुमति मांग रहा है। 2019 में S-400 खरीदने के बाद अमेरिका ने तुर्की को F-35 प्रोग्राम से बाहर कर दिया था। हालांकि, सिस्टम हटाने भर से रास्ता साफ नहीं होगा। अमेरिकी कांग्रेस की समीक्षा और कानूनी प्रक्रिया पूरी होने के बाद ही कोई फैसला हो सकेगा।
+
+---
+
+## एशिया-प्रशांत
+
+### [नए साल में सुधरेंगे भारत-पाकिस्तान के रिश्ते? हुई कैदियों और मछुआरों की लिस्ट की अदला-बदली](https://hindi.news18.com/world/pakistan-india-pakistan-shares-list-of-fishermen-prisoners-in-new-year-2027-ws-l-11100307.html)
+*News18 Hindi (World)* - Jan 01, 14:42 IST (iso: 2027-01-01T09:12:12+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/09/india-pakistan-2026-09-0c2d811e314b4bc0023845b723ac2a9e-1200x800.jpg -->
+
+भारत और पाकिस्तान ने कैदियों और मछुआरों की सूची का आदान-प्रदान किया है। यह साल में दो बार होने वाली नियमित प्रक्रिया है। 2025 के पहलगाम हमले के बाद तनाव के बावजूद यह कदम उठाया गया है। India Pakistan Fishermen-Prisoners List Exchange: भारत और पाकिस्तान के बीच राजनयिक रिश्ते साल 2025 के पहलगाम अटैक के बाद से ही बिगड़े हुए हैं.
+
+### [पहलगाम आतंकी हमले में हाफिज सईद के खिलाफ भारत में शुरू हुआ ट्रायल, पाकिस्तान में बैठे आरोपियों पर](https://hindi.news18.com/news/nation/pahalgam-terror-attack-in-india-nia-begins-trial-against-hafiz-saeed-and-other-terrorists-for-terror-killing-ws-l-11100283.html)
+*News18 Hindi (World)* - Jan 01, 14:22 IST (iso: 2027-01-01T08:52:52+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2026/08/Hafiz-Saeed-2026-08-ad1e1ad9bf9ec993271a0560f4e39e82-1200x800.jpg -->
+
+भारत की राष्ट्रीय जांच एजेंसी ने पहलगाम आतंकी हमले में हाफिज सईद समेत पाकिस्तान में बैठे आरोपियों के खिलाफ गैरमौजूदगी में ट्रायल शुरू किया है। इस हमले में 26 लोगों की जान गई थी, जिनमें से 25 पर्यटक थे। आतंकों ने पर्यटकों से पूछ-ताछ करके हिंदुओं को निशाना बनाया था। इस घटना के बाद भारतीय सेना ने ऑपरेशन सिंदूर चलाकर आतंकी ठिकानों को ध्वस्त किया था।
+
+### [मणिपुर के पूर्व CM एन. बीरेन सिंह ने PM मोदी से की मुलाकात, हिंसा के बाद पहली बार हुई वन-टू-वन बैठक](https://www.abplive.com/news/india/former-manipur-cm-n-biren-singh-meets-pm-modi-first-one-on-one-meeting-since-2023-violence-3234458)
+*ABP Live (India)* - Jan 01, 14:18 IST (iso: 2027-01-01T08:48:28+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/48e81190098d6da255aa11f32b9eed441798791528226130_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+मणिपुर के पूर्व मुख्यमंत्री एन. बीरेन सिंह ने गुरुवार को दिल्ली में प्रधानमंत्री नरेंद्र मोदी से मुलाकात की। यह हिंसा के बाद दोनों की पहली वन-टू-वन बैठक थी। बीजेपी ने इस सप्ताह की शुरुआत में उन्हें आगामी विधानसभा चुनाव अभियान समिति का अध्यक्ष नियुक्त किया था। सिंह पहले से ही कई सरकारी और पार्टी कार्यक्रमों में शामिल हो चुके हैं।
+
+### [मालदीव के मुइज्जू को याद रहा नुकसान, भूल गए वो 4 एहसान, जब भारत ने संकट में दौड़कर की थी मदद](https://hindi.news18.com/world/south-asia-maldives-president-mohammad-muizzu-shamelessly-slamming-india-ignoring-historical-bond-between-two-11099737.html)
+*News18 Hindi (World)* - Jan 01, 13:14 IST (iso: 2027-01-01T07:44:41+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/india-maldives-2027-01-59c6d83a4c9d9d6dfd51b572cf73a498-1200x800.jpg -->
+
+मालदीव के राष्ट्रपति मुइज्जू ने भारत के साथ संबंध दूर करने का फैसला लिया। उन्होंने संकट के समय भारत की मदद को भुला दिया है। कूटनीतिक विश्लेषकों ने इस कदम को देश के हित के विपरीत बताया है। Maldives-India Bond: कूटनीति में जो जितनी दूर का देखता है, उतना ही फायदे में रहता है. इस वक्त मालदीव के राष्ट्रपति मुइज्जू इसका उल्टा कर रहे हैं और अपने देश के सबसे अच्छे दोस्त को खुद से दूर कर रहे हैं.
+
+### [नए साल के पहले ही दिन आकाश में दिखा गॉड्जिला, जापान के लोग दंग, सोशल मीडिया पर छाया वीडियो](https://hindi.news18.com/world/rest-of-world-japan-rings-in-2027-godzilla-seen-in-tokyo-sky-amid-fireworks-ws-l-11099855.html)
+*News18 Hindi (World)* - Jan 01, 12:44 IST (iso: 2027-01-01T07:14:25+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/godzilla-japan-2027-01-358318e1719012645ece6de1a6afb56a-1200x800.jpg -->
+
+जापान में नए साल की रात आकाश में गॉड्जिला जैसा प्रकाश दिखा। स्थानीय लोगों ने इसका वीडियो बनाया जो सोशल मीडिया पर तेजी से वायरल हुआ। यह घटना 2027 की शुरुआत में दर्ज की गई। Japan Godzilla Seen in Sky: साल 2026 की विदाई हो चुकी है और 2027 सामने दस्तक दे रहा है. दुनिया के अलग-अलग शहरों में इसका जश्न दिलचस्प तरीके से मनाया गया.
+
+### [दुश्मन की मिसाइलों को हवा में ही तबाह करेगा भारत का सुदर्शन चक्र, फरवरी में फिर होगा परीक्षण](https://www.abplive.com/news/india/mission-sudarshan-chakra-india-missile-defence-test-february-2027-3234428)
+*ABP Live (India)* - Jan 01, 12:35 IST (iso: 2027-01-01T07:05:53+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/5ce42b48bc1a782e9f8ed8d594a12d261798787093293425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+भारत फरवरी 2027 में सुदर्शन चक्र मिसाइल रक्षा प्रणाली का परीक्षण करेगा। इसका उद्देश्य दुश्मन की बैलिस्टिक मिसाइलों को हवा में ही नष्ट करना है। यह बहुस्तरीय स्वदेशी परियोजना का हिस्सा है। भारत अपनी स्वदेशी बैलिस्टिक मिसाइल रक्षा प्रणाली को और मजबूत करने की दिशा में तेजी से आगे बढ़ रहा है. बहुस्तरीय स्वदेशी मिसाइल रक्षा परियोजना के तहत लंबी दूरी तक मार करने वाले इंटरसेप्टर का परीक्षण फरवरी 2027 में फिर से होने की संभावना है.
+
+### [भारतीय वायुसेना ने उतारे हेलिकॉप्टर, 77 लोग एयरलिफ्ट, 107 को बचाया](https://www.abplive.com/news/india/jammu-kashmir-gurez-avalanche-iaf-airlifts-77-people-rescue-operation-3234425)
+*ABP Live (India)* - Jan 01, 12:28 IST (iso: 2027-01-01T06:58:09+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/c95cc99cde93e3cd57ca979abe9904f61798787376291425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+भारतीय वायुसेना ने जम्मू-कश्मीर के गुरेज सेक्टर में हिमस्खलन प्रभावित लोगों को बचाया। अब तक 77 लोगों को एयरलिफ्ट कर श्रीनगर पहुंचाया गया। इसमें चिनूक, एएलएच और चीता हेलिकॉप्टरों का उपयोग हुआ। जम्मू-कश्मीर के बर्फ से ढके गुरेज सेक्टर में हिमस्खलन प्रभावित इलाकों से लोगों को सुरक्षित निकालने के लिए वायुसेना का अभियान जारी है. भारतीय वायुसेना अब तक 77 लोगों को एयरलिफ्ट कर श्रीनगर पहुंचा चुकी है.
+
+### [वेलकम इलाके में ड्यूटी से घर जा रहे एएसआई को वाहन ने कुचला; मौत](https://www.amarujala.com/delhi-ncr/delhi-police-asi-run-over-bya-vehicle-and-killed-in-welcome-area-2027-01-01)
+*Amar Ujala Breaking* - Jan 01, 12:01 IST (iso: 2027-01-01T06:31:26+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/hata-eda-rana-ma-palsakarama-ka-jana-gaii_9099265e96224277dd925db542fa9dc1.jpeg?w=1200&dpr=1.0 -->
+
+दिल्ली के वेलकम इलाके में ड्यूटी से लौट रहे पुलिस एएसआई को वाहन ने कुचल दिया। घटना देर रात हुई और अधिकारी की मौके पर ही मौत हो गई। देर रात ड्यूटी पूरी कर घर लौट रहे दिल्ली पुलिस के एएसआई को वेलकम इलाके में एक वाहन ने टक्कर मार दी। वेलकम इलाके में ड्यूटी से घर जा रहे एएसआई को वाहन ने कुचला; मौत।
+
+### [2027 में कैसे जगमगाया भारत, अंतरिक्ष से बधाई संग आया वीडियो, आप भी देखें](https://www.abplive.com/news/india/indian-origin-nasa-astronaut-welcomes-2027-shares-video-flying-over-mumbai-delhi-3234399)
+*ABP Live (India)* - Jan 01, 11:46 IST (iso: 2027-01-01T06:16:34+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/13969bb109584f7e8448cea75494bb661798783990553355_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+नासा अंतरिक्ष यात्री अनिल मेनन ने अंतरिक्ष से 2027 की बधाई दी। उन्होंने इंटरनेशनल स्पेस स्टेशन से भारत के ऊपर से गुजरते हुए वीडियो शेयर किया। भारतीय मूल के नासा अंतरिक्ष यात्री अनिल मेनन ने साल 2027 का स्वागत अंतरिक्ष से किया. इंटरनेशनल स्पेस स्टेशन (ISS) से उन्होंने भारत के ऊपर से गुजरते हुए एक वीडियो शेयर किया, जिसमें रात के अंधेरे में शहर रोशनी से जगमगाते दिख रहे हैं.
+
+### [पहलगाम हमले में हाफिज सईद पर ट्रायल शुरू, पाकिस्तान में बैठे आतंकियों पर भी मुकदमा](https://www.abplive.com/news/india/trial-begins-against-hafiz-saeed-in-pahalgam-attack-case-pakistan-based-terrorists-to-face-prosecution-3234395)
+*ABP Live (India)* - Jan 01, 11:41 IST (iso: 2027-01-01T06:11:07+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/b11c718aacb4ee2e8c9d9a418f6e040b1798787918837130_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+NIA ने पहलगाम हमले में हाफिज सईद समेत पाकिस्तान में बैठे आरोपियों के खिलाफ ट्रायल शुरू किया। यह प्रक्रिया उनकी गैरमौजूदगी में हो रही है। जम्मू-कश्मीर के पहलगाम में अप्रैल 2025 में हुए आतंकी हमले के मामले में पाकिस्तान में बैठे आतंकियों और उनके हैंडलर्स के खिलाफ भारत में मुकदमे की प्रक्रिया शुरू हो गई है. राष्ट्रीय जांच एजेंसी (NIA) ने गुरुवार को बताया कि लश्कर-ए-तैयबा (LeT) के प्रमुख और पहलगाम हमले के मास्टरमाइंड हाफिज सईद समेत पाकिस्तान में मौजूद आरोपियों का उनकी गैरमौजूदगी में ट्रायल शुरू कर दिया गया है.
+
+---
+
+## दुनिया
+
+### [टीवी चैनलों और रेडियो के लिए सरकार का बड़ा फैसला, मंजूरी से लेकर नवीनीकरण तक के नियम बदले](https://www.abplive.com/news/india/government-new-telecom-rules-tv-radio-broadcasting-2026-3234485)
+*ABP Live (India)* - Jan 01, 14:22 IST (iso: 2027-01-01T08:52:54+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/e5c79f1b9d4633407c9254bbeeed96be1798793546331425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+केंद्र सरकार ने दूरसंचार नियम 2026 जारी किए हैं। इनसे टीवी और रेडियो लाइसेंसिंग प्रक्रिया सरल होगी। डिजिटल व्यवस्था को बढ़ावा देने और कारोबार को आसान बनाना इसका उद्देश्य है। केंद्र सरकार ने टीवी और रेडियो प्रसारण क्षेत्र के लिए नए नियम अधिसूचित किए हैं. सूचना एवं प्रसारण मंत्रालय ने दूरसंचार (टेलीविजन, रेडियो और संबंधित सेवाएं) नियम, 2026 जारी किए हैं.
+
+### [नए साल की बधाई के बीच पवन खेड़ा का तीखा वार, बोले- 'कैलेंडर बदलेगा, देश का मिजाज नहीं'](https://www.abplive.com/news/india/congress-pawan-khera-shares-rahul-gandhi-new-year-post-says-the-mood-of-the-nation-would-not-change-3234461)
+*ABP Live (India)* - Jan 01, 14:11 IST (iso: 2027-01-01T08:41:05+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/b4d0e9e21ad62b30149fe9a6e1d51cdf1798791563996355_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+कांग्रेस नेता पवन खेड़ा ने नए साल की बधाई देते हुए केंद्र सरकार पर निशाना साधा। उन्होंने सोशल मीडिया पर राहुल गांधी का वीडियो साझा किया और कहा कि कैलेंडर बदलने से देश का मिजाज नहीं बदलेगा। खेड़ा का मानना है कि आगे बढ़ने का रास्ता निडर विरोध है। उन्होंने 2026 को ट्रेलर और 2027 को मुख्य फिल्म का वादा किया।
+
+### [आधी रात को परिसीमन आयोग का गठन, अजय माकन ने मोदी सरकार से पूछा- इतनी जल्दबाजी क्यों?](https://www.abplive.com/news/india/delimitation-commission-congress-ajay-maken-850-lok-sabha-seats-controversy-3234464)
+*ABP Live (India)* - Jan 01, 13:58 IST (iso: 2027-01-01T08:28:24+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/40246bd57321c9384a26c9edf0cfe56217987917476281115_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+अजय माकन ने परिसीमन आयोग के आधी रात गठन पर सवाल उठाए। उन्होंने मोदी सरकार की जल्दबाजी और अध्यक्ष सतीश चंद्र शर्मा पर हितों के टकराव का आरोप लगाया। ज्ञानेश कुमार भी आयोग में शामिल हैं। कांग्रेस नेता अजय माकन ने परिसीम आयोग के गठन पर सवाल खड़े किए हैं. उन्होंने एक्स पर पोस्ट कर लिखा कि आधी रात के करीब 850 सीटों का परिसीमन आयोग का गठन हो गया.
+
+### [इतना असाधारण फैसला क्यों? हरियाणा के राज्यपाल को हटाने पर कांग्रेस सांसद ने उठाए सवाल](https://www.abplive.com/news/india/haryana-governor-asim-kumar-ghosh-removal-congress-mp-manish-tewari-asked-why-such-an-extraordinary-decision-3234433)
+*ABP Live (India)* - Jan 01, 12:56 IST (iso: 2027-01-01T07:26:05+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/164c06e05f8bcfc3f8608f9ca6ea85621798788171065355_original.png?impolicy=abp_cdn&imwidth=1200 -->
+
+हरियाणा के राज्यपाल असीम कुमार घोष को अचानक हटाया गया। कांग्रेस सांसद मनीष तिवारी ने इस फैसले के पीछे कारण जानने की मांग की। उन्होंने राष्ट्रपति से स्पष्टीकरण जारी करने का आग्रह किया है। हरियाणा के राज्यपाल असीम कुमार घोष को अचानक से हटाने पर सियासत शुरू हो गई है. कांग्रेस सांसद मनीष तिवारी ने अचानक से लिए इस फैसले पर सवाल खड़े कर दिए हैं.
+
+### [रेलवे में कंबल-चादर ले जाने और सीट तोड़ने पर लगेगा 10 हजार रुपये तक जुर्माना, नया कानून पास](https://www.abplive.com/news/india/taking-blankets-from-trains-or-damaging-seats-may-cost-you-up-to-rs-10-000-new-railway-bill-passed-3234410)
+*ABP Live (India)* - Jan 01, 12:32 IST (iso: 2027-01-01T07:02:45+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/1493d6a8a8e95d138defe852037c437c1798786857090130_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+संसद ने रेल संशोधन विधेयक 2026 पारित कर दिया। अब ट्रेन में कंबल ले जाने या सीट तोड़ने पर 2000 से 10000 रुपये तक जुर्माना लगेगा। यह नियम यात्रियों के सामान और उपकरणों की सुरक्षा के लिए है। संसद ने 29 दिसंबर को रेल (संशोधन) विधेयक, 2026 पारित कर दिया था. इस विधेयक के तहत रेलवे में कुछ खास तरह के अपराधों के लिए निश्चित जुर्माने का प्रावधान किया गया है.
+
+### [गठबंधन में सीटों की संख्या और पसंद पर पेच, कांग्रेस को सपा की इस शर्त पर एतराज; राहुल करेंगे अंतिम](https://www.amarujala.com/uttar-pradesh/up-election-2027-sp-offers-44-seats-to-congress-rahul-gandhi-to-take-final-call-on-alliance-formula-2027-01-01)
+*Amar Ujala Breaking* - Jan 01, 11:52 IST (iso: 2027-01-01T06:22:29+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/up-election-2027_6b94bcc66008095bceb9e74a5c8e8653.jpeg?w=1200&dpr=1.0 -->
+
+यूपी चुनाव में सपा-कांग्रेस गठबंधन की सीट बंटवार पर सहमति नहीं बनी। सीटों की संख्या और पसंद पर मतभेद है। राहुल गांधी अंतिम निर्णय लेंगे। यूपी चुनाव को लेकर सपा-कांग्रेस गठबंधन में सीट बंटवारे पर अभी अंतिम सहमित नहीं बनी है। बातचीत सकारात्मक बताई जा रही है, लेकिन सीटों की संख्या और पसंद पर पेच फंसा है। गठबंधन में सीटों की संख्या और पसंद पर पेच, कांग्रेस को सपा की इस शर्त पर एतराज; राहुल करेंगे अंतिम।
 
 ---
 
 ## यूरोप और रूस
 
-### [ब्रिटेन-न्यूजीलैंड से आने वाले कई सामान आज से सस्ते, भारत ने टैरिफ में की दूसरे चरण की कटौती](https://www.amarujala.com/business/business-diary/india-uk-new-zealand-trade-agreement-many-goods-become-cheaper-implements-the-second-phase-of-tariff-cuts-2027-01-01)
-*Amar Ujala Breaking* - Jan 01, 06:27 IST (iso: 2027-01-01T00:57:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/01/fta-trade-agreement_0bd7470e7ddfc1e5dacff21bbe55628b.jpeg?w=1200&dpr=1.0 -->
+### ['साथ मिलकर..', नए साल पर चीन का भारत को मैसेज, दुनिया से क्या कहा, जानें](https://www.abplive.com/news/world/china-new-year-message-arunachal-pradesh-zangnan-claim-3234423)
+*ABP Live (World)* - Jan 01, 13:05 IST (iso: 2027-01-01T07:35:56+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/a071a65800c83837b24f55d68dc7939017987868744861115_original.png?impolicy=abp_cdn&imwidth=1200 -->
 
-भारत ने ब्रिटेन और न्यूजीलैंड से आयातित सामानों पर टैरिफ में दूसरे चरण की कटौती की है। आज से इन वस्तुओं की कीमतें घटेंगी। व्यापार समझौते का यह नया प्रभाव दिखेगा। व्यापार समझौता: ब्रिटेन-न्यूजीलैंड से आने वाले कई सामान आज से सस्ते, भारत ने टैरिफ में की दूसरे चरण की कटौती।
+चीनी दूतावास के प्रवक्ता यू जिंग ने भारत को नए साल की शुभकामनाएं दी। उन्होंने शांति और सद्भाव की कामना की। मैसेज में शी जिनपिंग की कूटनीति का भी उल्लेख किया गया है। भारत में चीनी दूतावास के प्रवक्ता ने गुरुवार (31 दिसंबर 2026) को सोशल मीडिया पर नए साल का मैसेज किया. इसमें शांति, सद्भाव और खुशी की कामना की गई.
+
+### [चर्च में लगे अल्ला-हू-अकबर के नारे, लोगों में मची भगदड़, फ्रेंच सरकार का आतंकी घटना से इनकार](https://hindi.news18.com/world/europe-france-strasbourg-cathedral-allahu-akbar-slogan-scare-new-years-eve-two-arrested-terror-incident-denied-11100024.html)
+*News18 Hindi (World)* - Jan 01, 12:48 IST (iso: 2027-01-01T07:18:42+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/france-allahu-akbar-2027-01-b2319392c7ca84b08b0985a483c6cadc-1200x800.jpg -->
+
+स्ट्रासबर्ग में दो चर्चों में नारे लगाने से भगदड़ मच गई। पुलिस ने दो लोगों को गिरफ्तार किया। फ्रांस सरकार ने साफ किया कि यह आतंकी घटना नहीं थी। बम दस्ते ने संदिग्ध कार की जांच की। फ्रांस के स्ट्रासबर्ग शहर में नए साल की पूर्व संध्या पर दो चर्चों में 'अल्ला-हू-अकबर' के नारे लगाने से दहशत फैल गई. मशहूर नोट्रे-डेम कैथेड्रल में पर्यटक घबराकर बाहर भागे.
+
+---
+
+## वैश्विक / बहुपक्षीय
+
+### [2027 में इन 37 फ्लाइट्स में उड़ान भरी, 2026 में पहुंचें यात्री, जानें गजब संयोग](https://www.abplive.com/news/world/new-year-2027-flights-take-off-2027-land-2026-international-date-line-3234389)
+*ABP Live (World)* - Jan 01, 11:30 IST (iso: 2027-01-01T06:00:22+00:00)
+<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/44c2dcf6cdb921bc9fc9ea9dc8c42a001798782222817425_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+
+अंतरराष्ट्रीय तिथि रेखा के कारण 37 उड़ानें 2027 में उड़ान भरेंगी। यात्री मंजिल पर 2026 में पहुंचेंगे। यह समय का प्राकृतिक संयोग है। कुछ यात्रियों के लिए नया साल दो बार आता है. वे 2027 में विमान में सवार होते हैं, लेकिन अपनी मंजिल पर पहुंचते हैं तो वहां तारीख 2026 होती है. यह किसी टाइम मशीन का कमाल नहीं, बल्कि अंतरराष्ट्रीय तिथि रेखा (International Date Line) के कारण होने वाला समय का दिलचस्प संयोग है.
 
 ---
 

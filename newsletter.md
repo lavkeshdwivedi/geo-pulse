@@ -1,16 +1,16 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** January 01, 2027 07:47 IST
+**Updated:** January 01, 2027 15:54 IST
 
 ---
 
 ## Americas
 
-### [Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence](https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece)
-*The Hindu (International)* - Jan 01, 07:30 IST (iso: 2027-01-01T02:00:00+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/30cv42/article71878852.ece/alternates/LANDSCAPE_1200/APTOPIX_Cuba_US_35142.jpg -->
+### [New Year celebrations LIVE: World welcomes 2027 with hopes and reflection](https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece)
+*The Hindu (International)* - Jan 01, 14:55 IST (iso: 2027-01-01T09:25:47+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/5skyrx/article71879659.ece/alternates/LANDSCAPE_1200/New_Years_Eve_Las_Vegas_49797.jpg -->
 
-Cuba indicated openness to dialogue following recent U. S. strikes, while Havana reported increased military activity. Deputy Foreign Minister Cossio stated he had no knowledge of U. S. plans to evacuate embassy staff via military aircraft. The next steps for diplomatic engagement remain unclear. The next steps for evacuating U. S. Embassy staff are unclear, and Cuban Deputy Foreign Minister Cossío said that he was unaware of any plans by the U. S.
+Global celebrations marked the arrival of 2027 with fireworks and parties. The new year follows 2026, a period defined by armed conflict and energy price shocks. Climate-linked disasters also caused widespread misery for millions of people across the globe. The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions.
 
 ### [Trump seeks use of 1950s anti-communist law to target supporters of Cuban government](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law)
 *The Guardian* - Jan 01, 06:32 IST (iso: 2027-01-01T01:02:27+00:00)
@@ -32,13 +32,103 @@ President Trump ordered US military attacks on Cuba without congressional author
 
 ---
 
+## Asia-Pacific
+
+### [Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after](https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece)
+*The Hindu (International)* - Jan 01, 11:00 IST (iso: 2027-01-01T05:30:11+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/fenv0o/article71879165.ece/alternates/LANDSCAPE_1200/2027-01-01T012843Z_1213507520_RC2CJPAOUI63_RTRMADP_3_NEW-YEAR-TAIWAN.JPG -->
+
+President Lai Ching-te stated that Taiwan-made and China-made products are distinct. He rejected the idea that they should be confused. This followed comments by U. S. President Trump who referred to Taiwan as part of China in a social media post. The Taiwan President was responding to remarks by U. S. President Trump earlier this week ⁠in a social media post that referred to Taiwan as part of China and said “almost all Chips are made in China (Taiwan!)”.
+
+### [China’s long road to safer coal mines](https://www.thehindu.com/news/international/chinas-long-road-to-safer-coal-mines-explained/article71876500.ece)
+*The Hindu (International)* - Jan 01, 09:03 IST (iso: 2027-01-01T03:33:01+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/8428uj/article71877529.ece/alternates/LANDSCAPE_1200/IMG_FILE_PHOTO__Worker_w_2_1_OICL5778.jpg -->
+
+China strengthened coal mine safety through stricter regulations and central oversight. The government closed unsafe mines to protect workers. This approach links safety to economic stability and bureaucratic accountability, offering relevant lessons for India following the Chinakuri disaster. China has strengthened coal mine safety through stricter regulations, greater central oversight, and closure of unsafe mines; its experience shows how mine safety is tied not only to protecting workers but also to economic stability and bureaucratic accountability, offering lessons for India after the Chinakuri disaster.
+
+### [Tariff relief alongside regulatory autonomy](https://asiatimes.com/2027/01/india-us-trade-deal-tariff-relief-alongside-regulatory-autonomy/)
+*Asia Times* - Dec 31, 22:52 IST (iso: 2026-12-31T17:22:59+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2027/01/2hO1QtuoNQh97Xvd-copy.jpeg -->
+
+India and the United States announced a substantial interim bilateral trade agreement in Doral, Florida, on 14 December 2026. The deal aims to balance market access with domestic development priorities. It reflects a broader shift as nations diversify supply chains and strengthen economic partnerships. Global trade is undergoing a significant transformation as countries seek to diversify supply chains, strengthen economic partnerships and balance market access with domestic development priorities.
+
+### [Chinese Restrictions Open Path For Tajikistan As US Looks To Source Key Critical Mineral](https://www.rferl.org/a/china-us-tajikistan-antimony-critical-minerals/33931230.html)
+*Radio Free Europe / Liberty* - Dec 31, 17:47 IST (iso: 2026-12-31T12:17:20+00:00)
+<!-- image: https://gdb.rferl.org/fed510a0-51a9-460a-7921-08ddfa912cba_cx17_cy9_cw82_w1200_h630.jpg -->
+
+The US and China extended their trade truce by six months without resolving critical mineral export restrictions. This stalemate leaves American supply chains exposed. It also opens a potential path for the US to source key minerals from Tajikistan. The United States and China have extended their trade truce by six months, but once again failed to make headway on Beijing’s critical mineral export restrictions that have roiled American supply chains but could open the way for deals with Tajikistan.
+
+### [With Grudging Acceptance Of Taliban, Afghanistan's Neighbors Put Pragmatism First](https://www.rferl.org/a/afghanistan-taliban-grudging-acceptance-trade/33926694.html)
+*Radio Free Europe / Liberty* - Dec 31, 16:49 IST (iso: 2026-12-31T11:19:49+00:00)
+<!-- image: https://gdb.rferl.org/9915ead3-6216-4a7d-97c8-aba0e6bb1c9e_cx0_cy4_cw0_w1200_h630.jpg -->
+
+Neighboring countries and regional powers have accepted the Taliban government since August 2021. This acceptance is driven by trade, investment, and security needs. Regional states prioritize pragmatism over the group's serious human rights violations. Since returning to power in August 2021, the Taliban has gained a level of acceptance from neighboring countries and regional powers through trade, investment, and security -- without having to compromise on its serious human rights violations.
+
+### [Trump signs bill banning Chinese car sales in US until at least 2042](https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill)
+*The Guardian* - Dec 31, 15:57 IST (iso: 2026-12-31T10:27:05+00:00)
+<!-- image: https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847 -->
+
+Trump signed a bill banning Chinese car sales in the US until at least 2042. The measure aims to protect the American automotive sector from cheap electric vehicles. It also addresses national security concerns raised by lawmakers and industry firms. Lawmakers and automotive firms had sounded ​alarm over national security and job concernsBusiness live – latest updatesDonald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copp.
+
+### [Imprisoned for a Book in Vietnam](https://thediplomat.com/2027/01/imprisoned-for-a-book-in-vietnam/)
+*The Diplomat* - Dec 31, 10:58 IST (iso: 2026-12-31T05:28:00+00:00)
+<!-- image: https://thediplomat.com/wp-content/uploads/2026/12/sizes/td-story-s-2/thediplomat_2026-12-31-143458.jpg -->
+
+Vietnam imprisoned an author for writing a book about Ho Chi Minh. The punishment reflects Hanoi's determination to enforce the official narrative. The state punishes any deviation from approved history, even if it alienates citizens from their country's past. The fate of a recent volume about communist leader Ho Chi Minh reflects Hanoi's determination to punish any deviation from the official narrative – even at the cost of alienating Vietnamese from their country’s past.
+
+### [Part Three gets China release despite row over Dalai Lama remarks](https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks)
+*The Guardian* - Dec 30, 11:10 IST (iso: 2026-12-30T05:40:44+00:00)
+<!-- image: https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=140&quality=85&auto=format&fit=max&s=a163ba0b8263ef8cd61920c392145ad6 -->
+
+Dune: Part Three screenings resume in China from Thursday. This follows the cancellation of local premieres after a costume designer cited the Dalai Lama as inspiration for a character's robe. Ticket platforms now show the film available for purchase. Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée ChalametScreenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was qu.
+
+### [Australia’s Evolving Strategic Personality](https://www.crisisgroup.org/rpt/asia-pacific/australia-china-united-states/361-australias-evolving-strategic-personality)
+*International Crisis Group* - Dec 22, 22:06 IST (iso: 2026-12-22T16:36:00+00:00)
+<!-- image: https://images.pexels.com/photos/19111414/pexels-photo-19111414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Australia is reassessing its security strategy as China’s rise challenges its traditional reliance on the United States. Canberra is moving to enhance its own resilience rather than depending solely on geographical isolation. This shift marks a change in how the country approaches strategic partnerships. Australia has long counted on geographical isolation and a “great and powerful friend” – lately, the U. S.
+
+### [Asia’s Military Modernisation: A Special Series](https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series)
+*International Crisis Group* - Dec 22, 14:15 IST (iso: 2026-12-22T08:45:00+00:00)
+<!-- image: https://images.pexels.com/photos/31866808/pexels-photo-31866808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Asian nations are increasing military spending and shifting policy in response to a changing security environment. The series examines how threat perceptions and domestic politics drive reforms among key U. S. allies. These changes are reshaping strategic priorities across the Indo-Pacific region. The rapidly changing global security environment is raising concerns in Asia, prompting increased military spending and policy shifts from a number of countries in the region.
+
+---
+
+## Europe & Russia
+
+### [Zelenskyy tells Ukrainians to take pride in wartime accomplishments](https://www.thehindu.com/news/international/zelenskiy-tells-ukrainians-to-take-pride-in-wartime-accomplishments/article71878923.ece)
+*The Hindu (International)* - Jan 01, 09:14 IST (iso: 2027-01-01T03:44:28+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/z2fqn7/article71878930.ece/alternates/LANDSCAPE_1200/2026-12-22T133202Z_208548005_RC2G8PAZ2R65_RTRMADP_3_UKRAINE-CRISIS-ZELENSKIY-AMBASSADORS.JPG -->
+
+President Zelenskyy urged Ukrainians to take pride in wartime achievements. He highlighted new drone technology and ballistic missile deployments. The list included details of strikes on Russian targets, with many attacks focused on oil industry sites over the past year. Zelenskyy produced a list of technological accomplishments, including drone technology that Ukraine offers other countries, newly ‌deployed ballistic missiles and details ​of strikes on Russian targets over the past year, many on ⁠oil industry sites.
+
+### [Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire](https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html)
+*Radio Free Europe / Liberty* - Dec 30, 20:12 IST (iso: 2026-12-30T14:42:18+00:00)
+<!-- image: https://gdb.rferl.org/01e27d57-6d6a-4b05-f7e3-08df5c40fe43_w1200_h630.jpg -->
+
+Russia launched ballistic missiles at Kyiv hours before the second phase of an agreed ceasefire began. Five people, including a fourteen-year-old girl, were injured during the attack on the capital. The strikes occurred just before the planned pause in hostilities. Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire.
+
+---
+
+## Global / Multilateral
+
+### [Refugee and migrant deaths at sea rise despite fewer crossings](https://news.un.org/feed/view/en/story/2026/12/1169092)
+*UN News* - Dec 31, 17:30 IST (iso: 2026-12-31T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-10-2015-SOS-mediterranean-17.jpg/image770x420cropped.jpg -->
+
+UNHCR reported at least 4,400 refugees and migrants dead or missing across six major maritime routes this year. That averages nearly 90 people per week. The agency issued a fresh call for action to save lives at sea despite fewer total crossings. At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.
+
+### [Former imperial powers accused of perpetuating colonialism](https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism)
+*The Guardian* - Dec 28, 18:30 IST (iso: 2026-12-28T13:00:20+00:00)
+<!-- image: https://i.guim.co.uk/img/media/628c47c1c0280a3de58271c7dae75c4fe91eb581/259_0_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=656dc0402516e960d07e9387c1f60898 -->
+
+Amal Chatterjee argues in a new book that colonialism persists through international debt structures. Former imperial powers continue to benefit from economic relationships that subjugate poorer nations. The system keeps ex-colonies financially dependent. Independence did not end the structural inequality. Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the.
+
+---
+
 ## Middle East & Africa
-
-### [Turkey expects U.S. to start lifting sanctions, restrictions as Russian-made S-400s removed](https://www.thehindu.com/news/international/turkey-expects-us-to-start-lifting-sanctions-restrictions-as-russian-made-s-400s-removed/article71878823.ece)
-*The Hindu (International)* - Jan 01, 05:44 IST (iso: 2027-01-01T00:14:44+00:00)
-<!-- image: https://www.thehindu.com/theme/images/og-image.png -->
-
-Turkey expects the U. S. to lift sanctions once it removes Russian-made S-400 systems. Washington cited security risks to F-35 jets as the reason for current restrictions. U. S. law bars Turkey from rejoining the F-35 program while it possesses the Russian systems. Washington ⁠had said the Russian-made defence systems received by Ankara in 2019 ⁠posed a security risk to its F-35 jets and U. S.
 
 ### [Radar talks expose Europe’s fragile missile shield against Russia](https://asiatimes.com/2026/12/radar-talks-expose-europes-fragile-missile-shield-against-russia/)
 *Asia Times* - Dec 31, 14:22 IST (iso: 2026-12-31T08:52:56+00:00)
@@ -66,7 +156,7 @@ The Democratic Republic of the Congo reported over 14,000 confirmed Ebola cases 
 
 ### [More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis](https://news.un.org/feed/view/en/story/2026/12/1169087)
 *UN News* - Dec 29, 17:30 IST (iso: 2026-12-29T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image770x420cropped.jpg -->
 
 The UN migration agency reported that over 450,000 people have been displaced in Yemen since August. The count rose by more than 53,000 in the past three weeks. The agency also noted dire conditions in rain-hit Gaza. The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).
 
@@ -75,96 +165,6 @@ The UN migration agency reported that over 450,000 people have been displaced in
 <!-- image: https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae -->
 
 South African spinners are elevating a once gangland pursuit into official motorsport. Drivers perform stunts like jumping from moving vehicles to hype crowds. The sport has evolved into a family-friendly event attracting international attention and organized competition on gravel arenas. Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust.
-
-### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
-*International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
-<!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-The Houthis have tightened their siege on Taiz, a south-central Yemeni city known for resisting their expansion. Their tactics primarily harm civilians in the area. The group should loosen its control to allow humanitarian corridors and alleviate suffering for the local population. The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion.
-
----
-
-## Europe & Russia
-
-### [Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged](https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece)
-*The Hindu (International)* - Jan 01, 05:07 IST (iso: 2026-12-31T23:37:08+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/q4u1wa/article71878410.ece/alternates/LANDSCAPE_1200/2026-12-31T182518Z_398413329_RC2XIPAFQWIV_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE.JPG -->
-
-Russia and Ukraine exchanged 700 prisoners of war while trading accusations of violating the New Year truce. The second of three holiday ceasefires was in effect. Many Ukrainians prepared to celebrate despite recurring power cuts from recent Russian infrastructure attacks. With the second of three holiday ceasefires in effect and with ⁠the hours ticking down to the New Year, many Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian attacks on infrastructure.
-
-### [Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire](https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html)
-*Radio Free Europe / Liberty* - Dec 30, 20:12 IST (iso: 2026-12-30T14:42:18+00:00)
-<!-- image: https://gdb.rferl.org/01e27d57-6d6a-4b05-f7e3-08df5c40fe43_w1200_h630.jpg -->
-
-Russia launched ballistic missiles at Kyiv hours before the second phase of an agreed ceasefire began. Five people, including a fourteen-year-old girl, were injured during the attack on the capital. The strikes occurred just before the planned pause in hostilities. Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire.
-
-### [How A Viral Joke About Executions Struck A Nerve In Russia](https://www.rferl.org/a/russia-viral-execution-meme-public-discontent---dark-humor/33929248.html)
-*Radio Free Europe / Liberty* - Dec 29, 22:16 IST (iso: 2026-12-29T16:46:40+00:00)
-<!-- image: https://gdb.rferl.org/eceaede0-c095-4799-39a1-08df5c3f1f53_cx0_cy0_cw84_w1200_h630.jpg -->
-
-A satirical post mocking state executions for ordinary citizens spread rapidly across Russian social media. The viral content highlighted deep public frustration with worsening economic conditions. It also reflected growing resentment over tightening restrictions on personal freedoms and civil rights. A satirical social media post advertising executions for ordinary Russians has gone viral, giving a rare glimpse into the minds of many who have grown tired of deteriorating economic conditions and restrictions on rights and freedoms.
-
----
-
-## Asia-Pacific
-
-### [Tariff relief alongside regulatory autonomy](https://asiatimes.com/2027/01/india-us-trade-deal-tariff-relief-alongside-regulatory-autonomy/)
-*Asia Times* - Dec 31, 22:52 IST (iso: 2026-12-31T17:22:59+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2027/01/2hO1QtuoNQh97Xvd-copy.jpeg -->
-
-India and the United States announced a substantial interim bilateral trade agreement in Doral, Florida, on 14 December 2026. The deal aims to balance market access with domestic development priorities. It reflects a broader shift as nations diversify supply chains and strengthen economic partnerships. Global trade is undergoing a significant transformation as countries seek to diversify supply chains, strengthen economic partnerships and balance market access with domestic development priorities.
-
-### [Chinese Restrictions Open Path For Tajikistan As US Looks To Source Key Critical Mineral](https://www.rferl.org/a/china-us-tajikistan-antimony-critical-minerals/33931230.html)
-*Radio Free Europe / Liberty* - Dec 31, 17:47 IST (iso: 2026-12-31T12:17:20+00:00)
-<!-- image: https://gdb.rferl.org/fed510a0-51a9-460a-7921-08ddfa912cba_cx17_cy9_cw82_w1200_h630.jpg -->
-
-The US and China extended their trade truce by six months without resolving critical mineral export restrictions. This stalemate leaves American supply chains exposed. It also opens a potential path for the US to source key minerals from Tajikistan. The United States and China have extended their trade truce by six months, but once again failed to make headway on Beijing’s critical mineral export restrictions that have roiled American supply chains but could open the way for deals with Tajikistan.
-
-### [With Grudging Acceptance Of Taliban, Afghanistan's Neighbors Put Pragmatism First](https://www.rferl.org/a/afghanistan-taliban-grudging-acceptance-trade/33926694.html)
-*Radio Free Europe / Liberty* - Dec 31, 16:49 IST (iso: 2026-12-31T11:19:49+00:00)
-<!-- image: https://gdb.rferl.org/9915ead3-6216-4a7d-97c8-aba0e6bb1c9e_cx0_cy4_cw0_w1200_h630.jpg -->
-
-Neighboring countries and regional powers have accepted the Taliban government since August 2021. This acceptance is driven by trade, investment, and security needs. Regional states prioritize pragmatism over the group's serious human rights violations. Since returning to power in August 2021, the Taliban has gained a level of acceptance from neighboring countries and regional powers through trade, investment, and security -- without having to compromise on its serious human rights violations.
-
-### [Trump signs bill banning Chinese car sales in US until at least 2042](https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill)
-*The Guardian* - Dec 31, 15:57 IST (iso: 2026-12-31T10:27:05+00:00)
-<!-- image: https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847 -->
-
-Trump signed a bill banning Chinese car sales in the US until at least 2042. The measure aims to protect the American automotive sector from cheap electric vehicles. It also addresses national security concerns raised by lawmakers and industry firms. Lawmakers and automotive firms had sounded ​alarm over national security and job concernsBusiness live – latest updatesDonald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copp.
-
-### [Part Three gets China release despite row over Dalai Lama remarks](https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks)
-*The Guardian* - Dec 30, 11:10 IST (iso: 2026-12-30T05:40:44+00:00)
-<!-- image: https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=140&quality=85&auto=format&fit=max&s=a163ba0b8263ef8cd61920c392145ad6 -->
-
-Dune: Part Three screenings resume in China from Thursday. This follows the cancellation of local premieres after a costume designer cited the Dalai Lama as inspiration for a character's robe. Ticket platforms now show the film available for purchase. Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée ChalametScreenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was qu.
-
-### [Australia’s Evolving Strategic Personality](https://www.crisisgroup.org/rpt/asia-pacific/australia-china-united-states/361-australias-evolving-strategic-personality)
-*International Crisis Group* - Dec 22, 22:06 IST (iso: 2026-12-22T16:36:00+00:00)
-<!-- image: https://images.pexels.com/photos/19111414/pexels-photo-19111414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Australia is reassessing its security strategy as China’s rise challenges its traditional reliance on the United States. Canberra is moving to enhance its own resilience rather than depending solely on geographical isolation. This shift marks a change in how the country approaches strategic partnerships. Australia has long counted on geographical isolation and a “great and powerful friend” – lately, the U. S.
-
-### [Asia’s Military Modernisation: A Special Series](https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series)
-*International Crisis Group* - Dec 22, 14:15 IST (iso: 2026-12-22T08:45:00+00:00)
-<!-- image: https://images.pexels.com/photos/31866808/pexels-photo-31866808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Asian nations are increasing military spending and shifting policy in response to a changing security environment. The series examines how threat perceptions and domestic politics drive reforms among key U. S. allies. These changes are reshaping strategic priorities across the Indo-Pacific region. The rapidly changing global security environment is raising concerns in Asia, prompting increased military spending and policy shifts from a number of countries in the region.
-
----
-
-## Global / Multilateral
-
-### [Refugee and migrant deaths at sea rise despite fewer crossings](https://news.un.org/feed/view/en/story/2026/12/1169092)
-*UN News* - Dec 31, 17:30 IST (iso: 2026-12-31T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-10-2015-SOS-mediterranean-17.jpg/image770x420cropped.jpg -->
-
-UNHCR reported at least 4,400 refugees and migrants dead or missing across six major maritime routes this year. That averages nearly 90 people per week. The agency issued a fresh call for action to save lives at sea despite fewer total crossings. At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.
-
-### [Former imperial powers accused of perpetuating colonialism](https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism)
-*The Guardian* - Dec 28, 18:30 IST (iso: 2026-12-28T13:00:20+00:00)
-<!-- image: https://i.guim.co.uk/img/media/628c47c1c0280a3de58271c7dae75c4fe91eb581/259_0_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=656dc0402516e960d07e9387c1f60898 -->
-
-Amal Chatterjee argues in a new book that colonialism persists through international debt structures. Former imperial powers continue to benefit from economic relationships that subjugate poorer nations. The system keeps ex-colonies financially dependent. Independence did not end the structural inequality. Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the.
 
 ---
 
