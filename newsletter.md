@@ -1,13 +1,13 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** January 01, 2027 15:54 IST
+**Updated:** January 02, 2027 00:08 IST
 
 ---
 
 ## Americas
 
-### [New Year celebrations LIVE: World welcomes 2027 with hopes and reflection](https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece)
-*The Hindu (International)* - Jan 01, 14:55 IST (iso: 2027-01-01T09:25:47+00:00)
+### [New Year celebrations Highlights: World welcomes 2027 with hopes and reflection](https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece)
+*The Hindu (International)* - Jan 01, 22:39 IST (iso: 2027-01-01T17:09:05+00:00)
 <!-- image: https://th-i.thgim.com/public/incoming/5skyrx/article71879659.ece/alternates/LANDSCAPE_1200/New_Years_Eve_Las_Vegas_49797.jpg -->
 
 Global celebrations marked the arrival of 2027 with fireworks and parties. The new year follows 2026, a period defined by armed conflict and energy price shocks. Climate-linked disasters also caused widespread misery for millions of people across the globe. The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions.
@@ -17,12 +17,6 @@ Global celebrations marked the arrival of 2027 with fireworks and parties. The n
 <!-- image: https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7 -->
 
 Trump directed his administration to identify individuals supporting the Cuban government for prosecution under the 1950s Communist Control Act. Free speech experts called the move unconstitutional, arguing it violates the First Amendment. The law has rarely been used in modern times. Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendm.
-
-### [Cuba releases dissident arrested shortly after US attack on Havana base](https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua)
-*The Guardian* - Dec 31, 23:54 IST (iso: 2026-12-31T18:24:38+00:00)
-<!-- image: https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=140&quality=85&auto=format&fit=max&s=15f96fd38aac38fb2cd73a5dbb8c484e -->
-
-Cuba released dissident Manuel Cuesta Morúa after his arrest sparked fears of a broader crackdown. The 64-year-old activist is now under house arrest following a fine. His detention had alarmed opposition groups who worried about intensified repression against political figures. Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activistsAuthorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition gro.
 
 ### [Presidents shouldn’t be able to start wars](https://asiatimes.com/2026/12/us-founders-agreed-presidents-shouldnt-be-able-to-start-wars/)
 *Asia Times* - Dec 31, 16:47 IST (iso: 2026-12-31T11:17:55+00:00)
@@ -34,17 +28,23 @@ President Trump ordered US military attacks on Cuba without congressional author
 
 ## Asia-Pacific
 
-### [Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after](https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece)
-*The Hindu (International)* - Jan 01, 11:00 IST (iso: 2027-01-01T05:30:11+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/fenv0o/article71879165.ece/alternates/LANDSCAPE_1200/2027-01-01T012843Z_1213507520_RC2CJPAOUI63_RTRMADP_3_NEW-YEAR-TAIWAN.JPG -->
+### [Being disabled in Singapore shouldn't mean giving up on my dreams](https://www.channelnewsasia.com/cna-insider/voices/disability-challenges-infrastructure-education-rights-6733766)
+*Channel News Asia* - Jan 01, 19:00 IST (iso: 2027-01-01T13:30:00+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--USL4VEFN--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/28/sherry-toh-national-gallery.jpeg?itok=USVT7XTB -->
 
-President Lai Ching-te stated that Taiwan-made and China-made products are distinct. He rejected the idea that they should be confused. This followed comments by U. S. President Trump who referred to Taiwan as part of China in a social media post. The Taiwan President was responding to remarks by U. S. President Trump earlier this week ⁠in a social media post that referred to Taiwan as part of China and said “almost all Chips are made in China (Taiwan!)”.
+Writer Sherry Toh reflected on her experiences as a disabled person in Singapore after watching a film about an American disability rights advocate. She highlighted the significant barriers she has faced and argued that much more progress is needed to ensure disabled individuals can pursue their dreams without systemic hindrance. A film about an American disability rights advocate in the 1970s led writer Sherry Toh to reflect on the challenges she has faced throughout her life as a disabled person in Singapore, and how much more progress is still needed.
 
-### [China’s long road to safer coal mines](https://www.thehindu.com/news/international/chinas-long-road-to-safer-coal-mines-explained/article71876500.ece)
-*The Hindu (International)* - Jan 01, 09:03 IST (iso: 2027-01-01T03:33:01+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/8428uj/article71877529.ece/alternates/LANDSCAPE_1200/IMG_FILE_PHOTO__Worker_w_2_1_OICL5778.jpg -->
+### [Pakistan warns Afghan Taliban of 'retribution' if it continues to harbour terrorist groups](https://www.thehindu.com/news/international/pakistan-warns-afghan-taliban-of-retribution-if-it-continues-to-harbour-terrorist-groups/article71880205.ece)
+*The Hindu (International)* - Jan 01, 18:35 IST (iso: 2027-01-01T13:05:22+00:00)
+<!-- image: https://th-i.thgim.com/public/news/b0f2te/article71880238.ece/alternates/LANDSCAPE_1200/Lieutenant_General_Ahmed_Sharif_Chaudhry.jpg -->
 
-China strengthened coal mine safety through stricter regulations and central oversight. The government closed unsafe mines to protect workers. This approach links safety to economic stability and bureaucratic accountability, offering relevant lessons for India following the Chinakuri disaster. China has strengthened coal mine safety through stricter regulations, greater central oversight, and closure of unsafe mines; its experience shows how mine safety is tied not only to protecting workers but also to economic stability and bureaucratic accountability, offering lessons for India after the Chinakuri disaster.
+Pakistan warned the Afghan Taliban of retribution if they continue to harbour terrorist groups. Lieutenant General Ahmed Sharif Chaudhry condemned recent attacks on the Wana Cadet College and Reko Diq mine. He accused Afghan rulers of prioritizing proxy interests over the safety of Muslims in the region. Slamming the recent terror attacks on Wana Cadet College and the Reko Diq mine, Lt.
+
+### [In New Year Wish To PM Modi, Bangladesh PM Seeks Reset In Ties With India](https://www.ndtv.com/world-news/in-new-year-wish-to-pm-narendra-modi-bangladesh-pm-tarique-rahman-seeks-reset-in-ties-with-india-12538580#publisher=newsstand)
+*NDTV World* - Jan 01, 18:11 IST (iso: 2027-01-01T12:41:17+00:00)
+<!-- image: https://c.ndtvimg.com/2027-01/m6qt6amni_tarique-rahman-pm-modi_625x300_01_January_27.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720 -->
+
+Bangladesh Prime Minister Tarique Rahman sent New Year gifts to Indian Prime Minister Narendra Modi and leaders of five other SAARC nations. The gesture included Pakistan, the Maldives, Nepal, Bhutan, and Sri Lanka. Rahman used the occasion to seek a reset in bilateral ties with India. On Thursday, Tarique Rahman sent New Year gifts to Modi and the heads of government of five other South Asian Association for Regional Cooperation (SAARC) countries - Pakistan, the Maldives, Nepal, Bhutan and Sri Lanka.
 
 ### [Tariff relief alongside regulatory autonomy](https://asiatimes.com/2027/01/india-us-trade-deal-tariff-relief-alongside-regulatory-autonomy/)
 *Asia Times* - Dec 31, 22:52 IST (iso: 2026-12-31T17:22:59+00:00)
@@ -76,33 +76,21 @@ Trump signed a bill banning Chinese car sales in the US until at least 2042. The
 
 Vietnam imprisoned an author for writing a book about Ho Chi Minh. The punishment reflects Hanoi's determination to enforce the official narrative. The state punishes any deviation from approved history, even if it alienates citizens from their country's past. The fate of a recent volume about communist leader Ho Chi Minh reflects Hanoi's determination to punish any deviation from the official narrative – even at the cost of alienating Vietnamese from their country’s past.
 
-### [Part Three gets China release despite row over Dalai Lama remarks](https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks)
-*The Guardian* - Dec 30, 11:10 IST (iso: 2026-12-30T05:40:44+00:00)
-<!-- image: https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=140&quality=85&auto=format&fit=max&s=a163ba0b8263ef8cd61920c392145ad6 -->
-
-Dune: Part Three screenings resume in China from Thursday. This follows the cancellation of local premieres after a costume designer cited the Dalai Lama as inspiration for a character's robe. Ticket platforms now show the film available for purchase. Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée ChalametScreenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was qu.
-
 ### [Australia’s Evolving Strategic Personality](https://www.crisisgroup.org/rpt/asia-pacific/australia-china-united-states/361-australias-evolving-strategic-personality)
 *International Crisis Group* - Dec 22, 22:06 IST (iso: 2026-12-22T16:36:00+00:00)
 <!-- image: https://images.pexels.com/photos/19111414/pexels-photo-19111414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
 Australia is reassessing its security strategy as China’s rise challenges its traditional reliance on the United States. Canberra is moving to enhance its own resilience rather than depending solely on geographical isolation. This shift marks a change in how the country approaches strategic partnerships. Australia has long counted on geographical isolation and a “great and powerful friend” – lately, the U. S.
 
-### [Asia’s Military Modernisation: A Special Series](https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series)
-*International Crisis Group* - Dec 22, 14:15 IST (iso: 2026-12-22T08:45:00+00:00)
-<!-- image: https://images.pexels.com/photos/31866808/pexels-photo-31866808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Asian nations are increasing military spending and shifting policy in response to a changing security environment. The series examines how threat perceptions and domestic politics drive reforms among key U. S. allies. These changes are reshaping strategic priorities across the Indo-Pacific region. The rapidly changing global security environment is raising concerns in Asia, prompting increased military spending and policy shifts from a number of countries in the region.
-
 ---
 
 ## Europe & Russia
 
-### [Zelenskyy tells Ukrainians to take pride in wartime accomplishments](https://www.thehindu.com/news/international/zelenskiy-tells-ukrainians-to-take-pride-in-wartime-accomplishments/article71878923.ece)
-*The Hindu (International)* - Jan 01, 09:14 IST (iso: 2027-01-01T03:44:28+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/z2fqn7/article71878930.ece/alternates/LANDSCAPE_1200/2026-12-22T133202Z_208548005_RC2G8PAZ2R65_RTRMADP_3_UKRAINE-CRISIS-ZELENSKIY-AMBASSADORS.JPG -->
+### [‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian military service](https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece)
+*The Hindu (International)* - Jan 01, 18:50 IST (iso: 2027-01-01T13:20:48+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/u6qyak/article71879544.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2013.23.29.jpeg -->
 
-President Zelenskyy urged Ukrainians to take pride in wartime achievements. He highlighted new drone technology and ballistic missile deployments. The list included details of strikes on Russian targets, with many attacks focused on oil industry sites over the past year. Zelenskyy produced a list of technological accomplishments, including drone technology that Ukraine offers other countries, newly ‌deployed ballistic missiles and details ​of strikes on Russian targets over the past year, many on ⁠oil industry sites.
+At least 43 Indian families are seeking answers about relatives allegedly lured into Russian military service under false pretenses. Many have been out of contact for months, leaving families uncertain whether their loved ones are alive or dead. The recruitment agents had promised civilian jobs instead of combat roles. At least 43 families from across the country seek answers about loved ones allegedly lured by agents with promises of civilian jobs but pushed into Russian military service; many have been out of contact for months.
 
 ### [Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire](https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html)
 *Radio Free Europe / Liberty* - Dec 30, 20:12 IST (iso: 2026-12-30T14:42:18+00:00)
@@ -112,23 +100,13 @@ Russia launched ballistic missiles at Kyiv hours before the second phase of an a
 
 ---
 
-## Global / Multilateral
-
-### [Refugee and migrant deaths at sea rise despite fewer crossings](https://news.un.org/feed/view/en/story/2026/12/1169092)
-*UN News* - Dec 31, 17:30 IST (iso: 2026-12-31T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-10-2015-SOS-mediterranean-17.jpg/image770x420cropped.jpg -->
-
-UNHCR reported at least 4,400 refugees and migrants dead or missing across six major maritime routes this year. That averages nearly 90 people per week. The agency issued a fresh call for action to save lives at sea despite fewer total crossings. At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.
-
-### [Former imperial powers accused of perpetuating colonialism](https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism)
-*The Guardian* - Dec 28, 18:30 IST (iso: 2026-12-28T13:00:20+00:00)
-<!-- image: https://i.guim.co.uk/img/media/628c47c1c0280a3de58271c7dae75c4fe91eb581/259_0_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=656dc0402516e960d07e9387c1f60898 -->
-
-Amal Chatterjee argues in a new book that colonialism persists through international debt structures. Former imperial powers continue to benefit from economic relationships that subjugate poorer nations. The system keeps ex-colonies financially dependent. Independence did not end the structural inequality. Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the.
-
----
-
 ## Middle East & Africa
+
+### [Trump Says 'Nothing Imminent' On Iran As Regional Powers Prepare To Meet](https://www.rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html)
+*Radio Free Europe / Liberty* - Jan 01, 16:15 IST (iso: 2027-01-01T10:45:38+00:00)
+<!-- image: https://gdb.rferl.org/2d2dff37-5b05-449b-84b4-6f512fe92290_cx0_cy7_cw0_w1200_h630.jpg -->
+
+US President Donald Trump stated that no immediate action against Iran is planned. Five regional countries are preparing to meet in Tehran to discuss the ongoing deadlock. The United States has not yet decided whether to launch fresh attacks against the Iranian government. US President Donald Trump has said that the United States has not yet decided whether to launch fresh attacks against Iran, as five regional countries are preparing to gather in Tehran to discuss the ongoing deadlock.
 
 ### [Radar talks expose Europe’s fragile missile shield against Russia](https://asiatimes.com/2026/12/radar-talks-expose-europes-fragile-missile-shield-against-russia/)
 *Asia Times* - Dec 31, 14:22 IST (iso: 2026-12-31T08:52:56+00:00)
@@ -156,7 +134,7 @@ The Democratic Republic of the Congo reported over 14,000 confirmed Ebola cases 
 
 ### [More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis](https://news.un.org/feed/view/en/story/2026/12/1169087)
 *UN News* - Dec 29, 17:30 IST (iso: 2026-12-29T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image770x420cropped.jpg -->
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg -->
 
 The UN migration agency reported that over 450,000 people have been displaced in Yemen since August. The count rose by more than 53,000 in the past three weeks. The agency also noted dire conditions in rain-hit Gaza. The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).
 
@@ -168,6 +146,22 @@ South African spinners are elevating a once gangland pursuit into official motor
 
 ---
 
+## Global / Multilateral
+
+### [Refugee and migrant deaths at sea rise despite fewer crossings](https://news.un.org/feed/view/en/story/2026/12/1169092)
+*UN News* - Dec 31, 17:30 IST (iso: 2026-12-31T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-10-2015-SOS-mediterranean-17.jpg/image770x420cropped.jpg -->
+
+UNHCR reported at least 4,400 refugees and migrants dead or missing across six major maritime routes this year. That averages nearly 90 people per week. The agency issued a fresh call for action to save lives at sea despite fewer total crossings. At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.
+
+### [Former imperial powers accused of perpetuating colonialism](https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism)
+*The Guardian* - Dec 28, 18:30 IST (iso: 2026-12-28T13:00:20+00:00)
+<!-- image: https://i.guim.co.uk/img/media/628c47c1c0280a3de58271c7dae75c4fe91eb581/259_0_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=656dc0402516e960d07e9387c1f60898 -->
+
+Amal Chatterjee argues in a new book that colonialism persists through international debt structures. Former imperial powers continue to benefit from economic relationships that subjugate poorer nations. The system keeps ex-colonies financially dependent. Independence did not end the structural inequality. Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the.
+
+---
+
 ## World
 
 ### [Microsoft boss reveals his 15 AI predictions for next year](https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808)
@@ -175,6 +169,12 @@ South African spinners are elevating a once gangland pursuit into official motor
 <!-- image: https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309 -->
 
 Microsoft's AI chief warned of a major loss of control incident next year. He described rapid AI development as the greatest challenge our species has ever faced. The executive outlined fifteen specific predictions for the technology's trajectory over the coming twelve months. Artificial intelligence will cause a "major loss of control incident" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as "the greatest challenge our species has ever faced".
+
+### [Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)
+*The Guardian* - Dec 31, 01:20 IST (iso: 2026-12-30T19:50:05+00:00)
+<!-- image: https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d -->
+
+Global temperatures have climbed back above two degrees Celsius relative to preindustrial levels. A record-breaking El Niño event persists, driving severe weather across the Pacific. Deadly floods struck the region's east while economy-sapping droughts hit the west. Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.
 
 ---
 
