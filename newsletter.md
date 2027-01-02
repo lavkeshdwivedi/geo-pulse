@@ -1,50 +1,44 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** January 02, 2027 00:08 IST
+**Updated:** January 02, 2027 05:51 IST
 
 ---
 
-## Americas
+## World
 
-### [New Year celebrations Highlights: World welcomes 2027 with hopes and reflection](https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece)
-*The Hindu (International)* - Jan 01, 22:39 IST (iso: 2027-01-01T17:09:05+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/5skyrx/article71879659.ece/alternates/LANDSCAPE_1200/New_Years_Eve_Las_Vegas_49797.jpg -->
+### [I’m over 50 and thought I had life figured out – but I’m still getting schooled by my two young sons](https://www.channelnewsasia.com/lifestyle/women/motherhood-over-50-life-lessons-raising-young-sons-6699436)
+*Channel News Asia* - Jan 02, 04:34 IST (iso: 2027-01-01T23:04:46+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--HTrWsLgF--/c_crop,h_1125,w_2000,x_0,y_52/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/10/motherhood-lessons-learnt.jpg?itok=a8v45QDR -->
 
-Global celebrations marked the arrival of 2027 with fireworks and parties. The new year follows 2026, a period defined by armed conflict and energy price shocks. Climate-linked disasters also caused widespread misery for millions of people across the globe. The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions.
+Michelle Bong Lejtenyi, a mother over fifty, admits her two young sons are teaching her valuable life lessons. They have shown her how to find joy in a noisy home and a battered couch. She also learned to appreciate the simple act of rescuing a snail. Michelle Bong Lejtenyi’s sons are teaching her lessons that decades of life experience haven’t taught her – from appreciating a noisy home and making peace with a battered couch to finding joy in rescuing a snail.
 
-### [Trump seeks use of 1950s anti-communist law to target supporters of Cuban government](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law)
-*The Guardian* - Jan 01, 06:32 IST (iso: 2027-01-01T01:02:27+00:00)
-<!-- image: https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7 -->
+### [How much screen time is too much for seniors? It’s not just about the hours](https://www.channelnewsasia.com/singapore/seniors-screen-time-mobile-device-hours-6709311)
+*Channel News Asia* - Jan 02, 03:30 IST (iso: 2027-01-01T22:00:14+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--oXElVTYs--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/08/09/elderly_looking_at_phone_istock.jpg?itok=Y0hpqDVU -->
 
-Trump directed his administration to identify individuals supporting the Cuban government for prosecution under the 1950s Communist Control Act. Free speech experts called the move unconstitutional, arguing it violates the First Amendment. The law has rarely been used in modern times. Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendm.
+Experts warn that excessive screen time for seniors can harm their health. Digital devices help maintain independence and connection. However, when they replace physical activity or social interaction, the negative effects on well-being become significant. Digital devices can help seniors stay connected and maintain their independence. But when screen time comes at the expense of physical activity, social interaction or other pursuits, it may take a toll on their health, experts tell CNA.
 
-### [Presidents shouldn’t be able to start wars](https://asiatimes.com/2026/12/us-founders-agreed-presidents-shouldnt-be-able-to-start-wars/)
-*Asia Times* - Dec 31, 16:47 IST (iso: 2026-12-31T11:17:55+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/George-Washington.jpg -->
+### [Microsoft boss reveals his 15 AI predictions for next year](https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808)
+*Sky News World* - Dec 31, 08:44 IST (iso: 2026-12-31T03:14:00+00:00)
+<!-- image: https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309 -->
 
-President Trump ordered US military attacks on Cuba without congressional authorization. He labeled the island a direct threat to the United States. The move reignited debate over the limits of presidential war powers established by the founders. President Donald Trump has again ordered the US military to attack another country without first obtaining congressional authorization. This time the target was Cuba, which Trump described as a “direct threat” to the United States.
+Microsoft's AI chief warned of a major loss of control incident next year. He described rapid AI development as the greatest challenge our species has ever faced. The executive outlined fifteen specific predictions for the technology's trajectory over the coming twelve months. Artificial intelligence will cause a "major loss of control incident" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as "the greatest challenge our species has ever faced".
+
+### [Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)
+*The Guardian* - Dec 31, 01:20 IST (iso: 2026-12-30T19:50:05+00:00)
+<!-- image: https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d -->
+
+Global temperatures have climbed back above two degrees Celsius relative to preindustrial levels. A record-breaking El Niño event persists, driving severe weather across the Pacific. Deadly floods struck the region's east while economy-sapping droughts hit the west. Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.
 
 ---
 
 ## Asia-Pacific
 
-### [Being disabled in Singapore shouldn't mean giving up on my dreams](https://www.channelnewsasia.com/cna-insider/voices/disability-challenges-infrastructure-education-rights-6733766)
-*Channel News Asia* - Jan 01, 19:00 IST (iso: 2027-01-01T13:30:00+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--USL4VEFN--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/28/sherry-toh-national-gallery.jpeg?itok=USVT7XTB -->
+### [CBI arrests three Union Bank of India officials in bribery case](https://www.thehindu.com/news/international/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece)
+*The Hindu (International)* - Jan 02, 00:33 IST (iso: 2027-01-01T19:03:53+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/1es8nx/article71881483.ece/alternates/LANDSCAPE_1200/2026-12-29T033031Z_996587038_RC2FHPAT4FOU_RTRMADP_3_INDIA-DEBT-UNION-BANK-OF-INDIA.JPG -->
 
-Writer Sherry Toh reflected on her experiences as a disabled person in Singapore after watching a film about an American disability rights advocate. She highlighted the significant barriers she has faced and argued that much more progress is needed to ensure disabled individuals can pursue their dreams without systemic hindrance. A film about an American disability rights advocate in the 1970s led writer Sherry Toh to reflect on the challenges she has faced throughout her life as a disabled person in Singapore, and how much more progress is still needed.
-
-### [Pakistan warns Afghan Taliban of 'retribution' if it continues to harbour terrorist groups](https://www.thehindu.com/news/international/pakistan-warns-afghan-taliban-of-retribution-if-it-continues-to-harbour-terrorist-groups/article71880205.ece)
-*The Hindu (International)* - Jan 01, 18:35 IST (iso: 2027-01-01T13:05:22+00:00)
-<!-- image: https://th-i.thgim.com/public/news/b0f2te/article71880238.ece/alternates/LANDSCAPE_1200/Lieutenant_General_Ahmed_Sharif_Chaudhry.jpg -->
-
-Pakistan warned the Afghan Taliban of retribution if they continue to harbour terrorist groups. Lieutenant General Ahmed Sharif Chaudhry condemned recent attacks on the Wana Cadet College and Reko Diq mine. He accused Afghan rulers of prioritizing proxy interests over the safety of Muslims in the region. Slamming the recent terror attacks on Wana Cadet College and the Reko Diq mine, Lt.
-
-### [In New Year Wish To PM Modi, Bangladesh PM Seeks Reset In Ties With India](https://www.ndtv.com/world-news/in-new-year-wish-to-pm-narendra-modi-bangladesh-pm-tarique-rahman-seeks-reset-in-ties-with-india-12538580#publisher=newsstand)
-*NDTV World* - Jan 01, 18:11 IST (iso: 2027-01-01T12:41:17+00:00)
-<!-- image: https://c.ndtvimg.com/2027-01/m6qt6amni_tarique-rahman-pm-modi_625x300_01_January_27.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720 -->
-
-Bangladesh Prime Minister Tarique Rahman sent New Year gifts to Indian Prime Minister Narendra Modi and leaders of five other SAARC nations. The gesture included Pakistan, the Maldives, Nepal, Bhutan, and Sri Lanka. Rahman used the occasion to seek a reset in bilateral ties with India. On Thursday, Tarique Rahman sent New Year gifts to Modi and the heads of government of five other South Asian Association for Regional Cooperation (SAARC) countries - Pakistan, the Maldives, Nepal, Bhutan and Sri Lanka.
+The Central Bureau of Investigation arrested three Union Bank of India officials in a bribery case. A manager and credit officer allegedly demanded one crore rupees from a complainant. They sought the money to close a vigilance matter and prevent disciplinary action. According to the complainant, the accused manager and credit officer had allegedly demanded a bribe of ₹1 crore from her to secure the closure of a vigilance matter and prevent disciplinary action, a CBI spokesperson said in a statement.
 
 ### [Tariff relief alongside regulatory autonomy](https://asiatimes.com/2027/01/india-us-trade-deal-tariff-relief-alongside-regulatory-autonomy/)
 *Asia Times* - Dec 31, 22:52 IST (iso: 2026-12-31T17:22:59+00:00)
@@ -76,31 +70,15 @@ Trump signed a bill banning Chinese car sales in the US until at least 2042. The
 
 Vietnam imprisoned an author for writing a book about Ho Chi Minh. The punishment reflects Hanoi's determination to enforce the official narrative. The state punishes any deviation from approved history, even if it alienates citizens from their country's past. The fate of a recent volume about communist leader Ho Chi Minh reflects Hanoi's determination to punish any deviation from the official narrative – even at the cost of alienating Vietnamese from their country’s past.
 
-### [Australia’s Evolving Strategic Personality](https://www.crisisgroup.org/rpt/asia-pacific/australia-china-united-states/361-australias-evolving-strategic-personality)
-*International Crisis Group* - Dec 22, 22:06 IST (iso: 2026-12-22T16:36:00+00:00)
-<!-- image: https://images.pexels.com/photos/19111414/pexels-photo-19111414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
-
-Australia is reassessing its security strategy as China’s rise challenges its traditional reliance on the United States. Canberra is moving to enhance its own resilience rather than depending solely on geographical isolation. This shift marks a change in how the country approaches strategic partnerships. Australia has long counted on geographical isolation and a “great and powerful friend” – lately, the U. S.
-
----
-
-## Europe & Russia
-
-### [‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian military service](https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece)
-*The Hindu (International)* - Jan 01, 18:50 IST (iso: 2027-01-01T13:20:48+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/u6qyak/article71879544.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2013.23.29.jpeg -->
-
-At least 43 Indian families are seeking answers about relatives allegedly lured into Russian military service under false pretenses. Many have been out of contact for months, leaving families uncertain whether their loved ones are alive or dead. The recruitment agents had promised civilian jobs instead of combat roles. At least 43 families from across the country seek answers about loved ones allegedly lured by agents with promises of civilian jobs but pushed into Russian military service; many have been out of contact for months.
-
-### [Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire](https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html)
-*Radio Free Europe / Liberty* - Dec 30, 20:12 IST (iso: 2026-12-30T14:42:18+00:00)
-<!-- image: https://gdb.rferl.org/01e27d57-6d6a-4b05-f7e3-08df5c40fe43_w1200_h630.jpg -->
-
-Russia launched ballistic missiles at Kyiv hours before the second phase of an agreed ceasefire began. Five people, including a fourteen-year-old girl, were injured during the attack on the capital. The strikes occurred just before the planned pause in hostilities. Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire.
-
 ---
 
 ## Middle East & Africa
+
+### [Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot](https://www.channelnewsasia.com/world/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot-6746051)
+*Channel News Asia* - Jan 02, 00:09 IST (iso: 2027-01-01T18:39:29+00:00)
+<!-- image: https://dam.mediacorp.sg/image/upload/s--Eca9jtio--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/APTOPIX_Israel_Palestinians_Gaza__741.jpg?itok=eZyUkDOi -->
+
+Israeli strikes in Gaza killed twenty people, the highest daily toll under Eisenkot. The military announced it killed five Hamas and Islamic Jihad members. Israel claims to have killed at least twenty-four militants since Eisenkot took office. Israel's military said on Friday it had killed more than five Hamas and Islamic Jihad military members in strikes across the Gaza Strip, adding to at least 24 militants Israel says it has killed since Eisenkot took office.
 
 ### [Trump Says 'Nothing Imminent' On Iran As Regional Powers Prepare To Meet](https://www.rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html)
 *Radio Free Europe / Liberty* - Jan 01, 16:15 IST (iso: 2027-01-01T10:45:38+00:00)
@@ -146,6 +124,44 @@ South African spinners are elevating a once gangland pursuit into official motor
 
 ---
 
+## Americas
+
+### [New Year celebrations Highlights: World welcomes 2027 with hopes and reflection](https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece)
+*The Hindu (International)* - Jan 01, 22:39 IST (iso: 2027-01-01T17:09:05+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/5skyrx/article71879659.ece/alternates/LANDSCAPE_1200/New_Years_Eve_Las_Vegas_49797.jpg -->
+
+Global celebrations marked the arrival of 2027 with fireworks and parties. The new year follows 2026, a period defined by armed conflict and energy price shocks. Climate-linked disasters also caused widespread misery for millions of people across the globe. The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions.
+
+### [Trump seeks use of 1950s anti-communist law to target supporters of Cuban government](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law)
+*The Guardian* - Jan 01, 06:32 IST (iso: 2027-01-01T01:02:27+00:00)
+<!-- image: https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7 -->
+
+Trump directed his administration to identify individuals supporting the Cuban government for prosecution under the 1950s Communist Control Act. Free speech experts called the move unconstitutional, arguing it violates the First Amendment. The law has rarely been used in modern times. Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendm.
+
+### [Presidents shouldn’t be able to start wars](https://asiatimes.com/2026/12/us-founders-agreed-presidents-shouldnt-be-able-to-start-wars/)
+*Asia Times* - Dec 31, 16:47 IST (iso: 2026-12-31T11:17:55+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/George-Washington.jpg -->
+
+President Trump ordered US military attacks on Cuba without congressional authorization. He labeled the island a direct threat to the United States. The move reignited debate over the limits of presidential war powers established by the founders. President Donald Trump has again ordered the US military to attack another country without first obtaining congressional authorization. This time the target was Cuba, which Trump described as a “direct threat” to the United States.
+
+---
+
+## Europe & Russia
+
+### [‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian military service](https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece)
+*The Hindu (International)* - Jan 01, 18:50 IST (iso: 2027-01-01T13:20:48+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/u6qyak/article71879544.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2013.23.29.jpeg -->
+
+At least 43 Indian families are seeking answers about relatives allegedly lured into Russian military service under false pretenses. Many have been out of contact for months, leaving families uncertain whether their loved ones are alive or dead. The recruitment agents had promised civilian jobs instead of combat roles. At least 43 families from across the country seek answers about loved ones allegedly lured by agents with promises of civilian jobs but pushed into Russian military service; many have been out of contact for months.
+
+### [Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire](https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html)
+*Radio Free Europe / Liberty* - Dec 30, 20:12 IST (iso: 2026-12-30T14:42:18+00:00)
+<!-- image: https://gdb.rferl.org/01e27d57-6d6a-4b05-f7e3-08df5c40fe43_w1200_h630.jpg -->
+
+Russia launched ballistic missiles at Kyiv hours before the second phase of an agreed ceasefire began. Five people, including a fourteen-year-old girl, were injured during the attack on the capital. The strikes occurred just before the planned pause in hostilities. Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire.
+
+---
+
 ## Global / Multilateral
 
 ### [Refugee and migrant deaths at sea rise despite fewer crossings](https://news.un.org/feed/view/en/story/2026/12/1169092)
@@ -159,22 +175,6 @@ UNHCR reported at least 4,400 refugees and migrants dead or missing across six m
 <!-- image: https://i.guim.co.uk/img/media/628c47c1c0280a3de58271c7dae75c4fe91eb581/259_0_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=656dc0402516e960d07e9387c1f60898 -->
 
 Amal Chatterjee argues in a new book that colonialism persists through international debt structures. Former imperial powers continue to benefit from economic relationships that subjugate poorer nations. The system keeps ex-colonies financially dependent. Independence did not end the structural inequality. Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the.
-
----
-
-## World
-
-### [Microsoft boss reveals his 15 AI predictions for next year](https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808)
-*Sky News World* - Dec 31, 08:44 IST (iso: 2026-12-31T03:14:00+00:00)
-<!-- image: https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309 -->
-
-Microsoft's AI chief warned of a major loss of control incident next year. He described rapid AI development as the greatest challenge our species has ever faced. The executive outlined fifteen specific predictions for the technology's trajectory over the coming twelve months. Artificial intelligence will cause a "major loss of control incident" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as "the greatest challenge our species has ever faced".
-
-### [Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)
-*The Guardian* - Dec 31, 01:20 IST (iso: 2026-12-30T19:50:05+00:00)
-<!-- image: https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d -->
-
-Global temperatures have climbed back above two degrees Celsius relative to preindustrial levels. A record-breaking El Niño event persists, driving severe weather across the Pacific. Deadly floods struck the region's east while economy-sapping droughts hit the west. Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.
 
 ---
 
