@@ -1,172 +1,168 @@
 # 🌍 GeoPulse हिंदी
 
-**अपडेट:** January 02, 2027 05:51 IST
+**अपडेट:** January 02, 2027 12:49 IST
 
 ---
 
 ## दुनिया
 
-### [मुख्यमंत्री उमर पर भड़के लोग, बोले- आप पर नहीं...सेना पर भरोसा, तबाही पर सियासत भी सुलगी](https://www.amarujala.com/delhi-ncr/gurez-tulail-tragedy-people-lash-out-at-cm-omar-saying-we-don-t-trust-you-we-trust-the-army-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 12:43 IST (iso: 2027-01-02T07:13:01+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/1_035d0f8604c09e38aaf3504d70c63b1a.jpeg?w=1200&dpr=1.0 -->
+### [सास- मैं तुम्हें अपनी बेटी की तरह रखती हूं, बहू की बात सुनकर ठहाके लगाने को हो जाएंगे मजबूर](https://www.amarujala.com/photo-gallery/humour/saas-bahu-girlfriend-boyfriend-hilarious-comedy-jokes-goes-viral-on-internet-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:47 IST (iso: 2027-01-02T07:17:15+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/07/22/viral-funny-jokes_16b22121d5c3840ecb0fd1c6a59a0182.jpeg?w=1200&dpr=1.0 -->
 
-बांदीपोरा में हिमस्खलन के बाद मुख्यमंत्री उमर अब्दुल्ला को लोगों का गुस्सा झेलना पड़ा। नागरिकों ने कहा कि वे सैन्य बचाव पर भरोसा करते हैं, राजनीति पर नहीं। गुरेज में हिमस्खलन से हुई तबाही के बाद शुक्रवार को बांदीपोरा पहुंचे मुख्यमंत्री उमर अब्दुल्ला को लोगों के गुस्से का सामना करना पड़ा।
+यह एक कॉमेडी कॉलम है जिसमें सास-बहू के बीच की मजेदार बातचीत पर आधारित एक जोका प्रस्तुत किया गया है। लेख हंसी के माध्यम से तनाव कम करने के फायदे पर चर्चा करता है। हंसी न सिर्फ मन को हल्का करती है, बल्कि दिनभर की थकान और तनाव को भी कम करने में मदद करती है। अब सवाल है कि हंसा कैसे जाए?
 
-### [कोई बिना गूगल किए जिएगा तो कोई पहनेगा सिर्फ लाल रंग के कपड़े, छोटे संकल्पों की दुनिया](https://www.amarujala.com/world/new-year-resolution-social-media-distance-shocking-revealation-2027-01-02)
-*Amar Ujala World* - Jan 02, 05:20 IST (iso: 2027-01-01T23:50:06+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/new-year-resolution_9ef2f9018d61db05c91997cffb718767.jpeg?w=1200&dpr=1.0 -->
+### [जेलों में फायरिंग, कैदियों से मारपीट और इलाज में लापरवाही के आरोप; सांसद ने एनएचआरसी से क्या मांग की](https://www.amarujala.com/india-news/tamil-nadu-allegations-of-firing-prisons-assault-inmates-negligence-medical-care-what-mp-demand-from-nhrc-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:46 IST (iso: 2027-01-02T07:16:33+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/rajayasabha-sasatha-aaii-esa-inabtharaii_7d9dfd4b7004b2017705ea571f78123f.jpeg?w=1200&dpr=1.0 -->
 
-नए साल में लोग छोटे और व्यावहारिक संकल्प ले रहे हैं। कुछ बिना गूगल किए दिन गुजारेंगे, कुछ सिर्फ लाल कपड़े पहनेंगे। बड़े बदलावों की जगह छोटे बदलावों पर ध्यान केंद्रित है। नए साल का नया फंडा: कोई बिना गूगल किए जिएगा तो कोई पहनेगा सिर्फ लाल रंग के कपड़े, छोटे संकल्पों की दुनिया।
+एक सांसद ने एनएचआरसी से जेलों में फायरिंग, कैदियों के साथ मारपीट और चिकित्सा लापरवाही के आरोपों की जांच की मांग की है। यह शिकायत तमिलनाडु की जेलों की स्थिति से जुड़ी है। जेलों में फायरिंग, कैदियों से मारपीट और इलाज में लापरवाही के आरोप; सांसद ने एनएचआरसी से क्या मांग की।
 
-### [11 महीने में 26 लाख से ज्यादा लोग शिकार, हर दिन 7,800 शिकायतें; 34,895 करोड़ रुपये की चपत](https://www.amarujala.com/india-news/2-6-million-people-targeted-in-cyber-fraud-11-months-7800-complaints-filed-daily-losses-amount-34895-crore-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 05:18 IST (iso: 2027-01-01T23:48:40+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/11/24/saibra-thaga-ka-le-bka-khata-bna-hathayara_57ba71c61f088f11b305ef6ec86f7885.jpeg?w=1200&dpr=1.0 -->
+### [राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र?](https://www.amarujala.com/india-news/maharashtra-rohit-pawar-rules-out-new-party-rejects-third-front-vows-to-fight-bjp-backs-congress-ideology-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:39 IST (iso: 2027-01-02T07:09:13+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/rahata-pavara-nata-enasapa-sharatha-gata_ca72c8f0b3edce9542ca478fb6a4e689.jpeg?w=1200&dpr=1.0 -->
 
-ग्यारह महीनों में साइबर ठगी का शिकार 26 लाख से अधिक लोग हुए। हर दिन 7,800 शिकायतें दर्ज हुईं। कुल नुकसान 34,895 करोड़ रुपये का आंका गया है। 11 महीने में 26 लाख से ज्यादा लोग शिकार, हर दिन 7,800 शिकायतें; 34,895 करोड़ रुपये की चपत।
+रोहित पवार ने राकांपा और एसपी से अलग होकर नई पार्टी बनाने के विचार को खारिज कर दिया। उन्होंने तीसरे मोर्चे का विरोध किया और बीजेपी के खिलाफ लड़ने का वचन दिया। महाराष्ट्र: राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र?
 
-### [खरीफ के बाद रबी की फसलें भी प्रभावित: गेहूं-धान पर अलनीनो की मार, मोटे अनाज का सहारा](https://www.amarujala.com/india-news/el-nino-effect-on-grains-crop-wheat-rice-badly-impact-whole-grains-2027-01-02)
-*Amar Ujala National* - Jan 02, 05:07 IST (iso: 2027-01-01T23:37:10+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/01/17/mata-anaja_05585b09de34e29affae453c17d1c3c0.jpeg?w=1200&dpr=1.0 -->
+### ['नागजिला' देखने के लिए फैंस को करना होगा इंतजार, शूटिंग पूरी, फिर भी मेकर्स ने क्यों टाली रिलीज](https://www.amarujala.com/entertainment/kartik-aaryan-naagzilla-postpone-as-vfx-work-takes-longer-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:35 IST (iso: 2027-01-02T07:05:17+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2025/04/22/nagajal-falma-pasatara_40491baeba708eb3be088fbe85a8dd6d.jpeg?w=1200&dpr=1.0 -->
 
-अलनीनो की वजह से गेहूं और धान की रबी फसलें प्रभावित हुईं। किसान अब मोटे अनाज पर निर्भर हो रहे हैं। खरीफ के बाद यह नुकसान रबी सीजन में भी जारी है। खरीफ के बाद रबी की फसलें भी प्रभावित: गेहूं-धान पर अलनीनो की मार, मोटे अनाज का सहारा।
+फिल्म नागजिला की रिलीज टाल दी गई है। शूटिंग पूरी होने के बावजूद वीएफएक्स के कारण पोस्ट प्रोडक्शन में देरी हुई। दर्शकों को अब रिलीज तिथि का इंतजार करना होगा। फिल्म 'नागजिला' 12 फरवरी को सिनेमाघरों में रिलीज होने वाली थी। हालांकि, अब इसके पोस्टपोन होने की खबरें आ रही है। बताया जा रहा है कि फिल्म में ज्यादा वीएफएक्स का इस्तेमाल किया गया है, जिसके चलते इसका पोस्ट प्रोडक्शन समय ले रहा है।
 
-### [ट्रैफिक नियम तोड़ना पड़ेगा और महंगा: बार-बार चालान कटने पर बढ़ेगा मोटर बीमा प्रीमियम, क्या है नया](https://www.amarujala.com/business/business-diary/breaking-traffic-rules-become-costlier-motor-insurance-premiums-rise-repeat-traffic-violations-what-proposal-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 05:06 IST (iso: 2027-01-01T23:36:37+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/04/24/traffic-rules_dc533040dfb1ac6c9f0e9c523b1b08d9.jpeg?w=1200&dpr=1.0 -->
+### [सरकार के कैलेंडर में राम मंदिर प्राण प्रतिष्ठा दिवस, कांग्रेस ने जताई आपत्ति; भाजपा ने माकपा को घेरा](https://www.amarujala.com/india-news/cong-leader-hassan-demands-withdrawal-of-keralam-govt-calendar-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:33 IST (iso: 2027-01-02T07:03:49+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/4cplus/2026/10/17/rama-mathara_40ee043b6b5871c049263dbb9f0196c5.jpeg?w=1200&dpr=1.0 -->
 
-बार-बार ट्रैफिक नियम तोड़ने पर मोटर बीमा का प्रीमियम बढ़ेगा। यह नया प्रस्ताव नियम तोड़ने वालों के लिए महंगा पड़ेगा। चालानों की संख्या के आधार पर दरें तय होंगी। ट्रैफिक नियम तोड़ना पड़ेगा और महंगा: बार-बार चालान कटने पर बढ़ेगा मोटर बीमा प्रीमियम, क्या है नया।
+केरल सरकार के कैलेंडर में राम मंदिर प्राण प्रतिष्ठा दिवस शामिल किया गया। कांग्रेस ने इस कदम पर आपत्ति जताई। भाजपा ने इस मुद्दे पर माकपा को घेरने का प्रयास किया। केरलम: सरकार के कैलेंडर में राम मंदिर प्राण प्रतिष्ठा दिवस, कांग्रेस ने जताई आपत्ति; भाजपा ने माकपा को घेरा।
 
-### [छोरियों ने बदली चौपाल की सोच, बागपत में चल रहे देश के पहले शौर्य सेंटर से 37 बेटियों का चयन](https://www.amarujala.com/uttar-pradesh/baghpat/ground-report-girls-transform-the-mindset-of-the-village-square-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 03:46 IST (iso: 2027-01-01T22:16:35+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/1_1166dfec1b3aaef314654c3a9be48772.jpeg?w=1200&dpr=1.0 -->
+### [पीईटी-पीएसटी पास करने वालों का इंतजार खत्म: एसएससी जीडी मेडिकल एडमिट कार्ड जारी, ऐसे करें डाउनलोड](https://www.amarujala.com/jobs/ssc-gd-medical-admit-card-2027-released-download-dv-dme-hall-ticket-for-47295-candidates-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:21 IST (iso: 2027-01-02T06:51:27+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/esaesasa-jada-madakal-ka-edamata-karada-jara_cfa886bc13ca3d2a4794c8e7d14e4fd0.jpeg?w=1200&dpr=1.0 -->
 
-बागपत के पहले शौर्य सेंटर से 37 बेटियों का चयन हुआ। छोरियों ने चौपाल की सोच बदल दी। अंजलि जैसे लड़के अब सैन्य सेवा की ओर बढ़ रहे हैं। उत्तर प्रदेश के बागपत जिले के छपरौली की रहने वाली अंजलि ने 12वीं पास की तो घर में शादी की बात चल पड़ी। छोरियों ने बदली चौपाल की सोच, बागपत में चल रहे देश के पहले शौर्य सेंटर से 37 बेटियों का चयन।
+एसएससी ने जीडी मेडिकल एडमिट कार्ड जारी किए। 47295 उम्मीदवार अब दस्तावेज सत्यापन के लिए प्रवेश पत्र डाउनलोड कर सकते हैं। पीईटी और पीएसटी पास करने वालों का इंतजार खत्म हुआ। कर्मचारी चयन आयोग ने एसएससी जीडी मेडिकल एडमिट कार्ड 2027 जारी कर दिया है। पीईटी और पीएसटी पास करने वाले 47295 उम्मीदवार अब दस्तावेज सत्यापन और विस्तृत मेडिकल जांच के लिए प्रवेश पत्र डाउनलोड कर सकते हैं।
 
-### [10 जनवरी से दूसरे चरण की जनगणना, पहली बार जातिगत गिनती; 40 सवालों में दर्ज होगी आबादी की जानकारी](https://www.amarujala.com/delhi-ncr/delhi-second-phase-of-the-census-to-begin-on-january-10-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 03:17 IST (iso: 2027-01-01T21:47:31+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2026/09/17/utatarakhada-ma-janaganaena-census-in-uttarakhand_38212ab99fc1b6dbc04aeaeba2e7dbdb.jpeg?w=1200&dpr=1.0 -->
+### [मदद की गुहार या ठगी का जाल?: रैपिडो ड्राइवर्स को निशाना बना रहे हैं साइबर अपराधी, जानें कैसे हो रही](https://www.amarujala.com/automobiles/rapido-scam-fake-hospital-emergency-stories-used-cheat-drivers-how-fraud-work-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:21 IST (iso: 2027-01-02T06:51:24+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/asapatal-ma-bharata-patana-ka-bhana-bnakara-thaga_e953e951a0ff89937b3e2e4cd5a07c14.jpeg -->
 
-जनगणना 2027 के दूसरे चरण की शुरुआत 10 जनवरी से होगी। इसमें पहली बार जातिगत गिनती शामिल की गई है। कुल 40 प्रश्नों के माध्यम से आबादी की जानकारी दर्ज होगी। 10 जनवरी से दूसरे चरण की जनगणना, पहली बार जातिगत गिनती; 40 सवालों में दर्ज होगी आबादी की जानकारी।
+साइबर अपराधी रैपिडो ड्राइवर्स को फर्जी आपातकालीन संदेश भेजकर ठगी कर रहे हैं। वे पत्नी के अस्पताल में भर्ती होने का झूठा बहाना बनाते हैं। इससे ड्राइवरों को नकदी भेजने के लिए मजबूर किया जाता है। अब रैपिडो ड्राइवर्स को निशाना बनाकर ठगी कर रहे हैं साइबर अपराधी। अस्पताल में पत्नी के भर्ती होने की फर्जी आपातकालीन कहानी सुनाते हैं।
 
-### [जाने-माने उद्योगपति अनिलभाई बेकेरी का निधन, पीएम मोदी ने जताया दुख; बोले- याद रखा जाएगा उनका योगदान](https://www.amarujala.com/india-news/gujarat-renowned-industrialist-anilbhai-bekeri-passes-away-pm-modi-expresses-grief-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 01:34 IST (iso: 2027-01-01T20:04:23+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/anal-bhaii-bkara_547ea6b3d98a0d582b9a109eb96492a7.png?w=1200&dpr=1.0 -->
+### [ऑफिस में बर्थडे के नाम पर महिला के चेहरे और बालों पर पोत दिया केक, वीडियो देख भड़के लोग; बोले- ये](https://www.amarujala.com/bizarre-news/office-birthday-celebration-turns-ugly-as-colleagues-smear-cake-on-womans-face-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:16 IST (iso: 2027-01-02T06:46:41+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/oifasa-ma-brathada-manana-paugdha-bhara_054b2eea12772460c7d0976af541c5e1.jpeg?w=1200&dpr=1.0 -->
 
-गुजरात के उद्योगपति अनिलभाई बेकेरी का निधन हो गया। प्रधानमंत्री नरेंद्र मोदी ने इस घटना पर शोक जताया। उन्होंने बेकेरी के योगदान को याद रखा। यह जानकारी गुजरात से आ रही है। जाने-माने उद्योगपति अनिलभाई बेकेरी का निधन, पीएम मोदी ने जताया दुख; बोले- याद रखा जाएगा उनका योगदान।
+ऑफिस में बर्थडे सेलिब्रेशन के दौरान सहकर्मी ने महिला के चेहरे पर केक मारा। वीडियो वायरल होने पर लोगों ने इसे वर्कप्लेस हैरेसमेंट बताया। यूजर्स ने इसे मजाक नहीं, बल्कि गंभीर उत्पीड़न की घटना माना। सोशल मीडिया पर ऑफिस बर्थडे सेलिब्रेशन का एक वीडियो तेजी से वायरल हो रहा है। इसमें सहकर्मी एक महिला के चेहरे और बालों पर केक मलते नजर आ रहे हैं।
 
-### [महाराष्ट्र सरकार के सूखा राहत पैकेज की अभिजीत दीपके ने की आलोचना, कहा- ‘CM खुद 2000 में...’](https://www.abplive.com/news/india/cjp-abhijeet-dipke-attacks-on-maharashtra-cm-devendra-fadnavis-over-drought-relief-package-for-farmers-3234665)
-*ABP Live (India)* - Jan 01, 23:53 IST (iso: 2027-01-01T18:23:13+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/a1131d948260ccdb27b86e78ff3a216817988262251341126_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [पार्क बो यंग और गोंग म्योंग: कपल ने कन्फर्म किया रिश्ता, नए साल पर दी फैंस को खुशखबरी; बयान में कही](https://www.amarujala.com/entertainment/bh-entertainment-confirmed-park-bo-young-and-gong-myung-are-dating-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:16 IST (iso: 2027-01-02T06:46:38+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/paraka-b-yaga-oura-gaga-mayaga_0ad728626d45a0a5f61315f94992e5ec.jpeg?w=1200&dpr=1.0 -->
 
-अभिजीत दीपके ने महाराष्ट्र के सूखा राहत पैकेज पर सवाल उठाए। उन्होंने कहा कि 57 हजार करोड़ रुपये के पैकेज में किसानों को सिर्फ 2000 रुपये मिल रहे हैं। उन्होंने सरकार की नीति पर प्रश्नचिह्न लगाया। कॉकरोच जनता पार्टी (CJP) के संस्थापक अभिजीत दीपके ने महाराष्ट्र के सूखाग्रस्त किसानों के लिए सरकार की तरफ से दिए गए राहत पैकेज को लेकर बड़ी आपत्ति जताई है.
+एक्टर्स पार्क बो यंग और गोंग म्योंग ने न्यू ईयर पर अपने रिश्ते की पुष्टि की। दोनों ने अपनी एजेंसी के बयान के जरिए डेटिंग की खबरों पर मोहर लगा दी। इससे फैंस को नए साल की खुशखबरी मिली। पार्क बो यंग और गोंग म्योंग ने न्यू ईयर पर एक खास घोषणा की है। पिछले कुछ समय से दोनों एक्टर्स की डेटिंग की खबरें आ रही थीं।
 
-### [कांग्रेस की डिमांड हाई! अखिलेश यादव का त्याग वाला संदेश, कैसे सुलझेगा गठबंधन का पेंच?](https://www.abplive.com/news/india/akhilesh-yadav-sacrifice-pda-message-on-sp-congress-alliance-for-up-election-2027-3234659)
-*ABP Live (India)* - Jan 01, 23:23 IST (iso: 2027-01-01T17:53:46+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/0fc3dda360bc2bfc21bbd7060e71b4e61798825697623708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
+### [सूर्या की फिल्म का पहला लुक जारी, किया कला का प्रदर्शन; कब होगी रिलीज?](https://www.amarujala.com/entertainment/south-cinema/south-actor-surya-next-film-government-doctor-first-look-and-title-reveal-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:15 IST (iso: 2027-01-02T06:45:30+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/saraya_0a5a2da2b27c27f483537633d33ce7e8.jpeg?w=1200&dpr=1.0 -->
 
-उत्तर प्रदेश में सपा और कांग्रेस के बीच सीटों को लेकर मतभेद जारी है। सपा ने 44 सीटों का ऑफर दिया है। कांग्रेस 74 सीटों की मांग कर रही है। अखिलेश यादव ने कार्यकर्ताओं को संदेश दिया है। साल बदल गया, लेकिन उत्तर प्रदेश में समाजवादी पार्टी और कांग्रेस के गठबंधन की गाड़ी वहीं फंसी है, जहां 2026 में फंसी हुई थी.
+सूर्या की फिल्म 'गवर्नमेंट डॉक्टर' का पहला लुक जारी हो गया है। अभिनेता ने वीडियो शेयर करते हुए नए साल की शुभकामनाएं दीं। फिल्म में कला के प्रदर्शन पर जोर दिया गया है। सूर्या की अगली फिल्म 'गवर्नमेंट डॉक्टर' का पहला लुक जारी हो गया है। फिल्म के लुक का वीडियो शेयर करते हुए अभिनेता ने नए साल की शुभकामनाएं दी हैं।
 
-### [सरकारी कर्मचारियों-पेंशनर्स को नए साल का तोहफा, इस राज्य में DA में 3 प्रतिशत बढ़ोतरी](https://www.abplive.com/news/india/cm-himanta-biswa-sarma-announces-increase-in-assam-employees-pensioner-da-dr-by-3-percent-3234650)
-*ABP Live (India)* - Jan 01, 23:05 IST (iso: 2027-01-01T17:35:45+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/b70354d649f268d2d4bc8185c818f40417988248338511368_original.png?impolicy=abp_cdn&imwidth=1200 -->
+### [मझवार-तुरैहा आरक्षण पर सरकार ने बनाई कमेटी, निषाद पार्टी के प्रतिनिधि को भी मिली जगह](https://www.amarujala.com/lucknow/up-government-forms-committee-on-majhwar-turaiha-reservation-includes-a-representative-from-the-nishad-party-2027-01-02)
+*Amar Ujala Breaking* - Jan 02, 11:38 IST (iso: 2027-01-02T06:08:34+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/majhavara-taraha-aarakashhanae-para-sarakara-na-bnaii-kamata_a5ce4329eeb698e4987dd8e8dbc88391.jpeg?w=1200&dpr=1.0 -->
 
-असम सरकार ने कर्मचारियों और पेंशनर्स के लिए डीए में तीन प्रतिशत बढ़ोतरी की है। मुख्यमंत्री हिमंत बिस्वा सरमा ने यह घोषणा की। अब डीए बेसिक पे का 63 प्रतिशत हो गया है। यह नए साल का तोहफा है। असम के मुख्यमंत्री हिमंत बिस्वा सरमा ने राज्य के सरकारी कर्मचारियों और पेंशनर्स को नए साल के मौके पर बड़ा तोहफा दिया है.
+उत्तर प्रदेश सरकार ने मछुआ समुदाय की मझवार और तुरैहा जातियों को आरक्षण देने के लिए उच्चस्तरीय समिति बनाई है। समिति की अध्यक्षता प्रमुख सचिव न्याय उदय प्रताप सिंह करेंगे। उत्तर प्रदेश सरकार ने मछुआ समुदाय की मझवार और तुरैहा जातियों को आरक्षण देने के मामले में उच्चस्तरीय समिति गठित की है। मझवार-तुरैहा आरक्षण पर सरकार ने बनाई कमेटी, निषाद पार्टी के प्रतिनिधि को भी मिली जगह।
 
 ---
 
 ## मध्य पूर्व और अफ्रीका
 
-### [ईरान पर अमेरिका का नया हमला, तेहरान में सुनाई दे रहे धमाके, इजरायल में इमरजेंसी](https://hindi.news18.com/world/middle-east-us-israel-attack-on-iran-live-updates-donald-trump-massive-missile-air-drone-attack-tehran-mojtaba-khamenei-livenews-11101200.html)
-*News18 Hindi (World)* - Jan 02, 05:46 IST (iso: 2027-01-02T00:16:22+00:00)
+### [भारत में बढ़ी हलचल, PM मोदी की CCS संग हाई-लेवल मीटिंग, उधर एक्‍शन मोड में एस. जयशंकर](https://hindi.news18.com/news/nation/america-iran-war-pm-narendra-modi-hold-meeting-with-cabinet-committee-on-security-ccs-foreign-minister-s-jaishankar-in-action-11102024.html)
+*News18 Hindi (World)* - Jan 02, 12:46 IST (iso: 2027-01-02T07:16:21+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/pm-modi-17-2027-01-c5f4dbc2ace079a848f1decc8f153761-1200x800.jpg -->
+
+अमेरिका और ईरान के बीच बढ़ते तनाव के बीच प्रधानमंत्री नरेंद्र मोदी ने 2 जनवरी 2027 को सुरक्षा कैबिनेट कमेटी की बैठक बुलाई। विदेश मंत्री एस. जयशंकर भी इस मामले में सक्रिय हैं। America-Iran War: अमेरिका और ईरान के बीच नए सिरे से जंग छिड़ने से पूरी दुनिया में कोलाहल मचा हुआ है. भारत में भी पश्चिम एशिया के हालात को लेकर हलचल बढ़ गई है.
+
+### [ईरान के हमले से UAE में एक भारतीय की मौत, PM मोदी चिंतित, सभी पक्षों से संयम बरतने को कहा](https://hindi.news18.com/world/middle-east-dubai-iranian-missile-debris-indian-citizen-killed-two-injured-pm-modi-uae-advisory-11101977.html)
+*News18 Hindi (World)* - Jan 02, 12:40 IST (iso: 2027-01-02T07:10:43+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/iran-attack-news-2027-01-d482d45a551b00b7d562467f53baddc8-1200x800.jpg -->
+
+दुबई में ईरानी मिसाइल को रोकते समय गिरा मलबा एक इमारत पर गिर गया जिसमें एक भारतीय की मौत हो गई। पीएम मोदी ने चिंता जताई और सभी पक्षों से संयम की अपील की। दुबई के नाद अल शेबा इलाके में एयर डिफेंस द्वारा ईरानी मिसाइल को रोकने के दौरान उसका मलबा एक इमारत पर गिर गया. हादसे में एक भारतीय नागरिक की मौत हो गई, जबकि दो लोग घायल हुए.
+
+### [ईरान ने बुलाई संयुक्त राष्ट्र सुरक्षा परिषद की आपात बैठक, तेल टैंकरों की डॉकिंग पर लगी रोक](https://www.amarujala.com/live/world/west-asia-tension-live-updates-white-house-donald-trump-tehran-israeli-uae-travel-advisory-in-hindi-2027-01-02)
+*Amar Ujala World* - Jan 02, 12:36 IST (iso: 2027-01-02T07:06:31+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/pashacama-eshaya-ma-sakata_5d03714a02e4bd6224dccf11af020eb2.gif?w=1200&dpr=1.0 -->
+
+ईरान ने संयुक्त राष्ट्र सुरक्षा परिषद की आपात बैठक बुलाई। तेल टैंकरों की डॉकिंग पर रोक लगाने के बाद यह कदम उठाया गया। क्षेत्रीय तनाव के बीच यह बैठक महत्वपूर्ण मानी जा रही है। ईरान ने बुलाई संयुक्त राष्ट्र सुरक्षा परिषद की आपात बैठक, तेल टैंकरों की डॉकिंग पर लगी रोक।
+
+### [ईरानी मिसाइल को UAE ने मारा, मलबा गिरने से भारतीय की मौत, PM मोदी ने जताई चिंता](https://hindi.news18.com/world/middle-east-us-israel-attack-on-iran-live-updates-donald-trump-massive-missile-air-drone-attack-tehran-mojtaba-khamenei-livenews-11101200.html)
+*News18 Hindi (World)* - Jan 02, 12:30 IST (iso: 2027-01-02T07:00:52+00:00)
 <!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/iran-war-11-2027-01-64e85e481319160ec8d5236d04512acf-1200x800.jpg -->
 
 ट्रंप ने ईरान पर बड़े पैमाने पर मिसाइल और ड्रोन हमले का दावा किया। तेहरान समेत कई शहरों में धमाके हुए। इजरायल ने उड़ानें रोक दीं और ईरान ने जवाबी हमले का दावा किया। US-Israel Attack Iran: अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने ईरान पर बड़े मिसाइल, हवाई और ड्रोन हमले का दावा किया है. ईरानी मीडिया के मुताबिक, तेहरान, मशहद, कोम, इस्फहान और करज में धमाके हुए हैं.
 
-### [गाजा में इस्राइली हमलों में 18 लोगों की मौत; ट्रंप बोले- ईरान पर कार्रवाई की कोई योजना नहीं](https://www.amarujala.com/world/world-news-updates-mike-waltz-becomes-white-house-press-secretary-donald-trump-escalation-in-cuba-iran-2027-01-02)
-*Amar Ujala World* - Jan 02, 05:23 IST (iso: 2027-01-01T23:53:07+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2024/04/13/thanaya-ka-bugdha-khabra-world-updates_cddc764ac6d496f71c12b9fa65a8c127.jpeg?w=1200&dpr=1.0 -->
+### [दुबई में ईरानी हमले के बीच भारतीय की मौत: 2 लोग घायल, बुर्ज खलीफा से 10-15 किमी दूर गिरा इंटरसेप्शन](https://www.patrika.com/world-news/indian-killed-dubai-interceptor-debris-us-israel-iran-war-21402213)
+*Patrika (World)* - Jan 02, 12:09 IST (iso: 2027-01-02T06:39:44+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2027/01/Israel-strikes-on-Iran.webp -->
 
-गाजा में इस्राइली हमलों में 18 लोगों की मौत हुई। ट्रंप ने ईरान पर कार्रवाई की कोई योजना नहीं होने का दावा किया। माइक वॉल्ट्ज व्हाइट हाउस के नए प्रेस सचिव बने। दुनिया की खबरें: माइक वॉल्ट्ज बने व्हाइट हाउस के नए प्रेस सचिव, क्यूबा के साथ तनाव से बढ़ी चुनौती। गाजा में इस्राइली हमलों में 18 लोगों की मौत; ट्रंप बोले- ईरान पर कार्रवाई की कोई योजना नहीं।
+दुबई में एयर डिफेंस मलबा इमारत पर गिरा। एक भारतीय की मौत हुई। दो लोग घायल हुए। घटना बुर्ज खलीफा से दूर हुई। Indian killed in Dubai: अमेरिका-इजरायल और ईरान के बीच फिर भड़की जंग में दुबई में एक भारतीय नागरिक की जान चली गई। एयर डिफेंस इंटरसेप्शन का मलबा नद अल शेबा इलाके की एक इमारत पर गिरा, जिसमें दो लोग घायल भी हुए।
 
-### [लेबनान से UNIFIL की वापसी शुरू, 2027 के अंत तक पूरा होगा मिशन, 1978 से तैनात थी संयुक्त राष्ट्र की](https://www.patrika.com/world-news/unifil-withdrawal-lebanon-2027-un-peacekeeping-mission-21393258)
-*Patrika (World)* - Jan 01, 22:22 IST (iso: 2027-01-01T16:52:54+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2027/01/UNIFIL.webp -->
+### [आग की लपटों में घिरा बुर्ज खलीफा, क्या ईरान की मिसाइल ने किया टारगेट? जानिए सच्चाई](https://hindi.news18.com/world/middle-east-burj-khalifa-hit-by-iranian-missile-engulf-in-fire-iran-war-social-media-viral-video-truth-fact-check-11101935.html)
+*News18 Hindi (World)* - Jan 02, 12:05 IST (iso: 2027-01-02T06:35:54+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/burj-khalifa-1-2027-01-1222ff2543425bf55a9f08b663bb85e2-1200x800.jpg -->
 
-लेबनान से यूनिफिल की वापसी की प्रक्रिया शुरू हो गई है। संयुक्त राष्ट्र का यह मिशन 1978 से तैनात था। सैनिकों और उपकरणों को 2027 के अंत तक हटाया जाएगा। मिशन का कार्यकाल 31 दिसंबर 2026 को समाप्त हुआ। UNIFIL Withdrawal Lebanon: लेबनान में संयुक्त राष्ट्र अंतरिम बल (UNIFIL) ने अपनी सैन्य मौजूदगी कम करने और देश से वापसी की प्रक्रिया शुरू कर दी है।
+सोशल मीडिया पर बुर्ज खलीफा में आग का दावा गलत है। ईरान ने यूएई पर हमला किया। मिसाइल टारगेटिंग की पुष्टि नहीं हुई। Burj Khalifa Attack Fact Check: अमेरिका और ईरान के बीच जंग की आग फिर से भड़क गई है. अमेरिका ने इजरायल के साथ मिलकर ईरान पर अटैक किया है. जवाब में ईरान ने भी पश्चिम एशिया में पलटवार किया है.
 
-### [क्यूबा को हथियार देने के आरोप पर ईरान भड़का, ट्रंप को दो टूक- झूठ बोलकर हम पर हमला करना चाहता है](https://hindi.news18.com/world/middle-east-iran-denies-cuba-drone-weapons-supply-allegations-trump-military-action-warning-11101046.html)
-*News18 Hindi (World)* - Jan 01, 22:15 IST (iso: 2027-01-01T16:45:34+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/donal-trump-cuba-2027-01-8b43146588d4fd67043afc163cb8c588-1200x800.jpg -->
+### [10 महीने से सामने नहीं आए मोजतबा खामेनेई, अब नए हमले में बने निशाना](https://www.patrika.com/world-news/mojtaba-khamenei-profile-iran-supreme-leader-21402309)
+*Patrika (World)* - Jan 02, 12:04 IST (iso: 2027-01-02T06:34:57+00:00)
+<!-- image: https://cms.patrika.com/wp-content/uploads/2027/01/galibaf-1.webp -->
 
-ईरान ने क्यूबा को ड्रोन और हथियार देने के अमेरिकी आरोपों को झूठा बताया। विदेश मंत्रालय ने इसे सैन्य हमले को सही ठहराने की कोशिश कहा। ट्रंप ने तत्काल कार्रवाई से इनकार किया पर क्यूबा पर हमले की संभावना नहीं। ईरान ने क्यूबा को ड्रोन और हमलावर हथियार देने के अमेरिकी आरोपों को झूठा बताया है. विदेश मंत्रालय के प्रवक्ता इस्माइल बाघेई ने कहा कि ये आरोप सैन्य हमले को सही ठहराने की कोशिश हैं.
+मोजतबा खामेनेई पर 2 जनवरी 2027 को हमला हुआ। उनकी स्थिति अभी अज्ञात है। ईरान की सत्ता पर सवाल उठे हैं। Mojtaba Khamenei: ईरान के सुप्रीम लीडर मोजतबा खामेनेई फिर चर्चा में हैं। 2 जनवरी 2027 को हुए अमेरिकी-इजरायली हमलों में उन्हें निशाना बनाया गया। वे बचे या नहीं, यह अभी साफ नहीं है। पर इतना तय है कि इस हमले के बाद ईरान की सत्ता को लेकर सवाल उठने लगे हैं।
 
-### [लेबनान से हटने लगी संयुक्त राष्ट्र की सेना, 1978 से चल रहा मिशन खत्म करने की प्रक्रिया शुरू, क्यों](https://www.patrika.com/world-news/unifil-united-nations-force-withdrawal-from-lebanon-2027-21393082)
-*Patrika (World)* - Jan 01, 21:10 IST (iso: 2027-01-01T15:40:00+00:00)
-<!-- image: https://cms.patrika.com/wp-content/uploads/2027/01/unforces.webp -->
+### [अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे](https://www.amarujala.com/world/west-asia-tension-iran-incensed-by-us-israel-strikes-rezaei-says-we-will-teach-enemy-an-unforgettable-lesson-2027-01-02)
+*Amar Ujala World* - Jan 02, 11:49 IST (iso: 2027-01-02T06:19:14+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/sarakashha-athhakara-mahasana-rajaii_66cfd9cc0bb181d206dc89a4bf9a3b00.jpeg?w=1200&dpr=1.0 -->
 
-लेबनान में 1978 से चल रहे संयुक्त राष्ट्र अंतरिम बल ने अपनी वापसी की प्रक्रिया शुरू कर दी है। यह मिशन लगभग 50 वर्षों से क्षेत्र में शांति बनाए रखने की कोशिश कर रहा था। लेबनान में करीब 50 साल से शांति बनाए रखने की कोशिश कर रही संयुक्त राष्ट्र की सेना ने अब वहां से अपना सामान समेटना शुरू कर दिया है।
+अमेरिका और इस्राइल के हमलों के जवाब में ईरान ने दुश्मनों को कठोर सबक सिखाने का वादा किया है। ईरानी अधिकारी रेजाई ने पश्चिम एशिया में बढ़ते तनाव के बीच यह बयान दिया है। अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे।
+
+### [ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा](https://www.amarujala.com/world/indian-national-killed-in-dubai-by-debris-from-intercepted-iranian-missile-2027-01-02)
+*Amar Ujala World* - Jan 02, 11:47 IST (iso: 2027-01-02T06:17:23+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/masail-hamal_64d02cd2da9c277ffb4a00a70e4fca6c.jpeg?w=1200&dpr=1.0 -->
+
+दुबई में बुर्ज खलीफा के पास ईरानी मिसाइल का मलबा गिरने से एक भारतीय की मौत हो गई। इस हादसे में दो अन्य लोग घायल हो गए हैं। स्थानीय प्रशासन ने घटना की पुष्टि की है। दुबई: ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा।
 
 ---
 
 ## एशिया-प्रशांत
 
-### [36 साल से कायम है परंपरा: भारत-पाक ने एक-दूसरे को सौंपी एटमी ठिकानों की सूची, तनाव के बीच भी नहीं](https://www.amarujala.com/india-news/36-year-old-tradition-continues-india-pakistan-exchange-lists-of-their-nuclear-facilities-agreement-remains-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 04:52 IST (iso: 2027-01-01T23:22:17+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2025/03/21/india-pakistan-relation_fd138cbfccd1065f73e87a365a49fe54.jpeg?w=1200&dpr=1.0 -->
+### [पीएम मोदी ने पश्चिम एशिया संघर्ष पर जताई चिंता: कैबिनेट की समिति की बैठक आज, भारत पर इसके असर पर तय](https://www.amarujala.com/india-news/us-israel-vs-iran-war-pm-narendra-modi-expresses-concern-west-asia-conflict-cabinet-committee-on-security-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:24 IST (iso: 2027-01-02T06:54:15+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/pm-modi-israel-us-vs-iran-west-asia-conflict_a019b0d47d8f88058ff567572cc2684a.jpeg?w=1200&dpr=1.0 -->
 
-भारत और पाकिस्तान ने एक-दूसरे को परमाणु ठिकानों की सूची सौंपी। यह 36 साल पुरानी परंपरा है। तनाव के बीच भी यह सहमति टूटी नहीं है। 36 साल से कायम है परंपरा: भारत-पाक ने एक-दूसरे को सौंपी एटमी ठिकानों की सूची, तनाव के बीच भी नहीं।
+प्रधानमंत्री नरेंद्र मोदी ने कैबिनेट सुरक्षा समिति की बैठक की अध्यक्षता की। पश्चिम एशिया में चल रहे संघर्ष पर चर्चा हुई। भारत और भारतीय नागरिकों पर इसके असर का मूल्यांकन किया गया। प्रधानमंत्री नरेंद्र मोदी आज कैबिनेट की सुरक्षा समिति की बैठक की अध्यक्षता करेंगे। इस बैठक में पश्चिम एशिया संघर्ष और इसके भारत और भारतीयों पर पड़ने वाले असर पर चर्चा की जाएगी।
 
-### [उत्तर भारत में जनवरी से मार्च तक होगी सामान्य से 14% ज्यादा बारिश, कुछ राज्यों में शीतलहर का खतरा](https://www.amarujala.com/india-news/weather-updates-cold-wave-el-nino-effect-rain-alert-in-north-india-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 04:37 IST (iso: 2027-01-01T23:07:27+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/weather-el-nino_9c88393278ee74cd80895e9890a167ef.jpeg?w=1200&dpr=1.0 -->
+### [वैभव सूर्यवंशी को मौका देने के पक्ष में ग्रेग चैपल, सचिन-धोनी और गिलक्रिस्ट से की तुलना](https://www.amarujala.com/cricket/cricket-news/former-australia-captain-greg-chappell-calls-for-vaibhav-sooryavanshi-s-inclusion-in-border-gavaskar-trophy-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:16 IST (iso: 2027-01-02T06:46:36+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/bgt_10dd4d158de371e810731a159a021f40.jpeg?w=1200&dpr=1.0 -->
 
-उत्तर भारत में जनवरी से मार्च तक सामान्य से 14% ज्यादा बारिश होगी। कुछ राज्यों में शीतलहर का खतरा बना हुआ है। मौसम विभाग ने इसकी चेतावनी जारी की है। मौसम: उत्तर भारत में जनवरी से मार्च तक होगी सामान्य से 14% ज्यादा बारिश, कुछ राज्यों में शीतलहर का खतरा।
+ग्रेग चैपल ने वैभव सूर्यवंशी को मौका देने की वकालत की। उन्होंने युवा बल्लेबाज को सचिन तेंदुलकर और धोनी से तुलना की। भारत अगले महीने ऑस्ट्रेलिया के खिलाफ पांच मैचों की टेस्ट सीरीज खेलेगा। भारत को इस महीने के अंत में ऑस्ट्रेलिया के खिलाफ पांच मैचों की टेस्ट सीरीज खेलनी है। बॉर्डर-गावस्कर ट्रॉफी के लिए अगले कुछ दिनों में भारतीय टीम का एलान हो सकता है।
 
-### [पहली बार महिला के हाथों में यूएन की कमान, कैथरीन पोलार्ड बनीं कार्यवाहक महासचिव](https://www.amarujala.com/world/un-leadership-in-female-hands-first-time-in-81-year-history-catherine-pollard-becomes-acting-secretary-general-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 03:41 IST (iso: 2027-01-01T22:11:04+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/katharana-palrada_12fc5f6aae37956ec6ed0fc060598084.jpeg?w=1200&dpr=1.0 -->
+### [जंग के 10 महीने बाद भी होर्मुज में जहाजों पर हमले जारी, फिर भी दुनिया तक कैसे पहुंच रहा तेल?](https://www.amarujala.com/business/business-diary/oil-flows-out-of-the-middle-east-despite-ongoing-iranian-attacks-in-strait-of-hormuz-crude-drops-from-120-2027-01-02)
+*Amar Ujala National* - Jan 02, 12:10 IST (iso: 2027-01-02T06:40:28+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2026/07/20/strait-of-hormuz_dbf62951675dec7213d9d3141a309913.jpeg?w=1200&dpr=1.0 -->
 
-कैथरीन पोलार्ड ने यूएन महासचिव पद की कार्यवाहक कमान संभाली। यह 81 वर्षों में पहली बार है जब महिला ने इस पद पर नियुक्ति पाई। इस बदलाव ने संस्था के नेतृत्व का इतिहास बदल दिया। पहली बार महिला के हाथों में यूएन की कमान, कैथरीन पोलार्ड बनीं कार्यवाहक महासचिव।
+फरवरी 2026 के युद्ध के बाद होर्मुज में 200 जहाजों पर हमले हुए। 33 नाविक मारे गए। तेल की आपूर्ति बावजूद इसके जारी है। पश्चिम एशिया में 28 फरवरी को युद्ध शुरू होने के बाद से अब तक होर्मुज जलडमरूमध्य के आसपास करीब 200 जहाजों पर हमले हो चुके हैं और कम से कम 33 नाविकों (लगभग सभी भारत और एशिया के अन्य हिस्सों से) की मौत हुई है।
 
-### [अवामी लीग कार्यकर्ताओं और सुरक्षा बलों में झड़प, एक की मौत; कितने हुए घायल?](https://www.amarujala.com/world/violence-flares-again-in-bangladesh-clashes-between-awami-league-activists-and-security-forces-leave-one-dead-2027-01-02)
-*Amar Ujala Breaking* - Jan 02, 02:15 IST (iso: 2027-01-01T20:45:02+00:00)
-<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/parava-parathhanamatara-shakha-hasana_d8aa01f05029579d4ecae57ef94eb0c0.jpeg?w=1200&dpr=1.0 -->
+### [नेपाल घूमने में भारतीयों ने सबको पछाड़ा, 2026 में टूटे सारे रिकॉर्ड, हर दिन 850 से ज्यादा विदेशी](https://hindi.news18.com/world/south-asia-nepal-tourism-record-2026-12-28-lakh-foreign-tourists-india-china-america-11101911.html)
+*News18 Hindi (World)* - Jan 02, 12:07 IST (iso: 2027-01-02T06:37:05+00:00)
+<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/iran-news-31-2027-01-e413c6c422c91a385b935c20b6ec9700-1200x800.jpg -->
 
-बांग्लादेश में अवामी लीग कार्यकर्ताओं और सुरक्षा बलों के बीच झड़प हुई। इस हिंसा में एक व्यक्ति की मौत हो गई। घटनाक्रम में कई अन्य लोग घायल हुए हैं। अवामी लीग कार्यकर्ताओं और सुरक्षा बलों में झड़प, एक की मौत; कितने हुए घायल?
+नेपाल में 2026 में 12.28 लाख पर्यटक आए। यह रिकॉर्ड है। भारत से 3.12 लाख लोग आए। दक्षिण एशिया की हिस्सेदारी 35.4 प्रतिशत रही। नेपाल में 2026 के दौरान रिकॉर्ड 12.28 लाख विदेशी पर्यटक पहुंचे. यह संख्या 2019 में बने 11.97 लाख के पिछले रिकॉर्ड से ज्यादा है. भारत 3,12,024 पर्यटकों के साथ पहले स्थान पर रहा, जबकि चीन से 1,32,230 और अमेरिका से 1,16,271 लोग पहुंचे.
 
-### [अलकायदा का नया अड्डा बना बांग्लादेश, 1400 बच्चों की मौत... 1971 की विरासत मिटाने के आरोप पर ढाका](https://hindi.news18.com/world/south-asia-bangladesh-new-base-for-al-qaeda-1400-children-died-tarique-rahman-use-pakistani-army-sheikh-hasina-son-reveal-secret-11101133.html)
-*News18 Hindi (World)* - Jan 02, 01:58 IST (iso: 2027-01-01T20:28:50+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/Bangladesh-Violence-2027-01-889b411f492bf56122031ab88a59703b-1200x800.jpg -->
+### [ठंड में मीठा खाने का मन करे तो ट्राई करें ये 5 देसी मिठाइयां, स्वाद के साथ मिलेगा पोषण](https://www.amarujala.com/photo-gallery/lifestyle/healthy-food/5-healthy-indian-winter-sweets-recipes-you-can-easily-make-at-home-2027-01-02)
+*Amar Ujala National* - Jan 02, 11:57 IST (iso: 2027-01-02T06:27:27+00:00)
+<!-- image: https://staticimg.amarujala.com/assets/images/2027/01/02/winter-homemade-sweets_ee949e3f56bf9c894f95f8c297dd3191.jpeg?w=1200&dpr=1.0 -->
 
-शेख हसीना के पुत्र सजीब वाजेद ने मौजूदा सरकार पर अराजकता फैलाने का आरोप लगाया। उन्होंने दावा किया कि सरकार के संरक्षण में हिंसा और गिरफ्तारियां बढ़ी हैं। यह बयान नए साल के पहले दिन दिया गया। Bangladesh News: नए साल के पहले ही दिन बांग्लादेश की सियासत में एक और बड़ा धमाका हुआ है. पूर्व पीएम शेख हसीना के बेटे सजीब वाजेद ने साल 2026 को बांग्लादेश के इतिहास का सबसे खौफनाक और अराजक साल करार देते हुए मौजूदा सरकार पर सीधा निशाना साधा है.
-
-### [उत्तर कोरिया के पास अब 'आयरन डोम' जैसी ताकत, गुप्त मिसाइल फैक्ट्री में दिखे किम जोंग, 10000 टन का](https://hindi.news18.com/world/rest-of-world-north-korea-now-iron-dome-capability-kim-jong-un-spotted-at-secret-missile-factory-with-10000-ton-behemoth-11101180.html)
-*News18 Hindi (World)* - Jan 02, 01:41 IST (iso: 2027-01-01T20:11:30+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/Kim-Jong-Un-2027-01-aea85262d8a751e6f4189c8e3beb606c-1200x800.jpg -->
-
-किम जोंग उन ने उत्तर कोरिया की गुप्त मिसाइल फैक्ट्री का दौरा किया। वहां 10000 टन क्षमता वाले एयर डिफेंस सिस्टम का परीक्षण सफल रहा। यह प्रणाली दुश्मन की बैलिस्टिक मिसाइलों को रोकने के लिए है। North Korea Missile Technology: अब तक हमलावर मिसाइलों से दुनिया को डराने वाला उत्तर कोरिया अब दुश्मन के वार को हवा में ही खाक करने वाला अभेद्य कवच तैयार करने में जुट गया है.
-
-### ['जामदानी कुर्ता' भी नहीं पिघला सका भारत-बांग्लादेश रिश्तों पर जमी बर्फ? तारिक रहमान के संदेश पर MEA](https://hindi.news18.com/news/nation/jamdani-kurta-not-melt-ice-in-india-bangladesh-relations-mea-stance-on-tarique-rahman-message-to-pm-modi-11101111.html)
-*News18 Hindi (World)* - Jan 01, 23:47 IST (iso: 2027-01-01T18:17:07+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/Tarique-Rahman-2027-01-374bc13ec1307ad80df0c5f3021ebe67-1200x800.jpg -->
-
-बांग्लादेश के प्रधानमंत्री तारिक रहमान ने भारत-बांग्लादेश संबंधों में सुधार के संकेत देते हुए नरेंद्र मोदी को जामदानी कुर्ता भेजा। भारतीय विदेश मंत्रालय ने इसे सामाजिक स्तर की घटना बताते हुए कूटनीतिक महत्व नहीं दिया। Tarique Rahman New Year Wish: पेट्रापोल-बेनापोल बॉर्डर पर शेख हसीना के हाई-वोल्टेज ड्रामे के बीच अब 'जामदानी कुर्ते' और नए साल के संदेश की कूटनीति ने चर्चा तेज कर दी है.
-
-### [बबल रैप और फोम-थर्माकोल का जमाना गया! 4 मंजिल ऊंचाई से गिरा अंडा फिर भी रहा साबुत, नए हाइड्रोजेल का](https://hindi.news18.com/news/tech/decode-china-hydrogel-sponge-eggs-survive-4-story-drop-technical-miracle-11101031.html)
-*News18 Hindi (World)* - Jan 01, 22:25 IST (iso: 2027-01-01T16:55:40+00:00)
-<!-- image: https://images.news18.com/ibnkhabar/uploads/2027/01/Egg-Protection-AI-2027-01-3d4c3867cddd218d3a6ae1077e542659-1200x800.jpg -->
-
-चीनी शोधकर्ताओं ने एक सस्ता हाइड्रोजेल विकसित किया है जो झटके पर सख्त हो जाता है। 43 फीट की ऊंचाई से गिरे छह अंडों में से पांच इस जेल में सुरक्षित रहे। इसकी लागत प्रति किलो चार से पांच डॉलर है। चीन के रिसर्चर्स ने एक सस्ता हाइड्रोजेल बनाया है जो जोरदार झटका लगते ही तुरंत सख्त हो जाता है.
-
----
-
-## यूरोप और रूस
-
-### [2008 के बाद पैदा हुए बच्चों को नहीं मिलेगी सिगरेट, इस देश ने लागाया आजीवन बैन](https://www.abplive.com/news/world/uk-govt-new-law-anyone-born-after-2008-barred-from-buying-cigarettes-tobacco-3234640)
-*ABP Live (World)* - Jan 01, 22:15 IST (iso: 2027-01-01T16:45:56+00:00)
-<!-- image: https://feeds.abplive.com/onecms/images/uploaded-images/2027/01/01/8234435ec5533d6951cfe11c844354eb1798821345271708_original.jpg?impolicy=abp_cdn&imwidth=1200 -->
-
-ब्रिटेन में 1 जनवरी 2009 के बाद जन्मे लोगों पर सिगरेट और तंबाकू खरीदने का आजीवन प्रतिबंध लागू हो गया। सरकार का लक्ष्य धूम्रपान से मुक्त पहली पीढ़ी तैयार करना है। यह कदम रोकथाम योग्य बीमारियों और मौतों को कम करने के लिए उठाया गया है। ब्रिटेन में शुक्रवार से लागू हुए एक नए कानून के तहत 2008 के बाद जन्म लेने वाले लोगों के सिगरेट और तंबाकू उत्पाद खरीदने पर आजीवन प्रतिबंध लगा दिया गया है.
+सर्दियों में बाजार की मिठाइयों के बजाय घर पर तिल-गुड़ के लड्डू, खजूर के लड्डू और बाजरे का हलवा बनाने की विधि बताई गई है। ये पाँच देसी मिठाइयाँ स्वाद के साथ पोषण भी प्रदान करती हैं। जानिए घर पर तिल-गुड़ के लड्डू, खजूर के लड्डू, बाजरे का हलवा समेत 5 हेल्दी देसी स्वीट्स बनाने का आसान तरीका। ठंड में मीठा खाने का मन करे तो ट्राई करें ये 5 देसी मिठाइयां, स्वाद के साथ मिलेगा पोषण।
 
 ---
 

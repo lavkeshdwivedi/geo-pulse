@@ -1,6 +1,64 @@
 # 🌍 GeoPulse Newsletter
 
-**Updated:** January 02, 2027 05:51 IST
+**Updated:** January 02, 2027 12:49 IST
+
+---
+
+## Middle East & Africa
+
+### [Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?](https://www.thehindu.com/sci-tech/science/trump-bunker-buster-bombs-punch-through-iran-pickaxe-mountain-centrifuges/article71256189.ece)
+*The Hindu (International)* - Jan 02, 12:13 IST (iso: 2027-01-02T06:43:11+00:00)
+<!-- image: https://th-i.thgim.com/public/sci-tech/science/xmonen/article71256191.ece/alternates/LANDSCAPE_1200/Screenshot%202026-07-23%20at%207.19.17%E2%80%AFAM.png -->
+
+U. S. bunker buster bombs face geological limits at Iran's Pickaxe Mountain. Critical mineral shortages further constrain operations. This may force a strategic shift from total destruction to disabling surface infrastructure and subterranean access tunnels. The U. S. faces a complex challenge at Iran’s Pickaxe Mountain, where powerful bunker buster bombs face hardy geological formations. Success is also limited by a critical minerals crunch, and could force Trump to shift from total destruction to disabling surface infrastructure and subterranean access tunnels.
+
+### [A look at ‘mother of all bombs’ that U.S. Military says it used against Iran](https://www.thehindu.com/news/international/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-against-iran/article71882658.ece)
+*The Hindu (International)* - Jan 02, 10:42 IST (iso: 2027-01-02T05:12:28+00:00)
+<!-- image: https://th-i.thgim.com/public/incoming/644mna/article71882662.ece/alternates/LANDSCAPE_1200/AP01_02_2027_000038B.jpg -->
+
+The U. S. military deployed its 21,000-pound mother of all bombs against Iran. It is the most powerful non-nuclear weapon in the arsenal. The massive size requires a C-130 cargo plane for delivery, not a fighter jet or bomber. The 21,000-pound munition is considered to be the most powerful non-nuclear bomb in the U. S. military arsenal and is typically carried by a C-130 cargo plane, not a fighter jet or bomber, due to its massive size.
+
+### [Trump lashes out with madness and fire in Iran as his power grows weaker at home](https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis)
+*The Guardian* - Jan 02, 07:54 IST (iso: 2027-01-02T02:24:40+00:00)
+<!-- image: https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06 -->
+
+Trump renewed his war on Iran with an incoherent rant. This followed a missile strike on Cuba. Critics argue bombing two countries in a week signals madness rather than the calculated irrationality of traditional madman diplomacy. Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rantMiddle East crisis – latest updatesThey used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent.
+
+### [Radar talks expose Europe’s fragile missile shield against Russia](https://asiatimes.com/2026/12/radar-talks-expose-europes-fragile-missile-shield-against-russia/)
+*Asia Times* - Dec 31, 14:22 IST (iso: 2026-12-31T08:52:56+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Germany-Radars.jpg -->
+
+Germany is negotiating with Poland and Romania to deploy long-range missile defense radars. The move highlights a NATO gap where early warning systems cannot deter Russia's expanding strike arsenal. Europe's air defenses remain uneven and understocked, relying on an overstretched US industrial base. Germany’s reported negotiations to deploy long-range missile defense radars in Poland and Romania underscore a core NATO dilemma: early warning cannot deter Russia’s expanding strike arsenal when Europe’s air defenses remain uneven, understocked and tied to an overstretched US industrial base.
+
+### [After 30 years, is the ANC’s domination of South African politics fading?](https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading)
+*The Guardian* - Dec 31, 11:30 IST (iso: 2026-12-31T06:00:44+00:00)
+<!-- image: https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e -->
+
+The African National Congress is losing its grip on South African politics after three decades. Poor service delivery and corruption allegations hurt the party in November's local elections. The former liberation movement struggles to implement necessary changes as it prepares to select a new leader next year. Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent electionsAs the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline.
+
+### [Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo](https://news.un.org/feed/view/en/story/2026/12/1169090)
+*UN News* - Dec 30, 17:30 IST (iso: 2026-12-30T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image770x420cropped.jpg -->
+
+The Democratic Republic of the Congo reported over 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces. Health authorities confirmed the figures mark the latest outbreak. The virus continues to spread through the region. More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.
+
+### [More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis](https://news.un.org/feed/view/en/story/2026/12/1169087)
+*UN News* - Dec 29, 17:30 IST (iso: 2026-12-29T12:00:00+00:00)
+<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg -->
+
+The UN migration agency reported that over 450,000 people have been displaced in Yemen since August. The count rose by more than 53,000 in the past three weeks. The agency also noted dire conditions in rain-hit Gaza. The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).
+
+### [The South African spinners looking to take motorsport to new heights](https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport)
+*The Guardian* - Dec 28, 10:30 IST (iso: 2026-12-28T05:00:10+00:00)
+<!-- image: https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae -->
+
+South African spinners are elevating a once gangland pursuit into official motorsport. Drivers perform stunts like jumping from moving vehicles to hype crowds. The sport has evolved into a family-friendly event attracting international attention and organized competition on gravel arenas. Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust.
+
+### [The Houthis Tighten Their Siege on Taiz](https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz)
+*International Crisis Group* - Dec 18, 22:38 IST (iso: 2026-12-18T17:08:00+00:00)
+<!-- image: https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
+
+Houthis intensified the siege of Taiz on 31 March 2024, The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion. The Houthis are using tactics that primarily hurt civilians. They should loosen their chokehold, while all sides should allow for opening humanitarian corridors to alleviate suffering. The Houthis Tighten Their Siege on Taiz.
 
 ---
 
@@ -13,7 +71,7 @@
 Michelle Bong Lejtenyi, a mother over fifty, admits her two young sons are teaching her valuable life lessons. They have shown her how to find joy in a noisy home and a battered couch. She also learned to appreciate the simple act of rescuing a snail. Michelle Bong Lejtenyi’s sons are teaching her lessons that decades of life experience haven’t taught her – from appreciating a noisy home and making peace with a battered couch to finding joy in rescuing a snail.
 
 ### [How much screen time is too much for seniors? It’s not just about the hours](https://www.channelnewsasia.com/singapore/seniors-screen-time-mobile-device-hours-6709311)
-*Channel News Asia* - Jan 02, 03:30 IST (iso: 2027-01-01T22:00:14+00:00)
+*Channel News Asia* - Jan 02, 03:30 IST (iso: 2027-01-01T22:00:00+00:00)
 <!-- image: https://dam.mediacorp.sg/image/upload/s--oXElVTYs--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/08/09/elderly_looking_at_phone_istock.jpg?itok=Y0hpqDVU -->
 
 Experts warn that excessive screen time for seniors can harm their health. Digital devices help maintain independence and connection. However, when they replace physical activity or social interaction, the negative effects on well-being become significant. Digital devices can help seniors stay connected and maintain their independence. But when screen time comes at the expense of physical activity, social interaction or other pursuits, it may take a toll on their health, experts tell CNA.
@@ -32,13 +90,23 @@ Global temperatures have climbed back above two degrees Celsius relative to prei
 
 ---
 
+## Americas
+
+### [Trump seeks use of 1950s anti-communist law to target supporters of Cuban government](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law)
+*The Guardian* - Jan 01, 06:32 IST (iso: 2027-01-01T01:02:27+00:00)
+<!-- image: https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7 -->
+
+Trump directed his administration to identify individuals supporting the Cuban government for prosecution under the 1950s Communist Control Act. Free speech experts called the move unconstitutional, arguing it violates the First Amendment. The law has rarely been used in modern times. Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendm.
+
+### [Presidents shouldn’t be able to start wars](https://asiatimes.com/2026/12/us-founders-agreed-presidents-shouldnt-be-able-to-start-wars/)
+*Asia Times* - Dec 31, 16:47 IST (iso: 2026-12-31T11:17:55+00:00)
+<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/George-Washington.jpg -->
+
+President Trump ordered US military attacks on Cuba without congressional authorization. He labeled the island a direct threat to the United States. The move reignited debate over the limits of presidential war powers established by the founders. President Donald Trump has again ordered the US military to attack another country without first obtaining congressional authorization. This time the target was Cuba, which Trump described as a “direct threat” to the United States.
+
+---
+
 ## Asia-Pacific
-
-### [CBI arrests three Union Bank of India officials in bribery case](https://www.thehindu.com/news/international/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece)
-*The Hindu (International)* - Jan 02, 00:33 IST (iso: 2027-01-01T19:03:53+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/1es8nx/article71881483.ece/alternates/LANDSCAPE_1200/2026-12-29T033031Z_996587038_RC2FHPAT4FOU_RTRMADP_3_INDIA-DEBT-UNION-BANK-OF-INDIA.JPG -->
-
-The Central Bureau of Investigation arrested three Union Bank of India officials in a bribery case. A manager and credit officer allegedly demanded one crore rupees from a complainant. They sought the money to close a vigilance matter and prevent disciplinary action. According to the complainant, the accused manager and credit officer had allegedly demanded a bribe of ₹1 crore from her to secure the closure of a vigilance matter and prevent disciplinary action, a CBI spokesperson said in a statement.
 
 ### [Tariff relief alongside regulatory autonomy](https://asiatimes.com/2027/01/india-us-trade-deal-tariff-relief-alongside-regulatory-autonomy/)
 *Asia Times* - Dec 31, 22:52 IST (iso: 2026-12-31T17:22:59+00:00)
@@ -70,95 +138,17 @@ Trump signed a bill banning Chinese car sales in the US until at least 2042. The
 
 Vietnam imprisoned an author for writing a book about Ho Chi Minh. The punishment reflects Hanoi's determination to enforce the official narrative. The state punishes any deviation from approved history, even if it alienates citizens from their country's past. The fate of a recent volume about communist leader Ho Chi Minh reflects Hanoi's determination to punish any deviation from the official narrative – even at the cost of alienating Vietnamese from their country’s past.
 
----
+### [Australia’s Evolving Strategic Personality](https://www.crisisgroup.org/rpt/asia-pacific/australia-china-united-states/361-australias-evolving-strategic-personality)
+*International Crisis Group* - Dec 22, 22:06 IST (iso: 2026-12-22T16:36:00+00:00)
+<!-- image: https://images.pexels.com/photos/19111414/pexels-photo-19111414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-## Middle East & Africa
+Australia's reliance on U. S. protection is weakening as China's influence grows. Canberra must now enhance its own strategic resilience. The country is moving beyond geographical isolation to build a broader web of regional partnerships. Australia has long counted on geographical isolation and a “great and powerful friend” – lately, the U. S. – to shield itself from harm. China’s rise is changing this calculus.
 
-### [Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot](https://www.channelnewsasia.com/world/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot-6746051)
-*Channel News Asia* - Jan 02, 00:09 IST (iso: 2027-01-01T18:39:29+00:00)
-<!-- image: https://dam.mediacorp.sg/image/upload/s--Eca9jtio--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/APTOPIX_Israel_Palestinians_Gaza__741.jpg?itok=eZyUkDOi -->
+### [Asia’s Military Modernisation: A Special Series](https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series)
+*International Crisis Group* - Dec 22, 14:15 IST (iso: 2026-12-22T08:45:00+00:00)
+<!-- image: https://images.pexels.com/photos/31866808/pexels-photo-31866808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 -->
 
-Israeli strikes in Gaza killed twenty people, the highest daily toll under Eisenkot. The military announced it killed five Hamas and Islamic Jihad members. Israel claims to have killed at least twenty-four militants since Eisenkot took office. Israel's military said on Friday it had killed more than five Hamas and Islamic Jihad military members in strikes across the Gaza Strip, adding to at least 24 militants Israel says it has killed since Eisenkot took office.
-
-### [Trump Says 'Nothing Imminent' On Iran As Regional Powers Prepare To Meet](https://www.rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html)
-*Radio Free Europe / Liberty* - Jan 01, 16:15 IST (iso: 2027-01-01T10:45:38+00:00)
-<!-- image: https://gdb.rferl.org/2d2dff37-5b05-449b-84b4-6f512fe92290_cx0_cy7_cw0_w1200_h630.jpg -->
-
-US President Donald Trump stated that no immediate action against Iran is planned. Five regional countries are preparing to meet in Tehran to discuss the ongoing deadlock. The United States has not yet decided whether to launch fresh attacks against the Iranian government. US President Donald Trump has said that the United States has not yet decided whether to launch fresh attacks against Iran, as five regional countries are preparing to gather in Tehran to discuss the ongoing deadlock.
-
-### [Radar talks expose Europe’s fragile missile shield against Russia](https://asiatimes.com/2026/12/radar-talks-expose-europes-fragile-missile-shield-against-russia/)
-*Asia Times* - Dec 31, 14:22 IST (iso: 2026-12-31T08:52:56+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/Germany-Radars.jpg -->
-
-Germany is negotiating with Poland and Romania to deploy long-range missile defense radars. The move highlights a NATO gap where early warning systems cannot deter Russia's expanding strike arsenal. Europe's air defenses remain uneven and understocked, relying on an overstretched US industrial base. Germany’s reported negotiations to deploy long-range missile defense radars in Poland and Romania underscore a core NATO dilemma: early warning cannot deter Russia’s expanding strike arsenal when Europe’s air defenses remain uneven, understocked and tied to an overstretched US industrial base.
-
-### [After 30 years, is the ANC’s domination of South African politics fading?](https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading)
-*The Guardian* - Dec 31, 11:30 IST (iso: 2026-12-31T06:00:44+00:00)
-<!-- image: https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e -->
-
-The African National Congress is losing its grip on South African politics after three decades. Poor service delivery and corruption allegations hurt the party in November's local elections. The former liberation movement struggles to implement necessary changes as it prepares to select a new leader next year. Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent electionsAs the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline.
-
-### [Iran's Energy Crisis Forces Small Business To Close, Workers Onto Unemployment](https://www.rferl.org/a/iran-energy-shortage-unemployement-industry/33930703.html)
-*Radio Free Europe / Liberty* - Dec 30, 18:44 IST (iso: 2026-12-30T13:14:43+00:00)
-<!-- image: https://gdb.rferl.org/2d3e6923-a13e-4f8d-a008-ce9d4caf6794_cx0_cy6_cw0_w1200_h630.jpg -->
-
-Iran’s winter energy crisis is forcing small workshops to close. Power and gas cuts are pushing workers onto unemployment benefits. Labor representatives say the situation is worsening an economy already strained by war and high inflation. Power and gas cuts are forcing Iranian workshops to close and pushing workers onto unemployment benefits, labor and industry representatives say, as a winter energy crisis deepens the strain on an economy already battered by war and inflation.
-
-### [Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo](https://news.un.org/feed/view/en/story/2026/12/1169090)
-*UN News* - Dec 30, 17:30 IST (iso: 2026-12-30T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image770x420cropped.jpg -->
-
-The Democratic Republic of the Congo reported over 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces. Health authorities confirmed the figures mark the latest outbreak. The virus continues to spread through the region. More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.
-
-### [More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis](https://news.un.org/feed/view/en/story/2026/12/1169087)
-*UN News* - Dec 29, 17:30 IST (iso: 2026-12-29T12:00:00+00:00)
-<!-- image: https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg -->
-
-The UN migration agency reported that over 450,000 people have been displaced in Yemen since August. The count rose by more than 53,000 in the past three weeks. The agency also noted dire conditions in rain-hit Gaza. The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).
-
-### [The South African spinners looking to take motorsport to new heights](https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport)
-*The Guardian* - Dec 28, 10:30 IST (iso: 2026-12-28T05:00:10+00:00)
-<!-- image: https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae -->
-
-South African spinners are elevating a once gangland pursuit into official motorsport. Drivers perform stunts like jumping from moving vehicles to hype crowds. The sport has evolved into a family-friendly event attracting international attention and organized competition on gravel arenas. Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attentionTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust.
-
----
-
-## Americas
-
-### [New Year celebrations Highlights: World welcomes 2027 with hopes and reflection](https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece)
-*The Hindu (International)* - Jan 01, 22:39 IST (iso: 2027-01-01T17:09:05+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/5skyrx/article71879659.ece/alternates/LANDSCAPE_1200/New_Years_Eve_Las_Vegas_49797.jpg -->
-
-Global celebrations marked the arrival of 2027 with fireworks and parties. The new year follows 2026, a period defined by armed conflict and energy price shocks. Climate-linked disasters also caused widespread misery for millions of people across the globe. The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions.
-
-### [Trump seeks use of 1950s anti-communist law to target supporters of Cuban government](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law)
-*The Guardian* - Jan 01, 06:32 IST (iso: 2027-01-01T01:02:27+00:00)
-<!-- image: https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7 -->
-
-Trump directed his administration to identify individuals supporting the Cuban government for prosecution under the 1950s Communist Control Act. Free speech experts called the move unconstitutional, arguing it violates the First Amendment. The law has rarely been used in modern times. Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendm.
-
-### [Presidents shouldn’t be able to start wars](https://asiatimes.com/2026/12/us-founders-agreed-presidents-shouldnt-be-able-to-start-wars/)
-*Asia Times* - Dec 31, 16:47 IST (iso: 2026-12-31T11:17:55+00:00)
-<!-- image: https://asiatimes.com/wp-content/uploads/2026/12/George-Washington.jpg -->
-
-President Trump ordered US military attacks on Cuba without congressional authorization. He labeled the island a direct threat to the United States. The move reignited debate over the limits of presidential war powers established by the founders. President Donald Trump has again ordered the US military to attack another country without first obtaining congressional authorization. This time the target was Cuba, which Trump described as a “direct threat” to the United States.
-
----
-
-## Europe & Russia
-
-### [‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian military service](https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece)
-*The Hindu (International)* - Jan 01, 18:50 IST (iso: 2027-01-01T13:20:48+00:00)
-<!-- image: https://th-i.thgim.com/public/incoming/u6qyak/article71879544.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2013.23.29.jpeg -->
-
-At least 43 Indian families are seeking answers about relatives allegedly lured into Russian military service under false pretenses. Many have been out of contact for months, leaving families uncertain whether their loved ones are alive or dead. The recruitment agents had promised civilian jobs instead of combat roles. At least 43 families from across the country seek answers about loved ones allegedly lured by agents with promises of civilian jobs but pushed into Russian military service; many have been out of contact for months.
-
-### [Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire](https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html)
-*Radio Free Europe / Liberty* - Dec 30, 20:12 IST (iso: 2026-12-30T14:42:18+00:00)
-<!-- image: https://gdb.rferl.org/01e27d57-6d6a-4b05-f7e3-08df5c40fe43_w1200_h630.jpg -->
-
-Russia launched ballistic missiles at Kyiv hours before the second phase of an agreed ceasefire began. Five people, including a fourteen-year-old girl, were injured during the attack on the capital. The strikes occurred just before the planned pause in hostilities. Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire.
+Shifting threat perceptions are driving military reforms across the Indo-Pacific. Key U. S. allies are increasing spending and adjusting strategic priorities. Domestic politics and changing security environments are accelerating these modernization efforts in the region. The rapidly changing global security environment is raising concerns in Asia, prompting increased military spending and policy shifts from a number of countries in the region.
 
 ---
 
@@ -175,6 +165,16 @@ UNHCR reported at least 4,400 refugees and migrants dead or missing across six m
 <!-- image: https://i.guim.co.uk/img/media/628c47c1c0280a3de58271c7dae75c4fe91eb581/259_0_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=656dc0402516e960d07e9387c1f60898 -->
 
 Amal Chatterjee argues in a new book that colonialism persists through international debt structures. Former imperial powers continue to benefit from economic relationships that subjugate poorer nations. The system keeps ex-colonies financially dependent. Independence did not end the structural inequality. Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the.
+
+---
+
+## Europe & Russia
+
+### [Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire](https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html)
+*Radio Free Europe / Liberty* - Dec 30, 20:12 IST (iso: 2026-12-30T14:42:18+00:00)
+<!-- image: https://gdb.rferl.org/01e27d57-6d6a-4b05-f7e3-08df5c40fe43_w1200_h630.jpg -->
+
+Russia launched ballistic missiles at Kyiv hours before the second phase of an agreed ceasefire began. Five people, including a fourteen-year-old girl, were injured during the attack on the capital. The strikes occurred just before the planned pause in hostilities. Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire.
 
 ---
 
